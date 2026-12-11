@@ -2,6 +2,7 @@
 import { OUTLINE, mockRespond } from '../src/lib/mock';
 import { bktPosterior } from '../src/lib/engine';
 import { groupOfChapter, lessonFor, visualFor } from '../src/lib/mockContent';
+import { toMermaid, compareHtml, parseSpec } from '../src/lib/diagram';
 
 const near = (a: number, b: number, eps = 0.02) => Math.abs(a - b) <= eps;
 const rows: string[] = [];
@@ -95,6 +96,22 @@ for (const txt of [...vs, fallback, l1, l2, l3, l4]) {
   }
 }
 chk('图解 JSON 可解析', badJson.length === 0, badJson.length ? badJson.join(' | ') : blocks + ' 个图解块全部合法');
+// 光是 JSON 合法不够：字段名写错时 toMermaid 会返回 null，界面上就是一片空白
+const badRender: string[] = [];
+for (const txt of [...vs, fallback, l1, l2, l3, l4]) {
+  const re = /```diagram\n([\s\S]*?)\n```/g;
+  let m: RegExpExecArray | null;
+  while ((m = re.exec(txt))) {
+    try {
+      const spec = parseSpec(m[1]);
+      const out = spec.type === 'compare' ? compareHtml(spec) : toMermaid(spec);
+      if (!out) badRender.push(spec.type + ' 渲染为空');
+    } catch (e) {
+      badRender.push(String(e).slice(0, 40));
+    }
+  }
+}
+chk('图解可渲染', badRender.length === 0, badRender.length ? badRender.join(' | ') : blocks + ' 个图解块都能出图');
 
 console.log(rows.join('\n'));
 console.log(`\n结果：${fail === 0 ? '全部通过' : fail + ' 项失败'}`);
