@@ -113,5 +113,14 @@ for (const txt of [...vs, fallback, l1, l2, l3, l4]) {
 }
 chk('图解可渲染', badRender.length === 0, badRender.length ? badRender.join(' | ') : blocks + ' 个图解块都能出图');
 
+// 演示判分：按参考答案的要点重合度
+{
+  const g = (ref: string, ans: string) =>
+    JSON.parse(mockRespond('grade', [{ role: 'user', content: `#0\n题目：x\n参考答案：${ref}\n学生作答：${ans || '（空）'}` } as never])).results[0].score as number;
+  const ref = '根为 A；左子树根 B，左 D 右 E；右子树根 C，左孩子 F。后序序列：DEBFCA。';
+  const s = { empty: g(ref, ''), exact: g('30', '30'), result: g(ref, 'DEBFCA'), off: g('栈是后进先出的线性表，队列是先进先出的线性表', '我不会') };
+  chk('演示判分', s.empty === 0 && s.exact === 1 && s.result >= 0.6 && s.off < 0.2, `空答 ${s.empty} / 全对 ${s.exact} / 只写结果 ${s.result} / 答非所问 ${s.off}`);
+}
+
 console.log(rows.join('\n'));
 console.log(`\n结果：${fail === 0 ? '全部通过' : fail + ' 项失败'}`);

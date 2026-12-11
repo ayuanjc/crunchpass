@@ -209,29 +209,47 @@ export function mockRespond(task: string, messages: ChatMessage[]): string {
       return lessonFor((m?.[1] || '').trim(), (m?.[2] || '本考点').trim());
     }
     case 'grade': {
-      // 演示评分只看作答自身（拿不到参考答案，做不了内容比对）：结构 0.30 / 术语 0.25 / 计算痕迹 0.25 / 篇幅 0.20
-      const TERMS = ['定义', '性质', '复杂度', '时间', '空间', '结点', '指针', '队列', '栈', '哈希', '散列', '冲突', '排序', '遍历', '递归', '权值', '路径', 'ASL', 'O(n', 'log', '公式', '定理', '算法', '步骤'];
-      const blocks = user.split(/^#\d+/m).slice(1);
+      // 演示评分：提示词里每题都带「参考答案」和「学生作答」，按要点重合度给分（不调用模型）
+      const norm = (x: string) => x.toLowerCase().replace(/[\s，。；;、,.:：!?！？（）()【】\[\]“”"'`]/g, '');
+      const units = (x: string) => {
+        const t = norm(x);
+        const set = new Set<string>();
+        for (const w of t.match(/[a-z0-9^+\-*/=<>]+/g) || []) set.add(w);
+        const cjk = t.replace(/[a-z0-9^+\-*/=<>]+/g, ' ');
+        for (const run of cjk.split(' ')) for (let k = 0; k + 1 < run.length; k++) set.add(run.slice(k, k + 2));
+        return set;
+      };
+      const recall = (r: Set<string>, a: Set<string>) => {
+        if (!r.size) return 0;
+        let hit = 0;
+        r.forEach((u) => a.has(u) && hit++);
+        return hit / r.size;
+      };
+      const chars = (x: string) => new Set((norm(x).match(/[a-z0-9]+|[^a-z0-9]/g) || []).filter((c) => !/^[的了是和与及在把被就也都]$/.test(c)));
+      // 重合度 = 二元词组召回与单字召回的平均：既看说法是否接近，也不因换个说法就判零分
+      const cover = (ref: string, ans: string) => (recall(units(ref), units(ans)) + recall(chars(ref), chars(ans))) / 2;
+      const blocks = user.split(/^#\d+\s*$/m).slice(1);
       return JSON.stringify({
         results: blocks.map((raw, i) => {
-          const txt = raw.trim();
-          if (!txt) return { i, score: 0, feedback: '这道题没有作答。' };
-          const steps = (txt.match(/(^|\n)\s*(\d+[.、)]|第[一二三四五六七八九十]+步|[①②③④⑤])/g) || []).length;
-          const hit = TERMS.filter((w) => txt.includes(w)).length;
-          const calc = /[=＝]|\d+\s*[+\-*/×÷]\s*\d+|O\(/.test(txt);
-          const score = Math.round(Math.min(0.95,
-            Math.min(1, steps / 3) * 0.30 + Math.min(1, hit / 6) * 0.25 + (calc ? 0.25 : 0) + Math.min(1, txt.length / 60) * 0.20,
-          ) * 100) / 100;
-          const miss: string[] = [];
-          if (steps === 0) miss.push('分步编号');
-          if (hit < 3) miss.push('考点术语');
-          if (!calc) miss.push('计算过程');
-          if (txt.length < 60) miss.push('展开说明');
-          return {
-            i,
-            score,
-            feedback: (miss.length ? '已答出要点，但缺少：' + miss.join('、') : '结构完整、术语到位，给到满分档') + '（演示评分：按作答结构给分，不做内容比对）',
-          };
+          const ref = (raw.match(/参考答案：([\s\S]*?)\n学生作答：/) || [])[1]?.trim() || '';
+          let ans = (raw.match(/学生作答：([\s\S]*)$/) || [])[1]?.trim() || '';
+          if (ans === '（空）') ans = '';
+          if (!ans) return { i, score: 0, feedback: '这道题没有作答。' };
+          if (ref && norm(ans) === norm(ref)) return { i, score: 1, feedback: '和参考答案一致。（演示评分）' };
+          const c = cover(ref, ans);
+          let score = Math.min(0.95, c * 1.25);
+          // 参考答案最后给出的结果（如 DEBFCA、2^k-1、30）答对了，至少给 0.6
+          const result = (ref.match(/[A-Za-z0-9^+\-*/=().]{2,}/g) || []).pop();
+          if (result && norm(ans).includes(norm(result))) score = Math.max(score, 0.6);
+          score = Math.round(score * 100) / 100;
+          const missing = ref
+            .split(/[，。；;\n]/)
+            .map((x) => x.trim())
+            .filter((x) => x.length >= 4 && cover(x, ans) < 0.5)
+            .slice(0, 2)
+            .map((x) => (x.length > 22 ? x.slice(0, 22) + '…' : x));
+          const fb = score >= 0.85 ? '要点基本答全。' : missing.length ? `还缺这些要点：${missing.join('；')}` : '和参考答案的要点对得不够，再对照参考答案补一补。';
+          return { i, score, feedback: fb + '（演示评分：按和参考答案的要点重合度给分）' };
         }),
       });
     }

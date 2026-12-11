@@ -21,6 +21,10 @@ const rawCat = readJson(path.join('data', 'catalog.json'));
 const majors = Array.isArray(rawCat) ? rawCat : rawCat.majors || [];
 const syl = readJson(path.join('src', 'data', 'syllabus.json'));
 const courses = Array.isArray(syl.courses) ? syl.courses : [];
+if (!majors.length || !courses.length) {
+  console.error(`读不到数据：catalog 专业 ${majors.length} 个、考点库课程 ${courses.length} 门。多半是 data/catalog.json 或 src/data/syllabus.json 的结构变了，请先更新本脚本的读取逻辑。`);
+  process.exit(1);
+}
 
 const K = (c, m, n) => c + '/' + m + '/' + n;
 const built = new Map();

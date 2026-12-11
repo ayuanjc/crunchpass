@@ -405,3 +405,13 @@ table.compare tr:first-child th:first-child { background: var(--brand); }
   .tabs button.flow + .tool::before { display: none; }
 }
 @media print { .ask-fab, .drawer, .next-bar, .page-hint { display: none !important; } }
+
+/* 审查修正：模板徽章不再压住图标题；窄屏顶栏不换行 */
+.mmd:has(.tpl-badge) { padding-top: 34px; }
+.brand span { white-space: nowrap; }
+@media (max-width: 520px) {
+  .topbar { gap: 6px; padding: 0 10px; }
+  .topbar .nav { padding: 6px 6px; font-size: 13px; }
+  .demo-pill { font-size: 12px; padding: 2px 8px; }
+  .brand span { font-size: 16px; }
+}
