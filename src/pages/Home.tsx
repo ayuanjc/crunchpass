@@ -4,6 +4,7 @@ import { courseStats } from '../lib/engine';
 import { importCourse, useCourses, useSettings } from '../lib/store';
 import { errMsg, fmtDay } from '../lib/util';
 import Ring from '../components/Ring';
+import { createDemoCourse } from '../lib/demoCourse';
 
 export default function Home() {
   const courses = useCourses();
@@ -33,6 +34,7 @@ export default function Home() {
           </p>
           <div className="row">
             <button className="btn primary lg" onClick={() => navigate('/new')}>＋ 新建突击课程</button>
+            <button className="btn ghost lg" onClick={async () => navigate('/c/' + (await createDemoCourse()).id)}>体验示例课程</button>
             <button className="btn ghost lg" onClick={() => fileRef.current?.click()}>导入课程备份</button>
             <input ref={fileRef} type="file" accept=".json" hidden onChange={(e) => onImport(e.target.files?.[0])} />
           </div>
@@ -53,7 +55,12 @@ export default function Home() {
       </section>
 
       <h2 className="section-title">我的课程</h2>
-      {!sorted.length && <div className="empty">还没有课程。点上面的「新建突击课程」开始。</div>}
+      {!sorted.length && (
+        <div className="empty">
+          <p>还没有课程。</p>
+          <p className="muted small">第一次用？先点「体验示例课程」，不用 API Key 就能把五步流程走一遍。</p>
+        </div>
+      )}
       <div className="grid">
         {sorted.map((c) => {
           const st = courseStats(c);

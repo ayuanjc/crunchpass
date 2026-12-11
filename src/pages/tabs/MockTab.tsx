@@ -1,8 +1,9 @@
 import { useEffect, useMemo, useRef, useState } from 'react';
 import type { TabProps } from '../Course';
-import type { KnowledgePoint, MockPaper, QType, Question } from '../../lib/types';
+import type { Course, KnowledgePoint, MockPaper, QType, Question } from '../../lib/types';
 import { genPaperComment, genQuestions, verifyQuestions } from '../../lib/ai';
-import { DEFAULT_PAPER, addWrong, applyResults, pickPoints, type PaperConfig } from '../../lib/engine';
+import { DEFAULT_PAPER, addWrong, applyResults, markPlanDone, pickPoints, type PaperConfig } from '../../lib/engine';
+import PageHint from '../../components/PageHint';
 import { gradeAll } from '../../lib/grading';
 import { getSettings, updateCourse } from '../../lib/store';
 import { QTYPE_NAME, errMsg, uid } from '../../lib/util';
@@ -154,7 +155,8 @@ function PaperView({ paper, course, go }: { paper: MockPaper; course: TabProps['
         comment = await genPaperComment(getSettings(), course, `总分 ${total}/${full}\n${summary}`);
       } catch { /* 点评失败不影响成绩 */ }
       await updateCourse(course.id, (c) => {
-        let next = { ...c, points: applyResults(c.points, paper.questions, records, 0.8) };
+        let next: Course = { ...c, points: applyResults(c.points, paper.questions, records, 0.8), masteryAt: Date.now() };
+        next = markPlanDone(next, (t) => t.kind === 'mock', true);
         next = addWrong(next, paper.questions, records, paper.title);
         next.papers = next.papers.map((p) => (p.id === paper.id ? { ...p, answers, result: { total, full, records, finishedAt: Date.now(), comment } } : p));
         return next;
@@ -267,6 +269,9 @@ export default function MockTab({ course, chunks, arg, go }: TabProps) {
 
   return (
     <div>
+      <PageHint id="mock">
+        按你们老师卷子的题型和分值配好，生成一整套卷子，限时作答、交卷自动批改和点评。每道题都经过 AI 独立重解校验，对不上的会标「答案存疑」。建议考前 2 天做一套。
+      </PageHint>
       {busy ? <div className="working card"><span className="spinner" />AI 正在组卷：各题型并行出题，并独立重解一遍校验答案，大约需要 1～2 分钟…</div> : <Config onGo={create} />}
       {err && <div className="alert">{err}</div>}
       {!!course.papers.length && (

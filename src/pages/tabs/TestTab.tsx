@@ -1,8 +1,9 @@
 import { useEffect, useState } from 'react';
 import type { TabProps } from '../Course';
-import type { AnswerRecord, KnowledgePoint, QType, Question } from '../../lib/types';
+import type { AnswerRecord, Course, KnowledgePoint, QType, Question } from '../../lib/types';
 import { genQuestions } from '../../lib/ai';
-import { addWrong, applyResults, chapterStats } from '../../lib/engine';
+import { addWrong, applyResults, buildPlan, chapterStats, markPlanDone } from '../../lib/engine';
+import PageHint from '../../components/PageHint';
 import { getSettings, updateCourse } from '../../lib/store';
 import { errMsg, masteryLabel } from '../../lib/util';
 import QuizSession from '../../components/QuizSession';
@@ -87,7 +88,18 @@ export default function TestTab({ course, chunks, arg, go }: TabProps) {
     await updateCourse(course.id, (c) => {
       let next = { ...c, points: applyResults(c.points, questions, records, mode === 'diagnose' ? 1 : 0.8) };
       next = addWrong(next, questions, records, mode === 'diagnose' ? '摸底诊断' : mode === 'review' ? '间隔复习' : mode === 'bank' ? '校本真题' : '专项练习');
-      if (mode === 'diagnose') next.diagnosed = true;
+      next.masteryAt = Date.now();
+      if (mode === 'diagnose') {
+        next.diagnosed = true;
+        next = markPlanDone(next, (t) => t.kind === 'quiz', true);
+        // 诊断完自动按新掌握度排计划（还没开始执行计划时）
+        const started = next.plan?.days.some((d) => d.tasks.some((t) => t.done && t.kind !== 'quiz'));
+        if (!started) next.plan = buildPlan(next);
+      }
+      if (mode === 'review') {
+        const ids = new Set(questions.map((q) => q.pointId));
+        next = markPlanDone(next, (t) => t.kind === 'review' && t.pointIds.some((x) => ids.has(x)), true);
+      }
       return next;
     });
     setResult({ records, mode });
@@ -113,8 +125,9 @@ export default function TestTab({ course, chunks, arg, go }: TabProps) {
         <p>
           共 {result.records.length} 题，答对 {right} 题。答错的题已加入错题本，各考点掌握度已更新。
         </p>
+        {result.mode === 'diagnose' && <div className="ok">已根据诊断结果为你排好了复习计划和放弃清单。</div>}
         <div className="row">
-          {result.mode === 'diagnose' && <button className="btn primary" onClick={() => go('plan')}>根据结果生成复习计划 →</button>}
+          {result.mode === 'diagnose' && <button className="btn primary" onClick={() => go('plan')}>查看我的复习计划 →</button>}
           <button className="btn" onClick={() => go('map')}>查看考点掌握度</button>
           <button className="btn ghost" onClick={() => setResult(null)}>再测一次</button>
         </div>
@@ -123,6 +136,10 @@ export default function TestTab({ course, chunks, arg, go }: TabProps) {
   }
 
   return (
+    <>
+    <PageHint id="test">
+      <b>第一次来先做「10 题诊断」</b>：它会测出每个考点你掌握了多少，然后自动帮你排复习计划。之后想针对某几个考点刷题，用右边的「专项练习」。
+    </PageHint>
     <div className="cols">
       <section className="card">
         <h2>摸底诊断</h2>
@@ -166,5 +183,6 @@ export default function TestTab({ course, chunks, arg, go }: TabProps) {
         <button className="btn primary" disabled={!selected.length} onClick={() => start('practice')}>开始练习（{selected.length * perPoint} 题）</button>
       </section>
     </div>
+    </>
   );
 }

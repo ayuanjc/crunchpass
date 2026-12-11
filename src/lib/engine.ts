@@ -354,3 +354,18 @@ export function chapterStats(points: KnowledgePoint[]) {
     return { chapter, points: ps, avg };
   });
 }
+
+// ---------- 完成任务后自动勾掉计划里对应的项 ----------
+export function markPlanDone(c: Course, match: (t: PlanTask) => boolean, firstOnly = false): Course {
+  if (!c.plan) return c;
+  let hit = false;
+  const days = c.plan.days.map((d) => ({
+    ...d,
+    tasks: d.tasks.map((t) => {
+      if (t.done || (firstOnly && hit) || !match(t)) return t;
+      hit = true;
+      return { ...t, done: true };
+    }),
+  }));
+  return { ...c, plan: { ...c.plan, days } };
+}

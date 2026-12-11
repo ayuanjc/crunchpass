@@ -294,10 +294,11 @@ ${list}
 }
 
 // ---------- 6. 资料答疑 ----------
-export async function askQuestion(s: Settings, course: Course, history: ChatMessage[], q: string, chunks: Chunk[]) {
-  const { hits, text: ctx } = ctxBlock(chunks, q, 5);
+export async function askQuestion(s: Settings, course: Course, history: ChatMessage[], q: string, chunks: Chunk[], pageContext = '') {
+  const { hits, text: ctx } = ctxBlock(chunks, q + ' ' + pageContext, 5);
   const sys = `${SYS}
-当前课程：${course.name}。
+当前课程：${course.name}。${pageContext ? '\n学生现在正在看：' + pageContext + '。如果问题里说「这个」「这里」，指的就是它。' : ''}
+回答要短而清楚：先一句话直接回答，再展开；学生没要求就不要超过 400 字。
 ${ctx ? '回答时优先依据下列课程资料，用 [1] [2] 标注出处；资料没有涉及的内容要说明「资料中未提及，以下为通用知识」。\n' + ctx : '用户没有上传资料，请依据通用教材知识回答。'}
 需要时可以画图帮助理解。${DIAGRAM_RULES}`;
   const msgs: ChatMessage[] = [{ role: 'system', content: sys }, ...history.slice(-8), { role: 'user', content: q }];

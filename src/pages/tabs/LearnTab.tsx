@@ -1,8 +1,10 @@
 import { useEffect, useRef, useState } from 'react';
 import type { TabProps } from '../Course';
-import type { AnswerRecord, Question } from '../../lib/types';
+import type { AnswerRecord, Course, Question } from '../../lib/types';
 import { genLesson, genQuestions } from '../../lib/ai';
-import { addWrong, applyResults, chapterStats, nextToLearn } from '../../lib/engine';
+import { addWrong, applyResults, chapterStats, markPlanDone, nextToLearn } from '../../lib/engine';
+import { setContext } from '../../lib/ui';
+import PageHint from '../../components/PageHint';
 import { getSettings, updateCourse } from '../../lib/store';
 import { errMsg, masteryLabel } from '../../lib/util';
 import Markdown from '../../components/Markdown';
@@ -36,6 +38,10 @@ export default function LearnTab({ course, chunks, arg, go }: TabProps) {
     }
   };
 
+  useEffect(() => {
+    if (point) setContext(`考点「${point.title}」（${point.chapter}）`);
+  }, [point?.id]);
+
   // 切换考点时：重置状态；没有讲义就自动生成（"自动带你学"）
   useEffect(() => {
     setChecks(null);
@@ -67,8 +73,9 @@ export default function LearnTab({ course, chunks, arg, go }: TabProps) {
     const score = records.reduce((s, r) => s + r.gained, 0) / records.length;
     const passed = score >= 0.67;
     await updateCourse(course.id, (c) => {
-      let next = { ...c, points: applyResults(c.points, qs, records, 1) };
+      let next: Course = { ...c, points: applyResults(c.points, qs, records, 1), masteryAt: Date.now() };
       next = addWrong(next, qs, records, '学习检查');
+      if (passed) next = markPlanDone(next, (t) => t.kind === 'learn' && t.pointIds[0] === point!.id);
       const l = next.lessons[point!.id];
       if (l) next.lessons = { ...next.lessons, [point!.id]: { ...l, checks: qs, passed: l.passed || passed } };
       return next;
@@ -86,6 +93,10 @@ export default function LearnTab({ course, chunks, arg, go }: TabProps) {
   };
 
   return (
+    <>
+    <PageHint id="learn">
+      跟着学就行：每个考点先看讲义（核心内容、图解、例题、易错点、速记），再做 3 道过关题。<b>过关后计划里对应的任务会自动勾掉</b>，并带你去下一个考点。讲义哪里看不懂，选中那段文字，点右下角「问 AI」。
+    </PageHint>
     <div className="learn">
       <aside className="side">
         {chapterStats(course.points).map((ch) => (
@@ -150,5 +161,6 @@ export default function LearnTab({ course, chunks, arg, go }: TabProps) {
         {!busy && !lesson && !err && <button className="btn primary" onClick={makeLesson}>生成讲义</button>}
       </section>
     </div>
+    </>
   );
 }

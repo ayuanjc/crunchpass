@@ -3,8 +3,10 @@ import { navigate } from '../App';
 import { courseStats } from '../lib/engine';
 import { getChunks, useCourses } from '../lib/store';
 import type { Chunk, Course } from '../lib/types';
-import { fmtDay } from '../lib/util';
+import { fmtDay, todayStr } from '../lib/util';
+import { setContext } from '../lib/ui';
 import Ring from '../components/Ring';
+import ChatDrawer, { AskButton } from '../components/ChatDrawer';
 import Overview from './tabs/Overview';
 import MapTab from './tabs/MapTab';
 import LearnTab from './tabs/LearnTab';
@@ -12,7 +14,6 @@ import TestTab from './tabs/TestTab';
 import PlanTab from './tabs/PlanTab';
 import MockTab from './tabs/MockTab';
 import VisualTab from './tabs/VisualTab';
-import AskTab from './tabs/AskTab';
 import WrongTab from './tabs/WrongTab';
 import ManageTab from './tabs/ManageTab';
 
@@ -24,18 +25,44 @@ export interface TabProps {
   go: (tab: string, arg?: string) => void;
 }
 
-const TABS: [string, string][] = [
-  ['overview', '总览'],
-  ['map', '考点地图'],
-  ['test', '摸底测试'],
-  ['plan', '复习计划'],
-  ['learn', '引导学习'],
-  ['visual', '图解'],
-  ['mock', '模拟卷'],
-  ['wrong', '错题本'],
-  ['ask', '答疑'],
-  ['manage', '资料与设置'],
+// 带序号的是主流程，按顺序走；其余是工具
+const TABS: { k: string; label: string; n?: number }[] = [
+  { k: 'overview', label: '总览' },
+  { k: 'map', label: '考点', n: 1 },
+  { k: 'test', label: '诊断', n: 2 },
+  { k: 'plan', label: '计划', n: 3 },
+  { k: 'learn', label: '学习', n: 4 },
+  { k: 'mock', label: '模拟卷', n: 5 },
+  { k: 'visual', label: '图解' },
+  { k: 'wrong', label: '错题本' },
+  { k: 'manage', label: '资料与设置' },
 ];
+
+/** 当前最该做的一步（给「下一步」提示条用） */
+export function nextStep(c: Course): { tab: string; text: string; cta: string } | null {
+  if (!c.points.length) return { tab: 'manage', text: '还没有考点，先导入资料或重新梳理考点', cta: '去梳理' };
+  if (!c.diagnosed) return { tab: 'test', text: '先做 10 道诊断题，测出你哪里薄弱（3～5 分钟）', cta: '开始诊断' };
+  if (!c.plan) return { tab: 'plan', text: '诊断做完了，生成你的复习计划和放弃清单', cta: '生成计划' };
+  const today = c.plan.days.find((d) => d.date === todayStr());
+  const todo = today?.tasks.find((t) => !t.done && t.kind !== 'rest');
+  if (todo) {
+    const tab = todo.kind === 'learn' ? 'learn' : todo.kind === 'mock' ? 'mock' : 'test';
+    return { tab: tab + (todo.kind === 'learn' ? ':' + todo.pointIds[0] : todo.kind === 'review' ? ':review:' + todo.pointIds.join(',') : ''), text: `今天的任务：${todo.title}（约 ${todo.minutes} 分钟）`, cta: '去完成' };
+  }
+  if (today) return { tab: 'wrong', text: '今天的计划都完成了！有空可以刷刷错题本', cta: '去错题本' };
+  return { tab: 'plan', text: '今天不在计划范围内，按现在的情况重算一下计划', cta: '去计划' };
+}
+
+const CONTEXT: Record<string, string> = {
+  overview: '课程总览',
+  map: '考点地图',
+  test: '诊断与练习',
+  plan: '复习计划',
+  mock: '模拟卷',
+  visual: '图解',
+  wrong: '错题本',
+  manage: '资料与设置',
+};
 
 export default function CoursePage({ id, tab, arg }: { id: string; tab: string; arg?: string }) {
   const courses = useCourses();
@@ -45,6 +72,12 @@ export default function CoursePage({ id, tab, arg }: { id: string; tab: string; 
   useEffect(() => {
     getChunks(id).then(setChunks);
   }, [id]);
+
+  // 告诉 AI 对话框用户在看什么（学习页由 LearnTab 设置具体考点）
+  useEffect(() => {
+    if (tab !== 'learn') setContext(CONTEXT[tab] || '');
+    return () => setContext('');
+  }, [tab]);
 
   if (!course)
     return (
@@ -58,6 +91,13 @@ export default function CoursePage({ id, tab, arg }: { id: string; tab: string; 
   const go = (t: string, a?: string) => navigate(`/c/${id}/${t}${a ? '/' + encodeURIComponent(a) : ''}`);
   const st = courseStats(course);
   const props: TabProps = { course, chunks, setChunks, arg, go };
+  const next = nextStep(course);
+  const goNext = () => {
+    if (!next) return;
+    const [t, ...rest] = next.tab.split(':');
+    go(t, rest.join(':') || undefined);
+  };
+  const nextIsHere = next && next.tab.split(':')[0] === tab;
 
   return (
     <div className="course">
@@ -68,18 +108,29 @@ export default function CoursePage({ id, tab, arg }: { id: string; tab: string; 
           <div className="muted">
             {fmtDay(course.examDate)} 考试 ·{' '}
             <b className={st.daysLeft <= 3 ? 'urgent' : ''}>{st.daysLeft > 0 ? `还剩 ${st.daysLeft} 天` : st.daysLeft === 0 ? '今天考试' : '已考完'}</b>
-            {' '}· {course.goal === 'high' ? '高分冲刺档' : '稳过保底档'} · {st.total} 个考点 · 薄弱 {st.weak} · 已稳固 {st.mastered}（覆盖 {st.stablePct}% 卷面分）
+            {' '}· {course.goal === 'high' ? '高分冲刺档' : '稳过保底档'} · {st.total} 个考点 · 薄弱 {st.weak} · 已稳固 {st.mastered}
           </div>
         </div>
       </div>
+
       <nav className="tabs">
-        {TABS.map(([k, label]) => (
-          <button key={k} className={tab === k ? 'on' : ''} onClick={() => go(k)}>
-            {label}
-            {k === 'wrong' && course.wrong.length > 0 && <span className="badge">{course.wrong.length}</span>}
+        {TABS.map((t) => (
+          <button key={t.k} className={(tab === t.k ? 'on ' : '') + (t.n ? 'flow' : 'tool')} onClick={() => go(t.k)}>
+            {t.n && <i>{t.n}</i>}
+            {t.label}
+            {t.k === 'wrong' && course.wrong.length > 0 && <span className="badge">{course.wrong.length}</span>}
           </button>
         ))}
       </nav>
+
+      {next && tab !== 'overview' && !nextIsHere && (
+        <div className="next-bar">
+          <span className="next-tag">下一步</span>
+          <span className="grow">{next.text}</span>
+          <button className="btn sm primary" onClick={goNext}>{next.cta} →</button>
+        </div>
+      )}
+
       <div className="tab-body">
         {tab === 'overview' && <Overview {...props} />}
         {tab === 'map' && <MapTab {...props} />}
@@ -89,9 +140,11 @@ export default function CoursePage({ id, tab, arg }: { id: string; tab: string; 
         {tab === 'visual' && <VisualTab {...props} />}
         {tab === 'mock' && <MockTab {...props} />}
         {tab === 'wrong' && <WrongTab {...props} />}
-        {tab === 'ask' && <AskTab {...props} />}
-        {tab === 'manage' && <ManageTab {...props} />}
+        {(tab === 'manage' || tab === 'ask') && <ManageTab {...props} />}
       </div>
+
+      <AskButton />
+      <ChatDrawer course={course} chunks={chunks} />
     </div>
   );
 }

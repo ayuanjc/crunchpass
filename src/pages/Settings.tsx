@@ -73,6 +73,11 @@ export default function SettingsPage() {
             <input type="range" min={0} max={1} step={0.1} value={s.temperature} onChange={(e) => setS({ ...s, temperature: Number(e.target.value) })} />
           </>
         )}
+        {s.provider !== 'demo' && !s.apiKey && (
+          <div className="note small">
+            还没有 Key？以 DeepSeek 为例：① 打开上面的「去获取」链接，注册登录；② 充值几块钱；③ 创建 API Key 并复制；④ 粘贴到这里，点「测试连接并保存」。
+          </div>
+        )}
         {s.provider === 'demo' && <p className="note">演示模式不联网，所有内容来自内置的「数据结构」示例，适合路演展示或先体验流程。</p>}
 
         {msg && <div className={msg.ok ? 'ok' : 'alert'}>{msg.text}</div>}
@@ -85,7 +90,7 @@ export default function SettingsPage() {
       <section className="card">
         <h2>关于</h2>
         <p className="muted">
-          知舍 AI（CrunchPass）考前突击复习助手 v0.1.0 · Apache-2.0 开源许可。
+          知舍 AI（CrunchPass）考前突击复习助手 v0.2.0 · Apache-2.0 开源许可。
           <br />
           产品设计参考了香港大学数据智能实验室（HKUDS）的开源项目 DeepTutor（Apache-2.0）；本项目代码为独立实现，未包含 DeepTutor 源码。
           <br />

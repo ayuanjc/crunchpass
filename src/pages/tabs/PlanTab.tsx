@@ -2,6 +2,7 @@ import type { TabProps } from '../Course';
 import { buildPlan, simulateForce } from '../../lib/engine';
 import { updateCourse } from '../../lib/store';
 import { fmtDay, todayStr } from '../../lib/util';
+import PageHint from '../../components/PageHint';
 
 const KIND: Record<string, string> = { learn: '学', review: '复', quiz: '测', mock: '考', rest: '机' };
 
@@ -43,8 +44,19 @@ export default function PlanTab({ course, go }: TabProps) {
   const total = plan?.days.reduce((s, d) => s + d.tasks.length, 0) || 0;
   const done = plan?.days.reduce((s, d) => s + d.tasks.filter((t) => t.done).length, 0) || 0;
 
+  const stale = !!plan && (course.masteryAt || 0) > plan.createdAt;
   return (
     <div>
+      <PageHint id="plan">
+        这是按「离考试几天、每天能学多久、你现在会多少」算出来的计划：每天只排 80% 的时间，留出余量；时间不够时，占分低又费时间的考点会进<b>放弃清单</b>。做完的任务会自动打勾；进度落后了就点「重算剩余计划」。
+      </PageHint>
+      {stale && (
+        <div className="next-bar warn">
+          <span className="next-tag">提示</span>
+          <span className="grow">你的掌握度有了新变化，按最新情况重算一下，后面几天的安排会更准。</span>
+          <button className="btn sm primary" onClick={generate}>重算剩余计划</button>
+        </div>
+      )}
       <section className="card">
         <div className="row between">
           <b>目标档位</b>

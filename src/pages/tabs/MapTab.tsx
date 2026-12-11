@@ -5,18 +5,9 @@ import { updateCourse } from '../../lib/store';
 import { masteryLabel, uid } from '../../lib/util';
 import Markdown from '../../components/Markdown';
 import { toMermaid } from '../../lib/diagram';
+import MindMap from '../../components/MindMap';
+import PageHint from '../../components/PageHint';
 import type { KnowledgePoint } from '../../lib/types';
-
-const clean = (s: string) => s.replace(/[()[\]{}"`:;]/g, ' ').replace(/\s+/g, ' ').trim();
-
-function mindmap(name: string, points: KnowledgePoint[]) {
-  const lines = ['mindmap', `  root((${clean(name)}))`];
-  for (const ch of chapterStats(points)) {
-    lines.push(`    ${clean(ch.chapter)}`);
-    for (const p of ch.points) lines.push(`      ${p.importance === 3 ? '★ ' : ''}${clean(p.title)}`);
-  }
-  return '```mermaid\n' + lines.join('\n') + '\n```';
-}
 
 function depGraph(points: KnowledgePoint[]) {
   const linked = points.filter((p) => p.prereqs?.length || points.some((q) => q.prereqs?.includes(p.id)));
@@ -31,7 +22,7 @@ function depGraph(points: KnowledgePoint[]) {
 }
 
 export default function MapTab({ course, go }: TabProps) {
-  const [view, setView] = useState<'list' | 'mind' | 'dep'>('list');
+  const [view, setView] = useState<'list' | 'mind' | 'dep'>('mind');
   const [adding, setAdding] = useState<string | null>(null);
   const [title, setTitle] = useState('');
   const chapters = chapterStats(course.points);
@@ -51,20 +42,21 @@ export default function MapTab({ course, go }: TabProps) {
 
   return (
     <div>
+      <PageHint id="map">
+        这里是这门课的全部考点。<b>思维导图</b>一眼看结构和掌握情况；<b>清单</b>里可以按老师划的重点调整星级、增删考点；<b>前置依赖</b>显示先学什么后学什么。考点不准的话，到「资料与设置」导出考点表，校对后再导回来。
+      </PageHint>
       <div className="row between">
-        <p className="muted">
-          ★★★ 必考　★★ 常考　★ 了解。点星级可以调整重要程度（比如按老师划的重点），点考点名进入学习。
-        </p>
+        <p className="muted small">★★★ 必考　★★ 常考　★ 了解</p>
         <div className="seg">
-          <button className={view === 'list' ? 'on' : ''} onClick={() => setView('list')}>清单</button>
           <button className={view === 'mind' ? 'on' : ''} onClick={() => setView('mind')}>思维导图</button>
+          <button className={view === 'list' ? 'on' : ''} onClick={() => setView('list')}>清单</button>
           <button className={view === 'dep' ? 'on' : ''} onClick={() => setView('dep')}>前置依赖</button>
         </div>
       </div>
 
       {view === 'mind' && (
         <section className="card">
-          <Markdown text={mindmap(course.name, course.points)} />
+          <MindMap name={course.name} points={course.points} onPick={(id) => go('learn', id)} />
         </section>
       )}
 

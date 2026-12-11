@@ -4,6 +4,7 @@ import { genVisual } from '../../lib/ai';
 import { getSettings } from '../../lib/store';
 import { errMsg } from '../../lib/util';
 import Markdown from '../../components/Markdown';
+import PageHint from '../../components/PageHint';
 
 const KINDS = [
   ['auto', '自动选择最合适的图'],
@@ -52,6 +53,7 @@ export default function VisualTab({ course, chunks, arg }: TabProps) {
 
   return (
     <div>
+      <PageHint id="visual">输入任何没看懂的概念、算法或题目，AI 会用固定模板画成图（流程、结构、对比、曲线等），保证能显示出来，还能下载图片放进笔记。</PageHint>
       <section className="card">
         <h2>AI 图解</h2>
         <p className="muted">输入一个概念、算法、公式推导或一道题，AI 会画成图再配上要点说明。图可以下载成 SVG，放进笔记里。</p>

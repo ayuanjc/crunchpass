@@ -36,7 +36,7 @@ export default function WrongTab({ course }: TabProps) {
           if (w.reviewed >= 2) cleared++;
           return w.reviewed < 2;
         });
-      return { ...c, wrong, points: applyResults(c.points, r.qs, records, 0.6) };
+      return { ...c, wrong, points: applyResults(c.points, r.qs, records, 0.6), masteryAt: Date.now() };
     });
     setRedo(null);
     setMsg(`重练完成。连续两次做对的题已移出错题本（本次移出 ${cleared} 题）。`);

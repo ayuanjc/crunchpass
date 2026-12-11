@@ -1,7 +1,8 @@
-import type { TabProps } from '../Course';
+import { nextStep, type TabProps } from '../Course';
 import { chapterStats, nextToLearn, priority } from '../../lib/engine';
 import { masteryLabel, todayStr } from '../../lib/util';
 import { updateCourse } from '../../lib/store';
+import PageHint from '../../components/PageHint';
 
 export default function Overview({ course, go }: TabProps) {
   const lessonsPassed = Object.values(course.lessons).filter((l) => l.passed).length;
@@ -30,6 +31,9 @@ export default function Overview({ course, go }: TabProps) {
 
   return (
     <div className="overview">
+      <PageHint id="overview">
+        这是课程首页。上面的 <b>1～5</b> 是复习的五个步骤，按顺序走就行；不知道该干什么时，看「下一步」提示条。任何地方看不懂，点右下角「问 AI」。
+      </PageHint>
       <section className="card">
         <h2>突击流程</h2>
         <ol className="stepper">
@@ -41,13 +45,18 @@ export default function Overview({ course, go }: TabProps) {
             </li>
           ))}
         </ol>
-        {cur >= 0 ? (
-          <div className="row end">
-            <button className="btn primary lg" onClick={() => go(steps[cur].k)}>下一步：{steps[cur].cta} →</button>
-          </div>
-        ) : (
-          <p className="ok">流程都走完了！考前一天去「错题本」和「考点地图」里过一遍必考点。</p>
-        )}
+        {(() => {
+          const n = nextStep(course);
+          if (!n) return null;
+          const [t, ...rest] = n.tab.split(':');
+          return (
+            <div className="next-bar big">
+              <span className="next-tag">下一步</span>
+              <span className="grow">{n.text}</span>
+              <button className="btn primary" onClick={() => go(t, rest.join(':') || undefined)}>{n.cta} →</button>
+            </div>
+          );
+        })()}
       </section>
 
       {course.plan && (
