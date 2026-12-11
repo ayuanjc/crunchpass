@@ -8,41 +8,54 @@ interface PageText {
   text: string;
 }
 
+const MAX_BYTES = 60 * 1024 * 1024;
+const MAX_PDF_PAGES = 800;
+
 async function parsePdf(buf: ArrayBuffer): Promise<PageText[]> {
   const pdfjs = await import('pdfjs-dist');
   const workerUrl = (await import('pdfjs-dist/build/pdf.worker.min.mjs?url')).default;
   pdfjs.GlobalWorkerOptions.workerSrc = workerUrl;
   const base = new URL('./pdfjs/', location.href).href;
-  const doc = await pdfjs.getDocument({
+  const task = pdfjs.getDocument({
     data: new Uint8Array(buf),
     cMapUrl: base + 'cmaps/',
     cMapPacked: true,
     standardFontDataUrl: base + 'standard_fonts/',
-  }).promise;
-  const pages: PageText[] = [];
-  for (let i = 1; i <= doc.numPages; i++) {
-    const page = await doc.getPage(i);
-    const tc = await page.getTextContent();
-    let line = '';
-    let lastY: number | null = null;
-    const lines: string[] = [];
-    for (const it of tc.items as { str: string; transform: number[]; hasEOL?: boolean }[]) {
-      const y = it.transform?.[5];
-      if (lastY !== null && y !== undefined && Math.abs(y - lastY) > 2) {
-        lines.push(line);
-        line = '';
+  });
+  const doc = await task.promise;
+  try {
+    const n = Math.min(doc.numPages, MAX_PDF_PAGES);
+    const pages: PageText[] = [];
+    for (let i = 1; i <= n; i++) {
+      const page = await doc.getPage(i);
+      const tc = await page.getTextContent();
+      let line = '';
+      let lastY: number | null = null;
+      const lines: string[] = [];
+      for (const it of tc.items as { str: string; transform: number[]; hasEOL?: boolean }[]) {
+        const y = it.transform?.[5];
+        if (lastY !== null && y !== undefined && Math.abs(y - lastY) > 2) {
+          lines.push(line);
+          line = '';
+        }
+        line += it.str;
+        if (it.hasEOL) {
+          lines.push(line);
+          line = '';
+        }
+        lastY = y ?? lastY;
       }
-      line += it.str;
-      if (it.hasEOL) {
-        lines.push(line);
-        line = '';
-      }
-      lastY = y ?? lastY;
+      if (line) lines.push(line);
+      pages.push({ page: i, text: lines.join('\n') });
+      page.cleanup();
+      // 每 5 页让出主线程，避免大 PDF 卡成「未响应」
+      if (i % 5 === 0) await new Promise((r) => setTimeout(r, 0));
     }
-    if (line) lines.push(line);
-    pages.push({ page: i, text: lines.join('\n') });
+    return pages;
+  } finally {
+    // 不销毁 loadingTask 会让反复导入不断累积内存
+    await task.destroy().catch(() => {});
   }
-  return pages;
 }
 
 async function parseDocx(buf: ArrayBuffer): Promise<PageText[]> {
@@ -51,17 +64,40 @@ async function parseDocx(buf: ArrayBuffer): Promise<PageText[]> {
   return [{ text: r.value }];
 }
 
+/** UTF-8 优先，失败回落 GB18030；替换字符过多视为编码不明，报错而不是喂给模型 */
+function decodeText(buf: ArrayBuffer, name: string): string {
+  let text = '';
+  try {
+    text = new TextDecoder('utf-8', { fatal: true }).decode(buf);
+  } catch {
+    try {
+      text = new TextDecoder('gb18030').decode(buf);
+    } catch {
+      throw new Error(`「${name}」的文本编码无法识别，请另存为 UTF-8 后重试`);
+    }
+  }
+  const bad = (text.match(/\uFFFD/g) || []).length;
+  if (text.length > 200 && bad / text.length > 0.01) {
+    throw new Error(`「${name}」解码后出现大量乱码（${Math.round((bad / text.length) * 100)}%），请另存为 UTF-8 编码后重试`);
+  }
+  return text;
+}
+
 export const ACCEPT = '.pdf,.docx,.md,.markdown,.txt';
 
 export async function parseFile(file: File): Promise<{ material: Material; chunks: Chunk[] }> {
   const name = file.name;
   const ext = name.split('.').pop()?.toLowerCase() || '';
+  if (!['pdf', 'docx', 'md', 'markdown', 'txt'].includes(ext)) {
+    throw new Error(`暂不支持 .${ext || '无扩展名'} 格式（支持 PDF、Word .docx、Markdown、TXT）`);
+  }
+  if (file.size > MAX_BYTES) throw new Error(`「${name}」超过 60MB，请拆分后再导入`);
+  if (file.size === 0) throw new Error(`「${name}」是空文件`);
   const buf = await file.arrayBuffer();
   let pages: PageText[];
   if (ext === 'pdf') pages = await parsePdf(buf);
   else if (ext === 'docx') pages = await parseDocx(buf);
-  else if (['md', 'markdown', 'txt'].includes(ext)) pages = [{ text: new TextDecoder('utf-8').decode(buf) }];
-  else throw new Error(`暂不支持 .${ext} 格式（支持 PDF、Word .docx、Markdown、TXT）`);
+  else pages = [{ text: decodeText(buf, name) }];
 
   const materialId = uid('m_');
   const chunks: Chunk[] = [];
@@ -87,6 +123,7 @@ export function sampleForOutline(chunks: Chunk[], budget = 12000): string {
   let out = '';
   for (const i of Array.from(picked).sort((a, b) => a - b)) {
     const c = chunks[i];
+    if (!c) continue;
     const piece = `【${c.materialName}${c.page ? ' p' + c.page : ''}】${c.text.slice(0, 450)}\n`;
     if (out.length + piece.length > budget) break;
     out += piece;

@@ -19,22 +19,28 @@ export default function LearnTab({ course, chunks, arg, go }: TabProps) {
   const [checks, setChecks] = useState<Question[] | null>(null);
   const [outcome, setOutcome] = useState<{ score: number; passed: boolean } | null>(null);
   const autoTried = useRef<string>('');
+  // 每次请求领一个序号：结果回来时若已切到别的考点，只落盘、不覆盖当前页面的 busy/err
+  const seq = useRef(0);
+  const checksPoint = useRef('');
 
   const makeLesson = async () => {
     if (!point) return;
+    const my = ++seq.current;
+    const pid = point.id;
+    const snapshot = point;
     setBusy('AI 正在为你写这个考点的突击讲义…');
     setErr('');
     try {
-      const content = await genLesson(getSettings(), course, point, chunks);
+      const content = await genLesson(getSettings(), course, snapshot, chunks);
       await updateCourse(course.id, (c) => ({
         ...c,
-        lessons: { ...c.lessons, [point.id]: { pointId: point.id, content, checks: [], createdAt: Date.now() } },
-        points: c.points.map((p) => (p.id === point.id ? { ...p, lastStudied: Date.now() } : p)),
+        lessons: { ...c.lessons, [pid]: { pointId: pid, content, checks: [], createdAt: Date.now() } },
+        points: c.points.map((p) => (p.id === pid ? { ...p, lastStudied: Date.now() } : p)),
       }));
     } catch (e) {
-      setErr(errMsg(e));
+      if (my === seq.current) setErr(errMsg(e));
     } finally {
-      setBusy('');
+      if (my === seq.current) setBusy('');
     }
   };
 
@@ -56,28 +62,34 @@ export default function LearnTab({ course, chunks, arg, go }: TabProps) {
 
   const startCheck = async () => {
     if (!point) return;
+    const my = ++seq.current;
+    const snapshot = point;
     setBusy('正在出检查题…');
     setErr('');
     try {
-      const qs = await genQuestions(getSettings(), [{ point, count: 3, types: ['single', 'judge', 'fill'], level: 'exam' }], chunks, '学完讲义后的过关检查，覆盖讲义中的核心内容和易错点', course.styleBank);
+      const qs = await genQuestions(getSettings(), [{ point: snapshot, count: 3, types: ['single', 'judge', 'fill'], level: 'exam' }], chunks, '学完讲义后的过关检查，覆盖讲义中的核心内容和易错点', course.styleBank);
+      if (my !== seq.current) return;
+      checksPoint.current = snapshot.id;
       setChecks(qs);
     } catch (e) {
-      setErr(errMsg(e));
+      if (my === seq.current) setErr(errMsg(e));
     } finally {
-      setBusy('');
+      if (my === seq.current) setBusy('');
     }
   };
 
   const finish = async (records: AnswerRecord[]) => {
     const qs = checks!;
-    const score = records.reduce((s, r) => s + r.gained, 0) / records.length;
-    const passed = score >= 0.67;
+    const pid = checksPoint.current || point!.id;
+    const graded = records.filter((r) => !r.ungraded);
+    const score = graded.length ? graded.reduce((s, r) => s + r.gained, 0) / graded.length : 0;
+    const passed = graded.length > 0 && score >= 0.67;
     await updateCourse(course.id, (c) => {
-      let next: Course = { ...c, points: applyResults(c.points, qs, records, 1), masteryAt: Date.now() };
-      next = addWrong(next, qs, records, '学习检查');
-      if (passed) next = markPlanDone(next, (t) => t.kind === 'learn' && t.pointIds[0] === point!.id);
-      const l = next.lessons[point!.id];
-      if (l) next.lessons = { ...next.lessons, [point!.id]: { ...l, checks: qs, passed: l.passed || passed } };
+      let next: Course = { ...c, points: applyResults(c.points, qs, graded, 1), masteryAt: Date.now() };
+      next = addWrong(next, qs, graded, '学习检查');
+      if (passed) next = markPlanDone(next, (t) => t.kind === 'learn' && t.pointIds[0] === pid);
+      const l = next.lessons[pid];
+      if (l) next.lessons = { ...next.lessons, [pid]: { ...l, checks: qs, passed: l.passed || passed } };
       return next;
     });
     setChecks(null);

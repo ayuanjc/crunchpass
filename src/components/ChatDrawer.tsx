@@ -62,8 +62,8 @@ export default function ChatDrawer({ course, chunks }: { course: Course; chunks:
     setErr('');
     setBusy(true);
     const history = course.chat.map((m) => ({ role: m.role, content: m.content }));
-    await updateCourse(course.id, (c) => ({ ...c, chat: [...c.chat, { role: 'user', content: t }] }));
     try {
+      await updateCourse(course.id, (c) => ({ ...c, chat: [...c.chat, { role: 'user', content: t }] }));
       const { answer, sources } = await askQuestion(getSettings(), course, history, t, chunks, context);
       await updateCourse(course.id, (c) => ({ ...c, chat: [...c.chat, { role: 'assistant', content: answer, sources }] }));
     } catch (e) {

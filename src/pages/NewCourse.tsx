@@ -21,6 +21,7 @@ export default function NewCourse() {
   const [pack, setPack] = useState<PackResult | null>(null);
   const [goal, setGoal] = useState<'pass' | 'high'>('pass');
   const [consent, setConsent] = useState(false);
+  const [creating, setCreating] = useState(false);
 
   const loadPack = async (f?: File) => {
     if (!f) return;
@@ -37,9 +38,13 @@ export default function NewCourse() {
   };
 
   const create = async () => {
+    if (creating) return; // 连点两次会建出两门同名课
     if (!name.trim()) return setErr('请填写课程名称');
+    if (!/^\d{4}-\d{2}-\d{2}$/.test(examDate)) return setErr('请选择考试日期');
+    if (examDate < todayStr()) return setErr('考试日期已经过去了，请选今天或以后的日期');
     if ((files.length || pack) && !consent) return setErr('请先勾选资料使用确认');
     setErr('');
+    setCreating(true);
     const id = uid('course_');
     const materials: Material[] = [...(pack?.materials || [])];
     let chunks: Chunk[] = [...(pack?.chunks || [])];
@@ -78,6 +83,7 @@ export default function NewCourse() {
     } catch (e) {
       setErr(errMsg(e));
       setStep('');
+      setCreating(false);
     }
   };
 
@@ -92,7 +98,16 @@ export default function NewCourse() {
           </div>
           <label className="btn ghost">
             导入课程包
-            <input type="file" accept=".json" hidden onChange={(e) => loadPack(e.target.files?.[0])} />
+            <input
+              type="file"
+              accept=".json"
+              hidden
+              onChange={(e) => {
+                const f = e.target.files?.[0];
+                e.target.value = '';
+                void loadPack(f);
+              }}
+            />
           </label>
         </div>
         {pack && (
@@ -144,7 +159,17 @@ export default function NewCourse() {
           <p>把文件拖到这里，或</p>
           <label className="btn ghost">
             选择文件
-            <input type="file" multiple accept={ACCEPT} hidden onChange={(e) => setFiles([...files, ...Array.from(e.target.files || [])])} />
+            <input
+              type="file"
+              multiple
+              accept={ACCEPT}
+              hidden
+              onChange={(e) => {
+                const picked = Array.from(e.target.files || []);
+                e.target.value = '';
+                if (picked.length) setFiles([...files, ...picked]);
+              }}
+            />
           </label>
           <p className="muted small">支持 PDF、Word(.docx)、Markdown、TXT。文件只在本机解析，不会上传到任何服务器；出题和讲解时只会把相关片段发给你配置的大模型。</p>
         </div>
@@ -171,7 +196,7 @@ export default function NewCourse() {
         ) : (
           <div className="row end">
             <button className="btn ghost" onClick={() => navigate('/')}>取消</button>
-            <button className="btn primary" onClick={create}>创建并梳理考点</button>
+            <button className="btn primary" onClick={create} disabled={creating}>{creating ? '正在创建…' : '创建并梳理考点'}</button>
           </div>
         )}
       </section>

@@ -5,6 +5,7 @@ import SettingsPage from './pages/Settings';
 import CoursePage from './pages/Course';
 import Help from './pages/Help';
 import Onboarding from './components/Onboarding';
+import ErrorBoundary from './components/ErrorBoundary';
 import { hasSeen } from './lib/ui';
 import { useSettings } from './lib/store';
 
@@ -22,11 +23,20 @@ function useHash() {
   return h;
 }
 
+/** hash 里可能有不合法（或被人手改坏）的百分号编码，单段解码失败不能拖垮整页 */
+function safeDecode(seg: string): string {
+  try {
+    return decodeURIComponent(seg);
+  } catch {
+    return seg;
+  }
+}
+
 export default function App() {
   const path = useHash();
   const settings = useSettings();
   const [welcome, setWelcome] = useState(() => !hasSeen('welcome'));
-  const parts = path.split('/').filter(Boolean).map(decodeURIComponent);
+  const parts = path.split('/').filter(Boolean).map(safeDecode);
 
   let page;
   if (parts[0] === 'settings') page = <SettingsPage />;
@@ -51,7 +61,9 @@ export default function App() {
         <a className={'nav ' + (parts[0] === 'help' ? 'on' : '')} href="#/help">使用说明</a>
         <a className={'nav ' + (parts[0] === 'settings' ? 'on' : '')} href="#/settings">设置</a>
       </header>
-      <main>{page}</main>
+      <main>
+        <ErrorBoundary resetKey={path}>{page}</ErrorBoundary>
+      </main>
       {welcome && <Onboarding onClose={() => setWelcome(false)} />}
     </div>
   );

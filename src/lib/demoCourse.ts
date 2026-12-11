@@ -2,18 +2,20 @@
 import type { Course } from './types';
 import { OUTLINE, MINUTES } from './mock';
 import { addDays, todayStr, uid } from './util';
-import { saveCourse, setChunks } from './store';
+import { getCourses, saveCourse, setChunks } from './store';
 
 export async function createDemoCourse(): Promise<Course> {
   const ids = OUTLINE.map(() => uid('p_'));
   const sum = OUTLINE.reduce((s, r) => s + r[5], 0);
+  // 反复点「体验示例课程」不应该建出一堆同名课程
+  const exists = getCourses().filter((c) => c.name.startsWith('数据结构（示例）')).length;
   const course: Course = {
     id: uid('course_'),
-    name: '数据结构（示例）',
+    name: exists ? `数据结构（示例）${exists + 1}` : '数据结构（示例）',
     description: '内置示例课程：期末闭卷，题型为单选、填空、判断和算法设计。',
     examDate: addDays(todayStr(), 4),
     dailyMinutes: 120,
-    weekendMinutes: 120,
+    weekendMinutes: 240,
     goal: 'pass',
     createdAt: Date.now(),
     materials: [],

@@ -14,13 +14,29 @@ export default function SettingsPage() {
 
   const pick = (id: string) => {
     const p = PROVIDERS.find((x) => x.id === id)!;
-    setS({ ...s, provider: id, baseUrl: p.baseUrl || (id === 'custom' ? s.baseUrl : ''), model: p.model || (id === 'custom' ? s.model : ''), apiKey: id === 'demo' ? '' : s.apiKey });
+    const same = id === s.provider;
+    setS({
+      ...s,
+      provider: id,
+      baseUrl: p.baseUrl || (id === 'custom' ? s.baseUrl : ''),
+      model: p.model || (id === 'custom' ? s.model : ''),
+      // 换了服务商就清掉 Key：不同服务商的 Key 不通用，留着只会在下次请求时 401
+      apiKey: id === 'demo' ? '' : same ? s.apiKey : '',
+    });
     setMsg(null);
   };
 
   const save = async () => {
-    await saveSettings(s);
-    setMsg({ ok: true, text: '已保存。' });
+    setBusy(true);
+    setMsg(null);
+    try {
+      await saveSettings(s);
+      setMsg({ ok: true, text: '已保存。' });
+    } catch (e) {
+      setMsg({ ok: false, text: '保存失败：' + errMsg(e) });
+    } finally {
+      setBusy(false);
+    }
   };
 
   const test = async () => {
@@ -56,9 +72,9 @@ export default function SettingsPage() {
         {s.provider !== 'demo' && (
           <>
             <label>接口地址（Base URL）</label>
-            <input value={s.baseUrl} onChange={(e) => setS({ ...s, baseUrl: e.target.value.trim() })} placeholder="https://.../v1" />
+            <input value={s.baseUrl} onChange={(e) => setS({ ...s, baseUrl: e.target.value })} onBlur={(e) => setS({ ...s, baseUrl: e.target.value.trim() })} placeholder="https://.../v1" />
             <label>模型名称</label>
-            <input value={s.model} onChange={(e) => setS({ ...s, model: e.target.value.trim() })} placeholder="例如 deepseek-chat" />
+            <input value={s.model} onChange={(e) => setS({ ...s, model: e.target.value })} onBlur={(e) => setS({ ...s, model: e.target.value.trim() })} placeholder="例如 deepseek-chat" />
             <label>
               API Key
               {preset?.keyUrl && (
@@ -66,7 +82,7 @@ export default function SettingsPage() {
               )}
             </label>
             <div className="row">
-              <input className="grow" type={show ? 'text' : 'password'} value={s.apiKey} onChange={(e) => setS({ ...s, apiKey: e.target.value.trim() })} placeholder="sk-..." autoComplete="off" />
+              <input className="grow" type={show ? 'text' : 'password'} value={s.apiKey} onChange={(e) => setS({ ...s, apiKey: e.target.value })} onBlur={(e) => setS({ ...s, apiKey: e.target.value.trim() })} placeholder="sk-..." autoComplete="off" />
               <button className="btn ghost" onClick={() => setShow(!show)}>{show ? '隐藏' : '显示'}</button>
             </div>
             <label>创造性（temperature）：{s.temperature}</label>
@@ -82,7 +98,7 @@ export default function SettingsPage() {
 
         {msg && <div className={msg.ok ? 'ok' : 'alert'}>{msg.text}</div>}
         <div className="row end">
-          <button className="btn" onClick={save}>保存</button>
+          <button className="btn" onClick={save} disabled={busy}>{busy ? '保存中…' : '保存'}</button>
           <button className="btn primary" onClick={test} disabled={busy}>{busy ? '测试中…' : '测试连接并保存'}</button>
         </div>
       </section>

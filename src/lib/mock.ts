@@ -86,6 +86,11 @@ function questions(user: string) {
       out.push({ pointId, ...q });
     }
   }
+  // 提示词格式一旦改动，上面的解析就会失效；这里兜底出 3 道通用题，绝不给空卷（路演不能出现空白）
+  if (!out.length) {
+    const title = (user.match(/考点[：:]\s*([^\n｜/]+)/)?.[1] || '本考点').trim().slice(0, 20);
+    ['single', 'judge', 'fill'].forEach((t, i) => out.push({ pointId: '', ...genericQ(title, t, i) }));
+  }
   return JSON.stringify({ questions: out });
 }
 
@@ -157,7 +162,15 @@ export function mockRespond(task: string, messages: ChatMessage[]): string {
     }
     case 'grade': {
       const n = (user.match(/^#\d+/gm) || []).length;
-      return JSON.stringify({ results: Array.from({ length: n }, (_, i) => ({ i, score: 0.6, feedback: '要点基本正确，但步骤不够完整（演示模式评分）。' })) });
+      // 演示评分：按每段作答的长度给 0.3–0.9 的确定性分布，避免所有题一律 0.6 看不出差别
+      const blocks = user.split(/^#\d+/m).slice(1);
+      return JSON.stringify({
+        results: Array.from({ length: n }, (_, i) => {
+          const len = (blocks[i] || '').trim().length;
+          const score = len === 0 ? 0 : Math.min(0.9, 0.3 + ((len % 7) * 0.1));
+          return { i, score: Math.round(score * 10) / 10, feedback: len === 0 ? '这道题没有作答。' : '要点基本正确，但步骤不够完整（演示模式评分）。' };
+        }),
+      });
     }
     case 'visual':
       return VISUAL;

@@ -34,7 +34,12 @@ export default function PlanTab({ course, go }: TabProps) {
       const next = { ...c, forced: (c.forced || []).filter((x) => x !== pointId) };
       return { ...next, plan: buildPlan(next) };
     });
-  const setField = (k: 'examDate' | 'dailyMinutes' | 'weekendMinutes', v: string | number) => updateCourse(course.id, (c) => ({ ...c, [k]: v }));
+  const setField = (k: 'examDate' | 'dailyMinutes' | 'weekendMinutes', v: string | number) =>
+    updateCourse(course.id, (c) => {
+      const next = { ...c, [k]: v };
+      // 改了考试日期/可用时长必须重算，否则倒计时变了、计划还是旧的
+      return { ...next, plan: c.plan ? buildPlan(next) : c.plan };
+    });
   const toggle = (date: string, i: number) =>
     updateCourse(course.id, (c) => ({
       ...c,
@@ -117,9 +122,9 @@ export default function PlanTab({ course, go }: TabProps) {
                     return (
                       <tr key={a.pointId}>
                         <td><button className="link" onClick={() => go('learn', p.id)}>{p.title}</button><div className="muted small">{p.chapter}</div></td>
-                        <td><span className="bar-mini" style={{ width: a.weightPct * 6, background: 'var(--good)' }} />{a.weightPct}%</td>
+                        <td><span className="bar-mini" style={{ width: Math.min(100, a.weightPct) + '%', background: 'var(--good)' }} />{a.weightPct}%</td>
                         <td>{a.minutes} 分钟</td>
-                        <td><span className="bar-mini" style={{ width: a.timePct * 3, background: 'var(--bad)' }} />{a.timePct}%</td>
+                        <td><span className="bar-mini" style={{ width: Math.min(100, a.timePct) + '%', background: 'var(--bad)' }} />{a.timePct}%</td>
                         <td><button className="btn sm ghost" onClick={() => force(a.pointId)}>强行加入计划</button></td>
                       </tr>
                     );

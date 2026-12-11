@@ -14,10 +14,12 @@ exports.default = async function afterPack(ctx) {
   const id = groups.length ? groups[0].id : 1;
   const lang = groups.length ? groups[0].lang : 1033;
   ResEdit.Resource.IconGroupEntry.replaceIconsForResource(res.entries, id, lang, ico.icons.map((i) => i.data));
-  const version = ctx.packager.appInfo.version;
+  const version = String(ctx.packager.appInfo.version || '0.0.0');
   const vis = ResEdit.Resource.VersionInfo.fromEntries(res.entries);
   const vi = vis.length ? vis[0] : ResEdit.Resource.VersionInfo.createEmpty();
-  const [a, b, c] = version.split('.').map(Number);
+  // 版本号可能是 0.3.0-beta.1 这种：直接 Number() 会得到 NaN，写进 PE 版本资源会显示成 0.0.0
+  const m = /^(\d+)\.(\d+)\.(\d+)/.exec(version);
+  const [a, b, c] = m ? [Number(m[1]), Number(m[2]), Number(m[3])] : [0, 0, 0];
   vi.setFileVersion(a, b, c, 0, 1033);
   vi.setProductVersion(a, b, c, 0, 1033);
   const langs = vi.getAllLanguagesForStringValues();

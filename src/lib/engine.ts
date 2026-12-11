@@ -51,7 +51,7 @@ export function applyResults(points: KnowledgePoint[], qs: Question[], recs: Ans
     const p = map.get(q.pointId);
     if (!p) continue;
     const m0 = p.mastery ?? 0.5;
-    const b = B[q.difficulty ?? p.difficulty];
+    const b = B[q.difficulty ?? p.difficulty ?? 2] ?? 0.5;
     const expect = sigmoid(6 * (m0 - b));
     const lr = Math.max(0.08, 0.45 / (1 + 0.25 * p.attempts)) * scale;
     p.mastery = Math.round(clamp(m0 + lr * (r.gained - expect), 0.02, 0.98) * 100) / 100;
@@ -63,28 +63,43 @@ export function applyResults(points: KnowledgePoint[], qs: Question[], recs: Ans
 // ---------- 取舍核心：价值密度 = 占分 × 可提升的掌握度 ÷ 需要的分钟 ----------
 // 目标掌握度：稳过保底档 0.75 / 高分冲刺档 0.88
 export const STABLE = 0.75;
-let TARGET = 0.75;
+export const DEFAULT_TARGET = 0.75;
 export const targetOf = (c: Pick<Course, 'goal'>) => (c.goal === 'high' ? 0.88 : 0.75);
-export const assumedMastery = (p: KnowledgePoint) => p.mastery ?? 0.25;
+/** 未测（null / undefined / NaN）按 25% 估，作为「还没摸底」的先验 */
+export const masteryOf = (p: KnowledgePoint): number | null =>
+  typeof p.mastery === 'number' && Number.isFinite(p.mastery) ? p.mastery : null;
+export const assumedMastery = (p: KnowledgePoint) => masteryOf(p) ?? 0.25;
+/** 难度缺省按「中等」算：旧数据或手工导入缺 difficulty 时不能算出 NaN 分钟数 */
+const difficultyOf = (d: unknown): 1 | 2 | 3 => (d === 1 || d === 2 || d === 3 ? d : 2);
 
 /** 学到目标掌握度需要的分钟数：c̃ = c·max(0,(P*−P)/P*)，零基础的标准耗时按难度取 */
-export function learnMinutes(p: KnowledgePoint, target = TARGET): number {
-  const base = p.cost && p.cost > 0 ? p.cost : [0, 30, 50, 75][p.difficulty];
+export function learnMinutes(p: KnowledgePoint, target = DEFAULT_TARGET): number {
+  const base = p.cost && p.cost > 0 ? p.cost : [0, 30, 50, 75][difficultyOf(p.difficulty)];
   const gap = target - assumedMastery(p);
-  if (gap <= 0.02) return 0;
-  return Math.max(8, Math.round((base * gap) / target));
+  if (!(gap > 0.02)) return 0; // 已达标（含数据异常）不需要再排时间
+  const m = Math.round((base * gap) / target);
+  return Number.isFinite(m) ? Math.max(8, m) : 30;
 }
 
-export function gainOf(p: KnowledgePoint, target = TARGET) {
+export function gainOf(p: KnowledgePoint, target = DEFAULT_TARGET) {
   return (p.weight || 0) * Math.max(0, target - assumedMastery(p));
 }
 
-export function priority(p: KnowledgePoint, target = TARGET): number {
+export function priority(p: KnowledgePoint, target = DEFAULT_TARGET): number {
   const c = learnMinutes(p, target);
   return c ? gainOf(p, target) / c : 0;
 }
 
 export function nextToLearn(points: KnowledgePoint[], plan?: Plan): KnowledgePoint | undefined {
+  // 前置考点还没掌握，就先补前置（计划路径和兜底路径都要过这一关）
+  const firstPrereq = (p: KnowledgePoint, seen = new Set<string>()): KnowledgePoint => {
+    seen.add(p.id);
+    for (const id of p.prereqs || []) {
+      const q = points.find((x) => x.id === id);
+      if (q && !seen.has(q.id) && (masteryOf(q) ?? 0) < 0.6) return firstPrereq(q, seen);
+    }
+    return p;
+  };
   // 有计划时按计划顺序找第一个没过关的学习任务
   if (plan) {
     const today = todayStr();
@@ -93,35 +108,26 @@ export function nextToLearn(points: KnowledgePoint[], plan?: Plan): KnowledgePoi
       for (const t of d.tasks) {
         if (t.kind !== 'learn' || t.done) continue;
         const p = points.find((x) => x.id === t.pointIds[0]);
-        if (p && (p.mastery ?? 0) < STABLE) return p;
+        if (p && (masteryOf(p) ?? 0) < STABLE) return firstPrereq(p);
       }
     }
   }
-  const best = [...points].filter((p) => (p.mastery ?? 0) < STABLE).sort((a, b) => priority(b) - priority(a))[0];
-  // 前置考点还没掌握，就先学前置
-  const firstPrereq = (p: KnowledgePoint, seen = new Set<string>()): KnowledgePoint => {
-    seen.add(p.id);
-    for (const id of p.prereqs || []) {
-      const q = points.find((x) => x.id === id);
-      if (q && !seen.has(q.id) && (q.mastery ?? 0) < 0.6) return firstPrereq(q, seen);
-    }
-    return p;
-  };
+  const best = [...points].filter((p) => (masteryOf(p) ?? 0) < STABLE).sort((a, b) => priority(b) - priority(a))[0];
   return best && firstPrereq(best);
 }
 
 export function courseStats(c: Course) {
-  const tested = c.points.filter((p) => p.mastery !== null);
+  const tested = c.points.filter((p) => masteryOf(p) !== null);
   const totalW = c.points.reduce((s, p) => s + (p.weight || 0), 0) || 1;
-  const readiness = c.points.reduce((s, p) => s + (p.weight || 0) * (p.mastery ?? 0), 0) / totalW;
+  const readiness = c.points.reduce((s, p) => s + (p.weight || 0) * (masteryOf(p) ?? 0), 0) / totalW;
   return {
     total: c.points.length,
     tested: tested.length,
-    weak: c.points.filter((p) => p.mastery !== null && p.mastery < 0.5).length,
-    mastered: c.points.filter((p) => (p.mastery ?? 0) >= STABLE).length,
+    weak: c.points.filter((p) => (masteryOf(p) ?? 1) < 0.5).length,
+    mastered: c.points.filter((p) => (masteryOf(p) ?? 0) >= STABLE).length,
     readiness: Math.round(readiness * 100),
     // 已稳固（掌握度 ≥ 75%）的考点覆盖的卷面分值
-    stablePct: Math.round(c.points.filter((p) => (p.mastery ?? 0) >= STABLE).reduce((s, p) => s + (p.weight || 0), 0)),
+    stablePct: Math.round(c.points.filter((p) => (masteryOf(p) ?? 0) >= STABLE).reduce((s, p) => s + (p.weight || 0), 0)),
     daysLeft: daysBetween(todayStr(), c.examDate),
   };
 }
@@ -130,14 +136,13 @@ export function courseStats(c: Course) {
 const isWeekend = (date: string) => [0, 6].includes(new Date(date + 'T00:00:00').getDay());
 
 export function buildPlan(c: Course, from = todayStr()): Plan {
-  TARGET = targetOf(c);
+  const target = targetOf(c);
   const days = daysBetween(from, c.examDate);
   const capOf = (date: string) => Math.max(30, isWeekend(date) ? c.weekendMinutes ?? c.dailyMinutes : c.dailyMinutes);
   const empty = { abandon: [], coverPct: 0, budgetMin: 0, needMin: 0 };
 
   if (days <= 0) {
     const core = c.points.filter((p) => p.importance === 3).map((p) => p.id);
-    TARGET = 0.75;
     return {
       ...empty,
       createdAt: Date.now(),
@@ -176,23 +181,24 @@ export function buildPlan(c: Course, from = todayStr()): Plan {
 
   // 3. 贪心取舍（背包）：按价值密度选，选某考点时先带上未掌握的前置考点
   const byId = new Map(c.points.map((p) => [p.id, p]));
-  const todo = c.points.filter((p) => learnMinutes(p) > 0);
-  const mastered = c.points.filter((p) => learnMinutes(p) === 0);
-  const needMin = todo.reduce((s, p) => s + learnMinutes(p), 0);
+  const minutes = (p: KnowledgePoint) => learnMinutes(p, target);
+  const todo = c.points.filter((p) => minutes(p) > 0);
+  const mastered = c.points.filter((p) => minutes(p) === 0);
+  const needMin = todo.reduce((s, p) => s + minutes(p), 0);
   const selected = new Set<string>();
   let spent = 0;
   const withPrereqs = (p: KnowledgePoint, seen = new Set<string>()): KnowledgePoint[] => {
     if (seen.has(p.id)) return [];
     seen.add(p.id);
-    const pre = (p.prereqs || []).map((id) => byId.get(id)).filter((x): x is KnowledgePoint => !!x && learnMinutes(x) > 0 && !selected.has(x.id));
+    const pre = (p.prereqs || []).map((id) => byId.get(id)).filter((x): x is KnowledgePoint => !!x && minutes(x) > 0 && !selected.has(x.id));
     return [...pre.flatMap((x) => withPrereqs(x, seen)), p];
   };
   const forced = new Set(c.forced || []);
-  const greedyOrder = [...todo].sort((a, b) => Number(forced.has(b.id)) - Number(forced.has(a.id)) || priority(b) - priority(a));
+  const greedyOrder = [...todo].sort((a, b) => Number(forced.has(b.id)) - Number(forced.has(a.id)) || priority(b, target) - priority(a, target));
   for (const p of greedyOrder) {
     if (selected.has(p.id)) continue;
     const bundle = withPrereqs(p).filter((x) => !selected.has(x.id));
-    const cost = bundle.reduce((s, x) => s + learnMinutes(x), 0);
+    const cost = bundle.reduce((s, x) => s + minutes(x), 0);
     if (spent + cost > totalBudget) continue;
     bundle.forEach((x) => selected.add(x.id));
     spent += cost;
@@ -207,14 +213,14 @@ export function buildPlan(c: Course, from = todayStr()): Plan {
     (p.prereqs || []).forEach((id) => byId.get(id) && visit(byId.get(id)!));
     order.push(p);
   };
-  [...todo].filter((p) => selected.has(p.id)).sort((a, b) => Number(forced.has(b.id)) - Number(forced.has(a.id)) || priority(b) - priority(a)).forEach(visit);
+  [...todo].filter((p) => selected.has(p.id)).sort((a, b) => Number(forced.has(b.id)) - Number(forced.has(a.id)) || priority(b, target) - priority(a, target)).forEach(visit);
 
   const reviews: { day: number; id: string }[] = [];
   const unplaced: KnowledgePoint[] = [];
   let d = 0;
   for (const p of order) {
     // 一个考点当天放不下时拆成几段，跨天学完（每段至少 10 分钟）
-    let need = learnMinutes(p);
+    let need = minutes(p);
     const parts: { day: number; minutes: number }[] = [];
     let dd = d;
     while (need > 0 && dd < learnDays) {
@@ -263,7 +269,7 @@ export function buildPlan(c: Course, from = todayStr()): Plan {
   // 6. 放弃清单与覆盖率
   const abandon: AbandonItem[] = todo
     .filter((p) => !selected.has(p.id))
-    .map((p) => ({ pointId: p.id, weightPct: p.weight || 0, minutes: learnMinutes(p), timePct: needMin ? Math.round((learnMinutes(p) / needMin) * 1000) / 10 : 0 }))
+    .map((p) => ({ pointId: p.id, weightPct: p.weight || 0, minutes: minutes(p), timePct: needMin ? Math.round((minutes(p) / needMin) * 1000) / 10 : 0 }))
     .sort((a, b) => a.weightPct / a.minutes - b.weightPct / b.minutes);
   const coverPct = Math.round(c.points.filter((p) => selected.has(p.id) || mastered.includes(p)).reduce((s, p) => s + (p.weight || 0), 0));
 
@@ -278,7 +284,6 @@ export function buildPlan(c: Course, from = todayStr()): Plan {
   if (!c.diagnosed) notes.push('还没做摸底测试，现在的取舍是按默认掌握度估的。做完摸底再重新生成会准很多。');
   if (forced.size) notes.push(`你手动加入了 ${forced.size} 个放弃项，它们会优先排进计划。`);
   const result = { createdAt: Date.now(), days: plan, note: notes.join('\n'), abandon, coverPct, budgetMin: totalBudget, needMin };
-  TARGET = 0.75;
   return result;
 }
 
@@ -349,8 +354,8 @@ export function chapterStats(points: KnowledgePoint[]) {
   const map = new Map<string, KnowledgePoint[]>();
   for (const p of points) map.set(p.chapter, [...(map.get(p.chapter) || []), p]);
   return Array.from(map, ([chapter, ps]) => {
-    const tested = ps.filter((p) => p.mastery !== null);
-    const avg = tested.length ? tested.reduce((s, p) => s + (p.mastery || 0), 0) / tested.length : null;
+    const tested = ps.filter((p) => masteryOf(p) !== null);
+    const avg = tested.length ? tested.reduce((s, p) => s + (masteryOf(p) as number), 0) / tested.length : null;
     return { chapter, points: ps, avg };
   });
 }

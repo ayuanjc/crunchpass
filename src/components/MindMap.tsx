@@ -37,7 +37,8 @@ export default function MindMap({ name, points, onPick }: { name: string; points
         return { p, label, w, y };
       });
       row += 0.4; // 章节之间留一点空
-      const y = (pts[0].y + pts[pts.length - 1].y) / 2;
+      // 章节可能一个考点都没有（考点被删/章节名为空），不能直接下标 pts[0]
+      const y = pts.length ? (pts[0].y + pts[pts.length - 1].y) / 2 : 24 + (row - 0.4) * ROW;
       const avg = c.avg;
       return { title: c.chapter, color: PALETTE[ci % PALETTE.length], y, pts, start, avg };
     });
@@ -56,9 +57,11 @@ export default function MindMap({ name, points, onPick }: { name: string; points
     if (!svgRef.current) return;
     const src = new XMLSerializer().serializeToString(svgRef.current);
     const a = document.createElement('a');
-    a.href = URL.createObjectURL(new Blob([src], { type: 'image/svg+xml' }));
+    const url = URL.createObjectURL(new Blob([src], { type: 'image/svg+xml' }));
+    a.href = url;
     a.download = `${name}-思维导图.svg`;
     a.click();
+    setTimeout(() => URL.revokeObjectURL(url), 1000);
   };
 
   const { chNodes, rootW, chW, x0, x1, x2, height, rootY, width } = layout;

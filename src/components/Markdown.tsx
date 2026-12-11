@@ -40,6 +40,13 @@ function getMermaid() {
 }
 
 let seq = 0;
+// mermaid 是单例，并发 render 会互相污染（报 "Diagram already rendered" / 串图），这里串成一条队列
+let mermaidQueue: Promise<unknown> = Promise.resolve();
+function renderMermaid(mm: typeof import('mermaid').default, id: string, code: string) {
+  const run = mermaidQueue.then(() => mm.render(id, code));
+  mermaidQueue = run.catch(() => undefined);
+  return run;
+}
 
 function DiagramBlock({ json: initial }: { json: string }) {
   const [json, setJson] = useState(initial);
@@ -101,16 +108,18 @@ function MermaidBlock({ code: initial, title, badge, legend }: { code: string; t
   useEffect(() => {
     let alive = true;
     (async () => {
+      const id = 'mmd-' + ++seq;
       try {
         const mm = await getMermaid();
-        const { svg } = await mm.render('mmd-' + ++seq, code);
+        const { svg } = await renderMermaid(mm, id, code);
         if (alive) {
           setSvg(svg);
           setErr('');
         }
       } catch (e) {
         if (alive) setErr(errMsg(e));
-        document.querySelectorAll('[id^="dmmd-"]').forEach((n) => n.remove());
+        // mermaid 失败时会在 body 下留一个 d<id> 的临时容器，只清自己这一个
+        document.getElementById('d' + id)?.remove();
       }
     })();
     return () => {
@@ -132,9 +141,11 @@ function MermaidBlock({ code: initial, title, badge, legend }: { code: string; t
   const download = () => {
     const blob = new Blob([svg], { type: 'image/svg+xml' });
     const a = document.createElement('a');
-    a.href = URL.createObjectURL(blob);
+    const url = URL.createObjectURL(blob);
+    a.href = url;
     a.download = '图解.svg';
     a.click();
+    setTimeout(() => URL.revokeObjectURL(url), 1000);
   };
 
   if (err)

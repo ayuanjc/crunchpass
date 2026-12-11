@@ -70,7 +70,16 @@ export default function CoursePage({ id, tab, arg }: { id: string; tab: string; 
   const [chunks, setChunks] = useState<Chunk[]>([]);
 
   useEffect(() => {
-    getChunks(id).then(setChunks);
+    let alive = true;
+    setChunks([]); // 切课时先清空，避免上一门课的片段串到新课程
+    getChunks(id)
+      .then((cs) => {
+        if (alive) setChunks(cs);
+      })
+      .catch((e) => console.warn('[chunks] 读取资料片段失败，AI 功能将退化为无资料模式', e));
+    return () => {
+      alive = false;
+    };
   }, [id]);
 
   // 告诉 AI 对话框用户在看什么（学习页由 LearnTab 设置具体考点）

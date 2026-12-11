@@ -18,8 +18,9 @@ export async function gradeAll(s: Settings, qs: Question[], answers: Record<stri
       const res = await gradeSubjective(s, pending);
       pending.forEach((p, i) => records.push({ questionId: p.q.id, given: p.given, gained: res[i].gained, correct: res[i].gained >= 0.8, feedback: res[i].feedback }));
     } catch (e) {
-      warning = '主观题自动批改失败（' + errMsg(e) + '），已按 0 分暂记，可对照参考答案自评。';
-      pending.forEach((p) => records.push({ questionId: p.q.id, given: p.given, gained: 0, correct: false, feedback: '未能自动批改' }));
+      // 批改失败不是「0 分」：标记 ungraded，调用方不得写回掌握度、不得进错题本
+      warning = '主观题自动批改失败（' + errMsg(e) + '），这几题不计分也不计入掌握度，请对照参考答案自评。';
+      pending.forEach((p) => records.push({ questionId: p.q.id, given: p.given, gained: 0, correct: false, ungraded: true, feedback: '未能自动批改，不计分' }));
     }
   }
   // 按原题顺序

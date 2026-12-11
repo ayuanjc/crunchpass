@@ -19,11 +19,20 @@ export default function Onboarding({ onClose }: { onClose: () => void }) {
     markSeen('welcome');
     onClose();
   };
+  const [err, setErr] = useState('');
   const demo = async () => {
+    if (busy) return;
     setBusy(true);
-    const c = await createDemoCourse();
-    done();
-    navigate('/c/' + c.id);
+    setErr('');
+    try {
+      const c = await createDemoCourse();
+      done();
+      navigate('/c/' + c.id);
+    } catch (e) {
+      setErr('创建示例课程失败：' + (e instanceof Error ? e.message : String(e)));
+    } finally {
+      setBusy(false);
+    }
   };
 
   return (
@@ -89,6 +98,7 @@ export default function Onboarding({ onClose }: { onClose: () => void }) {
           </>
         )}
 
+        {err && <div className="alert">{err}</div>}
         <div className="row between ob-actions">
           {page > 0 ? <button className="btn ghost" onClick={() => setPage(page - 1)}>上一步</button> : <span />}
           {page < 2 ? (

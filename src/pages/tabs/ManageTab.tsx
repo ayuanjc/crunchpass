@@ -14,19 +14,29 @@ export default function ManageTab({ course, chunks, setChunks }: TabProps) {
   const [desc, setDesc] = useState(course.description);
 
   const addFiles = async (files: File[]) => {
+    if (!files.length) return;
     setErr('');
     let all = [...chunks];
     const mats = [...course.materials];
+    const failed: string[] = [];
     try {
       for (const f of files) {
         setBusy('正在读取 ' + f.name);
-        const r = await parseFile(f);
-        mats.push(r.material);
-        all = all.concat(r.chunks);
+        try {
+          const r = await parseFile(f);
+          mats.push(r.material);
+          all = all.concat(r.chunks);
+        } catch (e) {
+          // 单个文件失败不影响其它文件，最后一起报
+          failed.push(`${f.name}：${errMsg(e)}`);
+        }
       }
-      await persistChunks(course.id, all);
-      setChunks(all);
-      await updateCourse(course.id, (c) => ({ ...c, materials: mats }));
+      if (mats.length > course.materials.length) {
+        await persistChunks(course.id, all);
+        setChunks(all);
+        await updateCourse(course.id, (c) => ({ ...c, materials: mats }));
+      }
+      if (failed.length) setErr('这些文件没能读进来：' + failed.join('；'));
     } catch (e) {
       setErr(errMsg(e));
     } finally {
@@ -35,10 +45,14 @@ export default function ManageTab({ course, chunks, setChunks }: TabProps) {
   };
 
   const removeMaterial = async (id: string) => {
-    const all = chunks.filter((c) => c.materialId !== id);
-    await persistChunks(course.id, all);
-    setChunks(all);
-    await updateCourse(course.id, (c) => ({ ...c, materials: c.materials.filter((m) => m.id !== id) }));
+    try {
+      const all = chunks.filter((c) => c.materialId !== id);
+      await persistChunks(course.id, all);
+      setChunks(all);
+      await updateCourse(course.id, (c) => ({ ...c, materials: c.materials.filter((m) => m.id !== id) }));
+    } catch (e) {
+      setErr(errMsg(e));
+    }
   };
 
   const reOutline = async () => {
@@ -70,7 +84,17 @@ export default function ManageTab({ course, chunks, setChunks }: TabProps) {
         </ul>
         <label className="btn">
           ＋ 添加资料
-          <input type="file" multiple accept={ACCEPT} hidden onChange={(e) => addFiles(Array.from(e.target.files || []))} />
+          <input
+            type="file"
+            multiple
+            accept={ACCEPT}
+            hidden
+            onChange={(e) => {
+              const fs = Array.from(e.target.files || []);
+              e.target.value = ''; // 不清空就选不到同一个文件第二次
+              void addFiles(fs);
+            }}
+          />
         </label>
         <p className="muted small">共 {chunks.length} 个检索片段。添加资料后，如果想让考点清单也按新资料调整，点下面的「重新梳理考点」。</p>
         {busy && <div className="working"><span className="spinner" />{busy}</div>}

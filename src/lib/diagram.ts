@@ -153,16 +153,24 @@ export function toMermaid(spec: DiagramSpec): string | null {
     }
     case 'chart': {
       const xs = (spec.x || []).slice(0, 30);
-      const series = (spec.series || []).slice(0, 6).map((s) => (s.values || []).slice(0, xs.length).map((v) => (isFinite(Number(v)) ? Number(v) : 0)));
+      const num = (v: unknown) => (Number.isFinite(Number(v)) ? Number(v) : 0);
+      // 每条曲线的点数必须与 x 轴一致，短了补 0、长了截断，否则 mermaid 直接报错
+      const series = (spec.series || [])
+        .slice(0, 6)
+        .map((s) => Array.from({ length: xs.length }, (_, i) => num((s.values || [])[i])));
       if (!xs.length || !series.length) return null;
       const all = series.flat();
+      let lo = Math.min(...all, 0);
+      let hi = Math.max(...all, 0);
+      if (!(hi > lo)) hi = lo + 1;
+      hi = hi + Math.abs(hi - lo) * 0.05;
       const lines = [
         `%%{init: {"themeVariables": {"xyChart": {"plotColorPalette": "${CHART_COLORS.slice(0, series.length).join(',')}"}}}}%%`,
         'xychart-beta',
       ];
       if (spec.title) lines.push(`  title "${plain(spec.title)}"`);
       lines.push(`  x-axis "${plain(spec.xLabel || '')}" [${xs.map((x) => `"${plain(x)}"`).join(', ')}]`);
-      lines.push(`  y-axis "${plain(spec.yLabel || '')}" ${Math.min(0, ...all)} --> ${Math.max(...all) * 1.05 || 1}`);
+      lines.push(`  y-axis "${plain(spec.yLabel || '')}" ${Math.round(lo * 100) / 100} --> ${Math.round(hi * 100) / 100}`);
       for (const s of series) lines.push(`  line [${s.join(', ')}]`);
       return lines.join('\n');
     }
@@ -185,11 +193,77 @@ export function compareHtml(spec: Extract<DiagramSpec, { type: 'compare' }>): st
 }
 
 const TYPES = ['flow', 'steps', 'tree', 'graph', 'state', 'sequence', 'timeline', 'compare', 'chart'];
+
+/** 去掉 ,} ,] 这类尾逗号，但绝不改动字符串字面量内部 */
+function stripTrailingCommas(s: string): string {
+  let out = '';
+  let inStr = false;
+  let esc = false;
+  for (let i = 0; i < s.length; i++) {
+    const c = s[i];
+    if (inStr) {
+      out += c;
+      if (esc) esc = false;
+      else if (c === '\\') esc = true;
+      else if (c === '"') inStr = false;
+      continue;
+    }
+    if (c === '"') {
+      inStr = true;
+      out += c;
+      continue;
+    }
+    if (c === ',') {
+      let k = i + 1;
+      while (k < s.length && /\s/.test(s[k])) k++;
+      if (s[k] === '}' || s[k] === ']') continue; // 丢掉这个逗号
+    }
+    out += c;
+  }
+  return out;
+}
+
+const arr = <T,>(v: unknown): T[] => (Array.isArray(v) ? (v as T[]) : []);
+
+/** 模型给的 JSON 经常缺字段/类型不对：这里把结构收敛到模板能安全渲染的形状 */
+function sanitize(j: any): any {
+  if (!j || typeof j !== 'object') return null;
+  const o: any = { ...j };
+  o.nodes = arr(o.nodes);
+  o.edges = arr(o.edges);
+  o.steps = arr(o.steps).map((s: any) => ({ title: String(s?.title ?? ''), detail: s?.detail ? String(s.detail) : undefined }));
+  o.states = arr(o.states);
+  o.transitions = arr(o.transitions);
+  o.actors = arr(o.actors).map((a: any) => String(a));
+  o.messages = arr(o.messages).map((m: any) => ({ from: String(m?.from ?? ''), to: String(m?.to ?? ''), label: String(m?.label ?? ''), reply: !!m?.reply }));
+  o.events = arr(o.events).map((e: any) => ({ time: String(e?.time ?? ''), label: String(e?.label ?? '') }));
+  o.columns = arr(o.columns).map((c: any) => String(c));
+  o.rows = arr(o.rows).map((r: any) => ({ label: String(r?.label ?? ''), cells: arr(r?.cells).map((c: any) => String(c)) }));
+  o.x = arr(o.x);
+  o.series = arr(o.series).map((s: any) => ({ name: String(s?.name ?? ''), values: arr(s?.values) }));
+  o.end = arr(o.end).map((e: any) => String(e));
+  if (o.root && typeof o.root === 'object') {
+    const walk = (n: any, d: number): TreeNode => ({
+      label: String(n?.label ?? ''),
+      children: d >= 6 ? [] : arr(n?.children).map((c: any) => walk(c, d + 1)),
+    });
+    o.root = walk(o.root, 0);
+  } else if (o.type === 'tree') {
+    o.root = { label: '（模型没有给出层级结构）', children: [] };
+  }
+  return o;
+}
+
 export function parseSpec(text: string): DiagramSpec {
-  let t = text.trim().replace(/^```\w*\s*/, '').replace(/```$/, '');
+  let t = String(text || '').trim().replace(/^```\w*\s*/, '').replace(/```$/, '');
   const s = t.indexOf('{'), e = t.lastIndexOf('}');
   if (s >= 0 && e > s) t = t.slice(s, e + 1);
-  const j = JSON.parse(t.replace(/,\s*([}\]])/g, '$1'));
-  if (!j || !TYPES.includes(j.type)) throw new Error('不认识的图类型：' + (j?.type ?? '空'));
-  return j as DiagramSpec;
+  let j: any;
+  try {
+    j = JSON.parse(t);
+  } catch {
+    j = JSON.parse(stripTrailingCommas(t));
+  }
+  if (!j || typeof j !== 'object' || !TYPES.includes(j.type)) throw new Error('不认识的图类型：' + (j?.type ?? '空'));
+  return sanitize(j) as DiagramSpec;
 }

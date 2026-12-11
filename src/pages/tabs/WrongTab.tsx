@@ -9,7 +9,8 @@ import QuizSession from '../../components/QuizSession';
 
 export default function WrongTab({ course }: TabProps) {
   const [filter, setFilter] = useState('');
-  const [redo, setRedo] = useState<{ qs: Question[]; stems: string[] } | null>(null);
+  // origin: 重练用的新题 id → 错题本里原题 id（重练改了 id，靠它把判分对回原题）
+  const [redo, setRedo] = useState<{ qs: Question[]; origin: Record<string, string> } | null>(null);
   const [msg, setMsg] = useState('');
   const title = (id: string) => course.points.find((p) => p.id === id)?.title || '（已删除的考点）';
   const list = course.wrong.filter((w) => !filter || w.question.pointId === filter);
@@ -17,29 +18,45 @@ export default function WrongTab({ course }: TabProps) {
 
   const startRedo = () => {
     const pick = list.slice(0, 15);
-    setRedo({ qs: pick.map((w) => ({ ...w.question, id: uid('q_') })), stems: pick.map((w) => w.question.stem) });
+    const origin: Record<string, string> = {};
+    const qs = pick.map((w) => {
+      const nid = uid('q_');
+      origin[nid] = w.question.id;
+      return { ...w.question, id: nid };
+    });
+    setRedo({ qs, origin });
     setMsg('');
   };
 
   const finish = async (records: AnswerRecord[]) => {
     const r = redo!;
+    // 重练题的 id 是新生成的，先用 origin 把判分记录映射回错题本里的原始题目
+    const byOrig = new Map<string, AnswerRecord>();
+    for (const rec of records) {
+      const oid = r.origin[rec.questionId];
+      if (oid) byOrig.set(oid, rec);
+    }
+    const graded = records.filter((x) => !x.ungraded);
     let cleared = 0;
+    let skipped = 0;
     await updateCourse(course.id, (c) => {
       const wrong = c.wrong
         .map((w) => {
-          const i = r.stems.indexOf(w.question.stem);
-          if (i < 0) return w;
-          const rec = records.find((x) => x.questionId === r.qs[i].id);
-          return rec?.correct ? { ...w, reviewed: w.reviewed + 1 } : { ...w, reviewed: 0 };
+          const rec = byOrig.get(w.question.id);
+          if (!rec || rec.ungraded) {
+            if (rec) skipped++;
+            return w; // 没参与本次重练 / 批改失败的题，原样保留计数
+          }
+          return rec.correct ? { ...w, reviewed: w.reviewed + 1 } : { ...w, reviewed: 0 };
         })
         .filter((w) => {
           if (w.reviewed >= 2) cleared++;
           return w.reviewed < 2;
         });
-      return { ...c, wrong, points: applyResults(c.points, r.qs, records, 0.6), masteryAt: Date.now() };
+      return { ...c, wrong, points: applyResults(c.points, r.qs, graded, 0.6), masteryAt: Date.now() };
     });
     setRedo(null);
-    setMsg(`重练完成。连续两次做对的题已移出错题本（本次移出 ${cleared} 题）。`);
+    setMsg(`重练完成。连续两次做对的题已移出错题本（本次移出 ${cleared} 题）${skipped ? `，另有 ${skipped} 题批改失败未计入。` : '。'}`);
   };
 
   if (redo)

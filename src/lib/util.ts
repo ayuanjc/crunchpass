@@ -7,9 +7,17 @@ export function todayStr(d = new Date()): string {
   return `${y}-${m}-${day}`;
 }
 
+const DATE_RE = /^(\d{4})-(\d{1,2})-(\d{1,2})$/;
+
 export function parseDate(s: string): Date {
-  const [y, m, d] = s.split('-').map(Number);
-  return new Date(y, (m || 1) - 1, d || 1);
+  // 空串、'undefined'、旧数据缺字段一律回落到今天，绝不落到 1900-01-01
+  const m = DATE_RE.exec((s || '').trim());
+  if (!m) return new Date(new Date().getFullYear(), new Date().getMonth(), new Date().getDate());
+  const y = Number(m[1]);
+  const mo = Number(m[2]);
+  const d = Number(m[3]);
+  if (!y || mo < 1 || mo > 12 || d < 1 || d > 31) return new Date();
+  return new Date(y, mo - 1, d);
 }
 
 export function daysBetween(a: string, b: string): number {
@@ -34,8 +42,9 @@ export function clamp(x: number, a = 0, b = 1) {
   return Math.max(a, Math.min(b, x));
 }
 
-export function masteryLabel(m: number | null): { text: string; cls: string } {
-  if (m === null) return { text: '未测', cls: 'm-none' };
+export function masteryLabel(m?: number | null): { text: string; cls: string } {
+  // 未测 / 旧数据缺失 / NaN 一律按「未测」处理，不能落到「已稳固」
+  if (typeof m !== 'number' || !Number.isFinite(m)) return { text: '未测', cls: 'm-none' };
   if (m < 0.4) return { text: '薄弱', cls: 'm-low' };
   if (m < 0.75) return { text: '待巩固', cls: 'm-mid' };
   return { text: '已稳固', cls: 'm-top' };
@@ -51,4 +60,9 @@ export const QTYPE_NAME: Record<string, string> = {
 
 export function errMsg(e: unknown): string {
   return e instanceof Error ? e.message : String(e);
+}
+
+/** 文件名安全化：去掉路径分隔符与不可见字符 */
+export function safeName(s: string): string {
+  return (s || '未命名').replace(/[\\/:*?"<>|\u0000-\u001f]/g, '_').slice(0, 80);
 }

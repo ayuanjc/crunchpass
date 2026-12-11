@@ -40,8 +40,9 @@ async function buildPaper(points: KnowledgePoint[], cfg: PaperConfig, chunks: Ta
           );
           const redoChecked = (await verifyQuestions(getSettings(), redo)).filter((q) => !q.flagged);
           const keep = checked.filter((q) => !q.flagged);
-          const stillBad = bad.slice(redoChecked.length);
-          checked = [...keep, ...redoChecked, ...stillBad];
+          // 能换几道换几道：替换题可能比坏题少（甚至 0 道），换不掉的继续保留并标「答案存疑」
+          const replaced = Math.min(bad.length, redoChecked.length);
+          checked = [...keep, ...redoChecked.slice(0, replaced), ...bad.slice(replaced)];
         } catch { /* 重出失败就保留原题和存疑标记 */ }
       }
       return checked.filter((q) => q.type === t || (t === 'multi' && q.type === 'single')).slice(0, cfg.counts[t]).map((q) => ({ ...q, score: cfg.scores[t] }));
@@ -126,8 +127,14 @@ function PaperView({ paper, course, go }: { paper: MockPaper; course: TabProps['
   ansRef.current = answers;
   useEffect(() => {
     if (result) return;
+    let last = JSON.stringify(answers);
     const t = setInterval(() => {
-      updateCourse(course.id, (c) => ({ ...c, papers: c.papers.map((p) => (p.id === paper.id ? { ...p, answers: ansRef.current } : p)) }));
+      const now = JSON.stringify(ansRef.current);
+      if (now === last) return; // 没动过就不写盘，避免每 15 秒无谓落盘
+      last = now;
+      updateCourse(course.id, (c) => ({ ...c, papers: c.papers.map((p) => (p.id === paper.id ? { ...p, answers: ansRef.current } : p)) })).catch((e) =>
+        console.warn('[paper] 草稿保存失败', e)
+      );
     }, 15000);
     return () => clearInterval(t);
   }, [course.id, paper.id, result]);
@@ -139,12 +146,15 @@ function PaperView({ paper, course, go }: { paper: MockPaper; course: TabProps['
     setErr('');
     try {
       const { records, warning } = await gradeAll(getSettings(), paper.questions, answers);
-      if (warning) setErr(warning);
+      // 批改失败的题（ungraded）既不计分、也不进掌握度、也不进错题本
+      const graded = records.filter((r) => !r.ungraded);
+      const failed = records.length - graded.length;
+      if (warning || failed) setErr([warning, failed ? `有 ${failed} 道题批改失败，已跳过不计分（满分仍按整卷计算）。` : ''].filter(Boolean).join(' '));
       const full = paper.questions.reduce((s, q) => s + (q.score || 0), 0);
-      const total = Math.round(records.reduce((s, r) => s + r.gained * (paper.questions.find((q) => q.id === r.questionId)?.score || 0), 0) * 10) / 10;
+      const total = Math.round(graded.reduce((s, r) => s + r.gained * (paper.questions.find((q) => q.id === r.questionId)?.score || 0), 0) * 10) / 10;
       // 各考点得分率，用于点评
       const per = new Map<string, number[]>();
-      for (const r of records) {
+      for (const r of graded) {
         const q = paper.questions.find((x) => x.id === r.questionId)!;
         per.set(q.pointId, [...(per.get(q.pointId) || []), r.gained]);
       }
@@ -155,9 +165,9 @@ function PaperView({ paper, course, go }: { paper: MockPaper; course: TabProps['
         comment = await genPaperComment(getSettings(), course, `总分 ${total}/${full}\n${summary}`);
       } catch { /* 点评失败不影响成绩 */ }
       await updateCourse(course.id, (c) => {
-        let next: Course = { ...c, points: applyResults(c.points, paper.questions, records, 0.8), masteryAt: Date.now() };
+        let next: Course = { ...c, points: applyResults(c.points, paper.questions, graded, 0.8), masteryAt: Date.now() };
         next = markPlanDone(next, (t) => t.kind === 'mock', true);
-        next = addWrong(next, paper.questions, records, paper.title);
+        next = addWrong(next, paper.questions, graded, paper.title);
         next.papers = next.papers.map((p) => (p.id === paper.id ? { ...p, answers, result: { total, full, records, finishedAt: Date.now(), comment } } : p));
         return next;
       });
@@ -226,7 +236,7 @@ function PaperView({ paper, course, go }: { paper: MockPaper; course: TabProps['
                       ? () =>
                           updateCourse(course.id, (c) => ({
                             ...c,
-                            wrong: c.wrong.filter((w) => w.question.stem !== q.stem),
+                            wrong: c.wrong.filter((w) => w.question.id !== q.id),
                             papers: c.papers.map((p) => (p.id === paper.id ? { ...p, questions: p.questions.map((x) => (x.id === q.id ? { ...x, flagged: true } : x)) } : p)),
                           }))
                       : undefined
@@ -250,7 +260,7 @@ export default function MockTab({ course, chunks, arg, go }: TabProps) {
   const [busy, setBusy] = useState(false);
   const [err, setErr] = useState('');
   const paper = course.papers.find((p) => p.id === arg);
-  if (paper) return <PaperView paper={paper} course={course} go={go} />;
+  if (paper) return <PaperView key={paper.id} paper={paper} course={course} go={go} />;
 
   const create = async (cfg: PaperConfig) => {
     setBusy(true);

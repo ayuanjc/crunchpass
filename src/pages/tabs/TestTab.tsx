@@ -40,7 +40,7 @@ export default function TestTab({ course, chunks, arg, go }: TabProps) {
   const [selected, setSelected] = useState<string[]>([]);
   const [perPoint, setPerPoint] = useState(2);
   const [qs, setQs] = useState<Question[] | null>(null);
-  const [result, setResult] = useState<{ records: AnswerRecord[]; mode: Mode } | null>(null);
+  const [result, setResult] = useState<{ records: AnswerRecord[]; mode: Mode; skipped?: number } | null>(null);
   const [busy, setBusy] = useState('');
   const [err, setErr] = useState('');
 
@@ -85,9 +85,11 @@ export default function TestTab({ course, chunks, arg, go }: TabProps) {
 
   const finish = async (records: AnswerRecord[]) => {
     const questions = qs!;
+    // 批改失败的题（ungraded）不参与掌握度与错题本，否则等于凭空扣分
+    const graded = records.filter((r) => !r.ungraded);
     await updateCourse(course.id, (c) => {
-      let next = { ...c, points: applyResults(c.points, questions, records, mode === 'diagnose' ? 1 : 0.8) };
-      next = addWrong(next, questions, records, mode === 'diagnose' ? '摸底诊断' : mode === 'review' ? '间隔复习' : mode === 'bank' ? '校本真题' : '专项练习');
+      let next = { ...c, points: applyResults(c.points, questions, graded, mode === 'diagnose' ? 1 : 0.8) };
+      next = addWrong(next, questions, graded, mode === 'diagnose' ? '摸底诊断' : mode === 'review' ? '间隔复习' : mode === 'bank' ? '校本真题' : '专项练习');
       next.masteryAt = Date.now();
       if (mode === 'diagnose') {
         next.diagnosed = true;
@@ -102,7 +104,7 @@ export default function TestTab({ course, chunks, arg, go }: TabProps) {
       }
       return next;
     });
-    setResult({ records, mode });
+    setResult({ records: graded, mode, skipped: records.length - graded.length });
     setQs(null);
   };
 
@@ -118,13 +120,26 @@ export default function TestTab({ course, chunks, arg, go }: TabProps) {
 
   if (result) {
     const right = result.records.filter((r) => r.correct).length;
-    const score = Math.round((result.records.reduce((s, r) => s + r.gained, 0) / result.records.length) * 100);
+    const n = result.records.length;
+    if (!n)
+      return (
+        <section className="card">
+          <h2>没有可判分的题</h2>
+          <p className="muted">整组题都批改失败了（可能是网络或模型返回异常）。掌握度没有被改动，可以重新来一次。</p>
+          <div className="row">
+            <button className="btn primary" onClick={() => setResult(null)}>再测一次</button>
+            <button className="btn ghost" onClick={() => go('map')}>查看考点掌握度</button>
+          </div>
+        </section>
+      );
+    const score = Math.round((result.records.reduce((s, r) => s + r.gained, 0) / n) * 100);
     return (
       <section className="card">
         <h2>测试结果：{score} 分</h2>
         <p>
-          共 {result.records.length} 题，答对 {right} 题。答错的题已加入错题本，各考点掌握度已更新。
+          共 {n} 题，答对 {right} 题。答错的题已加入错题本，各考点掌握度已更新。
         </p>
+        {!!result.skipped && <div className="alert">另有 {result.skipped} 道题批改失败，未计入分数和掌握度。</div>}
         {result.mode === 'diagnose' && <div className="ok">已根据诊断结果为你排好了复习计划和放弃清单。</div>}
         <div className="row">
           {result.mode === 'diagnose' && <button className="btn primary" onClick={() => go('plan')}>查看我的复习计划 →</button>}

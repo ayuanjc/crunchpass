@@ -21,6 +21,7 @@ export interface AnswerRecord {
   given: string;
   correct: boolean;
   gained: number; // 0..1 得分比例
+  ungraded?: boolean; // true = 批改失败，未判分（不得写回掌握度、不入错题本）
   feedback?: string;
 }
 
@@ -137,8 +138,8 @@ export interface Course {
   goal?: 'pass' | 'high'; // 稳过保底档（目标掌握度 0.75）/ 高分冲刺档（0.88）
   forced?: string[]; // 用户从放弃清单里「强行加入计划」的考点
   styleBank?: Question[]; // 导入的校本真题（随堂小测、往年题），用于锚定出题风格
-  progressNote?: string;
-  masteryAt?: number; // 掌握度最后一次变化的时间（用来提示计划该重算了） // 课程讲到哪了（来自课程包）
+  progressNote?: string; // 课程讲到哪了（来自课程包）
+  masteryAt?: number; // 掌握度最后一次变化的时间（用来提示计划该重算了）
 }
 
 export interface Settings {

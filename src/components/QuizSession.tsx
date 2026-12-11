@@ -17,12 +17,22 @@ export default function QuizSession({ questions, points, onDone, doneLabel = '�
   const [i, setI] = useState(0);
   const [answers, setAnswers] = useState<Record<string, string>>({});
   const [records, setRecords] = useState<AnswerRecord[]>([]);
+  const [flagged, setFlagged] = useState<string[]>([]);
   const [busy, setBusy] = useState(false);
   const [err, setErr] = useState('');
-  const [, bump] = useState(0);
   const q = questions[i];
-  const rec = records.find((r) => r.questionId === q.id);
+  const rec = q ? records.find((r) => r.questionId === q.id) : undefined;
   const title = (id: string) => points.find((p) => p.id === id)?.title;
+
+  if (!q) {
+    return (
+      <div className="empty">
+        <p>这一组没有可作答的题目。</p>
+        <p className="muted small">可能是题目生成失败或都被筛掉了，回上一页重试一次。</p>
+        <button className="btn ghost" onClick={() => onDone(records)}>{doneLabel}</button>
+      </div>
+    );
+  }
 
   const submit = async (giveUp = false) => {
     setBusy(true);
@@ -37,32 +47,58 @@ export default function QuizSession({ questions, points, onDone, doneLabel = '�
       setBusy(false);
     }
   };
-  const correct = records.filter((r) => r.correct).length;
+
+  const report = () => {
+    // 用户报错的题：带上 ungraded 标记交出去，上层不会写进掌握度，也不会进错题本
+    setFlagged((x) => (x.includes(q.id) ? x : [...x, q.id]));
+  };
+
+  const finish = () => {
+    onDone(records.map((r) => (flagged.includes(r.questionId) ? { ...r, ungraded: true } : r)));
+  };
+
+  const correct = records.filter((r) => r.correct && !flagged.includes(r.questionId)).length;
 
   return (
     <div className="quiz">
       <div className="quiz-bar">
         <div className="progress">
-          <div style={{ width: `${((i + (rec ? 1 : 0)) / questions.length) * 100}%` }} />
+          <div style={{ width: `${((i + (rec ? 1 : 0)) / Math.max(1, questions.length)) * 100}%` }} />
         </div>
         <span>
           第 {i + 1} / {questions.length} 题　答对 {correct}
         </span>
       </div>
-      <QuestionView q={q} value={answers[q.id] || ''} onChange={rec ? undefined : (v) => setAnswers({ ...answers, [q.id]: v })} record={rec} pointTitle={title(q.pointId)} onReport={() => { q.flagged = true; bump((x) => x + 1); }} />
+      <QuestionView
+        q={q}
+        value={answers[q.id] || ''}
+        onChange={rec ? undefined : (v) => setAnswers({ ...answers, [q.id]: v })}
+        record={rec}
+        pointTitle={title(q.pointId)}
+        flagged={flagged.includes(q.id)}
+        onReport={report}
+      />
       {err && <div className="alert">{err}</div>}
       <div className="row end">
         {!rec && (
           <>
-            <button className="btn ghost" onClick={() => {
+            <button
+              className="btn ghost"
+              onClick={() => {
                 setAnswers({ ...answers, [q.id]: '' });
                 void submit(true);
-              }} disabled={busy}>不会，看答案</button>
-            <button className="btn primary" onClick={() => submit()} disabled={busy || !(answers[q.id] || '').trim()}>{busy ? '判分中…' : '提交'}</button>
+              }}
+              disabled={busy}
+            >
+              不会，看答案
+            </button>
+            <button className="btn primary" onClick={() => submit()} disabled={busy || !(answers[q.id] || '').trim()}>
+              {busy ? '判分中…' : '提交'}
+            </button>
           </>
         )}
         {rec && i < questions.length - 1 && <button className="btn primary" onClick={() => setI(i + 1)}>下一题 →</button>}
-        {rec && i === questions.length - 1 && <button className="btn primary" onClick={() => onDone(records)}>{doneLabel}</button>}
+        {rec && i === questions.length - 1 && <button className="btn primary" onClick={finish}>{doneLabel}</button>}
       </div>
     </div>
   );

@@ -11,14 +11,16 @@ let state: UIState = { chatOpen: false, draft: '', context: '' };
 const ls = new Set<() => void>();
 const emit = () => ls.forEach((l) => l());
 
-export const useUI = () =>
-  useSyncExternalStore(
-    (l) => {
-      ls.add(l);
-      return () => ls.delete(l);
-    },
-    () => state
-  );
+// subscribe 必须是稳定引用，否则每次 render 都会退订重订
+const subscribe = (l: () => void) => {
+  ls.add(l);
+  return () => {
+    ls.delete(l);
+  };
+};
+export const getUI = () => state;
+
+export const useUI = () => useSyncExternalStore(subscribe, getUI);
 
 export function openChat(draft = '') {
   state = { ...state, chatOpen: true, draft };

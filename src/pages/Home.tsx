@@ -1,7 +1,7 @@
 import { useRef, useState } from 'react';
 import { navigate } from '../App';
 import { courseStats } from '../lib/engine';
-import { importCourse, useCourses, useSettings } from '../lib/store';
+import { importCourse, loadError, useCourses, useSettings } from '../lib/store';
 import { errMsg, fmtDay } from '../lib/util';
 import Ring from '../components/Ring';
 import { createDemoCourse } from '../lib/demoCourse';
@@ -11,6 +11,7 @@ export default function Home() {
   const settings = useSettings();
   const fileRef = useRef<HTMLInputElement>(null);
   const [err, setErr] = useState('');
+  const [demoBusy, setDemoBusy] = useState(false);
 
   const onImport = async (f?: File) => {
     if (!f) return;
@@ -22,10 +23,26 @@ export default function Home() {
     }
   };
 
-  const sorted = [...courses].sort((a, b) => a.examDate.localeCompare(b.examDate));
+  const startDemo = async () => {
+    if (demoBusy) return;
+    setDemoBusy(true);
+    setErr('');
+    try {
+      const c = await createDemoCourse();
+      navigate('/c/' + c.id);
+    } catch (e) {
+      setErr('创建示例课程失败：' + errMsg(e));
+    } finally {
+      setDemoBusy(false);
+    }
+  };
+
+  // 缺 examDate 的旧数据不能让首页崩，排到最后
+  const sorted = [...courses].sort((a, b) => (a.examDate || '9999-12-31').localeCompare(b.examDate || '9999-12-31'));
 
   return (
     <div className="page">
+      {loadError && <div className="alert">{loadError}</div>}
       <section className="hero">
         <div>
           <h1>离考试还剩几天？先算清楚学哪些、放弃哪些</h1>
@@ -34,9 +51,20 @@ export default function Home() {
           </p>
           <div className="row">
             <button className="btn primary lg" onClick={() => navigate('/new')}>＋ 新建突击课程</button>
-            <button className="btn ghost lg" onClick={async () => navigate('/c/' + (await createDemoCourse()).id)}>体验示例课程</button>
+            <button className="btn ghost lg" onClick={startDemo} disabled={demoBusy}>{demoBusy ? '正在准备…' : '体验示例课程'}</button>
             <button className="btn ghost lg" onClick={() => fileRef.current?.click()}>导入课程备份</button>
-            <input ref={fileRef} type="file" accept=".json" hidden onChange={(e) => onImport(e.target.files?.[0])} />
+            <input
+              ref={fileRef}
+              type="file"
+              accept=".json"
+              hidden
+              onChange={(e) => {
+                const f = e.target.files?.[0];
+                // 先清空再导入：否则取消一次后，再选同一个文件不会再触发 change
+                e.target.value = '';
+                void onImport(f);
+              }}
+            />
           </div>
           {settings.provider === 'demo' && (
             <p className="note">

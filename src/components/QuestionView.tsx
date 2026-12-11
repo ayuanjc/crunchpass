@@ -9,11 +9,14 @@ interface Props {
   onChange?: (v: string) => void;
   record?: AnswerRecord; // 有记录则展示判分结果
   pointTitle?: string;
+  flagged?: boolean; // 用户已报错（答案存疑）
   onReport?: () => void; // 「答案存疑」报错
 }
 
-export default function QuestionView({ q, index, value, onChange, record, pointTitle, onReport }: Props) {
+export default function QuestionView({ q, index, value, onChange, record, pointTitle, flagged, onReport }: Props) {
   const locked = !!record || !onChange;
+  const options = Array.isArray(q.options) ? q.options : [];
+  const doubt = !!flagged || !!q.flagged;
   const toggle = (l: string) => {
     if (!onChange) return;
     if (q.type === 'multi') {
@@ -39,13 +42,17 @@ export default function QuestionView({ q, index, value, onChange, record, pointT
         {q.score !== undefined && <span className="tag ghost">{q.score} 分</span>}
         {pointTitle && <span className="tag ghost">{pointTitle}</span>}
         {q.source && <span className="tag gold">{q.source}</span>}
-        {q.flagged && <span className="tag warn" title="独立重解时得到了不同答案，这道题的参考答案可能有误，不计入掌握度">答案存疑</span>}
+        {doubt && <span className="tag warn" title="这道题的参考答案可能有误，不计入掌握度">答案存疑</span>}
       </div>
       <Markdown className="q-stem" text={q.stem} />
 
-      {(q.type === 'single' || q.type === 'multi') && (
+      {(q.type === 'single' || q.type === 'multi') && options.length === 0 && (
+        <div className="alert small">这道题没有给出选项（模型返回不完整），可以点下面的「报错」跳过它。</div>
+      )}
+
+      {(q.type === 'single' || q.type === 'multi') && options.length > 0 && (
         <div className="opts">
-          {q.options!.map((o, i) => {
+          {options.map((o, i) => {
             const l = LETTERS[i];
             return (
               <button key={l} className={'opt ' + optState(l)} disabled={locked} onClick={() => toggle(l)}>
@@ -88,7 +95,7 @@ export default function QuestionView({ q, index, value, onChange, record, pointT
       {record && (
         <div className="q-result">
           <div className="verdict">
-            {record.correct ? '✓ 回答正确' : record.gained > 0 ? `△ 部分正确（${Math.round(record.gained * 100)}%）` : '✗ 回答错误'}
+            {record.ungraded ? '未判分（批改失败，不计入掌握度）' : record.correct ? '✓ 回答正确' : record.gained > 0 ? `△ 部分正确（${Math.round(record.gained * 100)}%）` : '✗ 回答错误'}
             {q.type !== 'short' && q.type !== 'fill' ? <span>　正确答案：<b>{q.answer}</b></span> : null}
           </div>
           {(q.type === 'short' || q.type === 'fill') && (
@@ -104,12 +111,12 @@ export default function QuestionView({ q, index, value, onChange, record, pointT
               <Markdown text={q.explanation} />
             </div>
           )}
-          {onReport && !q.flagged && (
+          {onReport && !doubt && (
             <div className="report">
               <button className="link small" onClick={onReport}>⚑ 觉得答案有误？报错</button>
             </div>
           )}
-          {onReport && q.flagged && <div className="report small muted">已标记为答案存疑：这道题不计入掌握度，也不进错题本。</div>}
+          {doubt && <div className="report small muted">已标记为答案存疑：这道题不计入掌握度，也不进错题本。</div>}
         </div>
       )}
     </div>

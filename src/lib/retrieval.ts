@@ -1,20 +1,22 @@
 // 轻量本地检索：BM25 + 中文二元切分，不依赖向量模型，离线可用
 import type { Chunk } from './types';
 
-const CJK = /[㐀-鿿豈-﫿]/;
+const CJK = /[㐀-鿿豈-﫿]/;
 
 export function tokenize(text: string): string[] {
   const out: string[] = [];
   const lower = text.toLowerCase();
   // 英文/数字词
   for (const w of lower.match(/[a-z0-9_]+/g) || []) if (w.length > 1) out.push(w);
-  // 中文：单字 + 二元组
-  const runs = lower.match(/[㐀-鿿豈-﫿]+/g) || [];
+  // 中文：二元组为主；短词补单字，保证「树」「图」这类单字提问也有召回
+  const runs = lower.match(/[㐀-鿿豈-﫿]+/g) || [];
   for (const r of runs) {
-    for (let i = 0; i < r.length; i++) {
-      if (i + 1 < r.length) out.push(r.slice(i, i + 2));
-      else if (r.length === 1) out.push(r);
+    if (r.length === 1) {
+      out.push(r);
+      continue;
     }
+    for (let i = 0; i + 1 < r.length; i++) out.push(r.slice(i, i + 2));
+    if (r.length <= 4) for (const ch of r) out.push(ch);
   }
   return out;
 }
@@ -25,20 +27,25 @@ export function chunkText(text: string, size = 700, overlap = 120): string[] {
   const paras = clean.split(/\n\s*\n/);
   const chunks: string[] = [];
   let cur = '';
+  const cut = () => {
+    // 一段超长时按 size 切，尾部重叠 overlap，保证每块不超过 size
+    while (cur.length > size) {
+      chunks.push(cur.slice(0, size).trim());
+      cur = cur.slice(size - overlap);
+    }
+  };
   for (const p of paras) {
-    if ((cur + '\n\n' + p).length > size && cur) {
+    if (cur && (cur + '\n\n' + p).length > size) {
       chunks.push(cur.trim());
       cur = cur.slice(-overlap) + '\n\n' + p;
     } else {
       cur = cur ? cur + '\n\n' + p : p;
     }
-    while (cur.length > size * 1.6) {
-      chunks.push(cur.slice(0, size).trim());
-      cur = cur.slice(size - overlap);
-    }
+    cut();
   }
   if (cur.trim()) chunks.push(cur.trim());
-  return chunks;
+  // 空串与纯空白块不入库
+  return chunks.filter((c) => c.length > 0);
 }
 
 export interface Hit {
@@ -69,7 +76,11 @@ export function search(chunks: Chunk[], query: string, k = 5): Hit[] {
     }
     return { chunk: chunks[i], score: s };
   });
-  return hits.filter((h) => h.score > 0).sort((a, b) => b.score - a.score).slice(0, k);
+  const ranked = hits.filter((h) => h.score > 0).sort((a, b2) => b2.score - a.score);
+  if (!ranked.length) return [];
+  // 相对阈值：远低于首条的弱相关片段不返回（否则共享一个高频词就算命中）
+  const top = ranked[0].score;
+  return ranked.filter((h) => h.score >= top * 0.25 && h.score >= 0.35).slice(0, k);
 }
 
 export function formatContext(hits: Hit[]): string {
