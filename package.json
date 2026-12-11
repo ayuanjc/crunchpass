@@ -17,7 +17,8 @@
     "dist:win": "npm run build && electron-builder --win --x64",
     "dist:linux": "npm run build && electron-builder --linux",
     "dist:win:linux": "npm run build && electron-builder --win --x64 -c.win.signAndEditExecutable=false",
-    "experiment": "vite build --ssr scripts/experiment.ts --outDir .exp --emptyOutDir && node .exp/experiment.js"
+    "experiment": "vite build --ssr scripts/experiment.ts --outDir .exp --emptyOutDir && node .exp/experiment.js",
+    "selftest": "vite build --ssr scripts/selftest.ts --outDir .selftest --emptyOutDir && node .selftest/selftest.js"
   },
   "build": {
     "appId": "online.ayuanjc.crunchpass",
