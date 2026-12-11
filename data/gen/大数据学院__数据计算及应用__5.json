@@ -1,0 +1,409 @@
+{
+  "college": "大数据学院",
+  "major": "数据计算及应用",
+  "batch": 5,
+  "courses": [
+    {
+      "name": "大数据技术与应用",
+      "points": [
+        {
+          "chapter": "第1章 大数据概述",
+          "title": "大数据特征与技术体系",
+          "summary": "用四个特征描述给定数据集，说明其超出单机处理能力的判断依据，并能写出完整步骤，并说明判断依据。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 5.3,
+          "minutes": 36,
+          "prereqs": []
+        },
+        {
+          "chapter": "第1章 大数据概述",
+          "title": "批处理与流处理的架构选择",
+          "summary": "比较两种处理模式的时延与容错代价，为业务场景选择架构并说明理由，并能写出完整步骤，并说明判断依据。",
+          "importance": 2,
+          "difficulty": 1,
+          "weight": 5.3,
+          "minutes": 36,
+          "prereqs": [
+            "大数据特征与技术体系"
+          ]
+        },
+        {
+          "chapter": "第2章 Hadoop生态与分布式存储",
+          "title": "HDFS的存储原理与副本机制",
+          "summary": "说明数据块划分与副本放置策略，分析副本数对可靠性与空间的影响，并能写出完整步骤，并说明判断依据。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 6.5,
+          "minutes": 51,
+          "prereqs": []
+        },
+        {
+          "chapter": "第2章 Hadoop生态与分布式存储",
+          "title": "HDFS读写流程与故障处理",
+          "summary": "画出写入与读取的数据流，说明主节点失效时如何恢复元数据，并能写出完整步骤，并说明判断依据。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 6,
+          "minutes": 69,
+          "prereqs": []
+        },
+        {
+          "chapter": "第2章 Hadoop生态与分布式存储",
+          "title": "YARN资源调度模型",
+          "summary": "说明资源管理器与节点管理器的分工，分析队列容量对作业排队的影响，并能写出完整步骤，并说明判断依据。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5.3,
+          "minutes": 46,
+          "prereqs": [
+            "HDFS读写流程与故障处理"
+          ]
+        },
+        {
+          "chapter": "第3章 MapReduce计算模型",
+          "title": "MapReduce的执行阶段划分",
+          "summary": "画出Map与Reduce的数据流，说明洗牌阶段排序与分区的具体作用，并能写出完整步骤。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 6.5,
+          "minutes": 71,
+          "prereqs": []
+        },
+        {
+          "chapter": "第3章 MapReduce计算模型",
+          "title": "分区器与合并器的设计",
+          "summary": "设计自定义分区保证键落到同一归约器，说明合并器对网络传输的削减，并能写出完整步骤，并说明判断依据。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5.3,
+          "minutes": 46,
+          "prereqs": []
+        },
+        {
+          "chapter": "第3章 MapReduce计算模型",
+          "title": "数据倾斜的识别与处理",
+          "summary": "由任务进度判断倾斜，提出加盐、二次聚合等缓解方案并说明代价，并能写出完整步骤，并说明判断依据。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 5.9,
+          "minutes": 69,
+          "prereqs": [
+            "分区器与合并器的设计"
+          ]
+        },
+        {
+          "chapter": "第4章 Hive数据仓库",
+          "title": "Hive表结构与分区设计",
+          "summary": "设计内外部表与分区字段，说明分区与分桶对查询裁剪的作用，并能写出完整步骤，并说明判断依据。",
+          "importance": 2,
+          "difficulty": 1,
+          "weight": 5.9,
+          "minutes": 39,
+          "prereqs": [
+            "数据倾斜的识别与处理",
+            "MapReduce的执行阶段划分"
+          ]
+        },
+        {
+          "chapter": "第4章 Hive数据仓库",
+          "title": "Hive查询执行与优化",
+          "summary": "把查询改写成更优的连接顺序，说明谓词下推与动态分区的作用，并能写出完整步骤，并说明判断依据。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5.3,
+          "minutes": 46,
+          "prereqs": []
+        },
+        {
+          "chapter": "第5章 Spark计算框架",
+          "title": "Spark弹性分布式数据集模型",
+          "summary": "说明血缘关系与惰性求值机制，判断宽依赖与窄依赖对容错的影响，并能写出完整步骤，并说明判断依据。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 6.5,
+          "minutes": 71,
+          "prereqs": [
+            "Hive查询执行与优化"
+          ]
+        },
+        {
+          "chapter": "第5章 Spark计算框架",
+          "title": "Spark算子的分类与使用",
+          "summary": "区transformation与action，选择合适算子完成去重与聚合并写出代码。",
+          "importance": 2,
+          "difficulty": 1,
+          "weight": 5.9,
+          "minutes": 39,
+          "prereqs": []
+        },
+        {
+          "chapter": "第5章 Spark计算框架",
+          "title": "Spark内存管理与缓存策略",
+          "summary": "选择缓存级别并说明序列化开销，分析内存不足时溢写磁盘的表现，并能写出完整步骤，并说明判断依据。",
+          "importance": 1,
+          "difficulty": 2,
+          "weight": 4.8,
+          "minutes": 44,
+          "prereqs": []
+        },
+        {
+          "chapter": "第6章 NoSQL与数据存储",
+          "title": "键值存储与列族模型",
+          "summary": "为给定访问模式选择键值或列族存储，说明主键设计对查询效率的影响，并能写出完整步骤，并说明判断依据。",
+          "importance": 2,
+          "difficulty": 1,
+          "weight": 5.3,
+          "minutes": 36,
+          "prereqs": [
+            "Spark内存管理与缓存策略",
+            "Spark弹性分布式数据集模型"
+          ]
+        },
+        {
+          "chapter": "第6章 NoSQL与数据存储",
+          "title": "分布式一致性CAP权衡",
+          "summary": "说明一致性、可用性与分区容忍的取舍，为业务选择合适的一致性级别，并能写出完整步骤，并说明判断依据。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5.3,
+          "minutes": 46,
+          "prereqs": []
+        },
+        {
+          "chapter": "第7章 流式计算与消息队列",
+          "title": "消息队列的削峰与解耦",
+          "summary": "设计生产者与消费者模型，说明分区数与消费组对吞吐的影响，并能写出完整步骤，并说明判断依据。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 5.3,
+          "minutes": 36,
+          "prereqs": []
+        },
+        {
+          "chapter": "第7章 流式计算与消息队列",
+          "title": "流式计算的窗口与水位",
+          "summary": "定义滚动与滑动窗口，说明水位机制如何处理乱序与迟到数据，并能写出完整步骤，并说明判断依据。",
+          "importance": 1,
+          "difficulty": 2,
+          "weight": 4.8,
+          "minutes": 44,
+          "prereqs": [
+            "消息队列的削峰与解耦"
+          ]
+        },
+        {
+          "chapter": "第8章 数据治理与平台运维",
+          "title": "数据质量与元数据管理",
+          "summary": "列出完整性、一致性的检查项，说明元数据目录对溯源的实际价值，并能写出完整步骤，并说明判断依据。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 4.8,
+          "minutes": 34,
+          "prereqs": []
+        }
+      ]
+    },
+    {
+      "name": "数据分析与可视化",
+      "points": [
+        {
+          "chapter": "第1章 分析流程与问题定义",
+          "title": "分析问题的拆解与指标设计",
+          "summary": "把业务问题拆成可度量的指标，说明指标定义口径不一致带来的争议，并能写出完整步骤，并说明判断依据。",
+          "importance": 2,
+          "difficulty": 1,
+          "weight": 6,
+          "minutes": 39,
+          "prereqs": []
+        },
+        {
+          "chapter": "第1章 分析流程与问题定义",
+          "title": "分析流程与结论的验证闭环",
+          "summary": "按问题到结论组织分析步骤，说明结论需何种证据支撑才可采信，并能写出完整步骤，并说明判断依据。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 4.9,
+          "minutes": 35,
+          "prereqs": [
+            "分析问题的拆解与指标设计"
+          ]
+        },
+        {
+          "chapter": "第1章 分析流程与问题定义",
+          "title": "对比基线与评价口径的选择",
+          "summary": "为效果评估选择基线与口径，指出口径变更导致的结论翻转风险，并能写出完整步骤，并说明判断依据。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 6,
+          "minutes": 69,
+          "prereqs": []
+        },
+        {
+          "chapter": "第2章 数据准备与探索性分析",
+          "title": "数据质量检查与清洗流程",
+          "summary": "检查缺失、重复与越界值并制定处理规则，说明处理对分布的影响，并能写出完整步骤，并说明判断依据。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 5.9,
+          "minutes": 49,
+          "prereqs": []
+        },
+        {
+          "chapter": "第2章 数据准备与探索性分析",
+          "title": "探索性分析与分布刻画",
+          "summary": "用分组统计与箱线图刻画分布，识别长尾与离群点并解释其成因，并能写出完整步骤，并说明判断依据。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 5.9,
+          "minutes": 49,
+          "prereqs": [
+            "数据质量检查与清洗流程"
+          ]
+        },
+        {
+          "chapter": "第2章 数据准备与探索性分析",
+          "title": "相关性分析与分组漏斗拆解",
+          "summary": "计算分组相关系数并解释，用漏斗拆解定位转化流失的环节，并能写出完整步骤，并说明判断依据。",
+          "importance": 2,
+          "difficulty": 1,
+          "weight": 5.4,
+          "minutes": 37,
+          "prereqs": []
+        },
+        {
+          "chapter": "第3章 统计分析与假设检验",
+          "title": "假设检验在业务结论中的应用",
+          "summary": "写出原假设与备择假设，说明显著性水平与样本量的相互制约，并能写出完整步骤，并说明判断依据。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 6.6,
+          "minutes": 71,
+          "prereqs": []
+        },
+        {
+          "chapter": "第3章 统计分析与假设检验",
+          "title": "A/B实验的设计与偏差控制",
+          "summary": "设计分流与样本量，识别选择偏差与新奇效应并给出控制手段，并能写出完整步骤，并说明判断依据。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 5.9,
+          "minutes": 69,
+          "prereqs": [
+            "假设检验在业务结论中的应用"
+          ]
+        },
+        {
+          "chapter": "第3章 统计分析与假设检验",
+          "title": "置信区间与效应量的解读",
+          "summary": "由样本估计置信区间，说明区间宽度与效应量在决策中的不同作用，并能写出完整步骤，并说明判断依据。",
+          "importance": 2,
+          "difficulty": 3,
+          "weight": 5.4,
+          "minutes": 67,
+          "prereqs": [
+            "A/B实验的设计与偏差控制",
+            "相关性分析与分组漏斗拆解"
+          ]
+        },
+        {
+          "chapter": "第4章 可视化设计原则",
+          "title": "视觉编码与图形选择原则",
+          "summary": "按数据尺度选位置、长度或颜色编码，说明面积与角度编码易失准的原因，并能写出完整步骤。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5.9,
+          "minutes": 49,
+          "prereqs": []
+        },
+        {
+          "chapter": "第4章 可视化设计原则",
+          "title": "视觉层级与色彩使用规范",
+          "summary": "设计配色与层级突出重点，说明色盲友好配色的可辨别性要求，并能写出完整步骤，并说明判断依据。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 4.9,
+          "minutes": 35,
+          "prereqs": [
+            "视觉编码与图形选择原则"
+          ]
+        },
+        {
+          "chapter": "第4章 可视化设计原则",
+          "title": "误导性图表识别与修正",
+          "summary": "指出截断轴、双轴与三维效果的误读风险，给出更忠实的呈现方式，并能写出完整步骤，并说明判断依据。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5.4,
+          "minutes": 47,
+          "prereqs": []
+        },
+        {
+          "chapter": "第5章 常用图表与实现",
+          "title": "分布与关系图的绘制选择",
+          "summary": "为分布比较与相关关系选择合适图表，说明分箱与透明度对小样本的影响，并能写出完整步骤。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5.9,
+          "minutes": 49,
+          "prereqs": []
+        },
+        {
+          "chapter": "第5章 常用图表与实现",
+          "title": "时间序列与占比图表达",
+          "summary": "绘制趋势与季节性图形，说明移动平均窗口对短期波动的掩盖，并能写出完整步骤，并说明判断依据。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 5.4,
+          "minutes": 37,
+          "prereqs": [
+            "分布与关系图的绘制选择",
+            "视觉层级与色彩使用规范"
+          ]
+        },
+        {
+          "chapter": "第6章 交互式仪表盘",
+          "title": "交互设计与筛选联动实现",
+          "summary": "设计筛选控件与联动关系，说明过度交互增加认知负担的表现，并能写出完整步骤，并说明判断依据。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5.4,
+          "minutes": 47,
+          "prereqs": []
+        },
+        {
+          "chapter": "第6章 交互式仪表盘",
+          "title": "仪表盘布局与信息密度",
+          "summary": "按决策优先级排布指标卡与图表，说明刷新频率与加载性能的取舍，并能写出完整步骤，并说明判断依据。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 4.9,
+          "minutes": 35,
+          "prereqs": []
+        },
+        {
+          "chapter": "第7章 分析报告与叙事表达",
+          "title": "分析结论的叙事结构",
+          "summary": "按结论、证据、建议组织叙述，说明因果表述需额外证据的原因，并能写出完整步骤，并说明判断依据。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5.9,
+          "minutes": 49,
+          "prereqs": [
+            "仪表盘布局与信息密度"
+          ]
+        },
+        {
+          "chapter": "第7章 分析报告与叙事表达",
+          "title": "图表标注与报告规范",
+          "summary": "补充轴标签、单位与注释，说明缺少口径说明导致的误读后果，并能写出完整步骤，并说明判断依据。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 4.3,
+          "minutes": 32,
+          "prereqs": []
+        }
+      ]
+    }
+  ]
+}

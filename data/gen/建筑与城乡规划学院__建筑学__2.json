@@ -1,0 +1,834 @@
+{
+  "college": "建筑与城乡规划学院",
+  "major": "建筑学",
+  "batch": 2,
+  "courses": [
+    {
+      "name": "建筑构造",
+      "points": [
+        {
+          "chapter": "第1章 建筑构造的基本原理",
+          "title": "建筑构造的影响因素",
+          "summary": "能说出使用要求、材料性能、施工条件与造价对构造做法的影响，判断同一部位不同做法各自的适用场合。",
+          "importance": 2,
+          "difficulty": 1,
+          "weight": 4.5,
+          "minutes": 30,
+          "prereqs": []
+        },
+        {
+          "chapter": "第1章 建筑构造的基本原理",
+          "title": "建筑构件的组成与连接",
+          "summary": "能说明基础、墙、楼板、屋顶等构件之间的连接关系，判断一处节点在传力、防水与变形允许上的处理是否成立。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5.5,
+          "minutes": 45,
+          "prereqs": [
+            "建筑构造的影响因素"
+          ]
+        },
+        {
+          "chapter": "第1章 建筑构造的基本原理",
+          "title": "建筑模数与构件尺寸协调",
+          "summary": "能用建筑模数协调构件的尺寸与位置，判断门窗洞口、砌块排布与构件长度是否出现零碎尺寸与非标准拼接。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 3,
+          "minutes": 25,
+          "prereqs": [
+            "建筑构造的影响因素"
+          ]
+        },
+        {
+          "chapter": "第2章 墙体构造",
+          "title": "砖墙的砌筑方式与组砌",
+          "summary": "能说明砖墙的组砌原则与常见砌法，判断一段墙体是否存在通缝、上下错缝不足或拉结不当的问题。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 6,
+          "minutes": 50,
+          "prereqs": [
+            "建筑构件的组成与连接"
+          ]
+        },
+        {
+          "chapter": "第2章 墙体构造",
+          "title": "墙体的防潮与勒脚构造",
+          "summary": "能说明墙身防潮层、勒脚与散水的做法与作用，判断地面水与毛细水是否被有效阻断而不返潮。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 7,
+          "minutes": 55,
+          "prereqs": [
+            "砖墙的砌筑方式与组砌"
+          ]
+        },
+        {
+          "chapter": "第2章 墙体构造",
+          "title": "隔墙与墙面装修构造",
+          "summary": "能区分轻质隔墙与砌筑隔墙的构造差别，判断隔墙与主体结构的拉结、门口加固与管线穿越是否处理妥当。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 3.5,
+          "minutes": 30,
+          "prereqs": [
+            "砖墙的砌筑方式与组砌"
+          ]
+        },
+        {
+          "chapter": "第3章 楼板与地坪构造",
+          "title": "现浇楼板与预制板的构造",
+          "summary": "能说明现浇板与预制板的支承方式与板缝处理，判断楼板在开洞、悬挑与隔墙位置上的加强是否到位。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5.5,
+          "minutes": 50,
+          "prereqs": [
+            "建筑构件的组成与连接"
+          ]
+        },
+        {
+          "chapter": "第3章 楼板与地坪构造",
+          "title": "楼地面的面层与防水构造",
+          "summary": "能说明楼地面的基层、面层与防水层层次关系，判断有水房间的地面坡度、找平与防水上翻是否完整。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 6.5,
+          "minutes": 55,
+          "prereqs": [
+            "现浇楼板与预制板的构造"
+          ]
+        },
+        {
+          "chapter": "第3章 楼板与地坪构造",
+          "title": "阳台与雨篷的构造处理",
+          "summary": "能说明阳台、雨篷的挑出方式与排水、防水处理，判断其抗倾覆与滴水构造是否满足使用与安全要求。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5.5,
+          "minutes": 65,
+          "prereqs": [
+            "楼地面的面层与防水构造"
+          ]
+        },
+        {
+          "chapter": "第4章 楼梯构造",
+          "title": "楼梯的组成与尺度计算",
+          "summary": "能按层高与踏步尺寸计算踏步数、梯段宽度与休息平台深度，判断一部楼梯的坡度与净高是否满足通行。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 10,
+          "minutes": 85,
+          "prereqs": [
+            "建筑模数与构件尺寸协调"
+          ]
+        },
+        {
+          "chapter": "第4章 楼梯构造",
+          "title": "踏步与栏杆的安全构造",
+          "summary": "能说明踏步防滑、栏杆高度与扶手构造的做法，判断楼梯在临空、转折与平台处的安全防护是否到位。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5,
+          "minutes": 45,
+          "prereqs": [
+            "楼梯的组成与尺度计算"
+          ]
+        },
+        {
+          "chapter": "第5章 屋顶构造",
+          "title": "平屋顶的排水组织",
+          "summary": "能说明平屋顶找坡、天沟与落水口的组织方式，判断屋面积水与渗漏隐患出现在哪些部位。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 7,
+          "minutes": 55,
+          "prereqs": [
+            "建筑构件的组成与连接"
+          ]
+        },
+        {
+          "chapter": "第5章 屋顶构造",
+          "title": "卷材防水屋面的构造层次",
+          "summary": "能说明卷材防水屋面的构造层次与收头做法，判断泛水、檐口与出屋面管道的节点是否封闭可靠。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 7.5,
+          "minutes": 80,
+          "prereqs": [
+            "平屋顶的排水组织"
+          ]
+        },
+        {
+          "chapter": "第6章 门窗与幕墙构造",
+          "title": "门窗的开启方式与五金",
+          "summary": "能区分平开、推拉、上悬等开启方式的适用场合，判断门窗五金与洞口尺寸的配合是否合理。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 3.5,
+          "minutes": 30,
+          "prereqs": []
+        },
+        {
+          "chapter": "第6章 门窗与幕墙构造",
+          "title": "幕墙的支撑与连接构造",
+          "summary": "能说明幕墙与主体结构的连接方式与变形适应措施，判断幕墙在层间位移、防水与防火上的处理是否可行。",
+          "importance": 2,
+          "difficulty": 3,
+          "weight": 6,
+          "minutes": 70,
+          "prereqs": [
+            "门窗的开启方式与五金"
+          ]
+        },
+        {
+          "chapter": "第7章 变形缝与建筑工业化",
+          "title": "变形缝的类型与构造做法",
+          "summary": "能说明伸缩缝、沉降缝与防震缝的设置条件与构造差别，判断一处变形缝的缝宽与盖缝做法是否正确。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 7.5,
+          "minutes": 75,
+          "prereqs": [
+            "平屋顶的排水组织"
+          ]
+        },
+        {
+          "chapter": "第7章 变形缝与建筑工业化",
+          "title": "装配式构件的连接节点",
+          "summary": "能说明预制构件在节点处的连接与后浇做法，判断装配式建筑在接缝防水与结构整体性上的关键部位。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 6.5,
+          "minutes": 70,
+          "prereqs": [
+            "幕墙的支撑与连接构造"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "建筑物理",
+      "points": [
+        {
+          "chapter": "第1章 建筑热工学基础",
+          "title": "传热的基本方式与热阻",
+          "summary": "能说明导热、对流与辐射三种传热方式，判断围护结构在冬季与夏季的主要得热或失热途径。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 7,
+          "minutes": 55,
+          "prereqs": []
+        },
+        {
+          "chapter": "第1章 建筑热工学基础",
+          "title": "围护结构的热工指标",
+          "summary": "能说明传热系数、热阻与热惰性指标的含义，判断一种墙体做法在保温与蓄热上的相对优劣。",
+          "importance": 2,
+          "difficulty": 1,
+          "weight": 5.5,
+          "minutes": 40,
+          "prereqs": [
+            "传热的基本方式与热阻"
+          ]
+        },
+        {
+          "chapter": "第2章 建筑保温与防潮",
+          "title": "外墙保温的构造做法",
+          "summary": "能说明外墙外保温、内保温与夹心保温的做法差别，判断各自在冷桥与施工上的适用条件。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 7,
+          "minutes": 55,
+          "prereqs": [
+            "传热的基本方式与热阻"
+          ]
+        },
+        {
+          "chapter": "第2章 建筑保温与防潮",
+          "title": "热桥的部位与处理",
+          "summary": "能指出热桥常见的部位与形成原因，判断墙角、圈梁与窗过梁处是否出现结露与附加热损失。",
+          "importance": 2,
+          "difficulty": 3,
+          "weight": 6.5,
+          "minutes": 70,
+          "prereqs": [
+            "外墙保温的构造做法"
+          ]
+        },
+        {
+          "chapter": "第2章 建筑保温与防潮",
+          "title": "建筑防潮与冷凝判断",
+          "summary": "能说明水蒸气渗透与冷凝的判断思路，判断围护结构构造层次排列是否会把水汽封在保温层内。",
+          "importance": 2,
+          "difficulty": 3,
+          "weight": 6,
+          "minutes": 70,
+          "prereqs": [
+            "传热的基本方式与热阻"
+          ]
+        },
+        {
+          "chapter": "第3章 建筑隔热与自然通风",
+          "title": "夏季隔热的主要途径",
+          "summary": "能说明遮阳、通风、屋面隔热与墙体热惰性对夏季隔热的作用，判断一间房间的主要过热原因。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5.5,
+          "minutes": 50,
+          "prereqs": [
+            "传热的基本方式与热阻"
+          ]
+        },
+        {
+          "chapter": "第3章 建筑隔热与自然通风",
+          "title": "自然通风的原理与组织",
+          "summary": "能说明热压与风压通风的原理，判断一个平面的开口位置与朝向是否能形成有效的穿堂通风。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 7,
+          "minutes": 55,
+          "prereqs": []
+        },
+        {
+          "chapter": "第3章 建筑隔热与自然通风",
+          "title": "建筑遮阳的形式与效果",
+          "summary": "能区分水平式、垂直式与综合式遮阳的适用朝向，判断一组窗口的遮阳构件是否遮挡了应有的冬季日照。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 4,
+          "minutes": 40,
+          "prereqs": [
+            "自然通风的原理与组织"
+          ]
+        },
+        {
+          "chapter": "第4章 建筑光学基础",
+          "title": "光的度量与基本光量",
+          "summary": "能说明光通量、照度、亮度与采光系数各自的含义与单位差别，判断一份采光数据描述的是哪一个光量。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 4.5,
+          "minutes": 35,
+          "prereqs": []
+        },
+        {
+          "chapter": "第4章 建筑光学基础",
+          "title": "建筑材料的光学性质",
+          "summary": "能说明材料对光的反射、透射与吸收特性，判断玻璃、涂料与饰面材料在采光与眩光上的表现。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 5,
+          "minutes": 40,
+          "prereqs": [
+            "光的度量与基本光量"
+          ]
+        },
+        {
+          "chapter": "第5章 天然采光设计",
+          "title": "侧窗与天窗的采光特点",
+          "summary": "能说明侧窗与天窗在采光均匀度与进深上的差别，判断一个房间的采光口形式与位置是否合适。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 7,
+          "minutes": 55,
+          "prereqs": [
+            "光的度量与基本光量"
+          ]
+        },
+        {
+          "chapter": "第5章 天然采光设计",
+          "title": "采光标准的判断与校核",
+          "summary": "能说明采光标准中采光系数与均匀度的判定方法，判断一个房间的采光是否达标及需要如何改善。",
+          "importance": 2,
+          "difficulty": 3,
+          "weight": 6,
+          "minutes": 70,
+          "prereqs": [
+            "侧窗与天窗的采光特点"
+          ]
+        },
+        {
+          "chapter": "第6章 建筑声学基础",
+          "title": "声音的传播与声压级",
+          "summary": "能说明声波传播、声压级与频率的关系，判断同一噪声源在不同距离与不同环境中的强弱变化。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 6.5,
+          "minutes": 55,
+          "prereqs": []
+        },
+        {
+          "chapter": "第6章 建筑声学基础",
+          "title": "混响时间的影响因素",
+          "summary": "能说明混响时间与房间容积、表面积及材料吸声量的关系，判断一个厅堂混响过长或过短的表现。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 7,
+          "minutes": 75,
+          "prereqs": [
+            "声音的传播与声压级"
+          ]
+        },
+        {
+          "chapter": "第7章 吸声、隔声与噪声控制",
+          "title": "吸声材料与吸声结构",
+          "summary": "能区分多孔吸声材料与共振吸声结构的作用频段，判断一间房间该在哪些部位布置吸声处理。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 6,
+          "minutes": 50,
+          "prereqs": [
+            "混响时间的影响因素"
+          ]
+        },
+        {
+          "chapter": "第7章 吸声、隔声与噪声控制",
+          "title": "空气声与撞击声的隔声",
+          "summary": "能说明空气声与撞击声各自的传播途径与对应的隔声措施，判断分户墙与楼板在实际使用中的隔声薄弱环节。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 5.5,
+          "minutes": 80,
+          "prereqs": [
+            "吸声材料与吸声结构"
+          ]
+        },
+        {
+          "chapter": "第7章 吸声、隔声与噪声控制",
+          "title": "城市噪声的控制措施",
+          "summary": "能说明城市噪声在规划、屏障与建筑布置三个层面的控制手段，判断一个住区的主要噪声干扰来源。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 4,
+          "minutes": 30,
+          "prereqs": [
+            "空气声与撞击声的隔声"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "建筑力学",
+      "points": [
+        {
+          "chapter": "第1章 静力学基础",
+          "title": "力的三要素与约束反力",
+          "summary": "能说明力的大小、方向、作用点与常见约束的反力特征，判断一个构件所受约束能否提供所需的反力方向。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 4.5,
+          "minutes": 35,
+          "prereqs": []
+        },
+        {
+          "chapter": "第1章 静力学基础",
+          "title": "受力分析与受力图",
+          "summary": "能取分离体画出受力图，判断受力图中是否漏画、多画或错画了约束反力与内力，并说明取分离体的取舍原则。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 6,
+          "minutes": 60,
+          "prereqs": [
+            "力的三要素与约束反力"
+          ]
+        },
+        {
+          "chapter": "第1章 静力学基础",
+          "title": "平面力系的平衡方程",
+          "summary": "能列平面一般力系的平衡方程求解支座反力，判断方程组是否可解、结果方向是否合理，并核对整体平衡条件。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 6.5,
+          "minutes": 75,
+          "prereqs": [
+            "受力分析与受力图"
+          ]
+        },
+        {
+          "chapter": "第1章 静力学基础",
+          "title": "支座类型与反力方向判断",
+          "summary": "能区分固定铰、可动铰与固定端支座的约束特点，判断结构在给定荷载下的反力个数与方向。",
+          "importance": 2,
+          "difficulty": 1,
+          "weight": 5.5,
+          "minutes": 35,
+          "prereqs": [
+            "力的三要素与约束反力"
+          ]
+        },
+        {
+          "chapter": "第2章 平面体系的几何组成",
+          "title": "几何不变体系与自由度",
+          "summary": "能用自由度计算公式判别体系的几何不变性，判断一个体系是否存在多余约束或缺少约束。",
+          "importance": 2,
+          "difficulty": 3,
+          "weight": 6,
+          "minutes": 80,
+          "prereqs": [
+            "支座类型与反力方向判断"
+          ]
+        },
+        {
+          "chapter": "第2章 平面体系的几何组成",
+          "title": "静定与超静定的判别",
+          "summary": "能区分静定与超静定结构的判别依据，判断一个结构的多余约束数目及其对内力分布的影响。",
+          "importance": 2,
+          "difficulty": 1,
+          "weight": 5.5,
+          "minutes": 40,
+          "prereqs": [
+            "几何不变体系与自由度"
+          ]
+        },
+        {
+          "chapter": "第3章 静定结构的内力分析",
+          "title": "静定梁的内力图绘制",
+          "summary": "能用截面法求梁的剪力与弯矩并绘制内力图，判断内力图的突变、极值与图形形状是否正确。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 8,
+          "minutes": 110,
+          "prereqs": [
+            "平面力系的平衡方程"
+          ]
+        },
+        {
+          "chapter": "第3章 静定结构的内力分析",
+          "title": "刚架内力图的绘制",
+          "summary": "能对刚架逐杆绘制弯矩、剪力与轴力图，判断节点处弯矩是否平衡、符号约定是否一致，并检查图形是否闭合。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 7,
+          "minutes": 95,
+          "prereqs": [
+            "静定梁的内力图绘制"
+          ]
+        },
+        {
+          "chapter": "第3章 静定结构的内力分析",
+          "title": "桁架杆件内力的节点法",
+          "summary": "能用节点法依次求桁架各杆轴力，判断零杆位置并说明桁架杆件受拉或受压的性质，指出解题顺序的安排。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5.5,
+          "minutes": 70,
+          "prereqs": [
+            "平面力系的平衡方程"
+          ]
+        },
+        {
+          "chapter": "第4章 梁的应力与变形",
+          "title": "梁的正应力与截面模量",
+          "summary": "能用正应力公式与截面模量计算梁的最大正应力，判断截面形式与高度对承载能力的提高作用及其原因。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 7,
+          "minutes": 60,
+          "prereqs": [
+            "静定梁的内力图绘制"
+          ]
+        },
+        {
+          "chapter": "第4章 梁的应力与变形",
+          "title": "梁的挠度与刚度控制",
+          "summary": "能说明梁的挠度与跨度、截面刚度的关系，判断按刚度控制设计时梁高与配筋应如何调整以及调整的限度。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 6.5,
+          "minutes": 70,
+          "prereqs": [
+            "梁的正应力与截面模量"
+          ]
+        },
+        {
+          "chapter": "第4章 梁的应力与变形",
+          "title": "剪应力与主应力判断",
+          "summary": "能说明矩形截面剪应力分布与主应力的方向，判断梁在支座附近与集中力作用处的薄弱部位及其破坏形式。",
+          "importance": 1,
+          "difficulty": 2,
+          "weight": 5,
+          "minutes": 45,
+          "prereqs": [
+            "梁的正应力与截面模量"
+          ]
+        },
+        {
+          "chapter": "第5章 压杆稳定",
+          "title": "压杆的临界力与长细比",
+          "summary": "能用欧拉公式说明压杆临界力与长细比的关系，判断一根柱在给定支承条件下属于强度破坏还是失稳破坏。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 6.5,
+          "minutes": 55,
+          "prereqs": [
+            "梁的正应力与截面模量"
+          ]
+        },
+        {
+          "chapter": "第5章 压杆稳定",
+          "title": "压杆稳定的加强措施",
+          "summary": "能说明减小计算长度、增大截面惯性矩等提高稳定性的措施，判断一根细长柱该优先采取哪种做法。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 3.5,
+          "minutes": 35,
+          "prereqs": [
+            "压杆的临界力与长细比"
+          ]
+        },
+        {
+          "chapter": "第6章 超静定结构初步",
+          "title": "位移法与力矩分配的概念",
+          "summary": "能说明位移法与力矩分配法的基本假定与计算步骤，判断一个连续梁用近似方法求解的适用性。",
+          "importance": 1,
+          "difficulty": 2,
+          "weight": 5.5,
+          "minutes": 70,
+          "prereqs": [
+            "静定梁的内力图绘制"
+          ]
+        },
+        {
+          "chapter": "第7章 建筑构件的受力性能",
+          "title": "受弯构件的配筋判断",
+          "summary": "能由受力性质判断受弯构件应如何配置受力钢筋与构造钢筋，判断配筋图中钢筋位置是否合理。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 4.5,
+          "minutes": 50,
+          "prereqs": [
+            "梁的正应力与截面模量"
+          ]
+        },
+        {
+          "chapter": "第7章 建筑构件的受力性能",
+          "title": "构件的强度刚度稳定校核",
+          "summary": "能对构件分别进行强度、刚度与稳定校核，判断一个构件在给定荷载下由哪一项控制设计。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 7,
+          "minutes": 85,
+          "prereqs": [
+            "梁的挠度与刚度控制",
+            "压杆的临界力与长细比"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "建筑结构",
+      "points": [
+        {
+          "chapter": "第1章 结构选型与设计原则",
+          "title": "建筑结构的类型与选型",
+          "summary": "能按材料与受力特点区分砌体、混凝土、钢与木结构，判断一个建筑在给定跨度与层数下宜选何种结构。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 5.5,
+          "minutes": 55,
+          "prereqs": []
+        },
+        {
+          "chapter": "第1章 结构选型与设计原则",
+          "title": "结构体系的受力特点比较",
+          "summary": "能比较框架、剪力墙、框架剪力墙与筒体体系的受力与变形特点，判断不同体系适用的高度范围。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5.5,
+          "minutes": 50,
+          "prereqs": [
+            "建筑结构的类型与选型"
+          ]
+        },
+        {
+          "chapter": "第1章 结构选型与设计原则",
+          "title": "结构布置的一般原则",
+          "summary": "能说明结构布置中规则、对称、传力直接的原则，判断一个平面布置是否存在扭转不利与传力间断。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 5,
+          "minutes": 40,
+          "prereqs": [
+            "建筑结构的类型与选型"
+          ]
+        },
+        {
+          "chapter": "第2章 荷载与结构设计方法",
+          "title": "荷载的分类与取值",
+          "summary": "能区分永久荷载、可变荷载与偶然荷载，判断给定构件的荷载取值应考虑哪些组合情况与不利布置方式。",
+          "importance": 3,
+          "difficulty": 1,
+          "weight": 5.5,
+          "minutes": 35,
+          "prereqs": []
+        },
+        {
+          "chapter": "第2章 荷载与结构设计方法",
+          "title": "极限状态设计表达式",
+          "summary": "能写出承载能力极限状态与正常使用极限状态的设计表达式，判断式中各分项系数的含义与取值方向。",
+          "importance": 2,
+          "difficulty": 3,
+          "weight": 6,
+          "minutes": 80,
+          "prereqs": [
+            "荷载的分类与取值"
+          ]
+        },
+        {
+          "chapter": "第2章 荷载与结构设计方法",
+          "title": "荷载效应组合的判断",
+          "summary": "能说明荷载效应组合的原则，判断一个构件在多种荷载同时作用时应取哪一种组合进行验算。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5.5,
+          "minutes": 65,
+          "prereqs": [
+            "极限状态设计表达式"
+          ]
+        },
+        {
+          "chapter": "第3章 混凝土结构构件",
+          "title": "钢筋混凝土受弯构件",
+          "summary": "能说明受弯构件适筋、超筋与少筋三种破坏的特征与原因，判断给定配筋率属于哪一种破坏形态及其危害。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 6.5,
+          "minutes": 90,
+          "prereqs": [
+            "荷载的分类与取值"
+          ]
+        },
+        {
+          "chapter": "第3章 混凝土结构构件",
+          "title": "受压构件的配筋构造",
+          "summary": "能说明受压构件的纵筋与箍筋构造要求，判断柱的配筋在最小配筋率与节点区是否满足规定。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5.5,
+          "minutes": 50,
+          "prereqs": [
+            "钢筋混凝土受弯构件"
+          ]
+        },
+        {
+          "chapter": "第3章 混凝土结构构件",
+          "title": "预应力混凝土的原理",
+          "summary": "能说明预应力混凝土施加预压力的原理与作用，判断预应力构件与普通钢筋混凝土构件在开裂上的差别。",
+          "importance": 2,
+          "difficulty": 3,
+          "weight": 5.5,
+          "minutes": 70,
+          "prereqs": [
+            "钢筋混凝土受弯构件"
+          ]
+        },
+        {
+          "chapter": "第4章 砌体结构",
+          "title": "砌体结构的受力与构造",
+          "summary": "能说明砌体抗压强度低、抗拉强度更低的受力特点，判断砌体房屋在哪些部位需要设置构造柱与圈梁。",
+          "importance": 1,
+          "difficulty": 2,
+          "weight": 5.5,
+          "minutes": 50,
+          "prereqs": [
+            "荷载的分类与取值"
+          ]
+        },
+        {
+          "chapter": "第4章 砌体结构",
+          "title": "砌体房屋的抗震构造措施",
+          "summary": "能说明砌体房屋抗震构造措施及其作用，判断一栋砖混房屋在整体性与延性上的薄弱环节。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5.5,
+          "minutes": 65,
+          "prereqs": [
+            "砌体结构的受力与构造"
+          ]
+        },
+        {
+          "chapter": "第5章 钢结构",
+          "title": "钢结构的连接方式",
+          "summary": "能区分焊接、螺栓与铆接的连接特点，判断钢结构中一种连接方式在受力与施工上的适用场合。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 5.5,
+          "minutes": 55,
+          "prereqs": []
+        },
+        {
+          "chapter": "第5章 钢结构",
+          "title": "钢构件的稳定问题",
+          "summary": "能说明钢构件整体稳定与局部稳定的概念，判断受压翼缘、腹板在什么情况下需要设置加劲肋。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5.5,
+          "minutes": 70,
+          "prereqs": [
+            "钢结构的连接方式"
+          ]
+        },
+        {
+          "chapter": "第6章 高层与大跨结构",
+          "title": "高层建筑的结构体系",
+          "summary": "能比较框架、剪力墙、框筒与筒中筒等高层结构体系，判断一栋高层建筑的结构选型依据。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 5.5,
+          "minutes": 80,
+          "prereqs": [
+            "结构体系的受力特点比较"
+          ]
+        },
+        {
+          "chapter": "第6章 高层与大跨结构",
+          "title": "大跨度结构的选型",
+          "summary": "能说明网架、网壳、悬索与拱等大跨结构的受力特点，判断一个体育馆屋面宜采用哪种体系。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 6,
+          "minutes": 70,
+          "prereqs": [
+            "高层建筑的结构体系"
+          ]
+        },
+        {
+          "chapter": "第7章 地基基础与抗震",
+          "title": "地基与基础的类型选择",
+          "summary": "能区分浅基础与深基础的主要类型，判断给定地基条件与上部荷载下应选择何种基础形式。",
+          "importance": 2,
+          "difficulty": 1,
+          "weight": 6.5,
+          "minutes": 40,
+          "prereqs": []
+        },
+        {
+          "chapter": "第7章 地基基础与抗震",
+          "title": "抗震设计的基本概念",
+          "summary": "能说明抗震设防的基本概念与概念设计的要点，判断一个结构在平面与竖向布置上的抗震不利因素。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 5.5,
+          "minutes": 80,
+          "prereqs": [
+            "地基与基础的类型选择"
+          ]
+        },
+        {
+          "chapter": "第7章 地基基础与抗震",
+          "title": "结构施工图的识读",
+          "summary": "能识读结构施工图中的构件编号、配筋标注与节点详图，判断图纸与建筑图在标高与洞口上是否对应。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 4,
+          "minutes": 35,
+          "prereqs": [
+            "地基与基础的类型选择"
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,879 @@
+{
+  "college": "商学院",
+  "major": "市场营销",
+  "batch": 1,
+  "courses": [
+    {
+      "name": "市场营销学",
+      "points": [
+        {
+          "chapter": "第1章 市场营销与市场营销学",
+          "title": "市场营销的内涵与核心概念",
+          "summary": "能界定市场营销与推销的区别，说明需要、欲望与需求的递进关系，并解释交换得以发生的条件。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 9,
+          "minutes": 45,
+          "prereqs": []
+        },
+        {
+          "chapter": "第1章 市场营销与市场营销学",
+          "title": "市场营销观念的演变",
+          "summary": "能按时间顺序区分生产观念、产品观念、推销观念、营销观念与社会营销观念的核心主张及适用背景。",
+          "importance": 2,
+          "difficulty": 1,
+          "weight": 3,
+          "minutes": 30,
+          "prereqs": []
+        },
+        {
+          "chapter": "第1章 市场营销与市场营销学",
+          "title": "顾客让渡价值与顾客满意",
+          "summary": "能拆解顾客让渡价值的四项构成，判断企业在提高让渡价值与提升顾客满意度上的不同着力点。",
+          "importance": 1,
+          "difficulty": 2,
+          "weight": 4,
+          "minutes": 55,
+          "prereqs": []
+        },
+        {
+          "chapter": "第2章 市场营销环境",
+          "title": "微观与宏观营销环境的构成",
+          "summary": "能区分微观环境中的供应者、中间商、顾客与公众，以及宏观环境中的人口、经济、技术与文化力量。",
+          "importance": 2,
+          "difficulty": 1,
+          "weight": 4,
+          "minutes": 25,
+          "prereqs": []
+        },
+        {
+          "chapter": "第2章 市场营销环境",
+          "title": "SWOT分析与营销对策组合",
+          "summary": "能依据内外部信息填出SWOT矩阵，识别优势劣势与机会威胁，并为四类组合分别给出可执行的营销对策。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 6,
+          "minutes": 70,
+          "prereqs": [
+            "微观与宏观营销环境的构成"
+          ]
+        },
+        {
+          "chapter": "第3章 消费者市场与购买行为",
+          "title": "消费者购买行为的影响因素",
+          "summary": "能从文化、社会、个人与心理四个层面解释同一款产品的购买差异，并判断哪类因素起主导作用。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5,
+          "minutes": 55,
+          "prereqs": []
+        },
+        {
+          "chapter": "第3章 消费者市场与购买行为",
+          "title": "消费者购买决策过程的五个阶段",
+          "summary": "能按问题认知、信息搜寻、方案评价、购买决策与购后行为五阶段还原一次真实购买，指出各阶段可介入的环节。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 6,
+          "minutes": 45,
+          "prereqs": [
+            "消费者购买行为的影响因素"
+          ]
+        },
+        {
+          "chapter": "第4章 组织市场与购买行为",
+          "title": "组织市场的特征与购买类型",
+          "summary": "能说明组织市场在购买者数量、需求派生性与购买程序上的特点，并区分直接重购、修正重购与新购。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 3,
+          "minutes": 30,
+          "prereqs": []
+        },
+        {
+          "chapter": "第5章 市场营销调研",
+          "title": "市场营销调研的流程与方法",
+          "summary": "能按确定问题、设计调研、收集数据、分析结果到提交报告的顺序安排调研，并为不同问题选择合适方法。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 4,
+          "minutes": 35,
+          "prereqs": []
+        },
+        {
+          "chapter": "第6章 目标市场营销战略",
+          "title": "市场细分的依据与有效条件",
+          "summary": "能选用地理、人口、心理与行为变量划分细分市场，并用可衡量、足量、可进入、可区分与可操作五条标准筛掉无效细分。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 6,
+          "minutes": 45,
+          "prereqs": [
+            "市场营销调研的流程与方法"
+          ]
+        },
+        {
+          "chapter": "第6章 目标市场营销战略",
+          "title": "目标市场选择策略的比较",
+          "summary": "能比较无差异、差异性与集中性营销的适用条件与风险，并结合企业资源与竞争格局作出选择。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5,
+          "minutes": 50,
+          "prereqs": [
+            "市场细分的依据与有效条件"
+          ]
+        },
+        {
+          "chapter": "第6章 目标市场营销战略",
+          "title": "市场定位的步骤与差异化策略",
+          "summary": "能画出感知定位图找出空档，说明定位的三步流程，并选择产品、服务、人员或形象差异化的具体路径。",
+          "importance": 2,
+          "difficulty": 3,
+          "weight": 6,
+          "minutes": 75,
+          "prereqs": [
+            "目标市场选择策略的比较"
+          ]
+        },
+        {
+          "chapter": "第7章 产品策略",
+          "title": "产品整体概念与产品组合决策",
+          "summary": "能用核心、形式、期望、附加与潜在五个层次分析产品，并用宽度、长度、深度与关联度描述产品组合。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 4,
+          "minutes": 25,
+          "prereqs": []
+        },
+        {
+          "chapter": "第7章 产品策略",
+          "title": "产品生命周期阶段与营销策略",
+          "summary": "能判断产品处于导入、成长、成熟还是衰退期，并给出与之匹配的价格、渠道与促销组合。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5,
+          "minutes": 50,
+          "prereqs": [
+            "产品整体概念与产品组合决策"
+          ]
+        },
+        {
+          "chapter": "第7章 产品策略",
+          "title": "品牌资产构成与品牌策略选择",
+          "summary": "能说明品牌知名、感知质量、品牌联想与忠诚四类资产的来源，并比较制造商品牌、中间商品牌与品牌延伸的取舍。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 4,
+          "minutes": 55,
+          "prereqs": [
+            "产品整体概念与产品组合决策"
+          ]
+        },
+        {
+          "chapter": "第8章 定价策略",
+          "title": "成本导向与需求导向定价方法",
+          "summary": "能完成成本加成与目标收益定价的计算，说明变动成本定价的适用边界，并识别两种导向的定价风险。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 6,
+          "minutes": 65,
+          "prereqs": []
+        },
+        {
+          "chapter": "第8章 定价策略",
+          "title": "需求价格弹性与价格调整决策",
+          "summary": "能由弹性系数判断提价或降价对总收益的影响，并分析竞争者反应与消费者心理对调价方案的制约。",
+          "importance": 2,
+          "difficulty": 3,
+          "weight": 5,
+          "minutes": 70,
+          "prereqs": [
+            "成本导向与需求导向定价方法"
+          ]
+        },
+        {
+          "chapter": "第9章 分销渠道策略",
+          "title": "分销渠道的层级结构与中间商",
+          "summary": "能画出零级到三级的渠道结构，说明批发商、零售商与代理商的功能差异及渠道长度的选择依据。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 3,
+          "minutes": 35,
+          "prereqs": []
+        },
+        {
+          "chapter": "第9章 分销渠道策略",
+          "title": "渠道冲突的类型与化解方式",
+          "summary": "能区分水平、垂直与多渠道冲突的成因，并用目标共享、区域划分、渠道权力与退出机制设计化解方案。",
+          "importance": 2,
+          "difficulty": 3,
+          "weight": 5,
+          "minutes": 65,
+          "prereqs": [
+            "分销渠道的层级结构与中间商"
+          ]
+        },
+        {
+          "chapter": "第10章 促销策略",
+          "title": "整合营销传播与促销组合决策",
+          "summary": "能按受众与目标搭配广告、人员推销、销售促进、公共关系与直复营销，并说明整合传播的一致性原则。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 7,
+          "minutes": 70,
+          "prereqs": [
+            "消费者购买决策过程的五个阶段"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "管理学",
+      "points": [
+        {
+          "chapter": "第1章 管理与管理者",
+          "title": "管理的四大职能与管理者角色",
+          "summary": "能说明计划、组织、领导与控制四项职能的衔接关系，并对应管理者在信息、人际与决策三类角色中的行为。",
+          "importance": 3,
+          "difficulty": 1,
+          "weight": 12,
+          "minutes": 25,
+          "prereqs": []
+        },
+        {
+          "chapter": "第1章 管理与管理者",
+          "title": "管理者的技能结构与层级差异",
+          "summary": "能判断不同管理层级对技术、人际与概念技能的需求差异，并解释为何高层管理者更依赖概念技能。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 3,
+          "minutes": 30,
+          "prereqs": [
+            "管理的四大职能与管理者角色"
+          ]
+        },
+        {
+          "chapter": "第2章 管理理论的演进",
+          "title": "古典管理理论的代表人物与主张",
+          "summary": "能比较泰罗的科学管理、法约尔的一般管理理论与韦伯的官僚制在研究对象与核心主张上的差别。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 4,
+          "minutes": 35,
+          "prereqs": []
+        },
+        {
+          "chapter": "第2章 管理理论的演进",
+          "title": "行为科学理论与人际关系学说",
+          "summary": "能说明霍桑试验的主要结论，并区分人际关系学说与科学管理在人性假设与关注点上的不同出发点。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 3,
+          "minutes": 25,
+          "prereqs": [
+            "古典管理理论的代表人物与主张"
+          ]
+        },
+        {
+          "chapter": "第3章 决策与决策方法",
+          "title": "决策的类型与理性决策过程",
+          "summary": "能区分程序化与非程序化决策，并按识别问题、确定目标、拟定方案、比较选择与实施反馈的顺序推进决策。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 12,
+          "minutes": 50,
+          "prereqs": []
+        },
+        {
+          "chapter": "第3章 决策与决策方法",
+          "title": "不确定型决策的常用准则",
+          "summary": "能用乐观、悲观、折中与最小后悔值准则处理不确定型决策，并算出各方案在不同准则下的选择结果。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 6,
+          "minutes": 75,
+          "prereqs": [
+            "决策的类型与理性决策过程"
+          ]
+        },
+        {
+          "chapter": "第4章 计划与目标管理",
+          "title": "计划的性质与编制步骤",
+          "summary": "能说明计划的预见性与可行性要求，并按估量机会、设定目标、确定前提、拟定与选择方案的步骤编制计划。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5,
+          "minutes": 45,
+          "prereqs": [
+            "管理的四大职能与管理者角色"
+          ]
+        },
+        {
+          "chapter": "第4章 计划与目标管理",
+          "title": "目标管理的过程与优缺点",
+          "summary": "能描述目标管理的目标设定、过程授权与成果评价环节，并判断其在目标模糊或环境剧变时的局限。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5,
+          "minutes": 50,
+          "prereqs": [
+            "计划的性质与编制步骤"
+          ]
+        },
+        {
+          "chapter": "第4章 计划与目标管理",
+          "title": "组织战略的层次与战略选择",
+          "summary": "能区分公司层、业务层与职能层战略的内容，并用增长、稳定与收缩战略匹配不同的经营态势。",
+          "importance": 2,
+          "difficulty": 3,
+          "weight": 5,
+          "minutes": 75,
+          "prereqs": [
+            "计划的性质与编制步骤"
+          ]
+        },
+        {
+          "chapter": "第5章 组织设计与组织结构",
+          "title": "管理幅度与管理层次的确定",
+          "summary": "能依据管理幅度与管理层次的反比关系推算组织层级，并说明幅度受工作性质与授权程度影响的原因。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 6,
+          "minutes": 65,
+          "prereqs": [
+            "管理的四大职能与管理者角色"
+          ]
+        },
+        {
+          "chapter": "第5章 组织设计与组织结构",
+          "title": "组织结构类型与适用条件",
+          "summary": "能比较直线制、职能制、事业部制与矩阵制的优缺点，并为不同规模与业务复杂度的组织选出结构。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 6,
+          "minutes": 50,
+          "prereqs": [
+            "管理幅度与管理层次的确定"
+          ]
+        },
+        {
+          "chapter": "第5章 组织设计与组织结构",
+          "title": "组织设计中的集权与分权",
+          "summary": "能说明影响集权与分权程度的因素，并区分制度分权与授权两种方式在决策权配置上的作用。",
+          "importance": 2,
+          "difficulty": 3,
+          "weight": 5,
+          "minutes": 75,
+          "prereqs": [
+            "组织结构类型与适用条件"
+          ]
+        },
+        {
+          "chapter": "第6章 人力资源管理",
+          "title": "人力资源规划与人员甄选",
+          "summary": "能按岗位分析、人力规划、招聘甄选与配置的流程安排用人，并说明结构化面试相对非结构化的优势。",
+          "importance": 2,
+          "difficulty": 1,
+          "weight": 4,
+          "minutes": 25,
+          "prereqs": []
+        },
+        {
+          "chapter": "第7章 领导与激励",
+          "title": "领导权力来源与领导风格理论",
+          "summary": "能说明法定权、奖赏权、强制权、专长权与参照权的来源，并比较特质、行为与权变领导理论的关注点。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5,
+          "minutes": 50,
+          "prereqs": [
+            "管理者的技能结构与层级差异"
+          ]
+        },
+        {
+          "chapter": "第7章 领导与激励",
+          "title": "内容型与过程型激励理论比较",
+          "summary": "能对比需要层次、双因素与成就需要理论以及期望、公平与强化理论，指出各自可解释的管理现象。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 6,
+          "minutes": 75,
+          "prereqs": [
+            "领导权力来源与领导风格理论"
+          ]
+        },
+        {
+          "chapter": "第8章 沟通与控制",
+          "title": "沟通的障碍与改善途径",
+          "summary": "能识别语言、过滤、情绪与结构因素造成的沟通障碍，并给出上行、下行与横向沟通的改善措施。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 4,
+          "minutes": 25,
+          "prereqs": []
+        },
+        {
+          "chapter": "第8章 沟通与控制",
+          "title": "控制过程与控制类型",
+          "summary": "能按确立标准、衡量绩效与纠正偏差三步实施控制，并区分前馈、同期与反馈控制的适用时机。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5,
+          "minutes": 50,
+          "prereqs": [
+            "计划的性质与编制步骤"
+          ]
+        },
+        {
+          "chapter": "第9章 组织变革与创新",
+          "title": "组织变革的阻力与化解",
+          "summary": "能分析组织变革中来自个体与组织的阻力来源，并用沟通、参与、支持与强制等策略推进变革。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 4,
+          "minutes": 35,
+          "prereqs": [
+            "沟通的障碍与改善途径"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "会计学",
+      "points": [
+        {
+          "chapter": "第1章 会计基本概念与会计要素",
+          "title": "会计的基本假设与信息质量要求",
+          "summary": "能说明会计主体、持续经营、会计分期与货币计量四项假设的作用，并判断可靠性、相关性等质量要求的取舍。",
+          "importance": 2,
+          "difficulty": 1,
+          "weight": 5,
+          "minutes": 25,
+          "prereqs": []
+        },
+        {
+          "chapter": "第1章 会计基本概念与会计要素",
+          "title": "会计要素的确认与计量属性",
+          "summary": "能按资产、负债、所有者权益、收入、费用与利润的定义确认业务归属，并比较历史成本与公允价值计量。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 6,
+          "minutes": 50,
+          "prereqs": [
+            "会计的基本假设与信息质量要求"
+          ]
+        },
+        {
+          "chapter": "第1章 会计基本概念与会计要素",
+          "title": "会计等式与业务对等式的影响",
+          "summary": "能写出扩展会计等式，判断九类经济业务发生后等式两边各项目的增减变动，并说明等式始终平衡的原因。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 6,
+          "minutes": 75,
+          "prereqs": [
+            "会计要素的确认与计量属性"
+          ]
+        },
+        {
+          "chapter": "第2章 会计科目与借贷记账法",
+          "title": "借贷记账法的记账规则",
+          "summary": "能按有借必有贷、借贷必相等登记各类账户，并说明资产、负债、所有者权益与损益类账户的方向差异。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 12,
+          "minutes": 45,
+          "prereqs": [
+            "会计要素的确认与计量属性"
+          ]
+        },
+        {
+          "chapter": "第2章 会计科目与借贷记账法",
+          "title": "试算平衡的原理与局限",
+          "summary": "能编制本期发生额与余额试算平衡表，并指出漏记、重记与方向相反等错误无法被试算平衡发现的原因。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 3,
+          "minutes": 30,
+          "prereqs": [
+            "借贷记账法的记账规则"
+          ]
+        },
+        {
+          "chapter": "第3章 制造业主要经济业务的核算",
+          "title": "材料采购与应付账款的核算",
+          "summary": "能核算材料买价、运杂费与增值税进项，结转材料成本差异，并处理预付与赊购业务的账务。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 6,
+          "minutes": 55,
+          "prereqs": [
+            "借贷记账法的记账规则"
+          ]
+        },
+        {
+          "chapter": "第3章 制造业主要经济业务的核算",
+          "title": "生产成本的归集与分配",
+          "summary": "能归集直接材料、直接人工与制造费用，并按工时或定额比例分配制造费用，计算完工与在产品成本。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 10,
+          "minutes": 65,
+          "prereqs": [
+            "材料采购与应付账款的核算"
+          ]
+        },
+        {
+          "chapter": "第3章 制造业主要经济业务的核算",
+          "title": "销售收入的确认与结转成本",
+          "summary": "能按控制权转移判断收入确认时点，编制确认收入、结转成本与结算货款的会计分录，核对毛利构成。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 6,
+          "minutes": 70,
+          "prereqs": [
+            "生产成本的归集与分配"
+          ]
+        },
+        {
+          "chapter": "第3章 制造业主要经济业务的核算",
+          "title": "期间费用的归集与结转",
+          "summary": "能区分销售费用、管理费用与财务费用的核算内容，说明各项费用的发生与期末结转本年利润的处理。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 4,
+          "minutes": 35,
+          "prereqs": [
+            "销售收入的确认与结转成本"
+          ]
+        },
+        {
+          "chapter": "第3章 制造业主要经济业务的核算",
+          "title": "利润形成与利润分配的核算",
+          "summary": "能按营业利润、利润总额与净利润的层次计算利润，并编制计提所得税、提取盈余公积与分配股利的处理。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5,
+          "minutes": 45,
+          "prereqs": [
+            "销售收入的确认与结转成本",
+            "期间费用的归集与结转"
+          ]
+        },
+        {
+          "chapter": "第4章 会计凭证与会计账簿",
+          "title": "会计凭证的种类与填制要求",
+          "summary": "能区分原始凭证与记账凭证的种类，说明填制与审核的要点，以及发现错误凭证后的更正与补办方式。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 4,
+          "minutes": 30,
+          "prereqs": []
+        },
+        {
+          "chapter": "第4章 会计凭证与会计账簿",
+          "title": "账簿的种类与错账更正方法",
+          "summary": "能按用途区分序时账、分类账与备查账，并对划线更正、红字更正与补充登记三种方法选择适用情形。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 4,
+          "minutes": 35,
+          "prereqs": [
+            "会计凭证的种类与填制要求"
+          ]
+        },
+        {
+          "chapter": "第5章 财产清查与期末账项调整",
+          "title": "银行存款余额调节表的编制",
+          "summary": "能识别企业与银行之间的未达账项，编制银行存款余额调节表，并由此判断账面记录是否存在差错。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 4,
+          "minutes": 25,
+          "prereqs": [
+            "账簿的种类与错账更正方法"
+          ]
+        },
+        {
+          "chapter": "第5章 财产清查与期末账项调整",
+          "title": "期末账项调整的四类业务",
+          "summary": "能处理应计收入、应计费用、预收收入与预付费用四类调整事项，并说明权责发生制对报表数字的影响。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 7,
+          "minutes": 70,
+          "prereqs": [
+            "会计等式与业务对等式的影响"
+          ]
+        },
+        {
+          "chapter": "第6章 财务报表编制",
+          "title": "资产负债表的项目填列方法",
+          "summary": "能说明资产负债表的结构与平衡关系，并按总账余额、明细余额分析及备抵项目净额三种方式填列项目。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5,
+          "minutes": 55,
+          "prereqs": [
+            "期末账项调整的四类业务"
+          ]
+        },
+        {
+          "chapter": "第6章 财务报表编制",
+          "title": "利润表的编制与利润层次",
+          "summary": "能按营业利润、利润总额与净利润三个层次编制利润表，并说明各层次之间的加减项目与列示顺序。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5,
+          "minutes": 45,
+          "prereqs": [
+            "期末账项调整的四类业务"
+          ]
+        },
+        {
+          "chapter": "第7章 财务报表分析",
+          "title": "偿债能力与营运能力指标计算",
+          "summary": "能计算流动比率、速动比率、资产负债率与存货周转率，并依据计算结果判断短期与长期偿债风险。",
+          "importance": 2,
+          "difficulty": 3,
+          "weight": 5,
+          "minutes": 70,
+          "prereqs": [
+            "利润表的编制与利润层次",
+            "资产负债表的项目填列方法"
+          ]
+        },
+        {
+          "chapter": "第8章 会计规范与内部控制",
+          "title": "会计规范体系与内部控制要素",
+          "summary": "能说明会计法、会计准则与会计制度的层级关系，并列出内部控制五要素及其在业务流程中的落点。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 3,
+          "minutes": 35,
+          "prereqs": [
+            "会计的基本假设与信息质量要求"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "统计学",
+      "points": [
+        {
+          "chapter": "第1章 统计总体与统计指标",
+          "title": "统计总体、单位与标志的分类",
+          "summary": "能界定总体与总体单位，区分品质标志与数量标志、指标与标志，并判断一个研究对象的统计边界。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 5,
+          "minutes": 25,
+          "prereqs": []
+        },
+        {
+          "chapter": "第2章 统计调查与统计整理",
+          "title": "统计调查方式与调查方案设计",
+          "summary": "能比较普查、抽样调查、典型调查与专项调查的适用场合，并写出调查目的、对象、项目与时间方案。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 5,
+          "minutes": 30,
+          "prereqs": [
+            "统计总体、单位与标志的分类"
+          ]
+        },
+        {
+          "chapter": "第2章 统计调查与统计整理",
+          "title": "分组标志选择与组距式分组",
+          "summary": "能选定分组标志，按组数、组距与组限编制组距数列，并处理开口组与重叠组限的归属问题。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 12,
+          "minutes": 75,
+          "prereqs": [
+            "统计调查方式与调查方案设计"
+          ]
+        },
+        {
+          "chapter": "第2章 统计调查与统计整理",
+          "title": "频数分布的类型与编制步骤",
+          "summary": "能编制频数分布表并绘制直方图与折线图，据此判断分布形态属于钟形、U 形还是 J 形。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 4,
+          "minutes": 25,
+          "prereqs": [
+            "分组标志选择与组距式分组"
+          ]
+        },
+        {
+          "chapter": "第3章 总量指标与相对指标",
+          "title": "总量指标与相对指标的计算",
+          "summary": "能计算结构、比较、强度与动态相对指标，并说明不同相对指标对分子分母可比性的要求。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 4,
+          "minutes": 30,
+          "prereqs": [
+            "统计总体、单位与标志的分类"
+          ]
+        },
+        {
+          "chapter": "第4章 平均指标与变异指标",
+          "title": "算术平均数的计算与性质",
+          "summary": "能按未分组与分组资料计算算术平均数，说明各变量值与平均数离差之和为零的性质及加权选择。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5,
+          "minutes": 55,
+          "prereqs": [
+            "频数分布的类型与编制步骤"
+          ]
+        },
+        {
+          "chapter": "第4章 平均指标与变异指标",
+          "title": "调和平均数与几何平均数的适用",
+          "summary": "能判断在已知各组标志值与总量时用调和平均、在计算平均发展速度时用几何平均的理由。",
+          "importance": 1,
+          "difficulty": 2,
+          "weight": 4,
+          "minutes": 45,
+          "prereqs": [
+            "算术平均数的计算与性质"
+          ]
+        },
+        {
+          "chapter": "第4章 平均指标与变异指标",
+          "title": "中位数与众数的确定",
+          "summary": "能由未分组资料与组距数列确定中位数与众数的位置与数值，并说明二者不受极端值影响的特点。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 4,
+          "minutes": 50,
+          "prereqs": [
+            "频数分布的类型与编制步骤"
+          ]
+        },
+        {
+          "chapter": "第4章 平均指标与变异指标",
+          "title": "标准差与变异系数的比较",
+          "summary": "能计算方差与标准差，并在平均水平或计量单位不同的数列之间用变异系数比较离散程度。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 8,
+          "minutes": 75,
+          "prereqs": [
+            "算术平均数的计算与性质"
+          ]
+        },
+        {
+          "chapter": "第5章 抽样推断",
+          "title": "抽样误差与抽样平均误差",
+          "summary": "能区分登记性误差与代表性误差，计算重复与不重复抽样下的平均误差，并说明其与样本量的关系。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 6,
+          "minutes": 45,
+          "prereqs": [
+            "统计总体、单位与标志的分类"
+          ]
+        },
+        {
+          "chapter": "第5章 抽样推断",
+          "title": "区间估计与样本量的确定",
+          "summary": "能由样本均值与平均误差构造总体均值的置信区间，并据允许误差与可靠程度反推必要样本单位数。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 7,
+          "minutes": 70,
+          "prereqs": [
+            "抽样误差与抽样平均误差"
+          ]
+        },
+        {
+          "chapter": "第5章 抽样推断",
+          "title": "假设检验的基本步骤与两类错误",
+          "summary": "能写出原假设与备择假设，说明显著性水平与拒绝域的确定，并解释两类错误此消彼长的取舍关系。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 6,
+          "minutes": 55,
+          "prereqs": [
+            "区间估计与样本量的确定"
+          ]
+        },
+        {
+          "chapter": "第6章 时间数列分析",
+          "title": "发展水平与平均发展水平的计算",
+          "summary": "能由时期数列与时点数列计算平均发展水平，并说明首末折半法与间隔不等时的处理差别。",
+          "importance": 2,
+          "difficulty": 1,
+          "weight": 4,
+          "minutes": 25,
+          "prereqs": []
+        },
+        {
+          "chapter": "第6章 时间数列分析",
+          "title": "环比与定基发展速度的关系",
+          "summary": "能换算环比与定基发展速度，说明两者在基期是否固定上的差别，并由发展速度推导增长速度。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 3,
+          "minutes": 30,
+          "prereqs": [
+            "发展水平与平均发展水平的计算"
+          ]
+        },
+        {
+          "chapter": "第6章 时间数列分析",
+          "title": "平均增长速度与趋势外推",
+          "summary": "能由平均发展速度减一求平均增长速度，并用最小平方法拟合直线趋势方程做短期外推预测。",
+          "importance": 2,
+          "difficulty": 3,
+          "weight": 5,
+          "minutes": 75,
+          "prereqs": [
+            "环比与定基发展速度的关系"
+          ]
+        },
+        {
+          "chapter": "第7章 统计指数与因素分析",
+          "title": "综合指数的编制与同度量因素",
+          "summary": "能编制数量指标与质量指标综合指数，说明同度量因素固定在报告期或基期所带来的不同结果。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 6,
+          "minutes": 45,
+          "prereqs": [
+            "总量指标与相对指标的计算"
+          ]
+        },
+        {
+          "chapter": "第7章 统计指数与因素分析",
+          "title": "因素分析法的连环替代",
+          "summary": "能按连环替代法测定各因素对总量指标变动的影响方向和程度，并保证各因素影响额之和等于总差额。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 6,
+          "minutes": 70,
+          "prereqs": [
+            "综合指数的编制与同度量因素"
+          ]
+        },
+        {
+          "chapter": "第8章 相关与回归分析",
+          "title": "相关系数与一元回归方程",
+          "summary": "能由相关系数判断线性相关的方向与强弱，用最小二乘法估计一元回归方程，并据方程做点预测。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 6,
+          "minutes": 55,
+          "prereqs": [
+            "标准差与变异系数的比较"
+          ]
+        }
+      ]
+    }
+  ]
+}

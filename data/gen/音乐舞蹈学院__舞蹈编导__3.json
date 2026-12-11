@@ -1,0 +1,387 @@
+{
+  "college": "音乐舞蹈学院",
+  "major": "舞蹈编导",
+  "batch": 3,
+  "courses": [
+    {
+      "name": "舞美与灯光设计",
+      "points": [
+        {
+          "chapter": "第1章 舞台空间与舞美职能",
+          "title": "舞美在作品中的职能分工",
+          "summary": "能说明布景、服装、灯光与道具各自承担什么，判断舞美是否只被当成装饰，并说明舞美介入创作的时机。",
+          "importance": 3,
+          "difficulty": 1,
+          "weight": 7.3,
+          "minutes": 40,
+          "prereqs": []
+        },
+        {
+          "chapter": "第1章 舞台空间与舞美职能",
+          "title": "舞台空间的三维划分",
+          "summary": "能按表演区、支点区与后区划分舞台空间，说明各区在观演关系中的作用，判断调度是否挤在同一区域。",
+          "importance": 2,
+          "difficulty": 1,
+          "weight": 5.2,
+          "minutes": 32,
+          "prereqs": [
+            "舞美在作品中的职能分工"
+          ]
+        },
+        {
+          "chapter": "第1章 舞台空间与舞美职能",
+          "title": "镜框式舞台的观演关系",
+          "summary": "能说明镜框式舞台的视线限制，判断布景高度与观众视线之间的配合关系，指出前排遮挡的处理办法。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 6.3,
+          "minutes": 51,
+          "prereqs": [
+            "舞台空间的三维划分"
+          ]
+        },
+        {
+          "chapter": "第2章 布景与道具设计",
+          "title": "布景的写实与写意选择",
+          "summary": "能比较写实与写意布景的表达效果，按作品风格作出选择并说明理由，判断布景是否抢了身体的表现。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 8.3,
+          "minutes": 60,
+          "prereqs": []
+        },
+        {
+          "chapter": "第2章 布景与道具设计",
+          "title": "道具的功能与体量控制",
+          "summary": "能判断道具在动作中的功能，说明体量与重量如何影响演员的调度范围，指出道具摆放位置的安全距离。",
+          "importance": 2,
+          "difficulty": 1,
+          "weight": 5.2,
+          "minutes": 32,
+          "prereqs": [
+            "布景的写实与写意选择"
+          ]
+        },
+        {
+          "chapter": "第2章 布景与道具设计",
+          "title": "布景迁换的可行性",
+          "summary": "能设计可快速迁换的布景方案，判断换景时间是否会影响段落之间的衔接，说明暗场迁换的风险控制。",
+          "importance": 1,
+          "difficulty": 3,
+          "weight": 5.2,
+          "minutes": 64,
+          "prereqs": [
+            "道具的功能与体量控制"
+          ]
+        },
+        {
+          "chapter": "第3章 服装与化妆造型",
+          "title": "服装对动作的制约",
+          "summary": "能说明服装的重量、开合与面料如何限制动作，并据此调整设计，判断裙摆与袖长对旋转托举的影响。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 8.3,
+          "minutes": 60,
+          "prereqs": [
+            "布景的写实与写意选择"
+          ]
+        },
+        {
+          "chapter": "第3章 服装与化妆造型",
+          "title": "化妆造型与角色定位",
+          "summary": "能用造型元素区分角色身份，判断造型是否与作品的时代和气质相符，指出过度装饰造成的辨识困难。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 3.1,
+          "minutes": 24,
+          "prereqs": []
+        },
+        {
+          "chapter": "第3章 服装与化妆造型",
+          "title": "服装色彩与灯光的叠加",
+          "summary": "能预判服装色彩在灯光下的变化，说明同色系叠加导致画面失色的原因，并给出换色或补光的处理。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 9.4,
+          "minutes": 92,
+          "prereqs": [
+            "服装对动作的制约",
+            "化妆造型与角色定位"
+          ]
+        },
+        {
+          "chapter": "第4章 灯光的基本属性",
+          "title": "灯光的亮度与照度感受",
+          "summary": "能说明亮度变化如何改变观众的空间感受，判断全场均匀照明的问题，指出明暗对比该用在哪一段。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 6.3,
+          "minutes": 51,
+          "prereqs": [
+            "服装色彩与灯光的叠加"
+          ]
+        },
+        {
+          "chapter": "第4章 灯光的基本属性",
+          "title": "光色的冷暖与情绪",
+          "summary": "能用冷暖光色区分段落情绪，说明色温变化对演员肤色还原的影响，判断冷光过量造成的脸色发青。",
+          "importance": 2,
+          "difficulty": 1,
+          "weight": 5.2,
+          "minutes": 32,
+          "prereqs": [
+            "灯光的亮度与照度感受"
+          ]
+        },
+        {
+          "chapter": "第5章 灯位与色彩运用",
+          "title": "光位与立体感塑造",
+          "summary": "能通过面光、侧光与逆光塑造立体感，判断平光造成的人像扁平问题，说明逆光轮廓的强度控制。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 8.3,
+          "minutes": 60,
+          "prereqs": [
+            "光色的冷暖与情绪"
+          ]
+        },
+        {
+          "chapter": "第5章 灯位与色彩运用",
+          "title": "色光的混合与滤色",
+          "summary": "能说明色光混合与颜料混合的差别，判断叠加后出现灰浊的原因，指出滤色片选择与亮度补偿的关系。",
+          "importance": 2,
+          "difficulty": 3,
+          "weight": 7.3,
+          "minutes": 78,
+          "prereqs": [
+            "光位与立体感塑造"
+          ]
+        },
+        {
+          "chapter": "第5章 灯位与色彩运用",
+          "title": "追光与舞台焦点控制",
+          "summary": "能用追光引导观众视线，判断追光跟随时出现的光斑抖动与脱焦问题，说明追光与定点光的配合。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 3.1,
+          "minutes": 24,
+          "prereqs": [
+            "色光的混合与滤色"
+          ]
+        },
+        {
+          "chapter": "第6章 舞美与舞蹈的合成",
+          "title": "灯光变化的编排逻辑",
+          "summary": "能按音乐与动作节点编排灯光变化，判断切换过早或过晚造成的断裂，说明渐变与切变的选用条件。",
+          "importance": 1,
+          "difficulty": 3,
+          "weight": 5.2,
+          "minutes": 64,
+          "prereqs": [
+            "追光与舞台焦点控制"
+          ]
+        },
+        {
+          "chapter": "第6章 舞美与舞蹈的合成",
+          "title": "舞美合成的联排校对",
+          "summary": "能在联排中校对布景、服装与灯光的配合，列出需要修改的清单与优先级，判断哪些问题必须当场定案。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 6.3,
+          "minutes": 51,
+          "prereqs": [
+            "色光的混合与滤色",
+            "追光与舞台焦点控制"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "中外舞蹈史",
+      "points": [
+        {
+          "chapter": "第1章 原始舞蹈与巫仪",
+          "title": "原始舞蹈的巫术功能",
+          "summary": "能说明原始舞蹈在祭祀、狩猎与生殖崇拜中的功能，判断它与表演艺术的差别，指出功能与形式的对应关系。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 3.1,
+          "minutes": 24,
+          "prereqs": []
+        },
+        {
+          "chapter": "第1章 原始舞蹈与巫仪",
+          "title": "岩画与文物中的舞蹈形象",
+          "summary": "能从岩画与陶器纹样辨认舞蹈姿态，说明图像材料在解读上的局限，判断哪些推论只能停在推测层面。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 6.3,
+          "minutes": 51,
+          "prereqs": [
+            "原始舞蹈的巫术功能"
+          ]
+        },
+        {
+          "chapter": "第2章 中国古代乐舞",
+          "title": "周代雅乐的礼制功能",
+          "summary": "能说明雅乐与礼制的关系，判断乐舞在等级秩序中承担的具体作用，指出雅乐在后世失传的主要原因。",
+          "importance": 2,
+          "difficulty": 1,
+          "weight": 5.2,
+          "minutes": 32,
+          "prereqs": [
+            "原始舞蹈的巫术功能"
+          ]
+        },
+        {
+          "chapter": "第2章 中国古代乐舞",
+          "title": "汉唐乐舞的交流特征",
+          "summary": "能举例说明汉唐乐舞吸收外来乐舞的路径，判断交流对风格形成的影响，指出传入与本土化的先后顺序。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 9.4,
+          "minutes": 92,
+          "prereqs": [
+            "周代雅乐的礼制功能"
+          ]
+        },
+        {
+          "chapter": "第2章 中国古代乐舞",
+          "title": "宋代队舞的结构特点",
+          "summary": "能说明宋代队舞的分段结构与角色设置，判断它与情节性舞剧的区别，指出队舞中叙事成分的限度。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 3.1,
+          "minutes": 24,
+          "prereqs": []
+        },
+        {
+          "chapter": "第2章 中国古代乐舞",
+          "title": "戏曲舞蹈的身段来源",
+          "summary": "能说明戏曲身段对舞蹈语汇的贡献，判断戏曲与纯舞蹈在表意方式上的差异，指出身段被移植后的变形。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 6.3,
+          "minutes": 51,
+          "prereqs": [
+            "汉唐乐舞的交流特征"
+          ]
+        },
+        {
+          "chapter": "第3章 西方芭蕾的形成与流派",
+          "title": "宫廷芭蕾的形成条件",
+          "summary": "能说明宫廷礼仪与贵族趣味如何促成芭蕾，判断其动作规范的来源，指出宫廷舞与剧场芭蕾的衔接环节。",
+          "importance": 3,
+          "difficulty": 1,
+          "weight": 7.3,
+          "minutes": 40,
+          "prereqs": []
+        },
+        {
+          "chapter": "第3章 西方芭蕾的形成与流派",
+          "title": "浪漫芭蕾的题材转向",
+          "summary": "能说明浪漫芭蕾转向超自然题材的原因，判断足尖技术与题材之间的关系，指出女演员地位变化的影响。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 8.3,
+          "minutes": 60,
+          "prereqs": [
+            "宫廷芭蕾的形成条件"
+          ]
+        },
+        {
+          "chapter": "第3章 西方芭蕾的形成与流派",
+          "title": "俄罗斯芭蕾的创作成就",
+          "summary": "能举例说明俄罗斯芭蕾的创作突破，判断它与西欧芭蕾在取向上的差别，说明交响化编舞的基本特征。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 6.3,
+          "minutes": 51,
+          "prereqs": [
+            "浪漫芭蕾的题材转向"
+          ]
+        },
+        {
+          "chapter": "第4章 现代舞的兴起",
+          "title": "自由舞蹈的兴起与主张",
+          "summary": "能说明自由舞蹈反对僵化程式的理由，判断它对现代舞兴起的推动作用，指出即兴与技巧之间的张力。",
+          "importance": 3,
+          "difficulty": 1,
+          "weight": 7.3,
+          "minutes": 40,
+          "prereqs": []
+        },
+        {
+          "chapter": "第4章 现代舞的兴起",
+          "title": "表现派舞蹈的创作取向",
+          "summary": "能说明表现派舞蹈的创作取向，判断它与美国现代舞在观念上的分歧，指出两者对情绪与形式的取舍。",
+          "importance": 2,
+          "difficulty": 3,
+          "weight": 7.3,
+          "minutes": 78,
+          "prereqs": [
+            "自由舞蹈的兴起与主张"
+          ]
+        },
+        {
+          "chapter": "第4章 现代舞的兴起",
+          "title": "美国现代舞的技术体系",
+          "summary": "能说明收缩与释放等技术原理，判断技术体系如何支撑抽象表现的需要，指出技术被程式化后的风险。",
+          "importance": 1,
+          "difficulty": 3,
+          "weight": 5.2,
+          "minutes": 64,
+          "prereqs": [
+            "表现派舞蹈的创作取向"
+          ]
+        },
+        {
+          "chapter": "第5章 中国近现代舞蹈",
+          "title": "学堂歌舞的出现背景",
+          "summary": "能说明学堂歌舞的出现背景，判断它对舞蹈普及与身体教育的作用，指出其与后来专业舞蹈教育的衔接。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 3.1,
+          "minutes": 24,
+          "prereqs": []
+        },
+        {
+          "chapter": "第5章 中国近现代舞蹈",
+          "title": "延安新秧歌的改造路径",
+          "summary": "能说明新秧歌如何改造民间形式，判断它在题材与表演方式上的具体变化，指出改造中保留的民间要素。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 6.2,
+          "minutes": 51,
+          "prereqs": [
+            "学堂歌舞的出现背景"
+          ]
+        },
+        {
+          "chapter": "第5章 中国近现代舞蹈",
+          "title": "民族舞剧的初创经验",
+          "summary": "能说明早期民族舞剧的取材与结构方式，判断其融合戏曲与民间舞的路径，指出舞剧戏剧性不足的原因。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 8.3,
+          "minutes": 60,
+          "prereqs": [
+            "延安新秧歌的改造路径"
+          ]
+        },
+        {
+          "chapter": "第6章 当代舞蹈潮流",
+          "title": "当代舞蹈的跨界倾向",
+          "summary": "能说明当代舞蹈与影像、装置、戏剧的跨界方式，判断跨界实践的得失，指出身体在场性被削弱的问题。",
+          "importance": 2,
+          "difficulty": 3,
+          "weight": 7.3,
+          "minutes": 78,
+          "prereqs": [
+            "民族舞剧的初创经验"
+          ]
+        }
+      ]
+    }
+  ]
+}

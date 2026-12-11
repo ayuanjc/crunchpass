@@ -1,0 +1,1033 @@
+{
+  "college": "智能制造与航空学院",
+  "major": "机械设计制造及其自动化",
+  "batch": 1,
+  "courses": [
+    {
+      "name": "机械制图Ⅰ/Ⅱ",
+      "points": [
+        {
+          "chapter": "第1章 制图的基本知识与技能",
+          "title": "图幅比例与图线线型的国标规定",
+          "summary": "按国标选定图幅与常用比例，区分粗实线、细实线、虚线与点画线的用途，并说明线宽与线型交接处的画法要求。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 3,
+          "minutes": 25,
+          "prereqs": []
+        },
+        {
+          "chapter": "第1章 制图的基本知识与技能",
+          "title": "尺寸标注的四项基本规则",
+          "summary": "说明尺寸界线、尺寸线与尺寸数字的画法规定，识别标注中的常见错误，并能按国标改正遗漏与重复的尺寸。",
+          "importance": 3,
+          "difficulty": 1,
+          "weight": 7,
+          "minutes": 35,
+          "prereqs": []
+        },
+        {
+          "chapter": "第2章 点、直线和平面的投影",
+          "title": "三面投影体系的坐标与投影规律",
+          "summary": "由点的坐标作出三面投影，用长对正、高平齐、宽相等判断投影图之间的对应关系，并说明投影面展开的规则。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 4.5,
+          "minutes": 45,
+          "prereqs": []
+        },
+        {
+          "chapter": "第2章 点、直线和平面的投影",
+          "title": "直线上点的投影与重影点判别",
+          "summary": "判断点是否在直线上，按定比关系求直线上的点，并说明重影点可见性的判别方法及投影图中被遮挡轮廓的处理。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 4.5,
+          "minutes": 40,
+          "prereqs": [
+            "三面投影体系的坐标与投影规律"
+          ]
+        },
+        {
+          "chapter": "第3章 立体的投影",
+          "title": "平面立体表面取点与取线",
+          "summary": "利用积聚性和辅助线在棱柱、棱锥表面求点的三面投影，并正确判别所求投影的可见性，说明辅助线的选取原则。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 4.5,
+          "minutes": 50,
+          "prereqs": [
+            "三面投影体系的坐标与投影规律"
+          ]
+        },
+        {
+          "chapter": "第3章 立体的投影",
+          "title": "回转体截交线的分析与作图",
+          "summary": "按截平面与轴线的相对位置判断截交线形状，用辅助素线或辅助圆求出截交线投影，并保留作图过程的关键点。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 6.5,
+          "minutes": 85,
+          "prereqs": [
+            "平面立体表面取点与取线"
+          ]
+        },
+        {
+          "chapter": "第3章 立体的投影",
+          "title": "两回转体相贯线的求解与简化画法",
+          "summary": "判断相贯线的空间形状与投影特征，用表面取点法作图，并掌握两圆柱正交时允许采用的简化画法。",
+          "importance": 2,
+          "difficulty": 3,
+          "weight": 5,
+          "minutes": 75,
+          "prereqs": [
+            "回转体截交线的分析与作图"
+          ]
+        },
+        {
+          "chapter": "第4章 组合体",
+          "title": "组合体三视图的形体分析法",
+          "summary": "把组合体分解为基本体并确定相对位置，按主次关系与投影规律画出三视图，说明选择主视图投射方向的依据。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 4.5,
+          "minutes": 50,
+          "prereqs": [
+            "平面立体表面取点与取线"
+          ]
+        },
+        {
+          "chapter": "第4章 组合体",
+          "title": "组合体尺寸标注的完整性与清晰性",
+          "summary": "选定长宽高三个方向的尺寸基准，做到定形与定位尺寸齐全且不出现多余尺寸，并说明尺寸配置清晰的排布要求。",
+          "importance": 2,
+          "difficulty": 3,
+          "weight": 4.5,
+          "minutes": 60,
+          "prereqs": [
+            "尺寸标注的四项基本规则"
+          ]
+        },
+        {
+          "chapter": "第4章 组合体",
+          "title": "由两视图补画第三视图",
+          "summary": "通过投影对应关系分析缺漏轮廓，逐步补出第三视图，并用辅助线校核宽相等与转向轮廓线的投影。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 6,
+          "minutes": 80,
+          "prereqs": [
+            "组合体三视图的形体分析法"
+          ]
+        },
+        {
+          "chapter": "第5章 轴测图",
+          "title": "正等轴测图的轴间角与伸缩系数",
+          "summary": "说明正等轴测图三个轴间角与轴向伸缩系数的取值，按简化系数绘制基本立体，并说明平行于坐标面的圆的画法。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 3,
+          "minutes": 30,
+          "prereqs": []
+        },
+        {
+          "chapter": "第5章 轴测图",
+          "title": "斜二轴测图的画法要点",
+          "summary": "说明斜二轴测图各轴的伸缩关系，正确选择圆的投影面，并绘制带圆孔形体的斜二轴测图与轴测剖视图。",
+          "importance": 1,
+          "difficulty": 2,
+          "weight": 3,
+          "minutes": 40,
+          "prereqs": [
+            "正等轴测图的轴间角与伸缩系数"
+          ]
+        },
+        {
+          "chapter": "第6章 机件常用的表达方法",
+          "title": "剖视图的种类与剖切面选择",
+          "summary": "区分全剖、半剖与局部剖的适用场合，按内部结构特点确定剖切平面的位置，并说明剖视图中的省略与规定画法。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5,
+          "minutes": 55,
+          "prereqs": [
+            "组合体三视图的形体分析法"
+          ]
+        },
+        {
+          "chapter": "第6章 机件常用的表达方法",
+          "title": "断面图与局部放大图的画法",
+          "summary": "区分移出断面与重合断面的画法差异，正确标注剖切符号、箭头与放大比例，并说明断面图配置位置的取舍。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 4,
+          "minutes": 45,
+          "prereqs": [
+            "剖视图的种类与剖切面选择"
+          ]
+        },
+        {
+          "chapter": "第7章 标准件与常用件",
+          "title": "螺纹的规定画法与标记",
+          "summary": "按国标画出外螺纹、内螺纹及螺纹连接的规定画法，读懂标记中的牙型、公称直径与公差带代号含义。",
+          "importance": 2,
+          "difficulty": 1,
+          "weight": 4,
+          "minutes": 35,
+          "prereqs": []
+        },
+        {
+          "chapter": "第7章 标准件与常用件",
+          "title": "圆柱齿轮的规定画法与啮合画法",
+          "summary": "按模数与齿数的关系算出分度圆等尺寸，画出单个齿轮与两齿轮啮合的规定视图，并说明啮合区的画法要点。",
+          "importance": 2,
+          "difficulty": 3,
+          "weight": 4,
+          "minutes": 60,
+          "prereqs": []
+        },
+        {
+          "chapter": "第8章 零件图",
+          "title": "表面粗糙度符号与标注方法",
+          "summary": "识别去除材料与不去除材料两类符号，说明评定参数的含义，并在零件图上正确注写统一注法与简化注法。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 3,
+          "minutes": 30,
+          "prereqs": []
+        },
+        {
+          "chapter": "第8章 零件图",
+          "title": "极限与配合的术语与标注",
+          "summary": "说明基本尺寸、极限尺寸、公差与偏差的关系，判断配合类别，并读懂配合代号中孔轴公差带的组合含义。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 6,
+          "minutes": 70,
+          "prereqs": []
+        },
+        {
+          "chapter": "第8章 零件图",
+          "title": "读零件图的方法与步骤",
+          "summary": "由视图想象零件结构，找出尺寸基准与主要技术要求，说明加工与安装的关键处，并按步骤归纳读图顺序。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 5.5,
+          "minutes": 75,
+          "prereqs": [
+            "极限与配合的术语与标注",
+            "表面粗糙度符号与标注方法"
+          ]
+        },
+        {
+          "chapter": "第9章 装配图",
+          "title": "装配图的视图表达与特殊画法",
+          "summary": "说明拆卸画法、假想画法与夸大画法的用途，按装配关系确定主视图的投射方向，并处理相邻零件的遮挡。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 4.5,
+          "minutes": 50,
+          "prereqs": [
+            "剖视图的种类与剖切面选择"
+          ]
+        },
+        {
+          "chapter": "第9章 装配图",
+          "title": "读装配图与拆画零件图",
+          "summary": "由装配图分离零件轮廓、确定配合与连接关系，按零件图要求补全视图与尺寸，并标注必要的技术要求。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 5,
+          "minutes": 90,
+          "prereqs": [
+            "读零件图的方法与步骤"
+          ]
+        },
+        {
+          "chapter": "第9章 装配图",
+          "title": "装配图的尺寸与序号明细栏",
+          "summary": "区分规格、装配、安装与外形四类尺寸，按顺序编写序号并填写明细栏各项，说明序号编排的常用形式。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 3,
+          "minutes": 25,
+          "prereqs": []
+        }
+      ]
+    },
+    {
+      "name": "理论力学",
+      "points": [
+        {
+          "chapter": "第1章 静力学公理与物体受力分析",
+          "title": "约束类型与约束力方向的判定",
+          "summary": "区分柔索、光滑面、铰链与固定端四类约束，按约束性质画出对应约束力的方向，并说明固定端反力的分量构成。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 4.5,
+          "minutes": 50,
+          "prereqs": []
+        },
+        {
+          "chapter": "第1章 静力学公理与物体受力分析",
+          "title": "物体系统受力图的画法",
+          "summary": "取分离体后按二力构件与作用力反作用力关系画受力图，检查有无多余或遗漏的力，并说明整体与局部取法的差异。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 5.5,
+          "minutes": 60,
+          "prereqs": []
+        },
+        {
+          "chapter": "第1章 静力学公理与物体受力分析",
+          "title": "二力构件与三力平衡汇交定理",
+          "summary": "识别只在两点受力而平衡的构件，用三力汇交确定未知力的作用线方向，并判断构件的受力是否可能平衡。",
+          "importance": 2,
+          "difficulty": 1,
+          "weight": 4,
+          "minutes": 25,
+          "prereqs": [
+            "约束类型与约束力方向的判定"
+          ]
+        },
+        {
+          "chapter": "第2章 平面汇交力系与平面力偶系",
+          "title": "平面汇交力系的合成与平衡",
+          "summary": "用几何法与解析法求汇交力系的合力，列两个投影平衡方程求解未知力，并说明合力投影定理的使用。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 4,
+          "minutes": 40,
+          "prereqs": [
+            "约束类型与约束力方向的判定"
+          ]
+        },
+        {
+          "chapter": "第2章 平面汇交力系与平面力偶系",
+          "title": "力对点之矩与力偶的性质",
+          "summary": "计算力对点之矩并判断转向，说明力偶不能与单力等效、力偶可在其作用面内任意移转的两条性质。",
+          "importance": 2,
+          "difficulty": 1,
+          "weight": 3.5,
+          "minutes": 30,
+          "prereqs": []
+        },
+        {
+          "chapter": "第3章 平面任意力系",
+          "title": "平面任意力系的简化与主矢主矩",
+          "summary": "把力系向任一点简化，说明主矢与简化中心无关而主矩与简化中心有关，并据此判断力系的最简结果。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 6.5,
+          "minutes": 75,
+          "prereqs": [
+            "平面汇交力系的合成与平衡"
+          ]
+        },
+        {
+          "chapter": "第3章 平面任意力系",
+          "title": "平面任意力系平衡方程的形式选择",
+          "summary": "根据未知力的分布选用一矩式、二矩式或三矩式，并写出二矩式与三矩式中限制矩心位置的附加条件。",
+          "importance": 2,
+          "difficulty": 3,
+          "weight": 4.5,
+          "minutes": 70,
+          "prereqs": [
+            "平面任意力系的简化与主矢主矩"
+          ]
+        },
+        {
+          "chapter": "第3章 平面任意力系",
+          "title": "桁架内力的节点法计算",
+          "summary": "取节点为研究对象依次求解杆件内力，判定零杆，并在内力图上标注各杆的拉压性质与数值符号。",
+          "importance": 2,
+          "difficulty": 3,
+          "weight": 4.5,
+          "minutes": 75,
+          "prereqs": [
+            "平面汇交力系的合成与平衡"
+          ]
+        },
+        {
+          "chapter": "第4章 空间力系与重心",
+          "title": "空间力系的投影与平衡方程",
+          "summary": "把空间力分解到三个坐标轴，列六个平衡方程求解空间约束反力，并说明空间力对轴之矩的计算方法。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 3,
+          "minutes": 30,
+          "prereqs": [
+            "平面任意力系的简化与主矢主矩"
+          ]
+        },
+        {
+          "chapter": "第4章 空间力系与重心",
+          "title": "物体重心坐标的计算方法",
+          "summary": "用分割法或负面积法求组合形体的重心坐标，判断重心是否落在形体之外，并说明对称形体的简化求法。",
+          "importance": 1,
+          "difficulty": 2,
+          "weight": 3,
+          "minutes": 40,
+          "prereqs": [
+            "空间力系的投影与平衡方程"
+          ]
+        },
+        {
+          "chapter": "第5章 摩擦",
+          "title": "摩擦角与自锁条件的判定",
+          "summary": "由静摩擦因数确定摩擦角与摩擦锥，用全反力位置判断物体是否处于自锁，并说明自锁与主动力大小的关系。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 4,
+          "minutes": 45,
+          "prereqs": [
+            "约束类型与约束力方向的判定"
+          ]
+        },
+        {
+          "chapter": "第5章 摩擦",
+          "title": "带摩擦的物体系统平衡求解",
+          "summary": "在临界状态下补充摩擦力等于最大静摩擦力的条件，求系统平衡的载荷范围，并讨论摩擦因数变化的影响。",
+          "importance": 2,
+          "difficulty": 3,
+          "weight": 4.5,
+          "minutes": 70,
+          "prereqs": [
+            "摩擦角与自锁条件的判定",
+            "平面任意力系平衡方程的形式选择"
+          ]
+        },
+        {
+          "chapter": "第6章 点的运动学",
+          "title": "点的运动方程与速度加速度",
+          "summary": "由直角坐标或自然法写出运动方程，求点的速度、切向与法向加速度，并说明曲率半径与速度方向的关系。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 4.5,
+          "minutes": 50,
+          "prereqs": []
+        },
+        {
+          "chapter": "第7章 刚体的基本运动",
+          "title": "定轴转动刚体的角量与线量关系",
+          "summary": "由转动方程求角速度与角加速度，换算刚体上各点的速度与加速度，并说明定轴转动刚体各点加速度的分布。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 2.5,
+          "minutes": 25,
+          "prereqs": [
+            "点的运动方程与速度加速度"
+          ]
+        },
+        {
+          "chapter": "第8章 点的合成运动",
+          "title": "速度合成定理的矢量分析",
+          "summary": "正确选取动点与动系，分解绝对、相对与牵连速度，作速度平行四边形求解，并说明动点动系的选取原则。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 6.5,
+          "minutes": 85,
+          "prereqs": [
+            "点的运动方程与速度加速度"
+          ]
+        },
+        {
+          "chapter": "第8章 点的合成运动",
+          "title": "牵连运动为转动时的加速度合成",
+          "summary": "写出含科氏加速度的加速度合成式，判断科氏加速度的大小与方向，并说明牵连运动为平动时的简化处理。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 6,
+          "minutes": 90,
+          "prereqs": [
+            "速度合成定理的矢量分析"
+          ]
+        },
+        {
+          "chapter": "第9章 刚体的平面运动",
+          "title": "基点法与速度瞬心的应用",
+          "summary": "选基点分解平面运动，用速度瞬心确定各点速度方向并求角速度，说明瞬心位置的三种确定方法。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 6,
+          "minutes": 85,
+          "prereqs": [
+            "速度合成定理的矢量分析"
+          ]
+        },
+        {
+          "chapter": "第9章 刚体的平面运动",
+          "title": "平面运动刚体的加速度分析",
+          "summary": "以基点为参考求各点加速度，处理加速度瞬心不存在时的分解与投影，并说明向心加速度项的来源。",
+          "importance": 2,
+          "difficulty": 3,
+          "weight": 4.5,
+          "minutes": 80,
+          "prereqs": [
+            "基点法与速度瞬心的应用"
+          ]
+        },
+        {
+          "chapter": "第10章 质点动力学基本方程",
+          "title": "质点动力学两类基本问题",
+          "summary": "由受力求运动或由运动求力，建立直角坐标与自然坐标下的微分方程，并判断约束力与运动状态的耦合。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 3,
+          "minutes": 35,
+          "prereqs": [
+            "点的运动方程与速度加速度"
+          ]
+        },
+        {
+          "chapter": "第11章 动量定理与动量矩定理",
+          "title": "动量定理与质心运动定理",
+          "summary": "计算质点系的动量并用质心运动定理求解外力与质心加速度的关系，说明内力不影响质心运动的原因。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 4.5,
+          "minutes": 55,
+          "prereqs": [
+            "质点动力学两类基本问题"
+          ]
+        },
+        {
+          "chapter": "第11章 动量定理与动量矩定理",
+          "title": "转动惯量与动量矩定理的应用",
+          "summary": "用平行轴定理求转动惯量，列刚体定轴转动的动量矩方程求角加速度，并说明转动惯量的物理意义。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 4.5,
+          "minutes": 55,
+          "prereqs": [
+            "动量定理与质心运动定理"
+          ]
+        },
+        {
+          "chapter": "第12章 动能定理",
+          "title": "动能定理与机械能守恒",
+          "summary": "计算平动、转动与平面运动刚体的动能，用动能定理求速度与功的关系，并说明机械能守恒的适用条件。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 6.5,
+          "minutes": 80,
+          "prereqs": [
+            "转动惯量与动量矩定理的应用"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "材料力学",
+      "points": [
+        {
+          "chapter": "第1章 绪论与基本概念",
+          "title": "材料拉压力学性能的指标",
+          "summary": "阅读拉伸曲线确定比例极限、屈服与强度指标，比较塑性材料与脆性材料的破坏形式，并说明指标在选材中的作用。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 2.5,
+          "minutes": 30,
+          "prereqs": []
+        },
+        {
+          "chapter": "第2章 轴向拉伸与压缩",
+          "title": "内力截面法与轴力图绘制",
+          "summary": "用截面法求杆件内力，按外力突变位置分段绘制轴力图并标出极值，说明内力正负号与拉压的对应关系。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 4.5,
+          "minutes": 50,
+          "prereqs": []
+        },
+        {
+          "chapter": "第2章 轴向拉伸与压缩",
+          "title": "拉压杆的应力与变形计算",
+          "summary": "按胡克定律计算拉压杆的应力与纵向变形，处理变截面与分段受力杆，并说明横向变形与泊松比的关系。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 6,
+          "minutes": 75,
+          "prereqs": [
+            "内力截面法与轴力图绘制"
+          ]
+        },
+        {
+          "chapter": "第2章 轴向拉伸与压缩",
+          "title": "拉压杆的强度条件与截面设计",
+          "summary": "由强度条件校核杆件、设计截面或确定许可载荷，并说明安全因数取值与工作应力计算中的常见错误。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 4.5,
+          "minutes": 50,
+          "prereqs": [
+            "拉压杆的应力与变形计算"
+          ]
+        },
+        {
+          "chapter": "第3章 剪切与挤压的实用计算",
+          "title": "连接件的剪切与挤压实用计算",
+          "summary": "按实用计算假定求铆钉、螺栓与焊缝的切应力与挤压应力，说明挤压面积与剪切面积的取法差异。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 2.5,
+          "minutes": 30,
+          "prereqs": []
+        },
+        {
+          "chapter": "第4章 扭转",
+          "title": "圆轴扭转的切应力分布",
+          "summary": "说明圆轴扭转时切应力沿半径线性分布的规律，写出最大切应力的计算式并确定抗扭截面系数的取法。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 6,
+          "minutes": 55,
+          "prereqs": []
+        },
+        {
+          "chapter": "第4章 扭转",
+          "title": "扭转强度与刚度条件的应用",
+          "summary": "用强度条件与刚度条件校核圆轴，按许可切应力或许可单位长度扭转角设计轴径，并比较两者的控制作用。",
+          "importance": 2,
+          "difficulty": 3,
+          "weight": 4,
+          "minutes": 70,
+          "prereqs": [
+            "圆轴扭转的切应力分布"
+          ]
+        },
+        {
+          "chapter": "第5章 平面弯曲的内力",
+          "title": "剪力图与弯矩图的绘制",
+          "summary": "按载荷突变与集中力偶位置分段，用截面法写出剪力与弯矩方程，绘制剪力图与弯矩图并标出极值与突变。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 8,
+          "minutes": 85,
+          "prereqs": []
+        },
+        {
+          "chapter": "第5章 平面弯曲的内力",
+          "title": "剪力弯矩与分布载荷的微分关系",
+          "summary": "由分布载荷、剪力与弯矩之间的微分关系判断图形形状，利用突变与极值校核所画内力图是否正确。",
+          "importance": 2,
+          "difficulty": 3,
+          "weight": 4.5,
+          "minutes": 70,
+          "prereqs": [
+            "剪力图与弯矩图的绘制"
+          ]
+        },
+        {
+          "chapter": "第6章 弯曲应力",
+          "title": "弯曲正应力公式与截面几何性质",
+          "summary": "写出弯曲正应力公式并说明其适用条件，计算矩形与圆形截面的抗弯截面系数，判断中性轴的位置。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 6.5,
+          "minutes": 80,
+          "prereqs": [
+            "剪力图与弯矩图的绘制"
+          ]
+        },
+        {
+          "chapter": "第6章 弯曲应力",
+          "title": "弯曲切应力与梁的强度校核",
+          "summary": "说明矩形截面弯曲切应力的抛物线分布，校核梁的弯曲强度，并解释工字形截面腹板承担主要剪力的原因。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 4,
+          "minutes": 55,
+          "prereqs": [
+            "弯曲正应力公式与截面几何性质"
+          ]
+        },
+        {
+          "chapter": "第7章 梁的变形与刚度",
+          "title": "挠曲线近似微分方程与积分法",
+          "summary": "建立挠曲线近似微分方程，用积分法求转角与挠度，并由边界条件与连续条件确定积分常数。",
+          "importance": 2,
+          "difficulty": 3,
+          "weight": 4.5,
+          "minutes": 75,
+          "prereqs": [
+            "剪力图与弯矩图的绘制"
+          ]
+        },
+        {
+          "chapter": "第7章 梁的变形与刚度",
+          "title": "叠加法求梁的变形",
+          "summary": "把复杂载荷分解为若干简单情况，用叠加法求指定截面的挠度与转角，并说明叠加原理适用的前提条件。",
+          "importance": 1,
+          "difficulty": 2,
+          "weight": 3,
+          "minutes": 40,
+          "prereqs": [
+            "挠曲线近似微分方程与积分法"
+          ]
+        },
+        {
+          "chapter": "第7章 梁的变形与刚度",
+          "title": "梁的刚度条件与合理截面",
+          "summary": "用刚度条件校核梁的挠度与转角，并从合理截面与变截面的角度说明提高弯曲刚度的措施。",
+          "importance": 1,
+          "difficulty": 2,
+          "weight": 2.5,
+          "minutes": 40,
+          "prereqs": [
+            "叠加法求梁的变形"
+          ]
+        },
+        {
+          "chapter": "第8章 应力状态与强度理论",
+          "title": "平面应力状态的应力圆分析",
+          "summary": "在单元体上确定各截面的应力分量，画应力圆求主平面位置与主应力，并说明应力圆与单元体转角的对应关系。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 6,
+          "minutes": 75,
+          "prereqs": []
+        },
+        {
+          "chapter": "第8章 应力状态与强度理论",
+          "title": "主应力与最大切应力的计算",
+          "summary": "由应力分量计算主应力与最大切应力，判断危险点的位置，并说明主平面与切应力极值面的相位关系。",
+          "importance": 2,
+          "difficulty": 3,
+          "weight": 4.5,
+          "minutes": 70,
+          "prereqs": [
+            "平面应力状态的应力圆分析"
+          ]
+        },
+        {
+          "chapter": "第8章 应力状态与强度理论",
+          "title": "四种常用强度理论的适用条件",
+          "summary": "说明四种常用强度理论的等效应力表达式与适用材料，按应力状态选择合适的强度理论进行校核。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 4.5,
+          "minutes": 50,
+          "prereqs": [
+            "主应力与最大切应力的计算"
+          ]
+        },
+        {
+          "chapter": "第9章 组合变形",
+          "title": "拉弯组合变形的强度计算",
+          "summary": "把拉弯组合变形分解为轴向拉伸与弯曲两种基本变形，按叠加原理求危险点应力并建立强度条件。",
+          "importance": 2,
+          "difficulty": 3,
+          "weight": 4.5,
+          "minutes": 70,
+          "prereqs": [
+            "弯曲正应力公式与截面几何性质",
+            "拉压杆的应力与变形计算"
+          ]
+        },
+        {
+          "chapter": "第9章 组合变形",
+          "title": "弯扭组合变形的强度校核",
+          "summary": "把弯扭组合变形按第三或第四强度理论合成为当量应力，确定危险截面与危险点并完成强度校核。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 6,
+          "minutes": 75,
+          "prereqs": [
+            "四种常用强度理论的适用条件",
+            "扭转强度与刚度条件的应用"
+          ]
+        },
+        {
+          "chapter": "第10章 压杆稳定",
+          "title": "压杆临界力的欧拉公式与柔度",
+          "summary": "由约束条件判断压杆的柔度范围，用欧拉公式计算临界力，并说明临界应力总图中各段的适用范围。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 6,
+          "minutes": 55,
+          "prereqs": []
+        },
+        {
+          "chapter": "第10章 压杆稳定",
+          "title": "压杆稳定的折减系数法",
+          "summary": "按折减系数法把稳定问题转化为强度形式校核，查取折减系数并说明柔度与材料对承载能力的影响。",
+          "importance": 1,
+          "difficulty": 2,
+          "weight": 3,
+          "minutes": 40,
+          "prereqs": [
+            "压杆临界力的欧拉公式与柔度"
+          ]
+        },
+        {
+          "chapter": "第11章 动载荷与交变应力",
+          "title": "交变应力与疲劳极限的概念",
+          "summary": "说明交变应力的循环特征与应力比，解释疲劳极限与疲劳断口的形成过程，并指出影响疲劳强度的主要因素。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 2.5,
+          "minutes": 30,
+          "prereqs": []
+        }
+      ]
+    },
+    {
+      "name": "工程材料与成形技术",
+      "points": [
+        {
+          "chapter": "第1章 材料的力学性能与工艺性能",
+          "title": "强度硬度塑性的指标含义",
+          "summary": "说明屈服强度、抗拉强度、伸长率与硬度的定义与工程意义，比较塑性与脆性材料在指标上的差别。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 2.5,
+          "minutes": 30,
+          "prereqs": []
+        },
+        {
+          "chapter": "第1章 材料的力学性能与工艺性能",
+          "title": "布氏与洛氏硬度的适用范围",
+          "summary": "说明布氏硬度与洛氏硬度的压头与载荷差异，按被测材料的硬度范围与工件尺寸选择合适的硬度试验方法。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 2.5,
+          "minutes": 30,
+          "prereqs": [
+            "强度硬度塑性的指标含义"
+          ]
+        },
+        {
+          "chapter": "第2章 金属的晶体结构与结晶",
+          "title": "金属晶格类型与晶体缺陷",
+          "summary": "说明体心立方、面心立方与密排六方晶格的特点，指出点缺陷、线缺陷与面缺陷对塑性变形的影响。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 2.5,
+          "minutes": 30,
+          "prereqs": []
+        },
+        {
+          "chapter": "第2章 金属的晶体结构与结晶",
+          "title": "结晶过程与晶粒细化的途径",
+          "summary": "说明金属结晶的热力学条件与形核长大过程，从细化晶粒的角度分析增加过冷度与变质处理的适用场合。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 4,
+          "minutes": 45,
+          "prereqs": [
+            "金属晶格类型与晶体缺陷"
+          ]
+        },
+        {
+          "chapter": "第2章 金属的晶体结构与结晶",
+          "title": "同素异构转变与合金相结构",
+          "summary": "说明同素异构转变的特征与合金相结构中固溶体、金属化合物的区别，判断相组成对性能的影响。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 4,
+          "minutes": 45,
+          "prereqs": [
+            "金属晶格类型与晶体缺陷"
+          ]
+        },
+        {
+          "chapter": "第3章 铁碳合金相图",
+          "title": "铁碳合金的基本相与组织",
+          "summary": "说明铁素体、奥氏体、渗碳体与珠光体的组织特征，指出它们在铁碳合金相图上的成分与温度范围。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 6.5,
+          "minutes": 55,
+          "prereqs": [
+            "同素异构转变与合金相结构"
+          ]
+        },
+        {
+          "chapter": "第3章 铁碳合金相图",
+          "title": "铁碳合金相图中特性点的含义",
+          "summary": "在相图上标出共析、共晶与包晶转变对应的特性点，说明各特性点的成分与温度所代表的组织转变。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 6.5,
+          "minutes": 80,
+          "prereqs": [
+            "铁碳合金的基本相与组织"
+          ]
+        },
+        {
+          "chapter": "第3章 铁碳合金相图",
+          "title": "碳含量对碳钢组织与性能的影响",
+          "summary": "按碳含量说明亚共析、共析与过共析钢的组织变化，判断含碳量对强度、硬度与塑性的影响趋势。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 6.5,
+          "minutes": 75,
+          "prereqs": [
+            "铁碳合金相图中特性点的含义"
+          ]
+        },
+        {
+          "chapter": "第4章 钢的热处理",
+          "title": "钢在加热时的组织转变",
+          "summary": "说明钢在加热时奥氏体化的四个阶段，指出影响奥氏体晶粒度的因素与过热过烧的判别特征。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 4.5,
+          "minutes": 50,
+          "prereqs": [
+            "铁碳合金的基本相与组织"
+          ]
+        },
+        {
+          "chapter": "第4章 钢的热处理",
+          "title": "等温冷却曲线与马氏体转变",
+          "summary": "读懂等温冷却曲线与连续冷却曲线的差别，说明马氏体转变的非扩散特征与残余奥氏体的存在原因。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 6.5,
+          "minutes": 85,
+          "prereqs": [
+            "钢在加热时的组织转变"
+          ]
+        },
+        {
+          "chapter": "第4章 钢的热处理",
+          "title": "退火与正火的选用",
+          "summary": "比较退火与正火的冷却方式与组织结果，按含碳量与加工目的选择预备热处理或最终热处理的工艺。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 4.5,
+          "minutes": 45,
+          "prereqs": [
+            "钢在加热时的组织转变"
+          ]
+        },
+        {
+          "chapter": "第4章 钢的热处理",
+          "title": "淬火工艺与钢的淬透性",
+          "summary": "说明淬火加热温度与冷却介质的选择依据，解释淬透性与淬硬性的区别及淬火缺陷的产生原因。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 6.5,
+          "minutes": 80,
+          "prereqs": [
+            "等温冷却曲线与马氏体转变"
+          ]
+        },
+        {
+          "chapter": "第4章 钢的热处理",
+          "title": "回火种类与回火脆性",
+          "summary": "说明低温、中温与高温回火得到的组织与性能，解释第一类与第二类回火脆性的产生条件与防止办法。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 4.5,
+          "minutes": 50,
+          "prereqs": [
+            "淬火工艺与钢的淬透性"
+          ]
+        },
+        {
+          "chapter": "第4章 钢的热处理",
+          "title": "表面热处理与化学热处理",
+          "summary": "说明表面淬火与渗碳、渗氮的工艺特点与适用零件，比较化学热处理后表层与心部的性能配合。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 2.5,
+          "minutes": 30,
+          "prereqs": [
+            "退火与正火的选用"
+          ]
+        },
+        {
+          "chapter": "第5章 工业用钢",
+          "title": "合金元素在钢中的作用",
+          "summary": "说明合金元素对相图、淬透性与回火稳定性的影响，解释合金钢在强度与韧性配合上的优势。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 4,
+          "minutes": 45,
+          "prereqs": [
+            "回火种类与回火脆性"
+          ]
+        },
+        {
+          "chapter": "第5章 工业用钢",
+          "title": "碳素结构钢与工具钢的牌号识别",
+          "summary": "按牌号判断碳素结构钢与碳素工具钢的用途，说明牌号中数字所代表的强度或含碳量含义。",
+          "importance": 3,
+          "difficulty": 1,
+          "weight": 5.5,
+          "minutes": 35,
+          "prereqs": []
+        },
+        {
+          "chapter": "第6章 铸铁与有色金属",
+          "title": "灰铸铁与球墨铸铁的组织性能",
+          "summary": "说明灰铸铁中石墨形态对性能的影响，比较球墨铸铁与灰铸铁在强度、塑性与减振性上的差别。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 4,
+          "minutes": 45,
+          "prereqs": [
+            "铁碳合金的基本相与组织"
+          ]
+        },
+        {
+          "chapter": "第7章 铸造成形",
+          "title": "砂型铸造的工艺过程与工艺参数",
+          "summary": "说明砂型铸造的造型、造芯与浇注过程，指出分型面、加工余量与起模斜度等工艺参数的确定原则。",
+          "importance": 2,
+          "difficulty": 1,
+          "weight": 4,
+          "minutes": 35,
+          "prereqs": []
+        },
+        {
+          "chapter": "第7章 铸造成形",
+          "title": "铸造工艺图与浇注位置的选择",
+          "summary": "由零件结构确定浇注位置与分型面，绘制铸造工艺图并标注余量、斜度与芯头，判断工艺方案的合理性。",
+          "importance": 2,
+          "difficulty": 3,
+          "weight": 4.5,
+          "minutes": 70,
+          "prereqs": [
+            "砂型铸造的工艺过程与工艺参数"
+          ]
+        },
+        {
+          "chapter": "第8章 锻压成形",
+          "title": "自由锻与模锻的变形特点",
+          "summary": "比较自由锻与模锻的变形方式与锻件精度，说明锻造比、始锻温度与终锻温度对锻件质量的影响。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 3,
+          "minutes": 30,
+          "prereqs": []
+        },
+        {
+          "chapter": "第9章 焊接成形",
+          "title": "焊接接头的组织与热影响区",
+          "summary": "说明焊接接头的熔合区、过热区与正火区的组织差异，解释热影响区性能下降与焊接裂纹的关系。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 4,
+          "minutes": 45,
+          "prereqs": []
+        },
+        {
+          "chapter": "第10章 毛坯选择与零件结构工艺性",
+          "title": "毛坯选择与零件结构工艺性",
+          "summary": "按零件的受力、精度与批量选择毛坯种类，并从结构工艺性角度指出铸锻焊件设计中应避免的缺陷。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 7,
+          "minutes": 70,
+          "prereqs": [
+            "砂型铸造的工艺过程与工艺参数"
+          ]
+        }
+      ]
+    }
+  ]
+}

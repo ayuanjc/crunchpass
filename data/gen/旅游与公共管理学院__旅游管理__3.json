@@ -1,0 +1,805 @@
+{
+  "college": "旅游与公共管理学院",
+  "major": "旅游管理",
+  "batch": 3,
+  "courses": [
+    {
+      "name": "旅游目的地管理",
+      "points": [
+        {
+          "chapter": "第1章 旅游目的地概述",
+          "title": "旅游目的地的概念与构成",
+          "summary": "能说明目的地是特定空间内吸引物、设施、服务与管理主体的集合，判断某区域是否具备完整的目的地功能。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 4.5,
+          "minutes": 30,
+          "prereqs": []
+        },
+        {
+          "chapter": "第1章 旅游目的地概述",
+          "title": "目的地类型与演化阶段",
+          "summary": "能按资源属性划分城市型、度假型、景区型与遗产型目的地，说明目的地演化阶段与产品更新之间的关系。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5,
+          "minutes": 45,
+          "prereqs": [
+            "旅游目的地的概念与构成"
+          ]
+        },
+        {
+          "chapter": "第2章 目的地资源与吸引物",
+          "title": "目的地吸引物体系的构成",
+          "summary": "能区分核心吸引物、辅助吸引物与支持性设施，判断某地吸引物组合能否形成完整可售卖的产品体系。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5.5,
+          "minutes": 50,
+          "prereqs": []
+        },
+        {
+          "chapter": "第2章 目的地资源与吸引物",
+          "title": "目的地形象感知与测量",
+          "summary": "能区分认知形象与情感形象，用属性评价与整体评价测量形象，解释形象差异对出游意愿的影响。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 6.5,
+          "minutes": 75,
+          "prereqs": []
+        },
+        {
+          "chapter": "第3章 目的地利益相关者与治理",
+          "title": "利益相关者的识别与协调",
+          "summary": "能识别政府、企业、社区、游客与非政府组织的诉求差异，判断冲突焦点并选择协商、补偿或共治的协调方式。",
+          "importance": 2,
+          "difficulty": 3,
+          "weight": 6,
+          "minutes": 70,
+          "prereqs": []
+        },
+        {
+          "chapter": "第3章 目的地利益相关者与治理",
+          "title": "目的地治理模式的比较",
+          "summary": "能比较政府主导、市场主导与社区参与三种治理模式的适用条件，说明目的地管理机构的职能边界。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5.5,
+          "minutes": 50,
+          "prereqs": [
+            "利益相关者的识别与协调"
+          ]
+        },
+        {
+          "chapter": "第4章 目的地规划与空间结构",
+          "title": "目的地空间结构与功能分区",
+          "summary": "能说明核心区、缓冲区与服务区的功能差异，判断分区方案对资源保护与游览组织的影响。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 6.5,
+          "minutes": 75,
+          "prereqs": []
+        },
+        {
+          "chapter": "第4章 目的地规划与空间结构",
+          "title": "目的地规划的类型与程序",
+          "summary": "能区分总体规划与详细规划的深度要求，按现状调查、目标设定、方案比选与实施安排描述规划程序。",
+          "importance": 1,
+          "difficulty": 2,
+          "weight": 5,
+          "minutes": 50,
+          "prereqs": [
+            "目的地空间结构与功能分区"
+          ]
+        },
+        {
+          "chapter": "第5章 目的地营销与品牌",
+          "title": "目的地品牌定位与传播",
+          "summary": "能提炼目的地品牌的核心价值与口号要素，判断传播渠道组合与目标市场特征是否匹配，并说明品牌资产的积累路径。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 6.5,
+          "minutes": 75,
+          "prereqs": []
+        },
+        {
+          "chapter": "第5章 目的地营销与品牌",
+          "title": "目的地营销组织与数字营销",
+          "summary": "能说明目的地营销组织在联合促销中的角色，判断内容营销、口碑平台与分销渠道的协同方式。",
+          "importance": 1,
+          "difficulty": 2,
+          "weight": 5,
+          "minutes": 45,
+          "prereqs": [
+            "目的地品牌定位与传播"
+          ]
+        },
+        {
+          "chapter": "第6章 目的地服务与公共设施",
+          "title": "旅游公共服务体系的构成",
+          "summary": "能列举信息咨询、交通集散、安全保障与便民设施四类公共服务，判断某地服务体系的短板环节。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5.5,
+          "minutes": 50,
+          "prereqs": []
+        },
+        {
+          "chapter": "第6章 目的地服务与公共设施",
+          "title": "目的地智慧化建设的功能",
+          "summary": "能说明智慧景区在票务、导览、监测与应急上的功能，判断信息化投入的优先次序与实施条件。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 3,
+          "minutes": 25,
+          "prereqs": []
+        },
+        {
+          "chapter": "第7章 目的地容量与客流管理",
+          "title": "目的地容量测算与客流调控",
+          "summary": "能从生态、设施与心理三个角度测算容量，判断预约、限流与错峰措施在客流调控中的作用。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 6.5,
+          "minutes": 80,
+          "prereqs": []
+        },
+        {
+          "chapter": "第7章 目的地容量与客流管理",
+          "title": "客流时空分布与分流方案",
+          "summary": "能分析客流在季节与空间上的集中规律，提出线路分流、价格调节与容量扩容的组合方案。",
+          "importance": 2,
+          "difficulty": 3,
+          "weight": 6,
+          "minutes": 70,
+          "prereqs": [
+            "目的地容量测算与客流调控"
+          ]
+        },
+        {
+          "chapter": "第8章 目的地绩效与可持续发展",
+          "title": "目的地竞争力评价体系",
+          "summary": "能从资源、设施、管理与市场四方面构建指标体系，判断评价结果对目的地改进方向的指向作用。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 6.5,
+          "minutes": 75,
+          "prereqs": []
+        },
+        {
+          "chapter": "第8章 目的地绩效与可持续发展",
+          "title": "可持续发展与社区参与",
+          "summary": "能说明经济、社会文化与生态三重底线的平衡要求，判断社区参与在利益分配与资源保护中的实际作用。",
+          "importance": 2,
+          "difficulty": 3,
+          "weight": 6.5,
+          "minutes": 80,
+          "prereqs": [
+            "目的地竞争力评价体系"
+          ]
+        },
+        {
+          "chapter": "第8章 目的地绩效与可持续发展",
+          "title": "目的地危机管理与形象修复",
+          "summary": "能按预警、应对与恢复三阶段制定危机方案，说明负面事件之后形象修复的沟通策略与时机选择。",
+          "importance": 2,
+          "difficulty": 3,
+          "weight": 6,
+          "minutes": 70,
+          "prereqs": []
+        },
+        {
+          "chapter": "第8章 目的地绩效与可持续发展",
+          "title": "目的地管理绩效的监测",
+          "summary": "能说明游客满意度、重游率与人均消费等指标的含义，判断监测数据在管理决策中的具体用途。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 4,
+          "minutes": 35,
+          "prereqs": [
+            "目的地竞争力评价体系"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "旅游消费者行为",
+      "points": [
+        {
+          "chapter": "第1章 旅游消费者行为概述",
+          "title": "旅游消费者行为的研究对象",
+          "summary": "能说明旅游消费行为涵盖信息搜寻、决策、体验与评价的全过程，判断其与一般商品消费的主要差别。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 4,
+          "minutes": 30,
+          "prereqs": []
+        },
+        {
+          "chapter": "第1章 旅游消费者行为概述",
+          "title": "行为主义与认知学派的解释",
+          "summary": "能比较刺激反应模型与信息加工模型对消费行为的解释路径，判断哪种模型更适合解释复杂的出游决策。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5,
+          "minutes": 50,
+          "prereqs": []
+        },
+        {
+          "chapter": "第2章 消费者行为的影响因素",
+          "title": "文化与社会阶层的影响",
+          "summary": "能说明文化价值观、亚文化与参照群体如何塑造出游偏好，判断面子观念与从众心理在团队出游中的表现。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5.5,
+          "minutes": 50,
+          "prereqs": []
+        },
+        {
+          "chapter": "第2章 消费者行为的影响因素",
+          "title": "家庭生命周期与角色分工",
+          "summary": "能按家庭生命周期判断出游需求差异，区分发起者、影响者、决策者、购买者与使用者五类角色。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5.5,
+          "minutes": 45,
+          "prereqs": []
+        },
+        {
+          "chapter": "第3章 旅游需要与动机",
+          "title": "需要层次与旅游动机",
+          "summary": "能把旅游动机归入逃避压力、寻求新奇、社交归属与自我实现等类别，说明推的因素与拉的因素如何配合。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 6,
+          "minutes": 55,
+          "prereqs": []
+        },
+        {
+          "chapter": "第3章 旅游需要与动机",
+          "title": "动机冲突与唤醒水平",
+          "summary": "能判断双趋、双避与趋避三种动机冲突在目的地选择中的表现，说明唤醒水平与产品刺激强度的关系。",
+          "importance": 2,
+          "difficulty": 3,
+          "weight": 5.5,
+          "minutes": 65,
+          "prereqs": [
+            "需要层次与旅游动机"
+          ]
+        },
+        {
+          "chapter": "第4章 感知与信息搜寻",
+          "title": "感知过程与目的地印象",
+          "summary": "能说明选择性注意、选择性理解与选择性记忆对信息处理的影响，判断首因效应与晕轮效应在评价中的作用。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 6,
+          "minutes": 55,
+          "prereqs": []
+        },
+        {
+          "chapter": "第4章 感知与信息搜寻",
+          "title": "信息搜寻渠道与可信度",
+          "summary": "能区分内部搜寻与外部搜寻，比较亲友推荐、平台评价与官方渠道的可信度差异及各自影响因素。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5.5,
+          "minutes": 50,
+          "prereqs": [
+            "感知过程与目的地印象"
+          ]
+        },
+        {
+          "chapter": "第5章 态度与情感",
+          "title": "态度构成与改变途径",
+          "summary": "能说明态度的认知、情感与意向三种成分，判断通过改变信念、增加接触或调节情感来转变态度的路径。",
+          "importance": 2,
+          "difficulty": 3,
+          "weight": 6,
+          "minutes": 70,
+          "prereqs": []
+        },
+        {
+          "chapter": "第5章 态度与情感",
+          "title": "情感体验与服务质量感知",
+          "summary": "能说明关键时刻的服务接触对情感体验的影响，用期望与实际比较判断服务质量感知的高低。",
+          "importance": 2,
+          "difficulty": 3,
+          "weight": 6,
+          "minutes": 70,
+          "prereqs": [
+            "态度构成与改变途径"
+          ]
+        },
+        {
+          "chapter": "第6章 决策过程与购买情境",
+          "title": "决策类型与决策规则",
+          "summary": "能区分扩展型、有限型与习惯型决策，判断补偿性规则与非补偿性规则在方案筛选中的差异。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 6.5,
+          "minutes": 80,
+          "prereqs": []
+        },
+        {
+          "chapter": "第6章 决策过程与购买情境",
+          "title": "购买情境与冲动消费",
+          "summary": "能说明时间压力、同伴影响与促销刺激对现场决策的作用，判断冲动消费的触发条件与抑制方式。",
+          "importance": 1,
+          "difficulty": 2,
+          "weight": 5,
+          "minutes": 45,
+          "prereqs": []
+        },
+        {
+          "chapter": "第7章 购后评价与满意度",
+          "title": "期望不一致与满意度形成",
+          "summary": "能用期望不一致模型解释满意度形成，判断期望管理、公平感知与归因对满意评价的调节作用。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 6.5,
+          "minutes": 80,
+          "prereqs": []
+        },
+        {
+          "chapter": "第7章 购后评价与满意度",
+          "title": "购后失调与口碑传播",
+          "summary": "能说明购后失调的成因与缓解方式，判断满意与不满意的顾客在口碑传播意愿与强度上的差异。",
+          "importance": 1,
+          "difficulty": 2,
+          "weight": 5,
+          "minutes": 50,
+          "prereqs": [
+            "期望不一致与满意度形成"
+          ]
+        },
+        {
+          "chapter": "第8章 群体与文化影响",
+          "title": "参照群体与意见领袖",
+          "summary": "能区分成员群体与向往群体，说明意见领袖在信息扩散中的作用、可识别的行为特征及其对出游决策的影响强度。",
+          "importance": 1,
+          "difficulty": 2,
+          "weight": 5,
+          "minutes": 45,
+          "prereqs": []
+        },
+        {
+          "chapter": "第8章 群体与文化影响",
+          "title": "旅游消费的跨文化差异",
+          "summary": "能比较不同文化背景下对空间距离、风险与集体决策的敏感程度，判断跨文化营销的调整方向。",
+          "importance": 2,
+          "difficulty": 3,
+          "weight": 5.5,
+          "minutes": 65,
+          "prereqs": [
+            "文化与社会阶层的影响"
+          ]
+        },
+        {
+          "chapter": "第9章 消费行为研究方法",
+          "title": "问卷设计与量表测量",
+          "summary": "能设计测量动机、满意度与重游意愿的题项，判断量表信度与效度不足时应从哪些方面改进。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 6.5,
+          "minutes": 80,
+          "prereqs": []
+        },
+        {
+          "chapter": "第9章 消费行为研究方法",
+          "title": "实验法与观察法的应用",
+          "summary": "能说明情景实验与现场观察各自适合回答的问题，判断样本选取与干扰控制对结论可靠性的影响。",
+          "importance": 1,
+          "difficulty": 2,
+          "weight": 5,
+          "minutes": 50,
+          "prereqs": [
+            "问卷设计与量表测量"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "旅游经济学",
+      "points": [
+        {
+          "chapter": "第1章 旅游经济学导论",
+          "title": "旅游经济学的研究对象",
+          "summary": "能说明旅游经济学研究旅游活动中的资源配置与经济关系，判断其与一般产业经济学的区别与联系。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 3,
+          "minutes": 30,
+          "prereqs": []
+        },
+        {
+          "chapter": "第2章 旅游需求分析",
+          "title": "旅游需求函数与需求弹性",
+          "summary": "能写出需求函数并计算价格弹性与收入弹性，判断弹性大小对定价、促销与市场开发策略的含义。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 7,
+          "minutes": 85,
+          "prereqs": []
+        },
+        {
+          "chapter": "第2章 旅游需求分析",
+          "title": "旅游需求的季节性波动",
+          "summary": "能用季节指数刻画需求波动，说明淡旺季差异对设施利用率、人力成本与现金流的影响，提出削峰填谷的应对思路。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5,
+          "minutes": 50,
+          "prereqs": [
+            "旅游需求函数与需求弹性"
+          ]
+        },
+        {
+          "chapter": "第3章 旅游供给分析",
+          "title": "旅游供给的特点与约束",
+          "summary": "能说明旅游供给的综合性、不可储存性与短期刚性，判断容量约束下供给调整的可行路径。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5,
+          "minutes": 50,
+          "prereqs": []
+        },
+        {
+          "chapter": "第3章 旅游供给分析",
+          "title": "旅游供给弹性与投资周期",
+          "summary": "能比较住宿、交通与景区在供给弹性上的差异，说明投资周期长短如何造成供需错配，判断失衡后的调整方式。",
+          "importance": 1,
+          "difficulty": 3,
+          "weight": 5,
+          "minutes": 65,
+          "prereqs": [
+            "旅游供给的特点与约束"
+          ]
+        },
+        {
+          "chapter": "第4章 旅游市场均衡与价格",
+          "title": "旅游市场均衡与价格形成",
+          "summary": "能用供求曲线说明均衡价格的形成，判断旺季提价与淡季降价对均衡数量与收益的调节作用。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 6.5,
+          "minutes": 75,
+          "prereqs": [
+            "旅游需求函数与需求弹性"
+          ]
+        },
+        {
+          "chapter": "第4章 旅游市场均衡与价格",
+          "title": "旅游价格歧视与差别定价",
+          "summary": "能说明按客源、时段与身份实行差别定价的条件，判断其能否提高收益以及可能引发的公平争议。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 6.5,
+          "minutes": 75,
+          "prereqs": [
+            "旅游市场均衡与价格形成"
+          ]
+        },
+        {
+          "chapter": "第5章 旅游消费与效用",
+          "title": "旅游消费效用与消费者剩余",
+          "summary": "能用边际效用递减解释消费决策，估算消费者剩余并判断门票定价对游客福利与社会总福利的影响方向。",
+          "importance": 2,
+          "difficulty": 3,
+          "weight": 6,
+          "minutes": 70,
+          "prereqs": []
+        },
+        {
+          "chapter": "第6章 旅游企业与成本",
+          "title": "旅游企业的成本结构",
+          "summary": "能区分固定成本与变动成本、沉没成本与机会成本，判断高固定成本行业在淡季的经营决策取向。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 6.5,
+          "minutes": 75,
+          "prereqs": []
+        },
+        {
+          "chapter": "第6章 旅游企业与成本",
+          "title": "旅游企业收益管理",
+          "summary": "能说明收益管理在客房与机票定价中的应用，判断超额预订、差别定价与动态调价取得收益的前提条件。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 6.5,
+          "minutes": 80,
+          "prereqs": [
+            "旅游企业的成本结构"
+          ]
+        },
+        {
+          "chapter": "第7章 旅游投资与乘数效应",
+          "title": "旅游投资的乘数效应",
+          "summary": "能说明旅游支出在区域经济中的循环过程，用乘数原理计算旅游收入的放大倍数并判断漏损的削弱作用。",
+          "importance": 2,
+          "difficulty": 3,
+          "weight": 6.5,
+          "minutes": 80,
+          "prereqs": []
+        },
+        {
+          "chapter": "第7章 旅游投资与乘数效应",
+          "title": "旅游投资项目的经济评价",
+          "summary": "能用净现值与投资回收期评价项目，判断社会成本效益分析中应纳入哪些外部性与非市场价值。",
+          "importance": 2,
+          "difficulty": 3,
+          "weight": 6.5,
+          "minutes": 85,
+          "prereqs": [
+            "旅游投资的乘数效应"
+          ]
+        },
+        {
+          "chapter": "第8章 旅游经济影响与政策",
+          "title": "旅游对国际收支的影响",
+          "summary": "能说明入境旅游作为无形贸易出口的作用，判断出境旅游对国际收支的相反影响及调节手段。",
+          "importance": 1,
+          "difficulty": 2,
+          "weight": 4.5,
+          "minutes": 45,
+          "prereqs": []
+        },
+        {
+          "chapter": "第8章 旅游经济影响与政策",
+          "title": "旅游就业效应与就业质量",
+          "summary": "能区分直接就业、间接就业与诱导就业，说明旅游就业在季节性、技能门槛与薪酬水平方面的基本特征。",
+          "importance": 1,
+          "difficulty": 2,
+          "weight": 4.5,
+          "minutes": 45,
+          "prereqs": [
+            "旅游对国际收支的影响"
+          ]
+        },
+        {
+          "chapter": "第8章 旅游经济影响与政策",
+          "title": "旅游外部性与公共产品",
+          "summary": "能判断拥挤、污染与景观破坏等负外部性的表现，说明公共资源类景区为何需要政府干预。",
+          "importance": 2,
+          "difficulty": 3,
+          "weight": 6,
+          "minutes": 70,
+          "prereqs": []
+        },
+        {
+          "chapter": "第8章 旅游经济影响与政策",
+          "title": "旅游政策工具与市场失灵",
+          "summary": "能比较税收、补贴、准入与容量管制等手段的适用情形，判断市场失灵类型与对应政策工具的匹配。",
+          "importance": 2,
+          "difficulty": 3,
+          "weight": 6,
+          "minutes": 70,
+          "prereqs": [
+            "旅游外部性与公共产品"
+          ]
+        },
+        {
+          "chapter": "第9章 旅游经济核算",
+          "title": "旅游卫星账户与增加值核算",
+          "summary": "能说明旅游卫星账户的编制思路与主要账户构成，判断旅游增加值与旅游总收入在统计口径上的差别。",
+          "importance": 2,
+          "difficulty": 3,
+          "weight": 5.5,
+          "minutes": 70,
+          "prereqs": []
+        },
+        {
+          "chapter": "第9章 旅游经济核算",
+          "title": "旅游经济的区域差异",
+          "summary": "能说明资源禀赋、区位与产业基础对区域旅游经济水平的影响，判断区域差距扩大的可能机制。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 3.5,
+          "minutes": 35,
+          "prereqs": []
+        }
+      ]
+    },
+    {
+      "name": "旅游规划与开发",
+      "points": [
+        {
+          "chapter": "第1章 旅游规划概述",
+          "title": "旅游规划的类型与层次",
+          "summary": "能区分总体规划、控制性详细规划与修建性详细规划的深度要求，判断某项目应编制哪一层次的规划。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 4,
+          "minutes": 30,
+          "prereqs": []
+        },
+        {
+          "chapter": "第1章 旅游规划概述",
+          "title": "旅游规划的编制程序",
+          "summary": "能按任务书、调查、分析、方案编制、评审与报批的顺序描述程序，说明公众参与环节的作用。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 4.5,
+          "minutes": 50,
+          "prereqs": [
+            "旅游规划的类型与层次"
+          ]
+        },
+        {
+          "chapter": "第2章 规划的基础调查与评价",
+          "title": "规划基础资料的调查内容",
+          "summary": "能列出自然、社会经济、旅游设施与政策四类调查内容，判断资料缺口对后续分析与方案的影响。",
+          "importance": 1,
+          "difficulty": 2,
+          "weight": 4.5,
+          "minutes": 45,
+          "prereqs": []
+        },
+        {
+          "chapter": "第2章 规划的基础调查与评价",
+          "title": "旅游资源分类与单体调查",
+          "summary": "能按国家标准的主类与亚类划分资源，填写单体调查表，判断资源赋存特征与空间分布规律。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5.5,
+          "minutes": 55,
+          "prereqs": [
+            "规划基础资料的调查内容"
+          ]
+        },
+        {
+          "chapter": "第3章 旅游资源评价方法",
+          "title": "旅游资源评价的定量方法",
+          "summary": "能用要素评价法与层次分析法给资源打分，说明权重确定、分值合成与等级划分的具体步骤。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 7,
+          "minutes": 85,
+          "prereqs": [
+            "旅游资源分类与单体调查"
+          ]
+        },
+        {
+          "chapter": "第3章 旅游资源评价方法",
+          "title": "旅游环境容量与生态适宜性",
+          "summary": "能从空间、生态与设施角度估算容量，判断开发强度是否超出生态适宜范围并提出控制要求。",
+          "importance": 2,
+          "difficulty": 3,
+          "weight": 6,
+          "minutes": 70,
+          "prereqs": []
+        },
+        {
+          "chapter": "第4章 市场分析与客源预测",
+          "title": "客源市场细分与规模预测",
+          "summary": "能用增长率法、趋势外推与引力模型预测客源规模，判断不同方法适用的条件与误差来源。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 7,
+          "minutes": 85,
+          "prereqs": []
+        },
+        {
+          "chapter": "第4章 市场分析与客源预测",
+          "title": "竞争对手与市场定位分析",
+          "summary": "能识别竞争目的地的替代关系与替代强度，用比较优势判断本地在市场中的位置与可行的切入方向。",
+          "importance": 1,
+          "difficulty": 2,
+          "weight": 4.5,
+          "minutes": 50,
+          "prereqs": [
+            "客源市场细分与规模预测"
+          ]
+        },
+        {
+          "chapter": "第5章 规划目标与战略定位",
+          "title": "规划目标体系与指标体系",
+          "summary": "能把总目标分解为经济、社会与生态分目标，判断各项指标是否可测量、可考核、可追踪。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5.5,
+          "minutes": 50,
+          "prereqs": []
+        },
+        {
+          "chapter": "第5章 规划目标与战略定位",
+          "title": "旅游形象与主题定位",
+          "summary": "能提炼资源特色与市场需求交集形成主题形象，判断形象定位是否过分宽泛而缺乏辨识度。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 6.5,
+          "minutes": 75,
+          "prereqs": [
+            "规划目标体系与指标体系"
+          ]
+        },
+        {
+          "chapter": "第6章 空间布局与项目策划",
+          "title": "空间布局结构与功能分区",
+          "summary": "能设计一核多点或轴线带状的空间结构，判断分区方案与交通组织、生态保护要求的匹配程度。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 6.5,
+          "minutes": 80,
+          "prereqs": []
+        },
+        {
+          "chapter": "第6章 空间布局与项目策划",
+          "title": "旅游项目策划与产品谱系",
+          "summary": "能按观光、休闲、研学与夜游策划产品谱系，判断项目与目标客群、停留时间、消费水平是否匹配。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 6.5,
+          "minutes": 80,
+          "prereqs": [
+            "空间布局结构与功能分区"
+          ]
+        },
+        {
+          "chapter": "第7章 设施与基础设施规划",
+          "title": "旅游交通与集散体系规划",
+          "summary": "能说明外部交通、内部交通与集散中心的衔接要求，判断游线组织是否顺畅、换乘是否便捷。",
+          "importance": 1,
+          "difficulty": 2,
+          "weight": 4.5,
+          "minutes": 45,
+          "prereqs": []
+        },
+        {
+          "chapter": "第7章 设施与基础设施规划",
+          "title": "住宿与公共服务设施配置",
+          "summary": "能按床位数与客源规模估算住宿供给，说明游客中心、旅游厕所与标识系统的配置原则与容量要求。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5.5,
+          "minutes": 50,
+          "prereqs": [
+            "旅游交通与集散体系规划"
+          ]
+        },
+        {
+          "chapter": "第7章 设施与基础设施规划",
+          "title": "规划的环境影响评价",
+          "summary": "能识别规划实施可能产生的水、气、声与生态影响，判断减缓措施是否落到具体工程与管理要求。",
+          "importance": 2,
+          "difficulty": 3,
+          "weight": 5,
+          "minutes": 65,
+          "prereqs": []
+        },
+        {
+          "chapter": "第8章 规划实施与效益评估",
+          "title": "规划实施的组织与分期安排",
+          "summary": "能按近期、中期与远期安排项目与投资，说明实施主体的分工、用地保障与资金筹措路径。",
+          "importance": 1,
+          "difficulty": 2,
+          "weight": 4.5,
+          "minutes": 50,
+          "prereqs": []
+        },
+        {
+          "chapter": "第8章 规划实施与效益评估",
+          "title": "规划效益评估与调整机制",
+          "summary": "能从经济、社会与生态三方面设置评估指标，判断规划评估结果与启动调整修编的触发条件之间的关系。",
+          "importance": 2,
+          "difficulty": 3,
+          "weight": 6.5,
+          "minutes": 75,
+          "prereqs": [
+            "规划实施的组织与分期安排"
+          ]
+        },
+        {
+          "chapter": "第8章 规划实施与效益评估",
+          "title": "社区参与与利益共享机制",
+          "summary": "能说明社区参与在编制与实施阶段的组织形式，判断利益联结方式对当地居民支持度的影响。",
+          "importance": 2,
+          "difficulty": 3,
+          "weight": 6,
+          "minutes": 70,
+          "prereqs": []
+        }
+      ]
+    }
+  ]
+}

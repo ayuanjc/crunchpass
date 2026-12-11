@@ -1,0 +1,741 @@
+{
+  "college": "生命科学学院",
+  "major": "食品营养与健康",
+  "batch": 1,
+  "courses": [
+    {
+      "name": "食品分析",
+      "points": [
+        {
+          "chapter": "第1章 食品分析的任务与方法选择",
+          "title": "食品分析方法的选用原则",
+          "summary": "能依据待测组分的含量水平与基体干扰选择化学法或仪器法，并判断方法的检出限、准确度是否匹配测定目的。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 6,
+          "minutes": 45,
+          "prereqs": []
+        },
+        {
+          "chapter": "第1章 食品分析的任务与方法选择",
+          "title": "准确度精密度与误差来源",
+          "summary": "能用加标回收率与标准偏差评价一组测定数据，区分系统误差与偶然误差，并判断误差对最终结论的影响方向。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 9.5,
+          "minutes": 70,
+          "prereqs": [
+            "食品分析方法的选用原则"
+          ]
+        },
+        {
+          "chapter": "第2章 样品的采集制备与保存",
+          "title": "样品采集与四分法缩分",
+          "summary": "能按生产批次与部位设计采样方案，用四分法把原始样品缩分至实验室用量，并判断样品代表性不足带来的偏差。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 3.5,
+          "minutes": 25,
+          "prereqs": []
+        },
+        {
+          "chapter": "第2章 样品的采集制备与保存",
+          "title": "样品前处理的提取与净化",
+          "summary": "能根据样品干湿状态与待测物极性选择溶剂提取或固相萃取，判断净化不彻底对色谱定量的干扰形式。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 6,
+          "minutes": 52,
+          "prereqs": [
+            "样品采集与四分法缩分"
+          ]
+        },
+        {
+          "chapter": "第3章 水分与水分活度的测定",
+          "title": "常压干燥法测水分含量",
+          "summary": "能说明常压干燥法的适用与不适用样品，会称量恒重并计算水分质量分数，判断挥发性成分造成的测定偏差。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 9,
+          "minutes": 59,
+          "prereqs": []
+        },
+        {
+          "chapter": "第3章 水分与水分活度的测定",
+          "title": "卡尔费休法测微量水分",
+          "summary": "能写出卡尔费休滴定的反应过程，会做空白扣除与终点判定，判断含醛酮或强还原性样品对结果的干扰。",
+          "importance": 2,
+          "difficulty": 3,
+          "weight": 6.5,
+          "minutes": 83,
+          "prereqs": [
+            "常压干燥法测水分含量"
+          ]
+        },
+        {
+          "chapter": "第3章 水分与水分活度的测定",
+          "title": "水分活度与吸湿等温线",
+          "summary": "能区分含水量与水分活度两个概念，会读吸湿等温线并判断脂质氧化与微生物繁殖随水分活度变化的区间。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 6,
+          "minutes": 45,
+          "prereqs": []
+        },
+        {
+          "chapter": "第4章 灰分与矿物元素的测定",
+          "title": "干法灰化与湿法消化",
+          "summary": "能比较干法灰化与湿法消化的适用对象与操作条件，判断灰化温度过高造成挥发性元素损失的原因。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 3.5,
+          "minutes": 30,
+          "prereqs": []
+        },
+        {
+          "chapter": "第5章 酸度与有机酸的测定",
+          "title": "总酸度与有效酸度的测定",
+          "summary": "能区分总酸度与有效酸度，会用酸碱滴定与电位法分别测定，并判断二氧化碳与缓冲体系对结果的干扰。",
+          "importance": 2,
+          "difficulty": 1,
+          "weight": 5.5,
+          "minutes": 35,
+          "prereqs": []
+        },
+        {
+          "chapter": "第6章 脂类物质的测定",
+          "title": "索氏抽提法测粗脂肪",
+          "summary": "能说明游离脂肪与结合脂肪的差别，会组装索氏提取装置并计算粗脂肪含量，判断溶剂残留与烘干失重的影响。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 9,
+          "minutes": 52,
+          "prereqs": [
+            "样品前处理的提取与净化"
+          ]
+        },
+        {
+          "chapter": "第6章 脂类物质的测定",
+          "title": "碱水解法测乳脂肪",
+          "summary": "能说明碱性条件下乙醚提取乳脂肪的原理与操作顺序，会处理分层不清与乳化现象，判断结果偏高的原因。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 3.5,
+          "minutes": 25,
+          "prereqs": []
+        },
+        {
+          "chapter": "第7章 蛋白质与氨基酸的测定",
+          "title": "凯氏定氮法测粗蛋白",
+          "summary": "能写出消化、蒸馏、滴定的完整流程，会用氮换算系数计算粗蛋白含量，判断非蛋白氮带来的高估风险。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 9,
+          "minutes": 59,
+          "prereqs": [
+            "干法灰化与湿法消化"
+          ]
+        },
+        {
+          "chapter": "第7章 蛋白质与氨基酸的测定",
+          "title": "氨基酸分析仪的衍生原理",
+          "summary": "能区分柱前衍生与柱后衍生的优劣，会读氨基酸色谱图并按峰面积换算浓度，判断衍生不完全造成的误差。",
+          "importance": 1,
+          "difficulty": 3,
+          "weight": 5,
+          "minutes": 96,
+          "prereqs": []
+        },
+        {
+          "chapter": "第8章 碳水化合物的测定",
+          "title": "还原糖的铜盐滴定测定",
+          "summary": "能说明碱性铜盐氧化还原糖的定量关系，会标定滴定度并做预滴定，判断终点颜色判读与反应条件的影响。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 6,
+          "minutes": 45,
+          "prereqs": []
+        },
+        {
+          "chapter": "第9章 维生素的测定",
+          "title": "维生素C的滴定与比色",
+          "summary": "能比较染料滴定法与比色法适用的样品类型，会控制提取液酸度与操作时间，判断还原性杂质的正干扰。",
+          "importance": 2,
+          "difficulty": 1,
+          "weight": 5.5,
+          "minutes": 30,
+          "prereqs": []
+        },
+        {
+          "chapter": "第10章 色谱与光谱定量方法",
+          "title": "色谱内标法与外标法",
+          "summary": "能说明内标法与外标法的适用条件与误差来源，会用峰面积比计算组分含量，判断进样量波动对定量的影响。",
+          "importance": 2,
+          "difficulty": 3,
+          "weight": 6.5,
+          "minutes": 70,
+          "prereqs": [
+            "氨基酸分析仪的衍生原理"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "营养生物化学与分子生物学",
+      "points": [
+        {
+          "chapter": "第1章 生物大分子的结构与功能",
+          "title": "蛋白质结构与功能的关系",
+          "summary": "能说明一级结构决定高级结构的关系，判断变性、亚基解离与化学修饰对蛋白质功能活性的影响方式。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 6,
+          "minutes": 45,
+          "prereqs": []
+        },
+        {
+          "chapter": "第2章 酶与生物催化",
+          "title": "酶的活性中心与催化机制",
+          "summary": "能定位酶活性中心的功能基团，说明邻近定向、酸碱催化与共价催化的作用方式，判断抑制剂的作用类型。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 6,
+          "minutes": 52,
+          "prereqs": [
+            "蛋白质结构与功能的关系"
+          ]
+        },
+        {
+          "chapter": "第2章 酶与生物催化",
+          "title": "酶促反应动力学与抑制类型",
+          "summary": "会由米氏方程推导初速度与底物浓度的关系，用双倒数图区分竞争性与非竞争性抑制，判断抑制常数的含义。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 8.5,
+          "minutes": 70,
+          "prereqs": [
+            "酶的活性中心与催化机制"
+          ]
+        },
+        {
+          "chapter": "第3章 糖代谢与能量供应",
+          "title": "糖酵解途径的关键调节",
+          "summary": "能列出糖酵解的三个不可逆反应及其调节酶，说明能量投资与回收阶段，判断底物循环对通量的调节作用。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 6,
+          "minutes": 59,
+          "prereqs": []
+        },
+        {
+          "chapter": "第3章 糖代谢与能量供应",
+          "title": "三羧酸循环与能量结算",
+          "summary": "能说明三羧酸循环的入口与回补反应，会按每分子葡萄糖统计产能数量，判断循环受阻时的代谢后果。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 8.5,
+          "minutes": 83,
+          "prereqs": [
+            "糖酵解途径的关键调节"
+          ]
+        },
+        {
+          "chapter": "第3章 糖代谢与能量供应",
+          "title": "糖异生与血糖调节",
+          "summary": "能指出糖异生的原料与关键旁路反应，说明肝肾在血糖维持中的分工，判断长期饥饿时底物来源的转换。",
+          "importance": 2,
+          "difficulty": 1,
+          "weight": 5.5,
+          "minutes": 25,
+          "prereqs": []
+        },
+        {
+          "chapter": "第4章 脂类代谢与酮体",
+          "title": "脂肪酸β氧化的能量结算",
+          "summary": "能写出脂肪酸活化与转运步骤，会按碳链长度计算β氧化的产能净额，判断不饱和与奇数碳链的差异。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 9,
+          "minutes": 96,
+          "prereqs": []
+        },
+        {
+          "chapter": "第4章 脂类代谢与酮体",
+          "title": "酮体生成与利用的生理意义",
+          "summary": "能说明酮体在肝脏生成、肝外利用的分工，判断饥饿与糖代谢障碍时酮体升高的机制及酸碱影响。",
+          "importance": 2,
+          "difficulty": 1,
+          "weight": 5.5,
+          "minutes": 30,
+          "prereqs": [
+            "脂肪酸β氧化的能量结算"
+          ]
+        },
+        {
+          "chapter": "第5章 蛋白质与氨基酸代谢",
+          "title": "氨基酸脱氨基与尿素循环",
+          "summary": "能比较转氨基与氧化脱氨基的方式，写出尿素循环的步骤与限速反应，判断血氨升高时受阻的代谢环节。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 6,
+          "minutes": 45,
+          "prereqs": []
+        },
+        {
+          "chapter": "第5章 蛋白质与氨基酸代谢",
+          "title": "一碳单位与甲基化代谢",
+          "summary": "能说明四氢叶酸携带一碳单位的形式，判断同型半胱氨酸代谢与甲基供应的关系，解释相关营养素的作用。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 3.5,
+          "minutes": 35,
+          "prereqs": [
+            "氨基酸脱氨基与尿素循环"
+          ]
+        },
+        {
+          "chapter": "第6章 核酸代谢与遗传信息流",
+          "title": "DNA复制与损伤修复",
+          "summary": "能说明半保留复制的延伸方向与冈崎片段的连接，判断错配修复与切除修复的分工，解释突变来源。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 6,
+          "minutes": 52,
+          "prereqs": []
+        },
+        {
+          "chapter": "第6章 核酸代谢与遗传信息流",
+          "title": "转录与翻译的基本过程",
+          "summary": "能描述聚合酶启动延伸终止的过程，说明核糖体上起始、延长、终止三步，判断常见抑制剂的作用位点。",
+          "importance": 3,
+          "difficulty": 1,
+          "weight": 7.5,
+          "minutes": 25,
+          "prereqs": [
+            "DNA复制与损伤修复"
+          ]
+        },
+        {
+          "chapter": "第7章 基因表达调控",
+          "title": "转录因子的调控机制",
+          "summary": "能说明顺式作用元件与反式因子的结合关系，判断增强子、沉默子对转录效率的影响以及信号传导路径。",
+          "importance": 2,
+          "difficulty": 3,
+          "weight": 6.5,
+          "minutes": 70,
+          "prereqs": [
+            "转录与翻译的基本过程"
+          ]
+        },
+        {
+          "chapter": "第8章 营养素与基因互作",
+          "title": "营养素对基因表达的调控",
+          "summary": "能举例说明脂肪酸、氨基酸与维生素作为信号分子影响转录活性，判断营养状况改变表型表达的机制。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 8.5,
+          "minutes": 59,
+          "prereqs": [
+            "转录因子的调控机制"
+          ]
+        },
+        {
+          "chapter": "第9章 分子生物学技术与营养标志物",
+          "title": "PCR与实时定量的原理",
+          "summary": "能说明变性退火延伸三段的温度设置，会由扩增曲线读取阈值循环数，判断引物二聚体造成的假阳性。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 3.5,
+          "minutes": 30,
+          "prereqs": []
+        },
+        {
+          "chapter": "第9章 分子生物学技术与营养标志物",
+          "title": "营养相关基因多态性分析",
+          "summary": "能说明单核苷酸多态性的检测思路与分型判读，判断基因型与营养素需要量个体差异的关联证据强度。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 3.5,
+          "minutes": 35,
+          "prereqs": [
+            "PCR与实时定量的原理"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "食品化学",
+      "points": [
+        {
+          "chapter": "第1章 水分与食品分散体系",
+          "title": "结合水与自由水的性质差异",
+          "summary": "能区分结合水与自由水的流动性差别，说明结合水不易被微生物利用的原因，判断干燥与冻结时的水分迁移。",
+          "importance": 2,
+          "difficulty": 1,
+          "weight": 5.5,
+          "minutes": 25,
+          "prereqs": []
+        },
+        {
+          "chapter": "第1章 水分与食品分散体系",
+          "title": "水分活度对反应速率的影响",
+          "summary": "能说明水分活度与含水量不呈正比的原因，判断脂质氧化、褐变与微生物生长各自适宜的水分活度区间。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 8.5,
+          "minutes": 45,
+          "prereqs": [
+            "结合水与自由水的性质差异"
+          ]
+        },
+        {
+          "chapter": "第2章 碳水化合物的性质",
+          "title": "单糖与低聚糖的甜度差异",
+          "summary": "能比较常见单糖、二糖的相对甜度与溶解度，说明糖的吸湿性与结晶性差别，判断糖在配方中的选择依据。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 3.5,
+          "minutes": 30,
+          "prereqs": []
+        },
+        {
+          "chapter": "第2章 碳水化合物的性质",
+          "title": "美拉德反应的历程与影响因素",
+          "summary": "能说明羰氨缩合到类黑精形成的阶段，判断糖种类、水分活度与温度对反应速率的影响，解释褐变与风味生成。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 9.5,
+          "minutes": 70,
+          "prereqs": [
+            "单糖与低聚糖的甜度差异"
+          ]
+        },
+        {
+          "chapter": "第3章 淀粉的糊化与老化",
+          "title": "淀粉糊化与老化的机制",
+          "summary": "能说明糊化过程中结晶区破坏与黏度上升的原因，判断直链与支链比例、温度对老化回生的影响程度。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 8.5,
+          "minutes": 52,
+          "prereqs": []
+        },
+        {
+          "chapter": "第3章 淀粉的糊化与老化",
+          "title": "淀粉改性的主要途径",
+          "summary": "能区分物理、化学与酶法改性的作用位点，判断交联、酯化与预糊化对糊黏度与冻融稳定性的改变方向。",
+          "importance": 2,
+          "difficulty": 3,
+          "weight": 6.5,
+          "minutes": 83,
+          "prereqs": [
+            "淀粉糊化与老化的机制"
+          ]
+        },
+        {
+          "chapter": "第4章 蛋白质的功能性质",
+          "title": "蛋白质的乳化与起泡性质",
+          "summary": "能说明蛋白质在油水界面的吸附与膜形成过程，判断pH、离子强度与热处理对乳化稳定性与起泡性的影响。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 8.5,
+          "minutes": 59,
+          "prereqs": []
+        },
+        {
+          "chapter": "第4章 蛋白质的功能性质",
+          "title": "蛋白质的凝胶形成条件",
+          "summary": "能说明加热凝胶中二硫键与疏水作用的贡献，判断蛋白浓度、盐类与冷却速率对凝胶强度与持水性的影响。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 6,
+          "minutes": 45,
+          "prereqs": [
+            "蛋白质的乳化与起泡性质"
+          ]
+        },
+        {
+          "chapter": "第5章 脂质的氧化与水解",
+          "title": "脂质自动氧化的链式反应",
+          "summary": "能写出引发、传递、终止三阶段的反应，判断脂肪酸不饱和度与氧、光、金属离子对氧化速率的促进方式。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 9,
+          "minutes": 96,
+          "prereqs": []
+        },
+        {
+          "chapter": "第5章 脂质的氧化与水解",
+          "title": "抗氧化剂的作用位点",
+          "summary": "能区分自由基清除剂、金属螯合剂与氧清除剂的作用环节，判断抗氧化剂在油相与水相中的分配对效力影响。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 6,
+          "minutes": 52,
+          "prereqs": [
+            "脂质自动氧化的链式反应"
+          ]
+        },
+        {
+          "chapter": "第6章 食品酶与酶促褐变",
+          "title": "酶促褐变的底物与条件",
+          "summary": "能说明多酚氧化酶催化酚类生成醌的路径，判断底物、氧气与pH对褐变速度的影响以及钝化酶的处理方式。",
+          "importance": 2,
+          "difficulty": 1,
+          "weight": 5.5,
+          "minutes": 35,
+          "prereqs": []
+        },
+        {
+          "chapter": "第6章 食品酶与酶促褐变",
+          "title": "果胶酯酶对质构的影响",
+          "summary": "能说明果胶酯酶脱甲酯后与钙离子交联的关系，判断果汁澄清与果蔬软化中酶作用的差异表现。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 3.5,
+          "minutes": 25,
+          "prereqs": [
+            "酶促褐变的底物与条件"
+          ]
+        },
+        {
+          "chapter": "第7章 色素与风味物质",
+          "title": "花色苷的显色与稳定性",
+          "summary": "能说明花色苷随pH改变结构而变色的原因，判断温度、氧与金属离子对其稳定性的破坏方式与护色思路。",
+          "importance": 2,
+          "difficulty": 3,
+          "weight": 6.5,
+          "minutes": 70,
+          "prereqs": []
+        },
+        {
+          "chapter": "第7章 色素与风味物质",
+          "title": "风味物质的形成与释放",
+          "summary": "能区分风味前体经加热或酶解生成的途径，判断脂质与蛋白质对挥发性成分吸附和释放的影响。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 3.5,
+          "minutes": 30,
+          "prereqs": []
+        },
+        {
+          "chapter": "第8章 维生素与矿物质的稳定性",
+          "title": "维生素C的降解与保护",
+          "summary": "能说明抗坏血酸氧化降解的途径与影响因素，判断金属离子、光照与包装残氧对加工贮藏损失的作用。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 3.5,
+          "minutes": 35,
+          "prereqs": []
+        },
+        {
+          "chapter": "第9章 食品添加剂的作用",
+          "title": "乳化剂与增稠剂的界面作用",
+          "summary": "能说明乳化剂降低界面张力与形成界面膜的方式，判断增稠剂与蛋白质、淀粉复配时的协同或拮抗效果。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 6,
+          "minutes": 59,
+          "prereqs": []
+        }
+      ]
+    },
+    {
+      "name": "食品营养学",
+      "points": [
+        {
+          "chapter": "第1章 营养素与膳食参考摄入量",
+          "title": "营养素与参考摄入量的概念",
+          "summary": "能区分平均需要量、推荐摄入量与可耐受最高摄入量的含义，判断某摄入水平在人群中的安全性与充足性。",
+          "importance": 2,
+          "difficulty": 1,
+          "weight": 5,
+          "minutes": 25,
+          "prereqs": []
+        },
+        {
+          "chapter": "第1章 营养素与膳食参考摄入量",
+          "title": "平衡膳食宝塔的应用",
+          "summary": "能按宝塔各层食物类别与推荐量安排一日膳食，判断实际食谱在食物多样性与比例上的偏差。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 3.5,
+          "minutes": 30,
+          "prereqs": [
+            "营养素与参考摄入量的概念"
+          ]
+        },
+        {
+          "chapter": "第2章 能量需要与能量平衡",
+          "title": "能量消耗的四个组成",
+          "summary": "能说明基础代谢、食物热效应、体力活动与生长发育耗能的比例关系，判断不同人群能量需要的主要差异。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 7.5,
+          "minutes": 45,
+          "prereqs": []
+        },
+        {
+          "chapter": "第2章 能量需要与能量平衡",
+          "title": "体质指数与体重评价",
+          "summary": "会由身高体重计算体质指数并判断体重状态，说明腰围与体脂分布对健康风险评价的补充意义。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5.5,
+          "minutes": 52,
+          "prereqs": [
+            "能量消耗的四个组成"
+          ]
+        },
+        {
+          "chapter": "第3章 碳水化合物与膳食纤维",
+          "title": "血糖生成指数的评价",
+          "summary": "能说明血糖生成指数的测定与分级依据，判断加工精度、膳食纤维与搭配方式对餐后血糖反应的影响。",
+          "importance": 1,
+          "difficulty": 2,
+          "weight": 4,
+          "minutes": 59,
+          "prereqs": []
+        },
+        {
+          "chapter": "第3章 碳水化合物与膳食纤维",
+          "title": "膳食纤维的生理功能",
+          "summary": "能区分可溶性与不可溶性纤维的作用差别，判断其对肠道转运、胆固醇与血糖的调节方式及过量摄入的影响。",
+          "importance": 2,
+          "difficulty": 1,
+          "weight": 5,
+          "minutes": 35,
+          "prereqs": []
+        },
+        {
+          "chapter": "第4章 脂类的营养",
+          "title": "必需脂肪酸的缺乏表现",
+          "summary": "能指出亚油酸与α亚麻酸的必需性，说明缺乏时的皮肤与生长表现，判断膳食脂肪酸比例的合理范围。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 7.5,
+          "minutes": 45,
+          "prereqs": []
+        },
+        {
+          "chapter": "第4章 脂类的营养",
+          "title": "脂肪酸构成与血脂关系",
+          "summary": "能说明饱和、单不饱和与多不饱和脂肪酸对血脂指标的不同影响，判断反式脂肪酸的健康风险来源。",
+          "importance": 2,
+          "difficulty": 3,
+          "weight": 6,
+          "minutes": 70,
+          "prereqs": [
+            "必需脂肪酸的缺乏表现"
+          ]
+        },
+        {
+          "chapter": "第5章 蛋白质与氨基酸营养",
+          "title": "蛋白质营养价值评价",
+          "summary": "能用氨基酸评分、生物价与蛋白质功效比值比较食物蛋白质量，判断限制氨基酸对评价结果的影响。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 7.5,
+          "minutes": 83,
+          "prereqs": []
+        },
+        {
+          "chapter": "第5章 蛋白质与氨基酸营养",
+          "title": "氨基酸模式与互补作用",
+          "summary": "能说明参考蛋白氨基酸模式的比较方法，判断谷豆搭配提高蛋白质利用率的原理与搭配原则。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 8,
+          "minutes": 96,
+          "prereqs": [
+            "蛋白质营养价值评价"
+          ]
+        },
+        {
+          "chapter": "第6章 矿物质营养",
+          "title": "钙磷代谢与吸收因素",
+          "summary": "能说明钙吸收受维生素D、乳糖与植酸草酸影响的机制，判断钙磷比例与骨量维持之间的对应关系。",
+          "importance": 2,
+          "difficulty": 3,
+          "weight": 6,
+          "minutes": 70,
+          "prereqs": []
+        },
+        {
+          "chapter": "第6章 矿物质营养",
+          "title": "铁的吸收与缺乏判断",
+          "summary": "能区分血红素铁与非血红素铁的吸收差别，判断促进与抑制因素，会用血红蛋白等指标判定缺铁阶段。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 3.5,
+          "minutes": 25,
+          "prereqs": []
+        },
+        {
+          "chapter": "第7章 维生素营养",
+          "title": "脂溶性维生素的缺乏症",
+          "summary": "能对应说明维生素A、D、E、K缺乏的典型表现，判断过量摄入的蓄积风险与脂类吸收不良的连带影响。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 3.5,
+          "minutes": 30,
+          "prereqs": []
+        },
+        {
+          "chapter": "第7章 维生素营养",
+          "title": "B族维生素的辅酶功能",
+          "summary": "能说明硫胺素、核黄素与烟酸作为辅酶参与的代谢反应，判断缺乏时相应代谢环节受阻的表现。",
+          "importance": 2,
+          "difficulty": 1,
+          "weight": 5,
+          "minutes": 35,
+          "prereqs": [
+            "脂溶性维生素的缺乏症"
+          ]
+        },
+        {
+          "chapter": "第8章 水与电解质平衡",
+          "title": "水的需要量与水平衡",
+          "summary": "能说明水的出入量构成与调节途径，判断高温、运动与高蛋白膳食下需要量的变化方向与补水时机。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 3.5,
+          "minutes": 25,
+          "prereqs": []
+        },
+        {
+          "chapter": "第9章 各类人群的营养需要",
+          "title": "孕妇与乳母的营养需要",
+          "summary": "能说明孕期各阶段能量与蛋白质增加的原则，判断叶酸、铁、钙补充的重点时期及乳母膳食对乳汁的影响。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 8,
+          "minutes": 83,
+          "prereqs": []
+        },
+        {
+          "chapter": "第9章 各类人群的营养需要",
+          "title": "儿童与老年人的营养特点",
+          "summary": "能比较生长发育期与老年期在能量、蛋白质与钙需要上的差异，判断咀嚼吞咽与消化下降带来的膳食调整。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5.5,
+          "minutes": 52,
+          "prereqs": [
+            "孕妇与乳母的营养需要"
+          ]
+        },
+        {
+          "chapter": "第10章 营养状况评价与膳食指导",
+          "title": "膳食调查与营养评价方法",
+          "summary": "能比较称重法、记账法与询问法的适用场景与误差，会结合体格与生化指标判断个体营养状况。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5.5,
+          "minutes": 59,
+          "prereqs": []
+        }
+      ]
+    }
+  ]
+}

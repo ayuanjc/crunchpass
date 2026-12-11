@@ -2,6 +2,7 @@
 import { useMemo, useRef } from 'react';
 import type { KnowledgePoint } from '../lib/types';
 import { chapterStats } from '../lib/engine';
+import { svgToPng } from '../lib/png';
 
 const PALETTE = ['#3b6fb6', '#d0822a', '#2f9e6e', '#8a5cc7', '#c94f6d', '#1f9bb0', '#7a8a2e', '#b5673c'];
 const ROW = 42;
@@ -53,7 +54,7 @@ export default function MindMap({ name, points, onPick }: { name: string; points
     return `M${ax},${ay} C${mx},${ay} ${mx},${by} ${bx},${by}`;
   };
 
-  const download = () => {
+  const downloadSvg = () => {
     if (!svgRef.current) return;
     const src = new XMLSerializer().serializeToString(svgRef.current);
     const a = document.createElement('a');
@@ -62,6 +63,16 @@ export default function MindMap({ name, points, onPick }: { name: string; points
     a.download = `${name}-思维导图.svg`;
     a.click();
     setTimeout(() => URL.revokeObjectURL(url), 1000);
+  };
+
+  const downloadPng = async () => {
+    if (!svgRef.current) return;
+    const src = new XMLSerializer().serializeToString(svgRef.current);
+    try {
+      await svgToPng(src, `${name}-思维导图.png`);
+    } catch {
+      downloadSvg();
+    }
   };
 
   const { chNodes, rootW, chW, x0, x1, x2, height, rootY, width } = layout;
@@ -74,7 +85,8 @@ export default function MindMap({ name, points, onPick }: { name: string; points
         <span className="lg"><i style={{ background: '#f3f5f8' }} />未测</span>
         <span className="lg">★ 必考</span>
         <span className="grow" />
-        <button className="link small" onClick={download}>下载图片</button>
+        <button className="link small" onClick={downloadPng}>下载 PNG</button>
+        <button className="link small" onClick={downloadSvg}>下载 SVG</button>
       </div>
       <div className="mindmap-scroll">
         <svg ref={svgRef} xmlns="http://www.w3.org/2000/svg" width={width} height={height} viewBox={`0 0 ${width} ${height}`} style={{ fontFamily: '"PingFang SC","Microsoft YaHei","Noto Sans CJK SC",sans-serif' }}>

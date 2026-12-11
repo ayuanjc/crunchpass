@@ -1,0 +1,799 @@
+{
+  "college": "体育科学学院",
+  "major": "体育教育",
+  "batch": 1,
+  "courses": [
+    {
+      "name": "教育学",
+      "points": [
+        {
+          "chapter": "第1章 教育的本质与学科发展",
+          "title": "教育概念的界定与三要素",
+          "summary": "能说明教育作为培养人的社会活动的基本内涵，辨析教育者、受教育者与教育影响三者关系，判断某活动是否属于教育活动。",
+          "importance": 2,
+          "difficulty": 1,
+          "weight": 3.5,
+          "minutes": 25,
+          "prereqs": []
+        },
+        {
+          "chapter": "第1章 教育的本质与学科发展",
+          "title": "教育学的研究对象与学科性质",
+          "summary": "能指出教育学以教育现象和教育问题为研究对象，判断其兼具理论性与实践性的学科归属，说明它与心理学等相邻学科的分工。",
+          "importance": 1,
+          "difficulty": 2,
+          "weight": 2.8,
+          "minutes": 35,
+          "prereqs": []
+        },
+        {
+          "chapter": "第2章 教育与社会发展",
+          "title": "生产力对教育的制约作用",
+          "summary": "能分析生产力水平对教育规模、课程内容与教学手段的制约，说明教育通过培养劳动力和传播科技促进生产力发展的机制。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 5.7,
+          "minutes": 55,
+          "prereqs": [
+            "教育概念的界定与三要素"
+          ]
+        },
+        {
+          "chapter": "第2章 教育与社会发展",
+          "title": "教育传递与创造文化的功能",
+          "summary": "能解释教育在文化传递、选择与创造中的具体机制，分析教育对文化既传承又更新的双重作用，判断文化功能的表现形式。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 4.3,
+          "minutes": 45,
+          "prereqs": []
+        },
+        {
+          "chapter": "第2章 教育与社会发展",
+          "title": "政治经济制度对教育的影响",
+          "summary": "能说明政治经济制度对教育领导权与受教育权的决定作用，判断教育维系政治关系与推动社会变革的双重功能，并举例辨析。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 4.3,
+          "minutes": 45,
+          "prereqs": []
+        },
+        {
+          "chapter": "第3章 教育与人的发展",
+          "title": "人的身心发展规律与教育要求",
+          "summary": "能依据顺序性、阶段性、不平衡性和个别差异性等规律，提出与之相适应的教育教学要求，判断违背规律的做法。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 5.7,
+          "minutes": 55,
+          "prereqs": [
+            "教育学的研究对象与学科性质"
+          ]
+        },
+        {
+          "chapter": "第3章 教育与人的发展",
+          "title": "遗传与环境在个体发展中的作用",
+          "summary": "能辨析遗传素质为发展提供生理前提、环境提供现实条件，说明二者与学校教育作用的关系，评价环境决定论与遗传决定论。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 4.3,
+          "minutes": 45,
+          "prereqs": []
+        },
+        {
+          "chapter": "第3章 教育与人的发展",
+          "title": "学校教育主导作用的条件",
+          "summary": "能说明学校教育发挥主导作用所需的条件，分析其局限以及与家庭、社会自发影响的协调方式，判断主导作用失效的情形。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 6,
+          "minutes": 70,
+          "prereqs": []
+        },
+        {
+          "chapter": "第4章 教育目的与教育制度",
+          "title": "教育目的的价值取向",
+          "summary": "能比较个人本位论与社会本位论的立论依据，判断具体教育主张或做法所属的价值取向，说明二者的融合趋势。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 4.3,
+          "minutes": 45,
+          "prereqs": []
+        },
+        {
+          "chapter": "第4章 教育目的与教育制度",
+          "title": "我国教育目的的基本精神",
+          "summary": "能概括教育目的所强调的全面发展与个性发展要求，说明其在课程设置与教学评价中的落实路径，判断实施中的偏差。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 5.7,
+          "minutes": 50,
+          "prereqs": []
+        },
+        {
+          "chapter": "第4章 教育目的与教育制度",
+          "title": "学制的类型与层次结构",
+          "summary": "能区分双轨制、单轨制与分支型学制的特点，说明我国学制在层次与类型上的基本构成，判断学制改革的方向。",
+          "importance": 1,
+          "difficulty": 2,
+          "weight": 2.8,
+          "minutes": 35,
+          "prereqs": []
+        },
+        {
+          "chapter": "第5章 教师与学生",
+          "title": "教师专业素养的构成",
+          "summary": "能说明教师在职业道德、专业知识与专业能力三方面的具体要求，判断具体教学情境中缺失的素养并指出改进方向。",
+          "importance": 3,
+          "difficulty": 1,
+          "weight": 5,
+          "minutes": 30,
+          "prereqs": []
+        },
+        {
+          "chapter": "第5章 教师与学生",
+          "title": "师生关系的类型与建构",
+          "summary": "能比较专制型、民主型与放任型师生关系的不同效果，提出建立良好师生关系的基本要求，分析师生冲突的成因。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 4.3,
+          "minutes": 45,
+          "prereqs": []
+        },
+        {
+          "chapter": "第6章 课程与教学",
+          "title": "课程类型与课程内容组织",
+          "summary": "能区分学科课程与活动课程、必修与选修，说明课程内容直线式与螺旋式组织的差别，判断课程表所体现的类型。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 4.3,
+          "minutes": 45,
+          "prereqs": []
+        },
+        {
+          "chapter": "第6章 课程与教学",
+          "title": "课程标准与教材的功能",
+          "summary": "能说明课程标准作为教材编写和教学评价依据的地位，判断教材处理中脱离标准的常见偏差，说明二次开发的分寸。",
+          "importance": 2,
+          "difficulty": 1,
+          "weight": 3.5,
+          "minutes": 30,
+          "prereqs": []
+        },
+        {
+          "chapter": "第6章 课程与教学",
+          "title": "教学过程的基本规律",
+          "summary": "能运用间接经验与直接经验、掌握知识与发展能力等关系，分析具体教学现象的合理性，指出违背规律的环节。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 6.4,
+          "minutes": 65,
+          "prereqs": []
+        },
+        {
+          "chapter": "第6章 课程与教学",
+          "title": "教学原则及其贯彻要求",
+          "summary": "能依据直观性、启发性与循序渐进等原则判断教学行为是否恰当，并提出具体改进措施，说明各原则之间的联系。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 5.7,
+          "minutes": 55,
+          "prereqs": []
+        },
+        {
+          "chapter": "第6章 课程与教学",
+          "title": "班级授课制与教学方法选择",
+          "summary": "能比较讲授法、讨论法与演示法的适用条件，分析班级授课制的优势与局限，为特定教学内容选择组织形式。",
+          "importance": 2,
+          "difficulty": 3,
+          "weight": 5,
+          "minutes": 60,
+          "prereqs": []
+        },
+        {
+          "chapter": "第7章 德育与班级管理",
+          "title": "德育过程的基本规律",
+          "summary": "能说明德育过程是知、情、意、行统一发展的过程，解释德育多开端性的实践含义，判断德育顺序安排是否合理。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 5.7,
+          "minutes": 50,
+          "prereqs": []
+        },
+        {
+          "chapter": "第7章 德育与班级管理",
+          "title": "德育原则与方法的运用",
+          "summary": "能针对具体德育情境选择疏导原则、因材施教原则及相应方法，判断德育做法的得失，说明说服与锻炼的配合。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 4.3,
+          "minutes": 45,
+          "prereqs": []
+        },
+        {
+          "chapter": "第7章 德育与班级管理",
+          "title": "班级管理的模式与班主任职责",
+          "summary": "能比较常规管理、平行管理与目标管理的做法，说明班主任在班级建设中的角色与职责，判断管理方式的影响。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 2.1,
+          "minutes": 25,
+          "prereqs": []
+        },
+        {
+          "chapter": "第8章 教育评价",
+          "title": "教育评价的功能与类型",
+          "summary": "能区分诊断性、形成性与总结性评价，判断评价结果在解释与使用上是否恰当，说明评价对教学的反馈作用。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 4.3,
+          "minutes": 40,
+          "prereqs": []
+        }
+      ]
+    },
+    {
+      "name": "心理学",
+      "points": [
+        {
+          "chapter": "第1章 心理学的研究对象与方法",
+          "title": "心理学的研究对象与学科分支",
+          "summary": "能说明心理学以心理现象及其规律为研究对象，区分普通心理学与教育、发展等分支的研究侧重，判断问题归属。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 2.8,
+          "minutes": 25,
+          "prereqs": []
+        },
+        {
+          "chapter": "第1章 心理学的研究对象与方法",
+          "title": "心理学主要研究方法的选用",
+          "summary": "能比较观察法、实验法与调查法的适用条件与控制要求，为具体心理现象选择恰当的研究方法，并说明其局限。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5.7,
+          "minutes": 45,
+          "prereqs": []
+        },
+        {
+          "chapter": "第2章 心理的神经生理机制",
+          "title": "神经系统的基本结构与功能单位",
+          "summary": "能说明神经元的构造与突触传递过程，解释神经冲动产生与传导的基本机制，判断兴奋与抑制在反射中的表现。",
+          "importance": 1,
+          "difficulty": 2,
+          "weight": 3.8,
+          "minutes": 40,
+          "prereqs": []
+        },
+        {
+          "chapter": "第2章 心理的神经生理机制",
+          "title": "大脑皮层的功能分区",
+          "summary": "能说出大脑皮层主要机能区的定位与分工，判断某一心理活动对应的脑区基础，说明大脑两半球功能的单侧化。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5.7,
+          "minutes": 40,
+          "prereqs": []
+        },
+        {
+          "chapter": "第3章 感觉与知觉",
+          "title": "感觉的一般规律与适应现象",
+          "summary": "能说明感受性与感觉阈限的关系，解释感觉适应、对比与后像等现象的成因，判断教学中感觉规律的运用。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5.7,
+          "minutes": 45,
+          "prereqs": []
+        },
+        {
+          "chapter": "第3章 感觉与知觉",
+          "title": "知觉的特性及其影响因素",
+          "summary": "能运用整体性、选择性、理解性与恒常性分析具体知觉现象，说明影响知觉的心理因素，指出观察力培养的着力点。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 7.6,
+          "minutes": 50,
+          "prereqs": []
+        },
+        {
+          "chapter": "第4章 记忆",
+          "title": "记忆的三个系统与加工过程",
+          "summary": "能区分感觉记忆、短时记忆与长时记忆的保持特点，说明编码、存储与提取之间的关系，判断材料组织是否有效。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 7.5,
+          "minutes": 55,
+          "prereqs": []
+        },
+        {
+          "chapter": "第4章 记忆",
+          "title": "遗忘规律与有效复习策略",
+          "summary": "能依据遗忘曲线说明遗忘先快后慢的趋势，提出过度学习与分散复习等可行策略，解释前摄抑制与倒摄抑制。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 7.5,
+          "minutes": 50,
+          "prereqs": []
+        },
+        {
+          "chapter": "第5章 思维与想象",
+          "title": "思维的过程与问题解决策略",
+          "summary": "能说明分析与综合、比较与抽象概括的过程，判断问题解决中算法与启发式策略的取舍，说明定势造成的阻碍。",
+          "importance": 2,
+          "difficulty": 3,
+          "weight": 6.6,
+          "minutes": 65,
+          "prereqs": []
+        },
+        {
+          "chapter": "第5章 思维与想象",
+          "title": "创造性思维的特征与培养",
+          "summary": "能概括发散思维与聚合思维的关系，说明创造性思维在流畅性与变通性上的表现，提出培养创造性的可行做法。",
+          "importance": 2,
+          "difficulty": 3,
+          "weight": 6.6,
+          "minutes": 60,
+          "prereqs": []
+        },
+        {
+          "chapter": "第6章 注意",
+          "title": "注意的品质与注意分配",
+          "summary": "能说明注意的广度、稳定性、分配与转移，判断具体活动中注意品质的表现与训练要求，解释注意分散的原因。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5.7,
+          "minutes": 45,
+          "prereqs": []
+        },
+        {
+          "chapter": "第7章 情绪与情感",
+          "title": "情绪状态与情感的分类",
+          "summary": "能区分心境、激情与应激三种情绪状态，说明道德感、理智感与美感的形成特点，判断情绪对学习效率的影响。",
+          "importance": 2,
+          "difficulty": 1,
+          "weight": 4.7,
+          "minutes": 30,
+          "prereqs": []
+        },
+        {
+          "chapter": "第8章 意志与动机",
+          "title": "意志行动的过程与意志品质",
+          "summary": "能说明采取决定与执行决定两个阶段的心理冲突，判断自觉性、果断性等意志品质的表现，提出意志锻炼途径。",
+          "importance": 2,
+          "difficulty": 1,
+          "weight": 4.7,
+          "minutes": 30,
+          "prereqs": []
+        },
+        {
+          "chapter": "第8章 意志与动机",
+          "title": "需要层次与成就动机理论",
+          "summary": "能说明需要由低到高的层次关系，运用归因与成就动机观点解释学习行为的坚持性，判断失败归因的影响。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 7.5,
+          "minutes": 50,
+          "prereqs": []
+        },
+        {
+          "chapter": "第9章 能力、气质与性格",
+          "title": "能力的个体差异与测量",
+          "summary": "能说明能力在水平、类型与发展早晚上的差异，判断智力测验的信度与效度要求，解释测验分数解释的注意点。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5.7,
+          "minutes": 45,
+          "prereqs": []
+        },
+        {
+          "chapter": "第9章 能力、气质与性格",
+          "title": "气质类型与性格特征",
+          "summary": "能比较四种气质类型的典型行为特点，说明气质与性格的联系及其在教育中的对待方式，判断对气质的误用。",
+          "importance": 2,
+          "difficulty": 1,
+          "weight": 4.7,
+          "minutes": 30,
+          "prereqs": []
+        },
+        {
+          "chapter": "第10章 学习心理",
+          "title": "学习迁移与学习策略",
+          "summary": "能区分正迁移与负迁移，说明精加工、组织与元认知策略在提高学习效率中的作用，为具体任务选择策略。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 7.5,
+          "minutes": 50,
+          "prereqs": []
+        }
+      ]
+    },
+    {
+      "name": "运动解剖学",
+      "points": [
+        {
+          "chapter": "第1章 运动解剖学基本术语",
+          "title": "人体解剖学方位术语与基本轴",
+          "summary": "能正确使用上下、前后、内外等方位术语与三个基本轴、三个基本面描述人体体位，判断动作所处的平面。",
+          "importance": 2,
+          "difficulty": 1,
+          "weight": 4.2,
+          "minutes": 30,
+          "prereqs": []
+        },
+        {
+          "chapter": "第1章 运动解剖学基本术语",
+          "title": "骨的构造与理化特性",
+          "summary": "能说明骨膜、骨质与骨髓的构造及功能，解释骨的无机盐与有机物比例对弹性和硬度的影响，判断骨的生长方式。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5.1,
+          "minutes": 45,
+          "prereqs": []
+        },
+        {
+          "chapter": "第2章 骨连结与关节",
+          "title": "关节的基本结构与运动形式",
+          "summary": "能说明关节面、关节囊与关节腔的构成，判断屈伸、内收外展与旋转等运动形式对应的关节类型。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 6.8,
+          "minutes": 50,
+          "prereqs": [
+            "骨的构造与理化特性"
+          ]
+        },
+        {
+          "chapter": "第2章 骨连结与关节",
+          "title": "脊柱与胸廓的组成及运动",
+          "summary": "能说出脊柱的生理弯曲与各段连接方式，说明胸廓的组成与呼吸时的运动，判断脊柱侧屈与旋转的活动部位。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5.1,
+          "minutes": 45,
+          "prereqs": []
+        },
+        {
+          "chapter": "第3章 骨骼肌的构造与工作",
+          "title": "骨骼肌的构造与起止点",
+          "summary": "能说明肌腹与肌腱的构造，判断肌肉的起点、止点与跨过关节的关系，解释肌肉拉力线对运动方向的影响。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 6.8,
+          "minutes": 50,
+          "prereqs": []
+        },
+        {
+          "chapter": "第3章 骨骼肌的构造与工作",
+          "title": "肌肉的协作关系与工作性质",
+          "summary": "能区分原动肌、拮抗肌、固定肌与中和肌的作用，判断向心、离心与等长工作的差别，分析动作中肌肉分工。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 6.8,
+          "minutes": 55,
+          "prereqs": [
+            "骨骼肌的构造与起止点"
+          ]
+        },
+        {
+          "chapter": "第4章 上肢与下肢肌群",
+          "title": "上肢主要肌群的位置与功能",
+          "summary": "能定位三角肌、肱二头肌与肱三头肌等主要肌群，判断其在肩、肘关节运动中的功能与对抗关系。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5.1,
+          "minutes": 50,
+          "prereqs": []
+        },
+        {
+          "chapter": "第4章 上肢与下肢肌群",
+          "title": "下肢主要肌群的位置与功能",
+          "summary": "能定位臀大肌、股四头肌与小腿三头肌等主要肌群，判断其在髋、膝、踝运动中的作用与常见损伤部位。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 6.8,
+          "minutes": 55,
+          "prereqs": []
+        },
+        {
+          "chapter": "第5章 躯干与呼吸肌",
+          "title": "膈肌与腹肌的呼吸作用",
+          "summary": "能说明膈肌与腹肌在平静呼吸和用力呼吸中的活动，判断腹式呼吸与胸式呼吸的差别及其训练意义。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5.1,
+          "minutes": 45,
+          "prereqs": []
+        },
+        {
+          "chapter": "第6章 内脏器官",
+          "title": "消化系统的组成与运动形式",
+          "summary": "能说明消化管各段的组成与消化腺的位置，判断蠕动、分节运动等在消化与吸收中的作用。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 2.5,
+          "minutes": 30,
+          "prereqs": []
+        },
+        {
+          "chapter": "第6章 内脏器官",
+          "title": "呼吸系统的组成与气体交换",
+          "summary": "能说明呼吸道与肺的组成，解释肺泡与血液间气体交换的结构基础，判断呼吸运动与肺通气的关系。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5.1,
+          "minutes": 45,
+          "prereqs": [
+            "膈肌与腹肌的呼吸作用"
+          ]
+        },
+        {
+          "chapter": "第7章 心血管系统",
+          "title": "心脏的结构与心传导系",
+          "summary": "能说明心脏四腔与瓣膜的配置，判断血液在心内的流向，解释心传导系对节律性收缩的作用。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 6.8,
+          "minutes": 50,
+          "prereqs": []
+        },
+        {
+          "chapter": "第7章 心血管系统",
+          "title": "血管分布与血液循环途径",
+          "summary": "能区分动脉、静脉与毛细血管的结构特点，说明体循环与肺循环的途径，判断各段血管的功能差异。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 7.6,
+          "minutes": 60,
+          "prereqs": [
+            "心脏的结构与心传导系"
+          ]
+        },
+        {
+          "chapter": "第8章 神经系统",
+          "title": "神经系统的组成与反射弧",
+          "summary": "能说明中枢神经与周围神经的区分，解释反射弧五个环节，判断某一反射活动中传入与传出的通路。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 6.8,
+          "minutes": 50,
+          "prereqs": []
+        },
+        {
+          "chapter": "第8章 神经系统",
+          "title": "脊髓与脑干的功能定位",
+          "summary": "能说明脊髓灰质与白质的分布及传导功能，判断脑干各部位与生命活动调节的关系，说明损伤后的表现。",
+          "importance": 2,
+          "difficulty": 3,
+          "weight": 5.9,
+          "minutes": 60,
+          "prereqs": []
+        },
+        {
+          "chapter": "第9章 感觉器官",
+          "title": "本体感觉与运动感觉器官",
+          "summary": "能说明肌梭与腱器官的位置与作用，解释本体感觉在动作控制与协调中的意义，判断其损伤后的表现。",
+          "importance": 2,
+          "difficulty": 3,
+          "weight": 5.9,
+          "minutes": 60,
+          "prereqs": []
+        },
+        {
+          "chapter": "第10章 动作分析的解剖学方法",
+          "title": "动作分析的解剖学步骤",
+          "summary": "能按环节受力分析确定动作的肌肉工作性质，说明动作分析的顺序与常用术语，判断某一动作的原动肌。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 7.6,
+          "minutes": 70,
+          "prereqs": []
+        }
+      ]
+    },
+    {
+      "name": "运动生理学",
+      "points": [
+        {
+          "chapter": "第1章 骨骼肌机能",
+          "title": "肌肉收缩的滑行学说",
+          "summary": "能说明肌丝滑行过程中粗细肌丝的相对移动，解释兴奋收缩耦联的环节，判断肌肉力量与初长度的关系。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 5.5,
+          "minutes": 55,
+          "prereqs": []
+        },
+        {
+          "chapter": "第1章 骨骼肌机能",
+          "title": "肌纤维类型与运动能力",
+          "summary": "能区分快肌与慢肌纤维的代谢与收缩特点，判断不同项目运动员的肌纤维分布倾向，说明训练的可塑性。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 5.5,
+          "minutes": 50,
+          "prereqs": []
+        },
+        {
+          "chapter": "第2章 血液与循环机能",
+          "title": "血液的组成与运动性变化",
+          "summary": "能说明血浆与血细胞的组成及功能，判断运动时血液成分与容量的变化，解释血液的运氧与缓冲作用。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 4.1,
+          "minutes": 45,
+          "prereqs": []
+        },
+        {
+          "chapter": "第2章 血液与循环机能",
+          "title": "心脏泵血功能与心输出量",
+          "summary": "能说明心率与每搏输出量对心输出量的影响，判断运动时心输出量的变化趋势，解释运动员心脏的适应。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 6.6,
+          "minutes": 60,
+          "prereqs": [
+            "血液的组成与运动性变化"
+          ]
+        },
+        {
+          "chapter": "第2章 血液与循环机能",
+          "title": "运动时血液循环的调节",
+          "summary": "能说明血压的形成因素与运动时的血液重新分配，解释神经与体液对血管舒缩的调节，判断运动后血压反应。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 5.5,
+          "minutes": 55,
+          "prereqs": [
+            "心脏泵血功能与心输出量"
+          ]
+        },
+        {
+          "chapter": "第3章 呼吸机能",
+          "title": "肺通气与气体交换过程",
+          "summary": "能说明肺活量与每分通气量的含义，解释肺泡与组织处气体交换的动力，判断运动时呼吸加深加快的机制。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 5.5,
+          "minutes": 50,
+          "prereqs": []
+        },
+        {
+          "chapter": "第3章 呼吸机能",
+          "title": "氧解离曲线与氧的运输",
+          "summary": "能说明血红蛋白与氧结合的饱和特点，解释温度与酸度对氧解离曲线的影响，判断运动时组织获氧的变化。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 6.2,
+          "minutes": 60,
+          "prereqs": [
+            "肺通气与气体交换过程"
+          ]
+        },
+        {
+          "chapter": "第4章 能量代谢与体温调节",
+          "title": "能量供应的三个系统",
+          "summary": "能说明磷酸原、糖酵解与有氧氧化系统的供能特点，判断不同强度与持续时间运动的能量来源。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 6.2,
+          "minutes": 65,
+          "prereqs": []
+        },
+        {
+          "chapter": "第4章 能量代谢与体温调节",
+          "title": "运动时的能量代谢与氧亏",
+          "summary": "能说明运动开始阶段氧亏与恢复期氧债的形成，判断摄氧量随运动时间的变化，解释稳态与非稳态的差别。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 6.2,
+          "minutes": 65,
+          "prereqs": [
+            "能量供应的三个系统"
+          ]
+        },
+        {
+          "chapter": "第4章 能量代谢与体温调节",
+          "title": "体温调节与运动性热病",
+          "summary": "能说明产热与散热的途径，解释运动时体温升高的调节过程，判断热痉挛与热射病的发生条件与处置。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 4.1,
+          "minutes": 45,
+          "prereqs": []
+        },
+        {
+          "chapter": "第5章 肾脏与内分泌机能",
+          "title": "肾脏排泄功能与运动性蛋白尿",
+          "summary": "能说明肾小球滤过与肾小管重吸收的过程，判断运动性蛋白尿的出现原因，说明其对训练监控的意义。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 4.1,
+          "minutes": 45,
+          "prereqs": []
+        },
+        {
+          "chapter": "第5章 肾脏与内分泌机能",
+          "title": "激素作用与运动应激反应",
+          "summary": "能说明激素作用的一般特点，判断运动应激时肾上腺素与皮质醇的变化，解释其对代谢的调节方向。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 4.1,
+          "minutes": 50,
+          "prereqs": []
+        },
+        {
+          "chapter": "第6章 神经机能与运动控制",
+          "title": "状态反射与牵张反射",
+          "summary": "能说明牵张反射的感受器与反射弧，判断状态反射对姿势与肌张力的影响，分析准备活动中拉伸的作用。",
+          "importance": 2,
+          "difficulty": 3,
+          "weight": 4.8,
+          "minutes": 60,
+          "prereqs": []
+        },
+        {
+          "chapter": "第7章 运动技能形成",
+          "title": "运动技能形成的阶段特征",
+          "summary": "能区分泛化、分化、巩固与自动化阶段的表现，判断学习者所处阶段，提出相应的练习与指导要求。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 5.5,
+          "minutes": 55,
+          "prereqs": []
+        },
+        {
+          "chapter": "第8章 有氧与无氧工作能力",
+          "title": "有氧工作能力与最大摄氧量",
+          "summary": "能说明最大摄氧量的含义与影响因素，判断有氧能力的限制环节，解释有氧训练对心肺功能的影响。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 6.2,
+          "minutes": 70,
+          "prereqs": [
+            "氧解离曲线与氧的运输"
+          ]
+        },
+        {
+          "chapter": "第8章 有氧与无氧工作能力",
+          "title": "无氧工作能力与乳酸阈",
+          "summary": "能说明无氧功率与无氧耐力的评定方法，解释乳酸阈与通气阈的含义，判断无氧训练效果的观察指标。",
+          "importance": 2,
+          "difficulty": 3,
+          "weight": 4.8,
+          "minutes": 65,
+          "prereqs": []
+        },
+        {
+          "chapter": "第9章 运动性疲劳与恢复",
+          "title": "运动性疲劳的产生机制",
+          "summary": "能比较衰竭学说、堵塞学说与中枢疲劳学说的立论依据，判断不同运动形式疲劳的主要部位与表现。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 6.2,
+          "minutes": 70,
+          "prereqs": []
+        },
+        {
+          "chapter": "第10章 特殊人群与能力评定",
+          "title": "儿童少年与女子体育卫生要求",
+          "summary": "能说明儿童少年生长发育的年龄特点与女子月经期的运动安排，判断体育教学中的负荷与保护要求。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 4.1,
+          "minutes": 50,
+          "prereqs": []
+        },
+        {
+          "chapter": "第10章 特殊人群与能力评定",
+          "title": "运动能力的生理学评定",
+          "summary": "能说明安静时与运动中机能评定的常用指标，判断评定结果反映的身体能力，指出评定实施的基本要求。",
+          "importance": 2,
+          "difficulty": 3,
+          "weight": 4.8,
+          "minutes": 60,
+          "prereqs": []
+        }
+      ]
+    }
+  ]
+}

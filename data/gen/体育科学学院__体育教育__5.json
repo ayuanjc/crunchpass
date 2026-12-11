@@ -1,0 +1,717 @@
+{
+ "college": "体育科学学院",
+ "major": "体育教育",
+ "batch": 5,
+ "courses": [
+  {
+   "name": "羽毛球",
+   "points": [
+    {
+     "chapter": "第1章 羽毛球概述与场地器材",
+     "title": "羽毛球运动的特点与场地器材",
+     "summary": "能说明羽毛球项目的供能特点与场地规格，判断球拍与球速选择是否合适，说明比赛计分的基本规定。",
+     "importance": 2,
+     "difficulty": 1,
+     "weight": 3.9,
+     "minutes": 30,
+     "prereqs": []
+    },
+    {
+     "chapter": "第1章 羽毛球概述与场地器材",
+     "title": "羽毛球握拍与准备姿势",
+     "summary": "能说明正手握拍与反手握拍的虎口位置，判断握拍过紧与拍面偏转的问题，提出准备姿势的调整。",
+     "importance": 3,
+     "difficulty": 1,
+     "weight": 5.5,
+     "minutes": 30,
+     "prereqs": []
+    },
+    {
+     "chapter": "第2章 羽毛球基本步法",
+     "title": "羽毛球的基本站位与起动",
+     "summary": "能说明中心位置的站位要求与蹬转起动，判断起动迟缓的原因，提出重心下降与前脚掌发力的练习。",
+     "importance": 3,
+     "difficulty": 2,
+     "weight": 6.3,
+     "minutes": 45,
+     "prereqs": []
+    },
+    {
+     "chapter": "第2章 羽毛球基本步法",
+     "title": "上网步法与后退步法",
+     "summary": "能说明蹬跨上网与并步后退的移动路线，判断回位不及时的原因，提出多球跑动的步法练习方法。",
+     "importance": 3,
+     "difficulty": 3,
+     "weight": 6.9,
+     "minutes": 55,
+     "prereqs": [
+      "羽毛球的基本站位与起动"
+     ]
+    },
+    {
+     "chapter": "第3章 羽毛球发球与接发球",
+     "title": "正手发高远球技术",
+     "summary": "能说明发高远球的抛球与挥拍击球要点，判断发球不到位的原因，提出落点控制与规则要求的注意。",
+     "importance": 3,
+     "difficulty": 2,
+     "weight": 6.3,
+     "minutes": 50,
+     "prereqs": []
+    },
+    {
+     "chapter": "第3章 羽毛球发球与接发球",
+     "title": "发网前球与接发球站位",
+     "summary": "能说明发网前球的过网高度控制，判断接发球的站位与预判问题，提出推扑与放网的接发选择。",
+     "importance": 3,
+     "difficulty": 2,
+     "weight": 6.3,
+     "minutes": 45,
+     "prereqs": [
+      "正手发高远球技术"
+     ]
+    },
+    {
+     "chapter": "第4章 击球技术",
+     "title": "高远球的击球技术",
+     "summary": "能说明高远球的引拍与鞭打发力顺序，判断击球点过低的原因，提出提高击球点与发力连贯的练习。",
+     "importance": 3,
+     "difficulty": 3,
+     "weight": 7,
+     "minutes": 60,
+     "prereqs": []
+    },
+    {
+     "chapter": "第4章 击球技术",
+     "title": "吊球的动作与劈吊技术",
+     "summary": "能说明吊球的拍面控制与击球点位置，判断吊球下网与过高的原因，提出与高远球动作一致性练习。",
+     "importance": 3,
+     "difficulty": 3,
+     "weight": 7,
+     "minutes": 55,
+     "prereqs": [
+      "高远球的击球技术"
+     ]
+    },
+    {
+     "chapter": "第4章 击球技术",
+     "title": "杀球的起跳与挥拍",
+     "summary": "能说明杀球的起跳时机与屈腕发力，判断杀球无力与出界的原因，提出点杀与重杀的衔接变化。",
+     "importance": 3,
+     "difficulty": 3,
+     "weight": 7,
+     "minutes": 60,
+     "prereqs": []
+    },
+    {
+     "chapter": "第4章 击球技术",
+     "title": "网前搓球与勾对角",
+     "summary": "能说明搓球的拍面切削与手指发力，判断搓球过高被扑的原因，提出勾对角的角度与手法控制。",
+     "importance": 3,
+     "difficulty": 3,
+     "weight": 7,
+     "minutes": 55,
+     "prereqs": []
+    },
+    {
+     "chapter": "第4章 击球技术",
+     "title": "网前挑球与推球技术",
+     "summary": "能说明被动挑球的高弧度要求，判断挑球不到位的原因，提出推球平快与落点选择的处理方式。",
+     "importance": 2,
+     "difficulty": 2,
+     "weight": 4.7,
+     "minutes": 50,
+     "prereqs": []
+    },
+    {
+     "chapter": "第4章 击球技术",
+     "title": "平抽挡的对抗技术",
+     "summary": "能说明平抽挡的握拍转换与身前击球要求，判断抽挡下网的原因，提出连贯快节奏的对抗练习。",
+     "importance": 2,
+     "difficulty": 3,
+     "weight": 5.5,
+     "minutes": 55,
+     "prereqs": []
+    },
+    {
+     "chapter": "第5章 羽毛球战术运用",
+     "title": "单打拉吊结合的战术",
+     "summary": "能说明拉吊突击的线路组织思路，判断落点单一被压制的表现，提出调动对手与突击时机的选择。",
+     "importance": 3,
+     "difficulty": 3,
+     "weight": 7,
+     "minutes": 60,
+     "prereqs": []
+    },
+    {
+     "chapter": "第5章 羽毛球战术运用",
+     "title": "双打的前后站位与轮转",
+     "summary": "能说明双打前后站位与左右站位的分工，判断轮转脱节的原因，提出封网与后场进攻的配合要求。",
+     "importance": 2,
+     "difficulty": 3,
+     "weight": 5.5,
+     "minutes": 60,
+     "prereqs": []
+    },
+    {
+     "chapter": "第6章 羽毛球教学与竞赛组织",
+     "title": "羽毛球教学的组织与多球练习",
+     "summary": "能说明多球练习的供球节奏与轮换方式，判断练习密度不足的原因，提出分组设计的教学改造。",
+     "importance": 2,
+     "difficulty": 2,
+     "weight": 4.7,
+     "minutes": 45,
+     "prereqs": []
+    },
+    {
+     "chapter": "第6章 羽毛球教学与竞赛组织",
+     "title": "羽毛球专项体能与损伤预防",
+     "summary": "能说明踝关节与肩袖的损伤风险点，判断步法与挥拍中的代偿动作，提出力量与柔韧的预防安排。",
+     "importance": 2,
+     "difficulty": 2,
+     "weight": 4.7,
+     "minutes": 45,
+     "prereqs": []
+    },
+    {
+     "chapter": "第6章 羽毛球教学与竞赛组织",
+     "title": "羽毛球竞赛编排与裁判方法",
+     "summary": "能说明单淘汰与循环赛的编排差别，判断发球与过网击球的常见判罚，完成记录表与名次统计。",
+     "importance": 2,
+     "difficulty": 2,
+     "weight": 4.7,
+     "minutes": 50,
+     "prereqs": []
+    }
+   ]
+  },
+  {
+   "name": "网球",
+   "points": [
+    {
+     "chapter": "第1章 概述与场地",
+     "title": "网球运动的特点与场地规格",
+     "summary": "能说明网球场地分区与球速特点，判断单双打场地边线的使用，说明计分方法与发球顺序的规定。",
+     "importance": 2,
+     "difficulty": 1,
+     "weight": 3.9,
+     "minutes": 30,
+     "prereqs": []
+    },
+    {
+     "chapter": "第1章 概述与场地",
+     "title": "网球握拍方式与准备姿势",
+     "summary": "能说明东方式与西方式握拍的拍面差别，判断握拍方式与击球类型的匹配，提出准备姿势的调整。",
+     "importance": 3,
+     "difficulty": 1,
+     "weight": 5.5,
+     "minutes": 30,
+     "prereqs": []
+    },
+    {
+     "chapter": "第2章 正反手击球",
+     "title": "正手抽球的引拍与挥拍",
+     "summary": "能说明正手抽球的转体引拍与挥拍路线，判断击球点靠后与出界的原因，提出完整挥拍的练习。",
+     "importance": 3,
+     "difficulty": 3,
+     "weight": 7.2,
+     "minutes": 60,
+     "prereqs": []
+    },
+    {
+     "chapter": "第2章 正反手击球",
+     "title": "双手反拍的技术要领",
+     "summary": "能说明双手反拍的握拍与转肩要求，判断反拍发力不足的原因，提出引拍幅度与击球点的练习。",
+     "importance": 3,
+     "difficulty": 3,
+     "weight": 7.1,
+     "minutes": 60,
+     "prereqs": []
+    },
+    {
+     "chapter": "第2章 正反手击球",
+     "title": "单手反拍与削球技术",
+     "summary": "能说明单手反拍的支点与削球的拍面角度，判断削球过高的原因，提出切削与上旋的转换选择。",
+     "importance": 2,
+     "difficulty": 3,
+     "weight": 5.5,
+     "minutes": 55,
+     "prereqs": []
+    },
+    {
+     "chapter": "第3章 网球发球与接发球",
+     "title": "平击发球的抛球与挥拍",
+     "summary": "能说明发球的抛球位置与屈膝蹬伸配合，判断发球下网与抛球不稳的原因，提出分解与完整练习。",
+     "importance": 3,
+     "difficulty": 3,
+     "weight": 7.1,
+     "minutes": 60,
+     "prereqs": []
+    },
+    {
+     "chapter": "第3章 网球发球与接发球",
+     "title": "上旋发球与切削发球",
+     "summary": "能说明上旋发球的刷球方向与弧线特点，判断旋转不足的原因，提出二发稳定性与落点控制的安排。",
+     "importance": 2,
+     "difficulty": 3,
+     "weight": 5.5,
+     "minutes": 55,
+     "prereqs": [
+      "双手反拍的技术要领"
+     ]
+    },
+    {
+     "chapter": "第3章 网球发球与接发球",
+     "title": "接发球的站位与回球",
+     "summary": "能说明接发球的站位选择与分腿垫步，判断接发球被压制的原因，提出挡击与上旋回球的取舍。",
+     "importance": 3,
+     "difficulty": 2,
+     "weight": 6.3,
+     "minutes": 50,
+     "prereqs": []
+    },
+    {
+     "chapter": "第4章 网前与步法",
+     "title": "网前截击的技术动作",
+     "summary": "能说明截击时的短引拍与腕部固定，判断截击下网与击球点滞后的原因，提出上网线路的判断。",
+     "importance": 3,
+     "difficulty": 3,
+     "weight": 7.1,
+     "minutes": 55,
+     "prereqs": []
+    },
+    {
+     "chapter": "第4章 网前与步法",
+     "title": "高压球的击打技术",
+     "summary": "能说明高压球的侧身判断与下压发力，判断高压出界的原因，提出移动取位与击球点控制的练习。",
+     "importance": 3,
+     "difficulty": 3,
+     "weight": 7.1,
+     "minutes": 55,
+     "prereqs": []
+    },
+    {
+     "chapter": "第4章 网前与步法",
+     "title": "网球的分腿垫步与移动",
+     "summary": "能说明分腿垫步的落地时机与侧滑步移动，判断回位缓慢的原因，提出步法组合的重复练习安排。",
+     "importance": 3,
+     "difficulty": 2,
+     "weight": 6.3,
+     "minutes": 50,
+     "prereqs": []
+    },
+    {
+     "chapter": "第5章 网球战术运用",
+     "title": "底线相持的线路组织",
+     "summary": "能说明底线相持中深球与变线的选择，判断线路单一被动的原因，提出调动对手与上网时机的判断。",
+     "importance": 3,
+     "difficulty": 3,
+     "weight": 7.1,
+     "minutes": 60,
+     "prereqs": []
+    },
+    {
+     "chapter": "第5章 网球战术运用",
+     "title": "单打与双打战术差异",
+     "summary": "能说明单打控制底线与双打抢网的分工差别，判断双打站位漏洞，提出发球上网与双底线阵型选择。",
+     "importance": 2,
+     "difficulty": 3,
+     "weight": 5.5,
+     "minutes": 55,
+     "prereqs": []
+    },
+    {
+     "chapter": "第6章 网球教学与竞赛",
+     "title": "网球教学的喂球与分解练习",
+     "summary": "能说明喂球落点与练习难度的控制方式，判断学员击球失误的主要环节，提出分解到完整的教学顺序。",
+     "importance": 2,
+     "difficulty": 2,
+     "weight": 4.7,
+     "minutes": 45,
+     "prereqs": []
+    },
+    {
+     "chapter": "第6章 网球教学与竞赛",
+     "title": "网球体能训练与损伤预防",
+     "summary": "能说明网球所需的灵敏与肩肘稳定性要求，判断肘部与踝部损伤的风险，提出准备活动与放松安排。",
+     "importance": 2,
+     "difficulty": 2,
+     "weight": 4.7,
+     "minutes": 45,
+     "prereqs": []
+    },
+    {
+     "chapter": "第6章 网球教学与竞赛",
+     "title": "网球竞赛编排与裁判方法",
+     "summary": "能说明单淘汰赛轮空与种子的安排，判断发球脚误与击球出界的判罚，完成比分记录与名次统计。",
+     "importance": 2,
+     "difficulty": 2,
+     "weight": 4.7,
+     "minutes": 50,
+     "prereqs": []
+    },
+    {
+     "chapter": "第6章 网球教学与竞赛",
+     "title": "网球的计分与临场判罚配合",
+     "summary": "能说明局、盘与抢七的计分流程，判断报分顺序与换边时机的错误，提出与司线裁判的配合要求。",
+     "importance": 2,
+     "difficulty": 2,
+     "weight": 4.7,
+     "minutes": 45,
+     "prereqs": []
+    }
+   ]
+  },
+  {
+   "name": "乒乓球",
+   "points": [
+    {
+     "chapter": "第1章 概述与器材",
+     "title": "乒乓球运动的特点与器材规格",
+     "summary": "能说明球拍胶皮与球台规格的要求，判断器材选择与打法风格的匹配，说明比赛计分的基本规定。",
+     "importance": 2,
+     "difficulty": 1,
+     "weight": 3.9,
+     "minutes": 30,
+     "prereqs": []
+    },
+    {
+     "chapter": "第1章 概述与器材",
+     "title": "乒乓球的握拍方法与站位",
+     "summary": "能说明直拍与横拍握拍的差别与优劣，判断握拍过紧的影响，提出近台与中远台站位的调整。",
+     "importance": 3,
+     "difficulty": 1,
+     "weight": 5.4,
+     "minutes": 30,
+     "prereqs": []
+    },
+    {
+     "chapter": "第2章 乒乓球基本步法",
+     "title": "乒乓球的基本步法运用",
+     "summary": "能说明单步、跨步与并步的移动范围，判断还原不及时的原因，提出重心转换与步法衔接的练习。",
+     "importance": 3,
+     "difficulty": 2,
+     "weight": 6.2,
+     "minutes": 45,
+     "prereqs": []
+    },
+    {
+     "chapter": "第3章 乒乓球发球与接发球",
+     "title": "平击发球与急球发球",
+     "summary": "能说明发球的抛球高度与第一落点要求，判断发球违例的表现，提出长短结合的落点变化。",
+     "importance": 3,
+     "difficulty": 2,
+     "weight": 6.2,
+     "minutes": 50,
+     "prereqs": []
+    },
+    {
+     "chapter": "第3章 乒乓球发球与接发球",
+     "title": "下旋与侧旋发球技术",
+     "summary": "能说明摩擦部位与挥拍方向对旋转的影响，判断旋转不足的原因，提出相似动作发出不同旋转。",
+     "importance": 3,
+     "difficulty": 3,
+     "weight": 6.8,
+     "minutes": 60,
+     "prereqs": [
+      "平击发球与急球发球"
+     ]
+    },
+    {
+     "chapter": "第3章 乒乓球发球与接发球",
+     "title": "接发球的判断与摆短",
+     "summary": "能说明依据对方触球部位判断旋转，判断接发球冒高的原因，提出摆短与劈长的接发选择。",
+     "importance": 3,
+     "difficulty": 3,
+     "weight": 7,
+     "minutes": 55,
+     "prereqs": []
+    },
+    {
+     "chapter": "第4章 推挡与拨球",
+     "title": "反手推挡的技术动作",
+     "summary": "能说明推挡的引拍与迎前发力要求，判断推挡下网与出界的原因，提出加力推与减力挡的变化。",
+     "importance": 3,
+     "difficulty": 2,
+     "weight": 6.2,
+     "minutes": 50,
+     "prereqs": []
+    },
+    {
+     "chapter": "第4章 推挡与拨球",
+     "title": "反手拨球与快撕技术",
+     "summary": "能说明拨球的拍面角度与向前发力，判断拨球旋转不足的原因，提出快撕在相持中的运用时机。",
+     "importance": 3,
+     "difficulty": 3,
+     "weight": 7,
+     "minutes": 55,
+     "prereqs": [
+      "反手推挡的技术动作"
+     ]
+    },
+    {
+     "chapter": "第5章 攻球与弧圈",
+     "title": "正手攻球的引拍与击球",
+     "summary": "能说明正手攻球的转腰引拍与收臂击球，判断击球点偏后与抬肘的原因，提出连续攻球的练习。",
+     "importance": 3,
+     "difficulty": 3,
+     "weight": 7,
+     "minutes": 60,
+     "prereqs": []
+    },
+    {
+     "chapter": "第5章 攻球与弧圈",
+     "title": "正手拉弧圈球技术",
+     "summary": "能说明拉弧圈的摩擦方向与身体协调发力，判断弧圈下网与出界的原因，提出拉冲与加转的区分。",
+     "importance": 3,
+     "difficulty": 3,
+     "weight": 7,
+     "minutes": 65,
+     "prereqs": [
+      "正手攻球的引拍与击球"
+     ]
+    },
+    {
+     "chapter": "第5章 攻球与弧圈",
+     "title": "反手拉球与拧拉技术",
+     "summary": "能说明反手拉球的架肘与腰部转动，判断拧拉的击球时机是否合适，提出台内拧拉的取位练习。",
+     "importance": 2,
+     "difficulty": 3,
+     "weight": 5.4,
+     "minutes": 60,
+     "prereqs": []
+    },
+    {
+     "chapter": "第6章 搓球与削球",
+     "title": "搓球与搓中转攻技术",
+     "summary": "能说明搓球的拍面与向下摩擦方向，判断搓球过高被攻的原因，提出搓中转攻的时机与衔接。",
+     "importance": 3,
+     "difficulty": 2,
+     "weight": 6.2,
+     "minutes": 50,
+     "prereqs": []
+    },
+    {
+     "chapter": "第6章 搓球与削球",
+     "title": "削球打法的基本技术",
+     "summary": "能说明削球的退台与下切动作要求，判断削球旋转变化不足的原因，提出削中反攻的战术配合。",
+     "importance": 1,
+     "difficulty": 3,
+     "weight": 3.9,
+     "minutes": 55,
+     "prereqs": []
+    },
+    {
+     "chapter": "第7章 战术教学与竞赛",
+     "title": "发球抢攻的战术组织",
+     "summary": "能说明发球抢攻的第三板衔接要求，判断抢攻时机不当的原因，提出发球旋转与落点的配套设计。",
+     "importance": 3,
+     "difficulty": 3,
+     "weight": 7,
+     "minutes": 60,
+     "prereqs": [
+      "平击发球与急球发球"
+     ]
+    },
+    {
+     "chapter": "第7章 战术教学与竞赛",
+     "title": "乒乓球的相持与落点变化",
+     "summary": "能说明相持中压反手调正手的线路思路，判断落点重复被反制的原因，提出节奏与旋转的变化手段。",
+     "importance": 2,
+     "difficulty": 3,
+     "weight": 5.4,
+     "minutes": 55,
+     "prereqs": []
+    },
+    {
+     "chapter": "第7章 战术教学与竞赛",
+     "title": "乒乓球教学的组织与多球训练",
+     "summary": "能说明多球训练的供球频率与计划安排，判断练习强度与技术要求是否匹配，提出分组轮换的设计。",
+     "importance": 2,
+     "difficulty": 2,
+     "weight": 4.7,
+     "minutes": 45,
+     "prereqs": []
+    },
+    {
+     "chapter": "第7章 战术教学与竞赛",
+     "title": "乒乓球竞赛编排与裁判方法",
+     "summary": "能说明循环赛与淘汰赛的编排差别，判断发球遮挡与抛球违规的判罚，完成记分与名次判定。",
+     "importance": 2,
+     "difficulty": 2,
+     "weight": 4.7,
+     "minutes": 50,
+     "prereqs": []
+    }
+   ]
+  },
+  {
+   "name": "匹克球",
+   "points": [
+    {
+     "chapter": "第1章 匹克球概述与场地器材",
+     "title": "匹克球运动的特点与场地器材",
+     "summary": "能说明匹克球场地分区与非截击区的设置，判断球拍与球的规格选择，说明计分与发球顺序规定。",
+     "importance": 2,
+     "difficulty": 1,
+     "weight": 4.3,
+     "minutes": 30,
+     "prereqs": []
+    },
+    {
+     "chapter": "第1章 匹克球概述与场地器材",
+     "title": "匹克球的握拍与准备姿势",
+     "summary": "能说明匹克球握拍的松紧与拍面控制，判断准备姿势重心过高的问题，提出站位与持拍的调整。",
+     "importance": 3,
+     "difficulty": 1,
+     "weight": 6,
+     "minutes": 30,
+     "prereqs": []
+    },
+    {
+     "chapter": "第2章 匹克球发球与接发球",
+     "title": "匹克球发球的规则与动作",
+     "summary": "能说明发球必须下手击球与落点要求，判断发球违例的表现，提出深度发球与落点控制的练习。",
+     "importance": 3,
+     "difficulty": 2,
+     "weight": 6.9,
+     "minutes": 45,
+     "prereqs": []
+    },
+    {
+     "chapter": "第2章 匹克球发球与接发球",
+     "title": "接发球的站位与回球选择",
+     "summary": "能说明接发球的站位深度与球反弹后的处理，判断接发被压制的原因，提出回球深度与上网衔接。",
+     "importance": 3,
+     "difficulty": 2,
+     "weight": 6.9,
+     "minutes": 45,
+     "prereqs": [
+      "匹克球发球的规则与动作"
+     ]
+    },
+    {
+     "chapter": "第3章 底线与网前击球",
+     "title": "正手抽球的技术动作",
+     "summary": "能说明正手抽球的引拍与向前挥送，判断击球点靠后与出界的原因，提出稳定击球点的练习。",
+     "importance": 3,
+     "difficulty": 3,
+     "weight": 7.6,
+     "minutes": 55,
+     "prereqs": []
+    },
+    {
+     "chapter": "第3章 底线与网前击球",
+     "title": "反手击球与推挡回球",
+     "summary": "能说明反手击球的转肩与拍面控制，判断反手防守失误的原因，提出推挡过渡与反手抽球的选择。",
+     "importance": 3,
+     "difficulty": 3,
+     "weight": 7.8,
+     "minutes": 55,
+     "prereqs": []
+    },
+    {
+     "chapter": "第3章 底线与网前击球",
+     "title": "网前截击与挡球技术",
+     "summary": "能说明网前截击的短引拍与拍面角度，判断截击下网的原因，提出挡球控制与快速反应的练习。",
+     "importance": 3,
+     "difficulty": 3,
+     "weight": 7.8,
+     "minutes": 55,
+     "prereqs": []
+    },
+    {
+     "chapter": "第3章 底线与网前击球",
+     "title": "非截击区的攻防规则运用",
+     "summary": "能说明非截击区内不得凌空击球的规则，判断踩线与凌空击球的违例，提出区内落地球的处理方式。",
+     "importance": 3,
+     "difficulty": 3,
+     "weight": 7.8,
+     "minutes": 60,
+     "prereqs": [
+      "网前截击与挡球技术"
+     ]
+    },
+    {
+     "chapter": "第3章 底线与网前击球",
+     "title": "丁克球与网前对搓",
+     "summary": "能说明丁克球的落点与弧线要求，判断丁克球过高被扣的原因，提出网前多拍对搓的稳定性练习。",
+     "importance": 3,
+     "difficulty": 3,
+     "weight": 7.8,
+     "minutes": 55,
+     "prereqs": []
+    },
+    {
+     "chapter": "第4章 匹克球战术运用",
+     "title": "匹克球的发球上网战术",
+     "summary": "能说明发球后随球上网的路线与时机，判断上网时机过早的原因，提出两拍内推进到网前的配合。",
+     "importance": 3,
+     "difficulty": 3,
+     "weight": 7.8,
+     "minutes": 55,
+     "prereqs": []
+    },
+    {
+     "chapter": "第4章 匹克球战术运用",
+     "title": "双打站位与轮转配合",
+     "summary": "能说明双打并排站位与前后站位的使用条件，判断中间球争抢的原因，提出沟通与补位的分工。",
+     "importance": 2,
+     "difficulty": 3,
+     "weight": 6,
+     "minutes": 55,
+     "prereqs": []
+    },
+    {
+     "chapter": "第5章 匹克球教学与竞赛",
+     "title": "匹克球教学的入门组织",
+     "summary": "能说明初学阶段的简化规则与场地改造，判断学员参与度不足的原因，提出分组对打与游戏化设计。",
+     "importance": 3,
+     "difficulty": 2,
+     "weight": 6.9,
+     "minutes": 45,
+     "prereqs": []
+    },
+    {
+     "chapter": "第5章 匹克球教学与竞赛",
+     "title": "匹克球竞赛编排与裁判方法",
+     "summary": "能说明匹克球比赛的轮换发球与计分流程，判断发球违例与网前犯规的判罚，完成记录与名次统计。",
+     "importance": 2,
+     "difficulty": 2,
+     "weight": 5.2,
+     "minutes": 50,
+     "prereqs": []
+    },
+    {
+     "chapter": "第5章 匹克球教学与竞赛",
+     "title": "匹克球专项体能与损伤预防",
+     "summary": "能说明匹克球所需的灵敏与肩肘负荷特点，判断踝关节与肘部损伤风险，提出准备活动与放松安排。",
+     "importance": 2,
+     "difficulty": 2,
+     "weight": 5.2,
+     "minutes": 45,
+     "prereqs": []
+    },
+    {
+     "chapter": "第5章 匹克球教学与竞赛",
+     "title": "匹克球与网球的技能迁移",
+     "summary": "能说明匹克球与网球在握拍与击球上的相通处，判断迁移带来的技术干扰，提出纠正与强化的做法。",
+     "importance": 1,
+     "difficulty": 2,
+     "weight": 3.4,
+     "minutes": 40,
+     "prereqs": []
+    },
+    {
+     "chapter": "第5章 匹克球教学与竞赛",
+     "title": "匹克球场地器材的维护管理",
+     "summary": "能说明场地地面与球网的日常检查要点，判断器材磨损带来的安全隐患，提出场地使用的管理制度。",
+     "importance": 1,
+     "difficulty": 1,
+     "weight": 2.6,
+     "minutes": 30,
+     "prereqs": []
+    }
+   ]
+  }
+ ]
+}

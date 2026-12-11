@@ -1,0 +1,582 @@
+{
+  "college": "智能制造与航空学院",
+  "major": "汽车服务工程",
+  "batch": 4,
+  "courses": [
+    {
+      "name": "汽车电子控制技术",
+      "points": [
+        {
+          "chapter": "第1章 汽车电子控制概述",
+          "title": "电控系统的组成与控制逻辑",
+          "summary": "能按传感器、控制器与执行器说明闭环控制回路的构成，判断信号采集、运算决策与执行动作的先后关系。",
+          "importance": 2,
+          "difficulty": 1,
+          "weight": 4.6,
+          "minutes": 20,
+          "prereqs": []
+        },
+        {
+          "chapter": "第1章 汽车电子控制概述",
+          "title": "开环与闭环控制的区别",
+          "summary": "能比较开环与闭环控制在精度、稳定性与成本上的差别，判断氧传感器反馈的空燃比调节属于哪类控制。",
+          "importance": 2,
+          "difficulty": 1,
+          "weight": 5.3,
+          "minutes": 23,
+          "prereqs": [
+            "电控系统的组成与控制逻辑"
+          ]
+        },
+        {
+          "chapter": "第2章 传感器与执行器",
+          "title": "主要传感器的原理与信号形式",
+          "summary": "能说明空气流量、曲轴位置与氧传感器的测量原理，判断其输出为模拟电压、频率信号还是开关信号。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 8.9,
+          "minutes": 44,
+          "prereqs": []
+        },
+        {
+          "chapter": "第2章 传感器与执行器",
+          "title": "执行器的驱动方式",
+          "summary": "能区分电磁阀、继电器与电机类执行器的驱动电路，判断占空比控制对执行量与响应速度的调节作用。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5,
+          "minutes": 48,
+          "prereqs": [
+            "主要传感器的原理与信号形式"
+          ]
+        },
+        {
+          "chapter": "第3章 发动机电子控制系统",
+          "title": "电控燃油喷射的控制策略",
+          "summary": "能说明基本喷油量与各项修正系数的构成，判断进气量、转速与冷却液温度信号对喷油脉宽的影响。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 8.4,
+          "minutes": 96,
+          "prereqs": [
+            "主要传感器的原理与信号形式"
+          ]
+        },
+        {
+          "chapter": "第3章 发动机电子控制系统",
+          "title": "点火提前角的控制",
+          "summary": "能说明基本点火提前角与爆震、水温修正之间的关系，判断不同工况下推迟或提前点火所对应的工程目的。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 6.9,
+          "minutes": 104,
+          "prereqs": [
+            "电控燃油喷射的控制策略"
+          ]
+        },
+        {
+          "chapter": "第3章 发动机电子控制系统",
+          "title": "怠速与排放的闭环控制",
+          "summary": "能说明怠速稳定控制与空燃比闭环修正的配合方式，判断氧传感器信号异常时发动机出现的故障表现。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5.3,
+          "minutes": 36,
+          "prereqs": [
+            "点火提前角的控制"
+          ]
+        },
+        {
+          "chapter": "第4章 自动变速器电子控制",
+          "title": "自动变速器的换挡规律",
+          "summary": "能读懂两参数换挡图，判断车速与节气门开度变化时升挡与降挡的触发条件以及对动力性和油耗的影响。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 8.9,
+          "minutes": 72,
+          "prereqs": []
+        },
+        {
+          "chapter": "第4章 自动变速器电子控制",
+          "title": "液力变矩器的锁止控制",
+          "summary": "能说明锁止离合器接合对传动效率与振动的影响，判断锁止时机在油耗与平顺性之间的取舍。",
+          "importance": 1,
+          "difficulty": 2,
+          "weight": 2.5,
+          "minutes": 44,
+          "prereqs": [
+            "自动变速器的换挡规律"
+          ]
+        },
+        {
+          "chapter": "第5章 防抱死制动与驱动防滑",
+          "title": "ABS 的工作原理与控制过程",
+          "summary": "能按滑移率控制说明增压、保压与减压的循环过程，判断轮速传感器信号异常时系统采取的保护动作。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 8.4,
+          "minutes": 88,
+          "prereqs": []
+        },
+        {
+          "chapter": "第5章 防抱死制动与驱动防滑",
+          "title": "ASR 与 ESP 的干预方式",
+          "summary": "能说明驱动防滑的降扭与制动干预途径，判断车身稳定系统在转向不足与甩尾时对各车轮的制动分配。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 4.6,
+          "minutes": 52,
+          "prereqs": [
+            "ABS 的工作原理与控制过程"
+          ]
+        },
+        {
+          "chapter": "第6章 车身电子与安全气囊",
+          "title": "安全气囊的控制逻辑",
+          "summary": "能说明碰撞传感器的判断依据与点火条件，判断气囊起爆需同时满足的减速度、车速与安全带状态条件。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5.3,
+          "minutes": 56,
+          "prereqs": []
+        },
+        {
+          "chapter": "第6章 车身电子与安全气囊",
+          "title": "车身电控的舒适性功能",
+          "summary": "能说明中控锁、电动车窗与灯光控制的实现方式，判断总线信号在车身控制器与各执行模块之间的传递路径。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 3,
+          "minutes": 26,
+          "prereqs": [
+            "安全气囊的控制逻辑"
+          ]
+        },
+        {
+          "chapter": "第7章 车载网络与总线",
+          "title": "CAN 总线的帧结构与仲裁",
+          "summary": "能说明数据帧各场的结构与逐位仲裁过程，判断标识符优先级对总线访问顺序与报文延迟的影响。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 7.4,
+          "minutes": 72,
+          "prereqs": []
+        },
+        {
+          "chapter": "第7章 车载网络与总线",
+          "title": "LIN 与 CAN 的适用差别",
+          "summary": "能比较主从式 LIN 与多主式 CAN 在速率、成本与拓扑上的差异，判断二者各自适用的车载子网场合。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5.6,
+          "minutes": 44,
+          "prereqs": [
+            "CAN 总线的帧结构与仲裁"
+          ]
+        },
+        {
+          "chapter": "第8章 新能源汽车电子控制",
+          "title": "电池管理与电机控制器的功能",
+          "summary": "能说明荷电状态估算与单体均衡的作用，判断过充过放保护对电池寿命与整车安全的实际意义。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 4.6,
+          "minutes": 48,
+          "prereqs": []
+        },
+        {
+          "chapter": "第8章 新能源汽车电子控制",
+          "title": "整车控制器与能量管理",
+          "summary": "能说明整车控制器在扭矩分配与能量回收中的决策作用，判断制动能量回收的触发条件与退出条件。",
+          "importance": 2,
+          "difficulty": 3,
+          "weight": 5.3,
+          "minutes": 96,
+          "prereqs": [
+            "电池管理与电机控制器的功能"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "汽车检测与诊断技术",
+      "points": [
+        {
+          "chapter": "第1章 汽车检测诊断基础",
+          "title": "诊断参数与诊断标准的关系",
+          "summary": "能区分工作过程参数、伴随参数与几何参数，判断所选诊断参数是否灵敏、稳定且便于不解体测量。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 4.8,
+          "minutes": 36,
+          "prereqs": []
+        },
+        {
+          "chapter": "第1章 汽车检测诊断基础",
+          "title": "故障树分析与诊断思路",
+          "summary": "能由故障现象自上而下分解可能原因，按由简到繁、先外后内的顺序制定排查路径并逐项验证判断。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 8.1,
+          "minutes": 72,
+          "prereqs": [
+            "诊断参数与诊断标准的关系"
+          ]
+        },
+        {
+          "chapter": "第2章 检测标准与评价指标",
+          "title": "检测项目的技术条件",
+          "summary": "能说明各检测项目对应的技术条件与限值来源，判断检测结果合格与否所依据的判定规则。",
+          "importance": 2,
+          "difficulty": 1,
+          "weight": 6.1,
+          "minutes": 26,
+          "prereqs": []
+        },
+        {
+          "chapter": "第2章 检测标准与评价指标",
+          "title": "检测结果的误差与复检",
+          "summary": "能说明测量误差、设备精度与操作差异的关系，判断结果处于临界值时安排复检或调整的必要性。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 2.5,
+          "minutes": 29,
+          "prereqs": [
+            "检测项目的技术条件"
+          ]
+        },
+        {
+          "chapter": "第3章 发动机检测与诊断",
+          "title": "气缸密封性与缸压检测",
+          "summary": "能按缸压表读数判断气门、活塞环与缸垫的密封状况，说明湿缸压法在区分环与气门泄漏上的作用。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 8.6,
+          "minutes": 52,
+          "prereqs": []
+        },
+        {
+          "chapter": "第3章 发动机检测与诊断",
+          "title": "发动机异响的诊断",
+          "summary": "能按异响部位、节奏与负荷变化区分敲缸、气门响与轴承响，判断拆检时应优先检查的部位。",
+          "importance": 2,
+          "difficulty": 3,
+          "weight": 4.7,
+          "minutes": 104,
+          "prereqs": [
+            "气缸密封性与缸压检测"
+          ]
+        },
+        {
+          "chapter": "第3章 发动机检测与诊断",
+          "title": "点火与喷油波形的分析",
+          "summary": "能读懂初级点火波形的燃烧线与闭合角，判断喷油脉宽异常对应的混合气浓度或传感器信号问题。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 8.1,
+          "minutes": 64,
+          "prereqs": [
+            "发动机异响的诊断"
+          ]
+        },
+        {
+          "chapter": "第4章 底盘检测与诊断",
+          "title": "制动性能检测与制动力平衡",
+          "summary": "能说明滚筒式制动试验台的测量原理，判断制动力增长过程与左右轮制动力不平衡量的评价要点。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 9.1,
+          "minutes": 72,
+          "prereqs": []
+        },
+        {
+          "chapter": "第4章 底盘检测与诊断",
+          "title": "四轮定位参数的检测",
+          "summary": "能说明前束、车轮外倾与主销后倾的测量方法，判断参数超差引起的跑偏、方向盘不正与吃胎现象。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5.1,
+          "minutes": 44,
+          "prereqs": [
+            "制动性能检测与制动力平衡"
+          ]
+        },
+        {
+          "chapter": "第4章 底盘检测与诊断",
+          "title": "悬架与转向系统的检测",
+          "summary": "能用悬架测试台判断减振器性能衰减，说明转向盘自由行程与转向力的检测要求及不合格的表现。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5.7,
+          "minutes": 48,
+          "prereqs": [
+            "制动性能检测与制动力平衡"
+          ]
+        },
+        {
+          "chapter": "第5章 电气与电控系统诊断",
+          "title": "故障码的读取与清除",
+          "summary": "能说明故障码的触发条件与冻结帧的作用，判断清码后必须路试复现才能确认故障是否真正排除。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 7.1,
+          "minutes": 52,
+          "prereqs": []
+        },
+        {
+          "chapter": "第5章 电气与电控系统诊断",
+          "title": "数据流与波形分析法",
+          "summary": "能对照正常数据流范围定位异常传感器，判断静态数据与动态波形在诊断中的分工及相互印证方式。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 8.1,
+          "minutes": 104,
+          "prereqs": [
+            "故障码的读取与清除"
+          ]
+        },
+        {
+          "chapter": "第6章 排放与噪声检测",
+          "title": "汽油车排放污染物的检测",
+          "summary": "能说明双怠速法与简易工况法的取样要求，判断过量空气系数与三元催化器状态对排放读数的影响。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 6.1,
+          "minutes": 36,
+          "prereqs": []
+        },
+        {
+          "chapter": "第6章 排放与噪声检测",
+          "title": "柴油车烟度与颗粒物检测",
+          "summary": "能说明不透光烟度计的自由加速测量过程，判断烟度超标与喷油正时、进气量与喷油器雾化的关系。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5.1,
+          "minutes": 40,
+          "prereqs": [
+            "汽油车排放污染物的检测"
+          ]
+        },
+        {
+          "chapter": "第7章 检测线工艺与设备",
+          "title": "安全检测线的工位布置",
+          "summary": "能按外检、制动、灯光与侧滑的检测顺序说明线体工位，判断工位节拍对整线检测能力的制约。",
+          "importance": 2,
+          "difficulty": 1,
+          "weight": 5.7,
+          "minutes": 32,
+          "prereqs": []
+        },
+        {
+          "chapter": "第7章 检测线工艺与设备",
+          "title": "检测设备的计量检定",
+          "summary": "能说明标准器具比对与周期检定的要求，判断设备失准对检测结论有效性与责任认定的影响。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 2.4,
+          "minutes": 20,
+          "prereqs": [
+            "安全检测线的工位布置"
+          ]
+        },
+        {
+          "chapter": "第8章 远程诊断与数据应用",
+          "title": "远程诊断与车联网数据应用",
+          "summary": "能说明远程读取故障码与数据流所需的条件，判断车联网数据在故障预警、召回与延保服务中的作用。",
+          "importance": 1,
+          "difficulty": 2,
+          "weight": 2.7,
+          "minutes": 52,
+          "prereqs": [
+            "故障码的读取与清除"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "汽车维修工程",
+      "points": [
+        {
+          "chapter": "第1章 汽车维修工程概论",
+          "title": "维修制度与维修方式",
+          "summary": "能比较定期维修、状态维修与事后维修的适用条件，判断不同总成与不同车龄车辆应采用的维修方式。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5,
+          "minutes": 36,
+          "prereqs": []
+        },
+        {
+          "chapter": "第1章 汽车维修工程概论",
+          "title": "维修工艺文件与技术标准",
+          "summary": "能读懂维修手册中的拆装顺序与技术条件，判断维修作业应遵循的工艺文件层级与竣工验收依据。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 2.8,
+          "minutes": 23,
+          "prereqs": [
+            "维修制度与维修方式"
+          ]
+        },
+        {
+          "chapter": "第2章 零件失效与损伤分析",
+          "title": "零件的磨损规律与失效形式",
+          "summary": "能说明磨合、正常磨损与剧烈磨损三个阶段，判断疲劳断裂、腐蚀与变形的成因特征和预防方向。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 9.5,
+          "minutes": 44,
+          "prereqs": []
+        },
+        {
+          "chapter": "第2章 零件失效与损伤分析",
+          "title": "零件检验与分类方法",
+          "summary": "能按尺寸、形位与探伤结果把零件分为可用、可修与报废三类，判断检验方法与量具的选用依据。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 8,
+          "minutes": 88,
+          "prereqs": [
+            "零件的磨损规律与失效形式"
+          ]
+        },
+        {
+          "chapter": "第3章 汽车维修工艺",
+          "title": "拆装工艺与紧固件拧紧规范",
+          "summary": "能说明螺栓拧紧力矩与拧紧顺序对密封面压紧的影响，判断一次拧紧与分步交叉拧紧的差别。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 6,
+          "minutes": 52,
+          "prereqs": [
+            "维修制度与维修方式"
+          ]
+        },
+        {
+          "chapter": "第3章 汽车维修工艺",
+          "title": "零件清洗与修复工艺选择",
+          "summary": "能比较机械加工、焊修与刷镀等修复工艺适用的损伤类型，判断修复后零件的强度与寿命能否保证。",
+          "importance": 2,
+          "difficulty": 3,
+          "weight": 5,
+          "minutes": 104,
+          "prereqs": [
+            "零件检验与分类方法"
+          ]
+        },
+        {
+          "chapter": "第4章 发动机维修",
+          "title": "气缸体与曲柄连杆组的检修",
+          "summary": "能说明缸径、圆度与圆柱度的测量方法，判断镗缸、更换活塞环或更换总成三者各自的选用条件。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 8.5,
+          "minutes": 64,
+          "prereqs": [
+            "零件检验与分类方法"
+          ]
+        },
+        {
+          "chapter": "第4章 发动机维修",
+          "title": "配气机构的检修与调整",
+          "summary": "能检查气门密封性与气门间隙，判断正时错位引起的启动困难、功率下降与异响等故障现象。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 9.5,
+          "minutes": 40,
+          "prereqs": [
+            "气缸体与曲柄连杆组的检修"
+          ]
+        },
+        {
+          "chapter": "第5章 底盘维修",
+          "title": "离合器与变速器的检修",
+          "summary": "能判断离合器打滑、抖动与异响的故障部位，说明变速器换挡困难与同步器磨损之间的对应关系。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5.3,
+          "minutes": 44,
+          "prereqs": []
+        },
+        {
+          "chapter": "第5章 底盘维修",
+          "title": "制动与悬架系统的检修",
+          "summary": "能按制动盘厚度与端面跳动判断更换条件，说明减振器渗漏与悬架异响的检查要点及判定依据。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 9,
+          "minutes": 88,
+          "prereqs": [
+            "离合器与变速器的检修"
+          ]
+        },
+        {
+          "chapter": "第6章 车身与电气维修",
+          "title": "车身钣金与涂装修复工艺",
+          "summary": "能说明拉伸校正、钣金整形与底材处理的作业顺序，判断漆面缺陷对应的是哪一道施工环节。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5,
+          "minutes": 52,
+          "prereqs": []
+        },
+        {
+          "chapter": "第6章 车身与电气维修",
+          "title": "汽车电气系统故障排除",
+          "summary": "能按电源、线路与负载分段排查，判断搭铁不良与线路虚接造成的间歇性故障及其检测方法。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5.7,
+          "minutes": 56,
+          "prereqs": [
+            "车身钣金与涂装修复工艺"
+          ]
+        },
+        {
+          "chapter": "第7章 维修质量控制与验收",
+          "title": "维修竣工检验的项目",
+          "summary": "能按路试、台试与外观检查列出竣工检验项目，判断检验不合格时应重新返修的作业范围。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 9.5,
+          "minutes": 36,
+          "prereqs": []
+        },
+        {
+          "chapter": "第7章 维修质量控制与验收",
+          "title": "维修质量问题的追溯",
+          "summary": "能由维修记录、配件批次与操作人员追溯责任环节，判断返修统计对工艺改进与人员考核的价值。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 2.7,
+          "minutes": 29,
+          "prereqs": [
+            "维修竣工检验的项目"
+          ]
+        },
+        {
+          "chapter": "第8章 维修设备与安全生产",
+          "title": "维修设备的选用与维护",
+          "summary": "能按精度要求与工作量选择举升机、四轮定位仪等设备，判断校准与保养周期对检测结果的影响。",
+          "importance": 2,
+          "difficulty": 1,
+          "weight": 6,
+          "minutes": 32,
+          "prereqs": []
+        },
+        {
+          "chapter": "第8章 维修设备与安全生产",
+          "title": "维修作业安全与环保要求",
+          "summary": "能说明废油、废液与制冷剂的回收处理要求，判断举升、动火与高压作业应采取的防护措施。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 2.5,
+          "minutes": 20,
+          "prereqs": [
+            "维修设备的选用与维护"
+          ]
+        }
+      ]
+    }
+  ]
+}

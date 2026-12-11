@@ -1,0 +1,688 @@
+{
+  "college": "计算机学院",
+  "major": "网络工程",
+  "batch": 3,
+  "courses": [
+    {
+      "name": "网络系统集成技术",
+      "points": [
+        {
+          "chapter": "第1章 网络系统集成概述",
+          "title": "网络系统集成的建设流程",
+          "summary": "能按需求、设计、实施、测试、验收与运维的阶段排出项目流程，说明各阶段的交付物与阶段之间的衔接条件。",
+          "importance": 2,
+          "difficulty": 1,
+          "weight": 5.5,
+          "minutes": 35,
+          "prereqs": []
+        },
+        {
+          "chapter": "第2章 需求分析与方案设计",
+          "title": "需求调研的内容与记录",
+          "summary": "能从用户规模、业务类型、性能与预算四方面设计调研提纲，整理成可核对的约束清单，并识别互相冲突的需求。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5.5,
+          "minutes": 50,
+          "prereqs": [
+            "网络系统集成的建设流程"
+          ]
+        },
+        {
+          "chapter": "第2章 需求分析与方案设计",
+          "title": "网络拓扑的分层设计",
+          "summary": "能按核心、汇聚与接入三层画出拓扑，说明各层的功能与冗余要求，并判断给定规模的项目应覆盖到哪几层。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 6.6,
+          "minutes": 55,
+          "prereqs": [
+            "需求调研的内容与记录"
+          ]
+        },
+        {
+          "chapter": "第2章 需求分析与方案设计",
+          "title": "IP 地址与 VLAN 规划",
+          "summary": "能按部门与功能划分 VLAN 并分配地址段，写出地址规划表，说明地址预留与网关设置的原则并检查地址冲突。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 6.7,
+          "minutes": 80,
+          "prereqs": [
+            "网络拓扑的分层设计"
+          ]
+        },
+        {
+          "chapter": "第3章 综合布线系统",
+          "title": "综合布线子系统的划分",
+          "summary": "能说出工作区、水平、垂直、设备间、管理与建筑群六个子系统的范围，把给定建筑场景中的线缆归入相应子系统。",
+          "importance": 2,
+          "difficulty": 1,
+          "weight": 5.5,
+          "minutes": 40,
+          "prereqs": []
+        },
+        {
+          "chapter": "第3章 综合布线系统",
+          "title": "水平链路长度与线缆选型",
+          "summary": "能按楼层平面估算水平链路长度并预留施工余量，比较双绞线与光纤在距离和抗干扰上的适用条件，写出用料清单。",
+          "importance": 1,
+          "difficulty": 2,
+          "weight": 4.9,
+          "minutes": 55,
+          "prereqs": [
+            "综合布线子系统的划分"
+          ]
+        },
+        {
+          "chapter": "第3章 综合布线系统",
+          "title": "配线架与机柜的端接工艺",
+          "summary": "能说明配线架端接、跳线管理与标签编号的规范做法，判断端接顺序错误与线序不统一造成的连通性故障。",
+          "importance": 1,
+          "difficulty": 2,
+          "weight": 4.4,
+          "minutes": 55,
+          "prereqs": [
+            "综合布线子系统的划分"
+          ]
+        },
+        {
+          "chapter": "第4章 设备选型与组网",
+          "title": "交换设备的选型依据",
+          "summary": "能按端口数量与速率、交换容量、冗余电源与管理功能列出选型比较表，说明接入层与核心层设备在指标上的侧重。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 6.6,
+          "minutes": 60,
+          "prereqs": [
+            "网络拓扑的分层设计"
+          ]
+        },
+        {
+          "chapter": "第4章 设备选型与组网",
+          "title": "交换机堆叠与级联的差别",
+          "summary": "能说明堆叠与级联在逻辑设备数量、带宽与管理方式上的差别，判断给定场景下应选堆叠还是级联。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5.5,
+          "minutes": 55,
+          "prereqs": [
+            "交换设备的选型依据"
+          ]
+        },
+        {
+          "chapter": "第4章 设备选型与组网",
+          "title": "出口路由与链路冗余设计",
+          "summary": "能设计双出口与备份链路的方案，说明主备切换的判定条件与路由优先级配合，并检查切换后地址转换是否仍然有效。",
+          "importance": 2,
+          "difficulty": 3,
+          "weight": 6.6,
+          "minutes": 75,
+          "prereqs": [
+            "交换设备的选型依据"
+          ]
+        },
+        {
+          "chapter": "第5章 服务器与存储系统",
+          "title": "服务器部署与虚拟化方案",
+          "summary": "能按业务数量与性能要求确定物理服务器与虚拟机的分配，说明资源超配的风险与快照备份的作用。",
+          "importance": 1,
+          "difficulty": 2,
+          "weight": 4.9,
+          "minutes": 55,
+          "prereqs": []
+        },
+        {
+          "chapter": "第5章 服务器与存储系统",
+          "title": "存储方案与容量估算",
+          "summary": "能按数据量、增长率与冗余策略估算可用容量与磁盘数量，比较直连、网络附加与存储区域网络的适用场景。",
+          "importance": 1,
+          "difficulty": 3,
+          "weight": 5.5,
+          "minutes": 70,
+          "prereqs": [
+            "服务器部署与虚拟化方案"
+          ]
+        },
+        {
+          "chapter": "第6章 安全与无线覆盖",
+          "title": "无线覆盖与信道规划",
+          "summary": "能按覆盖面积与并发终端数确定接入点位置与数量，规划互不重叠的信道并调整功率，说明同频干扰的排查方法。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5.5,
+          "minutes": 60,
+          "prereqs": [
+            "网络拓扑的分层设计"
+          ]
+        },
+        {
+          "chapter": "第6章 安全与无线覆盖",
+          "title": "安全域划分与边界防护",
+          "summary": "能按业务重要性与访问关系划分安全域，在域间部署访问控制策略，并说明策略顺序对放行与阻断结果的影响。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 6.6,
+          "minutes": 60,
+          "prereqs": [
+            "IP 地址与 VLAN 规划"
+          ]
+        },
+        {
+          "chapter": "第7章 实施测试与验收",
+          "title": "工程实施的组织与文档",
+          "summary": "能排出施工进度与人员分工，整理布线图、端口表与配置备份三类文档，说明变更记录在实施中的作用。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 4.4,
+          "minutes": 35,
+          "prereqs": []
+        },
+        {
+          "chapter": "第7章 实施测试与验收",
+          "title": "网络测试的内容与工具",
+          "summary": "能按连通性、吞吐量、时延与丢包四项设计测试用例，选择相应工具采集数据，并判断结果是否达到设计指标。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5.5,
+          "minutes": 60,
+          "prereqs": [
+            "工程实施的组织与文档"
+          ]
+        },
+        {
+          "chapter": "第7章 实施测试与验收",
+          "title": "验收标准与交付物清单",
+          "summary": "能把设计方案转成可核对的验收项，列出竣工文档、测试报告与培训记录等交付物，并说明验收不通过的整改流程。",
+          "importance": 1,
+          "difficulty": 2,
+          "weight": 4.9,
+          "minutes": 55,
+          "prereqs": [
+            "网络测试的内容与工具"
+          ]
+        },
+        {
+          "chapter": "第7章 实施测试与验收",
+          "title": "运维交接与故障响应",
+          "summary": "能说明资产清单、账号权限与监控告警的交接内容，按故障等级制定响应时限与升级路径，并记录处理过程。",
+          "importance": 2,
+          "difficulty": 1,
+          "weight": 4.9,
+          "minutes": 40,
+          "prereqs": [
+            "验收标准与交付物清单"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "网络空间安全概论",
+      "points": [
+        {
+          "chapter": "第1章 信息安全基本概念",
+          "title": "信息安全的基本属性与关系",
+          "summary": "能说明机密性、完整性与可用性各自的含义，举例说明三者之间的冲突与权衡，并判断给定事件破坏了哪一属性。",
+          "importance": 3,
+          "difficulty": 1,
+          "weight": 5.9,
+          "minutes": 35,
+          "prereqs": []
+        },
+        {
+          "chapter": "第1章 信息安全基本概念",
+          "title": "安全威胁与攻击的分类",
+          "summary": "能按攻击目标、实施位置与主动被动区分威胁类型，把给定攻击归入相应类别，并说明被动攻击难以检测的原因。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 4.9,
+          "minutes": 50,
+          "prereqs": [
+            "信息安全的基本属性与关系"
+          ]
+        },
+        {
+          "chapter": "第2章 密码学基础",
+          "title": "对称加密与分组密码模式",
+          "summary": "能说明对称加密的密钥共用特点，比较分组密码的几种工作模式在错误传播与并行性上的差别，并判断使用场景。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 5.9,
+          "minutes": 55,
+          "prereqs": []
+        },
+        {
+          "chapter": "第2章 密码学基础",
+          "title": "公钥密码与密钥交换思想",
+          "summary": "能说明公钥与私钥的配对使用方式，解释密钥交换为何能在不安全信道上协商出共享密钥，并指出其计算代价。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 5.9,
+          "minutes": 75,
+          "prereqs": [
+            "对称加密与分组密码模式"
+          ]
+        },
+        {
+          "chapter": "第2章 密码学基础",
+          "title": "哈希函数与消息完整性",
+          "summary": "能说明哈希函数单向性与抗碰撞性的要求，用哈希值验证数据是否被篡改，并指出仅用哈希无法防伪造的原因。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 4.9,
+          "minutes": 55,
+          "prereqs": [
+            "公钥密码与密钥交换思想"
+          ]
+        },
+        {
+          "chapter": "第2章 密码学基础",
+          "title": "数字签名与证书链验证",
+          "summary": "能说明签名与验签的密钥使用顺序，解释证书如何绑定身份与公钥，并沿证书链判断一张终端证书是否可信。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 5.9,
+          "minutes": 80,
+          "prereqs": [
+            "哈希函数与消息完整性"
+          ]
+        },
+        {
+          "chapter": "第3章 身份认证与访问控制",
+          "title": "身份认证的三种凭据因素",
+          "summary": "能区分所知、所有与所是三类认证因素，判断多因素认证的组合是否有效，并指出单一口令认证的薄弱环节。",
+          "importance": 2,
+          "difficulty": 1,
+          "weight": 4.9,
+          "minutes": 35,
+          "prereqs": []
+        },
+        {
+          "chapter": "第3章 身份认证与访问控制",
+          "title": "访问控制模型与最小权限",
+          "summary": "能比较自主访问控制、强制访问控制与基于角色的访问控制的差别，按最小权限原则设计角色与权限分配。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 4.9,
+          "minutes": 55,
+          "prereqs": [
+            "身份认证的三种凭据因素"
+          ]
+        },
+        {
+          "chapter": "第4章 网络协议安全",
+          "title": "协议栈的典型安全缺陷",
+          "summary": "能指出明文传输、源地址可伪造与缺乏完整性校验等协议设计缺陷，说明这些缺陷分别导致哪类攻击可行。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 4.9,
+          "minutes": 55,
+          "prereqs": []
+        },
+        {
+          "chapter": "第4章 网络协议安全",
+          "title": "ARP 欺骗与域名劫持原理",
+          "summary": "能说明地址解析欺骗如何篡改本地映射，域名劫持如何改变解析结果，并给出静态绑定与加密解析两类缓解思路。",
+          "importance": 2,
+          "difficulty": 3,
+          "weight": 5.4,
+          "minutes": 70,
+          "prereqs": [
+            "协议栈的典型安全缺陷"
+          ]
+        },
+        {
+          "chapter": "第4章 网络协议安全",
+          "title": "TLS 握手的密钥协商过程",
+          "summary": "能叙述握手阶段协商算法、验证证书与生成会话密钥的步骤，说明前向保密的作用以及握手失败的常见原因。",
+          "importance": 2,
+          "difficulty": 3,
+          "weight": 5.9,
+          "minutes": 75,
+          "prereqs": [
+            "数字签名与证书链验证"
+          ]
+        },
+        {
+          "chapter": "第4章 网络协议安全",
+          "title": "防火墙与入侵检测的部署",
+          "summary": "能按包过滤、状态检测与应用代理区分防火墙类型，说明检测设备的部署位置与告警误报的处理方式。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 4.9,
+          "minutes": 55,
+          "prereqs": [
+            "协议栈的典型安全缺陷"
+          ]
+        },
+        {
+          "chapter": "第4章 网络协议安全",
+          "title": "虚拟专用网的隧道与加密",
+          "summary": "能说明隧道封装与加密如何保护跨公网传输，比较站点到站点与远程接入两种模式的适用场景与配置要点。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 4.9,
+          "minutes": 55,
+          "prereqs": [
+            "TLS 握手的密钥协商过程"
+          ]
+        },
+        {
+          "chapter": "第5章 系统与恶意代码安全",
+          "title": "恶意代码的分类与传播",
+          "summary": "能按传播方式与行为区分病毒、蠕虫、木马与勒索软件，说明各自的感染路径与典型危害表现。",
+          "importance": 2,
+          "difficulty": 1,
+          "weight": 4.9,
+          "minutes": 40,
+          "prereqs": []
+        },
+        {
+          "chapter": "第5章 系统与恶意代码安全",
+          "title": "漏洞管理与补丁流程",
+          "summary": "能说明漏洞从披露到修复的处理流程，按影响范围与可利用性排定修复顺序，并指出补丁回滚的必要性。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 4.9,
+          "minutes": 55,
+          "prereqs": [
+            "恶意代码的分类与传播"
+          ]
+        },
+        {
+          "chapter": "第6章 安全管理与应急响应",
+          "title": "安全风险评估与等级保护",
+          "summary": "能按资产、威胁与脆弱性三要素评估风险，说明定级、备案与测评的先后关系，并判断风险处置的四种策略。",
+          "importance": 1,
+          "difficulty": 2,
+          "weight": 4.4,
+          "minutes": 55,
+          "prereqs": []
+        },
+        {
+          "chapter": "第6章 安全管理与应急响应",
+          "title": "安全审计与日志分析",
+          "summary": "能说明审计日志应记录的关键事件，按时间线关联多设备日志还原事件过程，并指出日志留存与防篡改的要求。",
+          "importance": 1,
+          "difficulty": 2,
+          "weight": 4.4,
+          "minutes": 55,
+          "prereqs": [
+            "安全风险评估与等级保护"
+          ]
+        },
+        {
+          "chapter": "第6章 安全管理与应急响应",
+          "title": "应急响应流程与处置",
+          "summary": "能按准备、检测、抑制、根除、恢复与总结六阶段组织响应，说明各阶段的主要动作与证据保全的注意事项。",
+          "importance": 1,
+          "difficulty": 2,
+          "weight": 4.4,
+          "minutes": 55,
+          "prereqs": [
+            "安全审计与日志分析"
+          ]
+        },
+        {
+          "chapter": "第7章 数据安全与新技术",
+          "title": "数据安全与隐私保护原则",
+          "summary": "能说明收集、存储、使用与销毁各环节的保护要求，按最小必要与目的限定原则判断数据处理行为是否得当。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 3.9,
+          "minutes": 35,
+          "prereqs": []
+        },
+        {
+          "chapter": "第7章 数据安全与新技术",
+          "title": "零信任架构的基本思想",
+          "summary": "能说明默认不信任、持续验证与最小授权的核心主张，比较零信任与传统边界防护在信任假设上的差别。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 3.9,
+          "minutes": 35,
+          "prereqs": [
+            "访问控制模型与最小权限"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "网络攻防技术",
+      "points": [
+        {
+          "chapter": "第1章 攻防基础与实验环境",
+          "title": "攻防实验环境与授权边界",
+          "summary": "能搭建隔离的靶场网络并说明授权范围与操作记录要求，判断哪些测试动作会越出实验环境的影响范围。",
+          "importance": 2,
+          "difficulty": 1,
+          "weight": 4.7,
+          "minutes": 35,
+          "prereqs": []
+        },
+        {
+          "chapter": "第1章 攻防基础与实验环境",
+          "title": "攻击链模型与阶段划分",
+          "summary": "能按侦察、武器化、投递、利用、安装、外联与行动划分攻击阶段，把给定技战术动作归入相应阶段并说明断链点。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 4.7,
+          "minutes": 50,
+          "prereqs": [
+            "攻防实验环境与授权边界"
+          ]
+        },
+        {
+          "chapter": "第2章 信息收集与侦察",
+          "title": "被动侦察与搜索引擎语法",
+          "summary": "能用公开信息与检索语法收集域名、邮箱与资产线索，整理成资产清单，并说明被动侦察不留直接流量的原因。",
+          "importance": 2,
+          "difficulty": 1,
+          "weight": 4.2,
+          "minutes": 40,
+          "prereqs": []
+        },
+        {
+          "chapter": "第2章 信息收集与侦察",
+          "title": "主动扫描与端口服务识别",
+          "summary": "能选择扫描方式与速率对目标做端口探测，按返回特征识别服务与版本，并判断过滤与欺骗导致的误判。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 5.6,
+          "minutes": 55,
+          "prereqs": [
+            "被动侦察与搜索引擎语法"
+          ]
+        },
+        {
+          "chapter": "第3章 漏洞扫描与利用",
+          "title": "漏洞扫描原理与结果验证",
+          "summary": "能说明扫描器基于特征匹配与版本比对的判定方式，对告警逐条做手工验证，并区分误报与真实可利用漏洞。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 5.6,
+          "minutes": 60,
+          "prereqs": [
+            "主动扫描与端口服务识别"
+          ]
+        },
+        {
+          "chapter": "第3章 漏洞扫描与利用",
+          "title": "缓冲区溢出与栈溢出利用",
+          "summary": "能说明函数调用时栈帧的布局，指出溢出如何覆盖返回地址，并解释地址随机化与栈保护对利用的限制。",
+          "importance": 2,
+          "difficulty": 3,
+          "weight": 5.6,
+          "minutes": 80,
+          "prereqs": []
+        },
+        {
+          "chapter": "第4章 Web 应用攻防",
+          "title": "SQL 注入的成因与判断",
+          "summary": "能说明拼接字符串执行查询导致注入的原因，用恒真与恒假条件对比响应判断注入点，并指出参数化查询的防护作用。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 6.1,
+          "minutes": 80,
+          "prereqs": [
+            "漏洞扫描原理与结果验证"
+          ]
+        },
+        {
+          "chapter": "第4章 Web 应用攻防",
+          "title": "联合查询与盲注的利用思路",
+          "summary": "能按字段数对齐构造联合查询读取数据，在无回显时用布尔或时间差异推断内容，并说明过滤条件下的绕过思路。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 6.1,
+          "minutes": 85,
+          "prereqs": [
+            "SQL 注入的成因与判断"
+          ]
+        },
+        {
+          "chapter": "第4章 Web 应用攻防",
+          "title": "跨站脚本的类型与利用方式",
+          "summary": "能区分反射型、存储型与基于文档对象模型的跨站脚本，说明会话凭证被读取的过程与输出编码的防护原理。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 5.6,
+          "minutes": 60,
+          "prereqs": [
+            "SQL 注入的成因与判断"
+          ]
+        },
+        {
+          "chapter": "第4章 Web 应用攻防",
+          "title": "文件上传漏洞与检测绕过",
+          "summary": "能说明上传点缺少类型与内容校验带来的风险，分析扩展名、内容类型与文件头三类检测的绕过方式及防护要点。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 5.6,
+          "minutes": 80,
+          "prereqs": [
+            "跨站脚本的类型与利用方式"
+          ]
+        },
+        {
+          "chapter": "第5章 口令与身份认证攻击",
+          "title": "越权访问与业务逻辑漏洞",
+          "summary": "能区分水平与垂直越权，通过替换标识与角色参数验证权限校验缺失，并指出业务顺序被绕过时的判定方法。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 4.7,
+          "minutes": 60,
+          "prereqs": [
+            "文件上传漏洞与检测绕过"
+          ]
+        },
+        {
+          "chapter": "第5章 口令与身份认证攻击",
+          "title": "口令爆破与撞库的防护",
+          "summary": "能说明在线爆破与离线破解的差别，按速率限制、账户锁定与多因素认证设计防护，并解释口令加盐存储的作用。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 4.7,
+          "minutes": 55,
+          "prereqs": []
+        },
+        {
+          "chapter": "第6章 后渗透与权限维持",
+          "title": "中间人攻击与流量劫持",
+          "summary": "能说明地址解析欺骗与代理截获如何形成中间人位置，判断证书告警出现的原因，并指出双向认证的防护效果。",
+          "importance": 2,
+          "difficulty": 3,
+          "weight": 5.1,
+          "minutes": 70,
+          "prereqs": [
+            "口令爆破与撞库的防护"
+          ]
+        },
+        {
+          "chapter": "第6章 后渗透与权限维持",
+          "title": "本地提权的常见路径",
+          "summary": "能按内核缺陷、服务配置与权限设置三类归纳提权路径，检查可写服务与计划任务的配置错误，并说明补丁的作用。",
+          "importance": 2,
+          "difficulty": 3,
+          "weight": 5.1,
+          "minutes": 75,
+          "prereqs": [
+            "缓冲区溢出与栈溢出利用"
+          ]
+        },
+        {
+          "chapter": "第6章 后渗透与权限维持",
+          "title": "隧道技术与代理穿透",
+          "summary": "能说明端口转发与加密隧道如何穿过访问控制，比较正向与反向连接的适用条件，并指出流量审计的发现点。",
+          "importance": 2,
+          "difficulty": 3,
+          "weight": 5.1,
+          "minutes": 75,
+          "prereqs": [
+            "本地提权的常见路径"
+          ]
+        },
+        {
+          "chapter": "第6章 后渗透与权限维持",
+          "title": "权限维持与后门排查",
+          "summary": "能列举计划任务、服务与账号三类维持手段，按启动项、网络连接与账号变更排查异常，并说明清除顺序。",
+          "importance": 1,
+          "difficulty": 3,
+          "weight": 4.2,
+          "minutes": 70,
+          "prereqs": [
+            "隧道技术与代理穿透"
+          ]
+        },
+        {
+          "chapter": "第7章 防御体系与应急响应",
+          "title": "日志与流量告警分析",
+          "summary": "能按时间线关联主机日志与流量记录，识别扫描、爆破与横向移动的特征，并区分真实告警与业务噪声。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 4.7,
+          "minutes": 60,
+          "prereqs": [
+            "权限维持与后门排查"
+          ]
+        },
+        {
+          "chapter": "第7章 防御体系与应急响应",
+          "title": "入侵检测与 WAF 的部署",
+          "summary": "能说明基于特征与基于异常的检测思路，选择旁路与串联两种部署方式的取舍，并解释规则误拦的处理流程。",
+          "importance": 1,
+          "difficulty": 2,
+          "weight": 4.2,
+          "minutes": 55,
+          "prereqs": [
+            "日志与流量告警分析"
+          ]
+        },
+        {
+          "chapter": "第7章 防御体系与应急响应",
+          "title": "应急响应流程与取证要点",
+          "summary": "能按隔离、取证、清除与恢复的顺序处置事件，说明内存与磁盘证据的保全要求，并记录处置时间线。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 4.7,
+          "minutes": 60,
+          "prereqs": [
+            "入侵检测与 WAF 的部署"
+          ]
+        },
+        {
+          "chapter": "第7章 防御体系与应急响应",
+          "title": "安全加固与补丁策略",
+          "summary": "能按最小服务、账号收敛与日志开启三项制定加固清单，安排补丁测试与灰度发布，并说明变更回滚的触发条件。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 3.7,
+          "minutes": 35,
+          "prereqs": [
+            "应急响应流程与取证要点"
+          ]
+        }
+      ]
+    }
+  ]
+}

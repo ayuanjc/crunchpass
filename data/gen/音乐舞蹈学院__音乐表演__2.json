@@ -1,0 +1,856 @@
+{
+  "college": "音乐舞蹈学院",
+  "major": "音乐表演",
+  "batch": 2,
+  "courses": [
+    {
+      "name": "应用和声",
+      "points": [
+        {
+          "chapter": "第1章 和弦结构与和声功能",
+          "title": "三和弦的构成与转位",
+          "summary": "能按三度叠置写出四种三和弦，标出根音、三音、五音与转位形式，判断增减三和弦的音程结构是否正确。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 4,
+          "minutes": 35,
+          "prereqs": []
+        },
+        {
+          "chapter": "第1章 和弦结构与和声功能",
+          "title": "调式音级与和声功能标记",
+          "summary": "能用 T、S、D 三个功能组标记调内各级三和弦，说明主、下属、属功能各自的稳定与不稳定性质。",
+          "importance": 2,
+          "difficulty": 1,
+          "weight": 5,
+          "minutes": 40,
+          "prereqs": [
+            "三和弦的构成与转位"
+          ]
+        },
+        {
+          "chapter": "第1章 和弦结构与和声功能",
+          "title": "终止式的四种类型",
+          "summary": "能辨认正格、变格、半终止与阻碍终止的进行，判断乐段结尾用的是哪一种，并说明它们的收束强弱差别。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 7,
+          "minutes": 50,
+          "prereqs": [
+            "调式音级与和声功能标记"
+          ]
+        },
+        {
+          "chapter": "第2章 正三和弦的连接",
+          "title": "原位正三和弦的连接法",
+          "summary": "能按共同音保持、其余声部级进的原则连接 T—S—D—T，检查平行五度、平行八度与声部超越等错误。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 7,
+          "minutes": 55,
+          "prereqs": [
+            "终止式的四种类型"
+          ]
+        },
+        {
+          "chapter": "第2章 正三和弦的连接",
+          "title": "和弦转位的低音处理",
+          "summary": "能写出六和弦与四六和弦的低音位置，说明四六和弦的经过、辅助与终止用法，避免低音跳进过大。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 6,
+          "minutes": 50,
+          "prereqs": [
+            "原位正三和弦的连接法"
+          ]
+        },
+        {
+          "chapter": "第2章 正三和弦的连接",
+          "title": "声部写作的间距与重复音",
+          "summary": "能按上三声部密集、下声部与上声部不超过八度的原则排列声部，决定三和弦该重复根音还是五音。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 6,
+          "minutes": 65,
+          "prereqs": [
+            "原位正三和弦的连接法"
+          ]
+        },
+        {
+          "chapter": "第3章 副三和弦与和声色彩",
+          "title": "副三和弦的功能替代",
+          "summary": "能用二级、三级、六级和弦替代同功能组的正三和弦，说明替代之后和声色彩与稳定度的变化。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 6,
+          "minutes": 55,
+          "prereqs": [
+            "声部写作的间距与重复音"
+          ]
+        },
+        {
+          "chapter": "第3章 副三和弦与和声色彩",
+          "title": "六级和弦的阻碍进行",
+          "summary": "能在属和弦之后接六级和弦形成阻碍终止，判断阻碍进行与真正终止在结构作用上的区别。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 4,
+          "minutes": 35,
+          "prereqs": [
+            "终止式的四种类型"
+          ]
+        },
+        {
+          "chapter": "第4章 七和弦的运用",
+          "title": "属七和弦的构成与解决",
+          "summary": "能按导音上行、七音下行的规则解决属七和弦，判断七音是否被正确下行级进，并处理转位属七的解决。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 8,
+          "minutes": 60,
+          "prereqs": [
+            "原位正三和弦的连接法"
+          ]
+        },
+        {
+          "chapter": "第4章 七和弦的运用",
+          "title": "下属七与减七和弦的用法",
+          "summary": "能写出二级七、七级七和弦的构成，说明它们在功能进行中的位置与解决方向，避免七音跳进。",
+          "importance": 2,
+          "difficulty": 3,
+          "weight": 5,
+          "minutes": 65,
+          "prereqs": [
+            "属七和弦的构成与解决"
+          ]
+        },
+        {
+          "chapter": "第5章 离调与重属和弦",
+          "title": "重属和弦的构成与引入",
+          "summary": "能在属和弦之前用重属和弦加强倾向，说明重属的临时主音位置与调号里升降记号的处理方法。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 6,
+          "minutes": 55,
+          "prereqs": [
+            "调式音级与和声功能标记"
+          ]
+        },
+        {
+          "chapter": "第5章 离调与重属和弦",
+          "title": "离调与副属和弦的辨认",
+          "summary": "能从谱面上找出临时升降记号，判断该处是离调还是转调，并指出离调所指向的副调主音。",
+          "importance": 2,
+          "difficulty": 3,
+          "weight": 6,
+          "minutes": 70,
+          "prereqs": [
+            "重属和弦的构成与引入"
+          ]
+        },
+        {
+          "chapter": "第6章 转调手法",
+          "title": "近关系转调的四个方向",
+          "summary": "能说出转向属调、下属调与关系小调等近关系调的共同和弦，选出一个和弦作为转调的中介。",
+          "importance": 2,
+          "difficulty": 1,
+          "weight": 6,
+          "minutes": 40,
+          "prereqs": [
+            "离调与副属和弦的辨认"
+          ]
+        },
+        {
+          "chapter": "第6章 转调手法",
+          "title": "中介和弦与转调和弦",
+          "summary": "能按共同和弦、转调和弦、巩固新调三个步骤完成转调，判断转调是否仓促、新调是否得到确认。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 7,
+          "minutes": 70,
+          "prereqs": [
+            "近关系转调的四个方向"
+          ]
+        },
+        {
+          "chapter": "第6章 转调手法",
+          "title": "等音转调与远关系转调",
+          "summary": "能说明减七和弦与属七和弦等音转换的原理，判断远关系转调中调性关系是如何被拉近的。",
+          "importance": 1,
+          "difficulty": 3,
+          "weight": 4,
+          "minutes": 60,
+          "prereqs": [
+            "中介和弦与转调和弦"
+          ]
+        },
+        {
+          "chapter": "第7章 为旋律配和声",
+          "title": "旋律的音级与和声节奏",
+          "summary": "能判断旋律中各音属于哪些和弦，按每小节一到两个和弦安排和声节奏，避免和声变化过密。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5,
+          "minutes": 40,
+          "prereqs": [
+            "终止式的四种类型"
+          ]
+        },
+        {
+          "chapter": "第7章 为旋律配和声",
+          "title": "为旋律配和声的完整步骤",
+          "summary": "能按确定调性与句法、标出终止式、逐句选配和弦、检查声部进行的顺序完成整首旋律配和声。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 8,
+          "minutes": 80,
+          "prereqs": [
+            "中介和弦与转调和弦",
+            "旋律的音级与和声节奏"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "音乐作品分析",
+      "points": [
+        {
+          "chapter": "第1章 乐句、乐段与结构单位",
+          "title": "动机、乐汇与乐句的划分",
+          "summary": "能按旋律的终止、呼吸与和声变化划分动机、乐汇与乐句，判断一处划分是乐句还是乐段的界限。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 6,
+          "minutes": 55,
+          "prereqs": []
+        },
+        {
+          "chapter": "第1章 乐句、乐段与结构单位",
+          "title": "乐段的构成与扩充",
+          "summary": "能辨认平行乐段与对比乐段的结构，说明补充、扩充与延伸分别怎样改变乐段长度与收束方式。",
+          "importance": 2,
+          "difficulty": 1,
+          "weight": 5,
+          "minutes": 40,
+          "prereqs": [
+            "动机、乐汇与乐句的划分"
+          ]
+        },
+        {
+          "chapter": "第2章 一部与二部曲式",
+          "title": "一部曲式的结构与收束",
+          "summary": "能判断一部曲式的主题材料是否统一，说明它在整首作品中的位置、常见篇幅与收束条件要求。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 4,
+          "minutes": 35,
+          "prereqs": [
+            "乐段的构成与扩充"
+          ]
+        },
+        {
+          "chapter": "第2章 一部与二部曲式",
+          "title": "单二部曲式的两种类型",
+          "summary": "能区分再现单二部与并列单二部，指出再现段与中段材料的来源，说明二部曲式的重复与反复。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 7,
+          "minutes": 55,
+          "prereqs": [
+            "乐段的构成与扩充"
+          ]
+        },
+        {
+          "chapter": "第3章 三部曲式",
+          "title": "单三部曲式的再现结构",
+          "summary": "能画出 A—B—A 的结构图式，标出各段的乐句数与调性，判断再现是原样再现还是变化再现。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 6,
+          "minutes": 60,
+          "prereqs": [
+            "单二部曲式的两种类型"
+          ]
+        },
+        {
+          "chapter": "第3章 三部曲式",
+          "title": "复三部曲式的对比中段",
+          "summary": "能说明复三部曲式各大部分内部的曲式级别，判断中段是三声中部还是插部，并标出调性对比。",
+          "importance": 2,
+          "difficulty": 3,
+          "weight": 8,
+          "minutes": 70,
+          "prereqs": [
+            "单三部曲式的再现结构"
+          ]
+        },
+        {
+          "chapter": "第4章 变奏曲式",
+          "title": "严格变奏与自由变奏",
+          "summary": "能区分严格变奏与自由变奏在主题保留程度上的差别，指出每段变奏改变了旋律、和声还是织体。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 7,
+          "minutes": 60,
+          "prereqs": [
+            "乐段的构成与扩充"
+          ]
+        },
+        {
+          "chapter": "第4章 变奏曲式",
+          "title": "变奏曲式的主题与调性布局",
+          "summary": "能说明变奏曲主题的结构规模与调性安排，判断各段变奏之间是保持调性还是转向同名调与小调。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 5,
+          "minutes": 65,
+          "prereqs": [
+            "严格变奏与自由变奏"
+          ]
+        },
+        {
+          "chapter": "第5章 回旋曲式",
+          "title": "回旋曲式的叠部与插部",
+          "summary": "能辨认回旋曲式中的叠部与各插部，标出叠部每次再现时的调性变化，判断叠部是否完整再现。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 7,
+          "minutes": 60,
+          "prereqs": [
+            "单三部曲式的再现结构"
+          ]
+        },
+        {
+          "chapter": "第5章 回旋曲式",
+          "title": "回旋奏鸣曲式的混合特征",
+          "summary": "能说出回旋奏鸣曲式兼有回旋原则与奏鸣原则的表现，判断展开部与叠部再现是怎样交替出现的。",
+          "importance": 1,
+          "difficulty": 3,
+          "weight": 5,
+          "minutes": 65,
+          "prereqs": [
+            "回旋曲式的叠部与插部"
+          ]
+        },
+        {
+          "chapter": "第6章 奏鸣曲式",
+          "title": "奏鸣曲式的呈示部结构",
+          "summary": "能划分主部、连接部、副部与结束部，说明主副部在调性与材料上的对比，判断连接部的调性过渡。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 9,
+          "minutes": 75,
+          "prereqs": [
+            "复三部曲式的对比中段"
+          ]
+        },
+        {
+          "chapter": "第6章 奏鸣曲式",
+          "title": "展开部与再现部的处理",
+          "summary": "能指出展开部取材于哪一个主题、经过哪些调性，判断再现部是守调再现还是省略与扩充再现。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 9,
+          "minutes": 80,
+          "prereqs": [
+            "奏鸣曲式的呈示部结构"
+          ]
+        },
+        {
+          "chapter": "第6章 奏鸣曲式",
+          "title": "奏鸣曲式的引子与尾声",
+          "summary": "能说明引子与尾声在整首作品中的作用，判断二者是独立结构还是附属于奏鸣曲式的主体部分。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 3,
+          "minutes": 40,
+          "prereqs": [
+            "奏鸣曲式的呈示部结构"
+          ]
+        },
+        {
+          "chapter": "第7章 作品分析的方法与写作",
+          "title": "结构图式的画法与标注",
+          "summary": "能按段落、小节数与调性标出结构图式，用统一符号表示反复、扩充与连接，做到图式与乐谱对应。",
+          "importance": 2,
+          "difficulty": 1,
+          "weight": 6,
+          "minutes": 40,
+          "prereqs": [
+            "动机、乐汇与乐句的划分"
+          ]
+        },
+        {
+          "chapter": "第7章 作品分析的方法与写作",
+          "title": "调性布局与曲式的关系",
+          "summary": "能归纳一首作品中各主要段落的调性关系，说明调性回归出现在哪个段落并如何支撑整体结构。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 7,
+          "minutes": 70,
+          "prereqs": [
+            "展开部与再现部的处理"
+          ]
+        },
+        {
+          "chapter": "第7章 作品分析的方法与写作",
+          "title": "分析报告的写作与论证",
+          "summary": "能按结论先行、材料取证、逐段论证的顺序写分析报告，避免只描述谱面而缺少结构判断。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 3,
+          "minutes": 40,
+          "prereqs": [
+            "结构图式的画法与标注"
+          ]
+        },
+        {
+          "chapter": "第7章 作品分析的方法与写作",
+          "title": "不同体裁作品的分析路径",
+          "summary": "能根据艺术歌曲、器乐小品与大型套曲的体裁差异选择分析入口，判断该从曲式、主题还是调性入手。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 3,
+          "minutes": 65,
+          "prereqs": [
+            "调性布局与曲式的关系"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "中国传统音乐",
+      "points": [
+        {
+          "chapter": "第1章 传统音乐的范畴与分类",
+          "title": "传统音乐的四大类划分",
+          "summary": "能按民间音乐、文人音乐、宗教音乐与宫廷音乐四类划分传统音乐，说明各类的流传场合与主要体裁。",
+          "importance": 2,
+          "difficulty": 1,
+          "weight": 5,
+          "minutes": 35,
+          "prereqs": []
+        },
+        {
+          "chapter": "第1章 传统音乐的范畴与分类",
+          "title": "民歌、曲艺与戏曲的界限",
+          "summary": "能按表演方式与音乐体制区分民歌、曲艺与戏曲，判断一段唱腔属于哪一类，并说出判断依据。",
+          "importance": 2,
+          "difficulty": 3,
+          "weight": 5,
+          "minutes": 60,
+          "prereqs": [
+            "传统音乐的四大类划分"
+          ]
+        },
+        {
+          "chapter": "第1章 传统音乐的范畴与分类",
+          "title": "五声调式与音阶特点",
+          "summary": "能写出宫、商、角、徵、羽五声调式的音阶结构，判断曲调属于哪种调式，说明偏音的用法。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 8,
+          "minutes": 55,
+          "prereqs": [
+            "传统音乐的四大类划分"
+          ]
+        },
+        {
+          "chapter": "第2章 民间歌曲",
+          "title": "山歌、小调与号子的差别",
+          "summary": "能说明山歌、小调与号子在演唱场合、节奏与结构上的差别，判断一首民歌该归入哪一类。",
+          "importance": 3,
+          "difficulty": 1,
+          "weight": 6,
+          "minutes": 40,
+          "prereqs": [
+            "五声调式与音阶特点"
+          ]
+        },
+        {
+          "chapter": "第2章 民间歌曲",
+          "title": "民歌的变体与流传方式",
+          "summary": "能说明同一首民歌在不同地区形成变体的原因，比较各变体在旋律、歌词与结构上的异同之处。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 6,
+          "minutes": 45,
+          "prereqs": [
+            "山歌、小调与号子的差别"
+          ]
+        },
+        {
+          "chapter": "第3章 说唱音乐",
+          "title": "说唱音乐的唱腔与伴奏",
+          "summary": "能说出一段说唱中唱腔与伴奏的分工，判断其属于板腔体还是曲牌体，并指出伴奏乐器的作用。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 6,
+          "minutes": 55,
+          "prereqs": [
+            "民歌、曲艺与戏曲的界限"
+          ]
+        },
+        {
+          "chapter": "第3章 说唱音乐",
+          "title": "曲牌体与板腔体的结构",
+          "summary": "能比较曲牌体与板腔体在结构单位上的差别，判断一段唱段按曲牌联缀还是按板式变化发展。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 7,
+          "minutes": 60,
+          "prereqs": [
+            "说唱音乐的唱腔与伴奏"
+          ]
+        },
+        {
+          "chapter": "第4章 戏曲音乐",
+          "title": "戏曲的四大声腔系统",
+          "summary": "能说出几大声腔系统在旋律与语言上的特征，判断一段唱段属于哪个声腔，并说明它的流传地域。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 8,
+          "minutes": 55,
+          "prereqs": [
+            "曲牌体与板腔体的结构"
+          ]
+        },
+        {
+          "chapter": "第4章 戏曲音乐",
+          "title": "板式变化与唱腔结构",
+          "summary": "能按慢板、原板、流水等板式说明速度与节拍的层次，判断唱段中板式变化如何推动情绪。",
+          "importance": 2,
+          "difficulty": 3,
+          "weight": 7,
+          "minutes": 65,
+          "prereqs": [
+            "戏曲的四大声腔系统"
+          ]
+        },
+        {
+          "chapter": "第4章 戏曲音乐",
+          "title": "行当与唱腔音色的对应",
+          "summary": "能按生、旦、净、丑的行当区分唱腔音色与演唱方法，判断一段唱段由哪一类行当来演唱。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 4,
+          "minutes": 45,
+          "prereqs": [
+            "戏曲的四大声腔系统"
+          ]
+        },
+        {
+          "chapter": "第5章 民族器乐",
+          "title": "吹管、拉弦与弹拨乐器的分类",
+          "summary": "能按发音方式把民族乐器分为吹管、拉弦、弹拨与打击四类，说出各类代表乐器与音色特点。",
+          "importance": 2,
+          "difficulty": 1,
+          "weight": 5,
+          "minutes": 40,
+          "prereqs": []
+        },
+        {
+          "chapter": "第5章 民族器乐",
+          "title": "丝竹乐与吹打乐的编制",
+          "summary": "能说明江南丝竹与吹打乐在乐器编制、织体与演奏场合上的差别，判断一段合奏属于哪一乐种。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 7,
+          "minutes": 50,
+          "prereqs": [
+            "吹管、拉弦与弹拨乐器的分类"
+          ]
+        },
+        {
+          "chapter": "第5章 民族器乐",
+          "title": "民间器乐曲的变奏手法",
+          "summary": "能指出加花、减字、放慢加花等变奏手法在旋律上的表现，判断一段乐曲用了哪种发展方式。",
+          "importance": 2,
+          "difficulty": 3,
+          "weight": 6,
+          "minutes": 60,
+          "prereqs": [
+            "丝竹乐与吹打乐的编制"
+          ]
+        },
+        {
+          "chapter": "第6章 歌舞音乐与乐种",
+          "title": "歌舞音乐的体裁与形式",
+          "summary": "能说出花鼓、采茶与秧歌等歌舞形式在表演组合上的特点，判断它们属于歌舞还是已发展为小戏。",
+          "importance": 2,
+          "difficulty": 1,
+          "weight": 6,
+          "minutes": 35,
+          "prereqs": [
+            "山歌、小调与号子的差别"
+          ]
+        },
+        {
+          "chapter": "第6章 歌舞音乐与乐种",
+          "title": "乐种的方言与地域风格",
+          "summary": "能按方言、音调与乐器组合说明不同地域乐种的风格差别，判断一段音乐的地域归属依据。",
+          "importance": 1,
+          "difficulty": 3,
+          "weight": 5,
+          "minutes": 55,
+          "prereqs": [
+            "丝竹乐与吹打乐的编制"
+          ]
+        },
+        {
+          "chapter": "第7章 传统音乐的形态与传承",
+          "title": "传统音乐的传承方式",
+          "summary": "能说明口传心授的传承特点，判断记谱整理、师承关系与流派风格在传统音乐的保存中各起什么作用。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 4,
+          "minutes": 30,
+          "prereqs": []
+        },
+        {
+          "chapter": "第7章 传统音乐的形态与传承",
+          "title": "传统音乐与现代创作的结合",
+          "summary": "能举例说明传统音调在现代作品中被引用与改编的方式，判断改编是否保留了原曲的调式特征。",
+          "importance": 1,
+          "difficulty": 2,
+          "weight": 5,
+          "minutes": 45,
+          "prereqs": [
+            "传统音乐的传承方式"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "西方音乐史",
+      "points": [
+        {
+          "chapter": "第1章 古希腊与中世纪音乐",
+          "title": "格里高利圣咏的特征",
+          "summary": "能说出格里高利圣咏的单声部、无伴奏与拉丁文歌词特征，判断一段圣咏属于弥撒还是日课。",
+          "importance": 3,
+          "difficulty": 1,
+          "weight": 7,
+          "minutes": 40,
+          "prereqs": []
+        },
+        {
+          "chapter": "第1章 古希腊与中世纪音乐",
+          "title": "奥尔加农与早期复调",
+          "summary": "能说明奥尔加农从平行到自由的变化，判断一段早期复调是第几阶段的写法，并指出其声部关系。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 4,
+          "minutes": 45,
+          "prereqs": [
+            "格里高利圣咏的特征"
+          ]
+        },
+        {
+          "chapter": "第1章 古希腊与中世纪音乐",
+          "title": "中世纪的记谱与调式",
+          "summary": "能认出纽姆谱与四线谱的基本形态，说明教会调式的分类依据，判断一段旋律属于哪一种调式。",
+          "importance": 2,
+          "difficulty": 1,
+          "weight": 4,
+          "minutes": 35,
+          "prereqs": [
+            "格里高利圣咏的特征"
+          ]
+        },
+        {
+          "chapter": "第2章 文艺复兴时期的音乐",
+          "title": "文艺复兴的复调技法",
+          "summary": "能说明模仿、卡农与定旋律在文艺复兴复调中的用法，判断一段经文歌的声部如何依次进入。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 6,
+          "minutes": 55,
+          "prereqs": [
+            "奥尔加农与早期复调"
+          ]
+        },
+        {
+          "chapter": "第2章 文艺复兴时期的音乐",
+          "title": "牧歌与世俗音乐体裁",
+          "summary": "能说出牧歌、尚松与器乐舞曲的体裁特征，判断一首世俗作品属于哪一类型，并说明其歌词处理。",
+          "importance": 2,
+          "difficulty": 1,
+          "weight": 4,
+          "minutes": 35,
+          "prereqs": [
+            "文艺复兴的复调技法"
+          ]
+        },
+        {
+          "chapter": "第2章 文艺复兴时期的音乐",
+          "title": "宗教改革与反宗教改革音乐",
+          "summary": "能说明宗教改革对会众歌唱的影响与反宗教改革对复调的限制，判断作品风格取向偏向哪一方。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 3,
+          "minutes": 40,
+          "prereqs": [
+            "文艺复兴的复调技法"
+          ]
+        },
+        {
+          "chapter": "第3章 巴洛克时期",
+          "title": "巴洛克时期的通奏低音",
+          "summary": "能说明通奏低音由哪些乐器承担、数字低音如何标记，判断一件作品是否属于巴洛克时期的写法。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 6,
+          "minutes": 50,
+          "prereqs": [
+            "牧歌与世俗音乐体裁"
+          ]
+        },
+        {
+          "chapter": "第3章 巴洛克时期",
+          "title": "歌剧的诞生与早期发展",
+          "summary": "能说明歌剧在佛罗伦萨与威尼斯的早期形态差别，判断一部早期歌剧的宣叙与咏叹如何分配。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5,
+          "minutes": 55,
+          "prereqs": [
+            "巴洛克时期的通奏低音"
+          ]
+        },
+        {
+          "chapter": "第3章 巴洛克时期",
+          "title": "赋格的结构与主题发展",
+          "summary": "能指出赋格的主题、答题、对题与插部，判断呈示部里各声部进入的顺序与调性关系是否正确。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 8,
+          "minutes": 70,
+          "prereqs": [
+            "巴洛克时期的通奏低音"
+          ]
+        },
+        {
+          "chapter": "第3章 巴洛克时期",
+          "title": "协奏曲与奏鸣曲的体裁",
+          "summary": "能区分大协奏曲、独奏协奏曲与三重奏鸣曲的乐器编制差异，判断一部器乐作品该归入哪一种体裁。",
+          "importance": 1,
+          "difficulty": 2,
+          "weight": 4,
+          "minutes": 45,
+          "prereqs": [
+            "巴洛克时期的通奏低音"
+          ]
+        },
+        {
+          "chapter": "第4章 古典主义时期",
+          "title": "古典奏鸣曲式的确立",
+          "summary": "能说明古典时期奏鸣曲式在调性对比与主题发展上的规范，判断一部作品的呈示部是否符合典型写法。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 6,
+          "minutes": 60,
+          "prereqs": [
+            "赋格的结构与主题发展"
+          ]
+        },
+        {
+          "chapter": "第4章 古典主义时期",
+          "title": "交响曲与弦乐四重奏的发展",
+          "summary": "能说出交响曲与弦乐四重奏的乐章布局，判断四个乐章在速度与体裁上的安排是否属于典型配置。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5,
+          "minutes": 55,
+          "prereqs": [
+            "古典奏鸣曲式的确立"
+          ]
+        },
+        {
+          "chapter": "第4章 古典主义时期",
+          "title": "喜歌剧与正歌剧的差别",
+          "summary": "能区分正歌剧与喜歌剧在题材来源、语言与音乐处理上的差别，判断一部歌剧该归入哪一类体裁。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 3,
+          "minutes": 35,
+          "prereqs": [
+            "歌剧的诞生与早期发展"
+          ]
+        },
+        {
+          "chapter": "第5章 浪漫主义时期",
+          "title": "艺术歌曲的体裁特征",
+          "summary": "能说明艺术歌曲在诗歌与钢琴伴奏上的结合方式，判断一部声乐套曲的伴奏是否承担独立表现作用。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5,
+          "minutes": 50,
+          "prereqs": [
+            "交响曲与弦乐四重奏的发展"
+          ]
+        },
+        {
+          "chapter": "第5章 浪漫主义时期",
+          "title": "标题音乐与交响诗",
+          "summary": "能说明标题音乐以文字或情节引导听赏的做法，判断一部交响诗的主题变形如何对应情节发展。",
+          "importance": 2,
+          "difficulty": 3,
+          "weight": 6,
+          "minutes": 60,
+          "prereqs": [
+            "艺术歌曲的体裁特征"
+          ]
+        },
+        {
+          "chapter": "第6章 民族乐派与晚期浪漫",
+          "title": "民族乐派的取材与语汇",
+          "summary": "能说出民族乐派在民歌取材与节奏语汇上的特点，判断一部作品带有哪个民族的音乐特征。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5,
+          "minutes": 55,
+          "prereqs": [
+            "标题音乐与交响诗"
+          ]
+        },
+        {
+          "chapter": "第6章 民族乐派与晚期浪漫",
+          "title": "晚期浪漫的和声扩张",
+          "summary": "能说明晚期浪漫作品中和声色彩化与调性松动的表现，判断调性模糊是由半音化还是远关系转调造成。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 6,
+          "minutes": 65,
+          "prereqs": [
+            "标题音乐与交响诗"
+          ]
+        },
+        {
+          "chapter": "第7章 二十世纪音乐",
+          "title": "印象主义的音乐语言",
+          "summary": "能说明印象主义在和声色彩、配器与曲式上的处理，判断一部作品是否具有印象主义的听觉特征。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 6,
+          "minutes": 50,
+          "prereqs": [
+            "晚期浪漫的和声扩张"
+          ]
+        },
+        {
+          "chapter": "第7章 二十世纪音乐",
+          "title": "二十世纪的主要流派",
+          "summary": "能说出表现主义、新古典主义与序列音乐的基本主张，判断一部作品的技法归属于哪一个流派。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 7,
+          "minutes": 70,
+          "prereqs": [
+            "印象主义的音乐语言"
+          ]
+        }
+      ]
+    }
+  ]
+}

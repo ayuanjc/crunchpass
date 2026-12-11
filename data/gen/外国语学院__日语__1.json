@@ -1,0 +1,786 @@
+{
+  "college": "外国语学院",
+  "major": "日语",
+  "batch": 1,
+  "courses": [
+    {
+      "name": "基础日语",
+      "points": [
+        {
+          "chapter": "第1章 语音与假名",
+          "title": "五十音图的清音与浊音对应",
+          "summary": "能按行按段默写五十音图，指出清音与浊音、半浊音的对应关系，正确读出假名并写出罗马字。",
+          "importance": 2,
+          "difficulty": 1,
+          "weight": 5,
+          "minutes": 25,
+          "prereqs": []
+        },
+        {
+          "chapter": "第1章 语音与假名",
+          "title": "长音、促音与拗音的拼写",
+          "summary": "能判断长音与促音在单词中的书写位置，把拗音和拗长音正确拼成小写假名的组合形式，朗读时不丢拍。",
+          "importance": 1,
+          "difficulty": 2,
+          "weight": 5.5,
+          "minutes": 45,
+          "prereqs": [
+            "五十音图的清音与浊音对应"
+          ]
+        },
+        {
+          "chapter": "第1章 语音与假名",
+          "title": "日语的声调类型与判断",
+          "summary": "能说明平板式与起伏式的声调差别，依据标注判断单词的高低起伏，并按声调正确朗读句子。",
+          "importance": 1,
+          "difficulty": 3,
+          "weight": 4,
+          "minutes": 60,
+          "prereqs": [
+            "五十音图的清音与浊音对应",
+            "长音、促音与拗音的拼写"
+          ]
+        },
+        {
+          "chapter": "第2章 名词句与指示词",
+          "title": "名词句的肯定与否定表达",
+          "summary": "能写出「NはNです」及其否定、疑问形式，区分「ではありません」与「じゃない」的语体差别。",
+          "importance": 2,
+          "difficulty": 1,
+          "weight": 6,
+          "minutes": 30,
+          "prereqs": []
+        },
+        {
+          "chapter": "第2章 名词句与指示词",
+          "title": "こそあど指示词的远近区分",
+          "summary": "能依据说话人与听话人的位置选用これ、それ、あれ，说明どれ在疑问句中的对应关系与回答方式。",
+          "importance": 2,
+          "difficulty": 1,
+          "weight": 5,
+          "minutes": 30,
+          "prereqs": [
+            "名词句的肯定与否定表达"
+          ]
+        },
+        {
+          "chapter": "第2章 名词句与指示词",
+          "title": "疑问词与终助词か的用法",
+          "summary": "能用いつ、どこ、だれ等疑问词构成疑问句，区分含疑问词时用「か」与用「も」的回答差别。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5.5,
+          "minutes": 45,
+          "prereqs": [
+            "名词句的肯定与否定表达"
+          ]
+        },
+        {
+          "chapter": "第3章 动词活用入门",
+          "title": "动词三分类的判断方法",
+          "summary": "能依据辞书形词尾与ます形的音节数判断五段、一段和サ变动词，避免把一段动词误判成五段。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 6.5,
+          "minutes": 70,
+          "prereqs": []
+        },
+        {
+          "chapter": "第3章 动词活用入门",
+          "title": "ます形的变形与敬体时态",
+          "summary": "能把五段、一段、サ变动词正确变成ます形，写出ます形的过去肯定、过去否定与疑问形式。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 6.5,
+          "minutes": 55,
+          "prereqs": [
+            "动词三分类的判断方法"
+          ]
+        },
+        {
+          "chapter": "第4章 形容词与描写句",
+          "title": "イ形容词与ナ形容词活用",
+          "summary": "能区分イ形容词与ナ形容词的词尾变化，写出修饰名词、修饰动词和作谓语的三种形式及其否定。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 6,
+          "minutes": 50,
+          "prereqs": []
+        },
+        {
+          "chapter": "第4章 形容词与描写句",
+          "title": "形容词的过去与否定变形",
+          "summary": "能写出イ形容词的「かった」「くなかった」和ナ形容词的「だった」「ではなかった」形式。",
+          "importance": 2,
+          "difficulty": 1,
+          "weight": 5,
+          "minutes": 35,
+          "prereqs": [
+            "イ形容词与ナ形容词活用"
+          ]
+        },
+        {
+          "chapter": "第5章 助词与格关系",
+          "title": "格助词が与は的分工",
+          "summary": "能判断用が提示新信息、用は提示已知主题的区别，在问答句中为主语选用恰当的助词并说明理由。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 6.5,
+          "minutes": 75,
+          "prereqs": [
+            "名词句的肯定与否定表达"
+          ]
+        },
+        {
+          "chapter": "第5章 助词与格关系",
+          "title": "助词にでを的用法辨析",
+          "summary": "能区分に表时间与归着点、で表场所与手段、を表宾语，并在具体句子中挑出合适的助词。",
+          "importance": 2,
+          "difficulty": 3,
+          "weight": 6.5,
+          "minutes": 80,
+          "prereqs": [
+            "格助词が与は的分工"
+          ]
+        },
+        {
+          "chapter": "第6章 て形与授受表达",
+          "title": "动词て形的音便规则",
+          "summary": "能按イ音便、促音便、拨音便的规则把动词变成て形，并处理行く、する等不规则变化的例外。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 6,
+          "minutes": 70,
+          "prereqs": [
+            "动词三分类的判断方法"
+          ]
+        },
+        {
+          "chapter": "第6章 て形与授受表达",
+          "title": "てください与ている句型",
+          "summary": "能用てください表示请求、用ている表示进行与结果状态，说明てから表示先后顺序的用法。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5.5,
+          "minutes": 45,
+          "prereqs": [
+            "动词て形的音便规则"
+          ]
+        },
+        {
+          "chapter": "第6章 て形与授受表达",
+          "title": "授受动词的方向与选择",
+          "summary": "能按给予方向选用あげる、もらう、くれる，说明三者主语与受益者的对应关系及て形搭配。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5.5,
+          "minutes": 50,
+          "prereqs": [
+            "动词て形的音便规则"
+          ]
+        },
+        {
+          "chapter": "第7章 敬体普通体与连接",
+          "title": "敬体与普通体的转换",
+          "summary": "能把です・ます体的句子改成普通体，正确变化名词句、形容词句和动词句的四种时态与句末形式。",
+          "importance": 1,
+          "difficulty": 2,
+          "weight": 6,
+          "minutes": 55,
+          "prereqs": [
+            "ます形的变形与敬体时态"
+          ]
+        },
+        {
+          "chapter": "第7章 敬体普通体与连接",
+          "title": "数量词与量词的搭配",
+          "summary": "能按物品形状选用個、枚、本、冊等量词，说明数量词在句中的位置、读音变化和常用搭配。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 4.5,
+          "minutes": 30,
+          "prereqs": []
+        },
+        {
+          "chapter": "第7章 敬体普通体与连接",
+          "title": "转折与原因的表达连接",
+          "summary": "能用「～が」「～から」「～ので」连接分句，区分书面语与口语中原因表达的语感差别。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 4.5,
+          "minutes": 35,
+          "prereqs": [
+            "敬体与普通体的转换"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "高级日语",
+      "points": [
+        {
+          "chapter": "第1章 高级词汇与语感辨析",
+          "title": "类义词的语感差异辨析",
+          "summary": "能对比近义动词与形容词的搭配范围，依据语境选出语感贴切的词，说明替换后的表达差异。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 6,
+          "minutes": 45,
+          "prereqs": []
+        },
+        {
+          "chapter": "第1章 高级词汇与语感辨析",
+          "title": "汉语词与和语词的文体差异",
+          "summary": "能判断汉语词偏书面、和语词偏口语的文体倾向，在改写句子时做出符合文体的词汇替换。",
+          "importance": 2,
+          "difficulty": 1,
+          "weight": 5.5,
+          "minutes": 30,
+          "prereqs": []
+        },
+        {
+          "chapter": "第1章 高级词汇与语感辨析",
+          "title": "副词的呼应与修饰关系",
+          "summary": "能识别副词与句末谓语的呼应要求，判断「決して」「めったに」等副词对否定形式的约束。",
+          "importance": 2,
+          "difficulty": 1,
+          "weight": 5,
+          "minutes": 30,
+          "prereqs": [
+            "类义词的语感差异辨析"
+          ]
+        },
+        {
+          "chapter": "第2章 复合动词与自他对应",
+          "title": "复合动词的语义扩展",
+          "summary": "能说明「～出す」「～切る」「～込む」等后项成分的语义，推断未见过复合动词的整体含义。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 6,
+          "minutes": 50,
+          "prereqs": []
+        },
+        {
+          "chapter": "第2章 复合动词与自他对应",
+          "title": "动词的自他对应关系",
+          "summary": "能找出自他动词的对应组，判断句中该用自动词还是他动词，并说明助词随自他变化的差别。",
+          "importance": 1,
+          "difficulty": 2,
+          "weight": 6.5,
+          "minutes": 45,
+          "prereqs": []
+        },
+        {
+          "chapter": "第3章 敬语体系",
+          "title": "尊敬语的构成与选用",
+          "summary": "能写出「お～になる」「～れる」等尊敬形式，按动作主体是对方这一条件选出恰当说法。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 6,
+          "minutes": 55,
+          "prereqs": []
+        },
+        {
+          "chapter": "第3章 敬语体系",
+          "title": "谦让语的构成与选用",
+          "summary": "能写出「お～する」「～いただく」等谦让形式，判断动作涉及对方时该降格描述自己的动作。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 6,
+          "minutes": 55,
+          "prereqs": [
+            "尊敬语的构成与选用"
+          ]
+        },
+        {
+          "chapter": "第3章 敬语体系",
+          "title": "郑重语ございます与いたす",
+          "summary": "能说明ございます、いたす、存じる等郑重语的适用场合，把普通说法改写成郑重的接待用语。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 5.5,
+          "minutes": 35,
+          "prereqs": [
+            "谦让语的构成与选用"
+          ]
+        },
+        {
+          "chapter": "第3章 敬语体系",
+          "title": "敬语误用的类型判断",
+          "summary": "能辨认双重敬语、自尊敬他混用等常见错误，指出误用原因并给出正确的改写形式与替换思路。",
+          "importance": 2,
+          "difficulty": 3,
+          "weight": 5.5,
+          "minutes": 60,
+          "prereqs": [
+            "尊敬语的构成与选用",
+            "谦让语的构成与选用"
+          ]
+        },
+        {
+          "chapter": "第4章 书面语体与文章结构",
+          "title": "である体与口语体的转换",
+          "summary": "能把口语体的段落整体改写成である体，处理时态、助词省略和句末表达三方面的相应调整。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5.5,
+          "minutes": 55,
+          "prereqs": []
+        },
+        {
+          "chapter": "第4章 书面语体与文章结构",
+          "title": "段落主题句与支撑句",
+          "summary": "能在一段文字中找出主题句，指出其余句子是举例、补充还是转折，说明段落展开的方式。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 5,
+          "minutes": 30,
+          "prereqs": [
+            "である体与口语体的转换"
+          ]
+        },
+        {
+          "chapter": "第5章 惯用句与四字熟语",
+          "title": "身体部位惯用句的意义",
+          "summary": "能解释「手を焼く」「頭が下がる」等惯用句的整体含义，说明其不能按字面拆解的原因。",
+          "importance": 2,
+          "difficulty": 3,
+          "weight": 5.5,
+          "minutes": 65,
+          "prereqs": []
+        },
+        {
+          "chapter": "第5章 惯用句与四字熟语",
+          "title": "四字熟语的意义与用法",
+          "summary": "能写出常见四字熟语的读音与含义，判断其在句中的语法位置和适用语境，避免望文生义。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 4.5,
+          "minutes": 30,
+          "prereqs": []
+        },
+        {
+          "chapter": "第6章 长句分析与接续",
+          "title": "长句的成分切分与主干",
+          "summary": "能对多层修饰的长句逐层切分，找出主谓骨架，把修饰成分还原成若干短句而不改变原意。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 6.5,
+          "minutes": 80,
+          "prereqs": []
+        },
+        {
+          "chapter": "第6章 长句分析与接续",
+          "title": "接续词的逻辑关系判定",
+          "summary": "能依据前后句关系选用顺接、逆接、并列、因果类接续词，判断书面语与口语接续的替换。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 6,
+          "minutes": 45,
+          "prereqs": [
+            "长句的成分切分与主干"
+          ]
+        },
+        {
+          "chapter": "第6章 长句分析与接续",
+          "title": "助词は与が的提示范围",
+          "summary": "能判断长句中は与が各自的提示范围，说明主题贯穿全句而が只管辖到句末谓语的典型情形。",
+          "importance": 2,
+          "difficulty": 3,
+          "weight": 5,
+          "minutes": 70,
+          "prereqs": [
+            "长句的成分切分与主干"
+          ]
+        },
+        {
+          "chapter": "第7章 论说文与篇章指代",
+          "title": "论说文的论点与论据",
+          "summary": "能在一篇论说文中标出作者的主张，区分支撑主张的例子与数据，判断论据与论点是否对应。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 5.5,
+          "minutes": 75,
+          "prereqs": [
+            "段落主题句与支撑句"
+          ]
+        },
+        {
+          "chapter": "第7章 论说文与篇章指代",
+          "title": "指示词的上下文指代还原",
+          "summary": "能把文中的「これ」「その」还原成上文的具体内容，判断指代跨越段落时的照应对象与范围。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 4.5,
+          "minutes": 35,
+          "prereqs": [
+            "段落主题句与支撑句"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "日语视听说",
+      "points": [
+        {
+          "chapter": "第1章 语音听辨基础",
+          "title": "长短音与促音的听辨",
+          "summary": "能在连续语流中分辨长音与短音、促音的有无，避免把「おばさん」听成「おばあさん」之类的混淆。",
+          "importance": 2,
+          "difficulty": 1,
+          "weight": 6,
+          "minutes": 25,
+          "prereqs": []
+        },
+        {
+          "chapter": "第1章 语音听辨基础",
+          "title": "清浊音与鼻浊音的听辨",
+          "summary": "能分辨词首与词中的清浊对立，识别が行鼻浊音的实际发音，据语境排除同音近音的干扰。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 6.5,
+          "minutes": 45,
+          "prereqs": [
+            "长短音与促音的听辨"
+          ]
+        },
+        {
+          "chapter": "第1章 语音听辨基础",
+          "title": "句末语调与语气判断",
+          "summary": "能依据句末的上升、下降与拖长判断陈述、疑问、确认和委婉拒绝等语气，推测说话人的态度。",
+          "importance": 2,
+          "difficulty": 1,
+          "weight": 5.5,
+          "minutes": 30,
+          "prereqs": []
+        },
+        {
+          "chapter": "第2章 日常会话听力",
+          "title": "会话中省略与倒装的还原",
+          "summary": "能把口语中省略的主语和宾语补回，还原倒装句的正常语序，并用完整句子说出原来的意思。",
+          "importance": 1,
+          "difficulty": 2,
+          "weight": 6.5,
+          "minutes": 50,
+          "prereqs": []
+        },
+        {
+          "chapter": "第2章 日常会话听力",
+          "title": "请求与拒绝表达的听解",
+          "summary": "能听出「～ていただけませんか」类请求的礼貌程度，判断拒绝话语中真正的否定态度与替代提议。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 6,
+          "minutes": 45,
+          "prereqs": [
+            "句末语调与语气判断"
+          ]
+        },
+        {
+          "chapter": "第2章 日常会话听力",
+          "title": "数字时间与价格的听取",
+          "summary": "能准确记下语流中的数量、时刻、期间和金额，区分「まで」「から」等表示区间的说法。",
+          "importance": 3,
+          "difficulty": 1,
+          "weight": 6.5,
+          "minutes": 35,
+          "prereqs": []
+        },
+        {
+          "chapter": "第3章 新闻与播报听力",
+          "title": "新闻导语的主干信息抓取",
+          "summary": "能在新闻开头抓出事件主体、时间、地点和结果，忽略修饰性描述并概括出一条完整信息。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 6.5,
+          "minutes": 65,
+          "prereqs": []
+        },
+        {
+          "chapter": "第3章 新闻与播报听力",
+          "title": "被动句与使役句的听辨",
+          "summary": "能从动词形态听出被动与使役，判断动作的承受者与指使者，避免把受害被动理解成主动。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 6,
+          "minutes": 70,
+          "prereqs": []
+        },
+        {
+          "chapter": "第3章 新闻与播报听力",
+          "title": "外来语与缩略语的听辨",
+          "summary": "能还原被缩略的外来语原词，判断片假名长音与促音在口语中的弱化，写出对应的日语写法。",
+          "importance": 2,
+          "difficulty": 1,
+          "weight": 5.5,
+          "minutes": 30,
+          "prereqs": []
+        },
+        {
+          "chapter": "第4章 影视语料听解",
+          "title": "口语缩约形的辨识",
+          "summary": "能识别「～てる」「～じゃ」「～ちゃう」等口语缩约形，还原成规范说法并说明其语气。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 6,
+          "minutes": 45,
+          "prereqs": [
+            "会话中省略与倒装的还原"
+          ]
+        },
+        {
+          "chapter": "第4章 影视语料听解",
+          "title": "影视对白中的语境推断",
+          "summary": "能结合画面与前后台词推断省略句的含义，判断人物关系与说话意图，避免只按字面理解。",
+          "importance": 2,
+          "difficulty": 3,
+          "weight": 6.5,
+          "minutes": 70,
+          "prereqs": [
+            "口语缩约形的辨识"
+          ]
+        },
+        {
+          "chapter": "第5章 笔记与要点复述",
+          "title": "关键词速记与符号体系",
+          "summary": "能设计一套自己的速记符号，在听的过程中记下关键词与逻辑关系，听后据笔记复述主要内容。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 8,
+          "minutes": 60,
+          "prereqs": []
+        },
+        {
+          "chapter": "第5章 笔记与要点复述",
+          "title": "听后复述的信息完整性",
+          "summary": "能在听完一段材料后按逻辑顺序复述要点，检查是否漏掉主体、数字和结论三项关键信息。",
+          "importance": 1,
+          "difficulty": 2,
+          "weight": 6.5,
+          "minutes": 55,
+          "prereqs": [
+            "关键词速记与符号体系"
+          ]
+        },
+        {
+          "chapter": "第6章 口头表达与跟读",
+          "title": "跟读训练的节奏同步",
+          "summary": "能跟着原音同步朗读，保持句子的停顿位置与语速节奏，逐步缩短与原音之间的滞后时间。",
+          "importance": 1,
+          "difficulty": 3,
+          "weight": 6,
+          "minutes": 60,
+          "prereqs": [
+            "长短音与促音的听辨"
+          ]
+        },
+        {
+          "chapter": "第6章 口头表达与跟读",
+          "title": "声调与语调的模仿",
+          "summary": "能模仿单词的声调型与句子的整体语调，纠正平板化朗读，使疑问与感叹的语气区分明显。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 6,
+          "minutes": 30,
+          "prereqs": []
+        },
+        {
+          "chapter": "第6章 口头表达与跟读",
+          "title": "即席问答的应答结构",
+          "summary": "能在被提问后先给结论再补理由，用简短句完成应答，避免长时间沉默和答非所问的回应。",
+          "importance": 1,
+          "difficulty": 2,
+          "weight": 6,
+          "minutes": 50,
+          "prereqs": [
+            "听后复述的信息完整性"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "日语会话",
+      "points": [
+        {
+          "chapter": "第1章 会话基本应答",
+          "title": "随声附和的时机与种类",
+          "summary": "能在对方说话的停顿处插入「はい」「そうですね」等附和语，判断何时只需附和、何时需要接过话题。",
+          "importance": 3,
+          "difficulty": 1,
+          "weight": 7,
+          "minutes": 30,
+          "prereqs": []
+        },
+        {
+          "chapter": "第1章 会话基本应答",
+          "title": "会话开场与话题引入",
+          "summary": "能用天气、近况等固定说法开启会话，把话题自然引到目的上，避免开场过长或直接提要求。",
+          "importance": 2,
+          "difficulty": 1,
+          "weight": 7,
+          "minutes": 30,
+          "prereqs": [
+            "随声附和的时机与种类"
+          ]
+        },
+        {
+          "chapter": "第1章 会话基本应答",
+          "title": "确认与反问的固定表达",
+          "summary": "能用「～んですが」「～というのは」引出确认，复述对方话语的关键部分以核对理解是否正确。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 6,
+          "minutes": 45,
+          "prereqs": [
+            "会话开场与话题引入"
+          ]
+        },
+        {
+          "chapter": "第2章 日常场景会话",
+          "title": "购物与点餐场景会话",
+          "summary": "能完成询价、比较、下单和结账的整段对话，使用店铺中固定的礼貌说法与数量、金额表达。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 6,
+          "minutes": 30,
+          "prereqs": []
+        },
+        {
+          "chapter": "第2章 日常场景会话",
+          "title": "问路与交通场景会话",
+          "summary": "能说明目的地并听懂方位与换乘指示，用「～をまっすぐ」「～で乗り換える」复述路线。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 5.5,
+          "minutes": 30,
+          "prereqs": []
+        },
+        {
+          "chapter": "第2章 日常场景会话",
+          "title": "电话与预约场景会话",
+          "summary": "能报出姓名与事由、约定时间并确认对方信息，掌握电话中省略视觉信息时的补充说法与复述确认。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 6.5,
+          "minutes": 50,
+          "prereqs": []
+        },
+        {
+          "chapter": "第3章 请求与许可表达",
+          "title": "依赖表达的礼貌层级",
+          "summary": "能区分「～てください」「～てもらえますか」「～ていただけませんか」的礼貌程度并恰当选用。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 6.5,
+          "minutes": 60,
+          "prereqs": [
+            "确认与反问的固定表达"
+          ]
+        },
+        {
+          "chapter": "第3章 请求与许可表达",
+          "title": "许可与禁止的应答",
+          "summary": "能用「～てもいいですか」请求许可，听懂「～てはいけません」「～なくてもいい」的许可与免除差别。",
+          "importance": 2,
+          "difficulty": 1,
+          "weight": 6,
+          "minutes": 35,
+          "prereqs": [
+            "依赖表达的礼貌层级"
+          ]
+        },
+        {
+          "chapter": "第3章 请求与许可表达",
+          "title": "拒绝的缓冲与替代提案",
+          "summary": "能先表示理解或为难，再给出具体的拒绝理由并提出替代方案，使拒绝既明确又不伤及对方的面子。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 6.5,
+          "minutes": 70,
+          "prereqs": [
+            "依赖表达的礼貌层级",
+            "许可与禁止的应答"
+          ]
+        },
+        {
+          "chapter": "第4章 意见与商量",
+          "title": "意见提出与部分赞同",
+          "summary": "能先表明自己的立场，再指出赞同的部分与保留的部分，用「確かに～が」组织部分赞同。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 6,
+          "minutes": 45,
+          "prereqs": []
+        },
+        {
+          "chapter": "第4章 意见与商量",
+          "title": "委婉反对与理由补充",
+          "summary": "能用「ちょっと」「～かもしれない」弱化反对语气，补上具体理由使不同意见易于被接受。",
+          "importance": 2,
+          "difficulty": 3,
+          "weight": 6,
+          "minutes": 65,
+          "prereqs": [
+            "意见提出与部分赞同"
+          ]
+        },
+        {
+          "chapter": "第4章 意见与商量",
+          "title": "商量与建议的表达",
+          "summary": "能用「～たらどうですか」「～たほうがいい」提出建议，判断建议的强制程度并给出回应。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 6,
+          "minutes": 60,
+          "prereqs": [
+            "委婉反对与理由补充"
+          ]
+        },
+        {
+          "chapter": "第5章 敬语会话",
+          "title": "内外关系与敬语选择",
+          "summary": "能按自己人、外人、对方的三角关系选用敬语，判断对内部人说话时该用谦让还是尊敬的表达。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 6.5,
+          "minutes": 75,
+          "prereqs": []
+        },
+        {
+          "chapter": "第5章 敬语会话",
+          "title": "上下关系的会话转换",
+          "summary": "能在对上级、对同辈、对下级三种场合切换句式与敬语，说明同一请求在不同关系下的说法。",
+          "importance": 1,
+          "difficulty": 2,
+          "weight": 6.5,
+          "minutes": 50,
+          "prereqs": [
+            "内外关系与敬语选择"
+          ]
+        },
+        {
+          "chapter": "第6章 讨论与修正",
+          "title": "轮流发言与话题接续",
+          "summary": "能判断插话的时机，用「その点ですが」等说法接过话题，避免独占发言或长时间冷场的情况。",
+          "importance": 1,
+          "difficulty": 2,
+          "weight": 6,
+          "minutes": 45,
+          "prereqs": []
+        },
+        {
+          "chapter": "第6章 讨论与修正",
+          "title": "会话修正与确认重述",
+          "summary": "能在说错后立刻用「すみません、～でした」修正，并重述关键信息以确认双方对内容的理解一致。",
+          "importance": 1,
+          "difficulty": 2,
+          "weight": 6,
+          "minutes": 50,
+          "prereqs": [
+            "确认与反问的固定表达"
+          ]
+        }
+      ]
+    }
+  ]
+}

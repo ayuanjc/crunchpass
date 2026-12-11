@@ -1,0 +1,756 @@
+{
+  "college": "生命科学学院",
+  "major": "食品质量与安全",
+  "batch": 5,
+  "courses": [
+    {
+      "name": "食品化学",
+      "points": [
+        {
+          "chapter": "第1章 绪论",
+          "title": "食品主要成分的分类与功能定位",
+          "summary": "能按水分、碳水化合物、脂类、蛋白质、维生素矿物质、色素与风味物质归类食品成分，说明各类成分对营养、口感与加工稳定性的作用。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 2.5,
+          "minutes": 25,
+          "prereqs": []
+        },
+        {
+          "chapter": "第2章 水分",
+          "title": "结合水与自由水的性质差异",
+          "summary": "能说出结合水的存在状态与自由水的可流动性差别，判断同一食品在干燥或冻结时哪一部分水先失去、对质地有何影响。",
+          "importance": 2,
+          "difficulty": 1,
+          "weight": 4.5,
+          "minutes": 30,
+          "prereqs": [
+            "食品主要成分的分类与功能定位"
+          ]
+        },
+        {
+          "chapter": "第2章 水分",
+          "title": "水分活度的定义与测定方法",
+          "summary": "能写出水分活度的定义式，说明它为何不等于含水量，并比较几种常见测定方法的适用场合与误差来源。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 7.0,
+          "minutes": 50,
+          "prereqs": [
+            "结合水与自由水的性质差异"
+          ]
+        },
+        {
+          "chapter": "第2章 水分",
+          "title": "水分吸附等温线的分区与滞后",
+          "summary": "能按等温线的三个区段说明水与溶质结合的强弱，解释同一食品在吸附与解吸过程中含水量不一致的原因。",
+          "importance": 2,
+          "difficulty": 3,
+          "weight": 5.5,
+          "minutes": 70,
+          "prereqs": [
+            "水分活度的定义与测定方法"
+          ]
+        },
+        {
+          "chapter": "第2章 水分",
+          "title": "水分活度对微生物与反应速率的影响",
+          "summary": "能说明水分活度降低后微生物生长与脂类氧化、酶促反应、褐变各自受到抑制或加速的差别，判断某类反应最适的水分活度区间。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 6.5,
+          "minutes": 55,
+          "prereqs": [
+            "水分活度的定义与测定方法"
+          ]
+        },
+        {
+          "chapter": "第3章 碳水化合物",
+          "title": "淀粉糊化过程与影响因素",
+          "summary": "能描述淀粉颗粒吸水膨胀、结晶区破坏与黏度上升的次序，判断温度、含水量与搅拌对糊化完成程度的影响。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 6.5,
+          "minutes": 55,
+          "prereqs": [
+            "结合水与自由水的性质差异"
+          ]
+        },
+        {
+          "chapter": "第3章 碳水化合物",
+          "title": "淀粉回生机理与抗回生措施",
+          "summary": "能说明直链淀粉重结晶导致回生的过程，比较冷藏、冻融与添加乳化剂对回生程度的抑制效果并解释原因。",
+          "importance": 2,
+          "difficulty": 3,
+          "weight": 5.5,
+          "minutes": 65,
+          "prereqs": [
+            "淀粉糊化过程与影响因素"
+          ]
+        },
+        {
+          "chapter": "第3章 碳水化合物",
+          "title": "美拉德反应的历程与影响因素",
+          "summary": "能写出美拉德反应从羰氨缩合到类黑精生成的阶段，判断pH、水分活度、糖与氨基酸种类对褐变速度与风味走向的影响。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 7.5,
+          "minutes": 80,
+          "prereqs": [
+            "水分活度对微生物与反应速率的影响"
+          ]
+        },
+        {
+          "chapter": "第3章 碳水化合物",
+          "title": "焦糖化反应与褐变程度判别",
+          "summary": "能区分焦糖化与美拉德反应的发生条件，判断无氨基参与时糖类受热变色属于哪一类褐变以及程度轻重。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 3.0,
+          "minutes": 25,
+          "prereqs": [
+            "美拉德反应的历程与影响因素"
+          ]
+        },
+        {
+          "chapter": "第4章 脂类",
+          "title": "油脂自动氧化的链式历程",
+          "summary": "能按引发、传递、终止三步说明油脂自动氧化中自由基的生成与增殖，指出氢过氧化物分解产物与哈败气味的关系。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 6.5,
+          "minutes": 75,
+          "prereqs": []
+        },
+        {
+          "chapter": "第4章 脂类",
+          "title": "脂肪氧化的促进因素与抗氧化剂",
+          "summary": "能列举氧、光、热、金属离子与水分活度对氧化速度的影响方向，判断抗氧化剂应在链引发还是链传递阶段起作用。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 4.5,
+          "minutes": 45,
+          "prereqs": [
+            "油脂自动氧化的链式历程"
+          ]
+        },
+        {
+          "chapter": "第4章 脂类",
+          "title": "油脂的同质多晶与塑性调控",
+          "summary": "能说明甘油三酯晶型由α向β′与β转变的条件，判断冷却速率与乳化剂对塑性、起酥性与口感的影响。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 2.5,
+          "minutes": 25,
+          "prereqs": []
+        },
+        {
+          "chapter": "第5章 蛋白质",
+          "title": "蛋白质的水合与持水能力",
+          "summary": "能解释蛋白质表面极性基团与水的结合方式，判断pH、盐浓度与加热对持水能力是增强还是削弱。",
+          "importance": 2,
+          "difficulty": 1,
+          "weight": 4.0,
+          "minutes": 30,
+          "prereqs": [
+            "结合水与自由水的性质差异"
+          ]
+        },
+        {
+          "chapter": "第5章 蛋白质",
+          "title": "蛋白质的凝胶化与乳化功能",
+          "summary": "能说明凝胶网络形成所需的条件，判断盐类、糖与pH改变后凝胶强度与乳状液稳定性的变化方向。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 5.5,
+          "minutes": 70,
+          "prereqs": [
+            "蛋白质的水合与持水能力"
+          ]
+        },
+        {
+          "chapter": "第5章 蛋白质",
+          "title": "加工条件对蛋白质变性的影响",
+          "summary": "能区分热、酸碱、有机溶剂与机械作用引起变性的机理，判断变性程度对酶活、溶解性与消化率的影响。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5.0,
+          "minutes": 50,
+          "prereqs": [
+            "蛋白质的水合与持水能力"
+          ]
+        },
+        {
+          "chapter": "第6章 酶",
+          "title": "酶促褐变的底物与抑制途径",
+          "summary": "能指出多酚氧化酶作用的底物与需氧条件，判断烫漂、酸化、隔氧与添加抑制剂各自阻断哪一环节。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 5.0,
+          "minutes": 50,
+          "prereqs": []
+        },
+        {
+          "chapter": "第6章 酶",
+          "title": "酶活力测定与影响因素",
+          "summary": "能说明酶活力测定中底物浓度、温度与pH的控制要求，判断测定结果偏离最大活力时的原因。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 2.0,
+          "minutes": 20,
+          "prereqs": [
+            "酶促褐变的底物与抑制途径"
+          ]
+        },
+        {
+          "chapter": "第7章 维生素与矿物质",
+          "title": "维生素在加工中的损失途径",
+          "summary": "能按水溶性维生素与脂溶性维生素分类，说明热、光、氧与金属离子造成损失的主要途径与敏感环节。",
+          "importance": 2,
+          "difficulty": 1,
+          "weight": 4.0,
+          "minutes": 35,
+          "prereqs": []
+        },
+        {
+          "chapter": "第7章 维生素与矿物质",
+          "title": "矿物质与食品组分的相互作用",
+          "summary": "能说明矿物质与蛋白质、植酸、磷酸盐之间的结合或沉淀关系，判断加工中矿物质生物利用率的升降。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 2.0,
+          "minutes": 25,
+          "prereqs": [
+            "维生素在加工中的损失途径"
+          ]
+        },
+        {
+          "chapter": "第8章 食品色素",
+          "title": "天然色素的稳定性与护色措施",
+          "summary": "能说明叶绿素、花青素与类胡萝卜素对pH、光、热与金属离子的敏感性，判断护色应采取哪一种措施。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 4.0,
+          "minutes": 45,
+          "prereqs": [
+            "酶促褐变的底物与抑制途径"
+          ]
+        },
+        {
+          "chapter": "第8章 食品色素",
+          "title": "类胡萝卜素与花青素的变色行为",
+          "summary": "能说明花青素随pH改变结构而变色的原因，判断类胡萝卜素在氧化与光照下褪色的先后，比较两者稳定性的差别。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 2.5,
+          "minutes": 30,
+          "prereqs": [
+            "天然色素的稳定性与护色措施"
+          ]
+        },
+        {
+          "chapter": "第9章 食品风味物质",
+          "title": "风味物质的形成途径与阈值",
+          "summary": "能说明风味物质由酶促、热降解与发酵等途径生成的差别，判断阈值高低如何影响同一浓度物质的呈味强弱。",
+          "importance": 2,
+          "difficulty": 3,
+          "weight": 4.0,
+          "minutes": 60,
+          "prereqs": []
+        }
+      ]
+    },
+    {
+      "name": "食品工程原理",
+      "points": [
+        {
+          "chapter": "第1章 流体力学基础",
+          "title": "流体静力学基本方程与压力换算",
+          "summary": "能写出流体静力学基本方程，完成表压、绝压与真空度之间的换算，判断同一液柱高度在不同密度流体下的压差。",
+          "importance": 1,
+          "difficulty": 2,
+          "weight": 3.5,
+          "minutes": 50,
+          "prereqs": []
+        },
+        {
+          "chapter": "第1章 流体力学基础",
+          "title": "连续性方程与柏努利方程的应用",
+          "summary": "能对管路取截面列出柏努利方程，确定外加功、压头损失与位能项的符号，判断泵所需扬程由哪几部分组成。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 7.0,
+          "minutes": 85,
+          "prereqs": [
+            "流体静力学基本方程与压力换算"
+          ]
+        },
+        {
+          "chapter": "第1章 流体力学基础",
+          "title": "雷诺数与流型的判别",
+          "summary": "能按雷诺数计算式判断管内流型，说明临界雷诺数与管径、流速、黏度变化对判据结果的影响。",
+          "importance": 2,
+          "difficulty": 1,
+          "weight": 4.0,
+          "minutes": 25,
+          "prereqs": []
+        },
+        {
+          "chapter": "第1章 流体力学基础",
+          "title": "直管阻力的计算与摩擦系数查取",
+          "summary": "能查取摩擦系数并计算直管阻力与局部阻力，判断管径缩小、流速提高后压头损失的增大倍数。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 6.5,
+          "minutes": 80,
+          "prereqs": [
+            "雷诺数与流型的判别"
+          ]
+        },
+        {
+          "chapter": "第2章 流体输送机械",
+          "title": "离心泵特性曲线与工作点",
+          "summary": "能读懂离心泵特性曲线与管路特性曲线的交点含义，判断流量调节与并联串联后工作点的移动方向。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 6.5,
+          "minutes": 55,
+          "prereqs": [
+            "连续性方程与柏努利方程的应用"
+          ]
+        },
+        {
+          "chapter": "第2章 流体输送机械",
+          "title": "气蚀现象与离心泵安装高度",
+          "summary": "能解释气蚀产生的压力条件，按允许吸上真空度确定泵的安装高度，判断提高转速或降低液温后的风险变化。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5.5,
+          "minutes": 55,
+          "prereqs": [
+            "离心泵特性曲线与工作点"
+          ]
+        },
+        {
+          "chapter": "第3章 沉降与过滤",
+          "title": "颗粒沉降速度与沉降室计算",
+          "summary": "能按斯托克斯式估算球形颗粒沉降速度，判断颗粒直径、密度差与介质黏度改变后沉降快慢的变化。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5.5,
+          "minutes": 55,
+          "prereqs": []
+        },
+        {
+          "chapter": "第3章 沉降与过滤",
+          "title": "过滤速率方程与恒压过滤",
+          "summary": "能写出恒压过滤方程中各量含义，判断过滤时间加倍后滤液量的增长幅度与滤布阻力所占比重。",
+          "importance": 2,
+          "difficulty": 3,
+          "weight": 6.0,
+          "minutes": 75,
+          "prereqs": []
+        },
+        {
+          "chapter": "第3章 沉降与过滤",
+          "title": "过滤介质与助滤剂的选择",
+          "summary": "能比较滤布、滤网与助滤剂在截留与透水性能上的差别，判断悬浮液含胶体时该选哪一种过滤介质。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 2.0,
+          "minutes": 20,
+          "prereqs": [
+            "过滤速率方程与恒压过滤"
+          ]
+        },
+        {
+          "chapter": "第4章 传热",
+          "title": "傅里叶定律与多层平壁导热",
+          "summary": "能按傅里叶定律计算单层与多层平壁的导热量，判断保温层热阻增大后壁面温度分布的改变。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5.0,
+          "minutes": 55,
+          "prereqs": []
+        },
+        {
+          "chapter": "第4章 传热",
+          "title": "对流传热系数的影响因素",
+          "summary": "能说明流速、黏度、导热系数与流态对对流传热系数的影响方向，判断提高流速与加装折流挡板的强化效果。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5.0,
+          "minutes": 55,
+          "prereqs": [
+            "傅里叶定律与多层平壁导热"
+          ]
+        },
+        {
+          "chapter": "第4章 传热",
+          "title": "换热器热负荷与平均温差计算",
+          "summary": "能按热负荷与平均温差计算换热面积，判断逆流与并流的温差差别及污垢热阻对总传热系数的影响。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 6.5,
+          "minutes": 80,
+          "prereqs": [
+            "对流传热系数的影响因素"
+          ]
+        },
+        {
+          "chapter": "第4章 传热",
+          "title": "换热器类型与强化传热途径",
+          "summary": "能按结构特点区分管壳式、板式与套管式换热器的差别，判断高黏度或含颗粒物料应选用的型式与清洗方式。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 2.0,
+          "minutes": 25,
+          "prereqs": [
+            "换热器热负荷与平均温差计算"
+          ]
+        },
+        {
+          "chapter": "第5章 蒸发",
+          "title": "单效蒸发的蒸发量与热量衡算",
+          "summary": "能对单效蒸发器作物料与热量衡算，求出水分蒸发量与加热蒸汽消耗量，判断沸点升高对有效温差的影响。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 6.0,
+          "minutes": 75,
+          "prereqs": [
+            "换热器热负荷与平均温差计算"
+          ]
+        },
+        {
+          "chapter": "第5章 蒸发",
+          "title": "多效蒸发的节能原理与沸点升高",
+          "summary": "能说明多效蒸发中前一效二次蒸汽作为后一效热源的节能原理，判断效数增加后生产能力与温差分配的制约。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 4.0,
+          "minutes": 50,
+          "prereqs": [
+            "单效蒸发的蒸发量与热量衡算"
+          ]
+        },
+        {
+          "chapter": "第6章 干燥",
+          "title": "湿空气性质与湿度图查用",
+          "summary": "能按干球温度、湿球温度与露点查湿度图求湿度与焓值，判断加热与冷却过程中空气状态点的移动路径。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 5.5,
+          "minutes": 60,
+          "prereqs": []
+        },
+        {
+          "chapter": "第6章 干燥",
+          "title": "干燥过程的物料与热量衡算",
+          "summary": "能作物料与热量衡算求水分蒸发量与空气消耗量，判断废气循环与提高进风温度对热效率的影响。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 6.0,
+          "minutes": 75,
+          "prereqs": [
+            "湿空气性质与湿度图查用"
+          ]
+        },
+        {
+          "chapter": "第6章 干燥",
+          "title": "干燥速率曲线与恒速干燥阶段",
+          "summary": "能按干燥速率曲线区分预热、恒速与降速阶段，判断恒速段速率由外部条件决定而降速段受内部扩散限制的原因。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 4.5,
+          "minutes": 50,
+          "prereqs": [
+            "干燥过程的物料与热量衡算"
+          ]
+        },
+        {
+          "chapter": "第7章 传质与膜分离",
+          "title": "分子扩散与对流传质的关系",
+          "summary": "能说明分子扩散与对流传质的推动力差别，判断浓度差、湍动程度与相界面更新对传质速率的影响。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 2.0,
+          "minutes": 25,
+          "prereqs": []
+        },
+        {
+          "chapter": "第7章 传质与膜分离",
+          "title": "膜分离的推动力与截留特性",
+          "summary": "能说明反渗透、超滤与纳滤的推动力与分离尺度差别，判断大分子与盐类混合体系该选哪一种膜过程。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 2.0,
+          "minutes": 25,
+          "prereqs": [
+            "分子扩散与对流传质的关系"
+          ]
+        },
+        {
+          "chapter": "第8章 制冷与食品冷冻",
+          "title": "制冷循环与食品冻结时间估算",
+          "summary": "能说明蒸气压缩制冷循环的四个环节，判断蒸发温度降低后制冷量与能耗的变化，估算食品冻结所需时间。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5.0,
+          "minutes": 55,
+          "prereqs": []
+        }
+      ]
+    },
+    {
+      "name": "食品工艺学原理",
+      "points": [
+        {
+          "chapter": "第1章 食品腐败与保藏原理",
+          "title": "引起食品腐败的微生物与酶因素",
+          "summary": "能按细菌、霉菌、酵母与内源酶分类说明引起食品变质的因素，判断某一类食品败坏的主要责任者及其作用条件。",
+          "importance": 2,
+          "difficulty": 1,
+          "weight": 5.0,
+          "minutes": 25,
+          "prereqs": []
+        },
+        {
+          "chapter": "第1章 食品腐败与保藏原理",
+          "title": "食品保藏原理的四大类别",
+          "summary": "能按抑菌、灭酶、隔绝氧与降低水分活度归纳保藏原理，判断一种保藏手段主要作用于哪一变质环节。",
+          "importance": 2,
+          "difficulty": 1,
+          "weight": 3.0,
+          "minutes": 20,
+          "prereqs": [
+            "引起食品腐败的微生物与酶因素"
+          ]
+        },
+        {
+          "chapter": "第1章 食品腐败与保藏原理",
+          "title": "栅栏技术与多因素保藏设计",
+          "summary": "能说明栅栏技术中多个轻度抑菌因素叠加的效果，判断单因素强度不足时如何用其他因素补足而保持品质。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 7.0,
+          "minutes": 85,
+          "prereqs": [
+            "食品保藏原理的四大类别"
+          ]
+        },
+        {
+          "chapter": "第2章 热处理与杀菌",
+          "title": "热力致死曲线的D值与Z值",
+          "summary": "能说明D值表示某温度下活菌数减少一个数量级所需时间、Z值表示D值变化十倍所需温差，判断耐热性与杀菌条件的关系。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 6.0,
+          "minutes": 70,
+          "prereqs": []
+        },
+        {
+          "chapter": "第2章 热处理与杀菌",
+          "title": "杀菌F值与罐头杀菌公式确定",
+          "summary": "能按F值等于致死率对时间的积分确定杀菌强度，结合罐型与初温判断杀菌公式中升温、恒温与降温时间。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 7.5,
+          "minutes": 90,
+          "prereqs": [
+            "热力致死曲线的D值与Z值"
+          ]
+        },
+        {
+          "chapter": "第2章 热处理与杀菌",
+          "title": "巴氏杀菌与超高温瞬时杀菌对比",
+          "summary": "能比较巴氏杀菌与超高温瞬时杀菌的温度时间组合，判断两者在灭菌彻底性与营养保留上的差别及各自适用品类。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 4.5,
+          "minutes": 50,
+          "prereqs": [
+            "热力致死曲线的D值与Z值"
+          ]
+        },
+        {
+          "chapter": "第2章 热处理与杀菌",
+          "title": "杀菌强度对营养成分与质构的影响",
+          "summary": "能说明杀菌强度提高后维生素损失、蛋白质变性、质构软化的变化方向，判断过度杀菌在外观与口感上的表现。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 3.0,
+          "minutes": 25,
+          "prereqs": [
+            "杀菌F值与罐头杀菌公式确定"
+          ]
+        },
+        {
+          "chapter": "第3章 低温保藏",
+          "title": "冷藏与冻藏的温度带划分",
+          "summary": "能按冷藏、冰温与冻藏划分温度带，判断果蔬、乳品与冻品各自应处的温度区间与允许波动范围。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 2.5,
+          "minutes": 20,
+          "prereqs": []
+        },
+        {
+          "chapter": "第3章 低温保藏",
+          "title": "食品冻结曲线与最大冰晶带",
+          "summary": "能按冻结曲线区分过冷、最大冰晶带与深冷阶段，判断冻结速度对冰晶大小、细胞损伤与汁液流失的影响。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 6.5,
+          "minutes": 70,
+          "prereqs": [
+            "冷藏与冻藏的温度带划分"
+          ]
+        },
+        {
+          "chapter": "第3章 低温保藏",
+          "title": "冷链断链对食品品质的影响",
+          "summary": "能说明温度波动与断链造成重结晶与微生物增殖的机理，判断冷链中哪一环节最易失温及其品质后果。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5.0,
+          "minutes": 45,
+          "prereqs": [
+            "食品冻结曲线与最大冰晶带"
+          ]
+        },
+        {
+          "chapter": "第4章 干制与脱水",
+          "title": "干制中的水分迁移与表面硬化",
+          "summary": "能说明干制中表面水分先蒸发形成硬壳的条件，判断温度过高或湿度过低时表面硬化与内部夹生的成因。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5.5,
+          "minutes": 50,
+          "prereqs": []
+        },
+        {
+          "chapter": "第4章 干制与脱水",
+          "title": "复水性与干制品品质的关系",
+          "summary": "能说明干制品复水性与细胞结构破坏、蛋白质变性程度的关系，判断复水比与复水速度反映的品质差别。",
+          "importance": 1,
+          "difficulty": 2,
+          "weight": 3.5,
+          "minutes": 45,
+          "prereqs": [
+            "干制中的水分迁移与表面硬化"
+          ]
+        },
+        {
+          "chapter": "第4章 干制与脱水",
+          "title": "干制方式的分类与适用选择",
+          "summary": "能按热风、真空、冷冻与喷雾干燥比较传热方式与温度条件，判断热敏或易氧化物料应选用的干制方式。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 2.0,
+          "minutes": 20,
+          "prereqs": [
+            "干制中的水分迁移与表面硬化"
+          ]
+        },
+        {
+          "chapter": "第5章 腌渍与烟熏",
+          "title": "食盐与糖的渗透抑菌作用",
+          "summary": "能说明食盐与糖降低水分活度、产生渗透压而抑制微生物的机理，判断提高浓度后抑菌谱与风味的变化。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 6.5,
+          "minutes": 55,
+          "prereqs": []
+        },
+        {
+          "chapter": "第5章 腌渍与烟熏",
+          "title": "腌制过程中的扩散与平衡",
+          "summary": "能说明腌制剂在组织内扩散与浓度趋于平衡的过程，判断块形大小、温度与搅拌对腌制速度的影响。",
+          "importance": 2,
+          "difficulty": 3,
+          "weight": 5.5,
+          "minutes": 65,
+          "prereqs": [
+            "食盐与糖的渗透抑菌作用"
+          ]
+        },
+        {
+          "chapter": "第5章 腌渍与烟熏",
+          "title": "烟熏的防腐作用与风味形成",
+          "summary": "能说明烟熏中酚类、羰基化合物与酸的抑菌与抗氧化作用，判断烟熏温度与时间对保质期和风味的影响。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 2.5,
+          "minutes": 20,
+          "prereqs": [
+            "食盐与糖的渗透抑菌作用"
+          ]
+        },
+        {
+          "chapter": "第6章 发酵",
+          "title": "发酵菌种选择与发酵条件控制",
+          "summary": "能说明发酵菌种产酸、产香与产黏的差别，判断温度、盐度与接种量对发酵进程与产品风味的影响。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5.0,
+          "minutes": 55,
+          "prereqs": []
+        },
+        {
+          "chapter": "第6章 发酵",
+          "title": "发酵对风味与保藏性的影响",
+          "summary": "能说明发酵产酸降低pH后对杂菌的抑制与对蛋白质、脂肪的分解作用，判断发酵食品耐藏的主要原因。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 2.5,
+          "minutes": 30,
+          "prereqs": [
+            "发酵菌种选择与发酵条件控制"
+          ]
+        },
+        {
+          "chapter": "第7章 辐照与化学保藏",
+          "title": "辐照剂量与杀菌效果的对应",
+          "summary": "能说明辐照剂量与杀菌、抑芽、杀虫效果对应的差别，判断高剂量辐照可能引起的风味与色泽变化。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 4.0,
+          "minutes": 45,
+          "prereqs": []
+        },
+        {
+          "chapter": "第7章 辐照与化学保藏",
+          "title": "化学防腐剂的使用条件与限量",
+          "summary": "能说明化学防腐剂起作用所需pH、水分活度与溶解条件，判断超限量使用或配伍不当造成的失效。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 2.0,
+          "minutes": 20,
+          "prereqs": []
+        },
+        {
+          "chapter": "第8章 包装与货架期",
+          "title": "包装材料阻隔性与食品的匹配",
+          "summary": "能按阻氧、阻湿与耐温性能比较包装材料，判断含脂食品、干制品与气调包装各自应选用的材料组合。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 4.5,
+          "minutes": 45,
+          "prereqs": []
+        },
+        {
+          "chapter": "第8章 包装与货架期",
+          "title": "货架期加速试验的设计与判定",
+          "summary": "能设计加速货架期试验的温度与取样方案，用品质变化速率推算常温保质期，判断外推过远带来的偏差风险。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 6.5,
+          "minutes": 70,
+          "prereqs": [
+            "包装材料阻隔性与食品的匹配"
+          ]
+        }
+      ]
+    }
+  ]
+}

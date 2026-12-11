@@ -1,0 +1,905 @@
+{
+  "college": "金融与贸易学院",
+  "major": "国际经济与贸易",
+  "batch": 2,
+  "courses": [
+    {
+      "name": "统计学",
+      "points": [
+        {
+          "chapter": "第1章 统计学的对象与方法",
+          "title": "总体、样本与标志的含义",
+          "summary": "能区分总体与样本、指标与标志，判断一项研究中的分析对象属于哪一类统计范畴并说明其用途。",
+          "importance": 2,
+          "difficulty": 1,
+          "weight": 4,
+          "minutes": 25,
+          "prereqs": []
+        },
+        {
+          "chapter": "第1章 统计学的对象与方法",
+          "title": "统计数据的计量尺度",
+          "summary": "能区分定类、定序、定距与定比四种计量尺度，判断不同尺度的数据适合做哪些运算与图形展示。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 4.4,
+          "minutes": 50,
+          "prereqs": [
+            "总体、样本与标志的含义"
+          ]
+        },
+        {
+          "chapter": "第2章 统计调查与数据整理",
+          "title": "普查与抽样调查的适用",
+          "summary": "能比较普查与抽样调查在成本、时效与误差上的差别，按研究目的与精度要求选择合适的调查方式。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 1.9,
+          "minutes": 35,
+          "prereqs": []
+        },
+        {
+          "chapter": "第2章 统计调查与数据整理",
+          "title": "统计分组与频数分布编制",
+          "summary": "能按组距式分组编制频数分布表，判断组数与组距的确定是否合理以及组中值代表组内水平的偏差。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 4.4,
+          "minutes": 45,
+          "prereqs": []
+        },
+        {
+          "chapter": "第3章 综合指标分析",
+          "title": "算术平均数与调和平均数的选择",
+          "summary": "能根据已知资料判断应使用算术平均数还是调和平均数，说明两者在何种条件下计算结果相同。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 4.4,
+          "minutes": 50,
+          "prereqs": []
+        },
+        {
+          "chapter": "第3章 综合指标分析",
+          "title": "中位数与众数的适用场合",
+          "summary": "能计算未分组与分组资料的中位数和众数，判断在偏斜分布中哪个指标更能代表数据的一般水平。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 4.4,
+          "minutes": 55,
+          "prereqs": [
+            "统计分组与频数分布编制"
+          ]
+        },
+        {
+          "chapter": "第3章 综合指标分析",
+          "title": "标准差与离散系数的比较",
+          "summary": "能计算标准差与离散系数，判断不同水平或不同计量单位的两组数据谁的离散程度更大、更不稳定。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 7.2,
+          "minutes": 75,
+          "prereqs": [
+            "算术平均数与调和平均数的选择"
+          ]
+        },
+        {
+          "chapter": "第3章 综合指标分析",
+          "title": "偏度与峰度的判读",
+          "summary": "能由偏度系数的符号判断分布偏斜的方向，说明峰度值高低对分布尖峭程度与尾部厚度的含义。",
+          "importance": 1,
+          "difficulty": 2,
+          "weight": 2.4,
+          "minutes": 50,
+          "prereqs": [
+            "中位数与众数的适用场合"
+          ]
+        },
+        {
+          "chapter": "第4章 抽样推断",
+          "title": "抽样误差与抽样平均误差",
+          "summary": "能区分登记误差与代表性误差，说明抽样平均误差的含义并计算简单随机抽样下均值估计的误差。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 7.1,
+          "minutes": 85,
+          "prereqs": [
+            "中位数与众数的适用场合"
+          ]
+        },
+        {
+          "chapter": "第4章 抽样推断",
+          "title": "总体参数的区间估计",
+          "summary": "能按给定置信水平构造总体均值的置信区间，判断样本量与置信水平变化对区间宽度带来的不同影响。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 7.1,
+          "minutes": 75,
+          "prereqs": [
+            "抽样误差与抽样平均误差"
+          ]
+        },
+        {
+          "chapter": "第4章 抽样推断",
+          "title": "样本量的确定方法",
+          "summary": "能由允许误差与置信水平反推必要样本量，判断总体方差未知时用样本方差或历史资料替代的做法。",
+          "importance": 2,
+          "difficulty": 3,
+          "weight": 5.2,
+          "minutes": 80,
+          "prereqs": [
+            "总体参数的区间估计"
+          ]
+        },
+        {
+          "chapter": "第5章 假设检验",
+          "title": "假设检验的基本步骤",
+          "summary": "能写出原假设与备择假设，说明显著性水平与两类错误之间的取舍关系并给出规范的检验结论。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 1.9,
+          "minutes": 35,
+          "prereqs": [
+            "抽样误差与抽样平均误差"
+          ]
+        },
+        {
+          "chapter": "第5章 假设检验",
+          "title": "单总体均值检验的判别",
+          "summary": "能在方差已知与未知两种情形下选择检验统计量，判断双侧与单侧检验的拒绝域以及临界值的取法。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 7.1,
+          "minutes": 75,
+          "prereqs": [
+            "假设检验的基本步骤"
+          ]
+        },
+        {
+          "chapter": "第6章 相关与回归分析",
+          "title": "相关系数的计算与检验",
+          "summary": "能计算相关系数并判断其符号与强弱，说明相关显著性与样本量的关系以及相关不等于因果的局限。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 6.4,
+          "minutes": 50,
+          "prereqs": []
+        },
+        {
+          "chapter": "第6章 相关与回归分析",
+          "title": "一元线性回归方程的估计",
+          "summary": "能由最小二乘法估计回归系数，解释斜率的经济含义并用判定系数评价模型对数据的拟合优度。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 7.1,
+          "minutes": 85,
+          "prereqs": [
+            "相关系数的计算与检验"
+          ]
+        },
+        {
+          "chapter": "第6章 相关与回归分析",
+          "title": "方差分析的基本思想",
+          "summary": "能把总离差平方和分解为组间与组内两部分，说明用F统计量判断各组均值差异是否显著的原理。",
+          "importance": 2,
+          "difficulty": 3,
+          "weight": 5.2,
+          "minutes": 75,
+          "prereqs": [
+            "相关系数的计算与检验"
+          ]
+        },
+        {
+          "chapter": "第7章 时间数列分析",
+          "title": "时间数列的水平与速度指标",
+          "summary": "能计算发展水平、增长量与平均发展速度，判断环比与定基指标之间的换算关系及平均速度的算法。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 1.9,
+          "minutes": 30,
+          "prereqs": []
+        },
+        {
+          "chapter": "第7章 时间数列分析",
+          "title": "长期趋势的测定方法",
+          "summary": "能用移动平均法与最小二乘法拟合直线趋势，判断季节变动与趋势变动如何从原始数列中分离。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 4.4,
+          "minutes": 55,
+          "prereqs": [
+            "时间数列的水平与速度指标"
+          ]
+        },
+        {
+          "chapter": "第8章 统计指数",
+          "title": "综合指数的编制与同度量因素",
+          "summary": "能区分数量指标指数与质量指标指数，说明同度量因素应固定在哪一时期以及两种指数体系的关系。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 6.4,
+          "minutes": 45,
+          "prereqs": []
+        },
+        {
+          "chapter": "第8章 统计指数",
+          "title": "指数体系与因素分析",
+          "summary": "能利用指数体系把总量变动分解为数量与价格两个因素，判断各因素影响额与总变动额之间的相加关系。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 7.1,
+          "minutes": 80,
+          "prereqs": [
+            "综合指数的编制与同度量因素"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "国际贸易学",
+      "points": [
+        {
+          "chapter": "第1章 国际贸易的研究对象与理论演进",
+          "title": "国际贸易的基本概念与分类",
+          "summary": "能区分对外贸易与国际贸易、货物贸易与服务贸易，判断贸易差额与贸易条件变化对一国的影响。",
+          "importance": 2,
+          "difficulty": 1,
+          "weight": 4.9,
+          "minutes": 25,
+          "prereqs": []
+        },
+        {
+          "chapter": "第2章 古典国际贸易理论",
+          "title": "绝对优势与比较优势理论",
+          "summary": "能比较绝对优势与比较优势的假定差别，用两国两商品模型判断互利贸易的可能范围与分工格局。",
+          "importance": 2,
+          "difficulty": 3,
+          "weight": 6.3,
+          "minutes": 80,
+          "prereqs": []
+        },
+        {
+          "chapter": "第2章 古典国际贸易理论",
+          "title": "比较优势的机会成本表述",
+          "summary": "能用机会成本与生产可能性边界重述比较优势，判断贸易前的相对价格如何决定两国的分工方向。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 8.7,
+          "minutes": 85,
+          "prereqs": [
+            "绝对优势与比较优势理论"
+          ]
+        },
+        {
+          "chapter": "第3章 新古典贸易理论",
+          "title": "要素禀赋理论与H-O模型",
+          "summary": "能说明要素丰裕度与要素密集度如何共同决定比较优势，推导H-O定理的结论与其成立的前提。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5.4,
+          "minutes": 45,
+          "prereqs": [
+            "比较优势的机会成本表述"
+          ]
+        },
+        {
+          "chapter": "第3章 新古典贸易理论",
+          "title": "要素价格均等化定理的推论",
+          "summary": "能说明贸易如何改变要素相对价格与收入分配，判断哪类要素所有者从贸易中获益、哪类受损。",
+          "importance": 2,
+          "difficulty": 3,
+          "weight": 6.3,
+          "minutes": 80,
+          "prereqs": [
+            "要素禀赋理论与H-O模型"
+          ]
+        },
+        {
+          "chapter": "第3章 新古典贸易理论",
+          "title": "里昂惕夫之谜及其解释",
+          "summary": "能说明里昂惕夫检验的结论与H-O理论的冲突，列举要素密集度逆转与需求偏好等主要解释思路。",
+          "importance": 1,
+          "difficulty": 2,
+          "weight": 2.9,
+          "minutes": 55,
+          "prereqs": [
+            "要素禀赋理论与H-O模型"
+          ]
+        },
+        {
+          "chapter": "第4章 当代国际贸易理论",
+          "title": "规模经济与产业内贸易",
+          "summary": "能区分产业间贸易与产业内贸易，说明规模经济与产品差异化如何引起同类产品的双向贸易。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5.4,
+          "minutes": 45,
+          "prereqs": []
+        },
+        {
+          "chapter": "第4章 当代国际贸易理论",
+          "title": "产品生命周期理论",
+          "summary": "能按新产品、成熟与标准化三个阶段说明生产区位的转移，判断贸易流向随阶段推进发生的变化。",
+          "importance": 1,
+          "difficulty": 2,
+          "weight": 2.9,
+          "minutes": 50,
+          "prereqs": [
+            "规模经济与产业内贸易"
+          ]
+        },
+        {
+          "chapter": "第4章 当代国际贸易理论",
+          "title": "国家竞争优势理论",
+          "summary": "能用要素条件、需求条件、相关产业与企业战略四个要素解释一国产业国际竞争力的形成路径。",
+          "importance": 1,
+          "difficulty": 2,
+          "weight": 2.9,
+          "minutes": 55,
+          "prereqs": []
+        },
+        {
+          "chapter": "第5章 关税与非关税壁垒",
+          "title": "关税的局部均衡效应",
+          "summary": "能画图分析关税的生产、消费、贸易与收入四类效应，判断净福利损失由哪几部分构成并说明其政策含义。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 8.6,
+          "minutes": 75,
+          "prereqs": []
+        },
+        {
+          "chapter": "第5章 关税与非关税壁垒",
+          "title": "有效保护率与名义保护率",
+          "summary": "能区分名义保护率与有效保护率，判断对中间投入品征税如何改变最终品获得的实际保护程度。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 8.6,
+          "minutes": 80,
+          "prereqs": [
+            "关税的局部均衡效应"
+          ]
+        },
+        {
+          "chapter": "第5章 关税与非关税壁垒",
+          "title": "非关税壁垒的主要形式",
+          "summary": "能列举配额、许可证与技术性壁垒，比较配额与关税在福利效应和租金归属上的差别与联系。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 7.7,
+          "minutes": 55,
+          "prereqs": [
+            "关税的局部均衡效应"
+          ]
+        },
+        {
+          "chapter": "第6章 贸易保护的理论依据",
+          "title": "幼稚产业保护理论的适用条件",
+          "summary": "能说明幼稚产业保护的选择标准与实施期限要求，判断保护政策可能付出的效率损失与寻租代价。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5.4,
+          "minutes": 45,
+          "prereqs": [
+            "有效保护率与名义保护率"
+          ]
+        },
+        {
+          "chapter": "第6章 贸易保护的理论依据",
+          "title": "倾销与反倾销的经济分析",
+          "summary": "能判别持续性倾销与掠夺性倾销，说明反倾销措施对进口国生产者、消费者与政府收入的双向影响。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5.4,
+          "minutes": 50,
+          "prereqs": []
+        },
+        {
+          "chapter": "第7章 区域经济一体化",
+          "title": "关税同盟的静态效应",
+          "summary": "能区分贸易创造与贸易转移两种效应，判断关税同盟对成员国、非成员国以及世界福利的影响方向。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 8.6,
+          "minutes": 85,
+          "prereqs": [
+            "有效保护率与名义保护率"
+          ]
+        },
+        {
+          "chapter": "第7章 区域经济一体化",
+          "title": "区域经济一体化的组织形式",
+          "summary": "能按优惠贸易安排到完全经济一体化的顺序排列各组织形式，说明各形式在政策让渡程度上的差别。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 2.3,
+          "minutes": 25,
+          "prereqs": [
+            "关税同盟的静态效应"
+          ]
+        },
+        {
+          "chapter": "第8章 世界贸易组织与多边规则",
+          "title": "最惠国待遇与国民待遇",
+          "summary": "能说明最惠国待遇与国民待遇在适用对象上的差别，判断某项贸易措施是否违反非歧视原则。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5.4,
+          "minutes": 50,
+          "prereqs": []
+        },
+        {
+          "chapter": "第8章 世界贸易组织与多边规则",
+          "title": "争端解决机制的程序",
+          "summary": "能按磋商、专家组审理、上诉与执行四个阶段说明争端解决流程，判断报复措施的授权条件。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 2.3,
+          "minutes": 35,
+          "prereqs": [
+            "区域经济一体化的组织形式"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "国际贸易实务",
+      "points": [
+        {
+          "chapter": "第1章 国际贸易术语与惯例",
+          "title": "贸易术语的含义与构成",
+          "summary": "能说明贸易术语在交货地点、风险划分与费用负担三方面的作用，判断不同交易应选用哪一术语。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 4.6,
+          "minutes": 45,
+          "prereqs": []
+        },
+        {
+          "chapter": "第1章 国际贸易术语与惯例",
+          "title": "常用贸易术语的风险划分",
+          "summary": "能比较装运港交货与目的地交货术语的风险转移点，判断运输与保险应当由买方还是卖方办理。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 6.6,
+          "minutes": 50,
+          "prereqs": [
+            "贸易术语的含义与构成"
+          ]
+        },
+        {
+          "chapter": "第1章 国际贸易术语与惯例",
+          "title": "FOB与CIF的价格构成差异",
+          "summary": "能写出两种术语下价格的构成项目，判断运费与保险费计入哪一方报价并完成两种报价之间的换算。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 7.9,
+          "minutes": 85,
+          "prereqs": [
+            "常用贸易术语的风险划分"
+          ]
+        },
+        {
+          "chapter": "第2章 进出口合同的订立",
+          "title": "出口合同的磋商环节",
+          "summary": "能按询盘、发盘、还盘与接受说明磋商流程，判断一项发盘是否构成有约束力的要约及其实效。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 4.6,
+          "minutes": 45,
+          "prereqs": []
+        },
+        {
+          "chapter": "第2章 进出口合同的订立",
+          "title": "发盘的撤回与撤销",
+          "summary": "能区分撤回与撤销的时间界限，判断发盘在受盘人接受之前能否被取消以及撤销权的行使限制。",
+          "importance": 2,
+          "difficulty": 3,
+          "weight": 5.4,
+          "minutes": 80,
+          "prereqs": [
+            "出口合同的磋商环节"
+          ]
+        },
+        {
+          "chapter": "第2章 进出口合同的订立",
+          "title": "接受生效与合同成立",
+          "summary": "能判断接受是否构成对发盘的实质性变更，说明逾期接受与撤回接受的效力以及合同的成立时间。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 6.6,
+          "minutes": 55,
+          "prereqs": [
+            "发盘的撤回与撤销"
+          ]
+        },
+        {
+          "chapter": "第3章 商品的品名、品质与数量",
+          "title": "凭样品成交与凭规格成交",
+          "summary": "能区分凭样品买卖与凭规格买卖的交货依据，判断品质机动幅度与品质公差条款的适用与写法。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 2,
+          "minutes": 25,
+          "prereqs": []
+        },
+        {
+          "chapter": "第3章 商品的品名、品质与数量",
+          "title": "数量条款与溢短装条款",
+          "summary": "能按毛重、净重与公量计算交货数量，说明溢短装条款的选择权归属与溢短装部分的计价方法。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 4.6,
+          "minutes": 50,
+          "prereqs": [
+            "凭样品成交与凭规格成交"
+          ]
+        },
+        {
+          "chapter": "第4章 包装与运输标志",
+          "title": "运输标志与中性包装",
+          "summary": "能说明运输标志的组成内容与刷制要求，判断中性包装与定牌生产各自的适用场合与限制。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 2,
+          "minutes": 35,
+          "prereqs": []
+        },
+        {
+          "chapter": "第5章 国际货物运输",
+          "title": "班轮运输与租船运输的选择",
+          "summary": "能比较班轮与租船在承运条件与费用结构上的差别，按货物批量与航线特点选择合适的运输方式。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 4.6,
+          "minutes": 45,
+          "prereqs": []
+        },
+        {
+          "chapter": "第5章 国际货物运输",
+          "title": "海运提单的性质与分类",
+          "summary": "能说明提单作为收据、合同证明与物权凭证的三重性质，判别清洁提单与不清洁提单的后果。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 6.6,
+          "minutes": 50,
+          "prereqs": [
+            "班轮运输与租船运输的选择"
+          ]
+        },
+        {
+          "chapter": "第5章 国际货物运输",
+          "title": "集装箱运费的计算",
+          "summary": "能按货物体积与重量判断计费吨，计算基本运费与各项附加费并比较整箱与拼箱的成本高低。",
+          "importance": 1,
+          "difficulty": 3,
+          "weight": 3.2,
+          "minutes": 85,
+          "prereqs": [
+            "班轮运输与租船运输的选择"
+          ]
+        },
+        {
+          "chapter": "第6章 国际货物运输保险",
+          "title": "海运货物保险的承保范围",
+          "summary": "能区分平安险、水渍险与一切险的责任范围，判断某项损失属于承保风险、除外责任还是外来风险。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 7.4,
+          "minutes": 75,
+          "prereqs": []
+        },
+        {
+          "chapter": "第6章 国际货物运输保险",
+          "title": "保险金额与保险费的计算",
+          "summary": "能按发票金额加成确定保险金额，计算保险费并说明投保人与被保险人在索赔时各自的权利义务。",
+          "importance": 2,
+          "difficulty": 3,
+          "weight": 5.4,
+          "minutes": 80,
+          "prereqs": [
+            "海运货物保险的承保范围"
+          ]
+        },
+        {
+          "chapter": "第7章 进出口价格核算",
+          "title": "出口成本与换汇成本核算",
+          "summary": "能算出出口总成本与换汇成本，判断报价是否高于盈亏临界点并给出调价或压缩成本的努力方向。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 7.4,
+          "minutes": 85,
+          "prereqs": [
+            "FOB与CIF的价格构成差异"
+          ]
+        },
+        {
+          "chapter": "第7章 进出口价格核算",
+          "title": "佣金与折扣的计价处理",
+          "summary": "能区分佣金与折扣的计算基数，判断含佣价与净价之间的换算方向并写出规范的报价表达方式。",
+          "importance": 1,
+          "difficulty": 2,
+          "weight": 2.5,
+          "minutes": 45,
+          "prereqs": [
+            "保险金额与保险费的计算"
+          ]
+        },
+        {
+          "chapter": "第8章 国际货款结算",
+          "title": "信用证的当事人与流转程序",
+          "summary": "能说明开证行、受益人与通知行的权责划分，按申请、开证、通知到议付的顺序描述信用证流转流程。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 4.6,
+          "minutes": 50,
+          "prereqs": []
+        },
+        {
+          "chapter": "第8章 国际货款结算",
+          "title": "信用证的审核与软条款识别",
+          "summary": "能按单证一致、单单一致的原则审单，判断哪些条款属于使开证行免责或可随时解除责任的软条款。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 7.4,
+          "minutes": 85,
+          "prereqs": [
+            "信用证的当事人与流转程序"
+          ]
+        },
+        {
+          "chapter": "第9章 争议处理与合同履行",
+          "title": "商检、索赔与不可抗力条款",
+          "summary": "能说明检验时间地点的法律意义，判断不可抗力事件的构成要件与免责范围以及索赔的时效限制。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 2,
+          "minutes": 25,
+          "prereqs": []
+        },
+        {
+          "chapter": "第9章 争议处理与合同履行",
+          "title": "出口履约与单证制作顺序",
+          "summary": "能按备货、报验、订舱、投保到交单的顺序组织履约，判断各环节单证之间的衔接要求与常见差错。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 4.6,
+          "minutes": 50,
+          "prereqs": [
+            "信用证的当事人与流转程序"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "国际结算",
+      "points": [
+        {
+          "chapter": "第1章 国际结算概述",
+          "title": "国际结算的支付工具与方式",
+          "summary": "能区分支付工具与支付方式，说明结算方式选择受交易金额、信用状况与费用高低影响的具体表现。",
+          "importance": 2,
+          "difficulty": 1,
+          "weight": 4.2,
+          "minutes": 25,
+          "prereqs": []
+        },
+        {
+          "chapter": "第1章 国际结算概述",
+          "title": "票据的基本特征与当事人",
+          "summary": "能说明票据的设权性、无因性与流通性，指出出票人、付款人与收款人各自享有的权利与承担的责任。",
+          "importance": 1,
+          "difficulty": 2,
+          "weight": 2.5,
+          "minutes": 50,
+          "prereqs": []
+        },
+        {
+          "chapter": "第2章 票据与汇票实务",
+          "title": "汇票的必要项目与记载",
+          "summary": "能判断一张汇票是否具备绝对必要记载项目，说明欠缺记载时票据效力如何变化以及应当如何补正。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 6.7,
+          "minutes": 55,
+          "prereqs": [
+            "票据的基本特征与当事人"
+          ]
+        },
+        {
+          "chapter": "第2章 票据与汇票实务",
+          "title": "汇票的背书与贴现",
+          "summary": "能判断背书是否连续并说明背书人的担保责任，计算贴现净额并分析贴现率与期限对金额的影响。",
+          "importance": 2,
+          "difficulty": 3,
+          "weight": 5.4,
+          "minutes": 75,
+          "prereqs": [
+            "汇票的必要项目与记载"
+          ]
+        },
+        {
+          "chapter": "第2章 票据与汇票实务",
+          "title": "本票与支票的差别",
+          "summary": "能比较本票、支票与汇票在当事人、付款责任与信用性质上的差异，判断各类票据的适用场景。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 4.7,
+          "minutes": 50,
+          "prereqs": [
+            "票据的基本特征与当事人"
+          ]
+        },
+        {
+          "chapter": "第3章 汇款与托收",
+          "title": "汇款的三种方式与流程",
+          "summary": "能按电汇、信汇与票汇说明资金转移路径，判断哪种方式到账最快以及费用与风险的高低顺序。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 4.7,
+          "minutes": 55,
+          "prereqs": []
+        },
+        {
+          "chapter": "第3章 汇款与托收",
+          "title": "汇付方式下的风险分配",
+          "summary": "能分析预付货款与货到付款对买卖双方的风险差异，说明降低汇付风险的常见做法与适用条件。",
+          "importance": 1,
+          "difficulty": 2,
+          "weight": 2.5,
+          "minutes": 45,
+          "prereqs": [
+            "汇款的三种方式与流程"
+          ]
+        },
+        {
+          "chapter": "第3章 汇款与托收",
+          "title": "托收的当事人与交单条件",
+          "summary": "能区分付款交单与承兑交单，说明托收行与代收行的责任边界以及托收方式下卖方承担的主要风险。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 7.2,
+          "minutes": 80,
+          "prereqs": []
+        },
+        {
+          "chapter": "第4章 信用证结算",
+          "title": "信用证的性质与当事人",
+          "summary": "能说明信用证的独立性与单据买卖性质，指出开证行承担第一性付款责任的含义与例外情形。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 6.7,
+          "minutes": 55,
+          "prereqs": []
+        },
+        {
+          "chapter": "第4章 信用证结算",
+          "title": "信用证的种类与选择",
+          "summary": "能区分可撤销与不可撤销、保兑与不保兑信用证，按交易需要判断应选用哪种类型及其风险差别。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 4.7,
+          "minutes": 45,
+          "prereqs": [
+            "信用证的性质与当事人"
+          ]
+        },
+        {
+          "chapter": "第4章 信用证结算",
+          "title": "信用证的审单标准",
+          "summary": "能按表面相符原则审核单据，判断不符点的性质以及开证行拒付、申请人接受单据各自的处理后果。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 7.5,
+          "minutes": 80,
+          "prereqs": [
+            "信用证的性质与当事人"
+          ]
+        },
+        {
+          "chapter": "第4章 信用证结算",
+          "title": "信用证的修改与转让",
+          "summary": "能说明修改须经哪些当事人同意才生效，判断可转让信用证在转让次数、金额与装运期上的限制。",
+          "importance": 2,
+          "difficulty": 3,
+          "weight": 5.4,
+          "minutes": 85,
+          "prereqs": [
+            "信用证的种类与选择"
+          ]
+        },
+        {
+          "chapter": "第5章 银行保函与备用信用证",
+          "title": "银行保函的当事人与责任",
+          "summary": "能说明保函中申请人、受益人与担保行的关系，判断见索即付保函的付款条件与欺诈例外的适用。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 6.7,
+          "minutes": 45,
+          "prereqs": []
+        },
+        {
+          "chapter": "第5章 银行保函与备用信用证",
+          "title": "备用信用证与保函的异同",
+          "summary": "能比较备用信用证与银行保函在适用惯例、付款依据与独立性上的差别，判断各自适用的交易场合。",
+          "importance": 1,
+          "difficulty": 2,
+          "weight": 2.5,
+          "minutes": 50,
+          "prereqs": [
+            "银行保函的当事人与责任"
+          ]
+        },
+        {
+          "chapter": "第6章 国际结算融资",
+          "title": "出口押汇与打包放款的差别",
+          "summary": "能说明两种融资的质押对象与还款来源，判断银行在何种单据与信用条件下愿意提供这类短期融资。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 4.7,
+          "minutes": 55,
+          "prereqs": []
+        },
+        {
+          "chapter": "第6章 国际结算融资",
+          "title": "福费廷与保理的选择",
+          "summary": "能比较福费廷与保理在票据性质、追索权与适用期限上的差异，判断出口商在何种情形下更宜选用。",
+          "importance": 1,
+          "difficulty": 3,
+          "weight": 3.3,
+          "minutes": 75,
+          "prereqs": [
+            "出口押汇与打包放款的差别"
+          ]
+        },
+        {
+          "chapter": "第6章 国际结算融资",
+          "title": "单据不符点的处理方式",
+          "summary": "能列举电提、凭保函议付与改单重交三种处理途径，判断各自的时间成本与可能带来的收汇风险。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 6.7,
+          "minutes": 50,
+          "prereqs": [
+            "信用证的审单标准"
+          ]
+        },
+        {
+          "chapter": "第7章 单据处理与风险防范",
+          "title": "结算方式的风险比较与组合",
+          "summary": "能按卖方风险由大到小排列汇付、托收与信用证，说明不同结算方式组合使用所能起到的避险作用。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 6.7,
+          "minutes": 55,
+          "prereqs": [
+            "单据不符点的处理方式"
+          ]
+        },
+        {
+          "chapter": "第7章 单据处理与风险防范",
+          "title": "贸易术语与结算方式的匹配",
+          "summary": "能根据交货进度与单据流转判断术语与结算方式的搭配是否合理，指出错配时可能出现的收汇障碍。",
+          "importance": 1,
+          "difficulty": 2,
+          "weight": 2.5,
+          "minutes": 45,
+          "prereqs": [
+            "单据不符点的处理方式"
+          ]
+        },
+        {
+          "chapter": "第7章 单据处理与风险防范",
+          "title": "欺诈风险的识别与防范",
+          "summary": "能识别伪造单据、软条款与打包贷款骗贷等手法，说明银行与企业各自应当落实的防范要点。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 4.7,
+          "minutes": 50,
+          "prereqs": [
+            "单据不符点的处理方式"
+          ]
+        }
+      ]
+    }
+  ]
+}

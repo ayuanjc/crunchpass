@@ -1,0 +1,777 @@
+{
+  "college": "计算机学院",
+  "major": "工业软件",
+  "batch": 2,
+  "courses": [
+    {
+      "name": "数据库技术与应用",
+      "points": [
+        {
+          "chapter": "第1章 数据库系统概述",
+          "title": "数据库系统的组成与特点",
+          "summary": "能说明数据库、数据库管理系统与数据库系统三者的关系，判断文件系统与数据库系统在数据共享上的差别。",
+          "importance": 2,
+          "difficulty": 1,
+          "weight": 3.9,
+          "minutes": 30,
+          "prereqs": []
+        },
+        {
+          "chapter": "第1章 数据库系统概述",
+          "title": "三级模式与两级映像",
+          "summary": "能画出外模式、模式与内模式的三级结构，说明两级映像如何保证数据的逻辑独立性与物理独立性。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 7,
+          "minutes": 59,
+          "prereqs": []
+        },
+        {
+          "chapter": "第2章 关系数据库",
+          "title": "关系模型的基本术语",
+          "summary": "能说明关系、元组、属性、域、码与分量的含义，判断一个关系模式的主码与候选码分别是哪些属性。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 2.6,
+          "minutes": 25,
+          "prereqs": []
+        },
+        {
+          "chapter": "第2章 关系数据库",
+          "title": "关系代数的基本运算",
+          "summary": "能用选择、投影、连接与除运算表达查询要求，写出运算结果并判断等值连接与自然连接的差别。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 7.9,
+          "minutes": 95,
+          "prereqs": []
+        },
+        {
+          "chapter": "第3章 关系数据库标准语言SQL",
+          "title": "SQL数据定义与约束",
+          "summary": "能写出建表语句，定义主键、外键、唯一与非空约束，用修改语句增加或删除列与约束并判断执行结果。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5.3,
+          "minutes": 52,
+          "prereqs": []
+        },
+        {
+          "chapter": "第3章 关系数据库标准语言SQL",
+          "title": "单表查询与聚合函数",
+          "summary": "能写出带条件、排序与分组的查询，正确使用聚合函数与HAVING子句，判断空值参与运算与统计的结果。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 7,
+          "minutes": 59,
+          "prereqs": []
+        },
+        {
+          "chapter": "第3章 关系数据库标准语言SQL",
+          "title": "连接查询与嵌套查询",
+          "summary": "能写出内连接、外连接与相关子查询，用EXISTS表达存在性判断，并把一种写法改写成等价的其他形式。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 7.9,
+          "minutes": 95,
+          "prereqs": []
+        },
+        {
+          "chapter": "第3章 关系数据库标准语言SQL",
+          "title": "视图的定义与使用",
+          "summary": "能创建视图并用视图查询，说明视图在简化查询与权限控制上的作用，判断哪些视图更新会被拒绝。",
+          "importance": 1,
+          "difficulty": 2,
+          "weight": 3.5,
+          "minutes": 45,
+          "prereqs": []
+        },
+        {
+          "chapter": "第4章 数据库安全性",
+          "title": "自主存取控制与授权",
+          "summary": "能写出授权与收回语句，说明角色与权限传递的作用，判断某用户对指定对象的操作是否被允许。",
+          "importance": 1,
+          "difficulty": 2,
+          "weight": 3.5,
+          "minutes": 45,
+          "prereqs": []
+        },
+        {
+          "chapter": "第5章 数据库完整性",
+          "title": "实体完整性与参照完整性",
+          "summary": "能判断插入与删除操作是否违反主码约束与外码约束，说明拒绝、级联与置空三种违约处理策略的选择。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5.3,
+          "minutes": 52,
+          "prereqs": []
+        },
+        {
+          "chapter": "第5章 数据库完整性",
+          "title": "触发器与断言的实现",
+          "summary": "能写出触发器的事件、条件与动作，说明用触发器实现复杂约束的方式以及可能带来的副作用。",
+          "importance": 1,
+          "difficulty": 3,
+          "weight": 4.4,
+          "minutes": 75,
+          "prereqs": []
+        },
+        {
+          "chapter": "第6章 关系数据理论",
+          "title": "函数依赖与码的求解",
+          "summary": "能由函数依赖集求候选码，判断平凡与非平凡依赖，说明部分函数依赖与传递函数依赖对模式的影响。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 7.9,
+          "minutes": 95,
+          "prereqs": []
+        },
+        {
+          "chapter": "第6章 关系数据理论",
+          "title": "范式判定与模式分解",
+          "summary": "能判断关系模式属于第几范式，按保持函数依赖与无损连接的要求把模式分解到第三范式或BC范式。",
+          "importance": 2,
+          "difficulty": 3,
+          "weight": 6.1,
+          "minutes": 85,
+          "prereqs": []
+        },
+        {
+          "chapter": "第7章 数据库设计",
+          "title": "E-R模型与联系设计",
+          "summary": "能根据需求画出实体、属性与联系，确定联系的类型，把多对多联系转换为独立的关系模式。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5.3,
+          "minutes": 52,
+          "prereqs": []
+        },
+        {
+          "chapter": "第7章 数据库设计",
+          "title": "逻辑结构设计与优化",
+          "summary": "能把E-R图转换为关系模式，说明合并与分解关系的原则，判断范式规范化与查询性能之间的权衡。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5.3,
+          "minutes": 52,
+          "prereqs": []
+        },
+        {
+          "chapter": "第8章 事务与并发控制",
+          "title": "事务与ACID特性",
+          "summary": "能说明事务的原子性、一致性、隔离性与持久性，判断一组操作是否应当作为一个事务提交或回滚。",
+          "importance": 2,
+          "difficulty": 1,
+          "weight": 3.9,
+          "minutes": 30,
+          "prereqs": []
+        },
+        {
+          "chapter": "第8章 事务与并发控制",
+          "title": "并发调度与封锁协议",
+          "summary": "能判断一个并发调度是否可串行化，说明一级、二级与三级封锁协议分别解决了什么问题、付出什么代价。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 7.9,
+          "minutes": 95,
+          "prereqs": []
+        },
+        {
+          "chapter": "第8章 事务与并发控制",
+          "title": "隔离级别与锁的粒度",
+          "summary": "能比较四种隔离级别允许出现的脏读、不可重复读与幻读现象，说明封锁粒度与并发程度之间的关系。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5.3,
+          "minutes": 52,
+          "prereqs": []
+        }
+      ]
+    },
+    {
+      "name": "计算机网络",
+      "points": [
+        {
+          "chapter": "第1章 概述",
+          "title": "计算机网络的组成与分类",
+          "summary": "能说明网络由资源子网与通信子网组成，按覆盖范围区分局域网、城域网与广域网并判断其典型用途。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 2.3,
+          "minutes": 25,
+          "prereqs": []
+        },
+        {
+          "chapter": "第1章 概述",
+          "title": "分层体系结构与协议",
+          "summary": "能说明协议三要素与分层的好处，指出各层的主要功能、数据单元名称以及相邻层之间的服务关系。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 6.2,
+          "minutes": 59,
+          "prereqs": []
+        },
+        {
+          "chapter": "第1章 概述",
+          "title": "时延、带宽与吞吐量",
+          "summary": "能计算发送时延、传播时延与总时延，判断带宽、吞吐量与时延带宽积之间的关系并比较链路性能。",
+          "importance": 2,
+          "difficulty": 3,
+          "weight": 5.4,
+          "minutes": 85,
+          "prereqs": []
+        },
+        {
+          "chapter": "第2章 物理层",
+          "title": "数字数据的编码与调制",
+          "summary": "能区分归零码与曼彻斯特编码的波形特征，说明基带传输与频带传输的适用场合及调制的基本作用。",
+          "importance": 1,
+          "difficulty": 2,
+          "weight": 3.1,
+          "minutes": 45,
+          "prereqs": []
+        },
+        {
+          "chapter": "第3章 数据链路层",
+          "title": "差错检测与CRC",
+          "summary": "能由生成多项式做模二除法求校验码，判断接收帧是否出错，并说明奇偶校验在检错能力上的局限。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 7,
+          "minutes": 95,
+          "prereqs": []
+        },
+        {
+          "chapter": "第3章 数据链路层",
+          "title": "停止等待与滑动窗口协议",
+          "summary": "能画出停止等待协议的时间图，说明后退N帧与选择重传在窗口大小、重传范围与效率上的差别。",
+          "importance": 2,
+          "difficulty": 3,
+          "weight": 5.4,
+          "minutes": 85,
+          "prereqs": []
+        },
+        {
+          "chapter": "第3章 数据链路层",
+          "title": "以太网与CSMA/CD",
+          "summary": "能说明载波监听多点接入与冲突检测的工作过程，并计算最小帧长与冲突窗口之间的关系。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 4.7,
+          "minutes": 52,
+          "prereqs": []
+        },
+        {
+          "chapter": "第3章 数据链路层",
+          "title": "交换机与VLAN",
+          "summary": "能说明交换机自学习建立转发表的过程，判断同一VLAN内与跨VLAN通信的路径以及广播域的范围。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 4.7,
+          "minutes": 52,
+          "prereqs": []
+        },
+        {
+          "chapter": "第4章 网络层",
+          "title": "IP地址与子网划分",
+          "summary": "能由IP地址与子网掩码求出网络地址与广播地址，按主机数需求划分子网并判断地址是否可用。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 7.1,
+          "minutes": 95,
+          "prereqs": []
+        },
+        {
+          "chapter": "第4章 网络层",
+          "title": "ARP与ICMP",
+          "summary": "能描述地址解析的请求与应答过程，说明ICMP差错报告的主要类型及其典型使用场景。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 4.7,
+          "minutes": 52,
+          "prereqs": []
+        },
+        {
+          "chapter": "第4章 网络层",
+          "title": "路由选择与路由协议",
+          "summary": "能按距离向量算法更新路由表，比较内部网关协议与外部网关协议在度量、收敛与适用范围上的差别。",
+          "importance": 2,
+          "difficulty": 3,
+          "weight": 5.4,
+          "minutes": 85,
+          "prereqs": []
+        },
+        {
+          "chapter": "第4章 网络层",
+          "title": "NAT与IPv6",
+          "summary": "能说明网络地址转换中的地址与端口映射过程，指出IPv6在地址长度与首部简化方面的主要变化。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 2.3,
+          "minutes": 25,
+          "prereqs": []
+        },
+        {
+          "chapter": "第5章 运输层",
+          "title": "UDP与TCP的特点",
+          "summary": "能比较UDP与TCP在连接方式、可靠性、首部开销与传输效率上的差别，判断应用应选择哪种协议。",
+          "importance": 3,
+          "difficulty": 1,
+          "weight": 5.1,
+          "minutes": 35,
+          "prereqs": []
+        },
+        {
+          "chapter": "第5章 运输层",
+          "title": "TCP连接的建立与释放",
+          "summary": "能画出三次握手与四次挥手的报文交换过程，说明各状态的含义与主动关闭方等待一段时间的原因。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 6.2,
+          "minutes": 59,
+          "prereqs": []
+        },
+        {
+          "chapter": "第5章 运输层",
+          "title": "流量控制与拥塞控制",
+          "summary": "能说明滑动窗口的窗口通告机制，描述慢开始、拥塞避免、快重传与快恢复中拥塞窗口的调整过程。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 7,
+          "minutes": 95,
+          "prereqs": []
+        },
+        {
+          "chapter": "第6章 应用层",
+          "title": "域名系统DNS的解析过程",
+          "summary": "能说明域名解析的递归查询与迭代查询过程，判断本地缓存与授权服务器对解析路径与耗时的影响。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 4.7,
+          "minutes": 52,
+          "prereqs": []
+        },
+        {
+          "chapter": "第6章 应用层",
+          "title": "HTTP协议与Web访问",
+          "summary": "能描述浏览器访问网页时的完整报文交互，说明请求方法、状态码与持久连接对页面加载的影响。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 4.7,
+          "minutes": 52,
+          "prereqs": []
+        },
+        {
+          "chapter": "第6章 应用层",
+          "title": "电子邮件与文件传输",
+          "summary": "能说明邮件发送与邮件读取所用协议的分工，比较文件传输协议中控制连接与数据连接的作用。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 2.3,
+          "minutes": 25,
+          "prereqs": []
+        },
+        {
+          "chapter": "第7章 网络安全",
+          "title": "对称加密与公开密钥体制",
+          "summary": "能说明对称加密与公开密钥体制的密钥使用方式，描述数字签名与报文鉴别的生成与验证过程。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 4.7,
+          "minutes": 52,
+          "prereqs": []
+        },
+        {
+          "chapter": "第7章 网络安全",
+          "title": "防火墙与入侵检测",
+          "summary": "能区分包过滤防火墙与状态检测防火墙的判别依据，说明入侵检测系统的部署位置与告警方式。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 2.3,
+          "minutes": 25,
+          "prereqs": []
+        },
+        {
+          "chapter": "第8章 无线与移动网络",
+          "title": "无线局域网与CSMA/CA",
+          "summary": "能说明无线局域网采用载波监听冲突避免的原因，描述确认与重传机制对可靠传输的作用。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 4.7,
+          "minutes": 52,
+          "prereqs": []
+        }
+      ]
+    },
+    {
+      "name": "工程图学",
+      "points": [
+        {
+          "chapter": "第1章 制图基本知识与技能",
+          "title": "图纸幅面与比例、字体线型",
+          "summary": "能按国家标准选用图纸幅面与比例，正确使用粗实线、细实线与虚线的线宽与用途并判断画法错误。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 2.6,
+          "minutes": 25,
+          "prereqs": []
+        },
+        {
+          "chapter": "第1章 制图基本知识与技能",
+          "title": "平面图形的尺寸与线段分析",
+          "summary": "能分析平面图形中的已知线段、中间线段与连接线段，确定作图顺序并标注定形与定位尺寸。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5.2,
+          "minutes": 52,
+          "prereqs": []
+        },
+        {
+          "chapter": "第2章 投影法与三视图",
+          "title": "投影法与三视图的形成",
+          "summary": "能说明正投影的投影特性，解释三视图中长对正、高平齐、宽相等的对应关系与方位对应。",
+          "importance": 3,
+          "difficulty": 1,
+          "weight": 5.7,
+          "minutes": 35,
+          "prereqs": []
+        },
+        {
+          "chapter": "第2章 投影法与三视图",
+          "title": "点的投影与相对位置",
+          "summary": "能由点的两面投影求出第三面投影，判断两点在上下、左右、前后方向上的相对位置关系。",
+          "importance": 2,
+          "difficulty": 1,
+          "weight": 3.9,
+          "minutes": 30,
+          "prereqs": []
+        },
+        {
+          "chapter": "第2章 投影法与三视图",
+          "title": "直线的投影与可见性",
+          "summary": "能判断直线对投影面的位置类型，求一般位置直线的实长与倾角，判别交叉直线的可见性。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 7.8,
+          "minutes": 95,
+          "prereqs": []
+        },
+        {
+          "chapter": "第2章 投影法与三视图",
+          "title": "平面的投影与平面上取点",
+          "summary": "能判断平面对投影面的位置类型，在平面上取点与取直线，说明平面与直线、平面与平面的相对位置。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5.2,
+          "minutes": 52,
+          "prereqs": []
+        },
+        {
+          "chapter": "第3章 立体的投影",
+          "title": "平面立体的投影与表面取点",
+          "summary": "能画出棱柱与棱锥的三视图，用辅助线法在立体表面上取点并判断各投影的可见性，补全表面上的线与面。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5.2,
+          "minutes": 52,
+          "prereqs": []
+        },
+        {
+          "chapter": "第3章 立体的投影",
+          "title": "曲面立体的投影与取点",
+          "summary": "能画出圆柱、圆锥与圆球的三视图，说明转向轮廓线的含义以及曲面立体表面取点的作图方法。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5.2,
+          "minutes": 52,
+          "prereqs": []
+        },
+        {
+          "chapter": "第3章 立体的投影",
+          "title": "平面与回转体的截交线",
+          "summary": "能用辅助平面法或积聚性求平面与回转体的截交线，判断截交线的形状并补全其三面投影。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 7.9,
+          "minutes": 95,
+          "prereqs": []
+        },
+        {
+          "chapter": "第3章 立体的投影",
+          "title": "两回转体相贯线的求作",
+          "summary": "能求两回转体相贯的相贯线，说明特殊情况下相贯线的形状以及近似画法的适用条件与作图步骤。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 7.9,
+          "minutes": 95,
+          "prereqs": []
+        },
+        {
+          "chapter": "第4章 组合体",
+          "title": "组合体的形体分析与画图",
+          "summary": "能把组合体分解为若干基本形体，按形状特征与位置关系选择主视图，按投影规律画出三视图。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5.2,
+          "minutes": 52,
+          "prereqs": []
+        },
+        {
+          "chapter": "第4章 组合体",
+          "title": "组合体视图的识读方法",
+          "summary": "能用形体分析法与线面分析法读组合体视图，补画缺漏图线并想象出组合体的空间形状，补画第三视图。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 7.9,
+          "minutes": 95,
+          "prereqs": []
+        },
+        {
+          "chapter": "第4章 组合体",
+          "title": "组合体的尺寸标注",
+          "summary": "能标注组合体的定形、定位与总体尺寸，避免重复标注与封闭尺寸链，判断标注是否完整清晰。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5.2,
+          "minutes": 52,
+          "prereqs": []
+        },
+        {
+          "chapter": "第5章 轴测图",
+          "title": "正等轴测图的画法",
+          "summary": "能按轴间角与轴向伸缩系数画出平面立体与回转体的正等轴测图，判断椭圆长短轴的方向。",
+          "importance": 1,
+          "difficulty": 3,
+          "weight": 4.3,
+          "minutes": 75,
+          "prereqs": []
+        },
+        {
+          "chapter": "第6章 机件常用表达方法",
+          "title": "剖视图的画法与剖面符号",
+          "summary": "能选择合适的剖切平面画出全剖、半剖与局部剖视图，判断剖面符号、肋板与轮辐的规定画法。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 7.8,
+          "minutes": 95,
+          "prereqs": []
+        },
+        {
+          "chapter": "第6章 机件常用表达方法",
+          "title": "断面图与简化画法",
+          "summary": "能区分移出断面与重合断面，正确标注剖切符号与字母，说明常见简化画法的适用条件与标注要求。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 2.6,
+          "minutes": 25,
+          "prereqs": []
+        },
+        {
+          "chapter": "第7章 标准件与常用件",
+          "title": "螺纹与螺纹连接的画法",
+          "summary": "能按国家标准画出内螺纹、外螺纹与螺纹连接图，判断螺纹标记中各代号与尺寸所表示的含义。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5.2,
+          "minutes": 52,
+          "prereqs": []
+        },
+        {
+          "chapter": "第8章 零件图与装配图",
+          "title": "零件图的技术要求与读图",
+          "summary": "能读懂零件图的尺寸、表面粗糙度与公差标注，说明装配图中零件序号、明细栏与配合代号的用途。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5.2,
+          "minutes": 52,
+          "prereqs": []
+        }
+      ]
+    },
+    {
+      "name": "工业生产过程与管理",
+      "points": [
+        {
+          "chapter": "第1章 工业生产系统概论",
+          "title": "生产与生产系统的构成",
+          "summary": "能说明生产系统的输入、转换与输出过程，判断制造业生产与服务型生产在可控性与产出上的差别。",
+          "importance": 2,
+          "difficulty": 1,
+          "weight": 3.9,
+          "minutes": 30,
+          "prereqs": []
+        },
+        {
+          "chapter": "第1章 工业生产系统概论",
+          "title": "生产过程的组成与组织原则",
+          "summary": "能划分生产过程的工艺阶段与工序，说明连续性、比例性、平行性与均衡性对组织生产的要求。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5.2,
+          "minutes": 52,
+          "prereqs": []
+        },
+        {
+          "chapter": "第2章 生产类型与生产组织",
+          "title": "生产类型的划分与特征",
+          "summary": "能按生产重复程度与产量区分大量生产、成批生产与单件生产，判断其工艺与计划方式的特点。",
+          "importance": 3,
+          "difficulty": 1,
+          "weight": 5.7,
+          "minutes": 35,
+          "prereqs": []
+        },
+        {
+          "chapter": "第2章 生产类型与生产组织",
+          "title": "工作设计与作业测定",
+          "summary": "能说明方法研究的目的与步骤，用秒表测时求标准作业时间，判断宽放时间由哪些部分构成。",
+          "importance": 1,
+          "difficulty": 3,
+          "weight": 4.3,
+          "minutes": 75,
+          "prereqs": []
+        },
+        {
+          "chapter": "第3章 生产计划",
+          "title": "综合生产计划与需求平衡",
+          "summary": "能在需求波动下比较追赶策略、均衡策略与外包策略，说明库存与生产率调整各自付出的代价。",
+          "importance": 2,
+          "difficulty": 3,
+          "weight": 6.1,
+          "minutes": 85,
+          "prereqs": []
+        },
+        {
+          "chapter": "第3章 生产计划",
+          "title": "主生产计划与粗能力平衡",
+          "summary": "能由订单与预测编制主生产计划，把计划产量与可用能力比较，判断是否需要调整计划或能力。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5.2,
+          "minutes": 52,
+          "prereqs": []
+        },
+        {
+          "chapter": "第3章 生产计划",
+          "title": "物料需求计划MRP",
+          "summary": "能按物料清单与提前期逐层展开需求，计算净需求与计划订单下达，判断批量规则对库存的影响。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 7.8,
+          "minutes": 95,
+          "prereqs": []
+        },
+        {
+          "chapter": "第3章 生产计划",
+          "title": "能力需求计划与闭环MRP",
+          "summary": "能把物料需求换算为各工作中心的负荷，判断能力与负荷之间的缺口并说明闭环调整的思路。",
+          "importance": 2,
+          "difficulty": 3,
+          "weight": 6.1,
+          "minutes": 85,
+          "prereqs": []
+        },
+        {
+          "chapter": "第4章 生产作业计划与控制",
+          "title": "生产作业排序与完工时间",
+          "summary": "能对单台设备与流水生产条件下的多任务排序，按最短加工时间等规则计算完工时间与平均流程时间。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 7.8,
+          "minutes": 95,
+          "prereqs": []
+        },
+        {
+          "chapter": "第4章 生产作业计划与控制",
+          "title": "生产进度控制与在制品管理",
+          "summary": "能说明生产控制的输入、执行与反馈环节，判断进度偏差的常见原因并选择合适的调整措施。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5.2,
+          "minutes": 52,
+          "prereqs": []
+        },
+        {
+          "chapter": "第5章 现场管理与精益生产",
+          "title": "5S与现场目视管理",
+          "summary": "能说明整理、整顿、清扫、清洁与素养五个方面的内容，判断现场目视化标识是否清晰有效。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 2.6,
+          "minutes": 25,
+          "prereqs": []
+        },
+        {
+          "chapter": "第5章 现场管理与精益生产",
+          "title": "精益生产与七大浪费",
+          "summary": "能识别过量生产、等待、搬运、库存与动作等浪费，说明用价值流分析找出浪费并制定改进的步骤。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 7,
+          "minutes": 59,
+          "prereqs": []
+        },
+        {
+          "chapter": "第5章 现场管理与精益生产",
+          "title": "准时化生产与看板管理",
+          "summary": "能说明拉动式生产的运行逻辑，判断看板数量与生产节拍、循环时间以及需求波动之间的关系。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 7,
+          "minutes": 59,
+          "prereqs": []
+        },
+        {
+          "chapter": "第6章 质量管理与控制",
+          "title": "质量管理体系与全面质量管理",
+          "summary": "能说明质量特性的含义，描述计划、执行、检查、处理循环在质量改进活动中的具体用法。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5.2,
+          "minutes": 52,
+          "prereqs": []
+        },
+        {
+          "chapter": "第6章 质量管理与控制",
+          "title": "质量控制常用工具",
+          "summary": "能画排列图、因果图与控制图，判断过程是否处于统计受控状态并找出主要影响因素与改进方向。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 7.8,
+          "minutes": 95,
+          "prereqs": []
+        },
+        {
+          "chapter": "第6章 质量管理与控制",
+          "title": "过程能力与抽样检验",
+          "summary": "能由规格上下限与过程标准差计算过程能力指数，判断接收质量水平与抽样风险之间的关系。",
+          "importance": 2,
+          "difficulty": 3,
+          "weight": 6.1,
+          "minutes": 85,
+          "prereqs": []
+        },
+        {
+          "chapter": "第7章 设备管理与维护",
+          "title": "设备维护与全员生产维护",
+          "summary": "能区分事后维修、预防维修与状态维修，说明全员生产维护追求设备综合效率的具体做法。",
+          "importance": 1,
+          "difficulty": 2,
+          "weight": 3.5,
+          "minutes": 45,
+          "prereqs": []
+        },
+        {
+          "chapter": "第8章 生产成本与绩效管理",
+          "title": "生产成本构成与绩效评价",
+          "summary": "能划分材料、人工与制造费用，计算单位产品成本，说明生产率指标与绩效评价体系的构成。",
+          "importance": 1,
+          "difficulty": 2,
+          "weight": 3.5,
+          "minutes": 45,
+          "prereqs": []
+        }
+      ]
+    }
+  ]
+}

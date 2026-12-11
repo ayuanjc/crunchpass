@@ -1,0 +1,777 @@
+{
+  "college": "健康学院",
+  "major": "健康服务与管理",
+  "batch": 3,
+  "courses": [
+    {
+      "name": "健康心理学",
+      "points": [
+        {
+          "chapter": "第1章 健康心理学导论",
+          "title": "健康心理学的学科定位",
+          "summary": "能说明健康心理学关注心理因素与健康相互关系的研究范围，判断其与临床心理学的分工界限。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 3.9,
+          "minutes": 30,
+          "prereqs": []
+        },
+        {
+          "chapter": "第1章 健康心理学导论",
+          "title": "心身关系的基本模型",
+          "summary": "能区分生物医学模型与生物心理社会模型，判断后者在解释疾病发生与转归上的优势与实施要求。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 6.1,
+          "minutes": 55,
+          "prereqs": [
+            "健康心理学的学科定位"
+          ]
+        },
+        {
+          "chapter": "第2章 应激与应对",
+          "title": "应激源的类型与评价",
+          "summary": "能按生活事件、日常困扰与工作压力划分应激源，判断认知评价在应激反应形成中的中介作用。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 8.3,
+          "minutes": 60,
+          "prereqs": []
+        },
+        {
+          "chapter": "第2章 应激与应对",
+          "title": "应激的生理与心理反应",
+          "summary": "能说明下丘脑—垂体—肾上腺轴激活的生理反应，判断焦虑、愤怒与回避等心理反应的主要表现。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 7.8,
+          "minutes": 60,
+          "prereqs": [
+            "应激源的类型与评价"
+          ]
+        },
+        {
+          "chapter": "第2章 应激与应对",
+          "title": "应对方式与应对策略",
+          "summary": "能区分问题指向与情绪指向应对，判断不同可控性情境下应对方式选择的有效性与局限所在。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 7.8,
+          "minutes": 65,
+          "prereqs": [
+            "应激的生理与心理反应"
+          ]
+        },
+        {
+          "chapter": "第3章 健康行为与行为改变",
+          "title": "健康行为的促进与危害",
+          "summary": "能列举锻炼、合理饮食与戒烟等促进性行为，判断吸烟、久坐与过量饮酒的危害机制与干预点。",
+          "importance": 2,
+          "difficulty": 1,
+          "weight": 6.1,
+          "minutes": 35,
+          "prereqs": []
+        },
+        {
+          "chapter": "第3章 健康行为与行为改变",
+          "title": "健康信念模型的要素",
+          "summary": "能说明知觉易感性、知觉严重性与行动线索的作用，判断自我效能对行为意向的调节方式。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 7.8,
+          "minutes": 70,
+          "prereqs": [
+            "健康行为的促进与危害"
+          ]
+        },
+        {
+          "chapter": "第3章 健康行为与行为改变",
+          "title": "跨理论模型的阶段划分",
+          "summary": "能按前意向、意向、准备、行动与维持阶段划分行为改变，判断各阶段干预重点与工作方式的差异。",
+          "importance": 2,
+          "difficulty": 3,
+          "weight": 6.1,
+          "minutes": 70,
+          "prereqs": [
+            "健康信念模型的要素"
+          ]
+        },
+        {
+          "chapter": "第4章 人格与健康",
+          "title": "人格特质与疾病易感",
+          "summary": "能说明A型行为与敌对性和冠心病的关联证据，判断人格通过行为与生理路径影响健康的方式。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 6.1,
+          "minutes": 55,
+          "prereqs": []
+        },
+        {
+          "chapter": "第4章 人格与健康",
+          "title": "乐观倾向与心理韧性",
+          "summary": "能说明乐观倾向与心理韧性对压力应对的作用，判断其与健康结局关联的解释限度与测量问题。",
+          "importance": 1,
+          "difficulty": 2,
+          "weight": 3.9,
+          "minutes": 45,
+          "prereqs": [
+            "人格特质与疾病易感"
+          ]
+        },
+        {
+          "chapter": "第5章 社会支持与健康",
+          "title": "社会支持的类型与作用",
+          "summary": "能区分情感支持、工具支持与信息支持，判断社会支持通过缓冲与主效应路径影响健康的方式。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 6.1,
+          "minutes": 55,
+          "prereqs": []
+        },
+        {
+          "chapter": "第5章 社会支持与健康",
+          "title": "孤独感与健康风险",
+          "summary": "能说明孤独感与抑郁、心血管风险之间的关联，判断社会隔离评估在健康管理中的实际意义。",
+          "importance": 1,
+          "difficulty": 2,
+          "weight": 3.9,
+          "minutes": 45,
+          "prereqs": [
+            "社会支持的类型与作用"
+          ]
+        },
+        {
+          "chapter": "第6章 疼痛与慢性病心理",
+          "title": "慢性疼痛的心理机制",
+          "summary": "能说明疼痛的门控理论与注意、情绪的影响，判断慢性疼痛中灾难化认知的维持作用与干预点。",
+          "importance": 2,
+          "difficulty": 3,
+          "weight": 6.1,
+          "minutes": 70,
+          "prereqs": []
+        },
+        {
+          "chapter": "第6章 疼痛与慢性病心理",
+          "title": "慢性病患者的心理适应",
+          "summary": "能说明慢性病适应中的否认、愤怒与接受阶段，判断心理干预在提高治疗依从性上的切入点。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 6.1,
+          "minutes": 60,
+          "prereqs": [
+            "慢性疼痛的心理机制"
+          ]
+        },
+        {
+          "chapter": "第7章 心身疾病",
+          "title": "心身疾病的发生机制",
+          "summary": "能说明心理社会因素通过神经内分泌与免疫途径致病的过程，判断心身疾病识别的临床线索。",
+          "importance": 2,
+          "difficulty": 3,
+          "weight": 6.1,
+          "minutes": 70,
+          "prereqs": [
+            "应激源的类型与评价"
+          ]
+        },
+        {
+          "chapter": "第8章 心理评估与干预",
+          "title": "常用心理评估与干预",
+          "summary": "能区分焦虑、抑郁量表与访谈评估的用途，判断认知行为干预与放松训练的基本步骤与适用条件。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 7.8,
+          "minutes": 60,
+          "prereqs": [
+            "慢性病患者的心理适应"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "健康运动学",
+      "points": [
+        {
+          "chapter": "第1章 运动与健康概论",
+          "title": "运动对健康的促进效应",
+          "summary": "能说明规律运动对心肺功能、代谢与心理状态的改善作用，判断缺乏运动带来的主要健康风险。",
+          "importance": 3,
+          "difficulty": 1,
+          "weight": 8.3,
+          "minutes": 35,
+          "prereqs": []
+        },
+        {
+          "chapter": "第1章 运动与健康概论",
+          "title": "运动行为的促进策略",
+          "summary": "能说明运动行为促进中的目标设定与自我监测手段，判断提高长期坚持率的常见做法与障碍。",
+          "importance": 1,
+          "difficulty": 2,
+          "weight": 3.9,
+          "minutes": 45,
+          "prereqs": [
+            "运动对健康的促进效应"
+          ]
+        },
+        {
+          "chapter": "第2章 运动生理学基础",
+          "title": "肌肉收缩的能量供应",
+          "summary": "能区分磷酸原、糖酵解与有氧氧化三种供能方式，判断不同强度与持续时长运动的供能特点。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 6.1,
+          "minutes": 55,
+          "prereqs": []
+        },
+        {
+          "chapter": "第2章 运动生理学基础",
+          "title": "心肺耐力的生理基础",
+          "summary": "能说明最大摄氧量的含义与影响因素，判断心率、每搏输出量在耐力训练适应中的变化幅度。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 7.8,
+          "minutes": 60,
+          "prereqs": [
+            "肌肉收缩的能量供应"
+          ]
+        },
+        {
+          "chapter": "第3章 健康体适能",
+          "title": "健康体适能的构成要素",
+          "summary": "能列举心肺耐力、肌力与柔韧性等要素，判断各要素对应的测试项目与评价意义与选择依据。",
+          "importance": 2,
+          "difficulty": 1,
+          "weight": 6.1,
+          "minutes": 35,
+          "prereqs": []
+        },
+        {
+          "chapter": "第3章 健康体适能",
+          "title": "体适能测试的实施要点",
+          "summary": "能说明测试前筛查、顺序安排与安全防护的要求，判断测试结果解读时应注意的影响因素。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 6.1,
+          "minutes": 55,
+          "prereqs": [
+            "健康体适能的构成要素"
+          ]
+        },
+        {
+          "chapter": "第4章 运动处方的制定",
+          "title": "运动处方的基本要素",
+          "summary": "能按频率、强度、时间与类型四要素设计处方，判断渐进原则在处方调整中的具体落实方式。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 7.8,
+          "minutes": 75,
+          "prereqs": []
+        },
+        {
+          "chapter": "第4章 运动处方的制定",
+          "title": "运动强度的监控方法",
+          "summary": "能使用心率储备法与自觉用力程度判断强度，判断不同人群强度区间设定上的差别与依据。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 6.1,
+          "minutes": 65,
+          "prereqs": [
+            "运动处方的基本要素"
+          ]
+        },
+        {
+          "chapter": "第5章 有氧与抗阻训练",
+          "title": "有氧耐力的训练方法",
+          "summary": "能区分持续训练、间歇训练与循环训练的特点，判断其在中老年人群中适用的条件与风险。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 6.1,
+          "minutes": 60,
+          "prereqs": [
+            "运动处方的基本要素"
+          ]
+        },
+        {
+          "chapter": "第5章 有氧与抗阻训练",
+          "title": "抗阻训练的原则与安排",
+          "summary": "能说明超负荷与循序渐进原则，判断组数、次数与组间间歇安排对力量与耐力目标的影响。",
+          "importance": 2,
+          "difficulty": 3,
+          "weight": 6.1,
+          "minutes": 70,
+          "prereqs": [
+            "有氧耐力的训练方法"
+          ]
+        },
+        {
+          "chapter": "第6章 柔韧与平衡训练",
+          "title": "柔韧训练的常用方法",
+          "summary": "能区分静态拉伸、动态拉伸与本体感觉神经肌肉促进法，判断拉伸时机与强度控制的关键要点。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 3.9,
+          "minutes": 30,
+          "prereqs": []
+        },
+        {
+          "chapter": "第6章 柔韧与平衡训练",
+          "title": "平衡与协调训练要点",
+          "summary": "能说明平衡训练由稳定到不稳定的进阶顺序，判断老年人预防跌倒的训练重点与保护措施。",
+          "importance": 1,
+          "difficulty": 2,
+          "weight": 3.9,
+          "minutes": 45,
+          "prereqs": [
+            "柔韧训练的常用方法"
+          ]
+        },
+        {
+          "chapter": "第7章 特殊人群运动指导",
+          "title": "老年人运动指导要点",
+          "summary": "能说明老年人运动中的筛查、强度控制与防跌倒要求，判断其与慢性病用药时间安排的配合事项。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 7.8,
+          "minutes": 65,
+          "prereqs": [
+            "平衡与协调训练要点"
+          ]
+        },
+        {
+          "chapter": "第7章 特殊人群运动指导",
+          "title": "慢性病患者的运动安排",
+          "summary": "能说明高血压、糖尿病患者的运动类型与禁忌，判断运动前后的监测指标与运动中止指征。",
+          "importance": 2,
+          "difficulty": 3,
+          "weight": 6.1,
+          "minutes": 70,
+          "prereqs": [
+            "老年人运动指导要点"
+          ]
+        },
+        {
+          "chapter": "第8章 运动损伤预防",
+          "title": "运动损伤的预防与处理",
+          "summary": "能说明热身、整理活动与装备选择在预防中的作用，判断急性损伤早期的处理原则与步骤。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 7.8,
+          "minutes": 60,
+          "prereqs": []
+        },
+        {
+          "chapter": "第8章 运动损伤预防",
+          "title": "运动效果的评价与监测",
+          "summary": "能按体能指标与主观感受评价训练效果，判断调整训练计划的依据与复查时间安排的要求。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 6.1,
+          "minutes": 55,
+          "prereqs": [
+            "运动损伤的预防与处理"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "健康营养学",
+      "points": [
+        {
+          "chapter": "第1章 营养学基础",
+          "title": "营养素的概念与分类",
+          "summary": "能按宏量与微量划分营养素，判断各类营养素在供能、构成机体与调节代谢中的作用与来源。",
+          "importance": 2,
+          "difficulty": 1,
+          "weight": 5.8,
+          "minutes": 30,
+          "prereqs": []
+        },
+        {
+          "chapter": "第2章 能量与产能营养素",
+          "title": "能量需要量与消耗构成",
+          "summary": "能说明基础代谢、体力活动与食物热效应三部分构成，判断能量平衡与体重变化之间的关系。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 7.1,
+          "minutes": 60,
+          "prereqs": [
+            "营养素的概念与分类"
+          ]
+        },
+        {
+          "chapter": "第2章 能量与产能营养素",
+          "title": "蛋白质的营养价值评价",
+          "summary": "能说明氨基酸模式与蛋白质互补作用，判断优质蛋白的判定依据与每日摄入量的安排原则。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 7.4,
+          "minutes": 60,
+          "prereqs": [
+            "营养素的概念与分类"
+          ]
+        },
+        {
+          "chapter": "第2章 能量与产能营养素",
+          "title": "脂类的分类与功能",
+          "summary": "能区分饱和、单不饱和与多不饱和脂肪酸，判断必需脂肪酸缺乏与摄入过量带来的健康影响。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5.8,
+          "minutes": 55,
+          "prereqs": [
+            "蛋白质的营养价值评价"
+          ]
+        },
+        {
+          "chapter": "第2章 能量与产能营养素",
+          "title": "碳水化合物的生理功能",
+          "summary": "能说明碳水化合物的供能与膳食纤维作用，判断低摄入与过量摄入对血糖和体重的影响差别。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 3.7,
+          "minutes": 35,
+          "prereqs": [
+            "脂类的分类与功能"
+          ]
+        },
+        {
+          "chapter": "第2章 能量与产能营养素",
+          "title": "维生素与矿物质的作用",
+          "summary": "能列举脂溶性与水溶性维生素的差别，判断常见缺乏症对应的营养素与补充时应遵循的原则。",
+          "importance": 2,
+          "difficulty": 1,
+          "weight": 5.8,
+          "minutes": 40,
+          "prereqs": [
+            "碳水化合物的生理功能"
+          ]
+        },
+        {
+          "chapter": "第3章 各类食物的营养价值",
+          "title": "谷类与豆类的营养价值",
+          "summary": "能说明谷类限制氨基酸与豆类的互补关系，判断加工精度与烹调方式对营养素保留的影响。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 3.7,
+          "minutes": 35,
+          "prereqs": [
+            "维生素与矿物质的作用"
+          ]
+        },
+        {
+          "chapter": "第3章 各类食物的营养价值",
+          "title": "动物性食物的营养特点",
+          "summary": "能比较畜肉、禽肉、鱼与蛋类的蛋白质与脂肪构成，判断烹调方式对营养素保留的影响程度。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 3.7,
+          "minutes": 30,
+          "prereqs": [
+            "谷类与豆类的营养价值"
+          ]
+        },
+        {
+          "chapter": "第4章 膳食指南与膳食结构",
+          "title": "膳食指南的核心推荐",
+          "summary": "能概括食物多样、吃动平衡与少盐少油等核心推荐，判断其在日常配餐中的具体落实方式。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 7.4,
+          "minutes": 60,
+          "prereqs": [
+            "动物性食物的营养特点"
+          ]
+        },
+        {
+          "chapter": "第4章 膳食指南与膳食结构",
+          "title": "平衡膳食宝塔的应用",
+          "summary": "能按宝塔各层食物种类与数量设计一日食谱，判断不同能量水平下食物份量应当如何调整。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5.8,
+          "minutes": 55,
+          "prereqs": [
+            "膳食指南的核心推荐"
+          ]
+        },
+        {
+          "chapter": "第5章 营养调查与评价",
+          "title": "膳食调查的常用方法",
+          "summary": "能区分称重法、记账法与食物频率法的适用场景，判断调查天数与记录质量对结果的影响。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5.8,
+          "minutes": 55,
+          "prereqs": [
+            "平衡膳食宝塔的应用"
+          ]
+        },
+        {
+          "chapter": "第5章 营养调查与评价",
+          "title": "营养状况的评价指标",
+          "summary": "能结合膳食摄入、体格测量与生化指标评价营养状况，判断各项指标在判定中的权重与顺序。",
+          "importance": 2,
+          "difficulty": 3,
+          "weight": 5.8,
+          "minutes": 70,
+          "prereqs": [
+            "膳食调查的常用方法"
+          ]
+        },
+        {
+          "chapter": "第6章 特殊人群营养",
+          "title": "孕妇与乳母的营养需要",
+          "summary": "能说明孕期与哺乳期能量、蛋白质与微量营养素需要的变化，判断补充的重点内容与时机。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 7.4,
+          "minutes": 65,
+          "prereqs": [
+            "能量需要量与消耗构成"
+          ]
+        },
+        {
+          "chapter": "第6章 特殊人群营养",
+          "title": "儿童青少年营养要点",
+          "summary": "能说明生长发育期蛋白质与钙需求的特点，判断挑食、肥胖与生长迟缓的膳食干预方向与重点。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5.8,
+          "minutes": 55,
+          "prereqs": [
+            "孕妇与乳母的营养需要"
+          ]
+        },
+        {
+          "chapter": "第7章 营养相关慢性病膳食管理",
+          "title": "糖尿病膳食管理原则",
+          "summary": "能按总能量控制与餐次分配设计膳食，判断食物血糖生成指数在选择主食时的参考价值与限度。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 7.4,
+          "minutes": 75,
+          "prereqs": [
+            "孕妇与乳母的营养需要"
+          ]
+        },
+        {
+          "chapter": "第7章 营养相关慢性病膳食管理",
+          "title": "高血压与血脂异常膳食",
+          "summary": "能说明限盐、限酒与增加钾摄入的措施，判断膳食脂肪结构调整对血压与血脂的影响方向。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5.8,
+          "minutes": 60,
+          "prereqs": [
+            "糖尿病膳食管理原则"
+          ]
+        },
+        {
+          "chapter": "第8章 食品安全",
+          "title": "食源性疾病与预防",
+          "summary": "能说明细菌性食物中毒的常见污染途径，判断贮存温度、加热与交叉污染控制的关键要点。",
+          "importance": 2,
+          "difficulty": 1,
+          "weight": 5.8,
+          "minutes": 35,
+          "prereqs": [
+            "能量需要量与消耗构成"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "健康教育与促进",
+      "points": [
+        {
+          "chapter": "第1章 健康教育与健康促进概论",
+          "title": "健康教育与健康促进的区别",
+          "summary": "能说明健康教育以行为改变为目标、健康促进以政策与环境为手段，判断两者在项目中的配合方式。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 8.3,
+          "minutes": 55,
+          "prereqs": []
+        },
+        {
+          "chapter": "第1章 健康教育与健康促进概论",
+          "title": "健康促进的五大行动领域",
+          "summary": "能列举制定健康政策、创造支持环境与强化社区行动等领域，判断各领域的实施主体与主要抓手。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 7.8,
+          "minutes": 60,
+          "prereqs": [
+            "健康教育与健康促进的区别"
+          ]
+        },
+        {
+          "chapter": "第2章 健康相关行为理论",
+          "title": "知信行模式的逻辑",
+          "summary": "能说明知识、信念与行为之间的递进关系，判断知信行脱节现象的产生原因与干预的切入点。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 6.1,
+          "minutes": 55,
+          "prereqs": [
+            "健康促进的五大行动领域"
+          ]
+        },
+        {
+          "chapter": "第2章 健康相关行为理论",
+          "title": "健康信念模型的应用",
+          "summary": "能说明易感性、严重性与障碍认知的作用，判断模型在筛查行为促进中的解释力与适用局限。",
+          "importance": 2,
+          "difficulty": 3,
+          "weight": 6.1,
+          "minutes": 70,
+          "prereqs": [
+            "知信行模式的逻辑"
+          ]
+        },
+        {
+          "chapter": "第2章 健康相关行为理论",
+          "title": "社会认知理论的要素",
+          "summary": "能说明自我效能、结果期望与观察学习的含义，判断榜样示范在行为干预中的具体设计要点。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 6.1,
+          "minutes": 60,
+          "prereqs": [
+            "知信行模式的逻辑"
+          ]
+        },
+        {
+          "chapter": "第3章 健康传播",
+          "title": "健康传播的基本要素",
+          "summary": "能说明传播者、信息、渠道与受众的构成，判断信息编码与反馈环节对传播效果的影响方式。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 3.9,
+          "minutes": 35,
+          "prereqs": []
+        },
+        {
+          "chapter": "第3章 健康传播",
+          "title": "传播材料的设计与预试验",
+          "summary": "能按受众特征选择图文形式与语言风格，判断预试验中可读性与可理解性的测试方法与指标。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 6.1,
+          "minutes": 65,
+          "prereqs": [
+            "健康传播的基本要素"
+          ]
+        },
+        {
+          "chapter": "第3章 健康传播",
+          "title": "新媒体健康传播的特点",
+          "summary": "能说明新媒体传播的即时性与互动性，判断信息过载与虚假信息带来的传播风险与应对方式。",
+          "importance": 1,
+          "difficulty": 2,
+          "weight": 3.9,
+          "minutes": 45,
+          "prereqs": [
+            "健康传播的基本要素"
+          ]
+        },
+        {
+          "chapter": "第4章 健康教育计划设计",
+          "title": "需求评估的内容与方法",
+          "summary": "能按流行病学、行为与环境三个维度开展需求评估，判断优先问题确定时所依据的判断标准。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 7.8,
+          "minutes": 65,
+          "prereqs": [
+            "知信行模式的逻辑"
+          ]
+        },
+        {
+          "chapter": "第4章 健康教育计划设计",
+          "title": "计划目标的可测量化",
+          "summary": "能按总体目标与具体目标分层表述，判断目标中行为、时间与变化幅度三要素的写法要求。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 7.8,
+          "minutes": 70,
+          "prereqs": [
+            "需求评估的内容与方法"
+          ]
+        },
+        {
+          "chapter": "第5章 健康教育干预实施",
+          "title": "干预策略的分类与选择",
+          "summary": "能区分信息传播、技能培训与环境改造三类策略，判断不同策略组合与目标人群的匹配方式。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 6.1,
+          "minutes": 60,
+          "prereqs": [
+            "需求评估的内容与方法"
+          ]
+        },
+        {
+          "chapter": "第5章 健康教育干预实施",
+          "title": "实施质量的过程控制",
+          "summary": "能说明人员培训、进度督导与资料记录的控制要点，判断实施偏离对效果评价结论的影响。",
+          "importance": 1,
+          "difficulty": 2,
+          "weight": 3.9,
+          "minutes": 55,
+          "prereqs": [
+            "干预策略的分类与选择"
+          ]
+        },
+        {
+          "chapter": "第6章 健康教育效果评价",
+          "title": "效果评价的类型与指标",
+          "summary": "能区分形成评价、过程评价与效果评价，判断近期行为指标与远期健康指标的选用依据与顺序。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 7.8,
+          "minutes": 75,
+          "prereqs": [
+            "实施质量的过程控制"
+          ]
+        },
+        {
+          "chapter": "第6章 健康教育效果评价",
+          "title": "评价设计中的偏倚控制",
+          "summary": "能说明对照设置、随机化与重复测量的作用，判断历史因素与失访对评价结论的威胁程度。",
+          "importance": 2,
+          "difficulty": 3,
+          "weight": 6.1,
+          "minutes": 70,
+          "prereqs": [
+            "效果评价的类型与指标"
+          ]
+        },
+        {
+          "chapter": "第7章 场所健康促进",
+          "title": "学校健康促进的实施",
+          "summary": "能说明学校健康政策、课程与校园环境的联动，判断学生健康行为养成的关键措施与落实路径。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 6.1,
+          "minutes": 55,
+          "prereqs": [
+            "健康促进的五大行动领域"
+          ]
+        },
+        {
+          "chapter": "第7章 场所健康促进",
+          "title": "社区与工作场所健康促进",
+          "summary": "能说明社区动员与工作场所健康项目的组织方式，判断提高参与率的动员手段与激励策略。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 6.1,
+          "minutes": 60,
+          "prereqs": [
+            "健康促进的五大行动领域"
+          ]
+        }
+      ]
+    }
+  ]
+}

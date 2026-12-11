@@ -1,0 +1,576 @@
+{
+  "college": "电子信息工程学院",
+  "major": "通信工程",
+  "batch": 4,
+  "courses": [
+    {
+      "name": "低空通信与网络",
+      "points": [
+        {
+          "chapter": "第1章 低空经济与无人机通信概述",
+          "title": "低空空域与飞行器分类",
+          "summary": "能按高度与任务区分微型、小型与中大型无人机，说明分类差异对通信链路指标要求的具体影响。",
+          "importance": 2,
+          "difficulty": 1,
+          "weight": 4.1,
+          "minutes": 30,
+          "prereqs": []
+        },
+        {
+          "chapter": "第1章 低空经济与无人机通信概述",
+          "title": "低空通信的业务与典型场景",
+          "summary": "能列出航拍回传、遥测遥控与物流调度等典型业务，判断各业务对带宽与时延的不同侧重与取舍。",
+          "importance": 2,
+          "difficulty": 1,
+          "weight": 4.1,
+          "minutes": 30,
+          "prereqs": []
+        },
+        {
+          "chapter": "第2章 低空信道特性",
+          "title": "低空信道的视距概率模型",
+          "summary": "能说明建筑密度与仰角对视距概率的影响，判断视距与非视距分量在总路损中占比的变化规律。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 9.2,
+          "minutes": 60,
+          "prereqs": []
+        },
+        {
+          "chapter": "第2章 低空信道特性",
+          "title": "低空三维信道与多径特性",
+          "summary": "能说明飞行高度上升带来的多径减少与强直达径现象，判断其对多普勒与相干带宽的作用方式。",
+          "importance": 2,
+          "difficulty": 3,
+          "weight": 6.1,
+          "minutes": 65,
+          "prereqs": []
+        },
+        {
+          "chapter": "第2章 低空信道特性",
+          "title": "空地链路预算与覆盖半径",
+          "summary": "能按仰角相关的路损模型估算基站的空地覆盖半径，判断高度增加对覆盖范围的扩张效果与代价。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 7.1,
+          "minutes": 55,
+          "prereqs": [
+            "低空信道的视距概率模型"
+          ]
+        },
+        {
+          "chapter": "第3章 低空组网与接入",
+          "title": "低空组网的拓扑与分层",
+          "summary": "能说明星形、网状与空天地分层组网的差别，判断节点移动性对拓扑维护开销造成的实际影响。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5.1,
+          "minutes": 50,
+          "prereqs": [
+            "空地链路预算与覆盖半径"
+          ]
+        },
+        {
+          "chapter": "第3章 低空组网与接入",
+          "title": "随机接入与资源分配",
+          "summary": "能说明竞争接入中前导码冲突的成因与后果，判断预留资源与调度粒度两项设置对时延抖动的影响。",
+          "importance": 2,
+          "difficulty": 1,
+          "weight": 4.1,
+          "minutes": 35,
+          "prereqs": [
+            "低空组网的拓扑与分层"
+          ]
+        },
+        {
+          "chapter": "第4章 无人机辅助通信",
+          "title": "无人机中继与轨迹优化",
+          "summary": "能说明中继悬停位置改变信道质量的原因，判断轨迹规划中续航约束与覆盖需求之间的权衡方式。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 9.2,
+          "minutes": 70,
+          "prereqs": [
+            "空地链路预算与覆盖半径"
+          ]
+        },
+        {
+          "chapter": "第4章 无人机辅助通信",
+          "title": "空中基站的服务小区选择",
+          "summary": "能说明高空平台小区覆盖范围过大导致的用户归属问题根源，判断小区呼吸与负载均衡的调节手段。",
+          "importance": 2,
+          "difficulty": 3,
+          "weight": 6.1,
+          "minutes": 60,
+          "prereqs": [
+            "低空组网的拓扑与分层"
+          ]
+        },
+        {
+          "chapter": "第5章 低空网络的路由与移动性",
+          "title": "低空网络的路由协议",
+          "summary": "能比较基于位置与基于拓扑的路由在移动场景下的开销，判断链路中断时的重路由触发条件与耗时。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 7.1,
+          "minutes": 55,
+          "prereqs": [
+            "低空组网的拓扑与分层"
+          ]
+        },
+        {
+          "chapter": "第5章 低空网络的路由与移动性",
+          "title": "移动性管理与切换控制",
+          "summary": "能说明高速移动下测量上报与切换执行的时延构成，判断切换门限设置对链路中断概率的影响。",
+          "importance": 2,
+          "difficulty": 1,
+          "weight": 4.1,
+          "minutes": 40,
+          "prereqs": [
+            "低空网络的路由协议"
+          ]
+        },
+        {
+          "chapter": "第5章 低空网络的路由与移动性",
+          "title": "多链路聚合与冗余传输",
+          "summary": "能说明多链路并行传输提高可靠性的机理，判断冗余度与带宽开销之间需要折中的取舍关系。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 7.1,
+          "minutes": 50,
+          "prereqs": []
+        },
+        {
+          "chapter": "第6章 低空空域监管与链路安全",
+          "title": "频谱使用与干扰共存",
+          "summary": "能说明低空业务与地面系统共享频段的干扰途径，判断隔离距离与功率控制对共存效果的影响。",
+          "importance": 2,
+          "difficulty": 1,
+          "weight": 4.1,
+          "minutes": 35,
+          "prereqs": []
+        },
+        {
+          "chapter": "第6章 低空空域监管与链路安全",
+          "title": "无人机的身份识别与监管",
+          "summary": "能说明远程识别广播的内容与作用，判断监管平台对飞行计划报备与实时位置上报的具体要求。",
+          "importance": 2,
+          "difficulty": 1,
+          "weight": 4.1,
+          "minutes": 35,
+          "prereqs": []
+        },
+        {
+          "chapter": "第6章 低空空域监管与链路安全",
+          "title": "链路安全与抗欺骗措施",
+          "summary": "能说明测控链路面临的干扰与欺骗威胁，判断跳频、认证与多源定位对链路可信性的提升作用。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5.1,
+          "minutes": 50,
+          "prereqs": [
+            "频谱使用与干扰共存"
+          ]
+        },
+        {
+          "chapter": "第6章 低空空域监管与链路安全",
+          "title": "低空网络的时延与可靠性",
+          "summary": "能分析端到端时延的各环节构成，判断可靠性与时延指标在超可靠低时延业务中的耦合关系。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 9.2,
+          "minutes": 65,
+          "prereqs": []
+        },
+        {
+          "chapter": "第6章 低空空域监管与链路安全",
+          "title": "典型低空应用系统设计",
+          "summary": "能按巡检或物流场景给出通信架构与指标配置，说明方案取舍时需要折中的覆盖与成本因素。",
+          "importance": 1,
+          "difficulty": 3,
+          "weight": 4.1,
+          "minutes": 60,
+          "prereqs": [
+            "低空网络的时延与可靠性"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "工业互联网",
+      "points": [
+        {
+          "chapter": "第1章 工业互联网体系架构",
+          "title": "工业互联网的四层架构",
+          "summary": "能说明设备层、网络层、平台层与应用层的功能划分，判断跨层数据流转中每层的转换职责与边界。",
+          "importance": 2,
+          "difficulty": 1,
+          "weight": 4.5,
+          "minutes": 30,
+          "prereqs": []
+        },
+        {
+          "chapter": "第1章 工业互联网体系架构",
+          "title": "物理与信息系统的融合路径",
+          "summary": "能说明从设备联网到数据分析的演进阶段，判断各阶段对网络改造与数据治理提出的不同要求。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 2.3,
+          "minutes": 30,
+          "prereqs": []
+        },
+        {
+          "chapter": "第2章 工业现场网络与总线",
+          "title": "现场总线与工业协议概览",
+          "summary": "能比较主流现场总线在实时性与拓扑上的差别，判断改造中协议共存带来的网关适配成本高低。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5.6,
+          "minutes": 50,
+          "prereqs": []
+        },
+        {
+          "chapter": "第2章 工业现场网络与总线",
+          "title": "过程控制回路的通信需求",
+          "summary": "能区分周期性控制数据与非周期报警数据，判断采样周期与传输时延对控制品质造成的影响。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 7.9,
+          "minutes": 50,
+          "prereqs": []
+        },
+        {
+          "chapter": "第3章 工业以太网与时间敏感网络",
+          "title": "工业以太网的实时性机制",
+          "summary": "能说明基于以太网的实时扩展如何避免冲突，判断报文优先级与队列调度对确定性的贡献程度。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 10.1,
+          "minutes": 65,
+          "prereqs": []
+        },
+        {
+          "chapter": "第3章 工业以太网与时间敏感网络",
+          "title": "时间敏感网络的同步机制",
+          "summary": "能说明时间同步误差对门控调度形成的约束，判断时间敏感网络的整形机制对端到端抖动的抑制作用。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 10.1,
+          "minutes": 65,
+          "prereqs": []
+        },
+        {
+          "chapter": "第3章 工业以太网与时间敏感网络",
+          "title": "时间敏感网络的门控与流配置",
+          "summary": "能按周期性流的发送时刻配置门控列表与路径预留，判断带宽预留不足时出现的排队时延现象。",
+          "importance": 2,
+          "difficulty": 3,
+          "weight": 6.7,
+          "minutes": 70,
+          "prereqs": [
+            "时间敏感网络的同步机制"
+          ]
+        },
+        {
+          "chapter": "第4章 工业数据采集与边缘计算",
+          "title": "数据采集与接口转换",
+          "summary": "能说明模拟量、开关量与总线数据的不同采集方式，判断采样精度与抗干扰措施的选择依据所在。",
+          "importance": 2,
+          "difficulty": 1,
+          "weight": 4.5,
+          "minutes": 35,
+          "prereqs": []
+        },
+        {
+          "chapter": "第4章 工业数据采集与边缘计算",
+          "title": "边缘计算的任务卸载",
+          "summary": "能比较本地处理与云端处理的时延与成本，判断卸载决策中带宽、算力与实时约束的权衡次序。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 7.9,
+          "minutes": 55,
+          "prereqs": [
+            "数据采集与接口转换"
+          ]
+        },
+        {
+          "chapter": "第4章 工业数据采集与边缘计算",
+          "title": "工业数据的时序建模",
+          "summary": "能说明工业时序数据的标签、时间戳与质量码含义，判断脏数据对建模结果造成的影响方式。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5.6,
+          "minutes": 50,
+          "prereqs": [
+            "数据采集与接口转换"
+          ]
+        },
+        {
+          "chapter": "第5章 工业互联网平台与标识解析",
+          "title": "平台架构与微服务划分",
+          "summary": "能说明平台层中数据接入、存储与分析服务的职责，判断微服务拆分的粒度对运维复杂度的影响。",
+          "importance": 2,
+          "difficulty": 1,
+          "weight": 4.5,
+          "minutes": 35,
+          "prereqs": [
+            "工业互联网的四层架构"
+          ]
+        },
+        {
+          "chapter": "第5章 工业互联网平台与标识解析",
+          "title": "标识解析与对象寻址",
+          "summary": "能说明标识编码与解析节点的层级关系，判断跨企业标识互认需要统一的注册与查询规则范围。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5.6,
+          "minutes": 50,
+          "prereqs": [
+            "工业互联网的四层架构"
+          ]
+        },
+        {
+          "chapter": "第5章 工业互联网平台与标识解析",
+          "title": "数字孪生与预测性维护",
+          "summary": "能说明设备模型与实时数据的映射关系，判断振动、温度等特征量用于故障预警的判据形成过程。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 2.3,
+          "minutes": 40,
+          "prereqs": [
+            "工业数据的时序建模"
+          ]
+        },
+        {
+          "chapter": "第6章 工业安全与可靠性",
+          "title": "工业控制网络的隔离分区",
+          "summary": "能按生产控制与管理信息两类业务划分安全域，判断单向隔离与防火墙策略对生产连续性的保护作用。",
+          "importance": 3,
+          "difficulty": 1,
+          "weight": 5.6,
+          "minutes": 40,
+          "prereqs": [
+            "工业互联网的四层架构"
+          ]
+        },
+        {
+          "chapter": "第6章 工业安全与可靠性",
+          "title": "工业控制系统的入侵路径",
+          "summary": "能说明从办公网横向渗透到控制网的常见路径，判断协议无认证与固件漏洞带来的暴露面大小。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 10.1,
+          "minutes": 65,
+          "prereqs": [
+            "数字孪生与预测性维护"
+          ]
+        },
+        {
+          "chapter": "第6章 工业安全与可靠性",
+          "title": "工业链路的可靠性与冗余",
+          "summary": "能说明环网冗余与设备双机热备在切换方式上的差别，判断故障切换时间是否满足连续生产可用性要求。",
+          "importance": 2,
+          "difficulty": 3,
+          "weight": 6.7,
+          "minutes": 60,
+          "prereqs": [
+            "工业控制网络的隔离分区"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "卫星导航定位",
+      "points": [
+        {
+          "chapter": "第1章 卫星导航系统概述",
+          "title": "全球导航卫星系统的组成",
+          "summary": "能说明空间段、地面运控段与用户段的职责划分，判断各系统在星座构型与服务能力上的主要差异。",
+          "importance": 2,
+          "difficulty": 1,
+          "weight": 3.9,
+          "minutes": 30,
+          "prereqs": []
+        },
+        {
+          "chapter": "第1章 卫星导航系统概述",
+          "title": "定位服务的主要性能指标",
+          "summary": "能区分精度、完好性、连续性与可用性的含义，判断不同应用对四项指标各自的侧重与取舍顺序。",
+          "importance": 2,
+          "difficulty": 1,
+          "weight": 3.9,
+          "minutes": 30,
+          "prereqs": []
+        },
+        {
+          "chapter": "第2章 坐标与时间系统",
+          "title": "常用坐标系的定义与转换",
+          "summary": "能说明地心直角坐标与大地坐标的转换关系，判断不同坐标框架混用带来的米级定位偏差大小。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 6.7,
+          "minutes": 50,
+          "prereqs": []
+        },
+        {
+          "chapter": "第2章 坐标与时间系统",
+          "title": "时间系统与钟差概念",
+          "summary": "能区分系统时与协调世界时的差别，说明卫星钟差与接收机钟差在观测量中各自的作用形式。",
+          "importance": 2,
+          "difficulty": 1,
+          "weight": 3.8,
+          "minutes": 35,
+          "prereqs": []
+        },
+        {
+          "chapter": "第3章 卫星轨道与星座",
+          "title": "卫星轨道参数与星下点轨迹",
+          "summary": "能由开普勒参数判断轨道高度与运行周期，说明倾斜轨道星下点轨迹在地面的重复与漂移规律。",
+          "importance": 2,
+          "difficulty": 1,
+          "weight": 3.8,
+          "minutes": 35,
+          "prereqs": []
+        },
+        {
+          "chapter": "第3章 卫星轨道与星座",
+          "title": "星座构型与可见性分析",
+          "summary": "能按轨道面数与每面卫星数判断可见卫星数与几何分布，说明高度角门限对可见性的削减作用。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 8.7,
+          "minutes": 60,
+          "prereqs": [
+            "卫星轨道参数与星下点轨迹"
+          ]
+        },
+        {
+          "chapter": "第4章 导航信号与观测量",
+          "title": "导航电文与星历参数",
+          "summary": "能说明导航电文中星历与历书的更新周期差别，判断星历外推时间过长引起的轨道误差量级。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 6.7,
+          "minutes": 50,
+          "prereqs": []
+        },
+        {
+          "chapter": "第4章 导航信号与观测量",
+          "title": "伪距测量的形成过程",
+          "summary": "能说明码相位测距的原理与钟差修正顺序，判断接收机钟差作为未知量参与解算的必要性所在。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 6.7,
+          "minutes": 50,
+          "prereqs": [
+            "时间系统与钟差概念"
+          ]
+        },
+        {
+          "chapter": "第4章 导航信号与观测量",
+          "title": "载波相位与整周模糊度",
+          "summary": "能说明载波相位观测量的高精度来源，判断整周模糊度固定失败对定位结果造成的影响程度。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 8.7,
+          "minutes": 65,
+          "prereqs": [
+            "伪距测量的形成过程"
+          ]
+        },
+        {
+          "chapter": "第4章 导航信号与观测量",
+          "title": "多普勒观测与测速",
+          "summary": "能由多普勒频移判断径向速度与接收机运动状态，说明测速精度与载波频率、积分时间的关系。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 4.8,
+          "minutes": 50,
+          "prereqs": [
+            "伪距测量的形成过程"
+          ]
+        },
+        {
+          "chapter": "第5章 定位解算原理",
+          "title": "伪距定位的方程组建模",
+          "summary": "能写出含钟差的伪距观测方程，判断未知量个数与所需最少卫星数，说明线性化迭代的收敛条件。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 8.7,
+          "minutes": 65,
+          "prereqs": [
+            "伪距测量的形成过程"
+          ]
+        },
+        {
+          "chapter": "第5章 定位解算原理",
+          "title": "几何精度因子的意义",
+          "summary": "能由卫星与接收机的几何分布判断精度因子的大小，说明几何构型变差时定位误差被放大的机理。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 6.7,
+          "minutes": 55,
+          "prereqs": [
+            "伪距定位的方程组建模"
+          ]
+        },
+        {
+          "chapter": "第6章 误差来源与修正",
+          "title": "电离层与对流层延迟",
+          "summary": "能说明电离层延迟与信号频率之间的依赖关系，判断双频组合消电离层与模型改正的适用场合差异。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 6.7,
+          "minutes": 55,
+          "prereqs": [
+            "伪距定位的方程组建模"
+          ]
+        },
+        {
+          "chapter": "第6章 误差来源与修正",
+          "title": "多路径与天线环境影响",
+          "summary": "能说明多路径在伪距与相位观测中的表现差别，判断扼流圈天线与选址对抑制多路径的作用。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 4.8,
+          "minutes": 60,
+          "prereqs": []
+        },
+        {
+          "chapter": "第7章 增强系统与组合应用",
+          "title": "差分与实时动态定位",
+          "summary": "能说明差分改正消除公共误差的原理，判断基线长度增加时空间相关性下降导致的精度衰减。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 8.7,
+          "minutes": 65,
+          "prereqs": [
+            "电离层与对流层延迟"
+          ]
+        },
+        {
+          "chapter": "第6章 误差来源与修正",
+          "title": "完好性监测与告警机制",
+          "summary": "能说明接收机自主完好性监测的判决思路与保护级含义，判断告警门限与虚警概率之间的制约关系。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 1.9,
+          "minutes": 35,
+          "prereqs": []
+        },
+        {
+          "chapter": "第7章 增强系统与组合应用",
+          "title": "组合导航与多源融合",
+          "summary": "能说明惯性导航与卫星导航在误差特性上互补的机理，判断城市峡谷中信号中断时的融合权重调整策略。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 4.8,
+          "minutes": 60,
+          "prereqs": [
+            "全球导航卫星系统的组成"
+          ]
+        }
+      ]
+    }
+  ]
+}

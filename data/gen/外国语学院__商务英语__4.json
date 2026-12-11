@@ -1,0 +1,869 @@
+{
+  "college": "外国语学院",
+  "major": "商务英语",
+  "batch": 4,
+  "courses": [
+    {
+      "name": "国际商务谈判",
+      "points": [
+        {
+          "chapter": "第1章 谈判的本质与要素",
+          "title": "谈判的构成要素与利益",
+          "summary": "能区分立场与利益，识别谈判中的共同利益与冲突利益，判断一次谈判的议题范围是否被对方限定。",
+          "importance": 2,
+          "difficulty": 1,
+          "weight": 4.2,
+          "minutes": 28,
+          "prereqs": []
+        },
+        {
+          "chapter": "第1章 谈判的本质与要素",
+          "title": "分配式与整合式谈判",
+          "summary": "能判断某一局面是零和分配还是可做大蛋糕，据此选择报价方式与信息共享程度，并说明信息共享的边界。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 7.1,
+          "minutes": 54,
+          "prereqs": [
+            "谈判的构成要素与利益"
+          ]
+        },
+        {
+          "chapter": "第1章 谈判的本质与要素",
+          "title": "谈判力与替代方案",
+          "summary": "能说明替代方案强弱如何决定议价空间，评估己方的保留价格，并判断何时应暂停谈判去改善替代方案。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 7.5,
+          "minutes": 59,
+          "prereqs": [
+            "分配式与整合式谈判"
+          ]
+        },
+        {
+          "chapter": "第2章 谈判准备与信息收集",
+          "title": "信息收集与对方画像",
+          "summary": "能列出对方组织架构、决策权限与时间压力等信息项，判断哪些信息缺口会直接影响报价策略。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 7.0,
+          "minutes": 49,
+          "prereqs": [
+            "谈判的构成要素与利益"
+          ]
+        },
+        {
+          "chapter": "第2章 谈判准备与信息收集",
+          "title": "谈判目标的设定与底线",
+          "summary": "能把目标拆为理想值、可接受值与底线，说明底线之上还留有让价空间时如何安排让步幅度。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 7.3,
+          "minutes": 54,
+          "prereqs": [
+            "信息收集与对方画像"
+          ]
+        },
+        {
+          "chapter": "第2章 谈判准备与信息收集",
+          "title": "议题排序与议程设计",
+          "summary": "能把议题分为可交换与不可让步两类，安排先易后难的顺序，为关键议题预留时间与筹码。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 2.2,
+          "minutes": 33,
+          "prereqs": [
+            "谈判目标的设定与底线"
+          ]
+        },
+        {
+          "chapter": "第3章 谈判目标与议题设计",
+          "title": "开价策略与锚定效应",
+          "summary": "能判断先开价与后开价的适用情形，设计有理由支撑的高开幅度，说明锚定如何影响最终成交区间。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 7.5,
+          "minutes": 68,
+          "prereqs": [
+            "谈判力与替代方案"
+          ]
+        },
+        {
+          "chapter": "第3章 谈判目标与议题设计",
+          "title": "报价的解释与论证",
+          "summary": "能把价格拆成成本、服务与风险三部分给出理由，用可比案例支撑报价，避免只报数字不解释。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 7.5,
+          "minutes": 54,
+          "prereqs": [
+            "开价策略与锚定效应"
+          ]
+        },
+        {
+          "chapter": "第4章 开局与报价策略",
+          "title": "让步的模式与节奏",
+          "summary": "能设计递减式让步节奏，避免等幅让价造成预期，判断每次让步应换取什么对等条件，以及让步过快的风险。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 7.3,
+          "minutes": 80,
+          "prereqs": [
+            "报价的解释与论证"
+          ]
+        },
+        {
+          "chapter": "第4章 开局与报价策略",
+          "title": "条件交换与打包谈判",
+          "summary": "能把价格、账期、订单量与售后条款打包，设计一揽子方案，判断哪组交换对双方效用最大。",
+          "importance": 2,
+          "difficulty": 3,
+          "weight": 7.6,
+          "minutes": 68,
+          "prereqs": [
+            "让步的模式与节奏"
+          ]
+        },
+        {
+          "chapter": "第5章 让步与条件交换",
+          "title": "僵局的识别与破解",
+          "summary": "能区分真僵局与策略性僵持，采用换议题、改条件或引入第三方的方式重启对话，并把握重启的时机。",
+          "importance": 2,
+          "difficulty": 3,
+          "weight": 7.1,
+          "minutes": 74,
+          "prereqs": [
+            "条件交换与打包谈判"
+          ]
+        },
+        {
+          "chapter": "第5章 让步与条件交换",
+          "title": "提问与倾听的运用",
+          "summary": "能用开放式与封闭式提问获取信息，通过复述确认对方诉求，判断哪些提问会暴露己方底线。",
+          "importance": 2,
+          "difficulty": 1,
+          "weight": 4.5,
+          "minutes": 36,
+          "prereqs": [
+            "谈判的构成要素与利益"
+          ]
+        },
+        {
+          "chapter": "第5章 让步与条件交换",
+          "title": "施压战术的识别与应对",
+          "summary": "能识别最后通牒、红白脸与拖延等战术，判断其可信度，用澄清与设限方式化解压力，避免冲突升级。",
+          "importance": 1,
+          "difficulty": 3,
+          "weight": 3.5,
+          "minutes": 64,
+          "prereqs": [
+            "僵局的识别与破解"
+          ]
+        },
+        {
+          "chapter": "第6章 僵局破解与施压应对",
+          "title": "非语言信号与情绪管理",
+          "summary": "能观察语速、停顿与肢体信号判断对方真实态度，在被激怒时用暂停与换场方式稳定谈判节奏。",
+          "importance": 1,
+          "difficulty": 2,
+          "weight": 2.7,
+          "minutes": 48,
+          "prereqs": [
+            "提问与倾听的运用"
+          ]
+        },
+        {
+          "chapter": "第6章 僵局破解与施压应对",
+          "title": "不同文化下的谈判风格",
+          "summary": "能比较不同文化在决策速度、合同观念与关系建立上的差异，据此调整开场方式与确认形式。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5.0,
+          "minutes": 56,
+          "prereqs": [
+            "分配式与整合式谈判"
+          ]
+        },
+        {
+          "chapter": "第7章 跨文化谈判风格",
+          "title": "跨文化沟通中的误解防范",
+          "summary": "能用澄清与书面确认减少歧义，判断哪些表达在对方文化中可能被理解为失礼或强硬，并事先准备沟通预案。",
+          "importance": 2,
+          "difficulty": 1,
+          "weight": 4.2,
+          "minutes": 28,
+          "prereqs": [
+            "不同文化下的谈判风格"
+          ]
+        },
+        {
+          "chapter": "第7章 跨文化谈判风格",
+          "title": "成交信号与合同条款确认",
+          "summary": "能识别对方语言与行为上的成交信号，及时把口头共识落到条款，核对价格、数量与履约期限。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 4.9,
+          "minutes": 51,
+          "prereqs": [
+            "条件交换与打包谈判"
+          ]
+        },
+        {
+          "chapter": "第7章 跨文化谈判风格",
+          "title": "谈判复盘与关系维护",
+          "summary": "能按目标达成度、让步成本与关系质量三项复盘，提出后续履约跟踪与长期关系维护的具体动作。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 2.9,
+          "minutes": 33,
+          "prereqs": [
+            "成交信号与合同条款确认"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "跨文化商务交际",
+      "points": [
+        {
+          "chapter": "第1章 跨文化交际基本概念",
+          "title": "跨文化交际的层次与要素",
+          "summary": "能区分跨文化、 intercultural 与跨种族交际的差别，说明交际者、渠道与情境在跨文化场景中的变化。",
+          "importance": 2,
+          "difficulty": 1,
+          "weight": 4.6,
+          "minutes": 28,
+          "prereqs": []
+        },
+        {
+          "chapter": "第1章 跨文化交际基本概念",
+          "title": "文化身份与刻板印象",
+          "summary": "能说明文化身份的多重性，识别刻板印象与概括的差别，判断某句判断是否已滑向偏见，并说明二者的界线。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5.3,
+          "minutes": 51,
+          "prereqs": [
+            "跨文化交际的层次与要素"
+          ]
+        },
+        {
+          "chapter": "第2章 文化价值观比较",
+          "title": "权力距离与不确定性规避",
+          "summary": "能用两个维度比较上下级沟通方式与规则偏好，判断某企业决策风格背后的文化倾向，及其对会议节奏的影响。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 8.2,
+          "minutes": 59,
+          "prereqs": [
+            "跨文化交际的层次与要素"
+          ]
+        },
+        {
+          "chapter": "第2章 文化价值观比较",
+          "title": "长期导向与短期导向",
+          "summary": "能区分两类文化在时间投入与关系维护上的偏好，判断谈判中对方更看重即时成交还是长期合作。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5.2,
+          "minutes": 46,
+          "prereqs": [
+            "权力距离与不确定性规避"
+          ]
+        },
+        {
+          "chapter": "第2章 文化价值观比较",
+          "title": "文化价值观的商务含义",
+          "summary": "能把价值观维度转译为具体管理做法，分析同一制度在不同文化中执行效果差异的原因，并提出本地化调整建议。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 8.4,
+          "minutes": 74,
+          "prereqs": [
+            "权力距离与不确定性规避"
+          ]
+        },
+        {
+          "chapter": "第3章 商务礼仪与习俗",
+          "title": "见面与称谓的礼仪差异",
+          "summary": "能按对方文化选择称呼、握手或鞠躬等方式，判断初次见面中哪些举动可能被视为失礼，并把握名片交换顺序。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 2.4,
+          "minutes": 33,
+          "prereqs": []
+        },
+        {
+          "chapter": "第3章 商务礼仪与习俗",
+          "title": "馈赠与宴请的文化规则",
+          "summary": "能说明礼品选择、包装与收受礼节中的禁忌，判断某次宴请安排在座次与点菜上的妥当性。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 2.8,
+          "minutes": 25,
+          "prereqs": [
+            "见面与称谓的礼仪差异"
+          ]
+        },
+        {
+          "chapter": "第3章 商务礼仪与习俗",
+          "title": "商务着装与时间观念",
+          "summary": "能判断正式与商务便装在不同场合的适用性，说明单时制与多时制文化对守时的不同期待。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 3.1,
+          "minutes": 29,
+          "prereqs": [
+            "见面与称谓的礼仪差异"
+          ]
+        },
+        {
+          "chapter": "第4章 跨文化团队沟通",
+          "title": "跨文化团队的沟通障碍",
+          "summary": "能分析语言水平、沟通风格与信任基础三类障碍，针对多国团队设计减少误解的沟通规则。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 8.1,
+          "minutes": 80,
+          "prereqs": [
+            "跨文化交际的层次与要素"
+          ]
+        },
+        {
+          "chapter": "第4章 跨文化团队沟通",
+          "title": "虚拟团队的协作规范",
+          "summary": "能设计跨时区团队的会议节奏与书面同步机制，判断信息只在口头传递时会产生的遗漏风险。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5.5,
+          "minutes": 46,
+          "prereqs": [
+            "跨文化团队的沟通障碍"
+          ]
+        },
+        {
+          "chapter": "第4章 跨文化团队沟通",
+          "title": "反馈与冲突的表达方式",
+          "summary": "能区分直接反馈与间接反馈的适用文化，设计既不伤面子又能指出问题的反馈话术，并说明反馈渠道的选择。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 7.9,
+          "minutes": 74,
+          "prereqs": [
+            "跨文化团队的沟通障碍"
+          ]
+        },
+        {
+          "chapter": "第5章 跨文化谈判沟通",
+          "title": "直接与间接表达的风格",
+          "summary": "能判断对方属于低语境直言风格还是高语境含蓄风格，据此调整提议方式与拒绝措辞，并预判对方的回应。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5.3,
+          "minutes": 56,
+          "prereqs": [
+            "文化价值观的商务含义"
+          ]
+        },
+        {
+          "chapter": "第5章 跨文化谈判沟通",
+          "title": "面子与拒绝的策略",
+          "summary": "能在保全面子的前提下拒绝请求，用拖延、替代方案与第三方转达等方式降低对抗强度，同时不损害合作关系。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 8.7,
+          "minutes": 68,
+          "prereqs": [
+            "反馈与冲突的表达方式"
+          ]
+        },
+        {
+          "chapter": "第6章 商务文书的文化适配",
+          "title": "商务邮件的文化适配",
+          "summary": "能按对方文化调整称呼正式度、致谢密度与回复时限，判断直入主题的写法是否会造成冒犯。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5.2,
+          "minutes": 51,
+          "prereqs": [
+            "直接与间接表达的风格"
+          ]
+        },
+        {
+          "chapter": "第6章 商务文书的文化适配",
+          "title": "翻译与本地化的文化考量",
+          "summary": "能识别宣传材料中不宜直译的文化元素，判断本地化时应保留、替换还是删除某类表述，并说明改写后的效果。",
+          "importance": 1,
+          "difficulty": 2,
+          "weight": 3.3,
+          "minutes": 53,
+          "prereqs": [
+            "直接与间接表达的风格"
+          ]
+        },
+        {
+          "chapter": "第7章 文化冲突与适应",
+          "title": "文化冲突的类型与成因",
+          "summary": "能区分价值观冲突、利益冲突与沟通误解，按先澄清事实再协商规则的顺序提出化解方案。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 7.9,
+          "minutes": 68,
+          "prereqs": [
+            "跨文化团队的沟通障碍"
+          ]
+        },
+        {
+          "chapter": "第7章 文化冲突与适应",
+          "title": "跨文化敏感度与适应策略",
+          "summary": "能按认知、情感与行为三个层面评估跨文化敏感度，提出可训练的改进入手点，并说明跨文化培训的设计要点。",
+          "importance": 2,
+          "difficulty": 1,
+          "weight": 5.0,
+          "minutes": 32,
+          "prereqs": [
+            "跨文化交际的层次与要素"
+          ]
+        },
+        {
+          "chapter": "第7章 文化冲突与适应",
+          "title": "外派人员的文化适应",
+          "summary": "能说明外派前准备、初期适应与回流三个阶段的主要挑战，判断适应不良的早期信号，并给出回流后的安置建议。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 3.1,
+          "minutes": 33,
+          "prereqs": [
+            "跨文化敏感度与适应策略"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "中国文化概要",
+      "points": [
+        {
+          "chapter": "第1章 历史地理基础",
+          "title": "中国文化的地理环境与区域差异",
+          "summary": "能说明大河文明与农耕区分布对文化格局的影响，判断南北文化差异在地理与历史上的成因。",
+          "importance": 2,
+          "difficulty": 1,
+          "weight": 4.4,
+          "minutes": 28,
+          "prereqs": []
+        },
+        {
+          "chapter": "第1章 历史地理基础",
+          "title": "中国历史朝代更替的脉络",
+          "summary": "能按时间顺序说出主要朝代及其起止关系，判断某一文化现象大致出现在哪个历史阶段，并说明分期依据。",
+          "importance": 2,
+          "difficulty": 1,
+          "weight": 4.8,
+          "minutes": 32,
+          "prereqs": [
+            "中国文化的地理环境与区域差异"
+          ]
+        },
+        {
+          "chapter": "第1章 历史地理基础",
+          "title": "农耕文明与大一统格局",
+          "summary": "能说明小农经济与中央集权之间的相互支撑关系，判断统一与分裂交替的经济地理原因，并联系治水与赋役制度。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5.5,
+          "minutes": 56,
+          "prereqs": [
+            "中国历史朝代更替的脉络"
+          ]
+        },
+        {
+          "chapter": "第2章 思想传统与信仰",
+          "title": "儒家仁礼思想的核心命题",
+          "summary": "能解释仁、礼、中庸的基本含义及其关系，判断某段言论体现的是德治还是礼治取向，并说明礼与法的关系。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 7.4,
+          "minutes": 49,
+          "prereqs": []
+        },
+        {
+          "chapter": "第2章 思想传统与信仰",
+          "title": "道家自然无为的思想主张",
+          "summary": "能说明道法自然与无为而治的含义，判断某句表述属于道家还是儒家的政治主张，并指出其对后世政治的影响。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 7.7,
+          "minutes": 54,
+          "prereqs": [
+            "儒家仁礼思想的核心命题"
+          ]
+        },
+        {
+          "chapter": "第2章 思想传统与信仰",
+          "title": "佛教传入与中国化的过程",
+          "summary": "能说出佛教传入的路线与主要宗派，说明禅宗与理学互动如何形成中国化的佛教形态，并说明三教合流的路径。",
+          "importance": 2,
+          "difficulty": 3,
+          "weight": 5.1,
+          "minutes": 78,
+          "prereqs": [
+            "儒家仁礼思想的核心命题"
+          ]
+        },
+        {
+          "chapter": "第2章 思想传统与信仰",
+          "title": "诸子百家的主要主张",
+          "summary": "能列出儒、墨、道、法四家的核心主张与代表命题，判断某条治国主张出自哪一家，并比较各家的治国手段。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5.1,
+          "minutes": 46,
+          "prereqs": []
+        },
+        {
+          "chapter": "第3章 汉字与典籍",
+          "title": "汉字的构造方式与演变",
+          "summary": "能按象形、指事、会意、形声说明造字方法，判断某字的构造类型并说明隶变后的形体变化。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 8.5,
+          "minutes": 74,
+          "prereqs": []
+        },
+        {
+          "chapter": "第3章 汉字与典籍",
+          "title": "四书五经与经典体系",
+          "summary": "能说出四书五经的组成，说明经史子集四部分类的标准，判断某部典籍应归入哪一类，并说明经部的形成过程。",
+          "importance": 2,
+          "difficulty": 1,
+          "weight": 4.6,
+          "minutes": 36,
+          "prereqs": [
+            "汉字的构造方式与演变"
+          ]
+        },
+        {
+          "chapter": "第3章 汉字与典籍",
+          "title": "史书体裁与史学传统",
+          "summary": "能区分编年体、纪传体与纪事本末体的写法，判断某部史书采用的体裁与记述重点，并比较各自的记述优劣。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 2.8,
+          "minutes": 25,
+          "prereqs": [
+            "四书五经与经典体系"
+          ]
+        },
+        {
+          "chapter": "第4章 文学与艺术",
+          "title": "诗词曲赋的体裁特征",
+          "summary": "能按句式、格律与用韵区别诗、词、曲、赋，判断一首作品属于哪种体裁并说明依据，指出格律上的关键差异。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 7.6,
+          "minutes": 74,
+          "prereqs": [
+            "四书五经与经典体系"
+          ]
+        },
+        {
+          "chapter": "第4章 文学与艺术",
+          "title": "书法与绘画的审美取向",
+          "summary": "能说明书画同源与写意传统的审美追求，判断某件作品更重形似还是重气韵，并区分文人画与院体画的取向。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5.1,
+          "minutes": 56,
+          "prereqs": [
+            "诗词曲赋的体裁特征"
+          ]
+        },
+        {
+          "chapter": "第4章 文学与艺术",
+          "title": "戏曲与音乐的传统形式",
+          "summary": "能说出戏曲的行当与程式，区分昆曲、京剧在唱腔与伴奏上的特点，判断某段唱腔所属剧种。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 3.0,
+          "minutes": 25,
+          "prereqs": []
+        },
+        {
+          "chapter": "第5章 民俗与生活",
+          "title": "传统节日的由来与习俗",
+          "summary": "能说明春节、清明、端午、中秋的来源与主要习俗，判断某习俗背后的农事或信仰含义，并说明节俗的现代演变。",
+          "importance": 3,
+          "difficulty": 1,
+          "weight": 7.0,
+          "minutes": 35,
+          "prereqs": []
+        },
+        {
+          "chapter": "第5章 民俗与生活",
+          "title": "饮食文化的区域体系",
+          "summary": "能按地理与物产说明八大菜系的风味差异，判断某道菜品所属菜系及其形成条件，说明物产与气候的对应关系。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5.3,
+          "minutes": 56,
+          "prereqs": [
+            "传统节日的由来与习俗"
+          ]
+        },
+        {
+          "chapter": "第5章 民俗与生活",
+          "title": "服饰与建筑的文化意涵",
+          "summary": "能说明传统服饰的等级标识与民居形制的地域特征，判断某建筑布局反映的宗族或礼制观念。",
+          "importance": 1,
+          "difficulty": 2,
+          "weight": 2.7,
+          "minutes": 43,
+          "prereqs": [
+            "传统节日的由来与习俗"
+          ]
+        },
+        {
+          "chapter": "第6章 中外文化交流",
+          "title": "丝绸之路与中外文化互动",
+          "summary": "能说明陆上与海上丝路的路线与主要交流物产，判断某外来文化元素传入的大致路径与时期。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5.1,
+          "minutes": 51,
+          "prereqs": [
+            "中国历史朝代更替的脉络"
+          ]
+        },
+        {
+          "chapter": "第6章 中外文化交流",
+          "title": "传统文化的对外传播",
+          "summary": "能分析典籍外译、节庆输出与影视传播的路径差异，判断某一传播方式在跨文化理解上的局限。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 8.3,
+          "minutes": 80,
+          "prereqs": [
+            "丝绸之路与中外文化互动"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "西方文明史",
+      "points": [
+        {
+          "chapter": "第1章 古希腊文明",
+          "title": "希腊城邦制度与雅典民主",
+          "summary": "能说明城邦的构成与雅典民主的运作机制，判断公民权范围与直接民主的局限，并比较其与近代代议制的差别。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 7.1,
+          "minutes": 49,
+          "prereqs": []
+        },
+        {
+          "chapter": "第1章 古希腊文明",
+          "title": "希腊哲学与科学传统",
+          "summary": "能区分苏格拉底、柏拉图与亚里士多德的思想取向，说明理性探究传统对后世科学的影响。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 7.5,
+          "minutes": 54,
+          "prereqs": [
+            "希腊城邦制度与雅典民主"
+          ]
+        },
+        {
+          "chapter": "第1章 古希腊文明",
+          "title": "希腊化时代的文化扩散",
+          "summary": "能说明亚历山大东征后希腊文化与东方文化融合的表现，判断某城市在文化传播中的地位。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 3.0,
+          "minutes": 33,
+          "prereqs": [
+            "希腊城邦制度与雅典民主"
+          ]
+        },
+        {
+          "chapter": "第2章 古罗马文明",
+          "title": "罗马共和到帝国的转变",
+          "summary": "能说明共和政体的权力结构与扩张带来的矛盾，判断从共和到帝制转变的制度原因，并指出扩张的社会影响。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 4.9,
+          "minutes": 46,
+          "prereqs": [
+            "希腊城邦制度与雅典民主"
+          ]
+        },
+        {
+          "chapter": "第2章 古罗马文明",
+          "title": "罗马法体系与影响",
+          "summary": "能区分公民法、万民法与自然法的适用范围，说明罗马法对近代民法体系的原则贡献，并举例说明其后世继受。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 8.3,
+          "minutes": 74,
+          "prereqs": [
+            "罗马共和到帝国的转变"
+          ]
+        },
+        {
+          "chapter": "第2章 古罗马文明",
+          "title": "基督教的兴起与传播",
+          "summary": "能说明基督教在罗马帝国境内的传播条件与国教化的过程，判断其组织形态的变化，并说明教会地位的变化。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 4.7,
+          "minutes": 56,
+          "prereqs": [
+            "罗马共和到帝国的转变"
+          ]
+        },
+        {
+          "chapter": "第3章 中世纪文明",
+          "title": "封建制度与庄园经济",
+          "summary": "能说明封君封臣关系的权利义务与庄园的生产组织，判断封建秩序得以维持的经济基础，并比较庄园与城市。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5.1,
+          "minutes": 46,
+          "prereqs": []
+        },
+        {
+          "chapter": "第3章 中世纪文明",
+          "title": "教会与王权的博弈",
+          "summary": "能举例说明教权与王权在授职权等问题上的冲突，判断双方妥协形成的权力格局，并说明冲突的阶段性结果。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5.5,
+          "minutes": 51,
+          "prereqs": [
+            "封建制度与庄园经济"
+          ]
+        },
+        {
+          "chapter": "第3章 中世纪文明",
+          "title": "大学的兴起与经院哲学",
+          "summary": "能说明中世纪大学的组织与课程，解释经院哲学以理性论证信仰的方法特征，并说明其对后世学术的影响。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 2.5,
+          "minutes": 33,
+          "prereqs": [
+            "教会与王权的博弈"
+          ]
+        },
+        {
+          "chapter": "第4章 文艺复兴",
+          "title": "人文主义的核心主张",
+          "summary": "能说明人文主义对人与神关系的重新定位，判断某段文本体现的是神本还是人本立场，并举出人文主义者的主张。",
+          "importance": 2,
+          "difficulty": 3,
+          "weight": 5.6,
+          "minutes": 66,
+          "prereqs": [
+            "希腊化时代的文化扩散"
+          ]
+        },
+        {
+          "chapter": "第4章 文艺复兴",
+          "title": "文艺复兴艺术的特征",
+          "summary": "能说出透视法、人体比例与古典题材的运用，判断某件作品体现的写实追求与宗教主题关系。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 4.7,
+          "minutes": 51,
+          "prereqs": [
+            "人文主义的核心主张"
+          ]
+        },
+        {
+          "chapter": "第4章 文艺复兴",
+          "title": "印刷术与知识传播",
+          "summary": "能说明活字印刷对书籍成本与思想传播的影响，判断宗教改革得以迅速扩散的技术条件，并说明出版中心转移。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 2.6,
+          "minutes": 33,
+          "prereqs": [
+            "人文主义的核心主张"
+          ]
+        },
+        {
+          "chapter": "第5章 宗教改革与启蒙运动",
+          "title": "宗教改革的主要派别",
+          "summary": "能区分路德宗、加尔文宗与英国国教的主张差异，判断某条教义争议属于哪一个派别，并说明各派与王权的关系。",
+          "importance": 2,
+          "difficulty": 1,
+          "weight": 5.1,
+          "minutes": 28,
+          "prereqs": [
+            "教会与王权的博弈"
+          ]
+        },
+        {
+          "chapter": "第5章 宗教改革与启蒙运动",
+          "title": "启蒙运动的理性观念",
+          "summary": "能说明理性、自然权利与社会契约的核心主张，比较不同思想家对政府权力的设计差异，并说明分权的现实依据。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 7.7,
+          "minutes": 74,
+          "prereqs": [
+            "宗教改革的主要派别"
+          ]
+        },
+        {
+          "chapter": "第5章 宗教改革与启蒙运动",
+          "title": "科学革命的关键转变",
+          "summary": "能从地心说到日心说、从思辨到实验说明研究方法的转变，判断某发现所属的学科与时代。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 8.0,
+          "minutes": 80,
+          "prereqs": [
+            "希腊哲学与科学传统"
+          ]
+        },
+        {
+          "chapter": "第6章 工业革命与现代西方",
+          "title": "工业革命的起因与扩散",
+          "summary": "能说明技术、资本与市场条件如何共同促成工业化，判断某国工业化起步早晚的差异原因。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 7.5,
+          "minutes": 68,
+          "prereqs": [
+            "启蒙运动的理性观念"
+          ]
+        },
+        {
+          "chapter": "第6章 工业革命与现代西方",
+          "title": "工业化带来的社会变迁",
+          "summary": "能分析城市化、阶级结构与家庭形态的变化，判断某社会问题在工业化进程中的成因，并说明工人运动兴起的背景。",
+          "importance": 2,
+          "difficulty": 1,
+          "weight": 4.7,
+          "minutes": 32,
+          "prereqs": [
+            "工业革命的起因与扩散"
+          ]
+        },
+        {
+          "chapter": "第6章 工业革命与现代西方",
+          "title": "民族国家与世界大战的影响",
+          "summary": "能说明民族国家形成与两次世界大战对国际秩序的重塑，判断战后制度安排的历史逻辑，并说明国际组织的设计意图。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5.5,
+          "minutes": 56,
+          "prereqs": [
+            "工业革命的起因与扩散"
+          ]
+        }
+      ]
+    }
+  ]
+}

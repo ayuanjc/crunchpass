@@ -1,0 +1,919 @@
+{
+  "college": "文学院",
+  "major": "广告学",
+  "batch": 1,
+  "courses": [
+    {
+      "name": "广告史",
+      "points": [
+        {
+          "chapter": "第1章 广告的起源与古代形态",
+          "title": "广告史料的类型与辨伪",
+          "summary": "能区分实物、图像、文献与口述四类广告史料，并判断某则材料能否作为特定时期广告活动的证据。",
+          "importance": 2,
+          "difficulty": 3,
+          "weight": 5.2,
+          "minutes": 70,
+          "prereqs": []
+        },
+        {
+          "chapter": "第1章 广告的起源与古代形态",
+          "title": "古代广告的四种基本形态",
+          "summary": "能识别口头叫卖、实物陈列、声响标志与标记广告，并说明它们各自依托的交易场景与传播条件。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 5.7,
+          "minutes": 30,
+          "prereqs": []
+        },
+        {
+          "chapter": "第1章 广告的起源与古代形态",
+          "title": "幌子与招牌的形制与功能",
+          "summary": "能比较幌子与招牌在材质、悬挂方式和承载信息上的差别，判断二者在招徕顾客与标识店铺上的侧重。",
+          "importance": 2,
+          "difficulty": 1,
+          "weight": 4.2,
+          "minutes": 25,
+          "prereqs": [
+            "古代广告的四种基本形态"
+          ]
+        },
+        {
+          "chapter": "第1章 广告的起源与古代形态",
+          "title": "雕版印刷与广告复制",
+          "summary": "能说明印刷术使广告从单件手工制作转为批量复制，判断印刷广告出现所依赖的技术与市场条件。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 4.7,
+          "minutes": 40,
+          "prereqs": [
+            "古代广告的四种基本形态"
+          ]
+        },
+        {
+          "chapter": "第2章 近代报刊广告的兴起",
+          "title": "近代报刊广告的版面位置",
+          "summary": "能指出报刊广告在头版、报缝和附张中的常见位置，判断版面位置与收费高低、读者注意程度的关系。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 6.6,
+          "minutes": 50,
+          "prereqs": [
+            "雕版印刷与广告复制"
+          ]
+        },
+        {
+          "chapter": "第2章 近代报刊广告的兴起",
+          "title": "月份牌广告的视觉特征",
+          "summary": "能描述月份牌广告的图像构成、人物造型与商品信息的排布方式，判断其作为随赠品的传播路径与受众。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5.7,
+          "minutes": 45,
+          "prereqs": [
+            "幌子与招牌的形制与功能"
+          ]
+        },
+        {
+          "chapter": "第2章 近代报刊广告的兴起",
+          "title": "广告代理业的早期形态",
+          "summary": "能说明版面掮客靠转卖报刊版面获利的方式，判断代理业由买卖版面走向提供服务的动因。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5.7,
+          "minutes": 50,
+          "prereqs": [
+            "近代报刊广告的版面位置"
+          ]
+        },
+        {
+          "chapter": "第3章 民国时期广告业的繁荣",
+          "title": "民国报刊广告的文案风格",
+          "summary": "能归纳民国报刊广告在标题、诉求与语气上的特点，判断其与当时读者识字水平和消费习惯的匹配。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5.7,
+          "minutes": 50,
+          "prereqs": [
+            "近代报刊广告的版面位置"
+          ]
+        },
+        {
+          "chapter": "第3章 民国时期广告业的繁荣",
+          "title": "国货运动中的广告诉求",
+          "summary": "能分析国货广告如何以民族认同组织诉求，并判断这类诉求在品类选择与话术表达上的边界。",
+          "importance": 2,
+          "difficulty": 3,
+          "weight": 5.7,
+          "minutes": 65,
+          "prereqs": [
+            "民国报刊广告的文案风格"
+          ]
+        },
+        {
+          "chapter": "第3章 民国时期广告业的繁荣",
+          "title": "广播广告的传入与收听形态",
+          "summary": "能说明广播广告依靠声音与时段编排传播的特点，判断它与报刊广告在到达方式和接受情境上的差别。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 3.8,
+          "minutes": 25,
+          "prereqs": [
+            "广告代理业的早期形态"
+          ]
+        },
+        {
+          "chapter": "第4章 新中国广告业的曲折历程",
+          "title": "计划经济时期广告的收缩",
+          "summary": "能说明商品统购统销与媒介功能单一化如何压缩广告空间，判断这一时期广告遗存稀少的原因。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 3.8,
+          "minutes": 25,
+          "prereqs": []
+        },
+        {
+          "chapter": "第4章 新中国广告业的曲折历程",
+          "title": "改革开放后广告业的恢复",
+          "summary": "能按时间顺序说明广告经营机构恢复、媒体开放广告版面等环节，判断行业重建过程中各环节的先后次序。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 6.6,
+          "minutes": 55,
+          "prereqs": [
+            "计划经济时期广告的收缩"
+          ]
+        },
+        {
+          "chapter": "第5章 西方广告的历史演进",
+          "title": "便士报与广告经营的关系",
+          "summary": "能说明廉价报纸以发行量换取广告收入的做法，判断广告收入如何改变报纸的内容取向与读者定位。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 6.1,
+          "minutes": 55,
+          "prereqs": []
+        },
+        {
+          "chapter": "第5章 西方广告的历史演进",
+          "title": "广告代理制的三次演变",
+          "summary": "能区分版面买卖、媒介代理与全面服务三种形态，判断每次转变中代理方所承担职能与收费方式的变化。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 6.8,
+          "minutes": 75,
+          "prereqs": [
+            "广告代理业的早期形态"
+          ]
+        },
+        {
+          "chapter": "第5章 西方广告的历史演进",
+          "title": "电视广告的黄金时代",
+          "summary": "能说明电视广告依托家庭收视场景形成的传播优势，判断其创意表达与投放方式的特点和实际局限。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5.7,
+          "minutes": 45,
+          "prereqs": [
+            "便士报与广告经营的关系"
+          ]
+        },
+        {
+          "chapter": "第5章 西方广告的历史演进",
+          "title": "西方创意革命的观念转向",
+          "summary": "能概括创意革命把诉求重心由产品功能转向消费者感受的主张，判断其对文案语气与画面风格的影响。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 5.7,
+          "minutes": 65,
+          "prereqs": [
+            "广告代理制的三次演变"
+          ]
+        },
+        {
+          "chapter": "第6章 当代广告与数字媒介转型",
+          "title": "数字广告的形态更替",
+          "summary": "能列举搜索、社交与短视频等数字广告形态，判断媒介技术变化如何改变广告的生产、分发与计费方式。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 6.6,
+          "minutes": 50,
+          "prereqs": [
+            "电视广告的黄金时代"
+          ]
+        },
+        {
+          "chapter": "第6章 当代广告与数字媒介转型",
+          "title": "广告史分期的判断标准",
+          "summary": "能以媒介技术、经营制度或社会语境为线索划分广告史阶段，并说明每种划分标准的适用限度。",
+          "importance": 1,
+          "difficulty": 3,
+          "weight": 5.7,
+          "minutes": 60,
+          "prereqs": [
+            "广告史料的类型与辨伪"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "传播学概论",
+      "points": [
+        {
+          "chapter": "第1章 传播与传播学的研究对象",
+          "title": "传播的五种基本类型",
+          "summary": "能区分人内、人际、群体、组织与大众传播五种类型，并判断某一具体传播现象应当归入哪一类。",
+          "importance": 3,
+          "difficulty": 1,
+          "weight": 4.9,
+          "minutes": 30,
+          "prereqs": []
+        },
+        {
+          "chapter": "第1章 传播与传播学的研究对象",
+          "title": "传播学形成的学科背景",
+          "summary": "能说明新闻学、社会学、心理学与信息科学对传播学形成的影响，判断这门学科多学科交叉的特点。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 3.3,
+          "minutes": 25,
+          "prereqs": []
+        },
+        {
+          "chapter": "第1章 传播与传播学的研究对象",
+          "title": "传播的双向性与共享性",
+          "summary": "能说明传播不是单向传递而是意义共享的过程，判断线性传递观在解释互动情境时的明显不足。",
+          "importance": 1,
+          "difficulty": 2,
+          "weight": 4.1,
+          "minutes": 40,
+          "prereqs": [
+            "传播的五种基本类型"
+          ]
+        },
+        {
+          "chapter": "第2章 传播过程与传播模式",
+          "title": "5W 模式的五个环节",
+          "summary": "能按控制、内容、媒介、受众与效果五个环节拆解传播过程，判断该模式隐含的线性假设与遗漏。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 5.3,
+          "minutes": 45,
+          "prereqs": []
+        },
+        {
+          "chapter": "第2章 传播过程与传播模式",
+          "title": "香农—韦弗模式的噪音概念",
+          "summary": "能指出信源、发射器、信道与接收器各自的位置，判断噪音对信息保真度和传播效果的实际影响。",
+          "importance": 2,
+          "difficulty": 3,
+          "weight": 5.2,
+          "minutes": 60,
+          "prereqs": [
+            "5W 模式的五个环节"
+          ]
+        },
+        {
+          "chapter": "第2章 传播过程与传播模式",
+          "title": "奥斯古德—施拉姆循环模式",
+          "summary": "能说明传受双方角色互换、编码译码同时进行，判断循环模式相对线性模式所做的改进，并说明循环模式对人际传播的解释优势。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 4.5,
+          "minutes": 45,
+          "prereqs": [
+            "5W 模式的五个环节"
+          ]
+        },
+        {
+          "chapter": "第2章 传播过程与传播模式",
+          "title": "韦斯特利—麦克莱恩把关模式",
+          "summary": "能说明该模式中把关人筛选与反馈回路的作用，判断它在解释大众传播时保留的简化与偏差。",
+          "importance": 2,
+          "difficulty": 3,
+          "weight": 4.9,
+          "minutes": 65,
+          "prereqs": [
+            "奥斯古德—施拉姆循环模式"
+          ]
+        },
+        {
+          "chapter": "第3章 传播者与把关",
+          "title": "把关人的选择标准",
+          "summary": "能归纳内容选择中的时效、接近、显著与趣味标准，判断把关行为对信息呈现顺序和框架的影响。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 5.3,
+          "minutes": 50,
+          "prereqs": []
+        },
+        {
+          "chapter": "第3章 传播者与把关",
+          "title": "潜网与组织对传播的约束",
+          "summary": "能说明编辑部惯例与组织目标如何形成隐性控制，判断这种控制与显性审查在运作方式上的区别。",
+          "importance": 1,
+          "difficulty": 3,
+          "weight": 4.5,
+          "minutes": 60,
+          "prereqs": [
+            "把关人的选择标准"
+          ]
+        },
+        {
+          "chapter": "第4章 符号与传播内容",
+          "title": "符号的能指与所指",
+          "summary": "能区分符号的形式与意义两个层面，判断同一能指在不同语境中指向不同所指的现象及其原因。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 5.3,
+          "minutes": 45,
+          "prereqs": []
+        },
+        {
+          "chapter": "第4章 符号与传播内容",
+          "title": "编码与解码的三种立场",
+          "summary": "能区分主导、协商与对抗三种解读方式，判断受众解读偏离传者意图时所处的社会条件，并说明三种立场在同一文本上同时并存的现象。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 5.7,
+          "minutes": 70,
+          "prereqs": [
+            "符号的能指与所指"
+          ]
+        },
+        {
+          "chapter": "第4章 符号与传播内容",
+          "title": "意义交换与共同经验范围",
+          "summary": "能说明传受双方经验重叠程度决定理解效果，判断跨文化传播中意义流失发生在哪个环节。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 4.5,
+          "minutes": 45,
+          "prereqs": [
+            "编码与解码的三种立场"
+          ]
+        },
+        {
+          "chapter": "第5章 传播媒介理论",
+          "title": "媒介即讯息的基本主张",
+          "summary": "能说明媒介形式本身改变社会交往的尺度与方式，判断该主张与内容决定论之间的根本差别。",
+          "importance": 2,
+          "difficulty": 3,
+          "weight": 5.7,
+          "minutes": 65,
+          "prereqs": []
+        },
+        {
+          "chapter": "第5章 传播媒介理论",
+          "title": "冷媒介与热媒介的区分",
+          "summary": "能按信息清晰度与受众参与度区分冷热媒介，判断具体媒介归属时的争议与判断依据，并说明该区分用在电视与广播上引发的争议。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 3.3,
+          "minutes": 25,
+          "prereqs": [
+            "媒介即讯息的基本主张"
+          ]
+        },
+        {
+          "chapter": "第5章 传播媒介理论",
+          "title": "媒介作为人的感官延伸",
+          "summary": "能说明媒介如何延伸人的感官与中枢神经，判断延伸同时带来的感知麻木与依赖问题，并说明延伸与感知截除之间的连带关系。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 4.1,
+          "minutes": 30,
+          "prereqs": [
+            "媒介即讯息的基本主张"
+          ]
+        },
+        {
+          "chapter": "第6章 受众与传播效果",
+          "title": "使用与满足的研究取向",
+          "summary": "能说明受众按自身需求主动选择媒介，判断该取向把研究重心从传者效果转向受众使用的转变。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 4.5,
+          "minutes": 50,
+          "prereqs": []
+        },
+        {
+          "chapter": "第6章 受众与传播效果",
+          "title": "议程设置的三层内涵",
+          "summary": "能区分议题、属性与网络三个层次的议程设置，判断媒介议程与公众议程之间的对应关系。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 5.7,
+          "minutes": 70,
+          "prereqs": [
+            "使用与满足的研究取向"
+          ]
+        },
+        {
+          "chapter": "第6章 受众与传播效果",
+          "title": "沉默的螺旋的假设链",
+          "summary": "能复述意见气候、准感官统计与发言意愿之间的推演链条，判断该假设成立所依赖的前提条件。",
+          "importance": 2,
+          "difficulty": 3,
+          "weight": 4.9,
+          "minutes": 65,
+          "prereqs": [
+            "议程设置的三层内涵"
+          ]
+        },
+        {
+          "chapter": "第6章 受众与传播效果",
+          "title": "培养理论的涵化效果",
+          "summary": "能说明长期收视如何塑造受众对现实的认知，判断主流化与共鸣两个概念在使用上的差别。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 4.5,
+          "minutes": 50,
+          "prereqs": [
+            "议程设置的三层内涵"
+          ]
+        },
+        {
+          "chapter": "第6章 受众与传播效果",
+          "title": "知沟假说的形成原因",
+          "summary": "能列出社会经济地位差异造成的知识获取差距，判断数字环境下知沟扩大或缩小的条件，并说明知识沟与数字鸿沟之间的承接关系。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 4.5,
+          "minutes": 50,
+          "prereqs": []
+        },
+        {
+          "chapter": "第7章 传播研究的经验方法",
+          "title": "内容分析与问卷调查的适用",
+          "summary": "能按研究问题选择内容分析或问卷调查，判断两种方法在抽样方式与因果推论上的各自边界。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5.3,
+          "minutes": 55,
+          "prereqs": []
+        }
+      ]
+    },
+    {
+      "name": "广告学概论",
+      "points": [
+        {
+          "chapter": "第1章 广告的本质与构成",
+          "title": "广告定义的五个要素",
+          "summary": "能指出广告主、付费、非人际、劝服与媒介承载五个要素，判断一段文字或视频是否构成广告。",
+          "importance": 3,
+          "difficulty": 1,
+          "weight": 5.9,
+          "minutes": 30,
+          "prereqs": []
+        },
+        {
+          "chapter": "第1章 广告的本质与构成",
+          "title": "广告与新闻信息的区别",
+          "summary": "能比较二者在付费主体、传播目的与编辑独立上的差别，判断软文引发受众识别困难的原因。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5.4,
+          "minutes": 40,
+          "prereqs": [
+            "广告定义的五个要素"
+          ]
+        },
+        {
+          "chapter": "第2章 广告的分类与功能",
+          "title": "商业广告与公益广告的分野",
+          "summary": "能按出资方与诉求目标区分两类广告，判断公益广告借用商业创意手法时的合理限度，并说明公益广告的出资与发布主体特点。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 3.9,
+          "minutes": 25,
+          "prereqs": []
+        },
+        {
+          "chapter": "第2章 广告的分类与功能",
+          "title": "广告在营销中的功能",
+          "summary": "能说明广告在告知、劝服与提醒上的作用，判断广告在产品不同生命周期阶段的功能侧重。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5.9,
+          "minutes": 45,
+          "prereqs": [
+            "广告定义的五个要素"
+          ]
+        },
+        {
+          "chapter": "第2章 广告的分类与功能",
+          "title": "广告的社会文化影响",
+          "summary": "能举例说明广告对消费观念与生活方式的塑造，判断这类文化效应被夸大或误读的具体情形。",
+          "importance": 1,
+          "difficulty": 2,
+          "weight": 5.4,
+          "minutes": 45,
+          "prereqs": [
+            "广告在营销中的功能"
+          ]
+        },
+        {
+          "chapter": "第3章 广告主与广告组织",
+          "title": "广告主与广告公司的分工",
+          "summary": "能说明委托方与代理方在策略、创作与投放上的职责划分，判断双方利益不一致的主要来源。",
+          "importance": 1,
+          "difficulty": 2,
+          "weight": 5.4,
+          "minutes": 45,
+          "prereqs": []
+        },
+        {
+          "chapter": "第3章 广告主与广告组织",
+          "title": "广告代理制的运作流程",
+          "summary": "能按接单、策略、创作、媒介与结算说明代理流程，判断代理制对广告专业分工的推动作用。",
+          "importance": 2,
+          "difficulty": 3,
+          "weight": 5.9,
+          "minutes": 60,
+          "prereqs": [
+            "广告主与广告公司的分工"
+          ]
+        },
+        {
+          "chapter": "第3章 广告主与广告组织",
+          "title": "广告公司的部门设置",
+          "summary": "能说出客户、创作、媒介与策略部门的主要职能，判断小型工作室把职能合并后的得失，并说明各部门在项目推进中的协作顺序。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 3.9,
+          "minutes": 25,
+          "prereqs": [
+            "广告主与广告公司的分工"
+          ]
+        },
+        {
+          "chapter": "第4章 广告策划与预算",
+          "title": "广告策划的基本流程",
+          "summary": "能按调研、定位、策略、创意与评估排出策划步骤，判断各环节之间不可颠倒的先后依赖。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 6.4,
+          "minutes": 50,
+          "prereqs": []
+        },
+        {
+          "chapter": "第4章 广告策划与预算",
+          "title": "广告预算的四种编制方法",
+          "summary": "能比较销售额百分比、量力而行、竞争对等与目标任务四种方法，判断各自适用的市场情形。",
+          "importance": 2,
+          "difficulty": 3,
+          "weight": 6.7,
+          "minutes": 65,
+          "prereqs": [
+            "广告策划的基本流程"
+          ]
+        },
+        {
+          "chapter": "第4章 广告策划与预算",
+          "title": "目标任务的预算推导",
+          "summary": "能由传播目标逐层推算所需接触点与费用，判断该方法对目标设定精度与效果数据的依赖。",
+          "importance": 2,
+          "difficulty": 3,
+          "weight": 5.9,
+          "minutes": 60,
+          "prereqs": [
+            "广告预算的四种编制方法"
+          ]
+        },
+        {
+          "chapter": "第5章 广告媒介与排期",
+          "title": "媒介排期的三种模式",
+          "summary": "能区分持续式、起伏式与脉冲式排期，判断销售季节性与预算规模对排期方式选择的影响。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 6.4,
+          "minutes": 60,
+          "prereqs": [
+            "广告策划的基本流程"
+          ]
+        },
+        {
+          "chapter": "第5章 广告媒介与排期",
+          "title": "到达率与接触频次",
+          "summary": "能说明到达率与接触频次此消彼长的关系，判断有效频次在媒介计划与预算分配中的意义。",
+          "importance": 2,
+          "difficulty": 3,
+          "weight": 6.4,
+          "minutes": 65,
+          "prereqs": []
+        },
+        {
+          "chapter": "第5章 广告媒介与排期",
+          "title": "千人成本的计算与比较",
+          "summary": "能按媒体费用与覆盖人数计算千人成本，判断跨媒介比较时口径不一致所带来的偏差，并说明比较时应统一的时间与地域口径。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 6.4,
+          "minutes": 60,
+          "prereqs": [
+            "到达率与接触频次"
+          ]
+        },
+        {
+          "chapter": "第6章 广告效果与测评",
+          "title": "AIDA 层级模型的环节",
+          "summary": "能按注意、兴趣、欲望与行动排出消费者反应层级，判断该模型对情感型购买的解释限度。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5.4,
+          "minutes": 45,
+          "prereqs": []
+        },
+        {
+          "chapter": "第6章 广告效果与测评",
+          "title": "广告效果测评的三类指标",
+          "summary": "能区分接触、心理与销售三类测评指标，判断销售指标容易受非广告因素干扰的情形，并说明三类指标在时间上的先后对应关系。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5.9,
+          "minutes": 50,
+          "prereqs": [
+            "AIDA 层级模型的环节"
+          ]
+        },
+        {
+          "chapter": "第7章 广告管理与伦理",
+          "title": "虚假广告的常见情形",
+          "summary": "能识别内容虚假、证明造假与误导性表述三类情形，判断夸张修辞与虚假宣传之间的界限。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 4.9,
+          "minutes": 40,
+          "prereqs": []
+        },
+        {
+          "chapter": "第7章 广告管理与伦理",
+          "title": "广告审查的基本要求",
+          "summary": "能说明广告发布前的审查环节与所需材料，判断特殊商品广告为何要经过前置审批程序，并说明审查不通过时常见的修改方向。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 3.9,
+          "minutes": 25,
+          "prereqs": [
+            "虚假广告的常见情形"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "汉语通论",
+      "points": [
+        {
+          "chapter": "第1章 现代汉语概说",
+          "title": "现代汉语的方言分区",
+          "summary": "能说出七大方言区的分布与代表点，判断方言分区结果与地理环境、移民历史之间的联系。",
+          "importance": 1,
+          "difficulty": 2,
+          "weight": 4,
+          "minutes": 45,
+          "prereqs": []
+        },
+        {
+          "chapter": "第1章 现代汉语概说",
+          "title": "普通话与方言的关系",
+          "summary": "能说明普通话以北方方言为基础方言的形成过程，判断方言成分进入普通话词汇与语法的条件。",
+          "importance": 1,
+          "difficulty": 2,
+          "weight": 4,
+          "minutes": 40,
+          "prereqs": [
+            "现代汉语的方言分区"
+          ]
+        },
+        {
+          "chapter": "第1章 现代汉语概说",
+          "title": "现代汉语的语体分类",
+          "summary": "能区分口语体与书面语体及其下位类型，判断一份具体文本所属的语体及其语言特征，并说明科技语体与公文语体的典型特征。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 3.2,
+          "minutes": 25,
+          "prereqs": []
+        },
+        {
+          "chapter": "第2章 语音",
+          "title": "声母的发音部位与发音方法",
+          "summary": "能按阻碍部位与除阻方式给声母分类，判断容易混淆的几组声母在发音动作上的具体差别。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 5.2,
+          "minutes": 55,
+          "prereqs": []
+        },
+        {
+          "chapter": "第2章 语音",
+          "title": "韵母的韵头韵腹韵尾",
+          "summary": "能拆分韵母的韵头、韵腹与韵尾三个部分，判断复韵母与鼻韵母在结构上的差异，并说明押韵与韵母结构之间的对应关系。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 4.8,
+          "minutes": 50,
+          "prereqs": [
+            "声母的发音部位与发音方法"
+          ]
+        },
+        {
+          "chapter": "第2章 语音",
+          "title": "声调与调值的对应",
+          "summary": "能写出四个调类的调值并说明调型，判断方言调值与普通话调值之间的对应偏差，并说明调类与调值不构成一一对应的原因。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 4.8,
+          "minutes": 50,
+          "prereqs": []
+        },
+        {
+          "chapter": "第2章 语音",
+          "title": "上声变调与轻声的规律",
+          "summary": "能按连读环境推出上声的实际调值，判断轻声在区别词义与词性上所起的辨义作用，并说明变调后的实际读音与注音的差异。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 5.2,
+          "minutes": 65,
+          "prereqs": [
+            "声调与调值的对应"
+          ]
+        },
+        {
+          "chapter": "第2章 语音",
+          "title": "儿化韵的音变作用",
+          "summary": "能说明儿化引起的韵母变化规则，判断儿化在区别词义与表达感情色彩方面的具体功能，并说明儿化在不同方言中的使用差异。",
+          "importance": 2,
+          "difficulty": 3,
+          "weight": 4.4,
+          "minutes": 55,
+          "prereqs": [
+            "韵母的韵头韵腹韵尾"
+          ]
+        },
+        {
+          "chapter": "第3章 文字",
+          "title": "六书与造字法的判断",
+          "summary": "能区分象形、指事、会意与形声四种造字方式，判断具体汉字所采用的造字方法，并说明转注与假借不属于造字法的理由。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 4.8,
+          "minutes": 50,
+          "prereqs": []
+        },
+        {
+          "chapter": "第3章 文字",
+          "title": "笔画与部件的拆分",
+          "summary": "能按笔顺规则拆分汉字笔画与部件，判断部件与部首在检字和构字上的不同作用，并说明独体字与合体字在拆分上的差别。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 3.6,
+          "minutes": 30,
+          "prereqs": [
+            "六书与造字法的判断"
+          ]
+        },
+        {
+          "chapter": "第3章 文字",
+          "title": "形声字形旁与声旁的功能",
+          "summary": "能指出形声字的义符与声符，判断声旁表音不准确的原因及形旁表意的局限，并说明形声字声旁表音能力的强弱差异。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 4.4,
+          "minutes": 45,
+          "prereqs": [
+            "六书与造字法的判断"
+          ]
+        },
+        {
+          "chapter": "第4章 词汇",
+          "title": "语素与词的区分标准",
+          "summary": "能用替换法判定语素，判断一个语言单位应当看作词还是短语的依据，并说明单音节语素与单音词之间界限模糊的地方。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 4.8,
+          "minutes": 45,
+          "prereqs": []
+        },
+        {
+          "chapter": "第4章 词汇",
+          "title": "合成词的构造方式",
+          "summary": "能按并列、偏正、动宾与主谓分析合成词，判断词的结构类型与其意义关系的对应，并说明偏正式与动宾式在意义重心上的差别。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 5.2,
+          "minutes": 65,
+          "prereqs": [
+            "语素与词的区分标准"
+          ]
+        },
+        {
+          "chapter": "第4章 词汇",
+          "title": "词义的理性义与色彩义",
+          "summary": "能分离词的概念意义与感情、语体色彩，判断词语替换后意义与色彩发生的偏移，并说明色彩义在广告用语中的运用与风险。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 4.4,
+          "minutes": 45,
+          "prereqs": []
+        },
+        {
+          "chapter": "第4章 词汇",
+          "title": "同义词的辨析角度",
+          "summary": "能从意义轻重、范围大小与搭配习惯辨析同义词，判断具体语境中选用某一词的理由，并说明辨析时应当先看意义还是先看搭配。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 5.2,
+          "minutes": 60,
+          "prereqs": [
+            "词义的理性义与色彩义"
+          ]
+        },
+        {
+          "chapter": "第5章 语法",
+          "title": "词类划分的功能依据",
+          "summary": "能按组合能力与语法功能划分词类，判断兼类词与词类活用这两种现象的区别，并说明汉语词类与句法成分不一一对应的原因。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 4.8,
+          "minutes": 50,
+          "prereqs": [
+            "语素与词的区分标准"
+          ]
+        },
+        {
+          "chapter": "第5章 语法",
+          "title": "短语的结构类型划分",
+          "summary": "能按结构关系划分主谓、动宾、偏正等短语，判断歧义短语可以成立的多种切分，并说明多层短语的层次切分顺序。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 4.4,
+          "minutes": 45,
+          "prereqs": [
+            "词类划分的功能依据"
+          ]
+        },
+        {
+          "chapter": "第5章 语法",
+          "title": "句子成分的层次分析",
+          "summary": "能用层次分析法切分主谓句，判断定语、状语与补语在句法结构中的归属层级，并说明切分与定性两个步骤的先后关系。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 6,
+          "minutes": 75,
+          "prereqs": [
+            "短语的结构类型划分"
+          ]
+        },
+        {
+          "chapter": "第5章 语法",
+          "title": "单句与复句的界限",
+          "summary": "能按结构独立性区分单句与复句，判断紧缩句与连动句在归类上存在的争议，并说明关联词语在复句判断中所起的作用。",
+          "importance": 2,
+          "difficulty": 3,
+          "weight": 4.8,
+          "minutes": 60,
+          "prereqs": [
+            "句子成分的层次分析"
+          ]
+        },
+        {
+          "chapter": "第6章 修辞",
+          "title": "比喻与比拟的区别",
+          "summary": "能按本体与喻体的关系区分比喻和比拟，判断具体语句所使用的主要辞格，并说明比拟中本体与拟体融为一体的方式。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 4.4,
+          "minutes": 40,
+          "prereqs": []
+        },
+        {
+          "chapter": "第6章 修辞",
+          "title": "借代与借喻的辨认",
+          "summary": "能按是否出现本体、依据相关还是相似关系辨认两种辞格，判断易混例句的实际归属，并说明借代中本体不出现的常见情形。",
+          "importance": 1,
+          "difficulty": 3,
+          "weight": 4.4,
+          "minutes": 60,
+          "prereqs": [
+            "比喻与比拟的区别"
+          ]
+        },
+        {
+          "chapter": "第6章 修辞",
+          "title": "排比与对偶的差别",
+          "summary": "能按结构项数与字数要求区分排比和对偶，判断两者混合使用时应当判定的主要辞格，并说明二者在广告文案中的组合使用。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 3.2,
+          "minutes": 25,
+          "prereqs": [
+            "比喻与比拟的区别"
+          ]
+        }
+      ]
+    }
+  ]
+}

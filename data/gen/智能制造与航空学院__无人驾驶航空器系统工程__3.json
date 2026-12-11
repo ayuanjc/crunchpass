@@ -1,0 +1,807 @@
+{
+  "college": "智能制造与航空学院",
+  "major": "无人驾驶航空器系统工程",
+  "batch": 3,
+  "courses": [
+    {
+      "name": "自动控制原理",
+      "points": [
+        {
+          "chapter": "第1章 控制系统的基本概念与数学模型",
+          "title": "开环与闭环控制的特点",
+          "summary": "能区分开环与闭环系统的结构，说明反馈对稳态误差、灵敏度与稳定性的影响，并画出原理方框图。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 4,
+          "minutes": 30,
+          "prereqs": []
+        },
+        {
+          "chapter": "第1章 控制系统的基本概念与数学模型",
+          "title": "控制系统微分方程的建立",
+          "summary": "能按物理定律建立电机与弹簧阻尼系统的微分方程，在工作点附近做小偏差线性化并整理为标准形式。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 5,
+          "minutes": 60,
+          "prereqs": []
+        },
+        {
+          "chapter": "第2章 传递函数与结构图等效变换",
+          "title": "传递函数的定义与性质",
+          "summary": "能由微分方程在零初始条件下写出传递函数，说明极点与零点分布对系统动态特性的影响。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 8.2,
+          "minutes": 55,
+          "prereqs": [
+            "控制系统微分方程的建立"
+          ]
+        },
+        {
+          "chapter": "第2章 传递函数与结构图等效变换",
+          "title": "结构图的等效变换与化简",
+          "summary": "能用串联、并联与反馈的等效规则化简结构图，处理比较点与引出点的移动以及交叉反馈。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 6.9,
+          "minutes": 60,
+          "prereqs": [
+            "传递函数的定义与性质"
+          ]
+        },
+        {
+          "chapter": "第2章 传递函数与结构图等效变换",
+          "title": "梅森增益公式求传递函数",
+          "summary": "能找出前向通路与所有独立回路，计算特征式与余子式，用梅森增益公式直接写出闭环传递函数。",
+          "importance": 2,
+          "difficulty": 3,
+          "weight": 5,
+          "minutes": 75,
+          "prereqs": [
+            "结构图的等效变换与化简"
+          ]
+        },
+        {
+          "chapter": "第3章 线性系统的时域分析",
+          "title": "一阶与二阶系统的阶跃响应",
+          "summary": "能由参数写出阶跃响应表达式，判断欠阻尼、临界阻尼与过阻尼三种状态并画出对应的响应曲线。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 6.8,
+          "minutes": 80,
+          "prereqs": [
+            "传递函数的定义与性质"
+          ]
+        },
+        {
+          "chapter": "第3章 线性系统的时域分析",
+          "title": "二阶系统性能指标的计算",
+          "summary": "能由阻尼比与自然频率计算超调量、峰值时间与调节时间，并按给定指标反过来确定系统参数。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 6.6,
+          "minutes": 80,
+          "prereqs": [
+            "一阶与二阶系统的阶跃响应"
+          ]
+        },
+        {
+          "chapter": "第3章 线性系统的时域分析",
+          "title": "稳态误差与系统型别",
+          "summary": "能判断系统的型别，用终值定理计算阶跃、斜坡与加速度输入下的稳态误差并分析误差来源。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 6.5,
+          "minutes": 60,
+          "prereqs": []
+        },
+        {
+          "chapter": "第4章 根轨迹法",
+          "title": "根轨迹的绘制规则",
+          "summary": "能按起点、终点、渐近线与分离点的规则画出概略根轨迹，判断实轴上属于根轨迹的区段。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 6,
+          "minutes": 80,
+          "prereqs": [
+            "传递函数的定义与性质"
+          ]
+        },
+        {
+          "chapter": "第4章 根轨迹法",
+          "title": "根轨迹与系统性能的关系",
+          "summary": "能由根轨迹判断增益变化对稳定性的影响，读出临界增益与闭环极点位置并估计动态性能。",
+          "importance": 1,
+          "difficulty": 2,
+          "weight": 5,
+          "minutes": 60,
+          "prereqs": [
+            "根轨迹的绘制规则"
+          ]
+        },
+        {
+          "chapter": "第5章 频率响应与频域分析",
+          "title": "频率特性的表示方法",
+          "summary": "能写出频率特性并画出奈奎斯特图与伯德图，说明幅频特性、相频特性与传递函数的关系。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 5,
+          "minutes": 55,
+          "prereqs": []
+        },
+        {
+          "chapter": "第5章 频率响应与频域分析",
+          "title": "伯德图的绘制与渐近线",
+          "summary": "能按各环节叠加画出伯德图的渐近线，确定转折频率、斜率变化与低频段高度，并校验相角曲线。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 6,
+          "minutes": 80,
+          "prereqs": [
+            "频率特性的表示方法"
+          ]
+        },
+        {
+          "chapter": "第6章 线性系统的稳定性分析",
+          "title": "奈奎斯特稳定判据",
+          "summary": "能确定开环右半平面极点数，数出曲线包围临界点的圈数，用奈氏判据判断闭环系统的稳定性。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 6,
+          "minutes": 80,
+          "prereqs": [
+            "伯德图的绘制与渐近线"
+          ]
+        },
+        {
+          "chapter": "第6章 线性系统的稳定性分析",
+          "title": "相角裕度与增益裕度",
+          "summary": "能在伯德图上读出截止频率与相角交界频率，计算相角裕度与增益裕度并评价系统的相对稳定性。",
+          "importance": 2,
+          "difficulty": 3,
+          "weight": 5,
+          "minutes": 70,
+          "prereqs": [
+            "伯德图的绘制与渐近线"
+          ]
+        },
+        {
+          "chapter": "第7章 控制系统的校正设计",
+          "title": "串联超前校正的设计",
+          "summary": "能按相角裕度要求确定超前网络的参数与转折频率，校验校正后系统的截止频率与动态性能。",
+          "importance": 2,
+          "difficulty": 3,
+          "weight": 5,
+          "minutes": 80,
+          "prereqs": [
+            "相角裕度与增益裕度"
+          ]
+        },
+        {
+          "chapter": "第7章 控制系统的校正设计",
+          "title": "串联滞后校正的设计",
+          "summary": "能按稳态精度与相角裕度要求设计滞后网络的参数，说明滞后校正以牺牲带宽换取精度的代价。",
+          "importance": 1,
+          "difficulty": 3,
+          "weight": 4,
+          "minutes": 75,
+          "prereqs": [
+            "相角裕度与增益裕度"
+          ]
+        },
+        {
+          "chapter": "第7章 控制系统的校正设计",
+          "title": "PID 控制器的参数作用",
+          "summary": "能说明比例、积分与微分环节对超调量、稳态误差与响应速度的影响，判断参数调整的方向。",
+          "importance": 1,
+          "difficulty": 2,
+          "weight": 4,
+          "minutes": 55,
+          "prereqs": []
+        },
+        {
+          "chapter": "第8章 离散系统与状态空间初步",
+          "title": "离散系统的 z 变换与稳定性",
+          "summary": "能对差分方程做 z 变换求脉冲传递函数，用双线性变换把 z 域稳定条件化为 w 域判据。",
+          "importance": 2,
+          "difficulty": 3,
+          "weight": 5,
+          "minutes": 75,
+          "prereqs": [
+            "传递函数的定义与性质"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "机械设计基础",
+      "points": [
+        {
+          "chapter": "第1章 平面机构的自由度与运动简图",
+          "title": "运动副与机构运动简图",
+          "summary": "能识别低副与高副，把实际机构抽象为机构运动简图，并正确标注构件编号、运动副类型与符号。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5,
+          "minutes": 50,
+          "prereqs": []
+        },
+        {
+          "chapter": "第1章 平面机构的自由度与运动简图",
+          "title": "平面机构自由度的计算",
+          "summary": "能写出平面机构自由度公式，处理复合铰链、局部自由度与虚约束，判断机构是否具有确定运动。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 7.9,
+          "minutes": 60,
+          "prereqs": [
+            "运动副与机构运动简图"
+          ]
+        },
+        {
+          "chapter": "第2章 平面连杆机构",
+          "title": "铰链四杆机构的类型判别",
+          "summary": "能按杆长之和条件判断曲柄摇杆、双曲柄与双摇杆机构，并说明急回特性与行程速比系数的来源。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 7.8,
+          "minutes": 55,
+          "prereqs": []
+        },
+        {
+          "chapter": "第2章 平面连杆机构",
+          "title": "四杆机构的传力与死点",
+          "summary": "能画出压力角与传动角，判断死点出现的位置，说明工程上利用死点或克服死点的具体措施。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5,
+          "minutes": 55,
+          "prereqs": [
+            "铰链四杆机构的类型判别"
+          ]
+        },
+        {
+          "chapter": "第3章 凸轮机构",
+          "title": "凸轮从动件的运动规律",
+          "summary": "能画出等速、等加速与简谐运动的位移线图，比较刚性冲击与柔性冲击产生的条件与部位。",
+          "importance": 2,
+          "difficulty": 3,
+          "weight": 5,
+          "minutes": 70,
+          "prereqs": []
+        },
+        {
+          "chapter": "第3章 凸轮机构",
+          "title": "凸轮轮廓曲线的设计",
+          "summary": "能用反转法设计对心与偏置直动从动件的盘形凸轮轮廓，确定基圆半径与滚子半径的取值。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 7.6,
+          "minutes": 80,
+          "prereqs": [
+            "凸轮从动件的运动规律"
+          ]
+        },
+        {
+          "chapter": "第4章 齿轮机构",
+          "title": "渐开线齿轮的基本参数",
+          "summary": "能说明模数、压力角与齿数的含义，写出分度圆、齿顶圆与齿根圆的尺寸计算公式并验算。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 7.4,
+          "minutes": 60,
+          "prereqs": []
+        },
+        {
+          "chapter": "第4章 齿轮机构",
+          "title": "一对齿轮的啮合传动",
+          "summary": "能判断正确啮合与连续传动的条件，计算重合度，说明根切现象与标准齿轮最少齿数的关系。",
+          "importance": 2,
+          "difficulty": 3,
+          "weight": 5,
+          "minutes": 70,
+          "prereqs": [
+            "渐开线齿轮的基本参数"
+          ]
+        },
+        {
+          "chapter": "第5章 轮系",
+          "title": "定轴轮系传动比的计算",
+          "summary": "能判定各齿轮的转向，写出定轴轮系的传动比表达式，计算末端轴的转速并判断输出轴的转向。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 7.3,
+          "minutes": 55,
+          "prereqs": [
+            "渐开线齿轮的基本参数"
+          ]
+        },
+        {
+          "chapter": "第5章 轮系",
+          "title": "周转轮系的传动比",
+          "summary": "能用转化机构法把周转轮系化为假想定轴轮系，列传动比方程求解行星轮系中各构件的转速。",
+          "importance": 2,
+          "difficulty": 3,
+          "weight": 6,
+          "minutes": 80,
+          "prereqs": [
+            "定轴轮系传动比的计算"
+          ]
+        },
+        {
+          "chapter": "第6章 连接",
+          "title": "螺纹连接的预紧与防松",
+          "summary": "能判断螺纹连接的自锁条件，说明预紧与防松的必要性，并选择摩擦防松或机械防松的方式。",
+          "importance": 2,
+          "difficulty": 1,
+          "weight": 5,
+          "minutes": 55,
+          "prereqs": []
+        },
+        {
+          "chapter": "第6章 连接",
+          "title": "平键连接的强度校核",
+          "summary": "能按轴径选择平键的截面尺寸，校核挤压强度与剪切强度，并判断连接是否满足工作要求。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5,
+          "minutes": 55,
+          "prereqs": [
+            "螺纹连接的预紧与防松"
+          ]
+        },
+        {
+          "chapter": "第7章 带传动与链传动",
+          "title": "带传动的受力与打滑",
+          "summary": "能写出紧边与松边拉力的关系，用欧拉公式判断打滑的临界条件，说明弹性滑动与打滑的区别。",
+          "importance": 2,
+          "difficulty": 3,
+          "weight": 6,
+          "minutes": 75,
+          "prereqs": []
+        },
+        {
+          "chapter": "第7章 带传动与链传动",
+          "title": "链传动的运动不均匀性",
+          "summary": "能说明多边形效应造成速度波动的机理，判断链节距与链轮齿数对传动平稳性与动载荷的影响。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 3,
+          "minutes": 50,
+          "prereqs": [
+            "带传动的受力与打滑"
+          ]
+        },
+        {
+          "chapter": "第8章 轴与轴承",
+          "title": "轴的结构设计与强度校核",
+          "summary": "能按轴上零件的定位与固定要求确定各轴段的直径与长度，判断轴肩与套筒的定位是否合理。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 7,
+          "minutes": 60,
+          "prereqs": []
+        },
+        {
+          "chapter": "第8章 轴与轴承",
+          "title": "滚动轴承的代号与寿命",
+          "summary": "能读懂轴承代号中的类型与尺寸系列，按当量动载荷计算基本额定寿命，并据此完成轴承选型。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 7,
+          "minutes": 80,
+          "prereqs": [
+            "轴的结构设计与强度校核"
+          ]
+        },
+        {
+          "chapter": "第8章 轴与轴承",
+          "title": "滑动轴承的润滑状态",
+          "summary": "能区分液体摩擦与非液体摩擦状态，说明形成动压油膜的条件以及宽径比对承载能力的影响。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 3,
+          "minutes": 45,
+          "prereqs": [
+            "轴的结构设计与强度校核"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "无人机结构与系统",
+      "points": [
+        {
+          "chapter": "第1章 无人机的分类与总体构成",
+          "title": "无人机分类与性能指标",
+          "summary": "能按起飞重量、航时与气动布局对无人机分类，说明翼载、推重比与功重比等总体参数对性能的影响。",
+          "importance": 2,
+          "difficulty": 1,
+          "weight": 5,
+          "minutes": 35,
+          "prereqs": []
+        },
+        {
+          "chapter": "第1章 无人机的分类与总体构成",
+          "title": "固定翼与旋翼布局的特点",
+          "summary": "能比较固定翼、多旋翼与复合翼布局的升力来源与效率差异，判断不同任务剖面下应当选用的构型。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5,
+          "minutes": 55,
+          "prereqs": [
+            "无人机分类与性能指标"
+          ]
+        },
+        {
+          "chapter": "第2章 机体结构与材料",
+          "title": "机体结构的组成与传力",
+          "summary": "能说明机身、机翼与尾翼的主要承力构件，画出载荷从翼面传递到机身的路径并判断各构件受力形式。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 8.8,
+          "minutes": 60,
+          "prereqs": []
+        },
+        {
+          "chapter": "第2章 机体结构与材料",
+          "title": "复合材料在机体上的应用",
+          "summary": "能说明碳纤维层合板的铺层方向与各向异性特点，判断蒙皮、梁与接头处纤维铺放方向是否合理。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5,
+          "minutes": 55,
+          "prereqs": [
+            "机体结构的组成与传力"
+          ]
+        },
+        {
+          "chapter": "第3章 动力装置",
+          "title": "电动动力系统的组成与匹配",
+          "summary": "能说明电池、电调、电机与螺旋桨之间的匹配关系，按拉力需求选择电机转速常数与桨径并校核电流。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 8.4,
+          "minutes": 60,
+          "prereqs": []
+        },
+        {
+          "chapter": "第3章 动力装置",
+          "title": "活塞与涡喷动力装置的特点",
+          "summary": "能比较活塞发动机与涡喷发动机的功率重量比与耗油率，判断长航时任务与高速任务各自的动力选择。",
+          "importance": 1,
+          "difficulty": 2,
+          "weight": 4,
+          "minutes": 50,
+          "prereqs": [
+            "电动动力系统的组成与匹配"
+          ]
+        },
+        {
+          "chapter": "第4章 飞行控制系统",
+          "title": "飞控系统的硬件组成",
+          "summary": "能说明飞控计算机、惯性测量单元、磁强计与气压计的作用，画出从传感器到执行机构的信号链路。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 8.2,
+          "minutes": 55,
+          "prereqs": []
+        },
+        {
+          "chapter": "第4章 飞行控制系统",
+          "title": "飞控软件的模态与切换",
+          "summary": "能说明手动、增稳与自动航线三类控制模态的差异，判断失控保护与自动返航的触发条件是否合理。",
+          "importance": 2,
+          "difficulty": 3,
+          "weight": 5,
+          "minutes": 60,
+          "prereqs": [
+            "飞控系统的硬件组成"
+          ]
+        },
+        {
+          "chapter": "第4章 飞行控制系统",
+          "title": "舵机与执行机构的选型",
+          "summary": "能按铰链力矩选择舵机的扭矩与速度，说明舵面间隙、连杆刚度与死区对控制精度的影响。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5,
+          "minutes": 55,
+          "prereqs": [
+            "飞控系统的硬件组成"
+          ]
+        },
+        {
+          "chapter": "第5章 导航与任务载荷",
+          "title": "GNSS 与惯导的组合导航",
+          "summary": "能说明卫星定位与惯性导航的互补性，判断在信号遮挡与长时间漂移情况下组合导航输出会如何变化。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 8,
+          "minutes": 60,
+          "prereqs": []
+        },
+        {
+          "chapter": "第5章 导航与任务载荷",
+          "title": "任务载荷的挂载与稳定",
+          "summary": "能说明云台增稳的补偿原理，判断载荷重心偏移对飞机配平、操纵性与续航时间的影响，并给出安装要求。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5,
+          "minutes": 55,
+          "prereqs": [
+            "GNSS 与惯导的组合导航"
+          ]
+        },
+        {
+          "chapter": "第6章 能源与电气系统",
+          "title": "锂电池的使用与安全",
+          "summary": "能读懂电池的容量、放电倍率与内阻参数，说明过放、低温与大电流放电对续航和寿命的影响。",
+          "importance": 2,
+          "difficulty": 1,
+          "weight": 5,
+          "minutes": 50,
+          "prereqs": []
+        },
+        {
+          "chapter": "第6章 能源与电气系统",
+          "title": "电气系统与供配电设计",
+          "summary": "能画出供电与配电的拓扑关系，说明保险、继电器与电压转换模块在整机电气系统中的位置与作用。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 3,
+          "minutes": 50,
+          "prereqs": [
+            "锂电池的使用与安全"
+          ]
+        },
+        {
+          "chapter": "第7章 发射回收装置",
+          "title": "发射与回收方式的选择",
+          "summary": "能比较滑跑、弹射与手抛起飞所需的条件，说明伞降、撞网与拦阻回收方式对结构强度的要求。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 5,
+          "minutes": 55,
+          "prereqs": []
+        },
+        {
+          "chapter": "第8章 地面站与数据链",
+          "title": "数据链的组成与作用距离",
+          "summary": "能说明上行遥控与下行图传的频段分工，按链路预算判断作用距离并分析地形遮挡带来的信号衰减。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 6.8,
+          "minutes": 55,
+          "prereqs": []
+        },
+        {
+          "chapter": "第8章 地面站与数据链",
+          "title": "地面站的界面与任务规划",
+          "summary": "能在地面站上规划航线并设置航点动作，判断返航高度、盘旋半径与失联策略的设置是否合理。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5,
+          "minutes": 55,
+          "prereqs": [
+            "数据链的组成与作用距离"
+          ]
+        },
+        {
+          "chapter": "第8章 地面站与数据链",
+          "title": "系统级故障与冗余设计",
+          "summary": "能识别动力、导航与数据链的单点故障，说明双余度配置与失效切换对任务可靠性的实际影响。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 7.8,
+          "minutes": 75,
+          "prereqs": []
+        }
+      ]
+    },
+    {
+      "name": "嵌入式系统原理及应用",
+      "points": [
+        {
+          "chapter": "第1章 嵌入式系统概述",
+          "title": "嵌入式系统的组成与特点",
+          "summary": "能说明嵌入式系统在资源、实时性与功耗方面的约束，区分处理器、外设与固件在系统中的分工。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 4,
+          "minutes": 30,
+          "prereqs": []
+        },
+        {
+          "chapter": "第2章 ARM Cortex-M 体系结构",
+          "title": "冯诺依曼与哈佛结构",
+          "summary": "能比较冯诺依曼结构与哈佛结构的取指与取数过程，说明 Cortex-M 采用哈佛结构带来的性能影响。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5,
+          "minutes": 50,
+          "prereqs": [
+            "嵌入式系统的组成与特点"
+          ]
+        },
+        {
+          "chapter": "第2章 ARM Cortex-M 体系结构",
+          "title": "Cortex-M 的寄存器与工作模式",
+          "summary": "能说明通用寄存器、堆栈指针与链接寄存器的用途，判断线程模式与异常模式之间切换的现场保护过程。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 5.7,
+          "minutes": 55,
+          "prereqs": []
+        },
+        {
+          "chapter": "第2章 ARM Cortex-M 体系结构",
+          "title": "异常与中断的响应过程",
+          "summary": "能描述中断响应的压栈、取向量与异常返回流程，说明尾链与迟到中断对中断响应时间的影响。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 6.5,
+          "minutes": 80,
+          "prereqs": [
+            "Cortex-M 的寄存器与工作模式"
+          ]
+        },
+        {
+          "chapter": "第3章 存储器与总线",
+          "title": "存储器映射与位带操作",
+          "summary": "能读出存储器映射中的代码区、SRAM 区与外设区地址，用位带别名实现单个比特的原子操作。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 5,
+          "minutes": 55,
+          "prereqs": []
+        },
+        {
+          "chapter": "第4章 GPIO 与中断",
+          "title": "NVIC 的优先级与抢占",
+          "summary": "能设置抢占优先级与子优先级，判断嵌套中断发生的条件并说明工程上如何避免优先级反转。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 6.6,
+          "minutes": 60,
+          "prereqs": [
+            "异常与中断的响应过程"
+          ]
+        },
+        {
+          "chapter": "第4章 GPIO 与中断",
+          "title": "GPIO 的输入输出模式",
+          "summary": "能配置推挽、开漏与上下拉输入输出模式，判断外设电平匹配与引脚驱动能力是否满足要求。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 5.8,
+          "minutes": 55,
+          "prereqs": []
+        },
+        {
+          "chapter": "第4章 GPIO 与中断",
+          "title": "外部中断与按键消抖",
+          "summary": "能把按键接到外部中断引脚，用定时器或软件延时实现消抖并说明抖动对中断触发次数的影响。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 5,
+          "minutes": 55,
+          "prereqs": [
+            "GPIO 的输入输出模式"
+          ]
+        },
+        {
+          "chapter": "第5章 定时器与PWM",
+          "title": "定时器的计数与捕获模式",
+          "summary": "能设置预分频与自动重装值计算定时周期，用输入捕获模式测量外部信号的脉宽与频率并换算转速。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 6,
+          "minutes": 75,
+          "prereqs": []
+        },
+        {
+          "chapter": "第5章 定时器与PWM",
+          "title": "PWM 输出与占空比调节",
+          "summary": "能由定时器参数计算 PWM 频率与占空比，说明用占空比控制直流电机转速与舵机角度的对应关系。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 6,
+          "minutes": 60,
+          "prereqs": [
+            "定时器的计数与捕获模式"
+          ]
+        },
+        {
+          "chapter": "第6章 串行通信接口",
+          "title": "UART 的帧格式与波特率",
+          "summary": "能写出起始位、数据位与停止位构成的帧格式，由时钟与分频值计算波特率并判断通信错误的类型。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 6,
+          "minutes": 55,
+          "prereqs": []
+        },
+        {
+          "chapter": "第6章 串行通信接口",
+          "title": "I2C 与 SPI 的时序",
+          "summary": "能描述起始、应答与时钟极性的时序要求，判断主机读写传感器时的从机地址与数据方向。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 6.7,
+          "minutes": 75,
+          "prereqs": [
+            "UART 的帧格式与波特率"
+          ]
+        },
+        {
+          "chapter": "第7章 ADC 与传感器接口",
+          "title": "ADC 的采样与转换精度",
+          "summary": "能由参考电压与转换位数计算量化误差，说明采样保持时间与输入阻抗对转换结果的影响。",
+          "importance": 2,
+          "difficulty": 3,
+          "weight": 5,
+          "minutes": 70,
+          "prereqs": []
+        },
+        {
+          "chapter": "第7章 ADC 与传感器接口",
+          "title": "传感器数据采集与滤波",
+          "summary": "能读取加速度计与陀螺的原始数据，用滑动平均或互补滤波抑制噪声并判断数据是否可信。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5,
+          "minutes": 60,
+          "prereqs": [
+            "ADC 的采样与转换精度"
+          ]
+        },
+        {
+          "chapter": "第8章 嵌入式实时操作系统",
+          "title": "实时操作系统的任务调度",
+          "summary": "能说明任务的状态划分与优先级调度规则，判断抢占调度与时间片轮转对响应时间的影响。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 6.7,
+          "minutes": 80,
+          "prereqs": []
+        },
+        {
+          "chapter": "第8章 嵌入式实时操作系统",
+          "title": "任务间通信与同步",
+          "summary": "能用队列、信号量与互斥量解决共享资源竞争，判断优先级继承机制是否真正避免了优先级反转。",
+          "importance": 2,
+          "difficulty": 3,
+          "weight": 5,
+          "minutes": 75,
+          "prereqs": [
+            "实时操作系统的任务调度"
+          ]
+        },
+        {
+          "chapter": "第8章 嵌入式实时操作系统",
+          "title": "中断与任务的协作",
+          "summary": "能说明中断服务程序只做短处理、再用信号量唤醒任务的分工，判断共享变量是否需要临界区保护。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5,
+          "minutes": 60,
+          "prereqs": [
+            "实时操作系统的任务调度"
+          ]
+        },
+        {
+          "chapter": "第9章 嵌入式开发与调试",
+          "title": "嵌入式调试与固件下载",
+          "summary": "能用 SWD 接口完成固件下载与单步调试，通过断点与变量观察定位死循环与栈溢出问题。",
+          "importance": 1,
+          "difficulty": 2,
+          "weight": 5,
+          "minutes": 55,
+          "prereqs": []
+        }
+      ]
+    }
+  ]
+}

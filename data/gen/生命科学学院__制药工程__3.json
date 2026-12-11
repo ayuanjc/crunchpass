@@ -1,0 +1,829 @@
+{
+  "college": "生命科学学院",
+  "major": "制药工程",
+  "batch": 3,
+  "courses": [
+    {
+      "name": "制药设备与车间设计",
+      "points": [
+        {
+          "chapter": "第1章 制药设备与GMP要求",
+          "title": "设备材质与清洁验证要求",
+          "summary": "能按接触物料的性质选择不锈钢牌号或衬里，说明设备表面粗糙度与清洁验证取样方式之间的关系。",
+          "importance": 2,
+          "difficulty": 1,
+          "weight": 4.6,
+          "minutes": 35,
+          "prereqs": []
+        },
+        {
+          "chapter": "第1章 制药设备与GMP要求",
+          "title": "设备选型与生产能力匹配",
+          "summary": "能按批产量与操作周期算出设备台数与规格，判断选型偏大或偏小对生产安排和运行成本的影响。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5.8,
+          "minutes": 55,
+          "prereqs": [
+            "设备材质与清洁验证要求"
+          ]
+        },
+        {
+          "chapter": "第2章 反应设备与搅拌",
+          "title": "反应釜传热面积与控温",
+          "summary": "能按夹套与蛇管的传热面积估算换热量，判断放热反应时升温过快与局部过热带来的副反应风险。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5.8,
+          "minutes": 55,
+          "prereqs": []
+        },
+        {
+          "chapter": "第2章 反应设备与搅拌",
+          "title": "搅拌器型式与混合效果判断",
+          "summary": "能按物料黏度选择桨式、涡轮式或锚式搅拌器，判断转速与挡板设置对混合时间和剪切力的影响。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5.8,
+          "minutes": 55,
+          "prereqs": [
+            "反应釜传热面积与控温"
+          ]
+        },
+        {
+          "chapter": "第3章 分离与提取设备",
+          "title": "离心机与过滤机的适用判断",
+          "summary": "能按颗粒粒径与含固量选择离心或过滤设备，判断处理量不足与滤饼含水偏高时应调整的操作参数。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5.8,
+          "minutes": 55,
+          "prereqs": []
+        },
+        {
+          "chapter": "第3章 分离与提取设备",
+          "title": "萃取塔与层析柱的操作要点",
+          "summary": "能说明逆流萃取塔与层析柱的装填、进料与洗脱操作顺序，判断返混、沟流对分离效果的影响。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5.2,
+          "minutes": 50,
+          "prereqs": [
+            "离心机与过滤机的适用判断"
+          ]
+        },
+        {
+          "chapter": "第4章 干燥与粉碎设备",
+          "title": "干燥器型式与热敏物料",
+          "summary": "能按物料热敏性与含水状态选择厢式、流化床或喷雾干燥，判断干燥温度与停留时间的调整方向。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5.8,
+          "minutes": 55,
+          "prereqs": []
+        },
+        {
+          "chapter": "第4章 干燥与粉碎设备",
+          "title": "粉碎分级与粉尘控制",
+          "summary": "能按目标粒径选择万能粉碎机或气流粉碎机，说明分级与除尘装置的作用及粉尘爆炸的预防措施。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 3.5,
+          "minutes": 30,
+          "prereqs": []
+        },
+        {
+          "chapter": "第5章 制剂生产设备",
+          "title": "压片机压力与片重调节",
+          "summary": "能说明压片机充填、计量、预压与主压的调节顺序，判断片重差异与硬度波动时该调整哪一组机构。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 6.4,
+          "minutes": 60,
+          "prereqs": []
+        },
+        {
+          "chapter": "第5章 制剂生产设备",
+          "title": "灌装线与冻干机的运行判断",
+          "summary": "能说明洗瓶、灭菌、灌装与轧盖的联动顺序，判断冻干机预冻、升华与解析干燥各段的终点判据。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5.8,
+          "minutes": 55,
+          "prereqs": [
+            "压片机压力与片重调节"
+          ]
+        },
+        {
+          "chapter": "第6章 灭菌与洁净设备",
+          "title": "灭菌柜装载与验证要点",
+          "summary": "能说明灭菌柜装载方式对冷点位置的影响，判断热分布与热穿透试验不合格时应采取的处理方向。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5.2,
+          "minutes": 50,
+          "prereqs": []
+        },
+        {
+          "chapter": "第7章 车间总体设计与布置",
+          "title": "车间布置的人流物流分离",
+          "summary": "能按工艺流向布置生产区与辅助区，判断人流、物流与气流交叉的位置并说明避免交叉的隔断措施。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 6.8,
+          "minutes": 60,
+          "prereqs": []
+        },
+        {
+          "chapter": "第7章 车间总体设计与布置",
+          "title": "生产区划与洁净级别对应",
+          "summary": "能按制剂类型确定各工序的洁净级别，判断换鞋、更衣与气闸的设置顺序是否满足进入洁净区的流程。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 6.9,
+          "minutes": 60,
+          "prereqs": [
+            "车间布置的人流物流分离"
+          ]
+        },
+        {
+          "chapter": "第8章 洁净厂房与空气净化",
+          "title": "空气净化流程与换气次数",
+          "summary": "能按初效、中效、高效过滤的组合说明净化流程，判断换气次数与压差梯度不足时洁净度超标的原因。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 6.9,
+          "minutes": 75,
+          "prereqs": []
+        },
+        {
+          "chapter": "第8章 洁净厂房与空气净化",
+          "title": "洁净区压差与温湿度控制",
+          "summary": "能判断不同级别洁净区之间的压差方向，说明温湿度与新风量对人员舒适度和产品吸湿性的影响。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5.2,
+          "minutes": 50,
+          "prereqs": [
+            "空气净化流程与换气次数"
+          ]
+        },
+        {
+          "chapter": "第9章 管道与公用工程",
+          "title": "管道坡度与清洗排放布置",
+          "summary": "能说明工艺管道坡度、死角长度与排放口设置的要求，判断清洗后残留积液可能带来的污染风险。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 3.5,
+          "minutes": 30,
+          "prereqs": []
+        },
+        {
+          "chapter": "第10章 车间设计的技术经济分析",
+          "title": "设备投资与运行成本估算",
+          "summary": "能按设备投资、能耗与人工分项估算车间运行成本，判断产能利用率变化对单位产品成本的影响方向。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5.2,
+          "minutes": 50,
+          "prereqs": []
+        },
+        {
+          "chapter": "第10章 车间设计的技术经济分析",
+          "title": "车间设计的合规性审查",
+          "summary": "能按洁净级别、压差、人物流与消防疏散逐项核对设计图，判断哪些布置不符合规范而必须修改。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5.8,
+          "minutes": 55,
+          "prereqs": [
+            "生产区划与洁净级别对应"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "制药过程安全与环保",
+      "points": [
+        {
+          "chapter": "第1章 安全生产法规与责任",
+          "title": "安全生产责任制的落实",
+          "summary": "能说明企业主要负责人、部门与岗位在安全生产中的职责划分，判断某环节责任缺失会导致什么后果。",
+          "importance": 2,
+          "difficulty": 1,
+          "weight": 4.2,
+          "minutes": 35,
+          "prereqs": []
+        },
+        {
+          "chapter": "第1章 安全生产法规与责任",
+          "title": "危险化学品安全技术说明书",
+          "summary": "能读懂安全技术说明书中的危害标识、急救与消防措施，判断该物料在储存和使用中需要哪些防护。",
+          "importance": 2,
+          "difficulty": 1,
+          "weight": 4.2,
+          "minutes": 35,
+          "prereqs": []
+        },
+        {
+          "chapter": "第2章 危险化学品与物料安全",
+          "title": "危险化学品的分类与储存",
+          "summary": "能按易燃、腐蚀、毒害与氧化性给物料分类，判断不同类别物料能否同库储存及相应的隔离要求。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 6.3,
+          "minutes": 60,
+          "prereqs": []
+        },
+        {
+          "chapter": "第2章 危险化学品与物料安全",
+          "title": "粉尘与气体爆炸条件判断",
+          "summary": "能说明粉尘爆炸的五个必要条件，判断车间除尘、接地与惰化措施各自切断的是哪一个条件。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 7,
+          "minutes": 75,
+          "prereqs": [
+            "危险化学品的分类与储存"
+          ]
+        },
+        {
+          "chapter": "第3章 火灾爆炸与防爆",
+          "title": "防爆电气与静电接地措施",
+          "summary": "能按爆炸危险区域划分选择电气设备型式，判断静电接地、跨接与增湿措施在消除点火源上的作用。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5.3,
+          "minutes": 55,
+          "prereqs": []
+        },
+        {
+          "chapter": "第3章 火灾爆炸与防爆",
+          "title": "可燃气体检测与报警设置",
+          "summary": "能说明检测报警仪的布点原则与报警值分级，判断泄漏源附近探头位置不合理时带来的漏报风险。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 4.8,
+          "minutes": 50,
+          "prereqs": [
+            "防爆电气与静电接地措施"
+          ]
+        },
+        {
+          "chapter": "第4章 反应风险评估",
+          "title": "放热反应的失控判断",
+          "summary": "能按反应热、绝热温升与起始温度判断失控可能性，说明冷却失效时最坏情形下后果的评估方法。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 6.9,
+          "minutes": 80,
+          "prereqs": []
+        },
+        {
+          "chapter": "第4章 反应风险评估",
+          "title": "工艺危险度分级与措施",
+          "summary": "能按反应危险度等级选择报警、联锁与泄压等安全措施，判断某工艺是否属于需要重点监控的工艺。",
+          "importance": 2,
+          "difficulty": 3,
+          "weight": 5.3,
+          "minutes": 70,
+          "prereqs": [
+            "放热反应的失控判断"
+          ]
+        },
+        {
+          "chapter": "第5章 单元操作安全",
+          "title": "蒸馏与萃取的安全操作要点",
+          "summary": "能说明蒸馏中残液蒸干、真空失效与冷凝中断的风险，判断萃取分液时乳化层与压力异常的处置顺序。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5.3,
+          "minutes": 55,
+          "prereqs": []
+        },
+        {
+          "chapter": "第5章 单元操作安全",
+          "title": "干燥与粉碎工序的防火措施",
+          "summary": "能说明干燥箱内溶剂蒸气积聚与粉碎过程摩擦生热的风险，判断惰性气体保护与温度联锁的设置要点。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 4.8,
+          "minutes": 50,
+          "prereqs": [
+            "蒸馏与萃取的安全操作要点"
+          ]
+        },
+        {
+          "chapter": "第6章 压力容器与设备安全",
+          "title": "压力容器安全附件配置",
+          "summary": "能说明安全阀、爆破片与压力表的配置原则，判断超压时哪一层保护先动作及定期校验的必要性。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 4.8,
+          "minutes": 50,
+          "prereqs": []
+        },
+        {
+          "chapter": "第6章 压力容器与设备安全",
+          "title": "检修的动火与受限空间作业",
+          "summary": "能按停车、置换、清洗、检测、监护的步骤安排检修，判断动火与进入受限空间前需要哪些确认条件。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 6.3,
+          "minutes": 60,
+          "prereqs": [
+            "压力容器安全附件配置"
+          ]
+        },
+        {
+          "chapter": "第7章 职业危害与防护",
+          "title": "职业接触限值与防护选择",
+          "summary": "能按接触限值判断作业场所浓度是否超标，选择防毒面具或呼吸器的滤毒类型并说明更换时机。",
+          "importance": 2,
+          "difficulty": 1,
+          "weight": 4.2,
+          "minutes": 35,
+          "prereqs": []
+        },
+        {
+          "chapter": "第8章 废水处理",
+          "title": "制药废水的分类与处理流程",
+          "summary": "能按高浓度母液、洗涤水与生活污水分类，说明中和、厌氧、好氧与深度处理的串联顺序与达标判断。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 6.3,
+          "minutes": 65,
+          "prereqs": []
+        },
+        {
+          "chapter": "第8章 废水处理",
+          "title": "生化处理运行异常判断",
+          "summary": "能由污泥颜色、沉降比与出水指标判断活性污泥是否发生膨胀或中毒，指出应调整的曝气与回流参数。",
+          "importance": 2,
+          "difficulty": 3,
+          "weight": 5.3,
+          "minutes": 70,
+          "prereqs": [
+            "制药废水的分类与处理流程"
+          ]
+        },
+        {
+          "chapter": "第9章 废气与固废处理",
+          "title": "有机废气收集与处理选择",
+          "summary": "能按废气浓度与风量选择吸附、吸收或燃烧处理，判断收集罩与管道设置不合理导致无组织排放的原因。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5.3,
+          "minutes": 55,
+          "prereqs": []
+        },
+        {
+          "chapter": "第9章 废气与固废处理",
+          "title": "危险废物的贮存与转移",
+          "summary": "能按危险废物名录判断废溶剂、废活性炭的类别，说明分类贮存、标识与转移联单的操作要求。",
+          "importance": 2,
+          "difficulty": 1,
+          "weight": 4.2,
+          "minutes": 35,
+          "prereqs": []
+        },
+        {
+          "chapter": "第10章 应急管理与事故分析",
+          "title": "应急预案与演练组织",
+          "summary": "能按预案分级组织泄漏、火灾与中毒的应急响应，判断演练中暴露的报警、疏散与堵漏环节的缺陷。",
+          "importance": 2,
+          "difficulty": 1,
+          "weight": 4.2,
+          "minutes": 35,
+          "prereqs": []
+        },
+        {
+          "chapter": "第10章 应急管理与事故分析",
+          "title": "事故树与原因分析方法",
+          "summary": "能用事故树从顶上事件逐层分解基本事件，判断哪条最小割集最可能被切断从而降低事故概率。",
+          "importance": 2,
+          "difficulty": 3,
+          "weight": 5.3,
+          "minutes": 70,
+          "prereqs": []
+        }
+      ]
+    },
+    {
+      "name": "药品生产质量管理工程",
+      "points": [
+        {
+          "chapter": "第1章 质量管理体系与GMP",
+          "title": "GMP的基本原则与适用范围",
+          "summary": "能说出GMP对人员、厂房、设备、物料与文件的基本要求，判断某生产行为是否违背质量管理的基本原则。",
+          "importance": 2,
+          "difficulty": 1,
+          "weight": 3.8,
+          "minutes": 35,
+          "prereqs": []
+        },
+        {
+          "chapter": "第1章 质量管理体系与GMP",
+          "title": "质量保证与质量控制的区别",
+          "summary": "能区分质量保证与质量控制各自覆盖的环节，判断某质量问题应由哪个部门主导、走哪一条处理路径。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 5.7,
+          "minutes": 55,
+          "prereqs": [
+            "GMP的基本原则与适用范围"
+          ]
+        },
+        {
+          "chapter": "第2章 组织机构与人员管理",
+          "title": "关键人员的职责与资质",
+          "summary": "能说明生产管理负责人与质量管理负责人的职责边界，判断某人员兼任两个岗位是否符合独立性要求。",
+          "importance": 2,
+          "difficulty": 1,
+          "weight": 3.8,
+          "minutes": 35,
+          "prereqs": []
+        },
+        {
+          "chapter": "第2章 组织机构与人员管理",
+          "title": "培训与人员卫生管理",
+          "summary": "能按岗位需求安排岗前与年度培训并保存记录，说明进入洁净区人员的卫生习惯与更衣操作要求。",
+          "importance": 2,
+          "difficulty": 1,
+          "weight": 3.8,
+          "minutes": 35,
+          "prereqs": [
+            "关键人员的职责与资质"
+          ]
+        },
+        {
+          "chapter": "第3章 厂房设施与设备管理",
+          "title": "设备使用与清洁状态标识",
+          "summary": "能按已清洁、待清洁与运行中三种状态标识管理设备，判断标识缺失或超过有效期后应采取的处置措施。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 4.7,
+          "minutes": 50,
+          "prereqs": []
+        },
+        {
+          "chapter": "第3章 厂房设施与设备管理",
+          "title": "校准与预防性维护计划",
+          "summary": "能按关键仪表编制校准周期与维护计划，判断校准超期对检验数据有效性的影响与补救处理方式。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 4.7,
+          "minutes": 50,
+          "prereqs": [
+            "设备使用与清洁状态标识"
+          ]
+        },
+        {
+          "chapter": "第4章 物料与供应商管理",
+          "title": "物料放行与待验管理",
+          "summary": "能按待验、合格与不合格三种状态管理物料，判断未经检验放行或标识错误会带来哪些质量风险。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 5.7,
+          "minutes": 60,
+          "prereqs": []
+        },
+        {
+          "chapter": "第4章 物料与供应商管理",
+          "title": "供应商审计与质量协议",
+          "summary": "能按物料风险确定供应商审计方式与频次，判断质量协议中应约定哪些变更通知与追溯条款。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 4.7,
+          "minutes": 55,
+          "prereqs": [
+            "物料放行与待验管理"
+          ]
+        },
+        {
+          "chapter": "第5章 生产管理与批记录",
+          "title": "批生产记录的填写与复核",
+          "summary": "能按工序顺序完整填写批生产记录，判断记录出现涂改、代签、时间倒置与数据缺失时应如何处置和复核。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 5.7,
+          "minutes": 60,
+          "prereqs": []
+        },
+        {
+          "chapter": "第5章 生产管理与批记录",
+          "title": "清场与防止交叉污染",
+          "summary": "能按清场检查表逐项确认设备、物料与文件，判断换批或换品种前清场不合格的后果与放行次序。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 5.7,
+          "minutes": 55,
+          "prereqs": [
+            "批生产记录的填写与复核"
+          ]
+        },
+        {
+          "chapter": "第6章 验证与确认",
+          "title": "验证的类型与生命周期",
+          "summary": "能区分设计确认、安装确认、运行确认与性能确认的目的，判断新设备投产前应完成哪些确认活动。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 5.7,
+          "minutes": 60,
+          "prereqs": []
+        },
+        {
+          "chapter": "第6章 验证与确认",
+          "title": "工艺验证与清洁验证要点",
+          "summary": "能按连续三批验证的要求设定关键工艺参数与取样点，判断清洁验证残留限度与取样回收率的合理性。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 6.2,
+          "minutes": 80,
+          "prereqs": [
+            "验证的类型与生命周期"
+          ]
+        },
+        {
+          "chapter": "第7章 质量控制与质量保证",
+          "title": "取样与检验的规范操作",
+          "summary": "能按取样计划确定取样点、样本量与取样工具，判断取样后样品标识、储存与送检环节的操作要求。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 4.7,
+          "minutes": 50,
+          "prereqs": []
+        },
+        {
+          "chapter": "第7章 质量控制与质量保证",
+          "title": "稳定性考察与留样管理",
+          "summary": "能按稳定性考察计划安排取样时间点，判断持续稳定性考察数据出现趋势变化时应启动的调查方向。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 4.3,
+          "minutes": 50,
+          "prereqs": [
+            "取样与检验的规范操作"
+          ]
+        },
+        {
+          "chapter": "第8章 偏差变更与纠正预防",
+          "title": "偏差分级与调查流程",
+          "summary": "能按对产品质量的影响把偏差分为主要、次要与严重，判断调查中根因分析的步骤与报告应包含的内容。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 6.2,
+          "minutes": 80,
+          "prereqs": []
+        },
+        {
+          "chapter": "第8章 偏差变更与纠正预防",
+          "title": "变更控制的评估与批准",
+          "summary": "能按变更对产品安全性、有效性与质量的影响分级，判断变更实施前需要补充哪些验证与注册工作。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 5.7,
+          "minutes": 60,
+          "prereqs": [
+            "偏差分级与调查流程"
+          ]
+        },
+        {
+          "chapter": "第8章 偏差变更与纠正预防",
+          "title": "纠正预防措施的有效性确认",
+          "summary": "能针对偏差根因制定纠正与预防措施，判断措施完成后如何确认有效性以及在什么情况下可以关闭。",
+          "importance": 2,
+          "difficulty": 3,
+          "weight": 4.7,
+          "minutes": 70,
+          "prereqs": [
+            "偏差分级与调查流程"
+          ]
+        },
+        {
+          "chapter": "第9章 文件管理与数据完整性",
+          "title": "文件层级与版本控制",
+          "summary": "能区分质量手册、标准操作规程与记录的层级关系，判断文件升版后旧版回收与培训生效的先后顺序。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 4.7,
+          "minutes": 50,
+          "prereqs": []
+        },
+        {
+          "chapter": "第9章 文件管理与数据完整性",
+          "title": "数据完整性的ALCOA原则",
+          "summary": "能按可归属、清晰、同步、原始与准确的要求判断记录是否合规，说明审计追踪与权限设置的要点。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 5.2,
+          "minutes": 55,
+          "prereqs": [
+            "文件层级与版本控制"
+          ]
+        },
+        {
+          "chapter": "第10章 产品质量回顾与持续改进",
+          "title": "年度质量回顾的组织",
+          "summary": "能按批次数据、偏差、变更与投诉汇总年度回顾报告，判断趋势异常时需要启动的调查与改进措施。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 4.3,
+          "minutes": 50,
+          "prereqs": []
+        }
+      ]
+    },
+    {
+      "name": "创新创业教育",
+      "points": [
+        {
+          "chapter": "第1章 创新思维与创业意识",
+          "title": "创新思维方法与训练",
+          "summary": "能运用头脑风暴、类比与逆向思维产生改进方案，判断某个想法属于渐进改良还是突破性创新。",
+          "importance": 2,
+          "difficulty": 1,
+          "weight": 5.1,
+          "minutes": 35,
+          "prereqs": []
+        },
+        {
+          "chapter": "第1章 创新思维与创业意识",
+          "title": "创业者的素质与能力画像",
+          "summary": "能按机会识别、资源整合与团队协作三项能力评价创业者特质，判断自身创业准备中的短板所在。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 4.2,
+          "minutes": 30,
+          "prereqs": []
+        },
+        {
+          "chapter": "第2章 创业机会与商业模式",
+          "title": "创业机会的识别与筛选",
+          "summary": "能按需求真实性、市场规模、竞争强度与进入壁垒筛选创业机会，判断某个痛点是否值得转化为产品。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 6.8,
+          "minutes": 60,
+          "prereqs": []
+        },
+        {
+          "chapter": "第2章 创业机会与商业模式",
+          "title": "商业模式画布的填写",
+          "summary": "能按客户细分、价值主张、渠道与收入来源等九宫格填写商业模式画布，判断各要素之间是否自相矛盾。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 6.8,
+          "minutes": 60,
+          "prereqs": [
+            "创业机会的识别与筛选"
+          ]
+        },
+        {
+          "chapter": "第2章 创业机会与商业模式",
+          "title": "价值主张与竞争壁垒分析",
+          "summary": "能写出针对目标客户的价值主张并用替代品比较验证，判断技术、渠道或品牌能否形成可持续的壁垒。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5.9,
+          "minutes": 55,
+          "prereqs": [
+            "商业模式画布的填写"
+          ]
+        },
+        {
+          "chapter": "第3章 创业团队与股权设计",
+          "title": "团队角色配置与互补",
+          "summary": "能按技术、市场与运营三类角色搭建团队，判断成员能力重叠或缺失时对项目推进节奏的影响。",
+          "importance": 2,
+          "difficulty": 1,
+          "weight": 5.1,
+          "minutes": 35,
+          "prereqs": []
+        },
+        {
+          "chapter": "第3章 创业团队与股权设计",
+          "title": "股权分配与激励安排",
+          "summary": "能按出资、贡献与岗位设计股权比例并预留期权池，判断平均分配股权在决策效率上的隐患。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 6.4,
+          "minutes": 55,
+          "prereqs": [
+            "团队角色配置与互补"
+          ]
+        },
+        {
+          "chapter": "第4章 市场调研与营销策略",
+          "title": "用户访谈与需求验证",
+          "summary": "能设计开放式访谈提纲并记录用户原话，判断访谈结果支持还是否定原假设，避免诱导性提问。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5.9,
+          "minutes": 50,
+          "prereqs": []
+        },
+        {
+          "chapter": "第4章 市场调研与营销策略",
+          "title": "目标市场细分与定位",
+          "summary": "能按需求与支付能力细分市场并选择切入群体，判断定位描述是否具体到可以被验证的客户场景。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5.9,
+          "minutes": 50,
+          "prereqs": [
+            "用户访谈与需求验证"
+          ]
+        },
+        {
+          "chapter": "第4章 市场调研与营销策略",
+          "title": "获客渠道与定价策略",
+          "summary": "能比较线上投放、渠道合作与内容获客的成本与转化，判断定价取渗透还是撇脂并说明判断依据。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5.5,
+          "minutes": 50,
+          "prereqs": [
+            "目标市场细分与定位"
+          ]
+        },
+        {
+          "chapter": "第5章 商业计划书与路演",
+          "title": "商业计划书的章节结构",
+          "summary": "能按问题、方案、市场、竞争、团队与财务的顺序组织计划书，判断各部分篇幅与数据支撑是否匹配。",
+          "importance": 2,
+          "difficulty": 1,
+          "weight": 5.5,
+          "minutes": 40,
+          "prereqs": []
+        },
+        {
+          "chapter": "第5章 商业计划书与路演",
+          "title": "路演表达与答辩应对",
+          "summary": "能在限定时间内讲清痛点、方案与关键数据，判断评委追问市场与财务假设时应给出的验证依据。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 6.4,
+          "minutes": 55,
+          "prereqs": [
+            "商业计划书的章节结构"
+          ]
+        },
+        {
+          "chapter": "第6章 创业融资与财务测算",
+          "title": "融资轮次与估值逻辑",
+          "summary": "能按种子、天使与A轮的资金用途区分融资轮次，判断估值方法选择与股权稀释比例是否合理。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 7.2,
+          "minutes": 70,
+          "prereqs": [
+            "商业计划书的章节结构"
+          ]
+        },
+        {
+          "chapter": "第6章 创业融资与财务测算",
+          "title": "成本结构与盈亏平衡测算",
+          "summary": "能区分固定成本与变动成本并算出盈亏平衡销量，判断降价或扩产对盈亏平衡点的影响方向。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 7.2,
+          "minutes": 70,
+          "prereqs": []
+        },
+        {
+          "chapter": "第7章 创业法律与知识产权",
+          "title": "公司注册与合同要点",
+          "summary": "能说明有限责任公司注册的主要步骤与章程要点，判断合作协议中出资、分工与退出条款的必要内容。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 4.2,
+          "minutes": 30,
+          "prereqs": []
+        },
+        {
+          "chapter": "第7章 创业法律与知识产权",
+          "title": "专利与商标的申请路径",
+          "summary": "能区分发明、实用新型与外观设计各自的保护对象，判断某项技术应申请专利还是作为商业秘密保护。",
+          "importance": 2,
+          "difficulty": 1,
+          "weight": 5.1,
+          "minutes": 35,
+          "prereqs": []
+        },
+        {
+          "chapter": "第8章 创业实践与项目孵化",
+          "title": "最小可行产品与迭代验证",
+          "summary": "能设计最小可行产品并设定验证指标，判断用户反馈属于伪需求还是需要调整功能优先级。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 6.8,
+          "minutes": 75,
+          "prereqs": [
+            "商业模式画布的填写"
+          ]
+        }
+      ]
+    }
+  ]
+}

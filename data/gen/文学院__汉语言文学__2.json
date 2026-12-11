@@ -1,0 +1,870 @@
+{
+  "college": "文学院",
+  "major": "汉语言文学",
+  "batch": 2,
+  "courses": [
+    {
+      "name": "外国文学",
+      "points": [
+        {
+          "chapter": "第1章 古希腊罗马文学",
+          "title": "希腊神话的神人同形",
+          "summary": "能说明希腊神话神人同形同性的特点，用具体神话情节区分神界秩序与人间伦理，解释其与后世文学母题的关系。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 3,
+          "minutes": 25,
+          "prereqs": []
+        },
+        {
+          "chapter": "第1章 古希腊罗马文学",
+          "title": "荷马史诗的叙事结构",
+          "summary": "能划分伊利亚特与奥德赛的情节段落，说明倒叙、插叙与双线并行的安排，判断史诗的叙事重心所在。",
+          "importance": 2,
+          "difficulty": 1,
+          "weight": 5,
+          "minutes": 30,
+          "prereqs": [
+            "希腊神话的神人同形"
+          ]
+        },
+        {
+          "chapter": "第1章 古希腊罗马文学",
+          "title": "古希腊悲剧的命运观",
+          "summary": "能解释命运在俄狄浦斯王等悲剧中的推动作用，区分命运、性格与过失三种致祸原因，说明悲剧的净化效果。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 6,
+          "minutes": 50,
+          "prereqs": [
+            "荷马史诗的叙事结构"
+          ]
+        },
+        {
+          "chapter": "第2章 中世纪与文艺复兴",
+          "title": "文艺复兴的人文主义内涵",
+          "summary": "能概括人文主义对神权与禁欲的质疑，结合具体作品说明人的尊严、现世幸福与个性解放如何被表现。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 6,
+          "minutes": 50,
+          "prereqs": []
+        },
+        {
+          "chapter": "第2章 中世纪与文艺复兴",
+          "title": "堂吉诃德的反讽结构",
+          "summary": "能指出骑士理想与现实环境错位造成的反讽，说明叙述者插话与戏拟手法如何形成对骑士小说的双重批判。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5,
+          "minutes": 45,
+          "prereqs": [
+            "文艺复兴的人文主义内涵"
+          ]
+        },
+        {
+          "chapter": "第3章 十七与十八世纪文学",
+          "title": "古典主义的理性原则",
+          "summary": "能说明三一律与理性对情感、义务对欲望的规范作用，判断具体剧本是否遵守古典主义的情节与语言限制。",
+          "importance": 2,
+          "difficulty": 1,
+          "weight": 4,
+          "minutes": 30,
+          "prereqs": []
+        },
+        {
+          "chapter": "第3章 十七与十八世纪文学",
+          "title": "启蒙文学的说理倾向",
+          "summary": "能概括启蒙文学以理性批判现实、以议论推动情节的特点，辨析哲理小说与书信体小说的表达方式差异。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 3,
+          "minutes": 25,
+          "prereqs": [
+            "古典主义的理性原则"
+          ]
+        },
+        {
+          "chapter": "第4章 十九世纪浪漫主义",
+          "title": "浪漫主义的自然与自我",
+          "summary": "能归纳浪漫主义对自然、想象与强烈情感的推崇，说明抒情主人公的自我形象及其与古典主义的对立。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 6,
+          "minutes": 50,
+          "prereqs": [
+            "文艺复兴的人文主义内涵"
+          ]
+        },
+        {
+          "chapter": "第4章 十九世纪浪漫主义",
+          "title": "雨果美丑对照原则的运用",
+          "summary": "能运用美丑对照原则分析巴黎圣母院的人物配置与情节安排，说明崇高与丑怪并置所产生的审美效果。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 4.5,
+          "minutes": 45,
+          "prereqs": [
+            "浪漫主义的自然与自我"
+          ]
+        },
+        {
+          "chapter": "第5章 十九世纪现实主义",
+          "title": "批判现实主义的典型化",
+          "summary": "能说明典型环境与典型人物的塑造途径，从具体作品提取细节真实与社会概括之间的联系方式并作出评价。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 8,
+          "minutes": 65,
+          "prereqs": []
+        },
+        {
+          "chapter": "第5章 十九世纪现实主义",
+          "title": "巴尔扎克的人物再现法",
+          "summary": "能解释人物再现法在人间喜剧中的串联作用，说明同一人物在不同作品中的性格发展与时代标记。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5,
+          "minutes": 45,
+          "prereqs": [
+            "批判现实主义的典型化"
+          ]
+        },
+        {
+          "chapter": "第5章 十九世纪现实主义",
+          "title": "陀思妥耶夫斯基的复调",
+          "summary": "能说明复调小说中人物意识的独立性与对话关系，判断作品中作者声音与人物声音如何并存而不被统一。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 7,
+          "minutes": 60,
+          "prereqs": [
+            "批判现实主义的典型化"
+          ]
+        },
+        {
+          "chapter": "第6章 二十世纪现代主义",
+          "title": "象征主义诗歌的暗示",
+          "summary": "能说明象征主义以暗示代替直陈、以通感联结感官的手法，分析具体诗作的意象链条与情绪基调。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 4.5,
+          "minutes": 45,
+          "prereqs": [
+            "浪漫主义的自然与自我"
+          ]
+        },
+        {
+          "chapter": "第6章 二十世纪现代主义",
+          "title": "意识流小说的叙述视角",
+          "summary": "能区分内心独白与自由间接引语，说明时间倒错与视角转换如何呈现人物意识流动，并判断叙述层次。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 7,
+          "minutes": 60,
+          "prereqs": [
+            "象征主义诗歌的暗示"
+          ]
+        },
+        {
+          "chapter": "第6章 二十世纪现代主义",
+          "title": "卡夫卡小说的荒诞逻辑",
+          "summary": "能说明荒诞情境中日常细节的精确与因果链条的缺失，分析变形、审判等情节所构成的寓言式读法边界。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 6,
+          "minutes": 60,
+          "prereqs": [
+            "意识流小说的叙述视角"
+          ]
+        },
+        {
+          "chapter": "第6章 二十世纪现代主义",
+          "title": "魔幻现实主义的时间结构",
+          "summary": "能说明循环时间与神话时间在作品中的安排，区分魔幻描写与现实指涉的结合方式，不把魔幻等同于幻想。",
+          "importance": 2,
+          "difficulty": 3,
+          "weight": 5,
+          "minutes": 60,
+          "prereqs": [
+            "批判现实主义的典型化"
+          ]
+        },
+        {
+          "chapter": "第6章 二十世纪现代主义",
+          "title": "荒诞派戏剧的反戏剧",
+          "summary": "能指出荒诞派取消情节冲突、削弱人物性格与语言逻辑的做法，说明等待与重复如何构成戏剧动作。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 4.5,
+          "minutes": 45,
+          "prereqs": [
+            "卡夫卡小说的荒诞逻辑"
+          ]
+        },
+        {
+          "chapter": "第7章 后现代与当代文学",
+          "title": "后殖民小说的身份书写",
+          "summary": "能说明后殖民写作对语言、命名与历史叙事的争夺，分析人物在母国文化与殖民文化之间的身份选择。",
+          "importance": 1,
+          "difficulty": 2,
+          "weight": 3.5,
+          "minutes": 40,
+          "prereqs": []
+        },
+        {
+          "chapter": "第7章 后现代与当代文学",
+          "title": "外国文学经典的汉译接受",
+          "summary": "能说明译本选择、转译与术语处理对理解的影响，比较同一作品不同译文的风格差异并判断其得失。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 3,
+          "minutes": 25,
+          "prereqs": []
+        },
+        {
+          "chapter": "第7章 后现代与当代文学",
+          "title": "现代主义与后现代的分界",
+          "summary": "能依据对深度模式的信任与对形式实验的态度区分现代主义与后现代写作，判断具体文本的归属并说明依据。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 4,
+          "minutes": 45,
+          "prereqs": [
+            "意识流小说的叙述视角"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "文学概论",
+      "points": [
+        {
+          "chapter": "第1章 文学的本质与特征",
+          "title": "文学的形象性与审美性",
+          "summary": "能说明文学以形象而非概念把握世界，判断一段文字是否具备形象性与审美意味，并解释其与说理文体的差别。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 8,
+          "minutes": 50,
+          "prereqs": []
+        },
+        {
+          "chapter": "第1章 文学的本质与特征",
+          "title": "文学与意识形态的关系",
+          "summary": "能说明文学受社会存在制约又具相对独立性，分析作品思想倾向与艺术成就之间不完全对应的具体情形。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 6,
+          "minutes": 45,
+          "prereqs": [
+            "文学的形象性与审美性"
+          ]
+        },
+        {
+          "chapter": "第2章 文学作品的构成",
+          "title": "文学题材与素材的区分",
+          "summary": "能区分素材、题材与主题三个层次，指出具体作品中哪些成分属于未经加工的生活材料，哪些已进入题材序列。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 4,
+          "minutes": 30,
+          "prereqs": []
+        },
+        {
+          "chapter": "第2章 文学作品的构成",
+          "title": "文学主题的多义性",
+          "summary": "能说明主题由形象体系暗示而非直接宣告，分析同一作品产生多种合理解读的原因以及误读与过度阐释的界限。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 4.5,
+          "minutes": 40,
+          "prereqs": [
+            "文学题材与素材的区分"
+          ]
+        },
+        {
+          "chapter": "第2章 文学作品的构成",
+          "title": "典型人物与典型环境",
+          "summary": "能说明典型人物与典型环境的相互规定，判断人物性格是否具有概括力，并解释环境描写对性格形成的支撑作用。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 8,
+          "minutes": 65,
+          "prereqs": [
+            "文学主题的多义性"
+          ]
+        },
+        {
+          "chapter": "第2章 文学作品的构成",
+          "title": "意境的情景交融特征",
+          "summary": "能说明意境由情与景交融生成、以虚实相生拓展空间，分析具体诗句的意象组合与言外之意的生成路径。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 7,
+          "minutes": 50,
+          "prereqs": [
+            "文学主题的多义性"
+          ]
+        },
+        {
+          "chapter": "第2章 文学作品的构成",
+          "title": "叙事视角与叙述者类型",
+          "summary": "能区分全知、限知与客观叙述，判断叙述者与作者、人物的距离，说明视角选择对信息控制与悬念的影响。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 7.5,
+          "minutes": 60,
+          "prereqs": []
+        },
+        {
+          "chapter": "第2章 文学作品的构成",
+          "title": "抒情话语与意象结构",
+          "summary": "能说明抒情话语的跳跃性与复义性，分析意象的组合、反复与变奏如何构成情感推进的线索与节奏。",
+          "importance": 2,
+          "difficulty": 3,
+          "weight": 5.5,
+          "minutes": 55,
+          "prereqs": [
+            "意境的情景交融特征"
+          ]
+        },
+        {
+          "chapter": "第3章 文学体裁",
+          "title": "诗歌小说散文戏剧的界限",
+          "summary": "能按媒介手段、结构方式与接受方式区分四种体裁，判断跨体裁作品的归属并说明其融合了哪些体裁要素。",
+          "importance": 2,
+          "difficulty": 1,
+          "weight": 4.5,
+          "minutes": 30,
+          "prereqs": [
+            "文学的形象性与审美性"
+          ]
+        },
+        {
+          "chapter": "第4章 文学创作",
+          "title": "文学创作的心理机制",
+          "summary": "能说明表象运动、情感体验与想象在创作中的作用，分析创作冲动如何转化为具体的艺术构思与语言形式。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5,
+          "minutes": 45,
+          "prereqs": []
+        },
+        {
+          "chapter": "第4章 文学创作",
+          "title": "灵感与构思的关系",
+          "summary": "能说明灵感的突发性与构思的持续性，判断创作中灵感出现的位置，并解释长期积累对灵感触发所起的作用。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 3,
+          "minutes": 25,
+          "prereqs": [
+            "文学创作的心理机制"
+          ]
+        },
+        {
+          "chapter": "第4章 文学创作",
+          "title": "现实型与理想型创作方法",
+          "summary": "能按再现与表现、如实有的与应当有的两种倾向区分现实型与理想型创作，判断具体作品的创作方法归属。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 4.5,
+          "minutes": 45,
+          "prereqs": [
+            "文学创作的心理机制"
+          ]
+        },
+        {
+          "chapter": "第5章 文学接受与批评",
+          "title": "文学接受的期待视野",
+          "summary": "能说明期待视野由既有经验构成，分析视野遇挫与视野融合如何发生，判断作品创新与读者接受之间的张力。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 7,
+          "minutes": 50,
+          "prereqs": [
+            "文学主题的多义性"
+          ]
+        },
+        {
+          "chapter": "第5章 文学接受与批评",
+          "title": "文学批评的标准与尺度",
+          "summary": "能说明美学标准与历史标准的内涵，运用二者评价具体作品，避免以思想倾向或技巧新奇单方面代替整体判断。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 4.5,
+          "minutes": 45,
+          "prereqs": [
+            "文学接受的期待视野"
+          ]
+        },
+        {
+          "chapter": "第5章 文学接受与批评",
+          "title": "文学风格的形成因素",
+          "summary": "能说明风格是作家创作个性在文本中的稳定显现，从语言、结构、取材等方面辨认风格特征并说明其形成原因。",
+          "importance": 2,
+          "difficulty": 1,
+          "weight": 6,
+          "minutes": 30,
+          "prereqs": [
+            "文学创作的心理机制"
+          ]
+        },
+        {
+          "chapter": "第6章 文学的发展与思潮",
+          "title": "文学流派与思潮的生成",
+          "summary": "能说明流派依赖共同主张与创作实绩、思潮依赖观念变革，判断某一写作群体是否构成流派并说明判断依据。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 7.5,
+          "minutes": 60,
+          "prereqs": [
+            "文学接受的期待视野"
+          ]
+        },
+        {
+          "chapter": "第6章 文学的发展与思潮",
+          "title": "大众文化与文学的商品化",
+          "summary": "能说明大众文化语境下文学生产的市场逻辑，分析类型化写作与读者趣味之间的互动及其对审美价值的挤压。",
+          "importance": 1,
+          "difficulty": 2,
+          "weight": 4,
+          "minutes": 40,
+          "prereqs": []
+        },
+        {
+          "chapter": "第6章 文学的发展与思潮",
+          "title": "网络时代文学的存在方式",
+          "summary": "能说明网络文学在连载机制、读者互动与媒介载体上的特点，判断其文本形态与传播方式对叙事节奏的影响。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 3.5,
+          "minutes": 25,
+          "prereqs": [
+            "大众文化与文学的商品化"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "语言学概论",
+      "points": [
+        {
+          "chapter": "第1章 语言的本质与功能",
+          "title": "语言符号的任意性与线条性",
+          "summary": "能说明符号的能指与所指结合是任意的、组合是线条的，用具体语言现象判断任意性与理据性并存的情形。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 8,
+          "minutes": 50,
+          "prereqs": []
+        },
+        {
+          "chapter": "第1章 语言的本质与功能",
+          "title": "语言与言语的区分",
+          "summary": "能区分语言系统的社会性与言语活动的个别性，判断具体材料属于语言层面还是言语层面，并说明二者的依存关系。",
+          "importance": 3,
+          "difficulty": 1,
+          "weight": 7,
+          "minutes": 35,
+          "prereqs": [
+            "语言符号的任意性与线条性"
+          ]
+        },
+        {
+          "chapter": "第1章 语言的本质与功能",
+          "title": "语言的组合与聚合关系",
+          "summary": "能说明组合关系在语序中实现、聚合关系在选择中体现，为具体语言单位列出组合位置与可替换的聚合成员。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 7.5,
+          "minutes": 60,
+          "prereqs": [
+            "语言符号的任意性与线条性"
+          ]
+        },
+        {
+          "chapter": "第2章 语音",
+          "title": "音素的分类与区别特征",
+          "summary": "能按发音部位、发音方法与声带状态描写元音与辅音，用区别特征对若干音素作出区分而不混淆分类标准。",
+          "importance": 2,
+          "difficulty": 1,
+          "weight": 6,
+          "minutes": 35,
+          "prereqs": []
+        },
+        {
+          "chapter": "第2章 语音",
+          "title": "音位与音位变体的关系",
+          "summary": "能说明音位是区别意义的语音单位、变体是同一音位的不同读法，用替换与互补分布判断两个音素是否同一音位。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 7,
+          "minutes": 50,
+          "prereqs": [
+            "音素的分类与区别特征"
+          ]
+        },
+        {
+          "chapter": "第2章 语音",
+          "title": "音节与超音段特征",
+          "summary": "能划分音节并说明声调、重音、语调等超音段成分的作用，判断同一音节在不同语调下产生的意义差别。",
+          "importance": 1,
+          "difficulty": 2,
+          "weight": 4.5,
+          "minutes": 40,
+          "prereqs": [
+            "音素的分类与区别特征"
+          ]
+        },
+        {
+          "chapter": "第3章 词汇与语义",
+          "title": "语素与词根的层级",
+          "summary": "能按能否独立成词与能否再分区分语素、词与短语，指出复合词中词根与词缀的层次并说明其构词方式。",
+          "importance": 2,
+          "difficulty": 1,
+          "weight": 4,
+          "minutes": 30,
+          "prereqs": []
+        },
+        {
+          "chapter": "第3章 词汇与语义",
+          "title": "词义的构成与义项划分",
+          "summary": "能区分概念义与附加义，依据搭配与语境为一个多义词划分义项，说明义项之间的区别特征与概括范围。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5,
+          "minutes": 45,
+          "prereqs": [
+            "语素与词根的层级"
+          ]
+        },
+        {
+          "chapter": "第3章 词汇与语义",
+          "title": "语义场与上下义关系",
+          "summary": "能说明语义场由共同义素聚合而成，判断词语之间的上下义、同义与反义关系，画出简单的语义场结构。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 7,
+          "minutes": 60,
+          "prereqs": [
+            "词义的构成与义项划分"
+          ]
+        },
+        {
+          "chapter": "第3章 词汇与语义",
+          "title": "词义演变的四种类型",
+          "summary": "能说明词义扩大、缩小、转移与色彩变化四种演变结果，用具体词例判断演变类型并说明其使用范围的变化。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 3,
+          "minutes": 25,
+          "prereqs": [
+            "词义的构成与义项划分"
+          ]
+        },
+        {
+          "chapter": "第4章 语法",
+          "title": "语法单位的四级层级",
+          "summary": "能按语素、词、短语、句子四级说明语法单位的组合层级，判断某一单位在具体语境中究竟属于哪一级。",
+          "importance": 2,
+          "difficulty": 1,
+          "weight": 4,
+          "minutes": 30,
+          "prereqs": []
+        },
+        {
+          "chapter": "第4章 语法",
+          "title": "语法范畴与语法手段",
+          "summary": "能说明性、数、格、时、体等语法范畴靠何种手段表达，比较不同语言在使用语序、虚词与形态上的差别。",
+          "importance": 2,
+          "difficulty": 3,
+          "weight": 5,
+          "minutes": 55,
+          "prereqs": [
+            "语法单位的四级层级"
+          ]
+        },
+        {
+          "chapter": "第4章 语法",
+          "title": "句法结构的层次分析",
+          "summary": "能对句子作直接成分分析并画出层次，说明歧义结构的不同切分依据，指出层次切分与语义解释的对应关系。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 7.5,
+          "minutes": 60,
+          "prereqs": [
+            "语法单位的四级层级",
+            "语言的组合与聚合关系"
+          ]
+        },
+        {
+          "chapter": "第5章 文字",
+          "title": "文字的性质与类型",
+          "summary": "能说明文字是记录语言的符号系统，区分表意文字与表音文字，判断某套文字体系记录语言单位的具体方式。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 3,
+          "minutes": 25,
+          "prereqs": []
+        },
+        {
+          "chapter": "第6章 语言的演变与类型",
+          "title": "语言类型分类的依据",
+          "summary": "能按形态特点区分孤立语、黏着语与屈折语，判断给定语言材料所属类型并说明其形态与语序方面特点。",
+          "importance": 1,
+          "difficulty": 2,
+          "weight": 3.5,
+          "minutes": 35,
+          "prereqs": []
+        },
+        {
+          "chapter": "第6章 语言的演变与类型",
+          "title": "语言演变的原因与规律",
+          "summary": "能说明社会交往与语言内部不平衡是演变主因，举例说明语音演变的不整齐性与类推作用的具体表现。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5,
+          "minutes": 45,
+          "prereqs": []
+        },
+        {
+          "chapter": "第6章 语言的演变与类型",
+          "title": "语言接触与借词方式",
+          "summary": "能说明借词、仿译与混合语的产生条件，判断外来成分进入本族语后在语音、语义上所受的改造方式。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 4.5,
+          "minutes": 40,
+          "prereqs": [
+            "语言演变的原因与规律"
+          ]
+        },
+        {
+          "chapter": "第7章 语言与社会",
+          "title": "社会方言与地域方言",
+          "summary": "能区分社会方言与地域方言的形成原因，判断语言变体属于阶层、职业还是地域差异，说明方言与共同语的关系。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5,
+          "minutes": 45,
+          "prereqs": [
+            "语言类型分类的依据"
+          ]
+        },
+        {
+          "chapter": "第7章 语言与社会",
+          "title": "语言规划的规范问题",
+          "summary": "能说明语言规范以约定俗成为基础，判断新词新用法是否应被吸收，说明规范工作与语言发展之间的关系。",
+          "importance": 1,
+          "difficulty": 2,
+          "weight": 3.5,
+          "minutes": 35,
+          "prereqs": [
+            "社会方言与地域方言"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "大学写作",
+      "points": [
+        {
+          "chapter": "第1章 写作的准备与积累",
+          "title": "写作素材的积累途径",
+          "summary": "能说明观察、阅读与调查三类积累方式的作用，建立可检索的素材分类，说明素材如何转化为可用的写作材料。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 5,
+          "minutes": 25,
+          "prereqs": []
+        },
+        {
+          "chapter": "第2章 立意与构思",
+          "title": "主题提炼与中心句确定",
+          "summary": "能从材料中提炼出单一明确的主题，写出统摄全文的中心句，判断中心句能否支撑全文并避免多中心并列。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 8,
+          "minutes": 50,
+          "prereqs": [
+            "写作素材的积累途径"
+          ]
+        },
+        {
+          "chapter": "第2章 立意与构思",
+          "title": "提纲的层级与展开",
+          "summary": "能按总—分—总的要求列出三级提纲，说明各部分的分论点与材料对应关系，判断提纲是否交叉重复或有遗漏。",
+          "importance": 1,
+          "difficulty": 2,
+          "weight": 5,
+          "minutes": 40,
+          "prereqs": [
+            "主题提炼与中心句确定"
+          ]
+        },
+        {
+          "chapter": "第3章 材料与结构",
+          "title": "材料的选择与剪裁",
+          "summary": "能按典型、真实、切题三条标准筛选材料，说明详写与略写的取舍依据，指出材料堆砌与脱离主题的具体表现。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5.5,
+          "minutes": 45,
+          "prereqs": [
+            "主题提炼与中心句确定"
+          ]
+        },
+        {
+          "chapter": "第3章 材料与结构",
+          "title": "开头结尾的常见方式",
+          "summary": "能列举开门见山、设问、场景切入等开头与总结、呼应、留白等结尾方式，判断具体文章的首尾是否互相呼应。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 4.5,
+          "minutes": 30,
+          "prereqs": [
+            "提纲的层级与展开"
+          ]
+        },
+        {
+          "chapter": "第3章 材料与结构",
+          "title": "段落之间的衔接与过渡",
+          "summary": "能说明段落的单一性与完整性，使用关联词、过渡句与照应句缝合段落，判断段落之间是否存在逻辑上的断裂。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5,
+          "minutes": 40,
+          "prereqs": [
+            "提纲的层级与展开"
+          ]
+        },
+        {
+          "chapter": "第4章 语言与表达",
+          "title": "遣词造句的准确与简洁",
+          "summary": "能通过替换比较选出贴切的动词与限定语，删去冗余修饰与重复表述，判断句子是否合乎搭配习惯与逻辑。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 7.5,
+          "minutes": 50,
+          "prereqs": []
+        },
+        {
+          "chapter": "第4章 语言与表达",
+          "title": "比喻排比等辞格运用",
+          "summary": "能说明比喻的本体喻体对应、排比的结构一致要求，判断辞格使用是否新鲜贴切，纠正生硬堆砌的用法。",
+          "importance": 2,
+          "difficulty": 1,
+          "weight": 5,
+          "minutes": 30,
+          "prereqs": [
+            "遣词造句的准确与简洁"
+          ]
+        },
+        {
+          "chapter": "第5章 记叙与描写",
+          "title": "叙述人称与视角选择",
+          "summary": "能区分第一、第三人称的限知与全知效果，按表达目的选择叙述视角，判断视角在同一篇文章中是否前后一致。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 7,
+          "minutes": 45,
+          "prereqs": []
+        },
+        {
+          "chapter": "第5章 记叙与描写",
+          "title": "细节描写的作用与写法",
+          "summary": "能选取有表现力的动作、语言与环境细节，说明细节对人物与氛围的支撑作用，删去空洞的概括性形容。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 7,
+          "minutes": 45,
+          "prereqs": [
+            "叙述人称与视角选择"
+          ]
+        },
+        {
+          "chapter": "第5章 记叙与描写",
+          "title": "抒情与议论的配合",
+          "summary": "能说明抒情需要依托具体人事、议论需要落在形象上，判断抒情段落是否空泛，调整叙议比例使情感有据。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 5,
+          "minutes": 30,
+          "prereqs": [
+            "细节描写的作用与写法"
+          ]
+        },
+        {
+          "chapter": "第6章 议论与说明",
+          "title": "议论文论点论据论证",
+          "summary": "能提出可争论的中心论点，配置事实与理论两类论据，写出完整论证链条，识别论点转移与论据不足的毛病。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 8,
+          "minutes": 60,
+          "prereqs": [
+            "段落之间的衔接与过渡"
+          ]
+        },
+        {
+          "chapter": "第6章 议论与说明",
+          "title": "说明文顺序与方法选择",
+          "summary": "能按对象特点选择时间、空间或逻辑顺序，搭配举例、比较、分类等说明方法，判断说明是否清楚准确。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5,
+          "minutes": 40,
+          "prereqs": []
+        },
+        {
+          "chapter": "第7章 应用文写作",
+          "title": "应用文的格式规范",
+          "summary": "能按通知、申请、总结等文种的要求写出标题、称谓、正文与落款，判断常用应用文的格式与用语是否规范。",
+          "importance": 2,
+          "difficulty": 1,
+          "weight": 5.5,
+          "minutes": 30,
+          "prereqs": []
+        },
+        {
+          "chapter": "第8章 修改与评改",
+          "title": "文章的修改与润色",
+          "summary": "能按立意、结构、语言三个层次逐轮修改，标出需要增删改的位置并说明理由，使文章逻辑更紧、表达更准。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 7,
+          "minutes": 55,
+          "prereqs": [
+            "遣词造句的准确与简洁"
+          ]
+        },
+        {
+          "chapter": "第8章 修改与评改",
+          "title": "考场作文的时间分配",
+          "summary": "能按审题、列纲、成文、检查四段分配限时写作的分钟数，判断时间失控的环节并说明压缩与保底的取舍。",
+          "importance": 2,
+          "difficulty": 3,
+          "weight": 5,
+          "minutes": 55,
+          "prereqs": [
+            "议论文论点论据论证"
+          ]
+        },
+        {
+          "chapter": "第8章 修改与评改",
+          "title": "写作常见的逻辑谬误",
+          "summary": "能识别以偏概全、因果倒置、循环论证与诉诸情感等常见谬误，指出具体语句的推理漏洞并给出修改方案。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5,
+          "minutes": 40,
+          "prereqs": [
+            "议论文论点论据论证"
+          ]
+        }
+      ]
+    }
+  ]
+}

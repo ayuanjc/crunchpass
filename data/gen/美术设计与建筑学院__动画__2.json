@@ -1,0 +1,459 @@
+{
+  "college": "美术设计与建筑学院",
+  "major": "动画",
+  "batch": 2,
+  "courses": [
+    {
+      "name": "AIGC辅助设计",
+      "points": [
+        {
+          "chapter": "第1章 生成式模型的工作机制",
+          "title": "扩散模型的去噪生成过程",
+          "summary": "能说明扩散模型从随机噪声逐步去噪成图的基本过程，判断一次生成所处阶段，并指出步数不足与过量的画面差异。",
+          "importance": 2,
+          "difficulty": 3,
+          "weight": 5,
+          "minutes": 60,
+          "prereqs": []
+        },
+        {
+          "chapter": "第1章 生成式模型的工作机制",
+          "title": "隐空间与分辨率的关系",
+          "summary": "能说明隐空间压缩对生成速度与细节的影响，判断同一提示在不同分辨率下的出图差异，并指出放大后细节丢失的原因。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 3,
+          "minutes": 35,
+          "prereqs": [
+            "扩散模型的去噪生成过程"
+          ]
+        },
+        {
+          "chapter": "第1章 生成式模型的工作机制",
+          "title": "训练数据与风格偏置",
+          "summary": "能说明训练数据的分布如何造成模型的风格偏好，判断某类题材出图偏差的来源，并指出用提示词校正偏置的局限。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 3,
+          "minutes": 30,
+          "prereqs": []
+        },
+        {
+          "chapter": "第1章 生成式模型的工作机制",
+          "title": "生成结果的随机性来源",
+          "summary": "能说明初始噪声与采样路径如何导致同一提示出图不同，判断结果差异是否来自种子，并指出可复现生成需要固定的条件。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5,
+          "minutes": 45,
+          "prereqs": [
+            "扩散模型的去噪生成过程"
+          ]
+        },
+        {
+          "chapter": "第2章 提示词结构与语义控制",
+          "title": "提示词的权重与结构",
+          "summary": "能按主体环境风格画质分层组织提示词并标注权重，判断一段提示的语义是否冲突，并指出词序对出图结果的影响。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 8,
+          "minutes": 60,
+          "prereqs": []
+        },
+        {
+          "chapter": "第2章 提示词结构与语义控制",
+          "title": "正向与负向提示的作用",
+          "summary": "能说明负向提示如何抑制不想要的元素，判断一组正负提示是否互补，并指出负向词堆砌导致画面变差的原因。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 8,
+          "minutes": 55,
+          "prereqs": [
+            "提示词的权重与结构"
+          ]
+        },
+        {
+          "chapter": "第2章 提示词结构与语义控制",
+          "title": "镜头与构图的语汇描述",
+          "summary": "能用景别视角镜头类型等摄影语汇描述画面，判断提示词是否足以约束构图，并指出缺少机位描述时的构图漂移。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5,
+          "minutes": 50,
+          "prereqs": [
+            "提示词的权重与结构"
+          ]
+        },
+        {
+          "chapter": "第2章 提示词结构与语义控制",
+          "title": "风格词与时代标签的区分",
+          "summary": "能区分画派风格媒介质感与年代标签三类词汇，判断一组风格词是否互相矛盾，并指出混用造成的风格混杂。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 3,
+          "minutes": 30,
+          "prereqs": [
+            "提示词的权重与结构"
+          ]
+        },
+        {
+          "chapter": "第3章 生成工具与参数调节",
+          "title": "采样步数与出图质量",
+          "summary": "能说明采样步数与细节收敛的关系，判断给定步数下画面是否已稳定，并指出步数过高的收益递减与时间成本。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5,
+          "minutes": 60,
+          "prereqs": []
+        },
+        {
+          "chapter": "第3章 生成工具与参数调节",
+          "title": "引导强度对服从度的影响",
+          "summary": "能说明引导强度对提示服从度与画面自然度的权衡，判断强度过高造成的过饱和与构图僵硬，并指出合适的调节区间。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 8,
+          "minutes": 60,
+          "prereqs": [
+            "采样步数与出图质量"
+          ]
+        },
+        {
+          "chapter": "第3章 生成工具与参数调节",
+          "title": "随机种子与结果复现",
+          "summary": "能说明固定种子对复现同一结果的作用，判断两次生成结果不同是否由种子变化引起，并指出模型版本对复现的影响。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 3,
+          "minutes": 35,
+          "prereqs": [
+            "采样步数与出图质量"
+          ]
+        },
+        {
+          "chapter": "第3章 生成工具与参数调节",
+          "title": "模型与微调模型的选用",
+          "summary": "能区分基础模型与风格微调模型的能力边界，判断某类题材该选哪种模型，并指出混用模型权重造成的画面异常。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 3,
+          "minutes": 30,
+          "prereqs": []
+        },
+        {
+          "chapter": "第4章 参考图与结构条件控制",
+          "title": "参考图与图像提示",
+          "summary": "能说明参考图在风格与内容上对生成结果的约束，判断参考权重过高或过低的表现，并指出参考图与提示冲突时的取舍。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 8,
+          "minutes": 55,
+          "prereqs": []
+        },
+        {
+          "chapter": "第4章 参考图与结构条件控制",
+          "title": "线稿姿态与深度条件",
+          "summary": "能说明线稿姿态与深度图作为结构条件如何固定构图，判断一组条件图是否足以控制人物动作，并指出条件过强导致的僵硬。",
+          "importance": 2,
+          "difficulty": 3,
+          "weight": 5,
+          "minutes": 65,
+          "prereqs": [
+            "参考图与图像提示"
+          ]
+        },
+        {
+          "chapter": "第4章 参考图与结构条件控制",
+          "title": "区域分割与版面控制",
+          "summary": "能用区域分割把画面划分为若干控制区并分别设定内容，判断版面分配是否均衡，并指出区域边界处理不当产生的接缝。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5,
+          "minutes": 55,
+          "prereqs": [
+            "线稿姿态与深度条件"
+          ]
+        },
+        {
+          "chapter": "第5章 局部重绘与一致性控制",
+          "title": "局部重绘与蒙版边界",
+          "summary": "能说明局部重绘只修改蒙版区域的机制，判断蒙版边界羽化是否合适，并指出重绘区域与原图光影不一致的原因。",
+          "importance": 2,
+          "difficulty": 1,
+          "weight": 5,
+          "minutes": 35,
+          "prereqs": [
+            "参考图与图像提示"
+          ]
+        },
+        {
+          "chapter": "第5章 局部重绘与一致性控制",
+          "title": "角色形象的多图一致性",
+          "summary": "能通过固定角色设定与参考图保持多张出图的人物一致，判断一组图中五官服饰是否漂移，并指出保持一致的关键条件。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 8,
+          "minutes": 70,
+          "prereqs": [
+            "局部重绘与蒙版边界"
+          ]
+        },
+        {
+          "chapter": "第6章 设计工作流与成果交付",
+          "title": "生成素材的筛选与迭代",
+          "summary": "能按可用性对批量出图做初筛并记录有效提示，判断一张图该保留修改还是弃用，并说明迭代时只改一个变量的意义。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5,
+          "minutes": 45,
+          "prereqs": []
+        },
+        {
+          "chapter": "第6章 设计工作流与成果交付",
+          "title": "出图结果的交付与归档",
+          "summary": "能按项目要求整理出图并记录提示参数与版本，判断一组交付文件是否可追溯复现，并指出缺记录造成的返工风险。",
+          "importance": 2,
+          "difficulty": 1,
+          "weight": 5,
+          "minutes": 30,
+          "prereqs": [
+            "生成素材的筛选与迭代"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "数字绘画",
+      "points": [
+        {
+          "chapter": "第1章 数字绘画软硬件基础",
+          "title": "位图与矢量的适用场景",
+          "summary": "能说明位图与矢量在缩放与文件结构上的差别，判断某类素材该用哪种格式绘制，并指出混用造成的锯齿或体积膨胀。",
+          "importance": 2,
+          "difficulty": 1,
+          "weight": 5,
+          "minutes": 30,
+          "prereqs": []
+        },
+        {
+          "chapter": "第1章 数字绘画软硬件基础",
+          "title": "画布分辨率与色彩模式",
+          "summary": "能按输出用途设定画布尺寸与分辨率，判断印刷与屏幕显示该选哪种色彩模式，并指出分辨率不足导致的模糊。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 2.5,
+          "minutes": 25,
+          "prereqs": [
+            "位图与矢量的适用场景"
+          ]
+        },
+        {
+          "chapter": "第1章 数字绘画软硬件基础",
+          "title": "数位板压感与倾斜识别",
+          "summary": "能说明压感级别与倾斜识别如何影响笔触粗细和浓淡，判断压感曲线设置是否合适，并指出压感失灵时的排查方向。",
+          "importance": 2,
+          "difficulty": 1,
+          "weight": 5,
+          "minutes": 30,
+          "prereqs": []
+        },
+        {
+          "chapter": "第1章 数字绘画软硬件基础",
+          "title": "快捷键与工作区配置",
+          "summary": "能按绘制习惯配置画笔图层变换等常用快捷键与面板布局，判断工作区是否减少操作中断，并指出面板遮挡画面的问题。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 2.5,
+          "minutes": 20,
+          "prereqs": []
+        },
+        {
+          "chapter": "第2章 笔刷与笔触表现",
+          "title": "笔刷的流量与不透明度",
+          "summary": "能区分不透明度与流量在叠加时的不同表现，判断同一笔触该调哪一个参数，并指出两者混用造成的色块断层。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 8,
+          "minutes": 50,
+          "prereqs": [
+            "数位板压感与倾斜识别"
+          ]
+        },
+        {
+          "chapter": "第2章 笔刷与笔触表现",
+          "title": "硬边与软边的过渡控制",
+          "summary": "能通过笔刷硬度与压感控制边缘的虚实过渡，判断一处转折该用硬边还是软边收口，并指出过渡生硬的原因。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5,
+          "minutes": 45,
+          "prereqs": [
+            "笔刷的流量与不透明度"
+          ]
+        },
+        {
+          "chapter": "第2章 笔刷与笔触表现",
+          "title": "自定义笔刷与纹理导入",
+          "summary": "能说明笔尖形状散布与纹理对笔触的影响，判断一款自制笔刷适合表现何种材质，并指出纹理分辨率不足的重复感。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5,
+          "minutes": 55,
+          "prereqs": [
+            "笔刷的流量与不透明度"
+          ]
+        },
+        {
+          "chapter": "第2章 笔刷与笔触表现",
+          "title": "线条的粗细与节奏",
+          "summary": "能按结构转折安排线条的粗细与穿插，判断一组线稿的节奏是否有主次，并指出线宽均匀造成的平板感。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 2.5,
+          "minutes": 35,
+          "prereqs": [
+            "硬边与软边的过渡控制"
+          ]
+        },
+        {
+          "chapter": "第3章 图层与蒙版",
+          "title": "图层顺序与分组管理",
+          "summary": "能按前后关系安排图层顺序并分组命名，判断一张画的层结构是否便于修改，并指出层序错误造成的遮挡错误。",
+          "importance": 2,
+          "difficulty": 1,
+          "weight": 5,
+          "minutes": 30,
+          "prereqs": []
+        },
+        {
+          "chapter": "第3章 图层与蒙版",
+          "title": "混合模式的叠加效果",
+          "summary": "能说明正片叠底滤色叠加等常用混合模式的运算方向，判断某一层该用哪种模式提亮或压暗，并指出模式滥用导致的灰浊。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 8,
+          "minutes": 55,
+          "prereqs": [
+            "图层顺序与分组管理"
+          ]
+        },
+        {
+          "chapter": "第3章 图层与蒙版",
+          "title": "蒙版与剪贴蒙版的用法",
+          "summary": "能用图层蒙版做非破坏性遮挡与剪贴蒙版限定绘制范围，判断两种蒙版的适用场合，并指出直接擦除难以回退的问题。",
+          "importance": 2,
+          "difficulty": 3,
+          "weight": 5,
+          "minutes": 60,
+          "prereqs": [
+            "混合模式的叠加效果"
+          ]
+        },
+        {
+          "chapter": "第3章 图层与蒙版",
+          "title": "图层样式与发光描边",
+          "summary": "能说明描边投影与内发光样式的参数含义，判断一处特效该用样式还是手绘，并指出样式叠加造成的边缘发脏。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 2.5,
+          "minutes": 30,
+          "prereqs": [
+            "混合模式的叠加效果"
+          ]
+        },
+        {
+          "chapter": "第4章 明暗与体积塑造",
+          "title": "三大面与五调子的判断",
+          "summary": "能按受光情况把形体分为亮面灰面暗面并辨别高光反光与投影，判断一张画的明暗层次是否完整，并指出缺失的调子。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 8,
+          "minutes": 55,
+          "prereqs": []
+        },
+        {
+          "chapter": "第4章 明暗与体积塑造",
+          "title": "光源方向与投影形状",
+          "summary": "能根据主光方向推断投影的落点与长短，判断画面中各物体投影是否统一，并指出多光源造成的光影矛盾。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5,
+          "minutes": 50,
+          "prereqs": [
+            "三大面与五调子的判断"
+          ]
+        },
+        {
+          "chapter": "第4章 明暗与体积塑造",
+          "title": "边缘虚实与体积强化",
+          "summary": "能通过转折处的虚实处理强化形体体积，判断哪些边缘该虚化后退哪些该实化前推，并指出全画同等清晰的问题。",
+          "importance": 2,
+          "difficulty": 3,
+          "weight": 5,
+          "minutes": 60,
+          "prereqs": [
+            "三大面与五调子的判断"
+          ]
+        },
+        {
+          "chapter": "第4章 明暗与体积塑造",
+          "title": "环境光与反射光的补充",
+          "summary": "能说明环境光与反射光如何进入暗部并改变其色相，判断暗部是否闷死，并指出补光过度造成的对比削弱。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 2.5,
+          "minutes": 35,
+          "prereqs": [
+            "光源方向与投影形状"
+          ]
+        },
+        {
+          "chapter": "第5章 色彩与色调控制",
+          "title": "色相明度饱和度的调配",
+          "summary": "能在色相明度饱和度三个维度上调色并说明各自作用，判断一处偏色该调哪个维度，并指出只调明度造成的脏色。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 8,
+          "minutes": 55,
+          "prereqs": []
+        },
+        {
+          "chapter": "第5章 色彩与色调控制",
+          "title": "冷暖对比与色调统一",
+          "summary": "能说明冷暖对比如何建立空间与情绪，判断一张画的色调是否统一，并指出局部高饱和色破坏整体关系的原因。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 8,
+          "minutes": 65,
+          "prereqs": [
+            "色相明度饱和度的调配"
+          ]
+        },
+        {
+          "chapter": "第6章 材质质感与完稿推进",
+          "title": "金属与布料的质感区别",
+          "summary": "能说明金属的高对比反射与布料的柔和漫反射差别，判断同一光源下两种材质的高光形态，并指出质感画反的表现。",
+          "importance": 2,
+          "difficulty": 3,
+          "weight": 5,
+          "minutes": 65,
+          "prereqs": [
+            "三大面与五调子的判断"
+          ]
+        },
+        {
+          "chapter": "第6章 材质质感与完稿推进",
+          "title": "从色稿到完稿的推进",
+          "summary": "能按草稿线稿铺色塑造细化的顺序推进一张画，判断各阶段该停在哪一步，并指出过早抠细节导致的返工。",
+          "importance": 1,
+          "difficulty": 2,
+          "weight": 2.5,
+          "minutes": 60,
+          "prereqs": [
+            "冷暖对比与色调统一"
+          ]
+        }
+      ]
+    }
+  ]
+}

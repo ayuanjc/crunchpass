@@ -1,0 +1,618 @@
+{
+  "college": "商学院",
+  "major": "财务管理",
+  "batch": 4,
+  "courses": [
+    {
+      "name": "高级财务管理",
+      "points": [
+        {
+          "chapter": "第1章 高级财务管理导论",
+          "title": "高级财务管理的理论框架",
+          "summary": "能说明高级财务管理在并购、集团、国际与风险管理等专题上的研究范围，区分它与中级财务管理的分工。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 2.5,
+          "minutes": 25,
+          "prereqs": []
+        },
+        {
+          "chapter": "第2章 财务战略与价值管理",
+          "title": "价值创造与经济增加值管理",
+          "summary": "能把经济增加值分解为投入资本回报率与资本成本之差，判断各业务单元的价值创造能力与实际贡献。",
+          "importance": 2,
+          "difficulty": 1,
+          "weight": 4.2,
+          "minutes": 30,
+          "prereqs": []
+        },
+        {
+          "chapter": "第2章 财务战略与价值管理",
+          "title": "实物期权与战略投资决策",
+          "summary": "能识别项目中延迟、扩张与放弃期权所包含的价值，说明传统净现值法在战略投资上的低估原因。",
+          "importance": 1,
+          "difficulty": 3,
+          "weight": 4.2,
+          "minutes": 65,
+          "prereqs": [
+            "价值创造与经济增加值管理"
+          ]
+        },
+        {
+          "chapter": "第3章 企业并购",
+          "title": "并购的类型与动因",
+          "summary": "能区分横向、纵向与混合并购的动因差异，判断并购通过协同效应与市场势力创造价值的路径。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 6.7,
+          "minutes": 40,
+          "prereqs": []
+        },
+        {
+          "chapter": "第3章 企业并购",
+          "title": "目标企业估值与并购定价",
+          "summary": "能用贴现法与可比交易法确定并购价格区间，说明控制权溢价与协同效应在定价中的体现方式。",
+          "importance": 2,
+          "difficulty": 3,
+          "weight": 5.9,
+          "minutes": 75,
+          "prereqs": [
+            "并购的类型与动因"
+          ]
+        },
+        {
+          "chapter": "第3章 企业并购",
+          "title": "并购支付方式与融资安排",
+          "summary": "能比较现金、换股与混合支付对并购方资本结构与控制权的影响，判断支付方式的选择依据。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5,
+          "minutes": 45,
+          "prereqs": [
+            "目标企业估值与并购定价"
+          ]
+        },
+        {
+          "chapter": "第3章 企业并购",
+          "title": "并购后的整合管理",
+          "summary": "能识别战略、组织、文化与业务整合中的关键风险，提出并购后整合阶段的管控重点与推进节奏。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 4.2,
+          "minutes": 35,
+          "prereqs": [
+            "并购支付方式与融资安排"
+          ]
+        },
+        {
+          "chapter": "第4章 企业重组与破产",
+          "title": "企业重组的方式与程序",
+          "summary": "能区分资产重组、债务重组与股权重组的实现方式，说明重组方案的决策程序与信息披露要求。",
+          "importance": 2,
+          "difficulty": 1,
+          "weight": 4.2,
+          "minutes": 25,
+          "prereqs": []
+        },
+        {
+          "chapter": "第4章 企业重组与破产",
+          "title": "财务困境与破产重整",
+          "summary": "能判断企业陷入财务困境的早期信号，说明重整、和解与清算三种出路在债权人利益上的差别。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 6.7,
+          "minutes": 50,
+          "prereqs": [
+            "企业重组的方式与程序"
+          ]
+        },
+        {
+          "chapter": "第5章 企业集团财务管理",
+          "title": "企业集团的财务体制",
+          "summary": "能比较集权、分权与混合型财务体制的适用条件，说明集团对子公司资金与投资权限的配置原则。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5,
+          "minutes": 55,
+          "prereqs": []
+        },
+        {
+          "chapter": "第5章 企业集团财务管理",
+          "title": "内部资本市场与资金集中管理",
+          "summary": "能说明资金集中管理在降低融资成本与提高资金效率上的作用，判断其可能引发的代理问题。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 4.2,
+          "minutes": 30,
+          "prereqs": [
+            "企业集团的财务体制"
+          ]
+        },
+        {
+          "chapter": "第6章 国际财务管理",
+          "title": "外汇风险的类型与防范",
+          "summary": "能区分交易风险、折算风险与经济风险，选择远期与期权等工具对冲汇率变动对现金流的影响。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 6.7,
+          "minutes": 40,
+          "prereqs": []
+        },
+        {
+          "chapter": "第6章 国际财务管理",
+          "title": "国际筹资与国际投资决策",
+          "summary": "能说明跨国筹资在币种选择与资本成本上的特殊考虑，判断汇率与政治风险对项目评价的调整方式。",
+          "importance": 2,
+          "difficulty": 3,
+          "weight": 5.9,
+          "minutes": 85,
+          "prereqs": [
+            "外汇风险的类型与防范"
+          ]
+        },
+        {
+          "chapter": "第7章 金融衍生工具与风险管理",
+          "title": "金融衍生工具在风险管理中的运用",
+          "summary": "能说明远期、期货、期权与互换的损益结构，判断套期保值与投机在风险敞口方向上的差别。",
+          "importance": 2,
+          "difficulty": 3,
+          "weight": 5.9,
+          "minutes": 95,
+          "prereqs": []
+        },
+        {
+          "chapter": "第7章 金融衍生工具与风险管理",
+          "title": "套期保值的有效性评价与会计处理",
+          "summary": "能判断套期关系成立的有效性条件，说明公允价值套期与现金流量套期在会计处理上的差别。",
+          "importance": 1,
+          "difficulty": 2,
+          "weight": 5,
+          "minutes": 45,
+          "prereqs": [
+            "金融衍生工具在风险管理中的运用"
+          ]
+        },
+        {
+          "chapter": "第8章 私募股权与风险投资",
+          "title": "私募股权与风险投资的运作",
+          "summary": "能说明募资、投资、管理与退出四个环节的运作要点，比较上市、股权转让与回购等退出方式的收益。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 4.2,
+          "minutes": 35,
+          "prereqs": []
+        },
+        {
+          "chapter": "第9章 企业价值评估",
+          "title": "企业价值评估的现金流量折现法",
+          "summary": "能用企业自由现金流与加权平均资本成本折现估算企业价值，说明永续期假设对估值结果的影响。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 7.8,
+          "minutes": 65,
+          "prereqs": []
+        },
+        {
+          "chapter": "第9章 企业价值评估",
+          "title": "相对价值法与乘数选择",
+          "summary": "能选择可比公司并调整市盈率、市净率等乘数，说明乘数法的适用前提与结果出现偏差的来源。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5,
+          "minutes": 50,
+          "prereqs": [
+            "企业价值评估的现金流量折现法"
+          ]
+        },
+        {
+          "chapter": "第10章 财务预警与危机管理",
+          "title": "财务预警体系的构建",
+          "summary": "能选择预警指标并确定合理阈值，说明单变量模型与多变量模型在预测财务危机上的适用与局限。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 6.7,
+          "minutes": 55,
+          "prereqs": []
+        }
+      ]
+    },
+    {
+      "name": "金融学",
+      "points": [
+        {
+          "chapter": "第1章 货币与信用",
+          "title": "货币的职能与货币制度",
+          "summary": "能说明货币在交易媒介、价值尺度与贮藏手段上的职能，判断不同货币制度下本位确定与发行准备的差别。",
+          "importance": 2,
+          "difficulty": 1,
+          "weight": 4.5,
+          "minutes": 25,
+          "prereqs": []
+        },
+        {
+          "chapter": "第1章 货币与信用",
+          "title": "信用的形式与信用工具",
+          "summary": "能区分商业信用、银行信用与国家信用的特点，说明信用工具在期限、流动性与风险上的差别。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 2.7,
+          "minutes": 30,
+          "prereqs": []
+        },
+        {
+          "chapter": "第2章 金融体系与金融机构",
+          "title": "金融机构体系的构成",
+          "summary": "能说明中央银行、商业银行与非银行金融机构的职能分工，判断各类机构在金融体系中所处的位置。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 2.7,
+          "minutes": 35,
+          "prereqs": []
+        },
+        {
+          "chapter": "第3章 利率与利率决定",
+          "title": "利率的种类与到期收益率",
+          "summary": "能区分名义利率与实际利率、单利与复利，计算到期收益率并说明其与票面利率出现差异的原因。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 7.2,
+          "minutes": 40,
+          "prereqs": []
+        },
+        {
+          "chapter": "第3章 利率与利率决定",
+          "title": "利率决定理论与利率结构",
+          "summary": "能用可贷资金理论与流动性偏好理论解释利率变动，说明期限结构与风险结构对利率差异的影响。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 8.2,
+          "minutes": 65,
+          "prereqs": [
+            "利率的种类与到期收益率"
+          ]
+        },
+        {
+          "chapter": "第4章 金融市场",
+          "title": "货币市场与资本市场的比较",
+          "summary": "能比较货币市场与资本市场在期限、工具与参与者上的差别，判断企业短期与长期融资的渠道选择。",
+          "importance": 1,
+          "difficulty": 2,
+          "weight": 3.6,
+          "minutes": 45,
+          "prereqs": []
+        },
+        {
+          "chapter": "第4章 金融市场",
+          "title": "金融市场的有效性",
+          "summary": "能说明弱式、半强式与强式有效市场假说的检验含义，判断公开信息能否支持持续获得超额收益。",
+          "importance": 2,
+          "difficulty": 3,
+          "weight": 6.3,
+          "minutes": 75,
+          "prereqs": [
+            "货币市场与资本市场的比较"
+          ]
+        },
+        {
+          "chapter": "第5章 商业银行",
+          "title": "商业银行的业务与经营原则",
+          "summary": "能区分商业银行的负债业务、资产业务与中间业务，说明盈利性、流动性与安全性之间的权衡。",
+          "importance": 1,
+          "difficulty": 2,
+          "weight": 3.6,
+          "minutes": 50,
+          "prereqs": []
+        },
+        {
+          "chapter": "第5章 商业银行",
+          "title": "商业银行的信用创造过程",
+          "summary": "能推导存款乘数并计算派生存款总额，说明法定准备金率与现金漏损率对信用创造能力的削弱。",
+          "importance": 2,
+          "difficulty": 3,
+          "weight": 6.3,
+          "minutes": 85,
+          "prereqs": [
+            "商业银行的业务与经营原则"
+          ]
+        },
+        {
+          "chapter": "第5章 商业银行",
+          "title": "商业银行的风险与资产负债管理",
+          "summary": "能识别信用风险、流动性风险与利率风险的表现，说明缺口管理在利率变动时的调整思路。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5.4,
+          "minutes": 55,
+          "prereqs": [
+            "商业银行的业务与经营原则"
+          ]
+        },
+        {
+          "chapter": "第6章 中央银行与货币政策",
+          "title": "中央银行的职能与货币政策工具",
+          "summary": "能比较存款准备金率、再贴现与公开市场操作的传导机制，判断其对基础货币与货币供给的影响。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 7.2,
+          "minutes": 40,
+          "prereqs": []
+        },
+        {
+          "chapter": "第6章 中央银行与货币政策",
+          "title": "货币政策的目标与传导机制",
+          "summary": "能说明货币政策的最终目标与中介目标的关系，分析信贷渠道与利率渠道在传导中的时滞与阻塞。",
+          "importance": 2,
+          "difficulty": 3,
+          "weight": 6.3,
+          "minutes": 95,
+          "prereqs": [
+            "中央银行的职能与货币政策工具"
+          ]
+        },
+        {
+          "chapter": "第7章 货币供求与通货膨胀",
+          "title": "货币需求理论与影响因素",
+          "summary": "能比较交易性货币需求与资产性货币需求的决定因素，说明收入与利率变动对货币需求量的影响方向。",
+          "importance": 2,
+          "difficulty": 3,
+          "weight": 6.3,
+          "minutes": 65,
+          "prereqs": []
+        },
+        {
+          "chapter": "第7章 货币供求与通货膨胀",
+          "title": "货币供给与货币乘数",
+          "summary": "能写出货币乘数的构成并计算货币供给量，说明基础货币变动经乘数放大后的效果及其限制条件。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 8.1,
+          "minutes": 75,
+          "prereqs": [
+            "货币需求理论与影响因素"
+          ]
+        },
+        {
+          "chapter": "第7章 货币供求与通货膨胀",
+          "title": "通货膨胀的成因与治理",
+          "summary": "能区分需求拉上与成本推动型通胀的形成机制，判断紧缩性货币政策与收入政策在治理中的适用。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 7.2,
+          "minutes": 45,
+          "prereqs": [
+            "货币需求理论与影响因素"
+          ]
+        },
+        {
+          "chapter": "第8章 汇率与国际金融",
+          "title": "汇率标价与汇率制度",
+          "summary": "能说明直接标价法与间接标价法的换算，比较固定汇率与浮动汇率制度在调节国际收支上的差别。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5.4,
+          "minutes": 50,
+          "prereqs": []
+        },
+        {
+          "chapter": "第8章 汇率与国际金融",
+          "title": "国际收支与国际储备",
+          "summary": "能判断国际收支平衡表各项目的借贷方向，说明国际储备变动与汇率稳定之间的相互关系。",
+          "importance": 1,
+          "difficulty": 2,
+          "weight": 3.6,
+          "minutes": 55,
+          "prereqs": [
+            "汇率标价与汇率制度"
+          ]
+        },
+        {
+          "chapter": "第9章 金融风险与金融监管",
+          "title": "金融风险与金融监管",
+          "summary": "能识别系统性风险与个体风险的表现，说明资本充足率与存款保险制度在维护金融稳定中的作用。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5.4,
+          "minutes": 40,
+          "prereqs": []
+        }
+      ]
+    },
+    {
+      "name": "证券投资学",
+      "points": [
+        {
+          "chapter": "第1章 证券投资工具",
+          "title": "股票的种类与股东权利",
+          "summary": "能区分普通股与优先股在表决权、股利分配与剩余财产分配上的差别，判断股东权利的实际含义。",
+          "importance": 2,
+          "difficulty": 1,
+          "weight": 4.6,
+          "minutes": 25,
+          "prereqs": []
+        },
+        {
+          "chapter": "第1章 证券投资工具",
+          "title": "债券的要素与种类",
+          "summary": "能说明债券的面值、票面利率与偿还期限等要素，区分政府债券、金融债券与公司债券的风险特征。",
+          "importance": 2,
+          "difficulty": 1,
+          "weight": 4.6,
+          "minutes": 30,
+          "prereqs": []
+        },
+        {
+          "chapter": "第1章 证券投资工具",
+          "title": "衍生工具与证券投资基金",
+          "summary": "能区分期货、期权与可转换债券的损益特征，说明开放式与封闭式基金在份额与定价方式上的差别。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 2.8,
+          "minutes": 35,
+          "prereqs": []
+        },
+        {
+          "chapter": "第2章 证券市场与交易制度",
+          "title": "证券发行制度与交易机制",
+          "summary": "能比较注册制与核准制的审核重点，说明集合竞价、连续竞价与做市商制度在价格形成上的差别。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 2.8,
+          "minutes": 25,
+          "prereqs": []
+        },
+        {
+          "chapter": "第2章 证券市场与交易制度",
+          "title": "证券价格指数与除权除息",
+          "summary": "能计算加权股价指数并处理除权除息后的价格调整，判断指数变动是否真实反映市场整体涨跌。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5.6,
+          "minutes": 40,
+          "prereqs": []
+        },
+        {
+          "chapter": "第3章 证券投资的收益与风险",
+          "title": "持有期收益率与到期收益率",
+          "summary": "能计算股票持有期收益率与债券到期收益率，说明复利计息与再投资假设对收益率结果的影响。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 7.4,
+          "minutes": 45,
+          "prereqs": [
+            "证券价格指数与除权除息"
+          ]
+        },
+        {
+          "chapter": "第3章 证券投资的收益与风险",
+          "title": "风险的分解与贝塔系数",
+          "summary": "能分解总风险为系统性风险与非系统性风险，用贝塔系数衡量单只证券对市场波动的敏感程度。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 8.3,
+          "minutes": 65,
+          "prereqs": []
+        },
+        {
+          "chapter": "第4章 投资组合理论",
+          "title": "投资组合的收益与风险",
+          "summary": "能计算两种资产组合的期望收益与标准差，说明相关系数对组合风险分散效果的制约关系。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 8.3,
+          "minutes": 75,
+          "prereqs": [
+            "风险的分解与贝塔系数"
+          ]
+        },
+        {
+          "chapter": "第4章 投资组合理论",
+          "title": "有效前沿与最优投资组合",
+          "summary": "能在均值方差框架下画出有效前沿，判断无风险资产引入后最优组合在切点处的确定方式。",
+          "importance": 2,
+          "difficulty": 3,
+          "weight": 6.5,
+          "minutes": 85,
+          "prereqs": [
+            "投资组合的收益与风险"
+          ]
+        },
+        {
+          "chapter": "第5章 资本资产定价模型",
+          "title": "资本资产定价模型的应用",
+          "summary": "能写出证券市场线并计算必要收益率，判断证券价格高估或低估与其阿尔法符号之间的关系。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 8.3,
+          "minutes": 95,
+          "prereqs": [
+            "有效前沿与最优投资组合"
+          ]
+        },
+        {
+          "chapter": "第6章 因素模型与套利定价",
+          "title": "因素模型与套利定价理论",
+          "summary": "能写出单因素与多因素模型的收益表达式，说明套利定价与均衡定价在假设前提上的差别。",
+          "importance": 1,
+          "difficulty": 2,
+          "weight": 3.7,
+          "minutes": 50,
+          "prereqs": [
+            "资本资产定价模型的应用"
+          ]
+        },
+        {
+          "chapter": "第7章 债券投资分析",
+          "title": "债券定价与久期衡量",
+          "summary": "能用贴现法计算债券价格，说明久期与凸性在衡量利率风险时的作用、近似计算条件与局限。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 8.3,
+          "minutes": 65,
+          "prereqs": [
+            "债券的要素与种类"
+          ]
+        },
+        {
+          "chapter": "第7章 债券投资分析",
+          "title": "债券的利率风险与免疫策略",
+          "summary": "能说明价格风险与再投资风险的反向变动关系，判断久期匹配在免疫策略中的作用与失效情形。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5.6,
+          "minutes": 55,
+          "prereqs": [
+            "债券定价与久期衡量"
+          ]
+        },
+        {
+          "chapter": "第8章 股票估值",
+          "title": "股票的股利贴现模型",
+          "summary": "能用零增长、不变增长与分阶段增长模型估算股票价值，判断增长率假设对估值结果的影响。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 8.3,
+          "minutes": 75,
+          "prereqs": [
+            "债券定价与久期衡量"
+          ]
+        },
+        {
+          "chapter": "第8章 股票估值",
+          "title": "相对估值法与市盈率分析",
+          "summary": "能选择可比公司计算市盈率与市净率，说明乘数法的适用前提与估值结果出现偏差的主要原因。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5.6,
+          "minutes": 40,
+          "prereqs": [
+            "股票的股利贴现模型"
+          ]
+        },
+        {
+          "chapter": "第9章 证券投资基金",
+          "title": "证券投资基金的评价指标",
+          "summary": "能计算夏普比率、特雷诺比率与信息比率，说明不同风险调整指标在评价基金经理能力时的侧重。",
+          "importance": 1,
+          "difficulty": 2,
+          "weight": 3.7,
+          "minutes": 45,
+          "prereqs": [
+            "资本资产定价模型的应用"
+          ]
+        },
+        {
+          "chapter": "第10章 投资业绩评价",
+          "title": "业绩归因与投资策略选择",
+          "summary": "能区分选股效应与择时效应对超额收益的贡献，说明积极型与消极型策略在成本与跟踪误差上的取舍。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5.6,
+          "minutes": 50,
+          "prereqs": [
+            "因素模型与套利定价理论"
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -25,6 +25,19 @@ export interface AnswerRecord {
   feedback?: string;
 }
 
+/** 一次作答的行为日志：供科研统计与「学习记录导出」使用，不参与任何计算 */
+export interface LogEntry {
+  at: number;
+  source: string; // 摸底诊断 / 专项练习 / 间隔复习 / 校本真题 / 学习检查 / 模拟卷·xxx
+  pointId: string;
+  qid: string;
+  type: QType;
+  correct: boolean;
+  gained: number;
+  ungraded?: boolean;
+  flagged?: boolean;
+}
+
 export interface KnowledgePoint {
   id: string;
   chapter: string;
@@ -140,6 +153,7 @@ export interface Course {
   styleBank?: Question[]; // 导入的校本真题（随堂小测、往年题），用于锚定出题风格
   progressNote?: string; // 课程讲到哪了（来自课程包）
   masteryAt?: number; // 掌握度最后一次变化的时间（用来提示计划该重算了）
+  log?: LogEntry[]; // 作答行为日志，最多保留最近 5000 条
 }
 
 export interface Settings {
@@ -148,4 +162,8 @@ export interface Settings {
   model: string;
   apiKey: string;
   temperature: number;
+  /** 自建课表服务地址（选填），例如 https://my.host/ykt ；留空则只能手动粘贴课表 */
+  rosterUrl?: string;
+  /** 课表服务口令（选填），服务器上配置的一致即可 */
+  rosterToken?: string;
 }

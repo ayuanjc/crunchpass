@@ -1,0 +1,578 @@
+{
+  "college": "文学院",
+  "major": "汉语国际教育",
+  "batch": 3,
+  "courses": [
+    {
+      "name": "专业英语",
+      "points": [
+        {
+          "chapter": "第1章 专业词汇与术语",
+          "title": "语言学核心术语的英文对应",
+          "summary": "能给出音位、语素、句法、语用等术语的英文形式，判断近义术语在英文文献中的分工，并能在一段文献中辨认这些术语。",
+          "importance": 3,
+          "difficulty": 1,
+          "weight": 7.2,
+          "minutes": 30,
+          "prereqs": []
+        },
+        {
+          "chapter": "第1章 专业词汇与术语",
+          "title": "教学法术语的英文表达",
+          "summary": "能说明交际法、任务型教学、支架式教学等术语的英文说法，判断缩写与全称的对应关系。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 3.1,
+          "minutes": 20,
+          "prereqs": [
+            "语言学核心术语的英文对应"
+          ]
+        },
+        {
+          "chapter": "第2章 学术阅读理解",
+          "title": "学术语篇的段落主旨与信号词",
+          "summary": "能借转折、因果、举例等信号词定位段落主旨，判断主题句出现在段首、段中还是段末，并能据此写出段落提纲。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 6.2,
+          "minutes": 50,
+          "prereqs": []
+        },
+        {
+          "chapter": "第2章 学术阅读理解",
+          "title": "长难句的拆分与主干识别",
+          "summary": "能按从句、非谓语、插入语把长句分层，找出主谓宾主干，判断各修饰成分的归属，并能把找到的主干译成通顺汉语。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 9.1,
+          "minutes": 100,
+          "prereqs": [
+            "学术语篇的段落主旨与信号词"
+          ]
+        },
+        {
+          "chapter": "第2章 学术阅读理解",
+          "title": "指代与省略的语篇衔接",
+          "summary": "能判断代词、替代词和省略结构回指的对象，说明衔接手段在学术语篇中形成的连贯，并能指出一处指代不明的表达。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 6.2,
+          "minutes": 50,
+          "prereqs": [
+            "学术语篇的段落主旨与信号词"
+          ]
+        },
+        {
+          "chapter": "第2章 学术阅读理解",
+          "title": "文献摘要的阅读与信息提取",
+          "summary": "能按目的、方法、结果、结论四要素提取摘要信息，判断摘要与正文结论是否一致，并能用一句话概括摘要要点。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 6.2,
+          "minutes": 50,
+          "prereqs": [
+            "长难句的拆分与主干识别"
+          ]
+        },
+        {
+          "chapter": "第3章 学术写作",
+          "title": "学术写作的引用与转述",
+          "summary": "能区分直接引用、改写与综述转述，判断转述是否保留原意并标明出处以避免抄袭，并能改写一句引文而不失原意。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 9.3,
+          "minutes": 100,
+          "prereqs": []
+        },
+        {
+          "chapter": "第3章 学术写作",
+          "title": "论文摘要的结构与常用句式",
+          "summary": "能按背景、目的、方法、结果、结论写出摘要，判断时态与被动语态的选择是否恰当，并能写出五句式的英文摘要。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 6.2,
+          "minutes": 50,
+          "prereqs": [
+            "学术写作的引用与转述"
+          ]
+        },
+        {
+          "chapter": "第3章 学术写作",
+          "title": "定义分类因果的功能句式",
+          "summary": "能用定义、分类、因果三类功能句式组织段落，判断句与句之间的逻辑连接是否清楚，并能各写一个英文例句。",
+          "importance": 2,
+          "difficulty": 3,
+          "weight": 7.2,
+          "minutes": 85,
+          "prereqs": [
+            "论文摘要的结构与常用句式"
+          ]
+        },
+        {
+          "chapter": "第3章 学术写作",
+          "title": "学术邮件的礼貌策略",
+          "summary": "能写出称呼、事由、请求、结尾四部分的学术邮件，判断请求语气的委婉程度是否得体，并能改写一封语气生硬的邮件。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 3.1,
+          "minutes": 20,
+          "prereqs": []
+        },
+        {
+          "chapter": "第4章 听说与学术交流",
+          "title": "会议发言的开场与提问",
+          "summary": "能按问候、主题、结构预告组织发言开场，判断提问是否具体、是否给对方留出回应空间。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 3.1,
+          "minutes": 20,
+          "prereqs": []
+        },
+        {
+          "chapter": "第4章 听说与学术交流",
+          "title": "学术报告的幻灯片文字",
+          "summary": "能按一页一个要点的原则压缩幻灯片文字，判断标题句与要点句能否直接读出而不显得冗长。",
+          "importance": 2,
+          "difficulty": 1,
+          "weight": 5.2,
+          "minutes": 25,
+          "prereqs": []
+        },
+        {
+          "chapter": "第4章 听说与学术交流",
+          "title": "听力中的数字与专名记录",
+          "summary": "能在听讲座时记录年代、百分比、人名地名等关键信息，判断速记符号是否造成信息失真。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 3.1,
+          "minutes": 20,
+          "prereqs": []
+        },
+        {
+          "chapter": "第5章 翻译与语言转换",
+          "title": "专业文献的英译汉",
+          "summary": "能按术语统一、长句拆分的顺序处理文献翻译，判断译文是否准确传达原文的逻辑关系，并能说明术语统一的处理办法。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 9.3,
+          "minutes": 100,
+          "prereqs": [
+            "学术写作的引用与转述"
+          ]
+        },
+        {
+          "chapter": "第5章 翻译与语言转换",
+          "title": "汉语教学例句的英译",
+          "summary": "能把汉语例句连同语法点说明译成英文，判断译文是否保留原句的结构特征与语义差别，并能指出译文中结构信息的丢失。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 9.3,
+          "minutes": 100,
+          "prereqs": [
+            "论文摘要的结构与常用句式"
+          ]
+        },
+        {
+          "chapter": "第5章 翻译与语言转换",
+          "title": "学术词汇的搭配与语域",
+          "summary": "能判断常见学术动词与名词的固定搭配，说明口语词和缩略形式为何不宜进入学术语篇，并能改正一处搭配错误的表达。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 6.2,
+          "minutes": 50,
+          "prereqs": [
+            "专业文献的英译汉"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "中国文化概论",
+      "points": [
+        {
+          "chapter": "第1章 文化与中国文化",
+          "title": "文化的结构与层次",
+          "summary": "能区分物质文化、制度文化、精神文化三个层次，说明三者的相互关系，判断具体文化事象的归属。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5.5,
+          "minutes": 50,
+          "prereqs": []
+        },
+        {
+          "chapter": "第1章 文化与中国文化",
+          "title": "中国文化的地域与民族特征",
+          "summary": "能说明地理环境与多民族格局对文化形态的影响，判断南北文化差异在生活方式上的表现。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 2.8,
+          "minutes": 20,
+          "prereqs": [
+            "文化的结构与层次"
+          ]
+        },
+        {
+          "chapter": "第1章 文化与中国文化",
+          "title": "农耕文明对文化形态的影响",
+          "summary": "能说明农耕生产方式与家族聚居如何促成安土重迁、重农抑商的观念，判断这些观念的乡土根基。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5.5,
+          "minutes": 50,
+          "prereqs": [
+            "中国文化的地域与民族特征"
+          ]
+        },
+        {
+          "chapter": "第2章 思想与学术",
+          "title": "先秦诸子的主要主张",
+          "summary": "能概括儒、墨、道、法四家的核心主张与代表人物，判断一段言论在思想派别上的归属，并能比较儒家与法家在治国主张上的差异。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 7.3,
+          "minutes": 60,
+          "prereqs": []
+        },
+        {
+          "chapter": "第2章 思想与学术",
+          "title": "儒学的演变与经学传统",
+          "summary": "能说明先秦儒学、汉代经学、宋明理学之间的承接与变化，判断注疏体例与义理之学的差别。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 8.1,
+          "minutes": 100,
+          "prereqs": [
+            "先秦诸子的主要主张"
+          ]
+        },
+        {
+          "chapter": "第2章 思想与学术",
+          "title": "佛教的传入与中国化",
+          "summary": "能说明佛教传入的路线与译经过程，判断禅宗、净土宗在中国化过程中的主要表现，并能说明译经对汉语词汇的影响。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5.5,
+          "minutes": 50,
+          "prereqs": []
+        },
+        {
+          "chapter": "第2章 思想与学术",
+          "title": "道教的形成与民间信仰",
+          "summary": "能说明道教的思想来源与宫观制度，判断民间信仰与佛道二教在仪式和神灵体系上的交融。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 2.8,
+          "minutes": 20,
+          "prereqs": []
+        },
+        {
+          "chapter": "第3章 制度与礼俗",
+          "title": "宗法制度与家族伦理",
+          "summary": "能说明嫡长子继承与大宗小宗的关系，判断家族伦理中孝、悌、尊卑观念的制度根源，并能说明其对传统家庭结构的影响。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 7.3,
+          "minutes": 60,
+          "prereqs": [
+            "先秦诸子的主要主张"
+          ]
+        },
+        {
+          "chapter": "第3章 制度与礼俗",
+          "title": "科举制度的沿革与影响",
+          "summary": "能说明科举从察举到考试取士的变化，判断科举对社会流动与文化教育产生的双重影响，并能说明其对文学风气的影响。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 7.3,
+          "minutes": 60,
+          "prereqs": [
+            "宗法制度与家族伦理"
+          ]
+        },
+        {
+          "chapter": "第3章 制度与礼俗",
+          "title": "传统礼俗与岁时节令",
+          "summary": "能说明冠婚丧祭四礼的基本程序，判断主要节令的来源以及它们所承载的信仰观念，并能说明节令与农事活动的关系。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 2.8,
+          "minutes": 20,
+          "prereqs": [
+            "宗法制度与家族伦理"
+          ]
+        },
+        {
+          "chapter": "第4章 文学艺术与科技",
+          "title": "汉字书体与书法艺术",
+          "summary": "能说明汉字书体的演变与书法用笔、结体的基本要求，判断一件作品的字体归属与风格，并能说明书体演变与书写工具的关系。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5.5,
+          "minutes": 50,
+          "prereqs": []
+        },
+        {
+          "chapter": "第4章 文学艺术与科技",
+          "title": "诗词曲赋的文体演进",
+          "summary": "能说明诗、词、曲、赋在句式、格律和音乐性上的差别，判断一篇作品所属的文体，并能说明词与曲在合乐上的差别。",
+          "importance": 2,
+          "difficulty": 3,
+          "weight": 6.4,
+          "minutes": 85,
+          "prereqs": [
+            "汉字书体与书法艺术"
+          ]
+        },
+        {
+          "chapter": "第4章 文学艺术与科技",
+          "title": "传统绘画与音乐的精神",
+          "summary": "能说明中国画重写意、讲留白的特点与民乐的音色追求，判断作品所体现的审美取向，并能比较中国画与西画的空间处理。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 2.8,
+          "minutes": 20,
+          "prereqs": []
+        },
+        {
+          "chapter": "第4章 文学艺术与科技",
+          "title": "四大发明与科技传统",
+          "summary": "能说明造纸、印刷、火药、指南针的发明与传播路径，判断传统科技重实用经验、轻理论推演的特点。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 2.8,
+          "minutes": 20,
+          "prereqs": []
+        },
+        {
+          "chapter": "第5章 文化交流与现代化",
+          "title": "丝绸之路与中外文化交流",
+          "summary": "能说明陆上与海上丝路的路线与交流内容，判断物产、宗教、艺术双向传播的具体表现，并能说明宗教传播的具体路径。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5.5,
+          "minutes": 50,
+          "prereqs": []
+        },
+        {
+          "chapter": "第5章 文化交流与现代化",
+          "title": "西学东渐与传统文化的回应",
+          "summary": "能说明西学东渐的阶段与传入内容，判断中体西用、维新思潮、新文化运动对传统态度的差别。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 8.3,
+          "minutes": 100,
+          "prereqs": [
+            "丝绸之路与中外文化交流"
+          ]
+        },
+        {
+          "chapter": "第5章 文化交流与现代化",
+          "title": "传统文化的现代价值与创造性转化",
+          "summary": "能说明创造性转化的含义与主要途径，判断一项传统资源能否转化为当代文化产品，并能举出一个转化路径成立的例子。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 8.3,
+          "minutes": 100,
+          "prereqs": [
+            "西学东渐与传统文化的回应"
+          ]
+        },
+        {
+          "chapter": "第5章 文化交流与现代化",
+          "title": "文化自信与跨文化传播",
+          "summary": "能说明文化自信的来源与跨文化传播的原则，判断对外传播中容易出现误解的表达方式，并能说明对外传播中的语境差异。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5.5,
+          "minutes": 50,
+          "prereqs": [
+            "传统文化的现代价值与创造性转化"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "跨文化交际",
+      "points": [
+        {
+          "chapter": "第1章 跨文化交际的基本概念",
+          "title": "跨文化交际的定义与要素",
+          "summary": "能说明跨文化交际是不同文化背景者之间的信息交换，判断一次交际是否具备跨文化性质。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 3.1,
+          "minutes": 20,
+          "prereqs": []
+        },
+        {
+          "chapter": "第1章 跨文化交际的基本概念",
+          "title": "文化休克的表现与阶段",
+          "summary": "能说明文化休克在生理、情绪、认知上的表现，判断蜜月期、挫折期、适应期的先后顺序。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 6.3,
+          "minutes": 50,
+          "prereqs": [
+            "跨文化交际的定义与要素"
+          ]
+        },
+        {
+          "chapter": "第1章 跨文化交际的基本概念",
+          "title": "民族中心主义与文化相对主义",
+          "summary": "能说明民族中心主义以本族标准衡量他者的倾向，判断文化相对主义在评价异文化时的限度。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 6.3,
+          "minutes": 50,
+          "prereqs": [
+            "跨文化交际的定义与要素"
+          ]
+        },
+        {
+          "chapter": "第2章 价值观与文化维度",
+          "title": "霍夫斯泰德文化维度",
+          "summary": "能用权力距离、个体主义、男性气质、不确定性规避等维度比较文化，判断案例的维度倾向。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 9.1,
+          "minutes": 100,
+          "prereqs": []
+        },
+        {
+          "chapter": "第2章 价值观与文化维度",
+          "title": "霍尔的高语境与低语境",
+          "summary": "能说明高语境文化依赖情景、低语境文化依赖明言的区别，判断一段对话所属的语境类型。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 6.3,
+          "minutes": 50,
+          "prereqs": [
+            "霍夫斯泰德文化维度"
+          ]
+        },
+        {
+          "chapter": "第2章 价值观与文化维度",
+          "title": "集体主义与个体主义的交际差异",
+          "summary": "能说明两种取向在自我表达、决策方式和冲突处理上的差异，判断具体行为的文化来源，并能举例说明决策方式的不同。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 6.3,
+          "minutes": 50,
+          "prereqs": [
+            "霍尔的高语境与低语境"
+          ]
+        },
+        {
+          "chapter": "第2章 价值观与文化维度",
+          "title": "面子观念与礼貌策略",
+          "summary": "能说明消极礼貌与积极礼貌的策略差别，判断一段请求话语在维护双方面子上的实际效果。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 9.4,
+          "minutes": 100,
+          "prereqs": [
+            "集体主义与个体主义的交际差异"
+          ]
+        },
+        {
+          "chapter": "第3章 语言与非语言交际",
+          "title": "言语行为的跨文化差异",
+          "summary": "能比较请求、拒绝、道歉在直接程度上的文化差异，判断一句话在另一文化中可能引起的误解。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 6.3,
+          "minutes": 50,
+          "prereqs": []
+        },
+        {
+          "chapter": "第3章 语言与非语言交际",
+          "title": "非语言交际的类型",
+          "summary": "能区分体态语、副语言、空间语、时间语，判断具体的非语言行为传递了什么信息，并能说明同一动作在不同文化中的含义。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 6.3,
+          "minutes": 50,
+          "prereqs": []
+        },
+        {
+          "chapter": "第3章 语言与非语言交际",
+          "title": "体距与时间观念差异",
+          "summary": "能说明亲密距离、社交距离的差异与单时制、多时制的区别，判断交际中不适感的实际来源。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 3.1,
+          "minutes": 20,
+          "prereqs": [
+            "非语言交际的类型"
+          ]
+        },
+        {
+          "chapter": "第3章 语言与非语言交际",
+          "title": "文化定势与偏见的形成",
+          "summary": "能说明定势是简化归类、偏见是带情感的评价，判断一句话属于客观描述还是文化偏见，并能说明定势如何转成偏见。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 3.1,
+          "minutes": 20,
+          "prereqs": [
+            "体距与时间观念差异"
+          ]
+        },
+        {
+          "chapter": "第4章 文化适应与身份认同",
+          "title": "文化适应曲线与融合策略",
+          "summary": "能说明适应曲线的起伏与同化、分离、整合、边缘化四种策略，判断个体的适应取向，并能说明影响适应速度的因素。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 6.3,
+          "minutes": 50,
+          "prereqs": []
+        },
+        {
+          "chapter": "第4章 文化适应与身份认同",
+          "title": "文化身份与第三文化",
+          "summary": "能说明文化身份在交际中协商形成的过程，判断长期旅居者身上出现的双重身份认同表现。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 3.1,
+          "minutes": 20,
+          "prereqs": []
+        },
+        {
+          "chapter": "第5章 跨文化冲突与能力培养",
+          "title": "跨文化冲突的归因",
+          "summary": "能区分内部归因与外部归因的偏差，判断一次冲突中误解由价值观差异还是信息不足造成。",
+          "importance": 2,
+          "difficulty": 3,
+          "weight": 7.3,
+          "minutes": 85,
+          "prereqs": [
+            "文化定势与偏见的形成"
+          ]
+        },
+        {
+          "chapter": "第5章 跨文化冲突与能力培养",
+          "title": "跨文化交际能力的构成",
+          "summary": "能说明动机、知识、技能三个层面与得体性、有效性两项标准，判断一次交际的实际表现。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 8.3,
+          "minutes": 60,
+          "prereqs": []
+        },
+        {
+          "chapter": "第5章 跨文化冲突与能力培养",
+          "title": "国际中文教育中的文化教学",
+          "summary": "能说明文化教学与语言教学结合的方式，判断文化内容的选择是否避免文化定势与猎奇，并能设计一个文化对比活动。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 9.4,
+          "minutes": 100,
+          "prereqs": [
+            "跨文化交际能力的构成"
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,759 @@
+{
+  "college": "旅游与公共管理学院",
+  "major": "会展经济与管理",
+  "batch": 2,
+  "courses": [
+    {
+      "name": "旅游消费者行为",
+      "points": [
+        {
+          "chapter": "第1章 旅游消费者行为导论",
+          "title": "旅游消费者行为的研究对象",
+          "summary": "能说明旅游消费者行为研究涵盖决策、体验与购后评价全过程，指出它与一般消费品行为在异地性与情感性上的差别。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 4.1,
+          "minutes": 25,
+          "prereqs": []
+        },
+        {
+          "chapter": "第2章 旅游需要与动机",
+          "title": "旅游需要与动机的分类",
+          "summary": "能按推的因素与拉的因素区分旅游动机，判断一段游客自述中哪些属于内在需要、哪些由目的地属性诱发。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 6.1,
+          "minutes": 50,
+          "prereqs": []
+        },
+        {
+          "chapter": "第2章 旅游需要与动机",
+          "title": "动机冲突与旅游决策",
+          "summary": "能说明双趋、双避与趋避冲突在出游选择中的表现，解释游客在预算、时间与安全之间权衡后的取舍。",
+          "importance": 2,
+          "difficulty": 3,
+          "weight": 6.1,
+          "minutes": 75,
+          "prereqs": [
+            "旅游需要与动机的分类"
+          ]
+        },
+        {
+          "chapter": "第3章 旅游感知与信息搜寻",
+          "title": "感知觉与目的地形象",
+          "summary": "能区分感知形象与情感形象，说明首因效应与晕轮效应如何影响游客对目的地的整体评价。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 6.1,
+          "minutes": 60,
+          "prereqs": []
+        },
+        {
+          "chapter": "第3章 旅游感知与信息搜寻",
+          "title": "旅游信息的搜寻行为",
+          "summary": "能区分内部搜寻与外部搜寻，说明信息源可信度、搜寻成本对游客使用在线评论与亲友推荐的影响。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5.1,
+          "minutes": 45,
+          "prereqs": []
+        },
+        {
+          "chapter": "第4章 学习与记忆",
+          "title": "学习理论与旅游经验",
+          "summary": "能用经典条件作用与操作性条件作用解释游客偏好形成，说明重复购买与忠诚在强化机制上的联系。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 4.1,
+          "minutes": 30,
+          "prereqs": []
+        },
+        {
+          "chapter": "第4章 学习与记忆",
+          "title": "记忆与旅游体验回忆",
+          "summary": "能说明峰值体验与结尾效应如何左右游客对整段行程的回忆评价，判断行程设计应把高潮与收尾安排在何处。",
+          "importance": 2,
+          "difficulty": 3,
+          "weight": 6.1,
+          "minutes": 75,
+          "prereqs": [
+            "学习理论与旅游经验"
+          ]
+        },
+        {
+          "chapter": "第5章 态度与情感",
+          "title": "态度的构成与改变",
+          "summary": "能按认知、情感、意动三个成分分析游客态度，说明改变目的地负面评价应从哪一成分入手更有效。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 6.1,
+          "minutes": 60,
+          "prereqs": []
+        },
+        {
+          "chapter": "第5章 态度与情感",
+          "title": "情感与情绪在旅游中",
+          "summary": "能说明情绪唤醒与愉悦度两个维度如何组合成不同情感状态，判断排队、天气等因素对游客情绪的影响。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 4.1,
+          "minutes": 25,
+          "prereqs": []
+        },
+        {
+          "chapter": "第6章 个性生活方式与自我概念",
+          "title": "个性与生活方式差异",
+          "summary": "能按寻求新奇与规避风险的倾向区分游客类型，说明生活方式分群对目的地产品组合设计的启示。",
+          "importance": 2,
+          "difficulty": 1,
+          "weight": 5.1,
+          "minutes": 30,
+          "prereqs": []
+        },
+        {
+          "chapter": "第6章 个性生活方式与自我概念",
+          "title": "自我概念与符号消费",
+          "summary": "能说明游客通过目的地选择表达身份的机制，判断社交媒体展示行为对旅游消费选择的强化作用。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5.1,
+          "minutes": 55,
+          "prereqs": []
+        },
+        {
+          "chapter": "第7章 社会文化与参照群体",
+          "title": "参照群体与意见领袖",
+          "summary": "能区分成员群体与渴望群体，说明意见领袖与网络达人对潜在游客决策的影响路径及其可信度差异。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 6.1,
+          "minutes": 60,
+          "prereqs": []
+        },
+        {
+          "chapter": "第7章 社会文化与参照群体",
+          "title": "家庭与角色在决策中",
+          "summary": "能说明家庭出游中发起者、影响者、决策者与使用者的角色分工，判断儿童在目的地选择中的实际影响方式。",
+          "importance": 2,
+          "difficulty": 3,
+          "weight": 6.1,
+          "minutes": 65,
+          "prereqs": [
+            "参照群体与意见领袖"
+          ]
+        },
+        {
+          "chapter": "第7章 社会文化与参照群体",
+          "title": "文化与亚文化影响",
+          "summary": "能说明文化价值观如何塑造游客对距离、时间与服务方式的偏好，判断跨文化接待中容易产生误解的具体环节。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 4.1,
+          "minutes": 30,
+          "prereqs": []
+        },
+        {
+          "chapter": "第8章 旅游购买决策过程",
+          "title": "问题认知与信息评估",
+          "summary": "能描述旅游决策从问题认知到方案评估的推进条件，说明考虑集的形成与取舍规则对最终选择的影响。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 6.1,
+          "minutes": 55,
+          "prereqs": []
+        },
+        {
+          "chapter": "第8章 旅游购买决策过程",
+          "title": "购买决策与情境因素",
+          "summary": "能区分名义型、有限型与扩展型决策，说明价格促销、同伴意见与时间压力如何在现场改变既定选择。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 7.2,
+          "minutes": 80,
+          "prereqs": [
+            "问题认知与信息评估"
+          ]
+        },
+        {
+          "chapter": "第9章 购后行为与顾客满意",
+          "title": "购后失调与满意度",
+          "summary": "能用期望不一致模型判断满意与不满意的形成，说明购后失调的成因以及降低失调的沟通做法。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 7.2,
+          "minutes": 65,
+          "prereqs": [
+            "购买决策与情境因素"
+          ]
+        },
+        {
+          "chapter": "第9章 购后行为与顾客满意",
+          "title": "忠诚度与口碑传播",
+          "summary": "能区分重复购买与真实忠诚，说明满意、信任与转换成本共同决定游客是否愿意推荐一处目的地。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5.1,
+          "minutes": 50,
+          "prereqs": []
+        }
+      ]
+    },
+    {
+      "name": "旅游目的地管理",
+      "points": [
+        {
+          "chapter": "第1章 旅游目的地导论",
+          "title": "旅游目的地的概念与类型",
+          "summary": "能说明目的地由吸引物、设施、服务与管理四要素构成，按空间尺度区分城市型、景区型与区域型目的地。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 5.2,
+          "minutes": 25,
+          "prereqs": []
+        },
+        {
+          "chapter": "第1章 旅游目的地导论",
+          "title": "目的地系统与要素结构",
+          "summary": "能用系统观点说明吸引物、接待设施、通过性与社区相互支撑的关系，判断某一要素短板如何制约整体发展。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5.2,
+          "minutes": 50,
+          "prereqs": []
+        },
+        {
+          "chapter": "第2章 目的地资源与吸引物",
+          "title": "目的地吸引物的识别评价",
+          "summary": "能按独特性、市场距离与可开发条件评价一处吸引物，说明核心吸引物与辅助吸引物在组合中的作用。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 7.3,
+          "minutes": 75,
+          "prereqs": [
+            "目的地系统与要素结构"
+          ]
+        },
+        {
+          "chapter": "第3章 目的地规划与开发",
+          "title": "目的地规划的类型与程序",
+          "summary": "能区分总体规划、控制性详细规划与专项规划的任务边界，说明规划编制中调查、定位、布局与评审的先后顺序。",
+          "importance": 2,
+          "difficulty": 1,
+          "weight": 6.3,
+          "minutes": 40,
+          "prereqs": []
+        },
+        {
+          "chapter": "第3章 目的地规划与开发",
+          "title": "目的地空间布局模式",
+          "summary": "能说明核心边缘、点轴与圈层三种布局模式的适用条件，判断一处目的地应采用单核还是多核组织形态。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 6.3,
+          "minutes": 45,
+          "prereqs": []
+        },
+        {
+          "chapter": "第3章 目的地规划与开发",
+          "title": "目的地容量与承载力测算",
+          "summary": "能区分空间容量、设施容量与心理容量，说明日容量与年容量换算的依据以及超载时可用的调控手段。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 7.3,
+          "minutes": 70,
+          "prereqs": [
+            "目的地规划的类型与程序"
+          ]
+        },
+        {
+          "chapter": "第4章 目的地营销与品牌",
+          "title": "目的地形象定位与测量",
+          "summary": "能说明形象定位需与资源禀赋和市场认知相匹配，用认知与情感两个维度判断定位口号是否落地。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 6.3,
+          "minutes": 55,
+          "prereqs": []
+        },
+        {
+          "chapter": "第4章 目的地营销与品牌",
+          "title": "目的地营销组合与渠道",
+          "summary": "能针对观光、度假与商务客群调整产品与促销组合，判断内容平台、在线旅行商与同业渠道各自的作用。",
+          "importance": 2,
+          "difficulty": 1,
+          "weight": 6.2,
+          "minutes": 40,
+          "prereqs": []
+        },
+        {
+          "chapter": "第4章 目的地营销与品牌",
+          "title": "目的地品牌资产与联合营销",
+          "summary": "能说明品牌知名度、形象与忠诚构成品牌资产，解释跨区域联合营销在分摊成本与扩大客源上的收益。",
+          "importance": 2,
+          "difficulty": 3,
+          "weight": 6.2,
+          "minutes": 65,
+          "prereqs": [
+            "目的地形象定位与测量"
+          ]
+        },
+        {
+          "chapter": "第5章 目的地竞争力",
+          "title": "目的地竞争力的评价维度",
+          "summary": "能从资源禀赋、支持性设施、经营管理与需求条件四方面比较目的地竞争力，判断优势来自先天还是后天。",
+          "importance": 2,
+          "difficulty": 3,
+          "weight": 6.2,
+          "minutes": 70,
+          "prereqs": []
+        },
+        {
+          "chapter": "第6章 目的地治理与利益相关者",
+          "title": "目的地治理与主体协同",
+          "summary": "能区分政府、企业、社区与非营利组织在目的地治理中的角色，说明多头管理造成责任模糊的原因。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 6.2,
+          "minutes": 55,
+          "prereqs": []
+        },
+        {
+          "chapter": "第6章 目的地治理与利益相关者",
+          "title": "社区参与与利益分配",
+          "summary": "能比较社区参与的不同层次，判断一种开发方案在就业、分红与决策权上对本地居民的实际让利。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 6.2,
+          "minutes": 60,
+          "prereqs": []
+        },
+        {
+          "chapter": "第7章 目的地服务与智慧化",
+          "title": "目的地服务与公共设施",
+          "summary": "能列举游客中心、标识系统、公共厕所与交通接驳等公共服务要素，判断一处目的地的服务短板所在环节。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 4.2,
+          "minutes": 25,
+          "prereqs": []
+        },
+        {
+          "chapter": "第7章 目的地服务与智慧化",
+          "title": "智慧目的地与数据应用",
+          "summary": "能说明客流监测、一码通游与在线评价数据在目的地管理中的用途，指出数据应用可能带来的隐私与公平问题。",
+          "importance": 1,
+          "difficulty": 2,
+          "weight": 4.2,
+          "minutes": 50,
+          "prereqs": []
+        },
+        {
+          "chapter": "第7章 目的地服务与智慧化",
+          "title": "目的地危机管理与恢复",
+          "summary": "能按预防、响应与恢复三阶段说明目的地应对自然灾害与公共卫生事件的措施，判断恢复期营销的着力点。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5.2,
+          "minutes": 55,
+          "prereqs": []
+        },
+        {
+          "chapter": "第8章 目的地可持续发展",
+          "title": "可持续旅游与生命周期",
+          "summary": "能用旅游地生命周期理论判断目的地所处阶段，说明在成熟期如何通过产品更新与限流延缓衰退。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 7.3,
+          "minutes": 80,
+          "prereqs": [
+            "目的地容量与承载力测算"
+          ]
+        },
+        {
+          "chapter": "第8章 目的地可持续发展",
+          "title": "目的地绩效评估指标",
+          "summary": "能说出游客量、人均花费、停留天数与满意度等指标的含义，判断只看游客量评价目的地绩效的偏差。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 4.2,
+          "minutes": 25,
+          "prereqs": []
+        }
+      ]
+    },
+    {
+      "name": "会展管理概论",
+      "points": [
+        {
+          "chapter": "第1章 会展与会展业",
+          "title": "会展的概念与类型划分",
+          "summary": "能区分会议、展览、奖励旅游与节事活动四类形态，判断一项活动是否属于会展并说明其产业属性。",
+          "importance": 2,
+          "difficulty": 1,
+          "weight": 5.0,
+          "minutes": 25,
+          "prereqs": []
+        },
+        {
+          "chapter": "第1章 会展与会展业",
+          "title": "会展业的功能与带动效应",
+          "summary": "能说明会展在信息交流、交易撮合与城市形象上的功能，解释其带动住宿餐饮与交通的乘数路径。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5.0,
+          "minutes": 50,
+          "prereqs": []
+        },
+        {
+          "chapter": "第2章 会展产业链与市场主体",
+          "title": "会展产业链与主体分工",
+          "summary": "能画出主办、承办、场馆、搭建、物流与服务商的链条关系，判断一个办展主体在链条中承担的角色。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 6.0,
+          "minutes": 55,
+          "prereqs": []
+        },
+        {
+          "chapter": "第2章 会展产业链与市场主体",
+          "title": "会展场馆的功能分区",
+          "summary": "能说出展厅、会议区、登录厅与后勤区的作用，判断一处场馆在面积比例与流线组织上的合理性问题。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 4.0,
+          "minutes": 40,
+          "prereqs": []
+        },
+        {
+          "chapter": "第3章 会展策划与立项",
+          "title": "展会立项与可行性分析",
+          "summary": "能从业内需求、竞争格局与收支预算三方面论证展会立项，说明立项报告应当回答的关键问题。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 7.0,
+          "minutes": 65,
+          "prereqs": [
+            "会展产业链与主体分工"
+          ]
+        },
+        {
+          "chapter": "第3章 会展策划与立项",
+          "title": "展会主题定位与展区划分",
+          "summary": "能依据产业细分与目标买家确定展会主题，按展品类别与采购动线划分展区并说明划分依据。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 6.0,
+          "minutes": 50,
+          "prereqs": []
+        },
+        {
+          "chapter": "第4章 招展招商与营销",
+          "title": "招展方案与参展商管理",
+          "summary": "能设计招展价格阶梯与优惠政策，说明参展商从签约到进馆的服务节点以及违约处理方式。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 6.0,
+          "minutes": 55,
+          "prereqs": [
+            "展会主题定位与展区划分"
+          ]
+        },
+        {
+          "chapter": "第4章 招展招商与营销",
+          "title": "专业买家邀请与配对",
+          "summary": "能说明买家数据库建设与分级邀请的做法，描述展前配对、展中洽谈与展后跟进的撮合流程。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 6.0,
+          "minutes": 60,
+          "prereqs": []
+        },
+        {
+          "chapter": "第4章 招展招商与营销",
+          "title": "展会营销推广组合",
+          "summary": "能组合行业媒体、搜索引擎、社群与直邮等手段触达目标客群，判断不同推广方式在成本与转化上的取舍。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 5.0,
+          "minutes": 25,
+          "prereqs": []
+        },
+        {
+          "chapter": "第5章 展会现场运营管理",
+          "title": "开幕式与同期活动组织",
+          "summary": "能按签到、致辞、剪彩与巡馆环节安排开幕式流程，说明同期论坛与新产品发布会的时间错开原则。",
+          "importance": 1,
+          "difficulty": 2,
+          "weight": 4.0,
+          "minutes": 50,
+          "prereqs": []
+        },
+        {
+          "chapter": "第5章 展会现场运营管理",
+          "title": "展场流线与现场秩序",
+          "summary": "能按登录、安检、参观与疏散设计人流动线，判断高峰时段拥堵点的位置并提出分流与限流措施。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 7.0,
+          "minutes": 75,
+          "prereqs": []
+        },
+        {
+          "chapter": "第5章 展会现场运营管理",
+          "title": "会展信息化与数字展会",
+          "summary": "能说出注册系统、门禁证件与线上展厅的作用，判断线上线下融合展会在客户获取上的优势与局限。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 4.0,
+          "minutes": 40,
+          "prereqs": []
+        },
+        {
+          "chapter": "第6章 展台设计与搭建管理",
+          "title": "展台设计原则与形式",
+          "summary": "能说明展台设计在视觉识别、功能分区与结构安全上的要求，判断一处展台在开放性与私密洽谈上的得失。",
+          "importance": 2,
+          "difficulty": 1,
+          "weight": 5.0,
+          "minutes": 40,
+          "prereqs": []
+        },
+        {
+          "chapter": "第6章 展台设计与搭建管理",
+          "title": "特装搭建与施工管理",
+          "summary": "能说明报馆审核、图纸会审与进场施工的顺序，针对超高结构与用电负荷提出合规的处理方式。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 7.0,
+          "minutes": 65,
+          "prereqs": [
+            "展台设计原则与形式"
+          ]
+        },
+        {
+          "chapter": "第7章 会展物流与通关",
+          "title": "展品物流与现场搬运",
+          "summary": "能描述展品从运输、报关、进馆到回运的环节，说明重件展品在时间安排与吊装协调上的注意点。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5.0,
+          "minutes": 50,
+          "prereqs": []
+        },
+        {
+          "chapter": "第8章 会展安全与风险控制",
+          "title": "会展安全与应急预案",
+          "summary": "能识别结构、消防、人流与治安四类风险，按预防、响应、疏散与善后四步编制展会应急预案。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 7.0,
+          "minutes": 75,
+          "prereqs": []
+        },
+        {
+          "chapter": "第9章 会展评估与区域效应",
+          "title": "展会评估指标与报告",
+          "summary": "能用展览面积、参展商数量、专业观众与成交意向等指标评估展会，说明评估报告如何支撑下届改进。",
+          "importance": 2,
+          "difficulty": 3,
+          "weight": 6.0,
+          "minutes": 65,
+          "prereqs": []
+        },
+        {
+          "chapter": "第9章 会展评估与区域效应",
+          "title": "会展经济效应与城市带动",
+          "summary": "能区分直接、间接与诱导三类经济效应，说明会展活动对城市基础设施与产业升级的长期影响及其局限。",
+          "importance": 2,
+          "difficulty": 1,
+          "weight": 5.0,
+          "minutes": 30,
+          "prereqs": []
+        }
+      ]
+    },
+    {
+      "name": "会展项目管理",
+      "points": [
+        {
+          "chapter": "第1章 会展项目管理导论",
+          "title": "项目与项目管理的特征",
+          "summary": "能用一次性、独特性与目标约束说明项目区别于日常运营的本质，判断一项展会筹办工作是否属于项目范畴。",
+          "importance": 2,
+          "difficulty": 1,
+          "weight": 5.3,
+          "minutes": 25,
+          "prereqs": []
+        },
+        {
+          "chapter": "第1章 会展项目管理导论",
+          "title": "会展项目的生命周期",
+          "summary": "能按启动、计划、执行、监控与收尾划分项目阶段，说明各阶段交付物与决策关口之间的对应关系。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 5.3,
+          "minutes": 30,
+          "prereqs": []
+        },
+        {
+          "chapter": "第1章 会展项目管理导论",
+          "title": "项目干系人识别与管理",
+          "summary": "能列出主办方、场馆、参展商与政府监管部门等干系人，按影响与利益两个维度判断沟通的优先级。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 6.3,
+          "minutes": 55,
+          "prereqs": []
+        },
+        {
+          "chapter": "第2章 项目立项与可行性研究",
+          "title": "项目立项与可行性论证",
+          "summary": "能从市场、技术、财务与组织四方面论证项目可行，说明立项决策中放弃方案也需要给出理由。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 7.4,
+          "minutes": 80,
+          "prereqs": [
+            "项目与项目管理的特征"
+          ]
+        },
+        {
+          "chapter": "第2章 项目立项与可行性研究",
+          "title": "项目章程与目标设定",
+          "summary": "能说明项目章程应载明的目标、范围与授权内容，判断一份章程在责任边界上的模糊之处。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5.2,
+          "minutes": 45,
+          "prereqs": [
+            "项目立项与可行性论证"
+          ]
+        },
+        {
+          "chapter": "第3章 项目范围与工作分解",
+          "title": "工作分解结构与责任分配",
+          "summary": "能按可交付成果逐层分解出工作包，编制责任分配矩阵并检查每项工作是否有唯一责任人。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 7.4,
+          "minutes": 70,
+          "prereqs": [
+            "项目章程与目标设定"
+          ]
+        },
+        {
+          "chapter": "第4章 项目进度计划与控制",
+          "title": "活动排序与网络计划",
+          "summary": "能画出单代号网络图，确定关键路径与总工期，说明非关键活动的时差在资源调配中的利用价值。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 7.4,
+          "minutes": 75,
+          "prereqs": [
+            "工作分解结构与责任分配"
+          ]
+        },
+        {
+          "chapter": "第4章 项目进度计划与控制",
+          "title": "进度计划与甘特图控制",
+          "summary": "能编制展前倒排进度计划，用甘特图比较计划与实际进展并判断偏差是否需要采取赶工措施。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 6.3,
+          "minutes": 60,
+          "prereqs": []
+        },
+        {
+          "chapter": "第5章 项目成本与资源管理",
+          "title": "项目成本估算与预算",
+          "summary": "能按人工、场地、搭建与推广科目估算成本，编制预算并说明应急储备与涨价储备的区别。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 7.4,
+          "minutes": 45,
+          "prereqs": [
+            "进度计划与甘特图控制"
+          ]
+        },
+        {
+          "chapter": "第5章 项目成本与资源管理",
+          "title": "成本控制与挣值分析",
+          "summary": "能用计划值、挣值与实际成本算出进度偏差与成本偏差，判断项目是超支还是滞后并给出纠偏方向。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 7.4,
+          "minutes": 70,
+          "prereqs": [
+            "项目成本估算与预算"
+          ]
+        },
+        {
+          "chapter": "第5章 项目成本与资源管理",
+          "title": "项目团队与沟通协调",
+          "summary": "能说明矩阵式项目团队中双重汇报的利弊，判断项目例会在信息同步与现场决策上的实际作用。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 4.2,
+          "minutes": 35,
+          "prereqs": []
+        },
+        {
+          "chapter": "第6章 项目质量与风险管理",
+          "title": "项目质量计划与控制",
+          "summary": "能针对搭建、接待与现场服务设定质量标准，说明事前预防、过程检查与事后验收之间的分工。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 5.2,
+          "minutes": 35,
+          "prereqs": []
+        },
+        {
+          "chapter": "第6章 项目质量与风险管理",
+          "title": "项目风险识别与应对",
+          "summary": "能按概率与影响排序风险清单，针对场地变更、招商不足与安全事件分别给出规避、转移或减轻措施。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 7.4,
+          "minutes": 80,
+          "prereqs": [
+            "项目质量计划与控制"
+          ]
+        },
+        {
+          "chapter": "第7章 项目采购与合同管理",
+          "title": "项目采购与招投标管理",
+          "summary": "能说明自行采购、询价与公开招标的适用条件，判断一份采购合同在验收与付款条款上的风险点。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5.2,
+          "minutes": 45,
+          "prereqs": []
+        },
+        {
+          "chapter": "第7章 项目采购与合同管理",
+          "title": "合同履行与变更控制",
+          "summary": "能说明合同变更需要经过的确认程序，判断工期延误或增项发生时责任与费用应当如何分担。",
+          "importance": 1,
+          "difficulty": 2,
+          "weight": 6.3,
+          "minutes": 50,
+          "prereqs": [
+            "项目采购与招投标管理"
+          ]
+        },
+        {
+          "chapter": "第8章 项目收尾与后评价",
+          "title": "项目收尾与后评价",
+          "summary": "能按现场撤展、资料归档、结算与总结会完成收尾，用实际与计划的偏差评价项目成败与经验。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 6.3,
+          "minutes": 60,
+          "prereqs": [
+            "合同履行与变更控制"
+          ]
+        }
+      ]
+    }
+  ]
+}

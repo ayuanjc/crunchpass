@@ -1,5 +1,5 @@
 // 不依赖大模型的确定性逻辑：判分、掌握度、复习计划、组卷
-import type { AbandonItem, AnswerRecord, Course, KnowledgePoint, Plan, PlanDay, PlanTask, QType, Question } from './types';
+import type { AbandonItem, AnswerRecord, Course, KnowledgePoint, LogEntry, Plan, PlanDay, PlanTask, QType, Question } from './types';
 import { addDays, clamp, daysBetween, todayStr } from './util';
 
 // ---------- 判分 ----------
@@ -37,25 +37,41 @@ export function gradeObjective(q: Question, given: string): AnswerRecord | null 
   }
 }
 
-// ---------- 掌握度：简化 IRT ----------
-// 题目难度 b（基础 0.3 / 中等 0.5 / 较难 0.7）；按当前掌握度 m 预测答对概率 p = σ(6(m−b))；
-// 更新 m ← m + lr·(得分 − p)。答对难题（p 小）涨得多，答错简单题（p 大）跌得多。学习率随作答次数衰减。
-const B = [0, 0.3, 0.5, 0.7];
-const sigmoid = (x: number) => 1 / (1 + Math.exp(-x));
+// ---------- 掌握度：知识追踪（BKT 后验 + 难度偏移） ----------
+// 把每次作答当成一次带噪观测：会做也可能错（失误 slip），不会也可能蒙对（猜测 guess）。
+// 用贝叶斯把观测折算成后验掌握度，比按预测概率线性修正更稳：连对不会直接跳到 1.0，
+// 答错一道简单题也会明显回落。gained 落在 [0,1]，主观题与多选的部分得分同样适用。
+const GUESS = 0.25; // 四选一及以上，蒙对概率 25%
+const SLIP_BASE = 0.1; // 基础失误率
+/** 题目难度 d（1 易 / 2 中 / 3 难）到难度参数 d_q，取值 -1 / 0 / 1 */
+export const diffParam = (d: unknown): number => difficultyOf(d) - 2;
+/** 难题更容易失误：slip = 0.10 + 0.05·d_q，落在 [0.05, 0.15] */
+const slipOf = (d: unknown) => Math.min(0.4, Math.max(0.02, SLIP_BASE + 0.05 * diffParam(d)));
+
+/** 单次观测后的后验掌握度，输入输出都在 [0,1] */
+export function bktPosterior(m: number, difficulty: unknown, gained: number): number {
+  const g = clamp(Number.isFinite(gained) ? gained : 0, 0, 1);
+  const s = slipOf(difficulty);
+  const p = clamp(m, 0.001, 0.999);
+  const likeRight = p * (1 - s) + (1 - p) * GUESS; // 答对的边际概率
+  const likeWrong = p * s + (1 - p) * (1 - GUESS); // 答错的边际概率
+  const joint = p * ((1 - s) * g + s * (1 - g)); // 观测与真会的联合概率
+  const marg = likeRight * g + likeWrong * (1 - g);
+  return marg > 1e-9 ? joint / marg : p;
+}
 
 export function applyResults(points: KnowledgePoint[], qs: Question[], recs: AnswerRecord[], scale = 1): KnowledgePoint[] {
   const map = new Map(points.map((p) => [p.id, { ...p }]));
+  const w = clamp(Number.isFinite(scale) ? scale : 1, 0, 1); // 证据强度：诊断与练习可给不同权重
   for (const r of recs) {
     const q = qs.find((x) => x.id === r.questionId);
     if (!q || q.flagged) continue; // 答案存疑的题不计入掌握度
     const p = map.get(q.pointId);
     if (!p) continue;
-    const m0 = p.mastery ?? 0.5;
-    const b = B[q.difficulty ?? p.difficulty ?? 2] ?? 0.5;
-    const expect = sigmoid(6 * (m0 - b));
-    const lr = Math.max(0.08, 0.45 / (1 + 0.25 * p.attempts)) * scale;
-    p.mastery = Math.round(clamp(m0 + lr * (r.gained - expect), 0.02, 0.98) * 100) / 100;
-    p.attempts += 1;
+    const m0 = masteryOf(p) ?? 0.5;
+    const post = bktPosterior(m0, q.difficulty ?? p.difficulty, r.gained);
+    p.mastery = Math.round(clamp(m0 + (post - m0) * w, 0.02, 0.98) * 100) / 100;
+    p.attempts = (p.attempts || 0) + 1;
   }
   return points.map((p) => map.get(p.id)!);
 }
@@ -348,6 +364,29 @@ export function addWrong(c: Course, qs: Question[], recs: AnswerRecord[], source
     wrong.unshift({ question: q, given: r.given, addedAt: Date.now(), source, reviewed: 0 });
   }
   return { ...c, wrong: wrong.slice(0, 500) };
+}
+
+/** 追加作答行为日志。只记录事实，不参与掌握度计算；老课程没有 log 字段也能正常追加 */
+export function appendLog(c: Course, source: string, qs: Question[], recs: AnswerRecord[], now = Date.now()): Course {
+  const byId = new Map(qs.map((q) => [q.id, q]));
+  const add: LogEntry[] = [];
+  for (const r of recs) {
+    const q = byId.get(r.questionId);
+    if (!q) continue;
+    add.push({
+      at: now,
+      source,
+      pointId: q.pointId,
+      qid: q.id,
+      type: q.type,
+      correct: !!r.correct,
+      gained: r.gained,
+      ungraded: !!r.ungraded,
+      flagged: !!q.flagged,
+    });
+  }
+  if (!add.length) return c;
+  return { ...c, log: [...(c.log || []), ...add].slice(-5000) };
 }
 
 export function chapterStats(points: KnowledgePoint[]) {

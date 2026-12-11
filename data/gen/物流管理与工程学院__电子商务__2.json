@@ -1,0 +1,809 @@
+{
+  "college": "物流管理与工程学院",
+  "major": "电子商务",
+  "batch": 2,
+  "courses": [
+    {
+      "name": "网络营销与策划",
+      "points": [
+        {
+          "chapter": "第1章 网络营销基础与环境",
+          "title": "网络营销的内涵与职能",
+          "summary": "能说明网络营销以网络为工具实现价值交换，区分其在市场调研、推广传播与客户服务上的职能。",
+          "importance": 2,
+          "difficulty": 1,
+          "weight": 5.5,
+          "minutes": 30,
+          "prereqs": []
+        },
+        {
+          "chapter": "第1章 网络营销基础与环境",
+          "title": "网络营销与传统营销的差异",
+          "summary": "能从传播方式、成本结构、互动性与可测性四方面比较两类营销，判断预算与人力投放的侧重。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 3.3,
+          "minutes": 30,
+          "prereqs": []
+        },
+        {
+          "chapter": "第2章 网络市场与消费者分析",
+          "title": "网络市场细分的标准",
+          "summary": "能按人口、地理、心理与行为四类变量划分细分市场，判断细分结果是否可衡量、可进入、有规模。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5.9,
+          "minutes": 45,
+          "prereqs": []
+        },
+        {
+          "chapter": "第2章 网络市场与消费者分析",
+          "title": "网络目标市场选择策略",
+          "summary": "能比较无差异、差异化与集中化策略的资源要求，按企业能力与竞争格局选择目标市场覆盖方式。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5.2,
+          "minutes": 45,
+          "prereqs": [
+            "网络市场细分的标准"
+          ]
+        },
+        {
+          "chapter": "第2章 网络市场与消费者分析",
+          "title": "网络消费者购买决策过程",
+          "summary": "能按需求确认、信息搜寻、方案评价、购买、购后行为五个阶段解释决策，指出可干预的关键环节。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 7.7,
+          "minutes": 50,
+          "prereqs": []
+        },
+        {
+          "chapter": "第3章 网络营销组合策略",
+          "title": "网络营销的产品策略",
+          "summary": "能说明核心产品、形式产品与附加服务的层次划分，判断线上产品组合与套餐的调整方向。",
+          "importance": 1,
+          "difficulty": 2,
+          "weight": 3.7,
+          "minutes": 40,
+          "prereqs": []
+        },
+        {
+          "chapter": "第3章 网络营销组合策略",
+          "title": "网络营销的定价策略",
+          "summary": "能比较渗透定价、撇脂定价与动态定价的适用条件，判断价格战中跟随定价与差异化定价的取舍。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 8.1,
+          "minutes": 50,
+          "prereqs": []
+        },
+        {
+          "chapter": "第3章 网络营销组合策略",
+          "title": "网络分销渠道的类型",
+          "summary": "能区分平台直营、平台分销与社交分销的层级差别，判断多渠道并行时渠道冲突的成因与化解方式。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5.7,
+          "minutes": 45,
+          "prereqs": []
+        },
+        {
+          "chapter": "第3章 网络营销组合策略",
+          "title": "网络促销组合的设计",
+          "summary": "能组合满减、折扣、赠品与限时抢购，按毛利与转化目标确定促销力度、参与门槛与投放节奏。",
+          "importance": 2,
+          "difficulty": 3,
+          "weight": 5,
+          "minutes": 60,
+          "prereqs": [
+            "网络营销的定价策略"
+          ]
+        },
+        {
+          "chapter": "第4章 网络推广工具与方法",
+          "title": "搜索引擎营销的关键词策略",
+          "summary": "能按核心词、长尾词、否定词分类搭建账户结构，判断匹配方式对流量精准度与获客成本的影响。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 7.4,
+          "minutes": 65,
+          "prereqs": []
+        },
+        {
+          "chapter": "第4章 网络推广工具与方法",
+          "title": "信息流广告的定向逻辑",
+          "summary": "能说明人群定向、行为定向与相似人群扩展的差别，判断素材与定向不匹配时的成本变化。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5.8,
+          "minutes": 50,
+          "prereqs": []
+        },
+        {
+          "chapter": "第4章 网络推广工具与方法",
+          "title": "社交媒体话题传播策划",
+          "summary": "能设计有参与门槛的话题机制，判断传播链路中意见领袖、普通用户与品牌方各自的分工定位。",
+          "importance": 2,
+          "difficulty": 3,
+          "weight": 5.5,
+          "minutes": 60,
+          "prereqs": []
+        },
+        {
+          "chapter": "第4章 网络推广工具与方法",
+          "title": "短视频与直播营销脚本",
+          "summary": "能按钩子、痛点、展示、行动四段写口播脚本，判断前三秒留人要素的取舍与镜头节奏安排。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5.9,
+          "minutes": 55,
+          "prereqs": [
+            "信息流广告的定向逻辑"
+          ]
+        },
+        {
+          "chapter": "第4章 网络推广工具与方法",
+          "title": "邮件与短信营销的触达设计",
+          "summary": "能设计分层触达的发送时机与文案结构，判断打开率与转化率同时偏低时的可能原因与改法。",
+          "importance": 1,
+          "difficulty": 2,
+          "weight": 3,
+          "minutes": 40,
+          "prereqs": []
+        },
+        {
+          "chapter": "第4章 网络推广工具与方法",
+          "title": "口碑营销与评价管理",
+          "summary": "能说明好评引导、差评响应的处理顺序，判断口碑内容对搜索排序与成交转化的实际作用。",
+          "importance": 1,
+          "difficulty": 2,
+          "weight": 3.5,
+          "minutes": 45,
+          "prereqs": []
+        },
+        {
+          "chapter": "第5章 网络营销策划方案",
+          "title": "营销效果的监测指标",
+          "summary": "能区分曝光、点击、转化、留存四类指标，判断归因窗口设置对渠道贡献评估结果的影响。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 7.9,
+          "minutes": 50,
+          "prereqs": [
+            "搜索引擎营销的关键词策略"
+          ]
+        },
+        {
+          "chapter": "第5章 网络营销策划方案",
+          "title": "落地页与转化路径优化",
+          "summary": "能通过对比测试调整标题、表单与按钮，判断单变量控制对结论有效性的意义与样本量要求。",
+          "importance": 2,
+          "difficulty": 3,
+          "weight": 5.2,
+          "minutes": 60,
+          "prereqs": []
+        },
+        {
+          "chapter": "第5章 网络营销策划方案",
+          "title": "网络营销策划书的框架",
+          "summary": "能按背景、目标、策略、执行、预算、评估六部分写出策划书，判断目标是否可量化、可验收。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5.7,
+          "minutes": 55,
+          "prereqs": [
+            "营销效果的监测指标"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "电子商务安全管理与支付",
+      "points": [
+        {
+          "chapter": "第1章 电子商务安全概述",
+          "title": "电子商务面临的安全威胁",
+          "summary": "能按窃听、篡改、伪造、否认四类归纳威胁，判断每种威胁破坏的是哪一项安全属性与对应防护手段。",
+          "importance": 2,
+          "difficulty": 1,
+          "weight": 5.7,
+          "minutes": 25,
+          "prereqs": []
+        },
+        {
+          "chapter": "第1章 电子商务安全概述",
+          "title": "电子商务安全的层次需求",
+          "summary": "能说明物理安全、网络安全、数据安全与交易安全的分层关系，判断一项防护措施落在哪一层。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 3.4,
+          "minutes": 30,
+          "prereqs": []
+        },
+        {
+          "chapter": "第2章 密码技术与身份认证",
+          "title": "对称加密与公开密钥加密",
+          "summary": "能比较两类加密在密钥分发与运算效率上的差异，判断会话密钥与公私钥对在一次交易中的配合方式。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 7.9,
+          "minutes": 55,
+          "prereqs": []
+        },
+        {
+          "chapter": "第2章 密码技术与身份认证",
+          "title": "数字摘要与完整性校验",
+          "summary": "能说明摘要算法把任意长度报文压缩为定长值的过程，判断摘要与加密在用途和不可逆性上的区别。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 6.1,
+          "minutes": 45,
+          "prereqs": []
+        },
+        {
+          "chapter": "第2章 密码技术与身份认证",
+          "title": "数字签名与数字证书",
+          "summary": "能描述签名与验签的密钥使用顺序，说明证书如何把公钥与持有者身份绑定并支持逐级校验。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 8.4,
+          "minutes": 55,
+          "prereqs": [
+            "对称加密与公开密钥加密"
+          ]
+        },
+        {
+          "chapter": "第2章 密码技术与身份认证",
+          "title": "身份认证与访问控制",
+          "summary": "能区分口令、令牌、生物特征三类认证要素，按最小权限原则判断授权模型与权限分配的合理性。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5.3,
+          "minutes": 45,
+          "prereqs": [
+            "电子商务安全的层次需求"
+          ]
+        },
+        {
+          "chapter": "第3章 网络安全与交易协议",
+          "title": "防火墙与入侵检测的作用",
+          "summary": "能说明包过滤与代理两类防火墙所处的协议层次，判断入侵检测在发现与阻断上的能力边界。",
+          "importance": 1,
+          "difficulty": 2,
+          "weight": 3.8,
+          "minutes": 40,
+          "prereqs": []
+        },
+        {
+          "chapter": "第3章 网络安全与交易协议",
+          "title": "SSL 与 SET 协议的差别",
+          "summary": "能比较两类协议在保护范围、参与方与认证对象上的不同，判断各自适用的交易环节与部署成本。",
+          "importance": 2,
+          "difficulty": 3,
+          "weight": 5.9,
+          "minutes": 60,
+          "prereqs": [
+            "数字签名与数字证书"
+          ]
+        },
+        {
+          "chapter": "第3章 网络安全与交易协议",
+          "title": "传输层加密的握手过程",
+          "summary": "能按协商算法、验证证书、交换密钥、校验完成四步说明握手，判断中间人攻击在哪个环节被阻断。",
+          "importance": 2,
+          "difficulty": 3,
+          "weight": 5.2,
+          "minutes": 65,
+          "prereqs": [
+            "SSL 与 SET 协议的差别"
+          ]
+        },
+        {
+          "chapter": "第4章 电子支付系统",
+          "title": "网上银行支付流程",
+          "summary": "能描述下单、跳转银行、身份校验、扣款回执的先后顺序，判断异步通知与对账环节的必要性。",
+          "importance": 1,
+          "difficulty": 2,
+          "weight": 3.1,
+          "minutes": 45,
+          "prereqs": []
+        },
+        {
+          "chapter": "第4章 电子支付系统",
+          "title": "第三方支付账户体系",
+          "summary": "能说明备付金账户与商户结算账户的关系，判断一笔交易中资金停留、清算与到账的具体时点。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 6,
+          "minutes": 45,
+          "prereqs": [
+            "网上银行支付流程"
+          ]
+        },
+        {
+          "chapter": "第4章 电子支付系统",
+          "title": "移动支付的二维码交互",
+          "summary": "能区分付款码与收款码的生成与校验方向，判断二维码被替换、截屏或重放时出现的风险点。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 7.6,
+          "minutes": 50,
+          "prereqs": [
+            "第三方支付账户体系"
+          ]
+        },
+        {
+          "chapter": "第4章 电子支付系统",
+          "title": "支付清算与对账流程",
+          "summary": "能按交易、清算、结算三个环节说明资金流转，判断长短款差异的常见成因与逐笔排查顺序。",
+          "importance": 2,
+          "difficulty": 3,
+          "weight": 5.6,
+          "minutes": 60,
+          "prereqs": [
+            "第三方支付账户体系"
+          ]
+        },
+        {
+          "chapter": "第4章 电子支付系统",
+          "title": "电子现金与数字货币概念",
+          "summary": "能说明电子现金的匿名性与不可重复花费要求，判断其与账户型支付在记账方式上的差别。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 3.6,
+          "minutes": 25,
+          "prereqs": []
+        },
+        {
+          "chapter": "第5章 移动支付与风险管理",
+          "title": "支付风险的识别与拦截",
+          "summary": "能按设备、行为、关系三方面构造风险特征，判断规则拦截与模型评分在实时性与覆盖率上的取舍。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 8.1,
+          "minutes": 70,
+          "prereqs": [
+            "支付清算与对账流程"
+          ]
+        },
+        {
+          "chapter": "第5章 移动支付与风险管理",
+          "title": "交易欺诈的常见手法",
+          "summary": "能识别盗刷、套现、虚假交易等手法的行为特征，判断商户侧与用户侧各自应采取的风控措施。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 6.1,
+          "minutes": 45,
+          "prereqs": []
+        },
+        {
+          "chapter": "第5章 移动支付与风险管理",
+          "title": "跨境支付与结算渠道",
+          "summary": "能说明电汇、信用卡收单与第三方跨境收款的差别，判断到账时效、费率与资金安全的影响因素。",
+          "importance": 1,
+          "difficulty": 2,
+          "weight": 2.9,
+          "minutes": 40,
+          "prereqs": []
+        },
+        {
+          "chapter": "第5章 移动支付与风险管理",
+          "title": "支付安全管理制度与应急响应",
+          "summary": "能按事前准入、事中监测、事后处置设计管理制度，判断安全事件的分级响应与对外通报流程。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5.3,
+          "minutes": 50,
+          "prereqs": [
+            "支付风险的识别与拦截"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Python基础应用",
+      "points": [
+        {
+          "chapter": "第1章 环境搭建与基本语法",
+          "title": "变量与基本数据类型",
+          "summary": "能区分整数、浮点、字符串、布尔四种类型的表示与转换，判断表达式的最终类型与常见类型错误。",
+          "importance": 2,
+          "difficulty": 1,
+          "weight": 5.2,
+          "minutes": 30,
+          "prereqs": []
+        },
+        {
+          "chapter": "第1章 环境搭建与基本语法",
+          "title": "运算符与表达式求值",
+          "summary": "能按优先级判断算术、比较、逻辑混合表达式的求值顺序，说明整除与取余在负数上的结果符号。",
+          "importance": 2,
+          "difficulty": 1,
+          "weight": 5.6,
+          "minutes": 30,
+          "prereqs": []
+        },
+        {
+          "chapter": "第1章 环境搭建与基本语法",
+          "title": "字符串的切片与格式化",
+          "summary": "能按起止位置与步长写出切片结果，用格式化占位符拼出指定格式的输出文本并控制小数位。",
+          "importance": 1,
+          "difficulty": 2,
+          "weight": 3.1,
+          "minutes": 45,
+          "prereqs": []
+        },
+        {
+          "chapter": "第1章 环境搭建与基本语法",
+          "title": "输入输出与类型转换",
+          "summary": "能用输入函数读入文本并转换为数值参与计算，判断未转换直接运算时的报错类型与处理方式。",
+          "importance": 2,
+          "difficulty": 1,
+          "weight": 4.9,
+          "minutes": 25,
+          "prereqs": [
+            "变量与基本数据类型"
+          ]
+        },
+        {
+          "chapter": "第2章 流程控制与函数",
+          "title": "条件分支的嵌套写法",
+          "summary": "能按区间把多分支改写成嵌套判断或连续判断，判断缩进层级变化对执行路径与结果的影响。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5.4,
+          "minutes": 45,
+          "prereqs": []
+        },
+        {
+          "chapter": "第2章 流程控制与函数",
+          "title": "for 与 while 循环控制",
+          "summary": "能用计数循环与条件循环完成累加与遍历，判断中断与跳过语句分别跳出的是哪一层循环。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 7.2,
+          "minutes": 50,
+          "prereqs": []
+        },
+        {
+          "chapter": "第2章 流程控制与函数",
+          "title": "函数的定义与参数传递",
+          "summary": "能定义带默认值与关键字参数的函数，判断可变对象作参数时函数内修改对外部数据的影响。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 7.7,
+          "minutes": 55,
+          "prereqs": [
+            "条件分支的嵌套写法"
+          ]
+        },
+        {
+          "chapter": "第2章 流程控制与函数",
+          "title": "递归函数的执行过程",
+          "summary": "能写出带终止条件的递归函数，按调用栈展开推演递归求值与逐层返回的顺序，判断栈溢出条件。",
+          "importance": 2,
+          "difficulty": 3,
+          "weight": 4.8,
+          "minutes": 70,
+          "prereqs": [
+            "函数的定义与参数传递"
+          ]
+        },
+        {
+          "chapter": "第3章 组合数据类型",
+          "title": "列表的增删改查操作",
+          "summary": "能用索引、切片与方法完成列表元素的增删与替换，判断原地修改与返回新列表在内存上的区别。",
+          "importance": 3,
+          "difficulty": 1,
+          "weight": 6.9,
+          "minutes": 35,
+          "prereqs": []
+        },
+        {
+          "chapter": "第3章 组合数据类型",
+          "title": "字典的键值访问与遍历",
+          "summary": "能按键取值并安全处理缺失键，用条目遍历完成统计计数，判断字典的键必须可哈希的原因。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5.5,
+          "minutes": 45,
+          "prereqs": []
+        },
+        {
+          "chapter": "第3章 组合数据类型",
+          "title": "元组与集合的使用场景",
+          "summary": "能判断数据该用元组保证不可变还是用集合去重，说明集合求交并差之后的元素结果与顺序。",
+          "importance": 1,
+          "difficulty": 2,
+          "weight": 3.5,
+          "minutes": 40,
+          "prereqs": []
+        },
+        {
+          "chapter": "第3章 组合数据类型",
+          "title": "列表推导式的构造",
+          "summary": "能把带条件的循环收集改写成一行推导式，判断嵌套推导式中内外层变量的对应关系与执行顺序。",
+          "importance": 2,
+          "difficulty": 3,
+          "weight": 5.2,
+          "minutes": 55,
+          "prereqs": [
+            "列表的增删改查操作"
+          ]
+        },
+        {
+          "chapter": "第4章 文件与异常处理",
+          "title": "文件的读写与编码处理",
+          "summary": "能用上下文管理打开文本文件并逐行读取，判断编码不一致导致乱码或解码错误的具体成因。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 7.4,
+          "minutes": 50,
+          "prereqs": []
+        },
+        {
+          "chapter": "第4章 文件与异常处理",
+          "title": "异常捕获与错误处理",
+          "summary": "能按具体异常类型写出捕获分支并保证资源释放，判断捕获范围过宽掩盖真实错误的后果。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5.6,
+          "minutes": 45,
+          "prereqs": [
+            "文件的读写与编码处理"
+          ]
+        },
+        {
+          "chapter": "第4章 文件与异常处理",
+          "title": "模块导入与包的组织",
+          "summary": "能区分导入模块与导入名称两种写法，判断脚本作为主程序运行与作为模块导入时的执行差异。",
+          "importance": 1,
+          "difficulty": 2,
+          "weight": 2.8,
+          "minutes": 40,
+          "prereqs": []
+        },
+        {
+          "chapter": "第5章 常用库与数据处理",
+          "title": "NumPy 数组的创建与运算",
+          "summary": "能把列表转换为数组并完成逐元素运算，判断形状不同的两个数组广播之后得到的结果维度。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 6.8,
+          "minutes": 55,
+          "prereqs": []
+        },
+        {
+          "chapter": "第5章 常用库与数据处理",
+          "title": "Pandas 数据框的读取与筛选",
+          "summary": "能读入表格数据并按条件筛选行列，判断缺失值在统计、筛选与分组聚合中分别被如何处理。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 7.5,
+          "minutes": 60,
+          "prereqs": [
+            "NumPy 数组的创建与运算"
+          ]
+        },
+        {
+          "chapter": "第5章 常用库与数据处理",
+          "title": "分组聚合与图表绘制",
+          "summary": "能按分类字段分组求均值与求和，把结果绘成柱状图或折线图并标注坐标轴、图例与标题含义。",
+          "importance": 2,
+          "difficulty": 3,
+          "weight": 4.9,
+          "minutes": 60,
+          "prereqs": [
+            "Pandas 数据框的读取与筛选"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "商务数据处理与建模",
+      "points": [
+        {
+          "chapter": "第1章 商务数据与指标体系",
+          "title": "商务数据的类型与来源",
+          "summary": "能区分结构化交易数据与非结构化行为数据，判断不同来源数据在粒度、时效与口径上的差异。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 3.2,
+          "minutes": 25,
+          "prereqs": []
+        },
+        {
+          "chapter": "第1章 商务数据与指标体系",
+          "title": "指标体系的搭建方法",
+          "summary": "能按总体目标逐层拆解为过程指标，判断指标之间是否存在重复计量、口径冲突与反向变动。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 7.4,
+          "minutes": 50,
+          "prereqs": []
+        },
+        {
+          "chapter": "第1章 商务数据与指标体系",
+          "title": "统计口径与清洗边界",
+          "summary": "能说明统计口径对结论的影响，判断哪些异常记录应剔除、哪些应保留并单独分析其成因。",
+          "importance": 1,
+          "difficulty": 2,
+          "weight": 3.6,
+          "minutes": 45,
+          "prereqs": [
+            "商务数据的类型与来源"
+          ]
+        },
+        {
+          "chapter": "第2章 数据清洗与探索分析",
+          "title": "缺失值与异常值处理",
+          "summary": "能按缺失比例选择删除、均值填充或模型填补，用箱线图与标准差倍数识别异常值并说明处理理由。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 7.8,
+          "minutes": 50,
+          "prereqs": []
+        },
+        {
+          "chapter": "第2章 数据清洗与探索分析",
+          "title": "描述统计与分布观察",
+          "summary": "能计算均值、中位数与标准差并画直方图，判断分布偏态与极端值对均值代表性的削弱作用。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 2.8,
+          "minutes": 30,
+          "prereqs": [
+            "缺失值与异常值处理"
+          ]
+        },
+        {
+          "chapter": "第2章 数据清洗与探索分析",
+          "title": "相关分析与散点图判断",
+          "summary": "能由散点图与相关系数判断两变量线性关系的强弱，说明相关不能推出因果的典型情形与验证思路。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5.3,
+          "minutes": 45,
+          "prereqs": []
+        },
+        {
+          "chapter": "第3章 回归与预测模型",
+          "title": "一元线性回归的建模",
+          "summary": "能用最小二乘拟合直线并写出回归方程，判断斜率符号与业务含义是否一致，解释截距的现实意义。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 7.1,
+          "minutes": 70,
+          "prereqs": [
+            "相关分析与散点图判断"
+          ]
+        },
+        {
+          "chapter": "第3章 回归与预测模型",
+          "title": "回归系数的解释与检验",
+          "summary": "能解释系数的边际含义，依据显著性检验与拟合优度判断模型是否可以投入实际预测使用。",
+          "importance": 2,
+          "difficulty": 3,
+          "weight": 5.7,
+          "minutes": 65,
+          "prereqs": [
+            "一元线性回归的建模"
+          ]
+        },
+        {
+          "chapter": "第3章 回归与预测模型",
+          "title": "多元回归的变量选择",
+          "summary": "能识别共线性对系数符号与稳定性的影响，按业务意义与显著性逐步筛选解释变量并说明取舍。",
+          "importance": 2,
+          "difficulty": 3,
+          "weight": 5,
+          "minutes": 70,
+          "prereqs": [
+            "回归系数的解释与检验"
+          ]
+        },
+        {
+          "chapter": "第3章 回归与预测模型",
+          "title": "时间序列的趋势与季节",
+          "summary": "能把序列分解出趋势项与季节项，判断同比与环比在消除季节影响上的不同作用与适用场合。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5.5,
+          "minutes": 55,
+          "prereqs": []
+        },
+        {
+          "chapter": "第3章 回归与预测模型",
+          "title": "移动平均与指数平滑预测",
+          "summary": "能用移动平均与平滑系数做短期预测，判断平滑系数越大对近期波动越敏感的原因与选择依据。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 7.6,
+          "minutes": 70,
+          "prereqs": [
+            "时间序列的趋势与季节"
+          ]
+        },
+        {
+          "chapter": "第4章 分类与聚类模型",
+          "title": "逻辑回归的分类思想",
+          "summary": "能说明用概率阈值划分类别的做法，判断阈值调整对查全率与查准率的权衡影响与业务取舍。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 4.9,
+          "minutes": 55,
+          "prereqs": []
+        },
+        {
+          "chapter": "第4章 分类与聚类模型",
+          "title": "决策树的分裂准则",
+          "summary": "能按信息增益或基尼指数选择分裂特征，判断树过深导致过拟合的具体表现与可行的剪枝方向。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5.6,
+          "minutes": 55,
+          "prereqs": []
+        },
+        {
+          "chapter": "第4章 分类与聚类模型",
+          "title": "均值聚类的迭代步骤",
+          "summary": "能按初始化、分配样本、更新中心三步完成聚类，判断簇数选择对结果稳定性与可解释性的影响。",
+          "importance": 2,
+          "difficulty": 3,
+          "weight": 5.3,
+          "minutes": 65,
+          "prereqs": []
+        },
+        {
+          "chapter": "第4章 分类与聚类模型",
+          "title": "用户分层的建模应用",
+          "summary": "能用最近购买时间、购买频次、消费金额构造分层规则，判断各层客户对应的运营动作差异。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5.7,
+          "minutes": 50,
+          "prereqs": [
+            "均值聚类的迭代步骤"
+          ]
+        },
+        {
+          "chapter": "第5章 模型评估与业务落地",
+          "title": "混淆矩阵与准确率",
+          "summary": "能由混淆矩阵读出四类判定结果，判断类别不平衡时准确率虚高的原因与应改用的替代指标。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 7,
+          "minutes": 50,
+          "prereqs": [
+            "逻辑回归的分类思想"
+          ]
+        },
+        {
+          "chapter": "第5章 模型评估与业务落地",
+          "title": "精确率召回率与综合评价",
+          "summary": "能计算精确率与召回率并求调和平均，判断业务更看重漏判还是误判时的指标取舍与阈值设定。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5,
+          "minutes": 50,
+          "prereqs": [
+            "混淆矩阵与准确率"
+          ]
+        },
+        {
+          "chapter": "第5章 模型评估与业务落地",
+          "title": "过拟合与交叉验证",
+          "summary": "能说明训练集与验证集划分的作用，判断模型在样本外表现下降时应调整的方向与验证方式。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5.5,
+          "minutes": 50,
+          "prereqs": [
+            "决策树的分裂准则"
+          ]
+        }
+      ]
+    }
+  ]
+}

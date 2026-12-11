@@ -1,0 +1,933 @@
+{
+  "college": "商学院",
+  "major": "财务管理",
+  "batch": 3,
+  "courses": [
+    {
+      "name": "组织行为学",
+      "points": [
+        {
+          "chapter": "第1章 组织行为学导论",
+          "title": "组织行为学的学科性质与研究层次",
+          "summary": "能说明组织行为学在个体、群体与组织三个层次上的研究对象，区分它与管理学、心理学的学科边界。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 2.4,
+          "minutes": 25,
+          "prereqs": []
+        },
+        {
+          "chapter": "第2章 个体差异与人格",
+          "title": "人格特质与大五模型",
+          "summary": "能用大五模型的五个维度描述个体人格差异，判断特定岗位对任职者人格特质的匹配要求。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 6.5,
+          "minutes": 40,
+          "prereqs": []
+        },
+        {
+          "chapter": "第2章 个体差异与人格",
+          "title": "能力差异与人员配置",
+          "summary": "能区分一般能力与特殊能力，说明能力与岗位要求的匹配原则在人员选拔和任务分配中的运用。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 2.4,
+          "minutes": 30,
+          "prereqs": [
+            "人格特质与大五模型"
+          ]
+        },
+        {
+          "chapter": "第3章 知觉与归因",
+          "title": "知觉的特性与知觉偏差",
+          "summary": "能识别首因效应、近因效应、晕轮效应与刻板印象在工作评价中的表现，指出各自的偏差来源。",
+          "importance": 2,
+          "difficulty": 1,
+          "weight": 4,
+          "minutes": 35,
+          "prereqs": []
+        },
+        {
+          "chapter": "第3章 知觉与归因",
+          "title": "归因理论与归因偏差",
+          "summary": "能用内部外部、稳定不稳定、可控不可控三个维度解释他人行为，说明基本归因错误产生的成因。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 7.6,
+          "minutes": 65,
+          "prereqs": [
+            "知觉的特性与知觉偏差"
+          ]
+        },
+        {
+          "chapter": "第4章 价值观与态度",
+          "title": "价值观的类型与工作价值观",
+          "summary": "能区分工具性价值观与终极性价值观的差别，说明价值观差异对职业选择、激励偏好与团队协作的影响。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 2.4,
+          "minutes": 25,
+          "prereqs": []
+        },
+        {
+          "chapter": "第4章 价值观与态度",
+          "title": "工作满意度与组织承诺",
+          "summary": "能分析工作满意度的构成维度，说明态度与行为不一致的原因以及组织承诺的三种表现形式。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 4.8,
+          "minutes": 45,
+          "prereqs": [
+            "价值观的类型与工作价值观"
+          ]
+        },
+        {
+          "chapter": "第5章 情绪与工作压力",
+          "title": "情绪劳动与工作压力管理",
+          "summary": "能说明情绪劳动在服务岗位上的表现，识别工作压力的主要来源并提出个人与组织层面的应对手段。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 4.8,
+          "minutes": 50,
+          "prereqs": []
+        },
+        {
+          "chapter": "第6章 激励理论",
+          "title": "内容型激励理论的核心命题",
+          "summary": "能概括需要层次理论与双因素理论的核心命题，判断保健因素与激励因素在管理实践中的不同作用。",
+          "importance": 3,
+          "difficulty": 1,
+          "weight": 5.6,
+          "minutes": 30,
+          "prereqs": []
+        },
+        {
+          "chapter": "第6章 激励理论",
+          "title": "过程型激励理论的解释逻辑",
+          "summary": "能比较期望理论与公平理论对行为动机的解释，用公平比较的结果说明员工减少投入或改变参照对象的反应。",
+          "importance": 2,
+          "difficulty": 3,
+          "weight": 5.6,
+          "minutes": 75,
+          "prereqs": [
+            "内容型激励理论的核心命题"
+          ]
+        },
+        {
+          "chapter": "第6章 激励理论",
+          "title": "目标设置与行为强化",
+          "summary": "能说明目标的具体性与难度对绩效的影响，区分正强化、负强化与惩罚在塑造行为中的作用。",
+          "importance": 1,
+          "difficulty": 2,
+          "weight": 3.2,
+          "minutes": 55,
+          "prereqs": [
+            "过程型激励理论的解释逻辑"
+          ]
+        },
+        {
+          "chapter": "第7章 群体行为",
+          "title": "群体规范与群体压力",
+          "summary": "能说明从众行为产生的条件，判断群体规范对成员行为偏离所起的纠正作用与压制作用，并举例说明。",
+          "importance": 2,
+          "difficulty": 1,
+          "weight": 4,
+          "minutes": 35,
+          "prereqs": []
+        },
+        {
+          "chapter": "第7章 群体行为",
+          "title": "群体凝聚力与群体绩效",
+          "summary": "能分析凝聚力与生产率之间的关系，说明影响群体凝聚力的因素与高凝聚群体可能出现的风险。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 7.3,
+          "minutes": 85,
+          "prereqs": [
+            "群体规范与群体压力"
+          ]
+        },
+        {
+          "chapter": "第8章 团队建设",
+          "title": "团队类型与团队效能",
+          "summary": "能区分工作团队与工作群体的差别，说明自我管理团队在高绩效工作系统中的作用与适用条件。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 4.8,
+          "minutes": 40,
+          "prereqs": []
+        },
+        {
+          "chapter": "第8章 团队建设",
+          "title": "团队角色与团队发展阶段",
+          "summary": "能描述团队形成、震荡、规范与执行四个阶段的特征，判断不同阶段应当采取的管理干预。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 2.4,
+          "minutes": 25,
+          "prereqs": [
+            "团队类型与团队效能"
+          ]
+        },
+        {
+          "chapter": "第9章 沟通与人际关系",
+          "title": "沟通网络与信息失真",
+          "summary": "能比较链式、轮式与全通道式沟通网络的效率与成员满意度，识别信息过滤与选择性知觉的失真环节。",
+          "importance": 1,
+          "difficulty": 2,
+          "weight": 3.2,
+          "minutes": 45,
+          "prereqs": []
+        },
+        {
+          "chapter": "第10章 领导理论",
+          "title": "领导理论的发展脉络",
+          "summary": "能比较特质理论、行为理论与权变理论对领导有效性的解释，说明情境因素在其中的调节作用。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 6.5,
+          "minutes": 50,
+          "prereqs": []
+        },
+        {
+          "chapter": "第11章 权力与组织政治",
+          "title": "权力来源与组织政治",
+          "summary": "能区分职位权力与个人权力的来源，说明组织政治行为的诱发条件与个人层面的应对策略。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 4.8,
+          "minutes": 55,
+          "prereqs": [
+            "领导理论的发展脉络"
+          ]
+        },
+        {
+          "chapter": "第12章 冲突与谈判",
+          "title": "冲突管理与谈判策略",
+          "summary": "能区分功能性冲突与破坏性冲突，说明分配式谈判与整合式谈判在策略选择、信息共享与结果分配上的差异。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 7.3,
+          "minutes": 95,
+          "prereqs": [
+            "权力来源与组织政治"
+          ]
+        },
+        {
+          "chapter": "第13章 组织文化",
+          "title": "组织文化类型与功能",
+          "summary": "能说明组织文化在导向、凝聚与约束方面的功能，判断文化强度对变革推进速度与并购整合难度的影响。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 4.8,
+          "minutes": 40,
+          "prereqs": []
+        },
+        {
+          "chapter": "第14章 组织变革与发展",
+          "title": "组织变革与组织发展",
+          "summary": "能分析变革的外部与内部动力，说明解冻、变革与再冻结三个阶段中应当采取的管理措施。",
+          "importance": 2,
+          "difficulty": 3,
+          "weight": 5.6,
+          "minutes": 65,
+          "prereqs": [
+            "组织文化类型与功能"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "财务管理学",
+      "points": [
+        {
+          "chapter": "第1章 财务管理总论",
+          "title": "财务管理的目标与代理问题",
+          "summary": "能比较利润最大化、股东财富最大化与企业价值最大化的适用与局限，说明代理冲突的表现形式。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 6.4,
+          "minutes": 40,
+          "prereqs": []
+        },
+        {
+          "chapter": "第1章 财务管理总论",
+          "title": "财务管理环境与金融市场",
+          "summary": "能说明金融市场、利率与税收环境对企业筹资和投资决策的约束，判断利率变动的影响方向。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 2.4,
+          "minutes": 25,
+          "prereqs": []
+        },
+        {
+          "chapter": "第2章 财务管理的价值观念",
+          "title": "资金时间价值的计算",
+          "summary": "能计算复利现值、终值与普通年金、预付年金的现值，处理计息期与年金频次不一致的情形。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 7.2,
+          "minutes": 65,
+          "prereqs": [
+            "财务管理环境与金融市场"
+          ]
+        },
+        {
+          "chapter": "第2章 财务管理的价值观念",
+          "title": "风险与收益的衡量",
+          "summary": "能用期望值、标准差与变异系数衡量单项资产的风险，说明风险溢价与预期收益之间的对应关系。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 4.8,
+          "minutes": 45,
+          "prereqs": [
+            "资金时间价值的计算"
+          ]
+        },
+        {
+          "chapter": "第3章 财务分析",
+          "title": "财务分析的基本方法",
+          "summary": "能运用比较分析法与因素分析法拆解报表差异，说明分析结论受会计政策与行业特征影响的程度。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 2.4,
+          "minutes": 30,
+          "prereqs": []
+        },
+        {
+          "chapter": "第3章 财务分析",
+          "title": "偿债能力指标的计算与评价",
+          "summary": "能计算流动比率、速动比率与资产负债率，结合行业水平判断企业短期与长期偿债能力的强弱。",
+          "importance": 2,
+          "difficulty": 1,
+          "weight": 4,
+          "minutes": 35,
+          "prereqs": [
+            "财务分析的基本方法"
+          ]
+        },
+        {
+          "chapter": "第3章 财务分析",
+          "title": "营运能力与盈利能力指标",
+          "summary": "能计算存货周转率、应收账款周转率与销售净利率，说明周转速度对资金占用与盈利水平的影响。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 4.8,
+          "minutes": 50,
+          "prereqs": [
+            "偿债能力指标的计算与评价"
+          ]
+        },
+        {
+          "chapter": "第3章 财务分析",
+          "title": "杜邦分析体系的分解",
+          "summary": "能把净资产收益率分解为销售净利率、总资产周转率与权益乘数，解释各因素变动对它的驱动方向。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 7.2,
+          "minutes": 75,
+          "prereqs": [
+            "营运能力与盈利能力指标"
+          ]
+        },
+        {
+          "chapter": "第4章 长期筹资方式",
+          "title": "长期筹资方式的比较",
+          "summary": "能比较普通股、优先股、债券与长期借款在资本成本、财务风险与控制权上的差异并据此选择。",
+          "importance": 2,
+          "difficulty": 1,
+          "weight": 4,
+          "minutes": 25,
+          "prereqs": []
+        },
+        {
+          "chapter": "第5章 资本成本与资本结构",
+          "title": "个别资本成本与加权平均资本成本",
+          "summary": "能计算个别资本成本与加权平均资本成本，说明边际资本成本在新增筹资决策中所起的基准作用。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 7.2,
+          "minutes": 85,
+          "prereqs": [
+            "长期筹资方式的比较"
+          ]
+        },
+        {
+          "chapter": "第5章 资本成本与资本结构",
+          "title": "杠杆效应与杠杆系数",
+          "summary": "能计算经营杠杆、财务杠杆与总杠杆系数，说明销售量变动对每股收益的放大效应与风险含义。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 7.2,
+          "minutes": 95,
+          "prereqs": [
+            "个别资本成本与加权平均资本成本"
+          ]
+        },
+        {
+          "chapter": "第5章 资本成本与资本结构",
+          "title": "资本结构决策方法",
+          "summary": "能比较资本成本比较法与每股收益无差别点法，判断不同销售水平下应当选择的资本结构方案。",
+          "importance": 2,
+          "difficulty": 3,
+          "weight": 5.6,
+          "minutes": 65,
+          "prereqs": [
+            "杠杆效应与杠杆系数"
+          ]
+        },
+        {
+          "chapter": "第6章 营运资金管理",
+          "title": "营运资金管理策略",
+          "summary": "能区分配合型、激进型与稳健型营运资金策略，判断各策略对企业流动性与收益水平的影响。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 4.8,
+          "minutes": 55,
+          "prereqs": []
+        },
+        {
+          "chapter": "第6章 营运资金管理",
+          "title": "现金与应收账款管理",
+          "summary": "能确定最佳现金持有量与信用政策的松紧组合，用账龄分析判断应收账款的回收风险与催收重点。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 4.8,
+          "minutes": 40,
+          "prereqs": [
+            "营运资金管理策略"
+          ]
+        },
+        {
+          "chapter": "第6章 营运资金管理",
+          "title": "存货经济订货批量模型",
+          "summary": "能计算经济订货批量与相关总成本，说明保险储备在缺货成本与储备成本之间的权衡作用及其确定依据。",
+          "importance": 1,
+          "difficulty": 2,
+          "weight": 3.2,
+          "minutes": 45,
+          "prereqs": [
+            "营运资金管理策略"
+          ]
+        },
+        {
+          "chapter": "第7章 项目投资决策",
+          "title": "项目现金流量的估计",
+          "summary": "能区分相关成本与沉没成本，编制项目各期现金净流量并说明折旧抵税对现金流量的贡献。",
+          "importance": 2,
+          "difficulty": 3,
+          "weight": 5.6,
+          "minutes": 75,
+          "prereqs": []
+        },
+        {
+          "chapter": "第7章 项目投资决策",
+          "title": "投资决策指标的计算",
+          "summary": "能计算净现值、内含报酬率与投资回收期，判断各指标在互斥项目排序中出现冲突的原因。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 7.2,
+          "minutes": 85,
+          "prereqs": [
+            "项目现金流量的估计"
+          ]
+        },
+        {
+          "chapter": "第8章 证券投资估价",
+          "title": "债券与股票的估价",
+          "summary": "能用现金流贴现模型估算债券价值与股票内在价值，判断市场价格与实际价值之间的偏离方向。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 4.8,
+          "minutes": 50,
+          "prereqs": [
+            "资金时间价值的计算"
+          ]
+        },
+        {
+          "chapter": "第9章 利润分配",
+          "title": "股利政策与股利形式",
+          "summary": "能比较剩余股利政策与固定股利政策的适用条件，说明股票股利与股票分割对股东权益的影响。",
+          "importance": 1,
+          "difficulty": 2,
+          "weight": 3.2,
+          "minutes": 55,
+          "prereqs": []
+        },
+        {
+          "chapter": "第10章 企业并购与重组",
+          "title": "企业并购与财务重组",
+          "summary": "能说明并购的动因与支付方式选择，判断并购对每股收益、资产负债结构与控制权分布的影响方向。",
+          "importance": 1,
+          "difficulty": 2,
+          "weight": 3.2,
+          "minutes": 40,
+          "prereqs": []
+        }
+      ]
+    },
+    {
+      "name": "中级财务会计",
+      "points": [
+        {
+          "chapter": "第1章 总论",
+          "title": "财务会计的基本前提与质量要求",
+          "summary": "能说明会计分期与权责发生制对确认时点的影响，判断具体处理是否违背实质重于形式的要求。",
+          "importance": 2,
+          "difficulty": 1,
+          "weight": 3.9,
+          "minutes": 25,
+          "prereqs": []
+        },
+        {
+          "chapter": "第1章 总论",
+          "title": "会计要素的确认与计量属性",
+          "summary": "能区分历史成本、重置成本、可变现净值与公允价值，判断不同计量属性对报表金额的影响。",
+          "importance": 2,
+          "difficulty": 1,
+          "weight": 4.7,
+          "minutes": 40,
+          "prereqs": []
+        },
+        {
+          "chapter": "第2章 货币资金",
+          "title": "货币资金的核算与清查",
+          "summary": "能编制现金收支分录与银行存款余额调节表，说明未达账项的形成原因与调节后的核对方法。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 2.4,
+          "minutes": 30,
+          "prereqs": [
+            "财务会计的基本前提与质量要求"
+          ]
+        },
+        {
+          "chapter": "第3章 应收及预付款项",
+          "title": "应收票据与应收账款的核算",
+          "summary": "能处理带息票据的贴现与到期计算，编制坏账准备计提、转销与收回的会计分录并说明其报表影响。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 4.7,
+          "minutes": 45,
+          "prereqs": []
+        },
+        {
+          "chapter": "第4章 存货",
+          "title": "存货的初始计量与发出计价",
+          "summary": "能用先进先出法与月末一次加权平均法计算发出成本，说明计价方法选择对当期利润与存货余额的影响。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 7.3,
+          "minutes": 65,
+          "prereqs": [
+            "会计要素的确认与计量属性"
+          ]
+        },
+        {
+          "chapter": "第4章 存货",
+          "title": "存货的期末计价与跌价准备",
+          "summary": "能比较存货成本与可变现净值，计算跌价准备并说明其转回限制与销售结转时的处理要求。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 7.1,
+          "minutes": 75,
+          "prereqs": [
+            "存货的初始计量与发出计价"
+          ]
+        },
+        {
+          "chapter": "第5章 金融资产",
+          "title": "交易性金融资产的核算",
+          "summary": "能按公允价值计量交易性金融资产，编制取得、持有期间公允价值变动与处置的会计分录。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 4.7,
+          "minutes": 50,
+          "prereqs": [
+            "会计要素的确认与计量属性"
+          ]
+        },
+        {
+          "chapter": "第5章 金融资产",
+          "title": "债权投资的摊余成本计量",
+          "summary": "能用实际利率法计算利息收入与期末摊余成本，编制溢价或折价的摊销分录并说明账面价值的变动。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 7.1,
+          "minutes": 85,
+          "prereqs": [
+            "交易性金融资产的核算"
+          ]
+        },
+        {
+          "chapter": "第6章 长期股权投资",
+          "title": "长期股权投资的成本法",
+          "summary": "能判断成本法的适用范围，编制被投资单位宣告分派现金股利时的投资收益确认与差额处理分录。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 3.1,
+          "minutes": 35,
+          "prereqs": []
+        },
+        {
+          "chapter": "第6章 长期股权投资",
+          "title": "长期股权投资的权益法",
+          "summary": "能按持股比例确认投资收益与所有者权益的其他变动，说明顺流交易未实现损益的抵销处理。",
+          "importance": 2,
+          "difficulty": 3,
+          "weight": 5.5,
+          "minutes": 95,
+          "prereqs": [
+            "长期股权投资的成本法"
+          ]
+        },
+        {
+          "chapter": "第7章 固定资产",
+          "title": "固定资产的初始计量与折旧",
+          "summary": "能选择年限平均法、双倍余额递减法与年数总和法计算折旧，说明各方法对利润的影响差异。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 7.1,
+          "minutes": 65,
+          "prereqs": []
+        },
+        {
+          "chapter": "第7章 固定资产",
+          "title": "固定资产的后续支出与处置",
+          "summary": "能判断后续支出应资本化还是费用化，编制处置环节转入清理、收取价款与结转净损益的会计分录。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 4.7,
+          "minutes": 40,
+          "prereqs": [
+            "固定资产的初始计量与折旧"
+          ]
+        },
+        {
+          "chapter": "第8章 无形资产",
+          "title": "无形资产的确认与摊销",
+          "summary": "能判断研究阶段与开发阶段支出的处理差别，说明使用寿命不确定无形资产的后续计量要求。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 3.1,
+          "minutes": 30,
+          "prereqs": []
+        },
+        {
+          "chapter": "第9章 流动负债",
+          "title": "流动负债与应付职工薪酬",
+          "summary": "能区分短期薪酬、离职后福利与辞退福利，编制计提、发放与代扣个人所得款项的会计分录。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 4.7,
+          "minutes": 50,
+          "prereqs": [
+            "财务会计的基本前提与质量要求"
+          ]
+        },
+        {
+          "chapter": "第10章 长期负债",
+          "title": "应付债券的溢折价摊销",
+          "summary": "能按实际利率法摊销债券溢折价，说明应付债券账面价值在存续期内由面值向到期值变动的趋势。",
+          "importance": 2,
+          "difficulty": 3,
+          "weight": 5.5,
+          "minutes": 75,
+          "prereqs": [
+            "交易性金融资产的核算"
+          ]
+        },
+        {
+          "chapter": "第11章 所有者权益",
+          "title": "所有者权益的构成与变动",
+          "summary": "能说明实收资本、资本公积与留存收益的来源，编制增资、资本公积转增与利润分配引起变动的分录。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 2.4,
+          "minutes": 35,
+          "prereqs": []
+        },
+        {
+          "chapter": "第12章 收入费用与利润",
+          "title": "收入确认的五步法",
+          "summary": "能按识别合同、划分履约义务、确定交易价格等步骤确认收入，处理可变对价与重大融资成分。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 7.1,
+          "minutes": 85,
+          "prereqs": [
+            "流动负债与应付职工薪酬"
+          ]
+        },
+        {
+          "chapter": "第12章 收入费用与利润",
+          "title": "期间费用的归集与利润结转",
+          "summary": "能把管理费用、销售费用与财务费用归集到位，编制本年利润的结构与年末结转的分录并核对余额。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 4.7,
+          "minutes": 55,
+          "prereqs": [
+            "收入确认的五步法"
+          ]
+        },
+        {
+          "chapter": "第13章 财务报告",
+          "title": "利润表的结构与编制",
+          "summary": "能按营业利润、利润总额与净利润的层次编制利润表，说明综合收益总额与其他综合收益的构成内容。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 4.7,
+          "minutes": 40,
+          "prereqs": [
+            "期间费用的归集与利润结转"
+          ]
+        },
+        {
+          "chapter": "第13章 财务报告",
+          "title": "资产负债表与现金流量表",
+          "summary": "能按经营、投资与筹资活动分类现金流量，用间接法把净利润调节为经营活动现金流量并说明调整项。",
+          "importance": 2,
+          "difficulty": 3,
+          "weight": 5.5,
+          "minutes": 95,
+          "prereqs": [
+            "利润表的结构与编制"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "中级财务管理",
+      "points": [
+        {
+          "chapter": "第1章 中级财务管理导论",
+          "title": "中级财务管理的内容体系",
+          "summary": "能说明中级财务管理在筹资、投资、营运与分配环节的研究重点，区分它与初级财务管理的层次差别。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 2.4,
+          "minutes": 25,
+          "prereqs": []
+        },
+        {
+          "chapter": "第2章 财务战略与预算",
+          "title": "财务战略的类型与选择",
+          "summary": "能比较扩张型、稳健型与收缩型财务战略的适用条件，判断战略选择对筹资安排提出的要求。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 2.4,
+          "minutes": 30,
+          "prereqs": [
+            "中级财务管理的内容体系"
+          ]
+        },
+        {
+          "chapter": "第3章 增长管理",
+          "title": "销售百分比法预测资金需要量",
+          "summary": "能按敏感资产与敏感负债占销售收入的比重推算外部筹资额，说明该方法的假设前提与局限。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 6.5,
+          "minutes": 40,
+          "prereqs": []
+        },
+        {
+          "chapter": "第3章 增长管理",
+          "title": "可持续增长率的计算与运用",
+          "summary": "能计算内含增长率与可持续增长率，判断实际增长偏离时可承受的资金缺口规模及其弥补方式。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 7.5,
+          "minutes": 65,
+          "prereqs": [
+            "销售百分比法预测资金需要量"
+          ]
+        },
+        {
+          "chapter": "第4章 筹资管理",
+          "title": "筹资方式的选择与搭配",
+          "summary": "能比较股权筹资与债务筹资在成本、风险与机动性上的差异，判断企业应当采用的搭配方案。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 2.4,
+          "minutes": 35,
+          "prereqs": [
+            "财务战略的类型与选择"
+          ]
+        },
+        {
+          "chapter": "第5章 资本结构优化",
+          "title": "资本结构的理论解释",
+          "summary": "能在权衡理论框架下说明负债的税盾收益与财务困境成本之间的平衡关系，并指出其政策含义。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 4.8,
+          "minutes": 45,
+          "prereqs": [
+            "筹资方式的选择与搭配"
+          ]
+        },
+        {
+          "chapter": "第5章 资本结构优化",
+          "title": "资本结构优化的决策方法",
+          "summary": "能比较每股收益无差别点法与公司价值比较法，说明两者的适用条件与所得决策结论出现差异的原因。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 7.3,
+          "minutes": 75,
+          "prereqs": [
+            "资本结构的理论解释"
+          ]
+        },
+        {
+          "chapter": "第6章 投资管理",
+          "title": "互斥项目寿命期不等的比较",
+          "summary": "能用等额年金法与共同年限法比较寿命期不同的方案，说明两种方法结论一致所需要的假定条件。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 7.3,
+          "minutes": 85,
+          "prereqs": [
+            "资本结构优化的决策方法"
+          ]
+        },
+        {
+          "chapter": "第6章 投资管理",
+          "title": "投资项目风险的调整",
+          "summary": "能用风险调整折现率法与肯定当量法处理项目风险，说明两种方法在计算路径上的对应关系。",
+          "importance": 2,
+          "difficulty": 3,
+          "weight": 5.6,
+          "minutes": 95,
+          "prereqs": [
+            "互斥项目寿命期不等的比较"
+          ]
+        },
+        {
+          "chapter": "第7章 营运资本管理",
+          "title": "营运资本投融资策略",
+          "summary": "能区分配合型、激进型与稳健型策略，判断不同策略对企业流动性与收益水平的取舍关系。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 4.8,
+          "minutes": 50,
+          "prereqs": []
+        },
+        {
+          "chapter": "第7章 营运资本管理",
+          "title": "现金周转期的构成与缩短",
+          "summary": "能计算存货周转期、应收账款周转期与应付账款周转期，提出缩短现金周转期的具体措施。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 4.8,
+          "minutes": 55,
+          "prereqs": [
+            "营运资本投融资策略"
+          ]
+        },
+        {
+          "chapter": "第8章 成本管理",
+          "title": "成本性态与本量利分析",
+          "summary": "能分解固定成本与变动成本，计算保本点与安全边际并分析多品种条件下的保本结构与经营风险。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 7.3,
+          "minutes": 65,
+          "prereqs": []
+        },
+        {
+          "chapter": "第8章 成本管理",
+          "title": "标准成本与差异分析",
+          "summary": "能计算直接材料、直接人工的价格差异与数量差异，说明各类差异对应的责任部门与可能的成因。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 7.3,
+          "minutes": 75,
+          "prereqs": [
+            "成本性态与本量利分析"
+          ]
+        },
+        {
+          "chapter": "第8章 成本管理",
+          "title": "作业成本法的应用",
+          "summary": "能区分传统成本法与作业成本法在间接费用分配上的差别，判断作业成本法适用的生产条件。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 2.4,
+          "minutes": 25,
+          "prereqs": [
+            "标准成本与差异分析"
+          ]
+        },
+        {
+          "chapter": "第9章 全面预算管理",
+          "title": "全面预算的编制流程",
+          "summary": "能按销售预算、生产预算与现金预算的顺序编制预算，说明各预算之间的勾稽关系与编制起点选择。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 4.8,
+          "minutes": 40,
+          "prereqs": [
+            "销售百分比法预测资金需要量"
+          ]
+        },
+        {
+          "chapter": "第9章 全面预算管理",
+          "title": "弹性预算与滚动预算",
+          "summary": "能按业务量区间编制弹性预算，说明滚动预算在预算连续性、调整灵活性与工作量上的优势。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 4.8,
+          "minutes": 45,
+          "prereqs": [
+            "全面预算的编制流程"
+          ]
+        },
+        {
+          "chapter": "第10章 业绩评价",
+          "title": "责任中心与内部转移价格",
+          "summary": "能区分成本中心、利润中心与投资中心的考核指标，说明内部转移价格的制定依据与可能的争议。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 4.8,
+          "minutes": 50,
+          "prereqs": []
+        },
+        {
+          "chapter": "第10章 业绩评价",
+          "title": "经济增加值与平衡计分卡",
+          "summary": "能计算经济增加值并说明其主要调整项，把平衡计分卡四个维度的指标分解到责任部门并说明衔接。",
+          "importance": 2,
+          "difficulty": 3,
+          "weight": 5.6,
+          "minutes": 85,
+          "prereqs": [
+            "责任中心与内部转移价格"
+          ]
+        },
+        {
+          "chapter": "第11章 财务风险与信息化",
+          "title": "财务风险的识别与预警",
+          "summary": "能识别筹资、投资与流动性风险的表现，用预警指标判断企业陷入财务困境的可能性与早期信号。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 4.8,
+          "minutes": 55,
+          "prereqs": []
+        },
+        {
+          "chapter": "第11章 财务风险与信息化",
+          "title": "财务共享与信息化管理",
+          "summary": "能说明财务共享服务中心的业务范围与流程再造要求，判断信息化建设对内部控制与核算效率的影响。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 2.4,
+          "minutes": 30,
+          "prereqs": []
+        }
+      ]
+    }
+  ]
+}

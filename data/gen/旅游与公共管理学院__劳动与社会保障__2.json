@@ -1,0 +1,871 @@
+{
+  "college": "旅游与公共管理学院",
+  "major": "劳动与社会保障",
+  "batch": 2,
+  "courses": [
+    {
+      "name": "公共管理学",
+      "points": [
+        {
+          "chapter": "第1章 公共管理导论",
+          "title": "公共管理的含义与特征",
+          "summary": "能区分公共管理与私人管理在目标与约束上的差别，判断公共性的具体表现，说明公共责任的来源与追究方式。",
+          "importance": 3,
+          "difficulty": 1,
+          "weight": 8,
+          "minutes": 25,
+          "prereqs": []
+        },
+        {
+          "chapter": "第1章 公共管理导论",
+          "title": "新公共管理运动的主张",
+          "summary": "能说明市场化、结果导向与顾客导向等主张，判断其与传统行政的区别，说明改革带来的碎片化与问责难题。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 8.2,
+          "minutes": 50,
+          "prereqs": [
+            "公共管理的含义与特征"
+          ]
+        },
+        {
+          "chapter": "第2章 公共管理理论",
+          "title": "韦伯的官僚制理论",
+          "summary": "能说明法理型权威与层级节制的关系，判断官僚制的理性与反功能，说明它在现代组织中的适用边界。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 8.2,
+          "minutes": 60,
+          "prereqs": [
+            "公共管理的含义与特征"
+          ]
+        },
+        {
+          "chapter": "第2章 公共管理理论",
+          "title": "公共选择理论与政府失灵",
+          "summary": "能用理性经济人假设说明政府失灵的原因，判断寻租与预算扩张的表现，说明矫正政府失灵的基本思路。",
+          "importance": 2,
+          "difficulty": 3,
+          "weight": 5.2,
+          "minutes": 105,
+          "prereqs": [
+            "公共管理的含义与特征"
+          ]
+        },
+        {
+          "chapter": "第2章 公共管理理论",
+          "title": "新公共服务理论的主张",
+          "summary": "能说明服务而非掌舵的主张，判断公民参与在治理中的位置，说明它与企业家政府理念的核心差异。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5.2,
+          "minutes": 40,
+          "prereqs": [
+            "韦伯的官僚制理论"
+          ]
+        },
+        {
+          "chapter": "第3章 政府职能与市场",
+          "title": "政府职能的边界与失灵",
+          "summary": "能说明政府在资源配置、收入分配与稳定经济中的职能，判断政府失灵的类型，说明职能转变的现实方向。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5.2,
+          "minutes": 50,
+          "prereqs": [
+            "公共管理的含义与特征"
+          ]
+        },
+        {
+          "chapter": "第3章 政府职能与市场",
+          "title": "公共物品与外部性治理",
+          "summary": "能说明公共物品的非竞争性与非排他性，判断外部性的矫正手段，说明搭便车问题的治理办法与局限。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 8.2,
+          "minutes": 60,
+          "prereqs": [
+            "政府职能的边界与失灵"
+          ]
+        },
+        {
+          "chapter": "第4章 公共组织与人力资源",
+          "title": "公共组织的结构与类型",
+          "summary": "能区分直线制、职能制与矩阵制公共组织，判断组织设计的权变因素，说明结构选择与任务环境的匹配。",
+          "importance": 2,
+          "difficulty": 1,
+          "weight": 5.2,
+          "minutes": 40,
+          "prereqs": [
+            "公共管理的含义与特征"
+          ]
+        },
+        {
+          "chapter": "第4章 公共组织与人力资源",
+          "title": "公共部门人力资源管理",
+          "summary": "能说明职位分类、录用与考核的主要环节，判断公务员激励机制的特点，说明与企业人事管理的制度差别。",
+          "importance": 2,
+          "difficulty": 1,
+          "weight": 5.2,
+          "minutes": 25,
+          "prereqs": [
+            "公共组织的结构与类型"
+          ]
+        },
+        {
+          "chapter": "第5章 公共政策与执行",
+          "title": "政策执行的影响因素",
+          "summary": "能说明执行主体、资源与目标群体对执行偏差的影响，判断执行梗阻的成因，说明改进执行的具体着力点。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 8.2,
+          "minutes": 120,
+          "prereqs": [
+            "公共管理的含义与特征"
+          ]
+        },
+        {
+          "chapter": "第5章 公共政策与执行",
+          "title": "公共政策的评估标准",
+          "summary": "能用效果、效率、公平与回应性标准评价政策结果，判断评估中的价值冲突，说明多重标准之间的取舍。",
+          "importance": 2,
+          "difficulty": 3,
+          "weight": 5.2,
+          "minutes": 60,
+          "prereqs": [
+            "政策执行的影响因素"
+          ]
+        },
+        {
+          "chapter": "第6章 公共预算与绩效",
+          "title": "公共预算的原则与过程",
+          "summary": "能说明预算的完整性、公开性与年度性要求，判断编制、审批与执行环节，说明预算约束对政府行为的约束。",
+          "importance": 2,
+          "difficulty": 1,
+          "weight": 5.2,
+          "minutes": 40,
+          "prereqs": [
+            "公共管理的含义与特征"
+          ]
+        },
+        {
+          "chapter": "第6章 公共预算与绩效",
+          "title": "政府绩效评估的方法",
+          "summary": "能说明目标责任制与平衡计分卡的运用，判断公共部门绩效评估的难点，说明指标设计与数据采集的要求。",
+          "importance": 1,
+          "difficulty": 2,
+          "weight": 3.1,
+          "minutes": 40,
+          "prereqs": [
+            "公共预算的原则与过程"
+          ]
+        },
+        {
+          "chapter": "第7章 公共管理改革",
+          "title": "公共服务供给的市场化",
+          "summary": "能说明合同外包、特许经营与凭单制的适用条件，判断市场化供给的风险，说明政府监管与合同管理的要求。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 3.1,
+          "minutes": 30,
+          "prereqs": [
+            "新公共管理运动的主张"
+          ]
+        },
+        {
+          "chapter": "第7章 公共管理改革",
+          "title": "电子政务与数字治理",
+          "summary": "能说明电子政务从信息公开到协同治理的发展阶段，判断数据共享的作用，说明数字鸿沟带来的公平问题。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 3.1,
+          "minutes": 35,
+          "prereqs": [
+            "公共预算的原则与过程"
+          ]
+        },
+        {
+          "chapter": "第7章 公共管理改革",
+          "title": "公共危机管理的流程",
+          "summary": "能说明危机管理的预防、响应与恢复环节，判断应急管理体系的构成，说明危机沟通中的信息发布要点。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5.2,
+          "minutes": 70,
+          "prereqs": [
+            "公共管理的含义与特征"
+          ]
+        },
+        {
+          "chapter": "第7章 公共管理改革",
+          "title": "公共管理伦理与责任",
+          "summary": "能说明行政责任的类型与控制机制，判断伦理困境中的取舍依据，说明问责制度与伦理培训的运行方式。",
+          "importance": 1,
+          "difficulty": 2,
+          "weight": 3.1,
+          "minutes": 40,
+          "prereqs": [
+            "公共组织的结构与类型"
+          ]
+        },
+        {
+          "chapter": "第7章 公共管理改革",
+          "title": "治理理论与多元共治",
+          "summary": "能说明治理与统治的差别，判断政府、市场与社会协同的机制，说明网络化治理得以成立的组织条件。",
+          "importance": 2,
+          "difficulty": 3,
+          "weight": 5.2,
+          "minutes": 90,
+          "prereqs": [
+            "公共管理的含义与特征"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "公共政策学",
+      "points": [
+        {
+          "chapter": "第1章 政策科学导论",
+          "title": "公共政策的含义与功能",
+          "summary": "能说明政策的分配、导向与约束功能，区分公共政策与一般决策，说明社会问题转化为政策问题的过程。",
+          "importance": 3,
+          "difficulty": 1,
+          "weight": 9,
+          "minutes": 25,
+          "prereqs": []
+        },
+        {
+          "chapter": "第1章 政策科学导论",
+          "title": "政策科学的发展脉络",
+          "summary": "能说明政策科学从制定研究走向分析评估的发展，判断其多学科交叉特征，说明各个阶段的关注重点。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 3.4,
+          "minutes": 30,
+          "prereqs": [
+            "公共政策的含义与功能"
+          ]
+        },
+        {
+          "chapter": "第2章 政策系统与主体",
+          "title": "政策主体的构成与互动",
+          "summary": "能区分官方主体与非官方主体，判断智库与利益集团在政策过程中的作用，说明主体之间的资源依赖关系。",
+          "importance": 3,
+          "difficulty": 1,
+          "weight": 9,
+          "minutes": 35,
+          "prereqs": [
+            "公共政策的含义与功能"
+          ]
+        },
+        {
+          "chapter": "第2章 政策系统与主体",
+          "title": "政策环境的构成与影响",
+          "summary": "能说明经济、政治与文化环境对政策内容与执行的制约，判断环境变化的冲击，说明政策适应性调整的方向。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5.6,
+          "minutes": 70,
+          "prereqs": [
+            "政策主体的构成与互动"
+          ]
+        },
+        {
+          "chapter": "第2章 政策系统与主体",
+          "title": "政策工具的类型与选择",
+          "summary": "能区分强制型、混合型与自愿型工具，判断不同工具的适用条件与效果，说明工具组合与政策目标的匹配。",
+          "importance": 2,
+          "difficulty": 3,
+          "weight": 5.6,
+          "minutes": 120,
+          "prereqs": [
+            "政策主体的构成与互动"
+          ]
+        },
+        {
+          "chapter": "第3章 政策议程与制定",
+          "title": "社会问题进入政策议程",
+          "summary": "能说明触发机制与议程设置的条件，判断问题被关注或被忽视的原因，说明媒体与舆论在议程中的推动作用。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5.6,
+          "minutes": 50,
+          "prereqs": [
+            "公共政策的含义与功能"
+          ]
+        },
+        {
+          "chapter": "第3章 政策议程与制定",
+          "title": "政策方案的规划与择优",
+          "summary": "能说明方案设计、比较与择优的步骤，判断可行性分析的内容，说明预测方法与方案风险评价的运用。",
+          "importance": 2,
+          "difficulty": 3,
+          "weight": 5.6,
+          "minutes": 75,
+          "prereqs": [
+            "社会问题进入政策议程"
+          ]
+        },
+        {
+          "chapter": "第3章 政策议程与制定",
+          "title": "政策合法化的途径",
+          "summary": "能说明政策获得合法性的途径，判断合法性与合理性的区别，说明决策程序公开与公众参与的规范要求。",
+          "importance": 2,
+          "difficulty": 1,
+          "weight": 5.6,
+          "minutes": 40,
+          "prereqs": [
+            "社会问题进入政策议程"
+          ]
+        },
+        {
+          "chapter": "第4章 政策执行",
+          "title": "政策执行模型的比较",
+          "summary": "能比较自上而下与自下而上的执行路径，判断基层执行者的自由裁量空间，说明两类模型的适用条件与局限。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 9,
+          "minutes": 105,
+          "prereqs": [
+            "公共政策的含义与功能"
+          ]
+        },
+        {
+          "chapter": "第4章 政策执行",
+          "title": "政策执行偏差的表现",
+          "summary": "能识别象征性执行、选择性与替换性执行，分析偏差的成因，说明纠正偏差与强化执行监督的具体措施。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 9,
+          "minutes": 50,
+          "prereqs": [
+            "政策执行模型的比较"
+          ]
+        },
+        {
+          "chapter": "第5章 政策评估",
+          "title": "政策评估的类型与标准",
+          "summary": "能区分事前、过程与事后评估，说明效率、效果与公平标准，判断标准冲突时的取舍依据与评估立场。",
+          "importance": 2,
+          "difficulty": 3,
+          "weight": 5.6,
+          "minutes": 60,
+          "prereqs": [
+            "政策执行偏差的表现"
+          ]
+        },
+        {
+          "chapter": "第5章 政策评估",
+          "title": "政策评估的方法与障碍",
+          "summary": "能说明成本收益分析与实验对比的用途，判断评估中的价值冲突，说明数据缺失与因果识别带来的局限。",
+          "importance": 2,
+          "difficulty": 3,
+          "weight": 5.6,
+          "minutes": 75,
+          "prereqs": [
+            "政策评估的类型与标准"
+          ]
+        },
+        {
+          "chapter": "第6章 政策调整与终结",
+          "title": "政策调整的原因与方式",
+          "summary": "能说明政策修补、替代与升级的条件，判断调整时机的选择，说明调整过程中利益格局变化带来的阻力。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5.6,
+          "minutes": 40,
+          "prereqs": [
+            "政策评估的类型与标准"
+          ]
+        },
+        {
+          "chapter": "第6章 政策调整与终结",
+          "title": "政策终结的障碍与策略",
+          "summary": "能说明利益固化与组织惯性对终结的阻碍，判断终结策略的可行性，说明补偿安排与过渡期设计的作用。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 3.4,
+          "minutes": 30,
+          "prereqs": [
+            "政策评估的方法与障碍"
+          ]
+        },
+        {
+          "chapter": "第6章 政策调整与终结",
+          "title": "政策网络与府际关系",
+          "summary": "能说明政策网络中的行动者依赖，判断府际协作对政策落地的意义，说明纵向与横向协调机制的建立方式。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 3.4,
+          "minutes": 35,
+          "prereqs": [
+            "政策主体的构成与互动"
+          ]
+        },
+        {
+          "chapter": "第6章 政策调整与终结",
+          "title": "政策分析报告的写作",
+          "summary": "能说明政策分析报告的结构，判断问题界定与建议之间的对应关系，说明证据支撑与结论表述的规范要求。",
+          "importance": 1,
+          "difficulty": 2,
+          "weight": 3.4,
+          "minutes": 70,
+          "prereqs": [
+            "政策合法化的途径"
+          ]
+        },
+        {
+          "chapter": "第6章 政策调整与终结",
+          "title": "政策学习与政策扩散",
+          "summary": "能说明经验借鉴与政策扩散的途径，判断政策移植中的水土不服风险，说明学习机制与试点推广的关系。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5.6,
+          "minutes": 40,
+          "prereqs": [
+            "政策评估的类型与标准"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "统计学及SPSS软件应用",
+      "points": [
+        {
+          "chapter": "第1章 统计与数据",
+          "title": "统计学的基本概念",
+          "summary": "能区分总体与样本、参数与统计量，判断数据类型与测量尺度，说明描述统计与推断统计的基本分工。",
+          "importance": 3,
+          "difficulty": 1,
+          "weight": 8,
+          "minutes": 25,
+          "prereqs": []
+        },
+        {
+          "chapter": "第1章 统计与数据",
+          "title": "统计数据的来源与整理",
+          "summary": "能说明普查与抽样调查的差别，判断频数分布表的编制方法，说明分组界限与组中值的确定原则。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 3.2,
+          "minutes": 30,
+          "prereqs": [
+            "统计学的基本概念"
+          ]
+        },
+        {
+          "chapter": "第2章 描述统计",
+          "title": "集中趋势的测度方法",
+          "summary": "能计算均值、中位数与众数，判断不同分布形态下代表值的选择，说明三者各自适用的数据条件。",
+          "importance": 2,
+          "difficulty": 1,
+          "weight": 5.3,
+          "minutes": 35,
+          "prereqs": [
+            "统计数据的来源与整理"
+          ]
+        },
+        {
+          "chapter": "第2章 描述统计",
+          "title": "离散程度的测度方法",
+          "summary": "能计算方差、标准差与变异系数，判断离散指标在比较中的用途，说明异常值对离散程度的影响。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5.3,
+          "minutes": 70,
+          "prereqs": [
+            "集中趋势的测度方法"
+          ]
+        },
+        {
+          "chapter": "第2章 描述统计",
+          "title": "统计图表的选用规范",
+          "summary": "能根据数据类型选择条形图、直方图与箱线图，判断图表的常见误用，说明作图与标注的规范要求。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 3.2,
+          "minutes": 25,
+          "prereqs": [
+            "统计数据的来源与整理"
+          ]
+        },
+        {
+          "chapter": "第3章 概率与抽样分布",
+          "title": "概率的基本运算法则",
+          "summary": "能运用加法与乘法法则计算事件概率，判断独立性与互斥性的区别，说明条件概率与全概率公式的用途。",
+          "importance": 1,
+          "difficulty": 2,
+          "weight": 3.2,
+          "minutes": 50,
+          "prereqs": [
+            "统计学的基本概念"
+          ]
+        },
+        {
+          "chapter": "第3章 概率与抽样分布",
+          "title": "正态分布的性质与应用",
+          "summary": "能说明正态分布的对称性与集中趋势，判断标准化后的概率计算思路，说明经验法则在近似判断中的用途。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5.3,
+          "minutes": 60,
+          "prereqs": [
+            "概率的基本运算法则"
+          ]
+        },
+        {
+          "chapter": "第3章 概率与抽样分布",
+          "title": "抽样分布与中心极限定理",
+          "summary": "能说明样本均值分布随容量增大的变化，判断标准误的影响因素，说明定理成立的前提与样本容量的作用。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 8.4,
+          "minutes": 90,
+          "prereqs": [
+            "正态分布的性质与应用"
+          ]
+        },
+        {
+          "chapter": "第4章 参数估计与假设检验",
+          "title": "参数的点估计与区间估计",
+          "summary": "能说明估计量的无偏性与有效性，判断置信区间的含义，说明置信水平与估计精度之间的替代关系。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 8.4,
+          "minutes": 105,
+          "prereqs": [
+            "抽样分布与中心极限定理"
+          ]
+        },
+        {
+          "chapter": "第4章 参数估计与假设检验",
+          "title": "假设检验的基本步骤",
+          "summary": "能提出原假设与备择假设，判断显著性水平与两类错误的关系，说明单双侧检验的选择依据与检验方向。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5.3,
+          "minutes": 50,
+          "prereqs": [
+            "参数的点估计与区间估计"
+          ]
+        },
+        {
+          "chapter": "第4章 参数估计与假设检验",
+          "title": "单样本与双样本t检验",
+          "summary": "能根据研究设计选择检验方法，判断方差齐性与配对设计的适用条件，说明检验结果与统计结论的表述。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 8.4,
+          "minutes": 60,
+          "prereqs": [
+            "假设检验的基本步骤"
+          ]
+        },
+        {
+          "chapter": "第5章 方差分析与卡方检验",
+          "title": "单因素方差分析的应用",
+          "summary": "能说明方差分析的平方和分解，判断组间差异是否显著，说明事后多重比较的必要性与适用前提。",
+          "importance": 2,
+          "difficulty": 3,
+          "weight": 5.3,
+          "minutes": 75,
+          "prereqs": [
+            "假设检验的基本步骤"
+          ]
+        },
+        {
+          "chapter": "第5章 方差分析与卡方检验",
+          "title": "卡方检验的应用条件",
+          "summary": "能说明拟合优度与独立性检验的用途，判断期望频数的要求，说明列联表分析在分类变量中的限制。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5.3,
+          "minutes": 40,
+          "prereqs": [
+            "单因素方差分析的应用"
+          ]
+        },
+        {
+          "chapter": "第6章 相关与回归",
+          "title": "相关分析与相关系数",
+          "summary": "能计算相关系数并判断方向与强度，说明相关不等于因果，判断虚假相关与遗漏变量的识别方法。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5.3,
+          "minutes": 50,
+          "prereqs": [
+            "集中趋势的测度方法"
+          ]
+        },
+        {
+          "chapter": "第6章 相关与回归",
+          "title": "一元线性回归模型",
+          "summary": "能解释回归系数的含义，判断决定系数对拟合优度的说明，说明残差分析与异常点诊断的作用。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 8.4,
+          "minutes": 120,
+          "prereqs": [
+            "相关分析与相关系数"
+          ]
+        },
+        {
+          "chapter": "第7章 SPSS操作",
+          "title": "SPSS数据文件的建立",
+          "summary": "能定义变量属性并录入数据，判断缺失值与变量类型的设置，说明数据清洗与数据核查的操作步骤。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 3.2,
+          "minutes": 40,
+          "prereqs": [
+            "统计学的基本概念"
+          ]
+        },
+        {
+          "chapter": "第7章 SPSS操作",
+          "title": "SPSS描述统计与检验操作",
+          "summary": "能完成描述统计、t检验与方差分析的菜单操作，判断输出结果的解读方式，说明结果报表的整理要求。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5.3,
+          "minutes": 40,
+          "prereqs": [
+            "SPSS数据文件的建立"
+          ]
+        },
+        {
+          "chapter": "第7章 SPSS操作",
+          "title": "SPSS回归分析与图表输出",
+          "summary": "能运行回归分析并读懂输出表格，判断模型的适用性，说明结果表达与图表导出的规范与常见错误。",
+          "importance": 1,
+          "difficulty": 2,
+          "weight": 3.2,
+          "minutes": 50,
+          "prereqs": [
+            "一元线性回归模型"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "公共财政学",
+      "points": [
+        {
+          "chapter": "第1章 财政职能",
+          "title": "公共财政的含义与特征",
+          "summary": "能说明公共财政的公共性与非营利性，判断财政与私人财务的区别，说明财政活动在资源配置中的范围。",
+          "importance": 3,
+          "difficulty": 1,
+          "weight": 8,
+          "minutes": 25,
+          "prereqs": []
+        },
+        {
+          "chapter": "第1章 财政职能",
+          "title": "财政职能的构成与实现",
+          "summary": "能说明资源配置、收入分配与经济稳定职能的实现方式，判断职能之间的冲突，说明政策协调的基本办法。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 8.2,
+          "minutes": 50,
+          "prereqs": [
+            "公共财政的含义与特征"
+          ]
+        },
+        {
+          "chapter": "第2章 公共支出",
+          "title": "公共支出的分类与影响",
+          "summary": "能区分购买性支出与转移性支出，判断其对经济的不同影响，说明支出结构随发展阶段变化的趋势。",
+          "importance": 2,
+          "difficulty": 1,
+          "weight": 5.2,
+          "minutes": 35,
+          "prereqs": [
+            "财政职能的构成与实现"
+          ]
+        },
+        {
+          "chapter": "第2章 公共支出",
+          "title": "公共支出增长的解释",
+          "summary": "能说明瓦格纳法则与替代效应解释，判断支出增长的合理与不合理因素，说明控制支出规模的具体办法。",
+          "importance": 2,
+          "difficulty": 3,
+          "weight": 5.2,
+          "minutes": 105,
+          "prereqs": [
+            "公共支出的分类与影响"
+          ]
+        },
+        {
+          "chapter": "第2章 公共支出",
+          "title": "财政支出绩效评价",
+          "summary": "能说明绩效评价的指标与方法，判断评价结果在预算安排中的应用，说明数量目标与质量目标的平衡。",
+          "importance": 2,
+          "difficulty": 3,
+          "weight": 5.2,
+          "minutes": 120,
+          "prereqs": [
+            "公共支出增长的解释"
+          ]
+        },
+        {
+          "chapter": "第3章 公共收入",
+          "title": "公共收入的构成与结构",
+          "summary": "能区分税收、收费与国有资产收益，判断非税收入的规范管理要求，说明收入结构变化对财政的影响。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 3.1,
+          "minutes": 30,
+          "prereqs": [
+            "财政职能的构成与实现"
+          ]
+        },
+        {
+          "chapter": "第3章 公共收入",
+          "title": "税收的公平与效率原则",
+          "summary": "能说明受益原则与能力原则，判断税收公平与效率之间的权衡，说明最优税制理论的基本思路。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 8.2,
+          "minutes": 60,
+          "prereqs": [
+            "公共收入的构成与结构"
+          ]
+        },
+        {
+          "chapter": "第4章 税收制度",
+          "title": "税制要素与税率形式",
+          "summary": "能辨识纳税人、课税对象、税率与减免税，判断比例税率与累进税率对负担的影响，说明税制设计要点。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5.2,
+          "minutes": 70,
+          "prereqs": [
+            "税收的公平与效率原则"
+          ]
+        },
+        {
+          "chapter": "第4章 税收制度",
+          "title": "税收的转嫁与归宿",
+          "summary": "能说明税负转嫁的方式，判断供求弹性对税负分担的影响，说明局部均衡归宿分析的基本结论。",
+          "importance": 2,
+          "difficulty": 3,
+          "weight": 5.2,
+          "minutes": 105,
+          "prereqs": [
+            "税制要素与税率形式"
+          ]
+        },
+        {
+          "chapter": "第4章 税收制度",
+          "title": "主要税种的制度特征",
+          "summary": "能比较增值税与所得税的计税基础，判断直接税与间接税的区别，说明税种配合在收入与调节中的作用。",
+          "importance": 2,
+          "difficulty": 1,
+          "weight": 5.2,
+          "minutes": 30,
+          "prereqs": [
+            "税收的转嫁与归宿"
+          ]
+        },
+        {
+          "chapter": "第5章 公债",
+          "title": "公债的功能与负担",
+          "summary": "能说明公债弥补赤字与调节经济的作用，判断代际负担的争议，说明债务规模控制的基本原则与限度。",
+          "importance": 1,
+          "difficulty": 2,
+          "weight": 3.1,
+          "minutes": 60,
+          "prereqs": [
+            "财政职能的构成与实现"
+          ]
+        },
+        {
+          "chapter": "第5章 公债",
+          "title": "公债的风险与管理",
+          "summary": "能说明债务依存度与偿债能力的衡量，判断债务风险的来源，说明债务限额管理与风险化解的措施。",
+          "importance": 1,
+          "difficulty": 2,
+          "weight": 3.1,
+          "minutes": 70,
+          "prereqs": [
+            "公债的功能与负担"
+          ]
+        },
+        {
+          "chapter": "第6章 预算管理",
+          "title": "政府预算的原则与程序",
+          "summary": "能说明预算的公开性与年度性，判断编制、审议与执行流程，说明预算调整的规范要求与审批程序。",
+          "importance": 2,
+          "difficulty": 1,
+          "weight": 5.2,
+          "minutes": 25,
+          "prereqs": [
+            "财政职能的构成与实现"
+          ]
+        },
+        {
+          "chapter": "第6章 预算管理",
+          "title": "国库集中收付制度",
+          "summary": "能说明国库单一账户的运作方式，判断集中收付对资金效率的作用，说明支付流程中的控制点与风险。",
+          "importance": 1,
+          "difficulty": 2,
+          "weight": 3.1,
+          "minutes": 50,
+          "prereqs": [
+            "政府预算的原则与程序"
+          ]
+        },
+        {
+          "chapter": "第6章 预算管理",
+          "title": "部门预算与政府采购",
+          "summary": "能说明部门预算的编制方法，判断政府采购的方式与程序要求，说明采购监督与质疑投诉的处理安排。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5.2,
+          "minutes": 60,
+          "prereqs": [
+            "政府预算的原则与程序"
+          ]
+        },
+        {
+          "chapter": "第7章 财政体制",
+          "title": "政府间的事权与财权划分",
+          "summary": "能说明事权与支出责任的划分依据，判断财政体制的类型特征，说明地方财力保障与转移支付的关系。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 8.2,
+          "minutes": 60,
+          "prereqs": [
+            "财政职能的构成与实现"
+          ]
+        },
+        {
+          "chapter": "第7章 财政体制",
+          "title": "转移支付的类型与效应",
+          "summary": "能区分一般性与专项转移支付，判断其均等化作用，说明转移支付设计中的激励扭曲与配套要求。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 8.2,
+          "minutes": 75,
+          "prereqs": [
+            "政府间的事权与财权划分"
+          ]
+        },
+        {
+          "chapter": "第7章 财政体制",
+          "title": "财政政策与宏观调控",
+          "summary": "能说明扩张性与紧缩性财政政策的手段，判断自动稳定器的作用，说明财政政策与货币政策的搭配选择。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5.2,
+          "minutes": 50,
+          "prereqs": [
+            "财政职能的构成与实现"
+          ]
+        }
+      ]
+    }
+  ]
+}

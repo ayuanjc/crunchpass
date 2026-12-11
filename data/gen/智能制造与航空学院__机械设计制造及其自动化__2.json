@@ -1,0 +1,987 @@
+{
+  "college": "智能制造与航空学院",
+  "major": "机械设计制造及其自动化",
+  "batch": 2,
+  "courses": [
+    {
+      "name": "机械原理",
+      "points": [
+        {
+          "chapter": "第1章 绪论与平面机构的组成",
+          "title": "平面机构自由度的计算公式",
+          "summary": "写出平面机构自由度公式，正确数出活动构件数、低副与高副数目并代入计算，判断机构是否具有确定运动。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 5.3,
+          "minutes": 55,
+          "prereqs": []
+        },
+        {
+          "chapter": "第1章 绪论与平面机构的组成",
+          "title": "局部自由度与虚约束的识别",
+          "summary": "计算前识别滚子处的局部自由度与重复约束，说明虚约束存在的几何条件并在计数时予以剔除。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 5.8,
+          "minutes": 70,
+          "prereqs": [
+            "平面机构自由度的计算公式"
+          ]
+        },
+        {
+          "chapter": "第2章 平面机构的运动分析",
+          "title": "速度瞬心法作机构速度分析",
+          "summary": "确定瞬心数目与位置，用瞬心法求指定构件的角速度比，并说明三心定理确定瞬心的应用条件。",
+          "importance": 2,
+          "difficulty": 3,
+          "weight": 4.4,
+          "minutes": 70,
+          "prereqs": []
+        },
+        {
+          "chapter": "第2章 平面机构的运动分析",
+          "title": "相对运动图解法求速度与加速度",
+          "summary": "按比例尺作速度多边形与加速度多边形，用影像法求构件上任意点的速度与加速度并判断方向。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 5.8,
+          "minutes": 85,
+          "prereqs": [
+            "速度瞬心法作机构速度分析"
+          ]
+        },
+        {
+          "chapter": "第3章 平面机构的力分析",
+          "title": "构件惯性力的确定方法",
+          "summary": "按构件的运动形式确定惯性力与惯性力偶，说明匀速转动与平面运动构件惯性力的简化处理方式。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 2.7,
+          "minutes": 30,
+          "prereqs": []
+        },
+        {
+          "chapter": "第3章 平面机构的力分析",
+          "title": "运动副摩擦与总反力方向",
+          "summary": "由摩擦圆与摩擦角确定总反力的作用线，判断移动副与转动副中反力的偏斜方向及对机构受力的影响。",
+          "importance": 2,
+          "difficulty": 3,
+          "weight": 4.4,
+          "minutes": 65,
+          "prereqs": []
+        },
+        {
+          "chapter": "第4章 机械效率与自锁",
+          "title": "机械效率与自锁条件",
+          "summary": "写出机械效率的表达式，由效率不大于零判断机构自锁，并说明自锁与驱动力作用线位置的关系。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 4,
+          "minutes": 50,
+          "prereqs": [
+            "运动副摩擦与总反力方向"
+          ]
+        },
+        {
+          "chapter": "第5章 平面连杆机构",
+          "title": "铰链四杆机构的类型判别",
+          "summary": "按最短杆所处位置与杆长和条件判别曲柄摇杆、双曲柄与双摇杆机构，并说明机构的演化方式。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 5.3,
+          "minutes": 55,
+          "prereqs": []
+        },
+        {
+          "chapter": "第5章 平面连杆机构",
+          "title": "曲柄存在条件与急回特性",
+          "summary": "写出曲柄存在条件，由极位夹角计算行程速比系数，判断机构是否具有急回特性并解释其成因。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 5.8,
+          "minutes": 70,
+          "prereqs": [
+            "铰链四杆机构的类型判别"
+          ]
+        },
+        {
+          "chapter": "第5章 平面连杆机构",
+          "title": "传动角与死点位置分析",
+          "summary": "画出压力角与传动角，判断最小传动角出现的位置，说明死点现象的产生条件与常用克服措施。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 4,
+          "minutes": 50,
+          "prereqs": [
+            "曲柄存在条件与急回特性"
+          ]
+        },
+        {
+          "chapter": "第6章 凸轮机构",
+          "title": "凸轮从动件常用运动规律",
+          "summary": "比较等速、等加速等减速与简谐运动规律的位移线图，判断各规律在始末位置产生的冲击性质。",
+          "importance": 2,
+          "difficulty": 1,
+          "weight": 4,
+          "minutes": 35,
+          "prereqs": []
+        },
+        {
+          "chapter": "第6章 凸轮机构",
+          "title": "反转法设计凸轮轮廓曲线",
+          "summary": "按反转法原理作出理论轮廓与实际轮廓，处理偏置从动件与滚子从动件的对应关系及作图步骤。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 6.2,
+          "minutes": 85,
+          "prereqs": [
+            "凸轮从动件常用运动规律"
+          ]
+        },
+        {
+          "chapter": "第6章 凸轮机构",
+          "title": "凸轮压力角与基圆半径",
+          "summary": "说明压力角与基圆半径之间的制约关系，按许用压力角确定最小基圆半径并分析其对机构尺寸的影响。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 4,
+          "minutes": 55,
+          "prereqs": [
+            "反转法设计凸轮轮廓曲线"
+          ]
+        },
+        {
+          "chapter": "第7章 齿轮机构",
+          "title": "渐开线齿廓的啮合特性",
+          "summary": "说明渐开线齿廓满足定传动比的原因，指出啮合线、啮合角与中心距变化之间的对应关系。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 4,
+          "minutes": 50,
+          "prereqs": []
+        },
+        {
+          "chapter": "第7章 齿轮机构",
+          "title": "标准直齿圆柱齿轮几何尺寸",
+          "summary": "按模数与齿数计算分度圆、齿顶圆与齿根圆直径，说明标准齿轮各基本参数之间的换算关系。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 5.8,
+          "minutes": 75,
+          "prereqs": [
+            "渐开线齿廓的啮合特性"
+          ]
+        },
+        {
+          "chapter": "第7章 齿轮机构",
+          "title": "正确啮合与连续传动条件",
+          "summary": "写出齿轮副的正确啮合条件与重合度表达式，判断齿轮副能否连续传动并说明重合度的物理意义。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 5.3,
+          "minutes": 70,
+          "prereqs": [
+            "标准直齿圆柱齿轮几何尺寸"
+          ]
+        },
+        {
+          "chapter": "第7章 齿轮机构",
+          "title": "根切现象与变位齿轮",
+          "summary": "说明根切产生的原因与不发生根切的最少齿数条件，指出变位修正对齿形与承载能力的作用。",
+          "importance": 2,
+          "difficulty": 3,
+          "weight": 4,
+          "minutes": 65,
+          "prereqs": [
+            "标准直齿圆柱齿轮几何尺寸"
+          ]
+        },
+        {
+          "chapter": "第8章 轮系",
+          "title": "定轴与周转轮系传动比",
+          "summary": "用转化机构法计算周转轮系的传动比，判断各构件的转向并说明转化机构传动比符号的确定方法。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 6.2,
+          "minutes": 80,
+          "prereqs": [
+            "标准直齿圆柱齿轮几何尺寸"
+          ]
+        },
+        {
+          "chapter": "第8章 轮系",
+          "title": "复合轮系的划分与计算",
+          "summary": "把复合轮系分解为若干基本轮系，逐级求出传动比并确定输出轴的转速与转向，检查计算结果的合理性。",
+          "importance": 2,
+          "difficulty": 3,
+          "weight": 4.4,
+          "minutes": 70,
+          "prereqs": [
+            "定轴与周转轮系传动比"
+          ]
+        },
+        {
+          "chapter": "第9章 间歇运动机构",
+          "title": "槽轮与棘轮机构的工作特点",
+          "summary": "说明槽轮机构的运动系数与棘轮机构的止回作用，指出两者在间歇运动与单向送进中的应用差别。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 1.9,
+          "minutes": 25,
+          "prereqs": []
+        },
+        {
+          "chapter": "第10章 机械运转速度波动的调节",
+          "title": "周期性速度波动的调节",
+          "summary": "区分周期性与非周期性速度波动，说明飞轮调速的原理以及飞轮转动惯量对速度不均匀系数的影响。",
+          "importance": 1,
+          "difficulty": 2,
+          "weight": 2.7,
+          "minutes": 40,
+          "prereqs": []
+        },
+        {
+          "chapter": "第11章 机械的平衡",
+          "title": "刚性转子的静平衡与动平衡",
+          "summary": "按转子的长径比判断需做静平衡还是动平衡，说明平衡计算中重径积的求解方法与平衡试验的作用。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 4,
+          "minutes": 55,
+          "prereqs": []
+        }
+      ]
+    },
+    {
+      "name": "机械设计",
+      "points": [
+        {
+          "chapter": "第1章 机械设计总论与设计准则",
+          "title": "机械零件的主要失效形式",
+          "summary": "列举整体断裂、表面破坏与变形过大等失效形式，说明不同工况下设计准则与许用应力的选取依据。",
+          "importance": 2,
+          "difficulty": 1,
+          "weight": 3.3,
+          "minutes": 30,
+          "prereqs": []
+        },
+        {
+          "chapter": "第2章 机械零件的强度",
+          "title": "变应力的循环特性与疲劳曲线",
+          "summary": "由应力比区分对称循环与脉动循环，读懂疲劳曲线并说明疲劳极限、寿命与应力水平之间的关系。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 4.2,
+          "minutes": 50,
+          "prereqs": []
+        },
+        {
+          "chapter": "第2章 机械零件的强度",
+          "title": "影响疲劳强度的因素",
+          "summary": "说明应力集中、尺寸效应与表面状态对疲劳极限的影响，据此确定零件的许用应力与强化措施。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 3.8,
+          "minutes": 45,
+          "prereqs": [
+            "变应力的循环特性与疲劳曲线"
+          ]
+        },
+        {
+          "chapter": "第3章 摩擦、磨损与润滑",
+          "title": "磨损过程与润滑状态",
+          "summary": "说明磨损的三个阶段与磨粒磨损、粘着磨损的特征，判断流体润滑与边界润滑的形成条件。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 2.3,
+          "minutes": 30,
+          "prereqs": []
+        },
+        {
+          "chapter": "第4章 螺纹连接与螺旋传动",
+          "title": "螺纹连接的预紧与防松",
+          "summary": "说明预紧力的控制方法与摩擦防松、机械防松的原理，按受载与振动工况选择合适的防松措施。",
+          "importance": 2,
+          "difficulty": 1,
+          "weight": 3.8,
+          "minutes": 35,
+          "prereqs": []
+        },
+        {
+          "chapter": "第4章 螺纹连接与螺旋传动",
+          "title": "受轴向载荷的螺栓强度计算",
+          "summary": "把轴向工作载荷折算为螺栓总拉力，按强度公式校核螺栓，并处理残余预紧力的取值与危险截面。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 6.1,
+          "minutes": 75,
+          "prereqs": [
+            "螺纹连接的预紧与防松"
+          ]
+        },
+        {
+          "chapter": "第5章 键、花键与销连接",
+          "title": "键连接的类型与强度校核",
+          "summary": "按传递转矩与结构要求选取普通平键、半圆键或楔键，校核挤压强度并判断键的合理长度。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 4.2,
+          "minutes": 45,
+          "prereqs": []
+        },
+        {
+          "chapter": "第6章 带传动",
+          "title": "带传动的受力与弹性滑动",
+          "summary": "写出紧边与松边拉力的关系，解释弹性滑动与打滑的区别及其对传动比和传动效率的影响。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 6.1,
+          "minutes": 75,
+          "prereqs": []
+        },
+        {
+          "chapter": "第6章 带传动",
+          "title": "带传动的应力分布与失效",
+          "summary": "画出带工作时的应力分布，指出最大应力出现的位置与主要失效形式，说明提高寿命的途径。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 4.2,
+          "minutes": 50,
+          "prereqs": [
+            "带传动的受力与弹性滑动"
+          ]
+        },
+        {
+          "chapter": "第6章 带传动",
+          "title": "V带传动的设计计算",
+          "summary": "按计算功率与选型图确定带型，验算带速、包角与中心距，确定带的根数与初拉力并计算压轴力。",
+          "importance": 2,
+          "difficulty": 3,
+          "weight": 4.7,
+          "minutes": 70,
+          "prereqs": [
+            "带传动的应力分布与失效"
+          ]
+        },
+        {
+          "chapter": "第7章 链传动",
+          "title": "链传动的运动不均匀性",
+          "summary": "说明多边形效应对瞬时链速与瞬时传动比的影响，指出减少动载荷与选择链轮齿数的原则。",
+          "importance": 1,
+          "difficulty": 2,
+          "weight": 2.8,
+          "minutes": 40,
+          "prereqs": []
+        },
+        {
+          "chapter": "第8章 齿轮传动",
+          "title": "齿轮传动的失效形式与准则",
+          "summary": "区分齿面点蚀、胶合、磨损与轮齿折断的成因，按闭式或开式传动确定相应的设计准则与计算项目。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 5.6,
+          "minutes": 60,
+          "prereqs": []
+        },
+        {
+          "chapter": "第8章 齿轮传动",
+          "title": "齿面接触疲劳强度计算",
+          "summary": "写出接触应力公式，说明材料、齿宽与中心距对承载能力的影响，并按许用接触应力完成校核。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 6.1,
+          "minutes": 80,
+          "prereqs": [
+            "齿轮传动的失效形式与准则"
+          ]
+        },
+        {
+          "chapter": "第8章 齿轮传动",
+          "title": "斜齿轮的受力分析与参数",
+          "summary": "分解斜齿轮的圆周力、径向力与轴向力，判断螺旋线旋向与轴向力方向的关系及对轴承布置的影响。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 6.1,
+          "minutes": 80,
+          "prereqs": [
+            "齿轮传动的失效形式与准则"
+          ]
+        },
+        {
+          "chapter": "第8章 齿轮传动",
+          "title": "齿轮参数选择与结构设计",
+          "summary": "按传动比与载荷选定齿数与齿宽系数，确定齿轮的结构形式与加工精度要求并检查尺寸干涉。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 4.2,
+          "minutes": 50,
+          "prereqs": [
+            "齿面接触疲劳强度计算"
+          ]
+        },
+        {
+          "chapter": "第9章 蜗杆传动",
+          "title": "蜗杆传动的失效与热平衡",
+          "summary": "说明蜗杆传动的失效部位与效率计算方法，用热平衡条件校核散热能力并给出加散热片等改进措施。",
+          "importance": 2,
+          "difficulty": 3,
+          "weight": 4.7,
+          "minutes": 70,
+          "prereqs": [
+            "齿轮传动的失效形式与准则"
+          ]
+        },
+        {
+          "chapter": "第10章 轴的设计",
+          "title": "轴的结构设计与轴向定位",
+          "summary": "按定位与装拆要求确定阶梯轴各段的直径与长度，用轴肩、套筒与端盖实现轴向定位并检查过渡。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 5.6,
+          "minutes": 65,
+          "prereqs": [
+            "键连接的类型与强度校核"
+          ]
+        },
+        {
+          "chapter": "第10章 轴的设计",
+          "title": "轴的当量弯矩强度计算",
+          "summary": "把转矩按折算系数合成到弯矩上，用当量弯矩校核危险截面并确定轴的最小直径，说明折算系数的取值。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 6.1,
+          "minutes": 80,
+          "prereqs": [
+            "轴的结构设计与轴向定位"
+          ]
+        },
+        {
+          "chapter": "第11章 滚动轴承",
+          "title": "滚动轴承的代号与寿命计算",
+          "summary": "读懂轴承代号中的类型、尺寸系列与公差等级，按当量动载荷计算基本额定寿命并比较选用方案。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 6.8,
+          "minutes": 80,
+          "prereqs": []
+        },
+        {
+          "chapter": "第11章 滚动轴承",
+          "title": "滚动轴承的组合设计",
+          "summary": "按两端固定或一端固定一端游动的方案配置轴承，处理预紧、配合、润滑与密封之间的关系。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 4.2,
+          "minutes": 50,
+          "prereqs": [
+            "滚动轴承的代号与寿命计算"
+          ]
+        },
+        {
+          "chapter": "第12章 滑动轴承",
+          "title": "非液体摩擦滑动轴承计算",
+          "summary": "按压强、速度与乘积条件校核滑动轴承，说明轴瓦材料的选用要求与轴承间隙的确定方法。",
+          "importance": 1,
+          "difficulty": 2,
+          "weight": 2.8,
+          "minutes": 40,
+          "prereqs": []
+        },
+        {
+          "chapter": "第13章 联轴器与离合器",
+          "title": "联轴器与离合器的选用",
+          "summary": "按补偿位移与离合要求区分联轴器类型，说明计算转矩、转速与轴径对选型结果的约束作用。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 2.3,
+          "minutes": 25,
+          "prereqs": []
+        }
+      ]
+    },
+    {
+      "name": "控制工程基础A",
+      "points": [
+        {
+          "chapter": "第1章 绪论与控制系统的基本概念",
+          "title": "开环与闭环系统的组成",
+          "summary": "区分开环与闭环控制的结构差别，说明反馈在减小偏差与提高抗扰能力方面的作用及可能带来的问题。",
+          "importance": 2,
+          "difficulty": 1,
+          "weight": 3.3,
+          "minutes": 30,
+          "prereqs": []
+        },
+        {
+          "chapter": "第1章 绪论与控制系统的基本概念",
+          "title": "控制系统的基本要求",
+          "summary": "说明稳定性、准确性与快速性三项要求之间的相互制约关系，并能结合实例指出矛盾所在。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 2.4,
+          "minutes": 25,
+          "prereqs": []
+        },
+        {
+          "chapter": "第2章 拉普拉斯变换与数学模型",
+          "title": "拉氏变换的定义与性质",
+          "summary": "写出拉氏变换的定义式，运用线性、微分、积分与延迟性质求常见信号的象函数并核对初值。",
+          "importance": 2,
+          "difficulty": 1,
+          "weight": 3.3,
+          "minutes": 30,
+          "prereqs": []
+        },
+        {
+          "chapter": "第2章 拉普拉斯变换与数学模型",
+          "title": "拉氏反变换与部分分式展开",
+          "summary": "把有理分式分解为部分分式，求出原函数并判断响应中的稳态分量与瞬态分量各由哪些极点决定。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 6.3,
+          "minutes": 75,
+          "prereqs": [
+            "拉氏变换的定义与性质"
+          ]
+        },
+        {
+          "chapter": "第2章 拉普拉斯变换与数学模型",
+          "title": "机械系统微分方程的建立",
+          "summary": "按牛顿定律与力平衡关系写出质量、弹簧与阻尼系统的微分方程，并整理为输入输出的标准形式。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 4.2,
+          "minutes": 50,
+          "prereqs": [
+            "拉氏变换的定义与性质"
+          ]
+        },
+        {
+          "chapter": "第3章 传递函数与方框图",
+          "title": "传递函数的定义与性质",
+          "summary": "由微分方程写出传递函数，说明零初始条件与线性定常系统的适用前提及传递函数与脉冲响应的关系。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 5.7,
+          "minutes": 55,
+          "prereqs": [
+            "拉氏反变换与部分分式展开"
+          ]
+        },
+        {
+          "chapter": "第3章 传递函数与方框图",
+          "title": "方框图的等效变换与化简",
+          "summary": "用串联、并联与反馈规则化简方框图，处理交叉连接的引出点与比较点移动并核对化简结果。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 6.1,
+          "minutes": 75,
+          "prereqs": [
+            "传递函数的定义与性质"
+          ]
+        },
+        {
+          "chapter": "第3章 传递函数与方框图",
+          "title": "梅森增益公式的应用",
+          "summary": "确定前向通路、单独回路与两两不接触回路，代入梅森公式求出闭环传递函数并检查符号。",
+          "importance": 2,
+          "difficulty": 3,
+          "weight": 4.7,
+          "minutes": 70,
+          "prereqs": [
+            "方框图的等效变换与化简"
+          ]
+        },
+        {
+          "chapter": "第4章 时间响应分析",
+          "title": "一阶系统的时间响应",
+          "summary": "写出单位阶跃响应表达式，说明时间常数与调节时间、上升时间之间的对应关系及参数变化的影响。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 5.7,
+          "minutes": 55,
+          "prereqs": [
+            "传递函数的定义与性质"
+          ]
+        },
+        {
+          "chapter": "第4章 时间响应分析",
+          "title": "二阶系统的阶跃响应",
+          "summary": "按阻尼比判断响应类型，画出不同阻尼比下的响应曲线并说明超调、振荡与临界阻尼的成因。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 6.1,
+          "minutes": 80,
+          "prereqs": [
+            "一阶系统的时间响应"
+          ]
+        },
+        {
+          "chapter": "第4章 时间响应分析",
+          "title": "二阶系统性能指标的估算",
+          "summary": "由阻尼比与无阻尼自然频率估算超调量、峰值时间与调节时间，并分析参数调整对指标的影响。",
+          "importance": 2,
+          "difficulty": 3,
+          "weight": 4.7,
+          "minutes": 70,
+          "prereqs": [
+            "二阶系统的阶跃响应"
+          ]
+        },
+        {
+          "chapter": "第5章 频率响应分析",
+          "title": "频率特性的定义与奈氏图",
+          "summary": "写出频率特性的定义，由传递函数作出奈氏图并判断曲线的起点、终点与与负实轴的交点。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 4.2,
+          "minutes": 50,
+          "prereqs": [
+            "传递函数的定义与性质"
+          ]
+        },
+        {
+          "chapter": "第5章 频率响应分析",
+          "title": "伯德图的绘制与近似",
+          "summary": "把传递函数化为典型环节串联，按转折频率叠加渐近线并修正误差，得到幅频与相频曲线。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 6.1,
+          "minutes": 80,
+          "prereqs": [
+            "频率特性的定义与奈氏图"
+          ]
+        },
+        {
+          "chapter": "第5章 频率响应分析",
+          "title": "由伯德图求系统传递函数",
+          "summary": "由斜率变化确定所含环节类型与转折频率，反求开环增益与时间常数并写出开环传递函数。",
+          "importance": 2,
+          "difficulty": 3,
+          "weight": 4.7,
+          "minutes": 70,
+          "prereqs": [
+            "伯德图的绘制与近似"
+          ]
+        },
+        {
+          "chapter": "第6章 系统的稳定性",
+          "title": "劳斯稳定判据的应用",
+          "summary": "列写劳斯表判断闭环系统的稳定性，处理首列出现零元素与全零行两种特殊情况的表格构造。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 5.7,
+          "minutes": 60,
+          "prereqs": [
+            "传递函数的定义与性质"
+          ]
+        },
+        {
+          "chapter": "第6章 系统的稳定性",
+          "title": "奈奎斯特判据与稳定裕度",
+          "summary": "用奈氏判据判断闭环稳定性，并在伯德图上读出相位裕度与幅值裕度，说明其与稳定性的关系。",
+          "importance": 2,
+          "difficulty": 3,
+          "weight": 4.7,
+          "minutes": 70,
+          "prereqs": [
+            "劳斯稳定判据的应用"
+          ]
+        },
+        {
+          "chapter": "第7章 稳态误差与系统校正",
+          "title": "系统类型与稳态误差计算",
+          "summary": "按开环传递函数中积分环节的个数确定系统类型，计算不同典型输入下的稳态误差并核对终值。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 6.1,
+          "minutes": 75,
+          "prereqs": [
+            "劳斯稳定判据的应用"
+          ]
+        },
+        {
+          "chapter": "第7章 稳态误差与系统校正",
+          "title": "减小稳态误差的措施",
+          "summary": "说明提高开环增益与增加积分环节对稳态误差的影响，指出由此带来的稳定性下降与超调增大。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 3.3,
+          "minutes": 30,
+          "prereqs": [
+            "系统类型与稳态误差计算"
+          ]
+        },
+        {
+          "chapter": "第7章 稳态误差与系统校正",
+          "title": "串联超前校正的设计",
+          "summary": "按相角裕度要求确定超前网络的转折频率与增益，校验校正后的剪切频率与高频抗扰能力。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 5.7,
+          "minutes": 80,
+          "prereqs": [
+            "奈奎斯特判据与稳定裕度"
+          ]
+        },
+        {
+          "chapter": "第7章 稳态误差与系统校正",
+          "title": "串联滞后校正的适用场合",
+          "summary": "说明滞后校正在提高低频增益的同时降低带宽的特点，判断哪些系统适合采用这种校正方式。",
+          "importance": 1,
+          "difficulty": 2,
+          "weight": 2.8,
+          "minutes": 40,
+          "prereqs": [
+            "串联超前校正的设计"
+          ]
+        },
+        {
+          "chapter": "第8章 离散控制系统",
+          "title": "z变换与脉冲传递函数",
+          "summary": "写出z变换的定义，求采样系统的脉冲传递函数并说明零阶保持器在离散化过程中的作用。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 4.2,
+          "minutes": 50,
+          "prereqs": [
+            "拉氏变换的定义与性质"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "CAD三维设计Ⅰ/Ⅱ",
+      "points": [
+        {
+          "chapter": "第1章 三维CAD软件界面与基本操作",
+          "title": "模型树的组织与文件模板",
+          "summary": "说明零件、装配体与工程图三类模板的区别，按项目要求设置单位、图层与文件命名规则。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 3.1,
+          "minutes": 25,
+          "prereqs": []
+        },
+        {
+          "chapter": "第2章 草图绘制与几何约束",
+          "title": "草图几何约束与尺寸约束",
+          "summary": "用水平、相切与对称等几何约束确定轮廓形状，再用尺寸约束确定大小，说明两类约束的分工。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 7.6,
+          "minutes": 60,
+          "prereqs": []
+        },
+        {
+          "chapter": "第2章 草图绘制与几何约束",
+          "title": "欠约束与过约束的判断",
+          "summary": "根据草图提示与自由度判断欠约束或过约束状态，并给出增删约束、拖动验证的处理办法。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 6.8,
+          "minutes": 55,
+          "prereqs": [
+            "草图几何约束与尺寸约束"
+          ]
+        },
+        {
+          "chapter": "第2章 草图绘制与几何约束",
+          "title": "草图轮廓的闭合与自交检查",
+          "summary": "检查轮廓是否闭合、是否自交，处理多余线段与重复图元，使后续拉伸或旋转特征能够成功生成。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5.2,
+          "minutes": 45,
+          "prereqs": [
+            "草图几何约束与尺寸约束"
+          ]
+        },
+        {
+          "chapter": "第3章 拉伸与旋转等基础特征",
+          "title": "拉伸特征的终止条件",
+          "summary": "区分给定深度、成形到一面与两侧对称等终止条件，按零件结构需要选定合适的方式并检查结果。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 3.6,
+          "minutes": 30,
+          "prereqs": [
+            "草图轮廓的闭合与自交检查"
+          ]
+        },
+        {
+          "chapter": "第3章 拉伸与旋转等基础特征",
+          "title": "旋转特征的轴与轮廓要求",
+          "summary": "说明旋转轴与草图轮廓的相对位置要求，处理轮廓与轴相交或轮廓不封闭导致的生成失败。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5.2,
+          "minutes": 45,
+          "prereqs": [
+            "草图轮廓的闭合与自交检查"
+          ]
+        },
+        {
+          "chapter": "第4章 基准特征与参考几何",
+          "title": "基准面与坐标系的建立",
+          "summary": "按偏移或角度方式建立基准面，说明基准轴与坐标系在建模和装配定位中的作用与选取原则。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 3.1,
+          "minutes": 30,
+          "prereqs": []
+        },
+        {
+          "chapter": "第5章 扫描、放样与边界特征",
+          "title": "扫描特征的路径与引导线",
+          "summary": "说明路径与引导线对扫描结果的控制作用，处理轮廓扭转、自相交与路径不连续造成的失败。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5.7,
+          "minutes": 55,
+          "prereqs": [
+            "草图轮廓的闭合与自交检查"
+          ]
+        },
+        {
+          "chapter": "第5章 扫描、放样与边界特征",
+          "title": "放样特征的轮廓与中心线",
+          "summary": "按轮廓顺序与连接点控制放样形状，用中心线约束中间截面的走向，得到光顺的过渡实体。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5.7,
+          "minutes": 55,
+          "prereqs": [
+            "扫描特征的路径与引导线"
+          ]
+        },
+        {
+          "chapter": "第5章 扫描、放样与边界特征",
+          "title": "边界凸台与放样的差异",
+          "summary": "比较边界凸台与放样在轮廓选取、方向控制与曲面质量上的差别，按外形要求选用合适的工具。",
+          "importance": 1,
+          "difficulty": 3,
+          "weight": 3.6,
+          "minutes": 60,
+          "prereqs": [
+            "放样特征的轮廓与中心线"
+          ]
+        },
+        {
+          "chapter": "第6章 圆角、倒角与抽壳等工程特征",
+          "title": "圆角与倒角的顺序安排",
+          "summary": "说明等半径与变半径圆角的适用处，按应力集中与加工要求安排圆角与倒角的先后顺序及半径取值。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5.7,
+          "minutes": 55,
+          "prereqs": []
+        },
+        {
+          "chapter": "第6章 圆角、倒角与抽壳等工程特征",
+          "title": "抽壳特征的壁厚与开口",
+          "summary": "选定移除面与壁厚生成抽壳，处理壁厚过大造成的失败，并说明不等厚抽壳与局部加厚的替代做法。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 3.6,
+          "minutes": 45,
+          "prereqs": [
+            "圆角与倒角的顺序安排"
+          ]
+        },
+        {
+          "chapter": "第7章 阵列与镜像",
+          "title": "线性阵列与圆周阵列参数",
+          "summary": "设置方向、间距与数量生成阵列，判断可跳过的实例与阵列后几何体的合并方式，避免阵列失效。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5.7,
+          "minutes": 50,
+          "prereqs": [
+            "圆角与倒角的顺序安排"
+          ]
+        },
+        {
+          "chapter": "第7章 阵列与镜像",
+          "title": "镜像特征与镜像实体",
+          "summary": "区分镜像特征与镜像实体的作用范围，说明镜像面的选取原则与镜像后合并结果的检查方法。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 3.1,
+          "minutes": 30,
+          "prereqs": []
+        },
+        {
+          "chapter": "第8章 装配体建模与配合",
+          "title": "装配配合类型与过定义",
+          "summary": "按剩余自由度选择重合、同轴与距离配合，判断配合冲突引起的过定义并给出修正的先后顺序。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 6.8,
+          "minutes": 70,
+          "prereqs": []
+        },
+        {
+          "chapter": "第8章 装配体建模与配合",
+          "title": "干涉检查与运动算例",
+          "summary": "运行干涉检查定位零件重叠区域，用运动算例验证机构行程、碰撞与驱动关系是否正确并输出结果。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 5.2,
+          "minutes": 55,
+          "prereqs": [
+            "装配配合类型与过定义"
+          ]
+        },
+        {
+          "chapter": "第9章 工程图生成与标注",
+          "title": "由模型生成工程视图",
+          "summary": "选择主视图的投射方向并投影出剖视与局部视图，设置比例与图幅，使工程图符合制图标准要求。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 6.3,
+          "minutes": 55,
+          "prereqs": [
+            "装配配合类型与过定义"
+          ]
+        },
+        {
+          "chapter": "第9章 工程图生成与标注",
+          "title": "工程图尺寸与公差标注",
+          "summary": "把自动标注与手工标注结合完成尺寸链，添加公差、表面粗糙度与技术要求在图纸上正确排布。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5.2,
+          "minutes": 55,
+          "prereqs": [
+            "由模型生成工程视图"
+          ]
+        },
+        {
+          "chapter": "第10章 曲面建模基础",
+          "title": "曲面缝合与加厚成实体",
+          "summary": "把多个曲面缝合为封闭曲面，用加厚或切除的方式转为实体，并检查曲面之间的连续性与自相交。",
+          "importance": 2,
+          "difficulty": 3,
+          "weight": 3.6,
+          "minutes": 70,
+          "prereqs": [
+            "放样特征的轮廓与中心线"
+          ]
+        },
+        {
+          "chapter": "第11章 参数化与配置",
+          "title": "参数与设计表的驱动",
+          "summary": "用全局变量与方程式控制关键尺寸，通过设计表批量生成不同规格的配置并验证切换结果。",
+          "importance": 2,
+          "difficulty": 3,
+          "weight": 5.2,
+          "minutes": 65,
+          "prereqs": [
+            "草图几何约束与尺寸约束"
+          ]
+        }
+      ]
+    }
+  ]
+}

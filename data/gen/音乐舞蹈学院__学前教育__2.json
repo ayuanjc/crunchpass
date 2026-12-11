@@ -1,0 +1,843 @@
+{
+  "college": "音乐舞蹈学院",
+  "major": "学前教育",
+  "batch": 2,
+  "courses": [
+    {
+      "name": "学前教育发展史略",
+      "points": [
+        {
+          "chapter": "第1章 中国古代的学前教育思想",
+          "title": "古代胎教与保傅之教",
+          "summary": "能说明古代胎教观念与宫廷保傅之教的具体做法，判断相关记载所反映的儿童教育取向与目的。",
+          "importance": 2,
+          "difficulty": 1,
+          "weight": 5.4,
+          "minutes": 26,
+          "prereqs": []
+        },
+        {
+          "chapter": "第1章 中国古代的学前教育思想",
+          "title": "传统家庭教育的及早施教",
+          "summary": "能概述古代家庭教育强调及早施教、严慈结合的主张，判断具体教子做法与主张之间的对应关系。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 3.3,
+          "minutes": 30,
+          "prereqs": []
+        },
+        {
+          "chapter": "第1章 中国古代的学前教育思想",
+          "title": "古代蒙学教材的内容取向",
+          "summary": "能说明蒙学读本在识字、伦理与生活习惯上的编排特点，判断其内容取向对后世教育的影响。",
+          "importance": 1,
+          "difficulty": 2,
+          "weight": 3.3,
+          "minutes": 46,
+          "prereqs": [
+            "传统家庭教育的及早施教"
+          ]
+        },
+        {
+          "chapter": "第2章 西方近代学前教育思想",
+          "title": "近代幼儿教育思想的奠基",
+          "summary": "能说明幼儿教育由家庭转向社会机构的背景，判断相关主张在教育对象与教育内容上的突破。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 8.1,
+          "minutes": 52,
+          "prereqs": []
+        },
+        {
+          "chapter": "第2章 西方近代学前教育思想",
+          "title": "福禄贝尔的恩物与游戏思想",
+          "summary": "能说明恩物作为游戏材料的用意与游戏在教育中的地位，判断相关活动设计所依据的思想来源。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5.4,
+          "minutes": 58,
+          "prereqs": [
+            "近代幼儿教育思想的奠基"
+          ]
+        },
+        {
+          "chapter": "第2章 西方近代学前教育思想",
+          "title": "蒙台梭利的感官教育与有准备环境",
+          "summary": "能说明感官训练与有准备环境之间的关系，依据教室材料与教师角色判断其做法是否符合蒙台梭利主张。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 8.1,
+          "minutes": 76,
+          "prereqs": [
+            "福禄贝尔的恩物与游戏思想"
+          ]
+        },
+        {
+          "chapter": "第2章 西方近代学前教育思想",
+          "title": "杜威的活动课程与经验观",
+          "summary": "能说明以经验与活动为中心的课程主张，判断活动安排是否体现出在做中学、在经验中生长的取向。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5.4,
+          "minutes": 62,
+          "prereqs": [
+            "近代幼儿教育思想的奠基"
+          ]
+        },
+        {
+          "chapter": "第3章 中国近现代学前教育",
+          "title": "清末蒙养院的设立",
+          "summary": "能说明蒙养院产生的社会背景、招收对象与办园方式，判断其与家庭保育、教会幼稚园之间的关系。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 3.3,
+          "minutes": 33,
+          "prereqs": []
+        },
+        {
+          "chapter": "第3章 中国近现代学前教育",
+          "title": "陈鹤琴的活教育思想",
+          "summary": "能说明活教育在课程与教法上的主张，判断具体活动是否体现以大自然大社会为活教材的取向。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 8.1,
+          "minutes": 46,
+          "prereqs": [
+            "清末蒙养院的设立"
+          ]
+        },
+        {
+          "chapter": "第3章 中国近现代学前教育",
+          "title": "陶行知的乡村幼儿教育实践",
+          "summary": "能说明乡村幼稚园在办园方式上的平民化取向，判断其与城市园所在师资、课程上的差别。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5.4,
+          "minutes": 52,
+          "prereqs": [
+            "清末蒙养院的设立"
+          ]
+        },
+        {
+          "chapter": "第3章 中国近现代学前教育",
+          "title": "行为课程的组织与实施",
+          "summary": "能说明行为课程以生活与行为为线索的编排方式，判断课程内容与幼儿实际生活之间的贴合程度。",
+          "importance": 2,
+          "difficulty": 3,
+          "weight": 5.4,
+          "minutes": 86,
+          "prereqs": [
+            "陈鹤琴的活教育思想"
+          ]
+        },
+        {
+          "chapter": "第4章 现代西方学前教育流派",
+          "title": "进步主义教育的影响",
+          "summary": "能说明进步主义对儿童兴趣与直接经验的强调，判断教学安排是否体现出儿童中心与问题解决的取向。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5.4,
+          "minutes": 58,
+          "prereqs": []
+        },
+        {
+          "chapter": "第4章 现代西方学前教育流派",
+          "title": "皮亚杰理论对课程的启示",
+          "summary": "能依据认知发展阶段说明课程内容的顺序安排，判断超前教学与幼儿阶段特征之间的冲突。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 8.1,
+          "minutes": 96,
+          "prereqs": [
+            "进步主义教育的影响"
+          ]
+        },
+        {
+          "chapter": "第4章 现代西方学前教育流派",
+          "title": "瑞吉欧经验与社区参与",
+          "summary": "能说明档案记录、项目探究与社区参与的做法，判断园所实践是否具备关系、协商与共建的特征。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5.4,
+          "minutes": 62,
+          "prereqs": []
+        },
+        {
+          "chapter": "第5章 当代学前教育改革",
+          "title": "当代学前教育普及的政策走向",
+          "summary": "能说明普及学前教育与公办民办并举的政策方向，判断地方举措与政策要求之间的对应关系。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 3.2,
+          "minutes": 28,
+          "prereqs": []
+        },
+        {
+          "chapter": "第5章 当代学前教育改革",
+          "title": "保教质量提升的改革重点",
+          "summary": "能归纳师幼互动、课程适宜性与教师专业发展等改革重点，判断质量问题的症结所在与改进顺序。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 8.1,
+          "minutes": 72,
+          "prereqs": [
+            "当代学前教育普及的政策走向"
+          ]
+        },
+        {
+          "chapter": "第6章 学前教育制度与机构的演变",
+          "title": "学前教育机构的类型演变",
+          "summary": "能区分托儿所、幼儿园与学前班的设立目的，判断机构设置在功能与招收年龄上的历史变化。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 3.2,
+          "minutes": 26,
+          "prereqs": []
+        },
+        {
+          "chapter": "第6章 学前教育制度与机构的演变",
+          "title": "学前教育师资培养的制度变迁",
+          "summary": "能说明师资培养由短期培训走向专业化的过程，判断教师资格要求与培养层次变化带来的影响。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5.4,
+          "minutes": 46,
+          "prereqs": [
+            "学前教育机构的类型演变"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "儿童健康教育",
+      "points": [
+        {
+          "chapter": "第1章 健康与健康教育概述",
+          "title": "学前儿童健康的多维含义",
+          "summary": "能说明健康包含生理、心理与社会适应三个维度，判断某一表述是否把健康窄化为身体没有疾病。",
+          "importance": 2,
+          "difficulty": 1,
+          "weight": 5.4,
+          "minutes": 26,
+          "prereqs": []
+        },
+        {
+          "chapter": "第1章 健康与健康教育概述",
+          "title": "健康教育的基本任务",
+          "summary": "能说明健康教育在知识、态度与行为习惯上的任务，判断某次活动在各任务上的侧重是否失衡。",
+          "importance": 2,
+          "difficulty": 1,
+          "weight": 5.4,
+          "minutes": 30,
+          "prereqs": [
+            "学前儿童健康的多维含义"
+          ]
+        },
+        {
+          "chapter": "第1章 健康与健康教育概述",
+          "title": "健康行为养成的规律",
+          "summary": "能说明行为养成需要反复练习与及时强化的依据，依据习惯建立过程判断干预时机与强化方式。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 8.1,
+          "minutes": 76,
+          "prereqs": [
+            "健康教育的基本任务"
+          ]
+        },
+        {
+          "chapter": "第2章 幼儿园健康教育的目标与内容",
+          "title": "健康教育目标的层次",
+          "summary": "能区分健康领域总目标、年龄阶段目标与活动目标，判断目标表述是否与幼儿的年龄特点相符。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5.4,
+          "minutes": 46,
+          "prereqs": []
+        },
+        {
+          "chapter": "第2章 幼儿园健康教育的目标与内容",
+          "title": "健康教育内容的选择",
+          "summary": "能按生活自理、安全防护与营养卫生梳理内容，判断所选内容是否贴近幼儿的生活经验与需要。",
+          "importance": 1,
+          "difficulty": 2,
+          "weight": 3.3,
+          "minutes": 52,
+          "prereqs": [
+            "健康教育目标的层次"
+          ]
+        },
+        {
+          "chapter": "第2章 幼儿园健康教育的目标与内容",
+          "title": "健康领域与其他领域的整合",
+          "summary": "能说明健康教育与语言、科学、社会等领域的整合方式，判断这种整合是否停留在口号层面。",
+          "importance": 1,
+          "difficulty": 2,
+          "weight": 3.3,
+          "minutes": 58,
+          "prereqs": []
+        },
+        {
+          "chapter": "第3章 学前儿童身体保健教育",
+          "title": "生活自理能力的培养",
+          "summary": "能说明穿脱衣物、独立进餐与如厕的学习顺序，判断成人包办代替对自理能力发展的影响。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 8.1,
+          "minutes": 62,
+          "prereqs": [
+            "健康教育内容的选择"
+          ]
+        },
+        {
+          "chapter": "第3章 学前儿童身体保健教育",
+          "title": "五官保健与用眼卫生",
+          "summary": "能说明刷牙、护眼与护耳的基本要求，判断日常环节中的不良习惯及其可能造成的后果与纠正方法。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 3.3,
+          "minutes": 33,
+          "prereqs": []
+        },
+        {
+          "chapter": "第3章 学前儿童身体保健教育",
+          "title": "疾病预防与身体信号识别",
+          "summary": "能识别发热、咳嗽与皮疹等常见身体信号，判断是否需要隔离观察并说明报告与联系家长的流程。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5.4,
+          "minutes": 46,
+          "prereqs": [
+            "五官保健与用眼卫生"
+          ]
+        },
+        {
+          "chapter": "第4章 学前儿童心理健康教育",
+          "title": "情绪识别与表达指导",
+          "summary": "能说明帮助幼儿命名、表达与调节情绪的方法，判断活动中情绪教育是否流于说教而缺少体验。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 8.1,
+          "minutes": 52,
+          "prereqs": []
+        },
+        {
+          "chapter": "第4章 学前儿童心理健康教育",
+          "title": "入园适应与分离焦虑",
+          "summary": "能分析分离焦虑的成因与典型表现，依据幼儿反应设计渐进适应方案并判断方案的有效性。",
+          "importance": 2,
+          "difficulty": 3,
+          "weight": 5.4,
+          "minutes": 86,
+          "prereqs": [
+            "情绪识别与表达指导"
+          ]
+        },
+        {
+          "chapter": "第4章 学前儿童心理健康教育",
+          "title": "挫折应对与安全感建立",
+          "summary": "能说明安全感对挫折应对的支撑作用，判断成人的过度保护或否定评价对幼儿坚持性的影响。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5.4,
+          "minutes": 58,
+          "prereqs": []
+        },
+        {
+          "chapter": "第5章 幼儿园体育活动的设计与指导",
+          "title": "体育活动目标的确定",
+          "summary": "能依据走、跑、跳、钻、爬等基本动作确定活动目标，判断目标在难度与运动负荷上是否适宜。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 8.1,
+          "minutes": 62,
+          "prereqs": []
+        },
+        {
+          "chapter": "第5章 幼儿园体育活动的设计与指导",
+          "title": "体育活动的负荷与密度",
+          "summary": "能说明运动负荷与练习密度的观察指标，依据活动过程判断负荷是否过高或过低并说明调整办法。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 8.1,
+          "minutes": 96,
+          "prereqs": [
+            "体育活动目标的确定"
+          ]
+        },
+        {
+          "chapter": "第5章 幼儿园体育活动的设计与指导",
+          "title": "体育游戏的组织与安全",
+          "summary": "能说明体育游戏的队形、规则与保护要点，判断场地器材与组织方式中存在的安全隐患及防范要求。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5.4,
+          "minutes": 46,
+          "prereqs": []
+        },
+        {
+          "chapter": "第6章 幼儿园健康教育的评价",
+          "title": "健康教育评价的指标",
+          "summary": "能列举行为观察、家长反馈与体检数据等评价信息来源，判断所选指标是否可观察、可记录。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 3.2,
+          "minutes": 28,
+          "prereqs": []
+        },
+        {
+          "chapter": "第6章 幼儿园健康教育的评价",
+          "title": "健康行为的观察与记录",
+          "summary": "能设计行为观察记录表并作频次统计，依据记录判断幼儿习惯养成的进展与需要强化的环节。",
+          "importance": 1,
+          "difficulty": 2,
+          "weight": 3.2,
+          "minutes": 52,
+          "prereqs": [
+            "健康教育评价的指标"
+          ]
+        },
+        {
+          "chapter": "第7章 家庭与社区的健康协同",
+          "title": "家园健康要求的一致性",
+          "summary": "能说明家庭与幼儿园在作息、饮食与卫生要求上保持一致的必要性，判断要求冲突带来的后果。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5.4,
+          "minutes": 58,
+          "prereqs": []
+        }
+      ]
+    },
+    {
+      "name": "儿童科学教育与活动指导",
+      "points": [
+        {
+          "chapter": "第1章 学前儿童科学教育概述",
+          "title": "科学教育的含义与价值",
+          "summary": "能说明科学教育以激发探究兴趣、积累直接经验为核心，判断把科学教育等同于知识传授的偏差。",
+          "importance": 2,
+          "difficulty": 1,
+          "weight": 5.3,
+          "minutes": 26,
+          "prereqs": []
+        },
+        {
+          "chapter": "第1章 学前儿童科学教育概述",
+          "title": "科学素养的启蒙内容",
+          "summary": "能说明科学素养在兴趣态度、探究方法与知识经验上的启蒙要求，判断活动是否兼顾三者。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 3.1,
+          "minutes": 30,
+          "prereqs": [
+            "科学教育的含义与价值"
+          ]
+        },
+        {
+          "chapter": "第1章 学前儿童科学教育概述",
+          "title": "科学教育与其他领域的联系",
+          "summary": "能说明科学活动中语言表达、数学经验与艺术表现的渗透方式，判断整合是否自然而不生硬。",
+          "importance": 1,
+          "difficulty": 2,
+          "weight": 3.1,
+          "minutes": 46,
+          "prereqs": []
+        },
+        {
+          "chapter": "第2章 学前儿童科学认知的特点",
+          "title": "幼儿科学探究的特点",
+          "summary": "能说明幼儿以直接经验、动作探索与试误为主的特点，判断活动是否提供了可操作、可观察的探究机会。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 7.9,
+          "minutes": 52,
+          "prereqs": [
+            "科学素养的启蒙内容"
+          ]
+        },
+        {
+          "chapter": "第2章 学前儿童科学认知的特点",
+          "title": "前概念与错误概念",
+          "summary": "能识别幼儿关于沉浮、影子与生长等现象的错误概念，依据提问与操作判断概念转变的可能路径。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 7.9,
+          "minutes": 76,
+          "prereqs": [
+            "幼儿科学探究的特点"
+          ]
+        },
+        {
+          "chapter": "第2章 学前儿童科学认知的特点",
+          "title": "好奇心与提问行为",
+          "summary": "能说明好奇心在科学学习中的作用，判断教师回应幼儿提问的方式是否保护并延续了探究意愿。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 3.1,
+          "minutes": 33,
+          "prereqs": []
+        },
+        {
+          "chapter": "第3章 科学教育的目标与内容",
+          "title": "科学教育目标的表述",
+          "summary": "能按情感态度、方法与能力、知识经验三个维度表述目标，判断目标是否具体可观察、可达成。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5.3,
+          "minutes": 58,
+          "prereqs": []
+        },
+        {
+          "chapter": "第3章 科学教育的目标与内容",
+          "title": "科学教育内容的选择范围",
+          "summary": "能按自然现象、物理现象与科技产品梳理内容，判断所选内容是否适合幼儿年龄与季节条件。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5.3,
+          "minutes": 62,
+          "prereqs": [
+            "科学教育目标的表述"
+          ]
+        },
+        {
+          "chapter": "第4章 集体科学活动的设计",
+          "title": "集体科学活动的环节",
+          "summary": "能说明提出问题、作出猜想、动手操作与交流分享的环节安排，判断环节顺序是否支持完整探究。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 7.9,
+          "minutes": 46,
+          "prereqs": [
+            "科学教育内容的选择范围"
+          ]
+        },
+        {
+          "chapter": "第4章 集体科学活动的设计",
+          "title": "科学活动材料的准备",
+          "summary": "能按可操作、可比较与安全卫生的要求准备材料，判断材料数量与结构化程度对探究效果的影响。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5.3,
+          "minutes": 52,
+          "prereqs": []
+        },
+        {
+          "chapter": "第4章 集体科学活动的设计",
+          "title": "活动中的记录与表达",
+          "summary": "能设计符号记录表并引导幼儿交流发现，依据记录判断幼儿是否形成可比较、可讨论的探究证据。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 7.9,
+          "minutes": 86,
+          "prereqs": [
+            "集体科学活动的环节"
+          ]
+        },
+        {
+          "chapter": "第5章 探究式学习与教师提问",
+          "title": "探究式学习的教师支持",
+          "summary": "能说明教师在等待、追问与适度示范上的支持方式，依据活动现场判断介入是否过度或明显不足。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 7.9,
+          "minutes": 96,
+          "prereqs": [
+            "集体科学活动的环节"
+          ]
+        },
+        {
+          "chapter": "第5章 探究式学习与教师提问",
+          "title": "开放式提问的设计",
+          "summary": "能设计指向预测、比较与解释的开放问题，判断提问是否留有思考空间并指向幼儿的已有经验。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5.3,
+          "minutes": 58,
+          "prereqs": [
+            "活动中的记录与表达"
+          ]
+        },
+        {
+          "chapter": "第5章 探究式学习与教师提问",
+          "title": "猜想与验证的组织",
+          "summary": "能组织幼儿作出猜想并用操作加以验证，判断验证过程是否真正检验了猜想而非重复演示结论。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5.3,
+          "minutes": 62,
+          "prereqs": []
+        },
+        {
+          "chapter": "第6章 科学区与材料的提供",
+          "title": "科学区的设置与材料投放",
+          "summary": "能说明科学区的空间位置、工具摆放与材料投放要求，判断区域是否便于幼儿自主取放与反复操作。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 3.1,
+          "minutes": 28,
+          "prereqs": []
+        },
+        {
+          "chapter": "第6章 科学区与材料的提供",
+          "title": "科学活动的安全管理",
+          "summary": "能识别水、电、火与动植物接触中的风险，判断操作规则、工具管理与教师看护是否到位。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5.3,
+          "minutes": 46,
+          "prereqs": [
+            "科学区的设置与材料投放"
+          ]
+        },
+        {
+          "chapter": "第7章 科学教育活动的评价",
+          "title": "科学探究能力的评价",
+          "summary": "能依据观察记录、提问质量与记录表评价探究能力，判断评价是否只关注结论正确而忽略过程。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 7.9,
+          "minutes": 52,
+          "prereqs": [
+            "探究式学习的教师支持"
+          ]
+        },
+        {
+          "chapter": "第7章 科学教育活动的评价",
+          "title": "科学活动的反思与改进",
+          "summary": "能依据活动记录或录像反思目标达成情况，判断改进措施是否指向具体环节而非泛泛而谈。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 3.1,
+          "minutes": 26,
+          "prereqs": []
+        }
+      ]
+    },
+    {
+      "name": "学前儿童语言教育与活动指导",
+      "points": [
+        {
+          "chapter": "第1章 学前儿童语言发展概述",
+          "title": "语言发展的基本规律",
+          "summary": "能说明语言发展由语音、词汇到句法的先后顺序，判断幼儿的语言表现处于哪一发展阶段。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 7.3,
+          "minutes": 46,
+          "prereqs": []
+        },
+        {
+          "chapter": "第1章 学前儿童语言发展概述",
+          "title": "语言获得的主要理论",
+          "summary": "能比较强化说、先天论与交互作用说的主要分歧，依据观察事实判断各理论对现象的解释力。",
+          "importance": 2,
+          "difficulty": 3,
+          "weight": 4.9,
+          "minutes": 76,
+          "prereqs": [
+            "语言发展的基本规律"
+          ]
+        },
+        {
+          "chapter": "第1章 学前儿童语言发展概述",
+          "title": "语言发展的环境因素",
+          "summary": "能说明家庭语言输入、同伴交往与生活经验的影响，判断语言发展迟缓背后可疑的环境因素。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 4.9,
+          "minutes": 52,
+          "prereqs": []
+        },
+        {
+          "chapter": "第2章 语言教育的目标与内容",
+          "title": "语言教育目标的维度",
+          "summary": "能按倾听、表达、阅读与书写准备四个维度梳理目标，判断目标结构是否完整且与年龄相符。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 7.3,
+          "minutes": 58,
+          "prereqs": [
+            "语言发展的基本规律"
+          ]
+        },
+        {
+          "chapter": "第2章 语言教育的目标与内容",
+          "title": "语言教育内容的组织",
+          "summary": "能说明以生活话题、文学作品与游戏组织内容的做法，判断内容是否贴近幼儿的交流需要。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 4.9,
+          "minutes": 62,
+          "prereqs": [
+            "语言教育目标的维度"
+          ]
+        },
+        {
+          "chapter": "第2章 语言教育的目标与内容",
+          "title": "全语言教育的取向",
+          "summary": "能说明在完整语言情境中学习语言的主张，判断活动是否割裂了听、说、读、写的整体性。",
+          "importance": 1,
+          "difficulty": 2,
+          "weight": 2.9,
+          "minutes": 46,
+          "prereqs": []
+        },
+        {
+          "chapter": "第3章 谈话活动的设计与指导",
+          "title": "谈话活动的话题选择",
+          "summary": "能选择幼儿有共同经验、有话可说的话题，判断话题是否过于抽象、范围过大或缺少经验支撑。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 7.3,
+          "minutes": 52,
+          "prereqs": [
+            "语言教育内容的组织"
+          ]
+        },
+        {
+          "chapter": "第3章 谈话活动的设计与指导",
+          "title": "谈话活动中的倾听培养",
+          "summary": "能说明轮流表达与倾听规则的建立方式，判断谈话中教师垄断话语、只求预设答案等问题。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 4.9,
+          "minutes": 58,
+          "prereqs": []
+        },
+        {
+          "chapter": "第3章 谈话活动的设计与指导",
+          "title": "谈话活动的组织环节",
+          "summary": "能设计创设情境、自由交谈与集中交流的环节，依据活动流程判断谈话深度是否逐步递进。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 7.3,
+          "minutes": 86,
+          "prereqs": [
+            "谈话活动的话题选择"
+          ]
+        },
+        {
+          "chapter": "第4章 讲述活动的设计与指导",
+          "title": "讲述活动的类型与要求",
+          "summary": "能区分实物讲述、图片讲述与情境讲述的不同要求，判断活动类型与目标之间是否匹配、难度是否适宜。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 4.8,
+          "minutes": 62,
+          "prereqs": []
+        },
+        {
+          "chapter": "第4章 讲述活动的设计与指导",
+          "title": "讲述中的观察与表达指导",
+          "summary": "能引导幼儿按顺序观察并组织讲述内容，依据讲述表现判断其连贯性、用词与句式的问题。",
+          "importance": 2,
+          "difficulty": 3,
+          "weight": 4.8,
+          "minutes": 96,
+          "prereqs": [
+            "讲述活动的类型与要求"
+          ]
+        },
+        {
+          "chapter": "第4章 讲述活动的设计与指导",
+          "title": "讲述活动的支架搭建",
+          "summary": "能说明提问、图示与示范等支架的作用，判断支架是否过度替代了幼儿自己的观察与表达。",
+          "importance": 1,
+          "difficulty": 2,
+          "weight": 2.9,
+          "minutes": 46,
+          "prereqs": []
+        },
+        {
+          "chapter": "第5章 文学活动的组织",
+          "title": "文学活动的选材要求",
+          "summary": "能按主题、语言与年龄适宜性选择作品，判断作品篇幅、语言难度与幼儿理解水平是否相符。",
+          "importance": 1,
+          "difficulty": 2,
+          "weight": 2.9,
+          "minutes": 52,
+          "prereqs": []
+        },
+        {
+          "chapter": "第5章 文学活动的组织",
+          "title": "故事教学的组织过程",
+          "summary": "能说明导入、讲述、理解与表现的组织过程，判断提问是否推动幼儿理解情节与人物关系。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 4.8,
+          "minutes": 58,
+          "prereqs": [
+            "文学活动的选材要求"
+          ]
+        },
+        {
+          "chapter": "第5章 文学活动的组织",
+          "title": "儿歌与诗歌的教学要点",
+          "summary": "能说明儿歌节奏、韵律与重复结构的教学要点，判断朗诵指导是否兼顾语音、节奏与情感。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 2.9,
+          "minutes": 26,
+          "prereqs": []
+        },
+        {
+          "chapter": "第6章 早期阅读的指导",
+          "title": "早期阅读的环境创设",
+          "summary": "能说明阅读区的图书投放、位置选择与阅读氛围要求，判断环境是否支持幼儿的自主阅读。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 2.9,
+          "minutes": 30,
+          "prereqs": []
+        },
+        {
+          "chapter": "第6章 早期阅读的指导",
+          "title": "图画书阅读的指导策略",
+          "summary": "能运用预测、提问与回看图画等策略指导阅读，依据幼儿的反应判断策略是否真正促进了理解。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 7.3,
+          "minutes": 72,
+          "prereqs": [
+            "早期阅读的环境创设"
+          ]
+        },
+        {
+          "chapter": "第7章 语言游戏与日常语言教育",
+          "title": "语言游戏的设计要点",
+          "summary": "能设计以语音、词汇与句法为内容的语言游戏，判断游戏规则是否清晰、有趣且便于全体参与。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 4.8,
+          "minutes": 62,
+          "prereqs": []
+        },
+        {
+          "chapter": "第7章 语言游戏与日常语言教育",
+          "title": "一日生活中的语言教育",
+          "summary": "能说明生活环节与过渡环节的语言渗透方式，判断教师的语言示范是否规范、回应是否及时。",
+          "importance": 1,
+          "difficulty": 2,
+          "weight": 2.9,
+          "minutes": 46,
+          "prereqs": [
+            "语言游戏的设计要点"
+          ]
+        },
+        {
+          "chapter": "第8章 语言教育的评价",
+          "title": "语言发展水平的评价",
+          "summary": "能依据语料记录与作品分析评价语言发展，判断评价结论是否有多次观察与多方信息作为证据。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 7.3,
+          "minutes": 52,
+          "prereqs": [
+            "讲述中的观察与表达指导"
+          ]
+        }
+      ]
+    }
+  ]
+}

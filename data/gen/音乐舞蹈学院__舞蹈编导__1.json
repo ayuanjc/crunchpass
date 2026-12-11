@@ -1,0 +1,776 @@
+{
+  "college": "音乐舞蹈学院",
+  "major": "舞蹈编导",
+  "batch": 1,
+  "courses": [
+    {
+      "name": "舞蹈编导理论与技法实践",
+      "points": [
+        {
+          "chapter": "第1章 编导的创作职能与流程",
+          "title": "编导的三重职能与协作边界",
+          "summary": "能说明编导在创作、排练、合成三个阶段各承担什么，并区分编导与演员、作曲、舞美的职责边界。",
+          "importance": 2,
+          "difficulty": 1,
+          "weight": 5.2,
+          "minutes": 32,
+          "prereqs": []
+        },
+        {
+          "chapter": "第1章 编导的创作职能与流程",
+          "title": "从选材到合成的创作流程",
+          "summary": "能按选材、立意、结构、编排、合成、修改排出完整流程，说清每个环节交付什么成果，哪一步最容易被跳过。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 8.2,
+          "minutes": 60,
+          "prereqs": [
+            "编导的三重职能与协作边界"
+          ]
+        },
+        {
+          "chapter": "第1章 编导的创作职能与流程",
+          "title": "立意的一句话提炼",
+          "summary": "能把素材压缩成一句可陈述的立意，并判断这句话能否支撑作品的结构与动作走向，避免立意与编排两张皮。",
+          "importance": 2,
+          "difficulty": 1,
+          "weight": 5.1,
+          "minutes": 32,
+          "prereqs": [
+            "从选材到合成的创作流程"
+          ]
+        },
+        {
+          "chapter": "第2章 舞蹈动机与动作发展",
+          "title": "舞蹈动机的时空力要素",
+          "summary": "能拆解一个短句的时间、空间与力量要素，判断它是否具备可重复、可变化的发展潜力，而不是漂亮的一次性动作。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 8.2,
+          "minutes": 60,
+          "prereqs": [
+            "从选材到合成的创作流程"
+          ]
+        },
+        {
+          "chapter": "第2章 舞蹈动机与动作发展",
+          "title": "动机的重复与变形发展",
+          "summary": "能对同一动机做重复、扩大、缩小、倒序与节奏改变，并说明每种变形带来的语义差别与适用段落。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 9.3,
+          "minutes": 92,
+          "prereqs": [
+            "舞蹈动机的时空力要素"
+          ]
+        },
+        {
+          "chapter": "第2章 舞蹈动机与动作发展",
+          "title": "动作力效的质感判断",
+          "summary": "能依据轻重、快慢、直接与延展判断动作质感，并调整同一动作以改变其表现意图，避免整段只有一种质感。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 6.2,
+          "minutes": 51,
+          "prereqs": [
+            "舞蹈动机的时空力要素"
+          ]
+        },
+        {
+          "chapter": "第3章 舞句与舞段的组织",
+          "title": "舞句的起承转合组织",
+          "summary": "能把若干动作组织成含起势、发展、转折与收束的舞句，并标出句读与呼吸位置，判断这句话有没有说完。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 9.3,
+          "minutes": 92,
+          "prereqs": [
+            "动机的重复与变形发展"
+          ]
+        },
+        {
+          "chapter": "第3章 舞句与舞段的组织",
+          "title": "舞段的重复与对比推进",
+          "summary": "能用重复、模进、对比与留白组织舞段，判断段落之间是层层推进还是原地平铺，并说明推进靠什么完成。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 6.2,
+          "minutes": 51,
+          "prereqs": [
+            "舞句的起承转合组织"
+          ]
+        },
+        {
+          "chapter": "第3章 舞句与舞段的组织",
+          "title": "动作连接的顺畅与阻断",
+          "summary": "能设计顺畅连接与有意阻断两类过渡，说明阻断放在段落转折处时产生的停顿效果与观众期待的变化。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 3.1,
+          "minutes": 24,
+          "prereqs": [
+            "舞句的起承转合组织"
+          ]
+        },
+        {
+          "chapter": "第4章 空间调度与舞台构图",
+          "title": "舞台区域的强弱分区",
+          "summary": "能按前中后与左中右划分舞台区域，说明各区域在观众视线中的强弱差别与选用理由，避免全台平均用力。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 6.2,
+          "minutes": 51,
+          "prereqs": []
+        },
+        {
+          "chapter": "第4章 空间调度与舞台构图",
+          "title": "群舞队形的聚散与穿插",
+          "summary": "能设计聚、散、穿插与包围等队形变化，判断队形转换是否与音乐和情绪同步，并指出换队形的最佳时机。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 9.3,
+          "minutes": 92,
+          "prereqs": [
+            "舞台区域的强弱分区"
+          ]
+        },
+        {
+          "chapter": "第4章 空间调度与舞台构图",
+          "title": "舞台焦点的制造与转移",
+          "summary": "能通过位置、人数、动作幅度与视线引导制造焦点，并判断焦点转移是否自然可信，避免观众视线无处可落。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 6.2,
+          "minutes": 51,
+          "prereqs": [
+            "舞台区域的强弱分区"
+          ]
+        },
+        {
+          "chapter": "第5章 音乐、节奏与结构对位",
+          "title": "舞蹈结构与曲式的对位",
+          "summary": "能把段落结构与音乐的乐句、乐段对应起来，判断何时需要错位处理以制造张力，何时必须严格对位。",
+          "importance": 1,
+          "difficulty": 3,
+          "weight": 5.1,
+          "minutes": 64,
+          "prereqs": [
+            "舞句的起承转合组织"
+          ]
+        },
+        {
+          "chapter": "第5章 音乐、节奏与结构对位",
+          "title": "静默段落的气息与停顿",
+          "summary": "能在无音乐或纯节奏段落中安排呼吸与停顿，说明静默对观众注意力的收紧作用，并判断静默是否拖长。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 3.1,
+          "minutes": 24,
+          "prereqs": [
+            "舞段的重复与对比推进"
+          ]
+        },
+        {
+          "chapter": "第6章 排练合成与作品修改",
+          "title": "排练中的动作修正手段",
+          "summary": "能针对动作不到位给出分解、慢速、镜面示范与局部重复等修正手段，并安排先改节奏还是先改形态的顺序。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 3.1,
+          "minutes": 24,
+          "prereqs": []
+        },
+        {
+          "chapter": "第6章 排练合成与作品修改",
+          "title": "合成修改的三条判断标准",
+          "summary": "能从结构是否清晰、意象是否统一、节奏是否拖沓三方面判断作品，并指出该删哪一段、该补哪一口气。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 6.2,
+          "minutes": 51,
+          "prereqs": [
+            "群舞队形的聚散与穿插",
+            "舞蹈结构与曲式的对位"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "舞蹈编导创意",
+      "points": [
+        {
+          "chapter": "第1章 创意的观察与素材来源",
+          "title": "身体观察的三项记录",
+          "summary": "能用身体部位、动势与节奏三项记录日常观察，把零散印象转成可复用的动作素材，并说明记录格式。",
+          "importance": 2,
+          "difficulty": 1,
+          "weight": 5.2,
+          "minutes": 32,
+          "prereqs": []
+        },
+        {
+          "chapter": "第1章 创意的观察与素材来源",
+          "title": "生活动作的去功利化处理",
+          "summary": "能选取生活动作并剥离其实用目的，说明如何保留动作形态同时改变它的语义指向，避免滑向哑剧模仿。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 8.3,
+          "minutes": 60,
+          "prereqs": [
+            "身体观察的三项记录"
+          ]
+        },
+        {
+          "chapter": "第1章 创意的观察与素材来源",
+          "title": "素材的分类与标签管理",
+          "summary": "能按动势、质感与情绪给素材贴标签分类，说明分类对后续选材与重组的作用，并给出可检索的命名方式。",
+          "importance": 2,
+          "difficulty": 1,
+          "weight": 5.2,
+          "minutes": 32,
+          "prereqs": [
+            "身体观察的三项记录"
+          ]
+        },
+        {
+          "chapter": "第2章 意象主题与形式转化",
+          "title": "意象拆解为动作参数",
+          "summary": "能把一个意象拆成形状、节奏与重量三方面，再转译为具体的动作设计与调度方案，而不是停留在文字描述。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 9.4,
+          "minutes": 92,
+          "prereqs": [
+            "生活动作的去功利化处理"
+          ]
+        },
+        {
+          "chapter": "第2章 意象主题与形式转化",
+          "title": "主题与形式的匹配判断",
+          "summary": "能判断所选形式能否承载主题，并指出形式压过内容或内容挤掉形式的具体表现，同时给出调整方向。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 6.3,
+          "minutes": 51,
+          "prereqs": [
+            "意象拆解为动作参数"
+          ]
+        },
+        {
+          "chapter": "第2章 意象主题与形式转化",
+          "title": "隐喻动作的三种手法",
+          "summary": "能用替代、变形与反复三种手法设计隐喻动作，说明观众可能产生的读解方向，判断隐喻是否过于晦涩。",
+          "importance": 2,
+          "difficulty": 3,
+          "weight": 7.3,
+          "minutes": 78,
+          "prereqs": [
+            "意象拆解为动作参数"
+          ]
+        },
+        {
+          "chapter": "第3章 即兴生成与素材筛取",
+          "title": "进入即兴的身体唤醒",
+          "summary": "能用呼吸、接触与地面滚动等方式唤醒身体，说明唤醒程度对即兴素材质量的影响，指出走神时的自救办法。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 3.1,
+          "minutes": 24,
+          "prereqs": []
+        },
+        {
+          "chapter": "第3章 即兴生成与素材筛取",
+          "title": "限定条件下的即兴生成",
+          "summary": "能设定空间、时间与关系等限定条件做即兴，并从生成结果中筛出可继续发展的素材，说明筛选标准。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 8.3,
+          "minutes": 60,
+          "prereqs": [
+            "进入即兴的身体唤醒"
+          ]
+        },
+        {
+          "chapter": "第3章 即兴生成与素材筛取",
+          "title": "即兴片段的固化与命名",
+          "summary": "能把即兴中出现的动作片段记录固化并命名，判断哪些片段值得进入正式作品，避免素材随做随丢。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 3.1,
+          "minutes": 24,
+          "prereqs": [
+            "限定条件下的即兴生成"
+          ]
+        },
+        {
+          "chapter": "第4章 结构选择与叙事策略",
+          "title": "线性与并置结构的选择",
+          "summary": "能比较顺叙、倒叙、并置与循环等结构的表达效果，按主题需要作出取舍，并说明所选结构的推进动力。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 9.4,
+          "minutes": 92,
+          "prereqs": []
+        },
+        {
+          "chapter": "第4章 结构选择与叙事策略",
+          "title": "抽象作品的推进逻辑",
+          "summary": "能用强度、密度与质感的变化替代情节推进，说明抽象作品依靠什么维持观众注意力，判断段落是否失焦。",
+          "importance": 2,
+          "difficulty": 3,
+          "weight": 7.3,
+          "minutes": 78,
+          "prereqs": [
+            "线性与并置结构的选择"
+          ]
+        },
+        {
+          "chapter": "第4章 结构选择与叙事策略",
+          "title": "作品开头的进入方式",
+          "summary": "能用动作先行、静默先行与声音先行设计开头，判断哪种与作品气质和节奏相合，避免开场拖沓。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 3.1,
+          "minutes": 24,
+          "prereqs": [
+            "线性与并置结构的选择"
+          ]
+        },
+        {
+          "chapter": "第5章 跨媒介与形式实验",
+          "title": "现场身体与影像的主次",
+          "summary": "能说明现场身体与投影影像的主次关系，判断影像是否抢走了观众对身体的注意，并给出配比调整建议。",
+          "importance": 1,
+          "difficulty": 2,
+          "weight": 4.2,
+          "minutes": 42,
+          "prereqs": [
+            "抽象作品的推进逻辑"
+          ]
+        },
+        {
+          "chapter": "第5章 跨媒介与形式实验",
+          "title": "道具作为动作的延伸",
+          "summary": "能让道具参与动作生成而非仅作装饰，判断道具使用是否真正改变了动作逻辑，还是只换了个手里物件。",
+          "importance": 2,
+          "difficulty": 1,
+          "weight": 5.2,
+          "minutes": 32,
+          "prereqs": [
+            "现场身体与影像的主次"
+          ]
+        },
+        {
+          "chapter": "第6章 创意的呈现与评估",
+          "title": "创意方案的可视化呈现",
+          "summary": "能用动作草图、结构图与文字阐述呈现方案，使他人可复述作品的走向与关键段落，并说明排演可行性。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 6.3,
+          "minutes": 51,
+          "prereqs": [
+            "道具作为动作的延伸"
+          ]
+        },
+        {
+          "chapter": "第6章 创意的呈现与评估",
+          "title": "创意作品的评估维度",
+          "summary": "能从原创性、完成度与可读性三方面评估创意作品，并给出可执行的修改建议，指出最该先动的一处。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 8.3,
+          "minutes": 60,
+          "prereqs": [
+            "线性与并置结构的选择",
+            "创意方案的可视化呈现"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "芭蕾",
+      "points": [
+        {
+          "chapter": "第1章 芭蕾的基本体态与站位",
+          "title": "芭蕾站姿的重心与外开",
+          "summary": "能摆出五点对齐的基本站姿，说明外开来自髋关节而非膝关节，并判断重心是否落在脚掌。",
+          "importance": 3,
+          "difficulty": 1,
+          "weight": 7.3,
+          "minutes": 40,
+          "prereqs": []
+        },
+        {
+          "chapter": "第1章 芭蕾的基本体态与站位",
+          "title": "身体方位与转身定位",
+          "summary": "能按教室方位完成转身定位，判断动作朝向与身体面向是否一致，避免背对观众或撞上群舞队列。",
+          "importance": 2,
+          "difficulty": 1,
+          "weight": 5.2,
+          "minutes": 32,
+          "prereqs": [
+            "芭蕾站姿的重心与外开"
+          ]
+        },
+        {
+          "chapter": "第1章 芭蕾的基本体态与站位",
+          "title": "手位与手臂的呼吸弧线",
+          "summary": "能完成一位至七位的手臂位置，说明手臂运行中肘腕的松弛与呼吸的配合关系，并指出常见的架肩问题。",
+          "importance": 2,
+          "difficulty": 1,
+          "weight": 5.2,
+          "minutes": 32,
+          "prereqs": [
+            "芭蕾站姿的重心与外开"
+          ]
+        },
+        {
+          "chapter": "第2章 脚的部位与把杆动作",
+          "title": "脚的五种基本位置",
+          "summary": "能准确完成脚的五个位置，判断脚跟、脚掌着地关系与双腿外开角度是否正确，指出压脚背的常见偏差。",
+          "importance": 3,
+          "difficulty": 1,
+          "weight": 7.3,
+          "minutes": 40,
+          "prereqs": []
+        },
+        {
+          "chapter": "第2章 脚的部位与把杆动作",
+          "title": "把杆擦地的过程分解",
+          "summary": "能把擦地拆成出脚、延伸与收回三阶段，说明过程中脚背与脚趾的推力如何传递，判断是否用整条腿带动。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 8.3,
+          "minutes": 60,
+          "prereqs": [
+            "脚的五种基本位置"
+          ]
+        },
+        {
+          "chapter": "第2章 脚的部位与把杆动作",
+          "title": "蹲的深浅与跟腱控制",
+          "summary": "能区分半蹲与全蹲的跟腱与膝盖控制，判断蹲下时膝盖方向是否与脚尖保持一致，避免膝盖内扣。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 6.3,
+          "minutes": 51,
+          "prereqs": [
+            "脚的五种基本位置"
+          ]
+        },
+        {
+          "chapter": "第2章 脚的部位与把杆动作",
+          "title": "小踢腿的速度与收腿",
+          "summary": "能完成快速小踢腿并干净收腿，说明发力点在大腿内侧而非靠小腿甩动，判断收腿时是否留下余劲。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 3.1,
+          "minutes": 24,
+          "prereqs": [
+            "脚的五种基本位置"
+          ]
+        },
+        {
+          "chapter": "第3章 中间练习与旋转",
+          "title": "中间练习的重心转移",
+          "summary": "能在无把杆状态下完成重心转移，判断支撑腿与动力腿的配合是否连贯不断，指出上身先走的毛病。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 6.3,
+          "minutes": 51,
+          "prereqs": [
+            "蹲的深浅与跟腱控制"
+          ]
+        },
+        {
+          "chapter": "第3章 中间练习与旋转",
+          "title": "单腿旋转的留头甩头",
+          "summary": "能完成留头甩头的定点技术，说明头部领先与身体回转的时间差如何形成稳定，判断转偏时如何补救。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 9.4,
+          "minutes": 92,
+          "prereqs": [
+            "中间练习的重心转移"
+          ]
+        },
+        {
+          "chapter": "第3章 中间练习与旋转",
+          "title": "旋转中的核心收紧",
+          "summary": "能在旋转中收紧腹部与背部，判断转速下降是否来自核心松散或支撑腿弯曲，并给出针对性的练习。",
+          "importance": 1,
+          "difficulty": 3,
+          "weight": 5.2,
+          "minutes": 64,
+          "prereqs": [
+            "单腿旋转的留头甩头"
+          ]
+        },
+        {
+          "chapter": "第4章 跳跃与连接动作",
+          "title": "小跳的起落与控制",
+          "summary": "能完成小跳的起跳、空中收脚与落地缓冲，判断落地时膝盖是否顺着脚尖方向，避免落地砸出声音。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 8.3,
+          "minutes": 60,
+          "prereqs": [
+            "蹲的深浅与跟腱控制"
+          ]
+        },
+        {
+          "chapter": "第4章 跳跃与连接动作",
+          "title": "中跳的推地与腾空",
+          "summary": "能说明中跳推地时脚掌与脚背的用力顺序，判断腾空高度不足是发力顺序问题还是起跳前没有蹲够。",
+          "importance": 2,
+          "difficulty": 3,
+          "weight": 7.3,
+          "minutes": 78,
+          "prereqs": [
+            "小跳的起落与控制"
+          ]
+        },
+        {
+          "chapter": "第4章 跳跃与连接动作",
+          "title": "跳跃与连接的过渡处理",
+          "summary": "能把跳跃动作嵌入组合，说明落地后如何借势接下一个动作而不中断音乐，判断连接是否显得匆忙。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 6.3,
+          "minutes": 51,
+          "prereqs": [
+            "小跳的起落与控制"
+          ]
+        },
+        {
+          "chapter": "第5章 足尖与双人舞基础",
+          "title": "足尖站立的立点控制",
+          "summary": "能说明足尖站立时脚背推起与踝关节稳定的关系，判断立点偏移时的调整方向，指出踝部代偿的风险。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 6.2,
+          "minutes": 51,
+          "prereqs": [
+            "蹲的深浅与跟腱控制"
+          ]
+        },
+        {
+          "chapter": "第5章 足尖与双人舞基础",
+          "title": "双人舞的托举配合",
+          "summary": "能说明托举中把位、发力时机与呼吸提示的配合，判断重心交接是否安全可靠，并指出下法的保护要点。",
+          "importance": 1,
+          "difficulty": 3,
+          "weight": 5.2,
+          "minutes": 64,
+          "prereqs": [
+            "中间练习的重心转移"
+          ]
+        },
+        {
+          "chapter": "第6章 古典芭蕾的表演规范",
+          "title": "古典芭蕾的哑剧语汇",
+          "summary": "能辨认古典芭蕾中常见的手势与哑剧语汇，说明它们在舞剧叙事中承担的提示作用，判断是否被滥用。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 3.1,
+          "minutes": 24,
+          "prereqs": [
+            "芭蕾站姿的重心与外开"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "中国古典舞",
+      "points": [
+        {
+          "chapter": "第1章 古典舞的体态与韵律",
+          "title": "古典舞的拧倾圆曲体态",
+          "summary": "能摆出含拧、倾、圆、曲的典型体态，说明它与芭蕾直立体态在发力上的差别，判断体态是否只停在外形。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 8.3,
+          "minutes": 60,
+          "prereqs": []
+        },
+        {
+          "chapter": "第1章 古典舞的体态与韵律",
+          "title": "提沉与呼吸的配合",
+          "summary": "能随呼吸完成提与沉，判断躯干起伏是否由气息带动而非肩膀上下耸动，指出憋气与塌腰的连带问题。",
+          "importance": 3,
+          "difficulty": 1,
+          "weight": 7.3,
+          "minutes": 40,
+          "prereqs": [
+            "古典舞的拧倾圆曲体态"
+          ]
+        },
+        {
+          "chapter": "第1章 古典舞的体态与韵律",
+          "title": "冲靠与含腆的躯干动律",
+          "summary": "能完成冲、靠、含、腆四个躯干动律，说明它们在动作连接中起的过渡作用，判断动律是否只剩摆造型。",
+          "importance": 2,
+          "difficulty": 1,
+          "weight": 5.2,
+          "minutes": 32,
+          "prereqs": [
+            "提沉与呼吸的配合"
+          ]
+        },
+        {
+          "chapter": "第2章 手位步位与基本动作",
+          "title": "兰花指与手的形态",
+          "summary": "能完成兰花指、摊掌与推掌等手形，判断指关节用力是否过僵导致形态失真，并说明手腕的松紧分寸。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 3.1,
+          "minutes": 24,
+          "prereqs": []
+        },
+        {
+          "chapter": "第2章 手位步位与基本动作",
+          "title": "山膀与托掌的位置",
+          "summary": "能准确摆出山膀、托掌与按掌位置，说明手臂圆弧与肩部下沉的配合关系，判断是否靠耸肩撑住手臂。",
+          "importance": 2,
+          "difficulty": 1,
+          "weight": 5.2,
+          "minutes": 32,
+          "prereqs": [
+            "兰花指与手的形态"
+          ]
+        },
+        {
+          "chapter": "第2章 手位步位与基本动作",
+          "title": "圆场步的平稳推进",
+          "summary": "能走出圆场步并保持上身平稳，判断步幅与脚掌滚动是否均匀连贯，指出上身随步伐起伏的原因。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 8.3,
+          "minutes": 60,
+          "prereqs": [
+            "提沉与呼吸的配合"
+          ]
+        },
+        {
+          "chapter": "第2章 手位步位与基本动作",
+          "title": "步伐与身法的同步",
+          "summary": "能让步位变化与躯干动律同步，判断脚下先动还是身先动的节奏关系，并说明不同顺序带来的气质差别。",
+          "importance": 2,
+          "difficulty": 1,
+          "weight": 5.2,
+          "minutes": 32,
+          "prereqs": [
+            "圆场步的平稳推进"
+          ]
+        },
+        {
+          "chapter": "第3章 控制与旋转技术",
+          "title": "控制组合的重心稳定",
+          "summary": "能在慢速控制中保持支撑腿稳定，判断晃动来自踝关节松弛还是髋部未收紧，给出先稳哪一处的顺序。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 6.3,
+          "minutes": 51,
+          "prereqs": [
+            "圆场步的平稳推进"
+          ]
+        },
+        {
+          "chapter": "第3章 控制与旋转技术",
+          "title": "平转的直线与速度",
+          "summary": "能完成直线平转并保持方向，说明留头甩头与脚下推地的配合节奏，判断位移偏移时如何找回来。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 9.4,
+          "minutes": 92,
+          "prereqs": [
+            "步伐与身法的同步"
+          ]
+        },
+        {
+          "chapter": "第3章 控制与旋转技术",
+          "title": "旋转接控制的过渡",
+          "summary": "能把旋转结束后的收势接入控制动作，判断过渡是否因急停而失去韵律，说明收势该往哪个方向落。",
+          "importance": 2,
+          "difficulty": 3,
+          "weight": 7.3,
+          "minutes": 78,
+          "prereqs": [
+            "控制组合的重心稳定"
+          ]
+        },
+        {
+          "chapter": "第4章 跳跃与翻身技巧",
+          "title": "大跳的起范与落范",
+          "summary": "能完成大跳的起范、空中造型与落范，说明起跳前重心下沉对高度的影响，判断落范是否稳住重心。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 9.4,
+          "minutes": 92,
+          "prereqs": [
+            "圆场步的平稳推进"
+          ]
+        },
+        {
+          "chapter": "第4章 跳跃与翻身技巧",
+          "title": "翻身类的腰部带动",
+          "summary": "能说明翻身时以腰为轴、肩胯跟随的发力顺序，判断翻身是否散架或抢拍，指出腰部先行的练习办法。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 6.3,
+          "minutes": 51,
+          "prereqs": [
+            "古典舞的拧倾圆曲体态"
+          ]
+        },
+        {
+          "chapter": "第4章 跳跃与翻身技巧",
+          "title": "技巧与情绪的衔接",
+          "summary": "能把技巧动作嵌入情绪段落，判断技巧是否只顾炫技而与作品内容脱节，并说明何时该减技巧加表达。",
+          "importance": 1,
+          "difficulty": 2,
+          "weight": 4.2,
+          "minutes": 42,
+          "prereqs": []
+        },
+        {
+          "chapter": "第5章 身韵元素的组合运用",
+          "title": "身韵元素的动作组合",
+          "summary": "能把提沉、冲靠与手位组合成短句，说明元素之间的连接靠什么保持顺畅，判断短句是否有起伏。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 6.2,
+          "minutes": 51,
+          "prereqs": [
+            "古典舞的拧倾圆曲体态"
+          ]
+        },
+        {
+          "chapter": "第5章 身韵元素的组合运用",
+          "title": "组合中的动静对比",
+          "summary": "能在组合中安排顿、留、延伸与爆发，判断动静转换是否形成呼吸般的节奏，避免全段只用一种速度。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 3.1,
+          "minutes": 24,
+          "prereqs": [
+            "技巧与情绪的衔接"
+          ]
+        },
+        {
+          "chapter": "第6章 古典舞剧目片段",
+          "title": "剧目片段的风格把握",
+          "summary": "能复现剧目片段的动作与韵律，说明同一动作在不同剧目中气质差别的来源，判断模仿是否只学了外形。",
+          "importance": 1,
+          "difficulty": 3,
+          "weight": 5.2,
+          "minutes": 64,
+          "prereqs": [
+            "技巧与情绪的衔接",
+            "身韵元素的动作组合"
+          ]
+        }
+      ]
+    }
+  ]
+}

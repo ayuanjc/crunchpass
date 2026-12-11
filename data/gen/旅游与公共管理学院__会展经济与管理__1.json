@@ -1,0 +1,801 @@
+{
+  "college": "旅游与公共管理学院",
+  "major": "会展经济与管理",
+  "batch": 1,
+  "courses": [
+    {
+      "name": "管理学",
+      "points": [
+        {
+          "chapter": "第1章 管理与管理学",
+          "title": "管理的概念与四项职能",
+          "summary": "能用自己的话说清管理是协调他人活动以实现组织目标的过程，并区分计划、组织、领导、控制四项职能各自的侧重点。",
+          "importance": 2,
+          "difficulty": 1,
+          "weight": 5.8,
+          "minutes": 25,
+          "prereqs": []
+        },
+        {
+          "chapter": "第1章 管理与管理学",
+          "title": "管理者角色与技能结构",
+          "summary": "能区分基层、中层、高层管理者承担的角色差异，说明概念技能、人际技能与技术技能在不同层级中的相对重要性。",
+          "importance": 2,
+          "difficulty": 1,
+          "weight": 4.8,
+          "minutes": 30,
+          "prereqs": []
+        },
+        {
+          "chapter": "第1章 管理与管理学",
+          "title": "管理学的学科性质",
+          "summary": "能判断管理学兼具科学性与艺术性的理由，说明它既依赖规律总结又依赖具体情境下的灵活运用。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 2.9,
+          "minutes": 35,
+          "prereqs": []
+        },
+        {
+          "chapter": "第2章 管理思想与管理理论的发展",
+          "title": "泰罗科学管理原理",
+          "summary": "能概括科学管理在作业标准化、差别计件工资与计划职能分离上的主张，并评价其对效率与劳动者地位的影响。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 4.8,
+          "minutes": 60,
+          "prereqs": []
+        },
+        {
+          "chapter": "第2章 管理思想与管理理论的发展",
+          "title": "法约尔的一般管理理论",
+          "summary": "能复述法约尔提出的管理五要素与十四条原则，判断某一管理做法违背了其中的哪一条原则。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 3.8,
+          "minutes": 45,
+          "prereqs": []
+        },
+        {
+          "chapter": "第2章 管理思想与管理理论的发展",
+          "title": "行为科学与人际关系学说",
+          "summary": "能说明霍桑试验结论对古典理论的修正，区分人际关系学说与行为科学在关注点上的推进关系。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 4.8,
+          "minutes": 50,
+          "prereqs": []
+        },
+        {
+          "chapter": "第2章 管理思想与管理理论的发展",
+          "title": "现代管理理论主要流派",
+          "summary": "能列举社会系统学派、决策理论学派、权变学派与系统学派的核心主张，说明权变思想对管理实践的意味。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 2.9,
+          "minutes": 35,
+          "prereqs": []
+        },
+        {
+          "chapter": "第3章 决策",
+          "title": "决策的类型与决策过程",
+          "summary": "能按重复程度区分程序化与非程序化决策，并按不确定性区分确定型、风险型与不确定型决策的适用场景。",
+          "importance": 2,
+          "difficulty": 1,
+          "weight": 4.8,
+          "minutes": 40,
+          "prereqs": []
+        },
+        {
+          "chapter": "第3章 决策",
+          "title": "头脑风暴与德尔菲法",
+          "summary": "能说明两种定性决策方法在主持方式与成员互动上的差别，并指出各自容易出现的偏差与适用场合。",
+          "importance": 1,
+          "difficulty": 2,
+          "weight": 3.8,
+          "minutes": 45,
+          "prereqs": []
+        },
+        {
+          "chapter": "第3章 决策",
+          "title": "决策树与期望值计算",
+          "summary": "能根据备选方案的概率与损益值画出决策树，逐级计算期望收益并倒推选出最优方案，说明敏感性分析的作用。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 7.7,
+          "minutes": 70,
+          "prereqs": [
+            "决策的类型与决策过程"
+          ]
+        },
+        {
+          "chapter": "第4章 计划",
+          "title": "目标管理与目标体系",
+          "summary": "能说明目标管理自上而下分解与自下而上承诺的循环，判断一个目标体系是否符合可衡量与层层支撑的要求。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 5.8,
+          "minutes": 75,
+          "prereqs": []
+        },
+        {
+          "chapter": "第4章 计划",
+          "title": "计划的表现形式与编制",
+          "summary": "能区分宗旨、目标、战略、政策、程序、规则与预算等计划形式，说明它们在约束力与时间跨度上的差别。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 4.8,
+          "minutes": 40,
+          "prereqs": []
+        },
+        {
+          "chapter": "第5章 组织",
+          "title": "管理幅度与组织层次",
+          "summary": "能说明管理幅度与组织层次的相互制约关系，据给定幅度推算层次数，并比较扁平与高耸结构在沟通成本上的差异。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 5.8,
+          "minutes": 65,
+          "prereqs": []
+        },
+        {
+          "chapter": "第5章 组织",
+          "title": "直线制与事业部制比较",
+          "summary": "能画出直线制、职能制、事业部制与矩阵制的结构示意，针对给定企业情境判断哪种结构更能匹配其业务特征。",
+          "importance": 2,
+          "difficulty": 3,
+          "weight": 5.8,
+          "minutes": 70,
+          "prereqs": [
+            "管理幅度与组织层次"
+          ]
+        },
+        {
+          "chapter": "第5章 组织",
+          "title": "集权分权与授权原则",
+          "summary": "能说明影响集权与分权程度的因素，判断一项授权行为是否做到权责对等、指令统一与适度控制。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 4.8,
+          "minutes": 55,
+          "prereqs": []
+        },
+        {
+          "chapter": "第6章 领导",
+          "title": "领导特质与行为理论",
+          "summary": "能区分领导特质理论与行为理论的研究思路，说明管理方格理论中不同关心程度组合对应的领导风格。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 4.8,
+          "minutes": 60,
+          "prereqs": []
+        },
+        {
+          "chapter": "第6章 领导",
+          "title": "权变领导与情境领导",
+          "summary": "能根据下属成熟度或情境有利程度判断应采用何种领导方式，并解释同一领导者在不同情境下风格变化的原因。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 6.7,
+          "minutes": 65,
+          "prereqs": [
+            "领导特质与行为理论"
+          ]
+        },
+        {
+          "chapter": "第6章 领导",
+          "title": "需要层次与双因素理论",
+          "summary": "能区分保健因素与激励因素的作用，用需要层次理论解释同一激励手段对不同员工效果不同的现象。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 5.8,
+          "minutes": 50,
+          "prereqs": []
+        },
+        {
+          "chapter": "第7章 控制",
+          "title": "控制过程与关键控制点",
+          "summary": "能按确立标准、衡量绩效、纠正偏差三步描述控制过程，说明为什么要在关键环节而不是全部环节设置控制点。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 4.8,
+          "minutes": 55,
+          "prereqs": []
+        },
+        {
+          "chapter": "第7章 控制",
+          "title": "前馈反馈与同期控制",
+          "summary": "能按介入时点区分前馈控制、同期控制与反馈控制，针对具体管理场景指出应补充哪一类控制手段。",
+          "importance": 3,
+          "difficulty": 1,
+          "weight": 4.8,
+          "minutes": 40,
+          "prereqs": []
+        }
+      ]
+    },
+    {
+      "name": "宏（微）观经济学",
+      "points": [
+        {
+          "chapter": "第1章 经济学导论",
+          "title": "稀缺性与机会成本",
+          "summary": "能用稀缺性解释经济学研究资源配置的理由，并用机会成本判断一项选择所放弃的最大代价是什么。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 3.7,
+          "minutes": 25,
+          "prereqs": []
+        },
+        {
+          "chapter": "第1章 经济学导论",
+          "title": "生产可能性边界的含义与移动",
+          "summary": "能画出生产可能性边界并说明其向外凸的原因，判断边界内外点与边界移动分别对应资源利用与生产能力的变化。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 3.7,
+          "minutes": 50,
+          "prereqs": []
+        },
+        {
+          "chapter": "第2章 需求供给与市场均衡",
+          "title": "需求定理与需求变动",
+          "summary": "能区分需求量的变动与需求的变动，说明收入、偏好、相关品价格变化分别使需求曲线如何移动。",
+          "importance": 2,
+          "difficulty": 1,
+          "weight": 5.5,
+          "minutes": 35,
+          "prereqs": []
+        },
+        {
+          "chapter": "第2章 需求供给与市场均衡",
+          "title": "供给定理与市场均衡",
+          "summary": "能由供给需求曲线求出均衡价格与均衡数量，分析限价与支持价格造成的短缺或过剩并作图说明。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 6.4,
+          "minutes": 80,
+          "prereqs": [
+            "需求定理与需求变动"
+          ]
+        },
+        {
+          "chapter": "第3章 弹性理论及其应用",
+          "title": "需求价格弹性与收益",
+          "summary": "能计算点弹性与弧弹性，依据弹性大小判断降价或提价对销售收入的增减影响，并说明弹性与税负转嫁的关系。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 6.4,
+          "minutes": 65,
+          "prereqs": [
+            "需求定理与需求变动"
+          ]
+        },
+        {
+          "chapter": "第3章 弹性理论及其应用",
+          "title": "交叉弹性与收入弹性",
+          "summary": "能根据交叉弹性符号判断商品是替代品还是互补品，据收入弹性判断商品属于必需品还是奢侈品。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 2.8,
+          "minutes": 30,
+          "prereqs": []
+        },
+        {
+          "chapter": "第4章 消费者行为理论",
+          "title": "基数效用与边际效用",
+          "summary": "能说明边际效用递减规律，用等边际法则判断消费者在多种商品间如何分配支出才达到效用最大。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 4.6,
+          "minutes": 55,
+          "prereqs": []
+        },
+        {
+          "chapter": "第4章 消费者行为理论",
+          "title": "无差异曲线与预算线",
+          "summary": "能画出无差异曲线与预算线并求出消费者均衡点，说明价格变化引起的替代效应与收入效应的方向。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 6.4,
+          "minutes": 80,
+          "prereqs": [
+            "基数效用与边际效用"
+          ]
+        },
+        {
+          "chapter": "第5章 生产与成本理论",
+          "title": "边际报酬递减规律",
+          "summary": "能区分总产量、平均产量与边际产量的关系，判断一种要素投入增加到哪一阶段后边际报酬转为递减。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 4.6,
+          "minutes": 45,
+          "prereqs": []
+        },
+        {
+          "chapter": "第5章 生产与成本理论",
+          "title": "短期成本曲线体系",
+          "summary": "能由总成本推出平均成本与边际成本曲线，说明边际成本穿过平均成本最低点的原因及其对定价的含义。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 6.4,
+          "minutes": 50,
+          "prereqs": [
+            "边际报酬递减规律"
+          ]
+        },
+        {
+          "chapter": "第6章 市场结构理论",
+          "title": "完全竞争厂商均衡",
+          "summary": "能写出完全竞争厂商利润最大化的边际条件，判断短期停业点位置与长期均衡时价格同平均成本的关系。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 4.6,
+          "minutes": 55,
+          "prereqs": []
+        },
+        {
+          "chapter": "第6章 市场结构理论",
+          "title": "垄断厂商的定价决策",
+          "summary": "能比较垄断与完全竞争在产量和价格上的差别，用边际收益与需求弹性的关系解释垄断者的加成定价。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 6.4,
+          "minutes": 60,
+          "prereqs": [
+            "完全竞争厂商均衡"
+          ]
+        },
+        {
+          "chapter": "第6章 市场结构理论",
+          "title": "寡头市场与博弈分析",
+          "summary": "能说明寡头厂商相互依存的特征，用囚徒困境说明价格战与合作难以维持的原因，判断占优策略是否存在。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 4.6,
+          "minutes": 45,
+          "prereqs": []
+        },
+        {
+          "chapter": "第7章 国民收入核算与决定",
+          "title": "国内生产总值核算",
+          "summary": "能区分支出法、收入法与生产法核算口径，判断某项交易是否计入当期国内生产总值并说明理由。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5.5,
+          "minutes": 50,
+          "prereqs": []
+        },
+        {
+          "chapter": "第7章 国民收入核算与决定",
+          "title": "国民收入决定与乘数",
+          "summary": "能用两部门模型求出均衡国民收入，计算投资乘数并说明边际消费倾向变化对均衡产出的放大作用。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 6.4,
+          "minutes": 75,
+          "prereqs": [
+            "国内生产总值核算"
+          ]
+        },
+        {
+          "chapter": "第7章 国民收入核算与决定",
+          "title": "通货膨胀与失业关系",
+          "summary": "能按成因区分需求拉动与成本推动型通胀，说明菲利普斯曲线在短期与长期形状不同的原因。",
+          "importance": 2,
+          "difficulty": 1,
+          "weight": 4.6,
+          "minutes": 40,
+          "prereqs": []
+        },
+        {
+          "chapter": "第8章 宏观经济政策",
+          "title": "财政政策工具与效应",
+          "summary": "能判断增加政府支出与减税对总需求的作用方向，说明自动稳定器与斟酌使用财政政策之间的差别。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5.5,
+          "minutes": 45,
+          "prereqs": []
+        },
+        {
+          "chapter": "第8章 宏观经济政策",
+          "title": "货币政策工具与传导",
+          "summary": "能说明公开市场操作、法定准备金率与再贴现率变动对货币供给的影响，并沿利率与投资环节推出总需求变化。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 6.4,
+          "minutes": 70,
+          "prereqs": [
+            "财政政策工具与效应"
+          ]
+        },
+        {
+          "chapter": "第8章 宏观经济政策",
+          "title": "汇率标价与国际收支账户",
+          "summary": "能区分直接标价与间接标价，说明本币升值对出口与进口的影响，判断一项交易记入经常账户还是资本账户。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 2.8,
+          "minutes": 35,
+          "prereqs": []
+        },
+        {
+          "chapter": "第8章 宏观经济政策",
+          "title": "经济增长与失业类型",
+          "summary": "能区分摩擦性、结构性、周期性失业，说明自然失业率与潜在产出之间存在对应关系的原因。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 2.7,
+          "minutes": 40,
+          "prereqs": []
+        }
+      ]
+    },
+    {
+      "name": "旅游学概论",
+      "points": [
+        {
+          "chapter": "第1章 旅游的产生与发展",
+          "title": "旅游的起源与历史分期",
+          "summary": "能按古代旅行、近代旅游、现代旅游三个阶段说明旅游活动规模与动机的变化，判断某一历史现象是否属于旅游活动。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 4.3,
+          "minutes": 25,
+          "prereqs": []
+        },
+        {
+          "chapter": "第2章 旅游的本质与旅游学",
+          "title": "旅游的本质与基本属性",
+          "summary": "能说明旅游的异地性、暂时性与非谋生性，判断一次出行是否构成旅游并说明其属于哪一种旅游类型。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 6.4,
+          "minutes": 50,
+          "prereqs": []
+        },
+        {
+          "chapter": "第2章 旅游的本质与旅游学",
+          "title": "旅游学的学科体系",
+          "summary": "能说明旅游学以旅游活动为对象、由多学科交叉形成的理由，指出它与经济学、地理学、心理学的结合点。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 3.2,
+          "minutes": 35,
+          "prereqs": []
+        },
+        {
+          "chapter": "第3章 旅游者",
+          "title": "旅游者的界定与分类",
+          "summary": "能按是否过夜区分游客与一日游游客，按地域与组织形式划分旅游者类型并说明各类的行为特征。",
+          "importance": 2,
+          "difficulty": 1,
+          "weight": 5.3,
+          "minutes": 40,
+          "prereqs": []
+        },
+        {
+          "chapter": "第3章 旅游者",
+          "title": "旅游动机与需求条件",
+          "summary": "能按消遣、健康、文化、社交、商务等动机归类旅游需求，说明可自由支配收入与闲暇时间对出游的约束作用。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 6.4,
+          "minutes": 45,
+          "prereqs": [
+            "旅游者的界定与分类"
+          ]
+        },
+        {
+          "chapter": "第4章 旅游资源",
+          "title": "旅游资源的概念与分类",
+          "summary": "能按自然与人文两大类划分旅游资源，判断某对象是否具备吸引力、可进入性与可开发性三项基本条件。",
+          "importance": 2,
+          "difficulty": 1,
+          "weight": 4.3,
+          "minutes": 30,
+          "prereqs": []
+        },
+        {
+          "chapter": "第4章 旅游资源",
+          "title": "旅游资源的评价方法",
+          "summary": "能运用资源要素价值与市场条件两类指标对一处资源打分，说明定性评价与定量评价在结论稳定性上的差别。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 7.4,
+          "minutes": 75,
+          "prereqs": [
+            "旅游资源的概念与分类"
+          ]
+        },
+        {
+          "chapter": "第4章 旅游资源",
+          "title": "旅游资源开发与保护",
+          "summary": "能说明开发强度与承载力之间的关系，针对过度商业化或文物脆弱性提出保护优先的具体处理方式。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 6.4,
+          "minutes": 60,
+          "prereqs": []
+        },
+        {
+          "chapter": "第5章 旅游业",
+          "title": "旅行社的业务与职能",
+          "summary": "能说明旅行社在组合、代理与接待三方面的职能，判断包价旅游与散客委托在责任分担上的差别。",
+          "importance": 2,
+          "difficulty": 1,
+          "weight": 5.3,
+          "minutes": 25,
+          "prereqs": []
+        },
+        {
+          "chapter": "第5章 旅游业",
+          "title": "饭店产品与收益管理",
+          "summary": "能说明饭店产品的无形性与不可储存性，据此判断客房收益管理在淡旺季应如何调整价格与房量。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5.3,
+          "minutes": 50,
+          "prereqs": []
+        },
+        {
+          "chapter": "第5章 旅游业",
+          "title": "旅游交通的地位与方式",
+          "summary": "能比较航空、铁路、公路、水运在长中短途客运中的适用条件，说明交通可达性对目的地客流规模的影响。",
+          "importance": 1,
+          "difficulty": 2,
+          "weight": 4.3,
+          "minutes": 55,
+          "prereqs": []
+        },
+        {
+          "chapter": "第5章 旅游业",
+          "title": "旅游产品的构成与特征",
+          "summary": "能用整体产品观念说明旅游产品由核心、形式与附加三个层次构成，判断其综合性与不可储存性带来的经营难点。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 6.4,
+          "minutes": 60,
+          "prereqs": []
+        },
+        {
+          "chapter": "第6章 旅游市场",
+          "title": "旅游市场的划分与客流",
+          "summary": "能按客源地与目的地关系划分旅游市场，依据距离衰减与客流集中规律解释主要客源流向的形成。",
+          "importance": 2,
+          "difficulty": 3,
+          "weight": 6.4,
+          "minutes": 65,
+          "prereqs": [
+            "旅游产品的构成与特征"
+          ]
+        },
+        {
+          "chapter": "第7章 旅游的影响",
+          "title": "旅游经济影响与乘数效应",
+          "summary": "能说明旅游收入乘数与漏损对目的地经济的实际作用，判断旅游外汇收入与就业带动在区域间的分配差异。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 7.4,
+          "minutes": 70,
+          "prereqs": []
+        },
+        {
+          "chapter": "第7章 旅游的影响",
+          "title": "旅游的社会文化影响",
+          "summary": "能分辨示范效应、文化商品化与主客关系变化的表现，说明旅游对目的地文化既有活化也有冲击的两面性。",
+          "importance": 2,
+          "difficulty": 3,
+          "weight": 5.3,
+          "minutes": 75,
+          "prereqs": []
+        },
+        {
+          "chapter": "第7章 旅游的影响",
+          "title": "旅游的环境影响与承载",
+          "summary": "能区分旅游对环境的正面与负面效应，用承载力与生命周期观点判断一处目的地处于何种发展阶段。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 7.4,
+          "minutes": 80,
+          "prereqs": []
+        },
+        {
+          "chapter": "第8章 旅游组织与旅游政策",
+          "title": "旅游组织与行业管理",
+          "summary": "能说明政府旅游主管部门、行业协会与国际旅游组织各自的职责，判断某项行业管理工作应由哪一类组织承担。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 3.2,
+          "minutes": 25,
+          "prereqs": []
+        },
+        {
+          "chapter": "第8章 旅游组织与旅游政策",
+          "title": "旅游政策与可持续发展",
+          "summary": "能说明可持续旅游在经济、社会、环境三方面的平衡要求，判断一项旅游开发政策是否兼顾代际公平。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5.3,
+          "minutes": 50,
+          "prereqs": []
+        }
+      ]
+    },
+    {
+      "name": "旅游接待业",
+      "points": [
+        {
+          "chapter": "第1章 旅游接待业概述",
+          "title": "旅游接待业的构成与特征",
+          "summary": "能说出接待业由旅行社、住宿、餐饮、景区与交通接待等环节构成，说明其服务性、综合性与季节波动特征。",
+          "importance": 2,
+          "difficulty": 1,
+          "weight": 5.4,
+          "minutes": 25,
+          "prereqs": []
+        },
+        {
+          "chapter": "第1章 旅游接待业概述",
+          "title": "接待服务的基本流程",
+          "summary": "能按预订、迎候、入住或入座、过程服务、离店与回访的顺序描述接待流程，指出各环节的关键交接点。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 5.4,
+          "minutes": 30,
+          "prereqs": []
+        },
+        {
+          "chapter": "第2章 旅行社接待服务",
+          "title": "旅行社计调与团队接待",
+          "summary": "能说明计调在资源采购、行程编排与成本控制中的作用，判断行程变更时对游客与供应商的责任如何划分。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 6.5,
+          "minutes": 55,
+          "prereqs": []
+        },
+        {
+          "chapter": "第2章 旅行社接待服务",
+          "title": "导游服务规范与应变",
+          "summary": "能按接站、途中讲解、游览组织与送站环节说明导游服务要求，针对误机、走失、突发疾病给出处置顺序。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 8.6,
+          "minutes": 80,
+          "prereqs": [
+            "旅行社计调与团队接待"
+          ]
+        },
+        {
+          "chapter": "第3章 饭店前厅与客房接待",
+          "title": "前厅入住与客房分配",
+          "summary": "能说明预订确认、排房与超预订处理的操作顺序，判断客房紧张或客人投诉时应采用的补救方案。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 7.5,
+          "minutes": 65,
+          "prereqs": [
+            "接待服务的基本流程"
+          ]
+        },
+        {
+          "chapter": "第3章 饭店前厅与客房接待",
+          "title": "客房清洁与物品管理",
+          "summary": "能描述走房、住房与空房的清洁顺序与检查要点，说明布草与客用品盘点的控制方法及常见损耗原因。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5.4,
+          "minutes": 50,
+          "prereqs": []
+        },
+        {
+          "chapter": "第4章 餐饮接待服务",
+          "title": "餐饮服务方式与流程",
+          "summary": "能区分中餐共餐、西餐分餐与自助餐的服务方式，按迎宾、点单、上菜、结账环节说明服务标准与站位要求。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 6.5,
+          "minutes": 55,
+          "prereqs": []
+        },
+        {
+          "chapter": "第4章 餐饮接待服务",
+          "title": "宴会与会议接待组织",
+          "summary": "能根据桌数、场地与时间安排宴会台型与服务人员分工，说明大型会议接待中签到、引导与茶歇的衔接要点。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 7.5,
+          "minutes": 80,
+          "prereqs": []
+        },
+        {
+          "chapter": "第5章 景区与目的地接待",
+          "title": "景区票务与客流组织",
+          "summary": "能说明售票、验票与分流环节的组织方式，针对节假日高峰提出预约限流与排队管理的具体做法。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 6.5,
+          "minutes": 45,
+          "prereqs": []
+        },
+        {
+          "chapter": "第5章 景区与目的地接待",
+          "title": "讲解服务与游客体验",
+          "summary": "能说出讲解词的取材原则与语言要求，判断一段讲解在信息准确性与趣味性上存在的问题。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 4.3,
+          "minutes": 30,
+          "prereqs": []
+        },
+        {
+          "chapter": "第6章 接待服务质量与投诉处理",
+          "title": "接待服务质量的衡量",
+          "summary": "能用可靠性、响应性、保证性、移情性与有形性五个维度评价接待服务，设计一份可操作的宾客满意度问卷。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 7.5,
+          "minutes": 75,
+          "prereqs": [
+            "接待服务的基本流程"
+          ]
+        },
+        {
+          "chapter": "第6章 接待服务质量与投诉处理",
+          "title": "投诉处理与补救措施",
+          "summary": "能按倾听、致歉、核实、方案、跟踪的步骤处理投诉，判断服务补救在时效与授权上的边界。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 6.4,
+          "minutes": 60,
+          "prereqs": [
+            "接待服务质量的衡量"
+          ]
+        },
+        {
+          "chapter": "第7章 接待业运营与人力资源",
+          "title": "接待业收益管理方法",
+          "summary": "能计算客房出租率与平均房价，说明淡旺季差别定价与超额预订比例是如何影响整体收益的。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 7.5,
+          "minutes": 65,
+          "prereqs": []
+        },
+        {
+          "chapter": "第7章 接待业运营与人力资源",
+          "title": "接待业人力资源安排",
+          "summary": "能说明接待岗位排班需考虑的客流波动、技能搭配与工时限制，判断一线员工授权范围与服务质量之间的相互关系。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 4.3,
+          "minutes": 30,
+          "prereqs": []
+        },
+        {
+          "chapter": "第8章 接待业发展趋势",
+          "title": "智慧接待与数字化转型",
+          "summary": "能列举自助入住、智能客服与数据分析在接待环节的应用，说明技术替代人工时仍需保留的人工服务场景。",
+          "importance": 1,
+          "difficulty": 2,
+          "weight": 4.3,
+          "minutes": 55,
+          "prereqs": []
+        },
+        {
+          "chapter": "第8章 接待业发展趋势",
+          "title": "接待业的危机与安全管理",
+          "summary": "能识别消防、食品、治安与大客流四类风险，按预防、监测、应急与恢复四阶段提出接待场所的处置安排。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 6.4,
+          "minutes": 60,
+          "prereqs": []
+        }
+      ]
+    }
+  ]
+}

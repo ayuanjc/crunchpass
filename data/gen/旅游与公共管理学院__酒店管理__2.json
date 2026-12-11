@@ -1,0 +1,873 @@
+{
+  "college": "旅游与公共管理学院",
+  "major": "酒店管理",
+  "batch": 2,
+  "courses": [
+    {
+      "name": "市场营销",
+      "points": [
+        {
+          "chapter": "第1章 市场营销与营销观念",
+          "title": "市场营销的核心概念",
+          "summary": "能说明需要、欲望、需求与产品、价值、交换之间的关系，判断某一营销活动满足的是哪一类需求。",
+          "importance": 2,
+          "difficulty": 1,
+          "weight": 3.9,
+          "minutes": 30,
+          "prereqs": []
+        },
+        {
+          "chapter": "第1章 市场营销与营销观念",
+          "title": "营销观念的演变与比较",
+          "summary": "能比较生产观念、产品观念、推销观念、营销观念与社会营销观念的出发点，判断企业做法属于哪种观念。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 4.4,
+          "minutes": 45,
+          "prereqs": [
+            "市场营销的核心概念"
+          ]
+        },
+        {
+          "chapter": "第2章 市场营销环境分析",
+          "title": "宏观环境因素的构成与影响",
+          "summary": "能从人口、经济、自然、技术、政治法律与文化六方面分析营销环境，判断其对市场需求的影响方向。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 4.4,
+          "minutes": 50,
+          "prereqs": []
+        },
+        {
+          "chapter": "第2章 市场营销环境分析",
+          "title": "SWOT 分析的运用",
+          "summary": "能整理优势、劣势、机会与威胁的具体条目，按内外交叉组合提出增长、扭转、多元与防御四类对策。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 7,
+          "minutes": 70,
+          "prereqs": [
+            "宏观环境因素的构成与影响"
+          ]
+        },
+        {
+          "chapter": "第3章 消费者市场与购买行为",
+          "title": "消费者购买决策过程",
+          "summary": "能按确认需要、信息搜集、方案评价、购买决策与购后行为五阶段分析一次购买，判断介入最深的环节。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 6,
+          "minutes": 55,
+          "prereqs": []
+        },
+        {
+          "chapter": "第3章 消费者市场与购买行为",
+          "title": "影响消费者购买行为的因素",
+          "summary": "能区分文化、社会、个人与心理因素对购买决策的影响，判断某类客群在选购时起主要作用的因素。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 4.4,
+          "minutes": 45,
+          "prereqs": [
+            "消费者购买决策过程"
+          ]
+        },
+        {
+          "chapter": "第4章 市场细分与目标市场",
+          "title": "市场细分的标准与有效性",
+          "summary": "能按地理、人口、心理与行为变量细分市场，用可衡量、可盈利、可进入的标准检验细分是否有效。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 6,
+          "minutes": 50,
+          "prereqs": []
+        },
+        {
+          "chapter": "第4章 市场细分与目标市场",
+          "title": "目标市场选择与市场定位",
+          "summary": "能比较无差异、差异与集中三种目标市场策略，按属性与利益设计定位并画出知觉定位图。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 6.5,
+          "minutes": 65,
+          "prereqs": [
+            "市场细分的标准与有效性"
+          ]
+        },
+        {
+          "chapter": "第5章 产品策略",
+          "title": "产品整体概念与产品组合",
+          "summary": "能区分核心、形式、附加与潜在产品层次，用宽度、长度与深度评价产品组合并判断调整方向。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 6,
+          "minutes": 50,
+          "prereqs": []
+        },
+        {
+          "chapter": "第5章 产品策略",
+          "title": "产品生命周期各阶段策略",
+          "summary": "能判断产品处于导入、成长、成熟或衰退期，说明各期在价格、渠道与促销上的应对策略差异。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 6.5,
+          "minutes": 70,
+          "prereqs": [
+            "产品整体概念与产品组合"
+          ]
+        },
+        {
+          "chapter": "第5章 产品策略",
+          "title": "品牌策略与新产品开发",
+          "summary": "能说明品牌归属、品牌延伸与多品牌策略的取舍，描述新产品从构思、筛选到商业化的开发过程。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 4.4,
+          "minutes": 50,
+          "prereqs": [
+            "产品整体概念与产品组合"
+          ]
+        },
+        {
+          "chapter": "第6章 价格策略",
+          "title": "影响定价的因素与定价方法",
+          "summary": "能说明成本、需求与竞争对价格的约束，比较成本加成、目标收益与认知价值定价法的适用场合。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 6,
+          "minutes": 55,
+          "prereqs": []
+        },
+        {
+          "chapter": "第6章 价格策略",
+          "title": "定价策略与价格调整",
+          "summary": "能运用撇脂、渗透、组合与折扣定价策略，判断降价或提价时对销量、利润与品牌形象的影响。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 6,
+          "minutes": 50,
+          "prereqs": [
+            "影响定价的因素与定价方法"
+          ]
+        },
+        {
+          "chapter": "第7章 渠道策略",
+          "title": "分销渠道的类型与设计",
+          "summary": "能区分直接与间接、长渠道与短渠道，按覆盖、成本与服务要求设计渠道结构并判断冲突来源。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 4.4,
+          "minutes": 45,
+          "prereqs": []
+        },
+        {
+          "chapter": "第7章 渠道策略",
+          "title": "分销渠道冲突与管理",
+          "summary": "能区分水平、垂直与多渠道冲突，说明窜货、价格倒挂的成因以及协调与激励的管理办法。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 2.6,
+          "minutes": 30,
+          "prereqs": [
+            "分销渠道的类型与设计"
+          ]
+        },
+        {
+          "chapter": "第8章 促销策略",
+          "title": "促销组合与整合营销传播",
+          "summary": "能说明广告、人员推销、营业推广、公共关系与直复营销的分工，按目标设计整合传播方案。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 6.5,
+          "minutes": 65,
+          "prereqs": [
+            "分销渠道的类型与设计"
+          ]
+        },
+        {
+          "chapter": "第8章 促销策略",
+          "title": "广告与人员推销的运用",
+          "summary": "能按接触面与说服力比较广告与人员推销，判断媒体选择与推销队伍规模的主要决定因素。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 4.4,
+          "minutes": 45,
+          "prereqs": [
+            "促销组合与整合营销传播"
+          ]
+        },
+        {
+          "chapter": "第8章 促销策略",
+          "title": "营业推广与公共关系",
+          "summary": "能列举折扣、赠品与试用等营业推广形式，说明公共关系在塑造形象与化解危机中承担的作用。",
+          "importance": 1,
+          "difficulty": 2,
+          "weight": 3.1,
+          "minutes": 35,
+          "prereqs": [
+            "促销组合与整合营销传播"
+          ]
+        },
+        {
+          "chapter": "第9章 营销组织与控制",
+          "title": "营销计划与营销控制",
+          "summary": "能写出营销目标、策略、行动方案与预算的框架，用年度计划控制与盈利能力控制检查执行偏差。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 4.4,
+          "minutes": 50,
+          "prereqs": [
+            "营销观念的演变与比较"
+          ]
+        },
+        {
+          "chapter": "第9章 营销组织与控制",
+          "title": "数字营销与社交媒体运营",
+          "summary": "能说明搜索、内容、社交与私域运营的手法，判断投放数据中曝光、点击与转化之间的递进关系。",
+          "importance": 1,
+          "difficulty": 2,
+          "weight": 3.1,
+          "minutes": 40,
+          "prereqs": [
+            "促销组合与整合营销传播"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "酒店人力资源管理",
+      "points": [
+        {
+          "chapter": "第1章 人力资源管理导论",
+          "title": "人力资源管理的职能与角色",
+          "summary": "能说明选人、育人、用人、留人四项职能，判断人力资源部在业务部门中承担的支持与管控角色。",
+          "importance": 2,
+          "difficulty": 1,
+          "weight": 4.5,
+          "minutes": 30,
+          "prereqs": []
+        },
+        {
+          "chapter": "第1章 人力资源管理导论",
+          "title": "酒店人力资源的特点",
+          "summary": "能说明酒店用工密集、人员流动率高、技能门槛差异大的特点，分析其对排班与培训工作的影响。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 3,
+          "minutes": 30,
+          "prereqs": [
+            "人力资源管理的职能与角色"
+          ]
+        },
+        {
+          "chapter": "第2章 工作分析与岗位设计",
+          "title": "工作分析的方法与流程",
+          "summary": "能用观察、访谈、问卷与工作日志法收集岗位信息，按准备、调查、整理与成文四步完成工作分析。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 6.9,
+          "minutes": 55,
+          "prereqs": []
+        },
+        {
+          "chapter": "第2章 工作分析与岗位设计",
+          "title": "岗位说明书的编制",
+          "summary": "能写出岗位标识、职责、权限、协作关系与任职条件五部分，判断条目是否具体、可考核、可落地。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 6.9,
+          "minutes": 50,
+          "prereqs": [
+            "工作分析的方法与流程"
+          ]
+        },
+        {
+          "chapter": "第3章 人力资源规划与招聘",
+          "title": "人力资源需求预测方法",
+          "summary": "能比较经验判断、比率分析、趋势外推与工作负荷法，按业务量测算各部门的用人需求数量。",
+          "importance": 2,
+          "difficulty": 3,
+          "weight": 5.6,
+          "minutes": 60,
+          "prereqs": [
+            "人力资源管理的职能与角色"
+          ]
+        },
+        {
+          "chapter": "第3章 人力资源规划与招聘",
+          "title": "招聘渠道的选择与评估",
+          "summary": "能比较内部晋升、校园招聘、网络招聘与劳务派遣的时效与成本，判断渠道组合是否匹配岗位层级。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5,
+          "minutes": 45,
+          "prereqs": [
+            "人力资源需求预测方法"
+          ]
+        },
+        {
+          "chapter": "第4章 甄选与录用",
+          "title": "面试的组织与提问技巧",
+          "summary": "能设计结构化面试提纲，运用行为性与情景性提问追问细节，判断回答中的矛盾、夸大与回避。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 6.9,
+          "minutes": 55,
+          "prereqs": [
+            "岗位说明书的编制"
+          ]
+        },
+        {
+          "chapter": "第4章 甄选与录用",
+          "title": "人员甄选的方法与效度",
+          "summary": "能说明笔试、面试、评价中心与背景调查各自适用的岗位，判断测评工具的信度与效度高低。",
+          "importance": 2,
+          "difficulty": 3,
+          "weight": 5.6,
+          "minutes": 60,
+          "prereqs": [
+            "面试的组织与提问技巧"
+          ]
+        },
+        {
+          "chapter": "第5章 培训与开发",
+          "title": "培训需求分析与培训计划",
+          "summary": "能从组织、任务与人员三个层次分析培训需求，编制课程、师资、时间与经费的年度培训计划。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5,
+          "minutes": 50,
+          "prereqs": [
+            "工作分析的方法与流程"
+          ]
+        },
+        {
+          "chapter": "第5章 培训与开发",
+          "title": "培训方法与培训效果评估",
+          "summary": "能比较讲授、示范、角色扮演与在岗带教的效果，用反应、学习、行为与结果四层次评估培训。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5,
+          "minutes": 50,
+          "prereqs": [
+            "培训需求分析与培训计划"
+          ]
+        },
+        {
+          "chapter": "第6章 绩效管理",
+          "title": "绩效指标与考核方法",
+          "summary": "能把岗位职责转化为可量化指标，比较排序法、关键事件法与目标管理的适用场景与常见偏差。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 7.3,
+          "minutes": 70,
+          "prereqs": [
+            "岗位说明书的编制"
+          ]
+        },
+        {
+          "chapter": "第6章 绩效管理",
+          "title": "绩效考核面谈与结果应用",
+          "summary": "能按准备、反馈、倾听与达成共识的步骤开展考核面谈，说明结果在调薪、晋升与培训中的用途。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5,
+          "minutes": 45,
+          "prereqs": [
+            "绩效指标与考核方法"
+          ]
+        },
+        {
+          "chapter": "第7章 薪酬与福利管理",
+          "title": "薪酬结构与薪酬水平确定",
+          "summary": "能说明基本工资、绩效工资、津贴与福利的构成，结合岗位价值与市场分位确定各岗位薪酬水平。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 6.9,
+          "minutes": 55,
+          "prereqs": []
+        },
+        {
+          "chapter": "第7章 薪酬与福利管理",
+          "title": "福利设计与激励性薪酬",
+          "summary": "能区分法定福利与企业自定福利，说明奖金、提成与长期激励在酒店一线与骨干岗位中的设计要点。",
+          "importance": 1,
+          "difficulty": 2,
+          "weight": 3.5,
+          "minutes": 40,
+          "prereqs": [
+            "薪酬结构与薪酬水平确定"
+          ]
+        },
+        {
+          "chapter": "第8章 劳动关系与员工关系",
+          "title": "劳动合同的订立与解除",
+          "summary": "能说明合同订立的必备条款与试用期约定，判断协商解除、过失解除与经济补偿的适用情形。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 6.9,
+          "minutes": 50,
+          "prereqs": []
+        },
+        {
+          "chapter": "第8章 劳动关系与员工关系",
+          "title": "员工流失原因与留人对策",
+          "summary": "能从薪酬、晋升、工作强度与管理方式分析流失原因，提出针对一线员工与骨干的不同留人措施。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 6.9,
+          "minutes": 50,
+          "prereqs": [
+            "薪酬结构与薪酬水平确定"
+          ]
+        },
+        {
+          "chapter": "第9章 职业生涯与离职管理",
+          "title": "职业生涯规划与梯队建设",
+          "summary": "能说明管理通道与专业通道的双通道设计以及继任者计划，判断关键岗位人才梯队是否形成。",
+          "importance": 1,
+          "difficulty": 2,
+          "weight": 3.5,
+          "minutes": 40,
+          "prereqs": [
+            "劳动合同的订立与解除"
+          ]
+        },
+        {
+          "chapter": "第9章 职业生涯与离职管理",
+          "title": "离职面谈与离职率分析",
+          "summary": "能设计离职面谈提纲收集真实原因，按部门与工龄段计算离职率并判断异常波动的来源与对策。",
+          "importance": 2,
+          "difficulty": 3,
+          "weight": 5.6,
+          "minutes": 60,
+          "prereqs": [
+            "劳动合同的订立与解除"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "酒店财务管理",
+      "points": [
+        {
+          "chapter": "第1章 财务管理目标与组织",
+          "title": "财务管理目标与财务关系",
+          "summary": "能比较利润最大化、股东财富最大化与企业价值最大化，说明酒店与债权人、员工和政府之间的财务关系。",
+          "importance": 2,
+          "difficulty": 1,
+          "weight": 4,
+          "minutes": 30,
+          "prereqs": []
+        },
+        {
+          "chapter": "第1章 财务管理目标与组织",
+          "title": "酒店财务管理的组织与制度",
+          "summary": "能说明财务部各岗位的分工与不相容职务分离要求，判断某一笔业务办理是否违反财务制度。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 2.7,
+          "minutes": 30,
+          "prereqs": [
+            "财务管理目标与财务关系"
+          ]
+        },
+        {
+          "chapter": "第2章 财务报表与财务分析",
+          "title": "资产负债表的结构与解读",
+          "summary": "能按资产、负债与所有者权益三部分读表，判断流动资产与流动负债的配比结构是否合理。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 4.5,
+          "minutes": 50,
+          "prereqs": []
+        },
+        {
+          "chapter": "第2章 财务报表与财务分析",
+          "title": "利润表与利润指标分析",
+          "summary": "能按营业收入、营业成本、期间费用与利润的顺序读表，计算营业利润率并解释其变动的来源。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 4.5,
+          "minutes": 50,
+          "prereqs": [
+            "资产负债表的结构与解读"
+          ]
+        },
+        {
+          "chapter": "第3章 资金时间价值",
+          "title": "偿债能力与营运能力指标",
+          "summary": "能计算流动比率、速动比率、资产负债率与存货周转率，据数值判断短期与长期偿债压力大小。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 6.5,
+          "minutes": 70,
+          "prereqs": [
+            "利润表与利润指标分析"
+          ]
+        },
+        {
+          "chapter": "第3章 资金时间价值",
+          "title": "复利终值与现值的计算",
+          "summary": "能运用复利终值系数与现值系数完成单笔资金的折算，判断不同时点上的金额是否具有可比性。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 6.6,
+          "minutes": 75,
+          "prereqs": []
+        },
+        {
+          "chapter": "第3章 资金时间价值",
+          "title": "年金现值的计算与应用",
+          "summary": "能区分普通年金与预付年金，按公式计算年金现值并用于租金、分期付款与设备租赁方案的比较。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 6.6,
+          "minutes": 80,
+          "prereqs": [
+            "复利终值与现值的计算"
+          ]
+        },
+        {
+          "chapter": "第4章 筹资管理",
+          "title": "筹资渠道与筹资方式比较",
+          "summary": "能比较银行借款、债券、融资租赁与股权筹资的成本与风险，判断酒店扩张时可用的筹资组合。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 4.5,
+          "minutes": 50,
+          "prereqs": []
+        },
+        {
+          "chapter": "第4章 筹资管理",
+          "title": "资本成本与财务杠杆",
+          "summary": "能计算债务成本与加权平均资本成本，说明财务杠杆对每股收益与财务风险产生的双向影响。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 6.6,
+          "minutes": 75,
+          "prereqs": [
+            "筹资渠道与筹资方式比较"
+          ]
+        },
+        {
+          "chapter": "第5章 投资与固定资产管理",
+          "title": "固定资产折旧方法",
+          "summary": "能比较直线法、工作量法与双倍余额递减法的计提差异，判断折旧方法选择对利润与税负的影响。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 4.5,
+          "minutes": 50,
+          "prereqs": []
+        },
+        {
+          "chapter": "第5章 投资与固定资产管理",
+          "title": "投资项目的现金流量估算",
+          "summary": "能区分初始、营业与终结三类现金流量，说明沉没成本与机会成本在估算中的处理原则与影响。",
+          "importance": 2,
+          "difficulty": 3,
+          "weight": 5,
+          "minutes": 65,
+          "prereqs": [
+            "复利终值与现值的计算"
+          ]
+        },
+        {
+          "chapter": "第6章 营运资金管理",
+          "title": "现金持有与应收账款管理",
+          "summary": "能说明最佳现金持有量的考虑因素，判断应收账款账龄与信用政策松紧对资金占用的影响。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 4.5,
+          "minutes": 45,
+          "prereqs": []
+        },
+        {
+          "chapter": "第6章 营运资金管理",
+          "title": "存货采购与储备控制",
+          "summary": "能按经济订货批量的思路权衡订货成本与储存成本，判断原料储备定额与保质期约束之间的关系。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 4.5,
+          "minutes": 45,
+          "prereqs": [
+            "现金持有与应收账款管理"
+          ]
+        },
+        {
+          "chapter": "第7章 成本费用控制",
+          "title": "餐饮成本的归集与控制",
+          "summary": "能按原料、人工与能耗归集餐饮成本，用标准成本与实际成本的差异查找浪费与损耗的具体环节。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 6.1,
+          "minutes": 55,
+          "prereqs": []
+        },
+        {
+          "chapter": "第7章 成本费用控制",
+          "title": "费用预算与费用差异分析",
+          "summary": "能编制部门费用预算，按数量差异与价格差异分解实际与预算的偏差并判断差异的责任归属。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 4.5,
+          "minutes": 50,
+          "prereqs": [
+            "餐饮成本的归集与控制"
+          ]
+        },
+        {
+          "chapter": "第8章 收入与利润管理",
+          "title": "客房收入的确认与稽核",
+          "summary": "能说明客房收入的确认时点与夜间稽核的作用，判断房费过账、调账与逃账时可用的核查线索。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 6.1,
+          "minutes": 50,
+          "prereqs": [
+            "利润表与利润指标分析"
+          ]
+        },
+        {
+          "chapter": "第8章 收入与利润管理",
+          "title": "利润分配与留存收益",
+          "summary": "能说明利润总额、所得税与净利润的换算关系，判断盈余公积计提与股利分配的顺序与限制。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 2.7,
+          "minutes": 30,
+          "prereqs": [
+            "利润表与利润指标分析"
+          ]
+        },
+        {
+          "chapter": "第9章 预算管理与内部控制",
+          "title": "预算编制的方法与流程",
+          "summary": "能比较固定预算、弹性预算与零基预算的适用条件，按上下结合的程序编制酒店的年度经营预算。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 6.6,
+          "minutes": 70,
+          "prereqs": [
+            "费用预算与费用差异分析"
+          ]
+        },
+        {
+          "chapter": "第9章 预算管理与内部控制",
+          "title": "内部控制与财务稽核要点",
+          "summary": "能指出采购、验收、付款与收款环节的不相容职务，判断内部控制的关键控制点是否缺失。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 4.5,
+          "minutes": 50,
+          "prereqs": [
+            "预算编制的方法与流程"
+          ]
+        },
+        {
+          "chapter": "第9章 预算管理与内部控制",
+          "title": "酒店经营指标与财务报表衔接",
+          "summary": "能把出租率、平均房价与餐饮收入对应到利润表项目，判断报表数据与经营实际之间出现的偏差。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 4.5,
+          "minutes": 45,
+          "prereqs": [
+            "利润表与利润指标分析"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "酒店收益管理",
+      "points": [
+        {
+          "chapter": "第1章 收益管理基本原理",
+          "title": "收益管理的核心概念与适用条件",
+          "summary": "能说明收益管理以有限库存换取最大收入的思路，判断酒店在产品易逝、需求波动时是否具备适用条件。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 7.9,
+          "minutes": 55,
+          "prereqs": []
+        },
+        {
+          "chapter": "第1章 收益管理基本原理",
+          "title": "收益管理在酒店的实施步骤",
+          "summary": "能按数据采集、需求预测、定价、库存控制与效果评估的顺序说明实施步骤，指出每一步的产出。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5.7,
+          "minutes": 50,
+          "prereqs": [
+            "收益管理的核心概念与适用条件"
+          ]
+        },
+        {
+          "chapter": "第2章 客房需求预测",
+          "title": "需求预测的数据来源与方法",
+          "summary": "能说明历史入住、预订进度、竞品价格与事件日历等数据来源，比较移动平均与回归预测的精度。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 7.9,
+          "minutes": 55,
+          "prereqs": [
+            "收益管理在酒店的实施步骤"
+          ]
+        },
+        {
+          "chapter": "第2章 客房需求预测",
+          "title": "预测误差的衡量与修正",
+          "summary": "能计算平均绝对百分比误差判断预测精度，说明剔除异常值与事件冲击后重新拟合的修正做法。",
+          "importance": 2,
+          "difficulty": 3,
+          "weight": 6.4,
+          "minutes": 65,
+          "prereqs": [
+            "需求预测的数据来源与方法"
+          ]
+        },
+        {
+          "chapter": "第3章 差别定价与价格体系",
+          "title": "差别定价与价格栅栏",
+          "summary": "能说明按客源、时间与预订渠道差别定价的依据，判断价格栅栏能否有效阻止客源之间的套利。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5.7,
+          "minutes": 50,
+          "prereqs": [
+            "收益管理的核心概念与适用条件"
+          ]
+        },
+        {
+          "chapter": "第3章 差别定价与价格体系",
+          "title": "房价体系与价格一致性",
+          "summary": "能说明门市价、协议价、团队价与包价之间的关系，判断渠道价格倒挂带来的信誉与利润风险。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5.7,
+          "minutes": 45,
+          "prereqs": [
+            "差别定价与价格栅栏"
+          ]
+        },
+        {
+          "chapter": "第4章 库存与客房分配",
+          "title": "客房库存的分类与控制",
+          "summary": "能区分可售房、保留房与封闭房，说明按需求强度调整库存分配比例时的判断依据与审批要求。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 7.9,
+          "minutes": 50,
+          "prereqs": [
+            "房价体系与价格一致性"
+          ]
+        },
+        {
+          "chapter": "第4章 库存与客房分配",
+          "title": "升档与客房超售的分配决策",
+          "summary": "能在满房时比较升档、拒绝与转送他店三种处置的得失，判断应优先升级哪类客人与订单。",
+          "importance": 2,
+          "difficulty": 3,
+          "weight": 6.4,
+          "minutes": 60,
+          "prereqs": [
+            "客房库存的分类与控制"
+          ]
+        },
+        {
+          "chapter": "第5章 超额预订管理",
+          "title": "超额预订量的确定",
+          "summary": "能结合取消率、失约率与提前离店情况测算可超订房量，并判断超订上限对应的风险边界。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 8.4,
+          "minutes": 75,
+          "prereqs": [
+            "需求预测的数据来源与方法"
+          ]
+        },
+        {
+          "chapter": "第5章 超额预订管理",
+          "title": "超订失误的补救措施",
+          "summary": "能按致歉、安排替代住宿、承担差价与后续补偿的顺序补救超订失误，判断责任与成本的分担。",
+          "importance": 1,
+          "difficulty": 2,
+          "weight": 4,
+          "minutes": 45,
+          "prereqs": [
+            "超额预订量的确定"
+          ]
+        },
+        {
+          "chapter": "第6章 渠道与分销管理",
+          "title": "分销渠道结构与佣金比较",
+          "summary": "能列出直连、批发商、在线旅行社与全球分销系统等渠道，按佣金、客源质量与结算周期比较优劣。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5.7,
+          "minutes": 50,
+          "prereqs": []
+        },
+        {
+          "chapter": "第6章 渠道与分销管理",
+          "title": "直销与分销渠道的平衡",
+          "summary": "能说明会员体系、官网直订与平台流量之间的取舍，判断渠道结构失衡对利润与定价权的侵蚀。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 7.9,
+          "minutes": 50,
+          "prereqs": [
+            "分销渠道结构与佣金比较"
+          ]
+        },
+        {
+          "chapter": "第7章 收益指标与报表分析",
+          "title": "RevPAR 的含义与计算方法",
+          "summary": "能由出租率与平均房价推导每间可售房收入，说明该指标在比较不同规模酒店时的适用与局限。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 8.5,
+          "minutes": 70,
+          "prereqs": []
+        },
+        {
+          "chapter": "第7章 收益指标与报表分析",
+          "title": "收益管理报表的编读",
+          "summary": "能读懂预订进度表、竞争群对比表与渠道贡献表，判断收入缺口主要出现在出租率还是房价上。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 3.4,
+          "minutes": 20,
+          "prereqs": [
+            "RevPAR 的含义与计算方法"
+          ]
+        },
+        {
+          "chapter": "第8章 收益管理组织与系统",
+          "title": "收益管理会议与部门协同",
+          "summary": "能说明收益管理例会的参会部门与固定议题，判断销售、前厅与餐饮在执行价格策略时的协同要点。",
+          "importance": 2,
+          "difficulty": 1,
+          "weight": 5.1,
+          "minutes": 30,
+          "prereqs": [
+            "收益管理在酒店的实施步骤"
+          ]
+        },
+        {
+          "chapter": "第8章 收益管理组织与系统",
+          "title": "收益管理系统的应用与局限",
+          "summary": "能说明系统在数据整合与自动定价上的作用，指出历史数据不足与人工经验判断不可替代的原因。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 3.4,
+          "minutes": 25,
+          "prereqs": [
+            "收益管理在酒店的实施步骤"
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,821 @@
+{
+  "college": "美术设计与建筑学院",
+  "major": "视觉传达设计",
+  "batch": 2,
+  "courses": [
+    {
+      "name": "包装设计",
+      "points": [
+        {
+          "chapter": "第1章 包装的功能与分类",
+          "title": "包装的三项基本功能",
+          "summary": "能说出保护商品、便于流通与促进销售三项功能，并判断一件包装在哪一项上失效，说明失效带来的后果。",
+          "importance": 3,
+          "difficulty": 1,
+          "weight": 9.0,
+          "minutes": 30,
+          "prereqs": []
+        },
+        {
+          "chapter": "第1章 包装的功能与分类",
+          "title": "销售包装与运输包装的分野",
+          "summary": "能从流通环节、承压要求与信息内容区分两类包装，为一件易碎商品指出两层包装各自承担的任务。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 6.0,
+          "minutes": 45,
+          "prereqs": [
+            "包装的三项基本功能"
+          ]
+        },
+        {
+          "chapter": "第1章 包装的功能与分类",
+          "title": "按形态与材料划分包装类型",
+          "summary": "能按盒、袋、瓶、罐等形态与纸、塑、金属等材料归类包装，说明各类容器的适用场景与限制条件。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 3.5,
+          "minutes": 25,
+          "prereqs": []
+        },
+        {
+          "chapter": "第2章 包装材料与结构形态",
+          "title": "纸盒结构的基本类型",
+          "summary": "能区分管式盒、盘式盒与异型盒的成型方式，判断一张刀版图折叠后的成型效果，指出问题所在。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 6.0,
+          "minutes": 55,
+          "prereqs": [
+            "按形态与材料划分包装类型"
+          ]
+        },
+        {
+          "chapter": "第2章 包装材料与结构形态",
+          "title": "包装结构与承压强度的关系",
+          "summary": "能说明瓦楞方向、摇盖结构与纸板克重如何影响堆码承压，并针对堆码塌陷提出结构修改方向。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 8.5,
+          "minutes": 75,
+          "prereqs": [
+            "纸盒结构的基本类型"
+          ]
+        },
+        {
+          "chapter": "第2章 包装材料与结构形态",
+          "title": "包装材料的阻隔性能选择",
+          "summary": "能按内容物的避光、防潮与防氧化要求选择纸、塑、铝等材料，说明单一材料不足时如何做复合。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5.5,
+          "minutes": 55,
+          "prereqs": []
+        },
+        {
+          "chapter": "第3章 包装的视觉要素与信息层级",
+          "title": "包装主展示面的信息编排",
+          "summary": "能划分主展示面的品牌、品类、卖点与法规信息层级，使消费者在短时间接触内完成识别与比较。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 8.5,
+          "minutes": 50,
+          "prereqs": []
+        },
+        {
+          "chapter": "第3章 包装的视觉要素与信息层级",
+          "title": "包装色彩的货架辨识度",
+          "summary": "能按竞品货架环境设定主色，判断当前配色是否与同类撞色或淹没在背景中，并给出调整方案。",
+          "importance": 2,
+          "difficulty": 3,
+          "weight": 5.5,
+          "minutes": 65,
+          "prereqs": [
+            "包装主展示面的信息编排"
+          ]
+        },
+        {
+          "chapter": "第3章 包装的视觉要素与信息层级",
+          "title": "包装图形的写实与抽象处理",
+          "summary": "能比较写实摄影与抽象图形在传达食欲感与品质感上的差别，说明不同品类更适合选用哪一种。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 3.5,
+          "minutes": 30,
+          "prereqs": [
+            "包装主展示面的信息编排"
+          ]
+        },
+        {
+          "chapter": "第4章 包装定位与系列化设计",
+          "title": "包装定位与目标人群匹配",
+          "summary": "能依据售价、渠道与目标人群设定包装的档次与调性，指出样本包装与既定定位不符的具体表现。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5.5,
+          "minutes": 50,
+          "prereqs": []
+        },
+        {
+          "chapter": "第4章 包装定位与系列化设计",
+          "title": "系列包装的统一与区分",
+          "summary": "能在一个系列中固定版式与图形规则，用色彩或主图区分规格，使产品并排时同族而各具身份。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 8.0,
+          "minutes": 70,
+          "prereqs": [
+            "包装定位与目标人群匹配"
+          ]
+        },
+        {
+          "chapter": "第4章 包装定位与系列化设计",
+          "title": "包装的文字信息与法规要求",
+          "summary": "能列出品名、配料、净含量与生产信息等必备内容，判断一款包装标签是否缺少法定标示项目。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 3.5,
+          "minutes": 40,
+          "prereqs": [
+            "包装定位与目标人群匹配"
+          ]
+        },
+        {
+          "chapter": "第5章 包装与使用体验",
+          "title": "包装开启体验与使用便利",
+          "summary": "能分析撕口、拉链与倾倒口对使用体验的影响，指出老年人与儿童操作时可能出现的障碍。",
+          "importance": 1,
+          "difficulty": 2,
+          "weight": 3.0,
+          "minutes": 45,
+          "prereqs": []
+        },
+        {
+          "chapter": "第5章 包装与使用体验",
+          "title": "礼品包装的价值感知塑造",
+          "summary": "能通过材质、开启步骤与内衬结构提升礼品的仪式感，判断过度包装在成本与观感上的失衡点。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 3.0,
+          "minutes": 30,
+          "prereqs": [
+            "包装开启体验与使用便利"
+          ]
+        },
+        {
+          "chapter": "第6章 绿色包装与法规约束",
+          "title": "减量化与可回收设计策略",
+          "summary": "能通过减少层数、单一材质与可拆解结构降低包装环境负担，说明哪一处改动对回收环节最有效。",
+          "importance": 2,
+          "difficulty": 3,
+          "weight": 5.5,
+          "minutes": 65,
+          "prereqs": []
+        },
+        {
+          "chapter": "第6章 绿色包装与法规约束",
+          "title": "包装与限塑限包政策的衔接",
+          "summary": "能识别过度包装与不可降解材料带来的合规风险，并按层数、空隙率与材质要求调整方案。",
+          "importance": 2,
+          "difficulty": 1,
+          "weight": 5.5,
+          "minutes": 40,
+          "prereqs": [
+            "减量化与可回收设计策略"
+          ]
+        },
+        {
+          "chapter": "第7章 包装设计流程与印后工艺",
+          "title": "包装设计流程与打样验证",
+          "summary": "能按需求确认、结构设计、视觉设计、打样与量产五步推进项目，说明打样环节需要验证哪些项目。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5.0,
+          "minutes": 55,
+          "prereqs": []
+        },
+        {
+          "chapter": "第7章 包装设计流程与印后工艺",
+          "title": "印后工艺与成本权衡",
+          "summary": "能比较烫印、击凸、上光与覆膜在观感提升与成本工期上的差异，为预算有限的方案做出取舍。",
+          "importance": 2,
+          "difficulty": 3,
+          "weight": 5.0,
+          "minutes": 80,
+          "prereqs": [
+            "包装设计流程与打样验证"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "文化创意产品设计",
+      "points": [
+        {
+          "chapter": "第1章 文化创意产品的概念与边界",
+          "title": "文创产品的三层价值构成",
+          "summary": "能说出实用价值、审美价值与文化叙事价值三个层面，判断一件商品属于文创还是普通日用品。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 9.0,
+          "minutes": 50,
+          "prereqs": []
+        },
+        {
+          "chapter": "第1章 文化创意产品的概念与边界",
+          "title": "文创与旅游纪念品的区别",
+          "summary": "能从设计完成度与叙事深度区分两者，指出仅贴印图案的纪念品为何难以形成持续的购买动机。",
+          "importance": 2,
+          "difficulty": 1,
+          "weight": 6.0,
+          "minutes": 35,
+          "prereqs": []
+        },
+        {
+          "chapter": "第1章 文化创意产品的概念与边界",
+          "title": "文创产品的知识产权边界",
+          "summary": "能说明文物图像、民间纹样与名人形象在使用上的授权要求，判断一款产品是否存在越界风险。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 3.5,
+          "minutes": 30,
+          "prereqs": []
+        },
+        {
+          "chapter": "第2章 文化资源的提取与转译",
+          "title": "文化符号的提取与简化",
+          "summary": "能从建筑、器物或纹样中提取特征线并简化到可生产的程度，保留让人一眼认出的识别线索。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 8.5,
+          "minutes": 55,
+          "prereqs": [
+            "文创产品的三层价值构成"
+          ]
+        },
+        {
+          "chapter": "第2章 文化资源的提取与转译",
+          "title": "文化元素的功能化转译",
+          "summary": "能把纹样或造型转化为结构、开合方式或使用动作，使文化不再只是表面图案，而参与产品功能。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 8.5,
+          "minutes": 75,
+          "prereqs": [
+            "文化符号的提取与简化"
+          ]
+        },
+        {
+          "chapter": "第2章 文化资源的提取与转译",
+          "title": "地域文化的差异化选题",
+          "summary": "能比较同类题材在各地表述上的差异，选题时避开已被反复使用的形象，形成可辨识的地方语言。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 6.0,
+          "minutes": 50,
+          "prereqs": []
+        },
+        {
+          "chapter": "第3章 文化符号的造型转化",
+          "title": "文创产品的比例与体量控制",
+          "summary": "能按携带方式与放置场景确定产品尺寸，判断现有体量在包装、运输与陈列上是否带来额外成本。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5.5,
+          "minutes": 50,
+          "prereqs": []
+        },
+        {
+          "chapter": "第3章 文化符号的造型转化",
+          "title": "传统器型的现代重构",
+          "summary": "能保留器物的轮廓与比例特征，替换结构与表面处理以适应现代使用，使其可用而非仅供观看。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5.5,
+          "minutes": 55,
+          "prereqs": [
+            "文创产品的比例与体量控制"
+          ]
+        },
+        {
+          "chapter": "第3章 文化符号的造型转化",
+          "title": "色彩系统的文化指向",
+          "summary": "能说明不同色彩在特定文化语境中的含义，判断产品取色是否与目标人群的认知习惯相符。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 3.5,
+          "minutes": 30,
+          "prereqs": []
+        },
+        {
+          "chapter": "第4章 材料工艺与成本结构",
+          "title": "材料选择与手工质感表达",
+          "summary": "能按叙事需要选择陶、竹、纸或织物等材料，说明肌理如何暗示产地与工艺传统，并指出量产风险。",
+          "importance": 2,
+          "difficulty": 3,
+          "weight": 5.5,
+          "minutes": 65,
+          "prereqs": []
+        },
+        {
+          "chapter": "第4章 材料工艺与成本结构",
+          "title": "传统工艺的量产化改造",
+          "summary": "能识别手工环节中必须保留与可以机械替代的工序，在效率与质感之间给出可行的工序分工方案。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 8.0,
+          "minutes": 80,
+          "prereqs": [
+            "材料选择与手工质感表达"
+          ]
+        },
+        {
+          "chapter": "第4章 材料工艺与成本结构",
+          "title": "文创产品的成本结构核算",
+          "summary": "能拆解材料、开模、人工与包装四项成本，判断定价区间是否覆盖渠道折扣之后仍然留有余量。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 3.5,
+          "minutes": 40,
+          "prereqs": [
+            "传统工艺的量产化改造"
+          ]
+        },
+        {
+          "chapter": "第5章 使用体验与情感化设计",
+          "title": "开箱仪式与情感化触点",
+          "summary": "能列出拆封、把玩与收纳三个环节中的情感触点，判断其中哪一处最值得投入设计资源，并说明理由。",
+          "importance": 2,
+          "difficulty": 3,
+          "weight": 5.5,
+          "minutes": 65,
+          "prereqs": []
+        },
+        {
+          "chapter": "第5章 使用体验与情感化设计",
+          "title": "文创产品的可玩性与互动",
+          "summary": "能在产品中加入拼装、转动或书写的互动方式，判断互动幅度是否与目标人群的操作能力匹配。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 3.0,
+          "minutes": 30,
+          "prereqs": [
+            "开箱仪式与情感化触点"
+          ]
+        },
+        {
+          "chapter": "第6章 系列开发与形象延展",
+          "title": "系列开发的题材延展",
+          "summary": "能围绕同一文化母题拆分出多个品类，使不同产品共用语法而各自成立，不沦为同图换物。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5.5,
+          "minutes": 55,
+          "prereqs": []
+        },
+        {
+          "chapter": "第6章 系列开发与形象延展",
+          "title": "形象角色的延展一致性",
+          "summary": "能固定角色的比例、五官与动作习惯，使其在不同媒介与尺寸下保持同一身份，不因延展而漂移。",
+          "importance": 2,
+          "difficulty": 3,
+          "weight": 5.0,
+          "minutes": 70,
+          "prereqs": [
+            "系列开发的题材延展"
+          ]
+        },
+        {
+          "chapter": "第7章 文创开发流程与市场验证",
+          "title": "文创开发流程与打样验证",
+          "summary": "能按选题、概念、打样、试销与量产推进项目，说明试销阶段需要收集哪几类可量化的反馈。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5.0,
+          "minutes": 50,
+          "prereqs": []
+        },
+        {
+          "chapter": "第7章 文创开发流程与市场验证",
+          "title": "文创产品的渠道与陈列适配",
+          "summary": "能按博物馆店、书店与线上渠道的陈列条件调整包装与展示方式，指出最容易出错的规格项目。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 3.0,
+          "minutes": 30,
+          "prereqs": [
+            "文创开发流程与打样验证"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "标志设计",
+      "points": [
+        {
+          "chapter": "第1章 标志的功能与法律属性",
+          "title": "标志的识别功能与信息压缩",
+          "summary": "能说明标志用极简形式承载品牌身份，判断一枚标志在缩小、远观与单色条件下是否仍可识别。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 9.0,
+          "minutes": 50,
+          "prereqs": []
+        },
+        {
+          "chapter": "第1章 标志的功能与法律属性",
+          "title": "标志与商标的法律区别",
+          "summary": "能从注册状态与权利范围区分标志与注册商标，说明未注册商标在实际使用中可能遇到的约束。",
+          "importance": 2,
+          "difficulty": 1,
+          "weight": 6.0,
+          "minutes": 30,
+          "prereqs": []
+        },
+        {
+          "chapter": "第2章 标志的类型与构成",
+          "title": "文字标志与图形标志的类型",
+          "summary": "能按字标、图形标与组合标归类现有标志，为给定品牌名选择更合适的类型并说明判断依据。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 6.0,
+          "minutes": 45,
+          "prereqs": []
+        },
+        {
+          "chapter": "第2章 标志的类型与构成",
+          "title": "具象与抽象图形的选择",
+          "summary": "能比较具象写实与抽象几何在记忆度与延展性上的差别，判断抽象图形是否已丢掉必要的识别线索。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5.5,
+          "minutes": 50,
+          "prereqs": [
+            "文字标志与图形标志的类型"
+          ]
+        },
+        {
+          "chapter": "第2章 标志的类型与构成",
+          "title": "标志的象征与隐喻手法",
+          "summary": "能说明双关、首字母与行业象征三类手法的作用机制，识别一枚标志实际使用了其中哪一种。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 3.5,
+          "minutes": 35,
+          "prereqs": [
+            "文字标志与图形标志的类型"
+          ]
+        },
+        {
+          "chapter": "第3章 标志的创意方法",
+          "title": "标志创意的关键词提炼",
+          "summary": "能从品牌描述中提炼三到五个关键词，说明哪个词应转化为造型内核，其余作为辅助约束条件。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 8.5,
+          "minutes": 65,
+          "prereqs": []
+        },
+        {
+          "chapter": "第3章 标志的创意方法",
+          "title": "负空间与共用形的运用",
+          "summary": "能在标志中安排负形构成第二含义，使图形与含义互不遮盖，第一眼仍读作主体形态而非两可图形。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 8.5,
+          "minutes": 70,
+          "prereqs": [
+            "标志创意的关键词提炼"
+          ]
+        },
+        {
+          "chapter": "第3章 标志的创意方法",
+          "title": "标志草图的推演与筛选",
+          "summary": "能围绕同一概念产出多轮草图，用识别度、独特性与制作可行性三轮筛除，说明保留稿的理由。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5.5,
+          "minutes": 55,
+          "prereqs": [
+            "标志创意的关键词提炼"
+          ]
+        },
+        {
+          "chapter": "第4章 标志的造型与几何",
+          "title": "标志的几何作图与比例",
+          "summary": "能借助圆、方、三角与网格重建标志骨架，说明曲率与切点如何决定形的稳定程度与锐利程度。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5.5,
+          "minutes": 55,
+          "prereqs": []
+        },
+        {
+          "chapter": "第4章 标志的造型与几何",
+          "title": "标志的视觉平衡与重心",
+          "summary": "能判断标志在正方形与圆形载体内是否偏移，通过微调粗细与留白使视觉重心落到中心位置。",
+          "importance": 1,
+          "difficulty": 2,
+          "weight": 3.5,
+          "minutes": 50,
+          "prereqs": [
+            "标志的几何作图与比例"
+          ]
+        },
+        {
+          "chapter": "第4章 标志的造型与几何",
+          "title": "标志的最小尺寸与线宽",
+          "summary": "能按小尺寸印刷与屏幕显示确定最小线宽，判断细线与锐角在小尺寸下是否糊死或断裂，并给出下限。",
+          "importance": 2,
+          "difficulty": 1,
+          "weight": 5.5,
+          "minutes": 35,
+          "prereqs": [
+            "标志的视觉平衡与重心"
+          ]
+        },
+        {
+          "chapter": "第5章 标志的色彩与标准字",
+          "title": "标志色彩的限定与选择",
+          "summary": "能按行业属性与竞品分布选定主色，说明标志为何通常只用一到两色，并指出多色的应用代价。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 3.5,
+          "minutes": 30,
+          "prereqs": []
+        },
+        {
+          "chapter": "第5章 标志的色彩与标准字",
+          "title": "标准字与标志的比例配合",
+          "summary": "能调整标准字的字距、笔画与重心，使其与图形标志比例协调，并保证小尺寸下笔画不粘连。",
+          "importance": 2,
+          "difficulty": 3,
+          "weight": 5.5,
+          "minutes": 70,
+          "prereqs": [
+            "标志的几何作图与比例"
+          ]
+        },
+        {
+          "chapter": "第5章 标志的色彩与标准字",
+          "title": "标志的单色与反白版本",
+          "summary": "能制作正负两个版本，验证单色与反白时图形仍然成立，说明哪些细节必须在单色版本中修正。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 3.0,
+          "minutes": 40,
+          "prereqs": [
+            "标志色彩的限定与选择"
+          ]
+        },
+        {
+          "chapter": "第6章 标志的制图与使用规范",
+          "title": "标志制图规范与网格标注",
+          "summary": "能绘制标志的比例网格，标出各部件与基准的比例关系，使他人可按图复原而不依赖原始文件。",
+          "importance": 2,
+          "difficulty": 3,
+          "weight": 5.0,
+          "minutes": 65,
+          "prereqs": [
+            "标志的几何作图与比例"
+          ]
+        },
+        {
+          "chapter": "第6章 标志的制图与使用规范",
+          "title": "标志安全空间与禁用示例",
+          "summary": "能划定标志四周的最小安全空间，并列出拉伸、变形与加投影等禁用情形，说明违规使用的后果。",
+          "importance": 2,
+          "difficulty": 1,
+          "weight": 5.0,
+          "minutes": 35,
+          "prereqs": []
+        },
+        {
+          "chapter": "第7章 标志的延展与应用",
+          "title": "标志在不同媒介上的适配",
+          "summary": "能针对门头、屏幕与绣标等媒介调整标志的版式与线宽，说明小尺寸刺绣时最需要简化的部位。",
+          "importance": 1,
+          "difficulty": 2,
+          "weight": 3.0,
+          "minutes": 50,
+          "prereqs": []
+        },
+        {
+          "chapter": "第7章 标志的延展与应用",
+          "title": "标志延展为基础应用系统",
+          "summary": "能把标志延展到名片、包装与导视，使各载体共用同一识别语言，并指出最先失控的应用类型。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 8.0,
+          "minutes": 75,
+          "prereqs": [
+            "标志在不同媒介上的适配"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "品牌系统设计",
+      "points": [
+        {
+          "chapter": "第1章 品牌与品牌系统的构成",
+          "title": "品牌与产品商标的区别",
+          "summary": "能说明品牌是认知与关系的总和，而商标只是法律标识，判断一个企业缺的是产品力还是品牌认知。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 9.0,
+          "minutes": 50,
+          "prereqs": []
+        },
+        {
+          "chapter": "第1章 品牌与品牌系统的构成",
+          "title": "品牌系统的四个构成层",
+          "summary": "能按理念、行为、视觉与传播四层描述品牌系统，指出某一层缺失时出现的具体症状与补救顺序。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 6.0,
+          "minutes": 50,
+          "prereqs": []
+        },
+        {
+          "chapter": "第1章 品牌与品牌系统的构成",
+          "title": "品牌资产的构成维度",
+          "summary": "能说出知名度、联想、感知质量与忠诚度四个维度，判断一次营销动作主要影响其中哪一个。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 3.5,
+          "minutes": 30,
+          "prereqs": []
+        },
+        {
+          "chapter": "第2章 品牌定位与核心价值",
+          "title": "品牌定位的三要素",
+          "summary": "能从目标人群、竞争差异与价值主张三方面写出定位陈述，判断现有定位是否宽泛到难以落地。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 8.5,
+          "minutes": 55,
+          "prereqs": [
+            "品牌系统的四个构成层"
+          ]
+        },
+        {
+          "chapter": "第2章 品牌定位与核心价值",
+          "title": "品牌核心价值的提炼与表述",
+          "summary": "能把企业愿景压缩为一句内外共用的价值主张，剔除口号化与无法被验证的表述，保留可执行立场。",
+          "importance": 2,
+          "difficulty": 3,
+          "weight": 6.0,
+          "minutes": 70,
+          "prereqs": [
+            "品牌定位的三要素"
+          ]
+        },
+        {
+          "chapter": "第2章 品牌定位与核心价值",
+          "title": "差异化定位与竞争坐标",
+          "summary": "能画出两轴竞争坐标，把主要竞品放入其中，找出尚未被占据的位置并判断该位置是否有真实需求。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5.5,
+          "minutes": 55,
+          "prereqs": [
+            "品牌定位的三要素"
+          ]
+        },
+        {
+          "chapter": "第3章 品牌识别系统的要素",
+          "title": "标志字体与组合的锁定",
+          "summary": "能确定标志、标准字与辅助图形的固定组合关系，说明锁定版式的意义与随意重组带来的风险。",
+          "importance": 2,
+          "difficulty": 3,
+          "weight": 5.5,
+          "minutes": 65,
+          "prereqs": []
+        },
+        {
+          "chapter": "第3章 品牌识别系统的要素",
+          "title": "品牌标准色的确立与延展",
+          "summary": "能按行业惯例与竞品分布确定主色与辅助色，说明为何要限定色值并规定色差的容许范围。",
+          "importance": 2,
+          "difficulty": 1,
+          "weight": 5.5,
+          "minutes": 35,
+          "prereqs": []
+        },
+        {
+          "chapter": "第3章 品牌识别系统的要素",
+          "title": "辅助图形系统的生成逻辑",
+          "summary": "能从标志或品牌特征中推导出可无限延展的辅助图形，说明生成规则如何保证多次使用仍统一。",
+          "importance": 2,
+          "difficulty": 3,
+          "weight": 5.5,
+          "minutes": 70,
+          "prereqs": [
+            "标志字体与组合的锁定"
+          ]
+        },
+        {
+          "chapter": "第3章 品牌识别系统的要素",
+          "title": "品牌摄影与图像风格",
+          "summary": "能用构图、光线与色调三项要素概括图像风格，判断一组宣传照是否属于同一品牌的视觉语气。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 3.5,
+          "minutes": 30,
+          "prereqs": []
+        },
+        {
+          "chapter": "第4章 品牌视觉语言的建立",
+          "title": "品牌视觉语言的统一性",
+          "summary": "能在多个应用载体中保持色彩、字体与版式的同一语法，指出当前物料中破坏统一的具体环节。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 8.5,
+          "minutes": 55,
+          "prereqs": [
+            "品牌标准色的确立与延展"
+          ]
+        },
+        {
+          "chapter": "第4章 品牌视觉语言的建立",
+          "title": "品牌语气与文案调性",
+          "summary": "能按人群与场景确定文案的正规程度与句长，使标题、说明与提示语在读感上出自同一品牌。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 3.5,
+          "minutes": 40,
+          "prereqs": []
+        },
+        {
+          "chapter": "第4章 品牌视觉语言的建立",
+          "title": "品牌触点地图的绘制",
+          "summary": "能列出用户从认知到复购经过的触点，标出影响决策最大的三处，说明资源应优先投向哪一环节。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5.5,
+          "minutes": 50,
+          "prereqs": []
+        },
+        {
+          "chapter": "第5章 品牌应用与规范手册",
+          "title": "品牌规范手册的编制",
+          "summary": "能组织标志用法、色彩、字体与版式规范成册，使外部供应商按册执行即可产出合规物料。",
+          "importance": 2,
+          "difficulty": 3,
+          "weight": 5.0,
+          "minutes": 70,
+          "prereqs": [
+            "品牌视觉语言的统一性"
+          ]
+        },
+        {
+          "chapter": "第5章 品牌应用与规范手册",
+          "title": "品牌在多媒介上的适配规则",
+          "summary": "能按屏幕、印刷与空间三类媒介制定尺寸与分辨率规则，指出同一物料跨媒介时最易出错的比例。",
+          "importance": 2,
+          "difficulty": 1,
+          "weight": 5.0,
+          "minutes": 35,
+          "prereqs": [
+            "品牌规范手册的编制"
+          ]
+        },
+        {
+          "chapter": "第6章 品牌传播与触点管理",
+          "title": "品牌传播的内容节奏",
+          "summary": "能按上市、成长与维护阶段安排传播主题，说明每个阶段的内容重点与投放密度存在哪些差别。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 3.0,
+          "minutes": 40,
+          "prereqs": []
+        },
+        {
+          "chapter": "第6章 品牌传播与触点管理",
+          "title": "品牌联名与系统边界",
+          "summary": "能判断一次联名是否与品牌核心价值冲突，说明联名中双方识别要素应如何并置而不互相削弱。",
+          "importance": 1,
+          "difficulty": 2,
+          "weight": 3.0,
+          "minutes": 50,
+          "prereqs": [
+            "品牌传播的内容节奏"
+          ]
+        },
+        {
+          "chapter": "第7章 品牌系统的迭代与更新",
+          "title": "品牌系统的迭代与更新",
+          "summary": "能依据市场反馈判断何时需要升级视觉系统，说明渐进调整与彻底重塑各自的代价与适用条件。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 8.0,
+          "minutes": 80,
+          "prereqs": [
+            "品牌规范手册的编制"
+          ]
+        }
+      ]
+    }
+  ]
+}

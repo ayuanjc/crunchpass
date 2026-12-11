@@ -1,0 +1,900 @@
+{
+  "college": "生命科学学院",
+  "major": "制药工程",
+  "batch": 2,
+  "courses": [
+    {
+      "name": "工业药剂学",
+      "points": [
+        {
+          "chapter": "第1章 药物剂型与制剂分类",
+          "title": "剂型按给药途径的分类",
+          "summary": "能按给药途径与分散系统给剂型分类，判断某一制剂属于哪一类并说明其临床使用场合的差别。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 3,
+          "minutes": 25,
+          "prereqs": []
+        },
+        {
+          "chapter": "第1章 药物剂型与制剂分类",
+          "title": "药典标准的查询与执行",
+          "summary": "能说出药典在药品生产与检验中的地位，按正文与通则的结构找到某制剂的检查项目与限度要求。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 2.5,
+          "minutes": 25,
+          "prereqs": []
+        },
+        {
+          "chapter": "第2章 处方前研究",
+          "title": "药物溶解度与pKa的测定意义",
+          "summary": "能说明溶解度、pKa与油水分配系数对剂型选择的影响，判断弱酸弱碱药物在何种介质中更容易溶出。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 4.9,
+          "minutes": 50,
+          "prereqs": []
+        },
+        {
+          "chapter": "第2章 处方前研究",
+          "title": "晶型与粒径对溶出的影响",
+          "summary": "能判断多晶型、无定形与粒径大小对溶出速度的影响方向，说明选择稳定晶型与微粉化处理的依据。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 4.9,
+          "minutes": 55,
+          "prereqs": [
+            "药物溶解度与pKa的测定意义"
+          ]
+        },
+        {
+          "chapter": "第3章 液体制剂",
+          "title": "溶液剂与混悬剂的稳定性判断",
+          "summary": "能判断混悬剂是否发生絮凝与沉降，说明加入助悬剂、润湿剂后沉降容积比与再分散性的变化。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 4.9,
+          "minutes": 50,
+          "prereqs": []
+        },
+        {
+          "chapter": "第3章 液体制剂",
+          "title": "乳剂的类型鉴别与稳定性",
+          "summary": "会用染色法、稀释法判断乳剂是水包油还是油包水型，判断分层、絮凝、转相与破裂在现象上的差别。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 4.9,
+          "minutes": 50,
+          "prereqs": [
+            "溶液剂与混悬剂的稳定性判断"
+          ]
+        },
+        {
+          "chapter": "第4章 固体制剂的单元操作",
+          "title": "粉碎筛分与混合操作要点",
+          "summary": "能按物料性质选择粉碎与筛分方式，判断混合均匀度的影响因素，说明避免离析与分层的投料顺序。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 4.9,
+          "minutes": 50,
+          "prereqs": []
+        },
+        {
+          "chapter": "第4章 固体制剂的单元操作",
+          "title": "湿法制粒的操作步骤与终点",
+          "summary": "能按配料、制软材、制粒、干燥、整粒的顺序操作，用握团即散判断软材终点，判断颗粒松紧是否合适。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 5.9,
+          "minutes": 60,
+          "prereqs": [
+            "粉碎筛分与混合操作要点"
+          ]
+        },
+        {
+          "chapter": "第5章 片剂",
+          "title": "片剂常用辅料的功能判断",
+          "summary": "能按稀释剂、黏合剂、崩解剂与润滑剂的功能选择辅料，判断处方中辅料用量变化对硬度和崩解的影响。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 6.6,
+          "minutes": 60,
+          "prereqs": []
+        },
+        {
+          "chapter": "第5章 片剂",
+          "title": "湿法制粒压片的工艺流程",
+          "summary": "能按制粒、干燥、整粒、总混、压片的顺序说明各步目的，判断片重差异与硬度不合格时应回退到哪一步。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 5.9,
+          "minutes": 60,
+          "prereqs": [
+            "湿法制粒的操作步骤与终点",
+            "片剂常用辅料的功能判断"
+          ]
+        },
+        {
+          "chapter": "第5章 片剂",
+          "title": "片剂质量检查与缺陷分析",
+          "summary": "能按外观、片重差异、硬度、脆碎度与崩解时限逐项检查，判断裂片、松片、黏冲与花斑的成因与调整方向。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 6.4,
+          "minutes": 75,
+          "prereqs": [
+            "湿法制粒压片的工艺流程"
+          ]
+        },
+        {
+          "chapter": "第5章 片剂",
+          "title": "包衣的目的与操作判断",
+          "summary": "能说明糖包衣与薄膜包衣各层的作用，判断包衣过程中出现黏片、起泡与色泽不匀时应调整的操作参数。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 4.9,
+          "minutes": 55,
+          "prereqs": [
+            "湿法制粒压片的工艺流程"
+          ]
+        },
+        {
+          "chapter": "第6章 胶囊剂与颗粒剂",
+          "title": "硬胶囊的填充与装量控制",
+          "summary": "能按物料流动性选择填充方式，判断装量差异超限的原因，说明空胶囊规格选择与内容物堆密度的关系。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 4.4,
+          "minutes": 50,
+          "prereqs": []
+        },
+        {
+          "chapter": "第7章 注射剂与灭菌制剂",
+          "title": "注射剂热原与澄明度控制",
+          "summary": "能说明热原的来源与去除途径，判断可见异物与不溶性微粒的检查方法，指出配液与过滤环节的控制要点。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 5.9,
+          "minutes": 60,
+          "prereqs": []
+        },
+        {
+          "chapter": "第7章 注射剂与灭菌制剂",
+          "title": "灭菌方法的适用与验证",
+          "summary": "能按物品性质选择热压、干热、过滤与辐射灭菌，说明用F0值与生物指示剂验证灭菌效果的原理。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 6.4,
+          "minutes": 75,
+          "prereqs": [
+            "注射剂热原与澄明度控制"
+          ]
+        },
+        {
+          "chapter": "第8章 半固体制剂与气雾剂",
+          "title": "软膏基质的类型与释药",
+          "summary": "能区分油脂性、乳剂型与水溶性基质的特点，判断药物从基质中释放、透皮吸收受哪些性质影响。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 4.4,
+          "minutes": 50,
+          "prereqs": []
+        },
+        {
+          "chapter": "第8章 半固体制剂与气雾剂",
+          "title": "气雾剂抛射与雾滴判断",
+          "summary": "能说明抛射剂在气雾剂中的作用，判断雾滴粒径与吸入沉积部位的关系及阀门系统对每揿剂量的影响。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 3,
+          "minutes": 30,
+          "prereqs": []
+        },
+        {
+          "chapter": "第9章 制剂新技术与新剂型",
+          "title": "固体分散与包合技术应用",
+          "summary": "能说明固体分散体与包合物提高溶出度的机理，判断载体选择与制备温度对药物分散状态的影响。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 4.9,
+          "minutes": 55,
+          "prereqs": []
+        },
+        {
+          "chapter": "第9章 制剂新技术与新剂型",
+          "title": "缓控释制剂的释药判断",
+          "summary": "能区分骨架型、膜控型与渗透泵型的释药特点，据释放曲线判断是否符合零级或一级释放规律。",
+          "importance": 2,
+          "difficulty": 3,
+          "weight": 4.9,
+          "minutes": 70,
+          "prereqs": [
+            "片剂常用辅料的功能判断"
+          ]
+        },
+        {
+          "chapter": "第10章 药物制剂的稳定性",
+          "title": "稳定性试验与有效期判断",
+          "summary": "能按影响因素试验、加速试验与长期试验的顺序安排考察，据含量与有关物质的变化判断制剂的有效期。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 6.4,
+          "minutes": 65,
+          "prereqs": []
+        }
+      ]
+    },
+    {
+      "name": "药物分析",
+      "points": [
+        {
+          "chapter": "第1章 药物分析概论",
+          "title": "药品质量标准的内容构成",
+          "summary": "能说出质量标准中名称、性状、鉴别、检查与含量测定各项的作用，判断某项指标缺失会带来什么风险。",
+          "importance": 2,
+          "difficulty": 1,
+          "weight": 3.8,
+          "minutes": 35,
+          "prereqs": []
+        },
+        {
+          "chapter": "第1章 药物分析概论",
+          "title": "药典正文与通则的引用关系",
+          "summary": "能按品种正文与通则的层级关系找到对应检验方法，判断实际操作中先查正文再查通则的引用顺序。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 2.9,
+          "minutes": 25,
+          "prereqs": []
+        },
+        {
+          "chapter": "第2章 药物的性状与鉴别",
+          "title": "性状项下溶解度与熔点判断",
+          "summary": "能按药典表述判断溶解度等级与熔点范围是否符合规定，说明晶型改变或含杂质时熔点下降的原因。",
+          "importance": 2,
+          "difficulty": 1,
+          "weight": 3.8,
+          "minutes": 35,
+          "prereqs": [
+            "药品质量标准的内容构成"
+          ]
+        },
+        {
+          "chapter": "第2章 药物的性状与鉴别",
+          "title": "化学鉴别反应的专属性判断",
+          "summary": "能按官能团选择沉淀、显色与气体生成反应，判断某鉴别反应对目标药物是否专属、干扰来自哪些辅料。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 5.8,
+          "minutes": 60,
+          "prereqs": []
+        },
+        {
+          "chapter": "第2章 药物的性状与鉴别",
+          "title": "红外光谱鉴别与对照比对",
+          "summary": "能说明红外光谱用于鉴别的依据，判断供试品谱图与对照图谱在特征峰位置和相对强度上的比对要点。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 4.8,
+          "minutes": 50,
+          "prereqs": [
+            "化学鉴别反应的专属性判断"
+          ]
+        },
+        {
+          "chapter": "第3章 杂质检查",
+          "title": "一般杂质与特殊杂质区分",
+          "summary": "能区分氯化物、硫酸盐等一般杂质与工艺引入的特殊杂质，按药典方法判断限量检查的结果是否合格。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 5.8,
+          "minutes": 60,
+          "prereqs": []
+        },
+        {
+          "chapter": "第3章 杂质检查",
+          "title": "限量计算与杂质限度判断",
+          "summary": "能按供试品量与对照液浓度换算杂质限量，判断检查结果落在限度内还是超限，并说明平行操作的必要性。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 6.1,
+          "minutes": 75,
+          "prereqs": [
+            "一般杂质与特殊杂质区分"
+          ]
+        },
+        {
+          "chapter": "第3章 杂质检查",
+          "title": "有关物质检查的方法选择",
+          "summary": "能按杂质的挥发性与极性选择薄层、高效液相或气相方法，判断自身对照法与外标法在结果计算上的差别。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5.3,
+          "minutes": 55,
+          "prereqs": [
+            "一般杂质与特殊杂质区分"
+          ]
+        },
+        {
+          "chapter": "第4章 含量测定与分析方法验证",
+          "title": "方法验证项目的判定标准",
+          "summary": "能说明准确度、精密度、专属性、线性与范围、检测限与定量限的含义，判断某方法是否满足测定要求。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 6.3,
+          "minutes": 65,
+          "prereqs": []
+        },
+        {
+          "chapter": "第4章 含量测定与分析方法验证",
+          "title": "检测限与定量限的估算",
+          "summary": "能由信噪比或标准偏差与斜率估算检测限和定量限，判断痕量杂质测定时方法灵敏度是否够用。",
+          "importance": 2,
+          "difficulty": 3,
+          "weight": 4.8,
+          "minutes": 70,
+          "prereqs": [
+            "方法验证项目的判定标准"
+          ]
+        },
+        {
+          "chapter": "第5章 滴定分析法应用",
+          "title": "酸碱滴定中指示剂的选择",
+          "summary": "能由滴定突跃范围选择指示剂，判断弱酸弱碱盐类药物测定时终点误差的来源与消除办法。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 4.8,
+          "minutes": 55,
+          "prereqs": []
+        },
+        {
+          "chapter": "第5章 滴定分析法应用",
+          "title": "非水滴定测定有机碱盐",
+          "summary": "能说明非水滴定中冰醋酸与高氯酸体系的作用，判断弱碱性药物在何种溶剂中滴定终点更为敏锐。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 5.8,
+          "minutes": 75,
+          "prereqs": [
+            "酸碱滴定中指示剂的选择"
+          ]
+        },
+        {
+          "chapter": "第5章 滴定分析法应用",
+          "title": "氧化还原与沉淀滴定的应用",
+          "summary": "能按药物结构选择碘量法、亚硝酸钠法或银量法，判断滴定条件、指示剂与终点颜色变化的对应关系。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 4.8,
+          "minutes": 50,
+          "prereqs": []
+        },
+        {
+          "chapter": "第6章 光谱与色谱法应用",
+          "title": "紫外分光光度法的定量计算",
+          "summary": "能按吸收系数或标准曲线计算含量，判断测定波长选择、溶剂效应与吸光度范围对结果准确度的影响。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 6.3,
+          "minutes": 75,
+          "prereqs": []
+        },
+        {
+          "chapter": "第6章 光谱与色谱法应用",
+          "title": "液相色谱条件与系统适用性",
+          "summary": "能按分离度、理论板数与拖尾因子判断系统适用性是否合格，说明流动相比例与pH改变后峰形的变化。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 6.3,
+          "minutes": 80,
+          "prereqs": [
+            "紫外分光光度法的定量计算"
+          ]
+        },
+        {
+          "chapter": "第7章 制剂分析与含量均匀度",
+          "title": "含量均匀度与装量差异判断",
+          "summary": "能按小剂量制剂的检查规则计算含量均匀度统计量，判断一批样品是否合格以及是否需要复试。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 4.8,
+          "minutes": 55,
+          "prereqs": []
+        },
+        {
+          "chapter": "第7章 制剂分析与含量均匀度",
+          "title": "溶出度与释放度测定判断",
+          "summary": "能按溶出度测定条件取样测定，据累积溶出百分比判断是否符合规定，说明介质与转速改变对结果的影响。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 5.8,
+          "minutes": 60,
+          "prereqs": [
+            "含量均匀度与装量差异判断"
+          ]
+        },
+        {
+          "chapter": "第8章 体内药物分析",
+          "title": "生物样品前处理与基质效应",
+          "summary": "能按样品类型选择蛋白沉淀、液液萃取或固相萃取，判断基质效应与回收率对定量结果的影响方向。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 4.3,
+          "minutes": 55,
+          "prereqs": []
+        },
+        {
+          "chapter": "第9章 典型药物分析",
+          "title": "芳酸与磺胺类药物的测定",
+          "summary": "能按结构中的羧基与芳伯氨基选择滴定或重氮化偶合方法，判断水解、光照对样品测定结果的干扰。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 4.8,
+          "minutes": 50,
+          "prereqs": []
+        },
+        {
+          "chapter": "第10章 质量标准制定",
+          "title": "质量标准起草的项目取舍",
+          "summary": "能按药物的生产工艺与稳定性数据取舍检查项目，判断新增有关物质方法时需要补充哪些验证内容。",
+          "importance": 1,
+          "difficulty": 2,
+          "weight": 2.9,
+          "minutes": 40,
+          "prereqs": [
+            "药品质量标准的内容构成"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "化工原理",
+      "points": [
+        {
+          "chapter": "第1章 流体流动",
+          "title": "流体静力学方程的应用",
+          "summary": "能用静力学基本方程计算液柱压差与液位，判断U形压差计读数与两截面压力差之间的对应关系。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 4.5,
+          "minutes": 50,
+          "prereqs": []
+        },
+        {
+          "chapter": "第1章 流体流动",
+          "title": "连续性方程与流量换算",
+          "summary": "能按连续性方程换算不同管径处的流速与体积流量，判断不可压缩流体在变径管中的速度分布变化。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 4.5,
+          "minutes": 50,
+          "prereqs": [
+            "流体静力学方程的应用"
+          ]
+        },
+        {
+          "chapter": "第1章 流体流动",
+          "title": "伯努利方程的能量衡算",
+          "summary": "能在两截面间列出伯努利方程并计入阻力损失，判断泵扬程、压头与流速之间的换算方向与单位。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 6.5,
+          "minutes": 85,
+          "prereqs": []
+        },
+        {
+          "chapter": "第1章 流体流动",
+          "title": "雷诺数与流型的判断",
+          "summary": "能由流速、管径与物性算出雷诺数并判断流型，说明层流与湍流在速度分布和阻力规律上的差别。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 5.9,
+          "minutes": 60,
+          "prereqs": [
+            "连续性方程与流量换算"
+          ]
+        },
+        {
+          "chapter": "第1章 流体流动",
+          "title": "管路阻力与摩擦系数计算",
+          "summary": "能分别计算直管阻力与局部阻力，据雷诺数与相对粗糙度选择摩擦系数关系式，判断阻力随流量的变化。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 5.9,
+          "minutes": 80,
+          "prereqs": [
+            "雷诺数与流型的判断"
+          ]
+        },
+        {
+          "chapter": "第2章 流体输送机械",
+          "title": "离心泵特性曲线与工作点",
+          "summary": "能把泵特性曲线与管路特性曲线画在同一图上确定工作点，判断流量调节及并联串联后工作点的移动方向。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 5.5,
+          "minutes": 65,
+          "prereqs": []
+        },
+        {
+          "chapter": "第2章 流体输送机械",
+          "title": "汽蚀现象与安装高度判断",
+          "summary": "能由允许吸上真空度或汽蚀余量核算泵的安装高度，判断入口管路阻力增大后汽蚀发生的可能性。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 4.5,
+          "minutes": 55,
+          "prereqs": [
+            "离心泵特性曲线与工作点"
+          ]
+        },
+        {
+          "chapter": "第3章 沉降与过滤",
+          "title": "重力沉降速度的影响因素",
+          "summary": "能按颗粒与流体的性质判断沉降属于层流区还是过渡区，说明粒径、密度差与黏度对沉降速度的影响方向。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 4.5,
+          "minutes": 55,
+          "prereqs": []
+        },
+        {
+          "chapter": "第3章 沉降与过滤",
+          "title": "板框过滤的操作与洗涤计算",
+          "summary": "能由过滤方程计算恒压过滤的滤液量与过滤时间，判断先洗涤后卸渣的操作顺序对生产能力的影响。",
+          "importance": 2,
+          "difficulty": 3,
+          "weight": 5,
+          "minutes": 70,
+          "prereqs": [
+            "重力沉降速度的影响因素"
+          ]
+        },
+        {
+          "chapter": "第4章 传热",
+          "title": "导热与对流传热的串联计算",
+          "summary": "能按串联热阻计算总传热系数，判断污垢热阻、流速与管壁厚度中哪一项对传热能力的影响最大。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 6.4,
+          "minutes": 85,
+          "prereqs": []
+        },
+        {
+          "chapter": "第4章 传热",
+          "title": "换热器平均温差与热负荷",
+          "summary": "能按逆流与并流计算对数平均温差，判断热负荷、传热面积与总传热系数之间的相互制约关系。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 5.9,
+          "minutes": 80,
+          "prereqs": [
+            "导热与对流传热的串联计算"
+          ]
+        },
+        {
+          "chapter": "第4章 传热",
+          "title": "热辐射与保温层的作用",
+          "summary": "能说明辐射传热与温度的四次方关系，判断设备保温后热损失下降的主要原因以及保温层厚度的限制。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 2.7,
+          "minutes": 30,
+          "prereqs": []
+        },
+        {
+          "chapter": "第5章 蒸发",
+          "title": "单效蒸发的热量衡算",
+          "summary": "能对单效蒸发做物料与热量衡算求蒸发水量与加热蒸汽用量，判断沸点升高对有效温差的影响。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 4.1,
+          "minutes": 55,
+          "prereqs": [
+            "换热器平均温差与热负荷"
+          ]
+        },
+        {
+          "chapter": "第6章 蒸馏",
+          "title": "相对挥发度与气液平衡判断",
+          "summary": "能由相对挥发度判断物系分离的难易，读气液平衡图确定平衡组成以及泡点、露点对应的状态。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 5.5,
+          "minutes": 60,
+          "prereqs": []
+        },
+        {
+          "chapter": "第6章 蒸馏",
+          "title": "精馏塔理论板与回流比",
+          "summary": "能用图解法或逐板计算确定理论板数，判断回流比增大后板数与操作费用的变化方向及最小回流比的意义。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 6.4,
+          "minutes": 90,
+          "prereqs": [
+            "相对挥发度与气液平衡判断"
+          ]
+        },
+        {
+          "chapter": "第7章 吸收",
+          "title": "亨利定律与吸收推动力",
+          "summary": "能按亨利系数与相平衡关系计算吸收推动力，判断温度、压力改变后气体溶解度与推动力的变化方向。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 5.5,
+          "minutes": 65,
+          "prereqs": []
+        },
+        {
+          "chapter": "第7章 吸收",
+          "title": "吸收塔填料层高度的计算",
+          "summary": "能按传质单元数与传质单元高度计算填料层高度，判断液气比与吸收剂用量对操作线和推动力的影响。",
+          "importance": 2,
+          "difficulty": 3,
+          "weight": 5,
+          "minutes": 75,
+          "prereqs": [
+            "亨利定律与吸收推动力"
+          ]
+        },
+        {
+          "chapter": "第8章 干燥",
+          "title": "干燥速率曲线与阶段判断",
+          "summary": "能读干燥速率曲线区分预热、恒速与降速阶段，判断物料临界含水量与平衡含水量对干燥时间的控制。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 4.5,
+          "minutes": 55,
+          "prereqs": []
+        },
+        {
+          "chapter": "第8章 干燥",
+          "title": "热风干燥的物料与热量衡算",
+          "summary": "能由湿物料与热风的进出状态做物料衡算与热量衡算，判断热效率偏低时预热温度与废气循环的调整方向。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 4.5,
+          "minutes": 55,
+          "prereqs": [
+            "干燥速率曲线与阶段判断"
+          ]
+        },
+        {
+          "chapter": "第9章 萃取与新型分离",
+          "title": "液液萃取与分配系数判断",
+          "summary": "能按分配系数与相比判断单级萃取的效果，说明多级错流与逆流萃取在溶剂用量和收率上的差别。",
+          "importance": 1,
+          "difficulty": 2,
+          "weight": 2.7,
+          "minutes": 45,
+          "prereqs": []
+        }
+      ]
+    },
+    {
+      "name": "制药工艺学",
+      "points": [
+        {
+          "chapter": "第1章 制药工艺概论",
+          "title": "工艺路线的评价与选择",
+          "summary": "能按原料来源、步骤数、收率与安全环保比较几条工艺路线，判断工业上应选哪一条并说出取舍理由。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 5.6,
+          "minutes": 60,
+          "prereqs": []
+        },
+        {
+          "chapter": "第1章 制药工艺概论",
+          "title": "工艺流程图与物料衡算",
+          "summary": "能读懂带控制点的工艺流程图，按进出物料做全流程物料衡算，判断收率与损耗出现在哪一工段。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5.1,
+          "minutes": 60,
+          "prereqs": [
+            "工艺路线的评价与选择"
+          ]
+        },
+        {
+          "chapter": "第2章 合成工艺路线设计",
+          "title": "逆合成分析与切断判断",
+          "summary": "能对目标分子做逆合成切断，判断切断位置是否合理，并说明保护基与官能团转化顺序的安排理由。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 5.7,
+          "minutes": 80,
+          "prereqs": []
+        },
+        {
+          "chapter": "第2章 合成工艺路线设计",
+          "title": "合成路线的收率与原子经济",
+          "summary": "能按各步收率算出总收率并比较路线的原子利用率，判断哪条路线在原料消耗与三废量上更有优势。",
+          "importance": 2,
+          "difficulty": 3,
+          "weight": 5.1,
+          "minutes": 70,
+          "prereqs": [
+            "逆合成分析与切断判断"
+          ]
+        },
+        {
+          "chapter": "第3章 合成工艺条件与优化",
+          "title": "反应温度与时间的工艺确定",
+          "summary": "能按反应放热与副反应情况设定升温程序与保温时间，判断温度过高时杂质增加、收率下降的现象。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 4.7,
+          "minutes": 55,
+          "prereqs": []
+        },
+        {
+          "chapter": "第3章 合成工艺条件与优化",
+          "title": "溶剂选择与后处理操作",
+          "summary": "能按溶解度与极性选择反应和结晶溶剂，说明萃取、洗涤、脱色、结晶的操作顺序及各步要除去的杂质。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 4.7,
+          "minutes": 55,
+          "prereqs": []
+        },
+        {
+          "chapter": "第3章 合成工艺条件与优化",
+          "title": "结晶与重结晶的收率判断",
+          "summary": "能按溶解度曲线确定结晶温度与溶剂用量，判断冷却过快与晶种加入方式对晶习和收率的影响。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 5.6,
+          "minutes": 75,
+          "prereqs": [
+            "溶剂选择与后处理操作"
+          ]
+        },
+        {
+          "chapter": "第4章 手性药物的制备工艺",
+          "title": "外消旋体拆分与不对称合成",
+          "summary": "能说明成盐拆分与酶催化的操作步骤，判断结晶拆分中溶剂与拆分剂用量对光学纯度的影响。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 4.7,
+          "minutes": 55,
+          "prereqs": []
+        },
+        {
+          "chapter": "第5章 发酵制药工艺",
+          "title": "培养基配制与灭菌操作",
+          "summary": "能按碳氮源与无机盐配比配制培养基，说明实罐灭菌的升温保温降温步骤，判断灭菌不彻底的染菌征兆。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 5.6,
+          "minutes": 60,
+          "prereqs": []
+        },
+        {
+          "chapter": "第5章 发酵制药工艺",
+          "title": "种子扩大培养与接种操作",
+          "summary": "能按斜面、摇瓶、种子罐的顺序扩大培养，判断接种量、种龄与无菌操作对发酵启动快慢的影响。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5.1,
+          "minutes": 60,
+          "prereqs": [
+            "培养基配制与灭菌操作"
+          ]
+        },
+        {
+          "chapter": "第5章 发酵制药工艺",
+          "title": "发酵过程参数控制与放罐",
+          "summary": "能按温度、pH、溶氧与补料节奏控制发酵过程，据菌体形态与产物积累判断放罐时机是否合适。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 6,
+          "minutes": 80,
+          "prereqs": [
+            "种子扩大培养与接种操作"
+          ]
+        },
+        {
+          "chapter": "第6章 抗生素生产工艺",
+          "title": "发酵液预处理与过滤",
+          "summary": "能按发酵液黏度与菌丝状态选择酸化、絮凝与过滤的操作顺序，判断滤速过慢与效价损失的原因。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 4.7,
+          "minutes": 55,
+          "prereqs": []
+        },
+        {
+          "chapter": "第6章 抗生素生产工艺",
+          "title": "溶媒萃取的工艺条件判断",
+          "summary": "能按分配系数与pH选择萃取剂和相比，说明多级逆流萃取的操作流程，判断乳化时破乳的调整方向。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 5.6,
+          "minutes": 75,
+          "prereqs": [
+            "发酵液预处理与过滤"
+          ]
+        },
+        {
+          "chapter": "第7章 生化药物与提取工艺",
+          "title": "盐析与层析纯化的操作顺序",
+          "summary": "能按粗提、盐析、透析、层析的顺序安排纯化步骤，判断盐析浓度与洗脱梯度对纯度与收率的影响。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 4.7,
+          "minutes": 55,
+          "prereqs": []
+        },
+        {
+          "chapter": "第7章 生化药物与提取工艺",
+          "title": "酶与蛋白质的活性保护",
+          "summary": "能说明低温、避光与加保护剂对保持活性的作用，判断操作中哪些环节最容易造成酶失活。",
+          "importance": 2,
+          "difficulty": 1,
+          "weight": 3.7,
+          "minutes": 35,
+          "prereqs": [
+            "盐析与层析纯化的操作顺序"
+          ]
+        },
+        {
+          "chapter": "第8章 中药制药工艺",
+          "title": "提取与浓缩的工艺选择",
+          "summary": "能按有效成分性质选择水煎、醇提或超临界萃取，说明浓缩与干燥步骤的操作要点及成分损失的原因。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 4.7,
+          "minutes": 55,
+          "prereqs": []
+        },
+        {
+          "chapter": "第9章 制剂生产工艺与放大",
+          "title": "工艺放大中的搅拌与传热",
+          "summary": "能说明放大后桨叶端速度与单位体积传热面积的变化，判断小试合格而中试出现结块、局部过热的原因。",
+          "importance": 2,
+          "difficulty": 3,
+          "weight": 4.7,
+          "minutes": 70,
+          "prereqs": []
+        },
+        {
+          "chapter": "第9章 制剂生产工艺与放大",
+          "title": "工艺验证与偏差处理",
+          "summary": "能按连续三批生产的验证要求整理关键工艺参数，判断出现偏差时应先隔离产品还是先查清原因。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 5.1,
+          "minutes": 60,
+          "prereqs": [
+            "工艺放大中的搅拌与传热"
+          ]
+        },
+        {
+          "chapter": "第10章 三废处理与清洁生产",
+          "title": "废水的分类收集与预处理",
+          "summary": "能按含盐、含溶剂与高氨氮废水分类收集，说明中和、混凝与生化处理的操作顺序及达标判断依据。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 4.7,
+          "minutes": 55,
+          "prereqs": []
+        },
+        {
+          "chapter": "第10章 三废处理与清洁生产",
+          "title": "溶剂回收与尾气处理操作",
+          "summary": "能说明蒸馏回收溶剂的塔操作要点，判断回收溶剂套用前需要做哪些检验，尾气吸附饱和的更换信号。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 4.2,
+          "minutes": 50,
+          "prereqs": [
+            "废水的分类收集与预处理"
+          ]
+        }
+      ]
+    }
+  ]
+}

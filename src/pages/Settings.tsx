@@ -104,6 +104,32 @@ export default function SettingsPage() {
       </section>
 
       <section className="card">
+        <h2>课表服务（选填）</h2>
+        <p className="muted small">
+          填了自己搭的课表服务，新建课程时就能一键读出你本学期的课，不用手动粘贴。
+          服务端只要提供一个 GET /api/roster 接口，返回 courses 数组、每项至少有 name 字段即可。
+          不填也不影响其它任何功能。
+        </p>
+        <label>服务地址</label>
+        <input
+          value={s.rosterUrl || ''}
+          onChange={(e) => setS({ ...s, rosterUrl: e.target.value })}
+          onBlur={(e) => setS({ ...s, rosterUrl: e.target.value.trim() })}
+          placeholder="https://your.host/ykt"
+        />
+        <label>口令</label>
+        <input
+          type="password"
+          value={s.rosterToken || ''}
+          onChange={(e) => setS({ ...s, rosterToken: e.target.value })}
+          onBlur={(e) => setS({ ...s, rosterToken: e.target.value.trim() })}
+          placeholder="与服务端配置的一致"
+          autoComplete="off"
+        />
+        <div className="note small">口令只存在本机，随请求发给你自己的服务器；课表拉回来只用于填课程名，不会上传到别处。</div>
+      </section>
+
+      <section className="card">
         <h2>关于</h2>
         <p className="muted">
           知舍 AI（CrunchPass）考前突击复习助手 v0.2.0 · Apache-2.0 开源许可。

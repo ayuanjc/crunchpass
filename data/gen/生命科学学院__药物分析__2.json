@@ -1,0 +1,805 @@
+{
+  "college": "生命科学学院",
+  "major": "药物分析",
+  "batch": 2,
+  "courses": [
+    {
+      "name": "生物药物分析",
+      "points": [
+        {
+          "chapter": "第1章 生物药物的分类与质量要求",
+          "title": "生物药物的分类与特点",
+          "summary": "能按来源与结构区分多肽蛋白、核酸、糖类与抗生素类药物，判断各类药物的质量控制重点所在。",
+          "importance": 3,
+          "difficulty": 1,
+          "weight": 6.9,
+          "minutes": 25,
+          "prereqs": []
+        },
+        {
+          "chapter": "第1章 生物药物的分类与质量要求",
+          "title": "生物药物质量标准的项目",
+          "summary": "能说出鉴别、纯度、效价与安全性检查的组成，判断宿主蛋白残留为何属于安全性指标而非纯度指标。",
+          "importance": 2,
+          "difficulty": 1,
+          "weight": 4.9,
+          "minutes": 30,
+          "prereqs": [
+            "生物药物的分类与特点"
+          ]
+        },
+        {
+          "chapter": "第2章 生物样品的制备与前处理",
+          "title": "生物样品的前处理原则",
+          "summary": "能针对蛋白、核酸与脂类基质选择沉淀或酶解处理，判断处理步骤对目标物回收率的影响方式。",
+          "importance": 2,
+          "difficulty": 1,
+          "weight": 4.9,
+          "minutes": 35,
+          "prereqs": []
+        },
+        {
+          "chapter": "第2章 生物样品的制备与前处理",
+          "title": "蛋白药物的变性控制",
+          "summary": "能说明温度、酸碱度与有机溶剂引起变性的机理，判断提取过程中保持活性的操作要求与禁忌。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 2.9,
+          "minutes": 25,
+          "prereqs": [
+            "生物样品的前处理原则"
+          ]
+        },
+        {
+          "chapter": "第3章 电泳分析法",
+          "title": "电泳迁移率与分离原理",
+          "summary": "能说明电荷与分子大小对迁移率的共同作用，判断变性电泳与非变性电泳分离依据的差别。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5.9,
+          "minutes": 45,
+          "prereqs": []
+        },
+        {
+          "chapter": "第3章 电泳分析法",
+          "title": "SDS-聚丙烯酰胺凝胶电泳",
+          "summary": "能说明SDS使蛋白带负电并遮蔽形状差异的原理，判断条带分子量测定所需的操作步骤与对照。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 7.8,
+          "minutes": 55,
+          "prereqs": [
+            "电泳迁移率与分离原理"
+          ]
+        },
+        {
+          "chapter": "第3章 电泳分析法",
+          "title": "等电聚焦与双向电泳",
+          "summary": "能说明两性电解质形成pH梯度的原理，判断等电点不同的蛋白聚焦位置差异与双向电泳的分辨力。",
+          "importance": 2,
+          "difficulty": 3,
+          "weight": 6.9,
+          "minutes": 75,
+          "prereqs": [
+            "SDS-聚丙烯酰胺凝胶电泳"
+          ]
+        },
+        {
+          "chapter": "第3章 电泳分析法",
+          "title": "毛细管电泳测定蛋白纯度",
+          "summary": "能说明毛细管电泳分离蛋白时管壁吸附问题的解决办法，判断涂层毛细管改善峰形与回收的原因。",
+          "importance": 1,
+          "difficulty": 2,
+          "weight": 3.9,
+          "minutes": 65,
+          "prereqs": [
+            "电泳迁移率与分离原理"
+          ]
+        },
+        {
+          "chapter": "第4章 高效液相色谱与质谱联用",
+          "title": "液质联用测定蛋白分子量",
+          "summary": "能说明电喷雾多电荷峰的去卷积计算思路，判断测得分子量与理论值之间偏差的可接受范围。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 8.9,
+          "minutes": 90,
+          "prereqs": []
+        },
+        {
+          "chapter": "第4章 高效液相色谱与质谱联用",
+          "title": "肽图分析与序列确证",
+          "summary": "能说明酶解肽段的色谱指纹比对思路，判断肽图出现差异说明结构发生了何种修饰或突变。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 8.8,
+          "minutes": 75,
+          "prereqs": [
+            "液质联用测定蛋白分子量"
+          ]
+        },
+        {
+          "chapter": "第5章 免疫学分析方法",
+          "title": "酶联免疫吸附测定的类型",
+          "summary": "能区分双抗夹心与竞争抑制两种模式，判断包被、封闭、加样与显色各步的作用及失败表现。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 7.8,
+          "minutes": 45,
+          "prereqs": []
+        },
+        {
+          "chapter": "第5章 免疫学分析方法",
+          "title": "免疫分析的方法学验证",
+          "summary": "能设计标准曲线与检测限试验，判断交叉反应与钩状效应对高浓度样品测定结果的影响方向。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5.9,
+          "minutes": 55,
+          "prereqs": [
+            "酶联免疫吸附测定的类型"
+          ]
+        },
+        {
+          "chapter": "第6章 生物活性测定与效价",
+          "title": "生物效价测定与标准品",
+          "summary": "能说明效价单位与国际标准品的换算关系，判断量反应与质反应检定法各自适用的药物类型。",
+          "importance": 2,
+          "difficulty": 1,
+          "weight": 4.9,
+          "minutes": 30,
+          "prereqs": []
+        },
+        {
+          "chapter": "第6章 生物活性测定与效价",
+          "title": "生物检定中的统计处理",
+          "summary": "能按平行线法或概率单位法处理效价数据，判断可信限范围过宽时应当补充的试验与处理方式。",
+          "importance": 1,
+          "difficulty": 3,
+          "weight": 4.9,
+          "minutes": 90,
+          "prereqs": [
+            "生物效价测定与标准品"
+          ]
+        },
+        {
+          "chapter": "第7章 蛋白质与多肽药物分析",
+          "title": "单克隆抗体的结构与功能",
+          "summary": "能说明抗体可变区与恒定区的分工，判断人源化改造降低免疫原性与延长半衰期的结构原因。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 2.9,
+          "minutes": 35,
+          "prereqs": []
+        },
+        {
+          "chapter": "第8章 核酸与基因工程药物分析",
+          "title": "核酸药物的纯度与序列分析",
+          "summary": "能说明毛细管电泳与质谱用于寡核苷酸纯度检查的差别，判断序列测定与杂质谱确认的必要性。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5.9,
+          "minutes": 65,
+          "prereqs": [
+            "液质联用测定蛋白分子量"
+          ]
+        },
+        {
+          "chapter": "第8章 核酸与基因工程药物分析",
+          "title": "基因工程药物的表达与纯化",
+          "summary": "能说明表达载体的选择与包涵体复性的意义，判断纯化工艺中去除内毒素与宿主蛋白的关键步骤。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5.9,
+          "minutes": 45,
+          "prereqs": [
+            "核酸药物的纯度与序列分析"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "药物化学",
+      "points": [
+        {
+          "chapter": "第1章 绪论",
+          "title": "药物化学的研究内容与任务",
+          "summary": "能说明药物化学在创制新药、结构修饰与合成工艺三方面的任务，判断各项工作的最终产物形式。",
+          "importance": 3,
+          "difficulty": 1,
+          "weight": 6.7,
+          "minutes": 25,
+          "prereqs": []
+        },
+        {
+          "chapter": "第1章 绪论",
+          "title": "药物命名与化学结构类型",
+          "summary": "能按通用名判断药物所属结构类型，说明化学名、通用名与商品名在处方和文献中的使用差别。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 2.9,
+          "minutes": 30,
+          "prereqs": [
+            "药物化学的研究内容与任务"
+          ]
+        },
+        {
+          "chapter": "第2章 药物的结构与活性关系",
+          "title": "药效构象与立体化学",
+          "summary": "能说明受体结合对立体与电子环境的要求，判断手性药物对映体之间活性差异的结构原因。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5.8,
+          "minutes": 45,
+          "prereqs": [
+            "药物化学的研究内容与任务"
+          ]
+        },
+        {
+          "chapter": "第2章 药物的结构与活性关系",
+          "title": "脂水分配系数与活性",
+          "summary": "能说明分配系数对吸收与中枢作用的影响，判断引入极性基团后活性与体内分布变化的方向。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 8.5,
+          "minutes": 75,
+          "prereqs": [
+            "药效构象与立体化学"
+          ]
+        },
+        {
+          "chapter": "第2章 药物的结构与活性关系",
+          "title": "电子等排与生物电子等排",
+          "summary": "能识别经典与非经典生物电子等排体，判断用等排替换后活性与代谢稳定性可能出现的变化。",
+          "importance": 1,
+          "difficulty": 2,
+          "weight": 3.8,
+          "minutes": 55,
+          "prereqs": [
+            "药效构象与立体化学"
+          ]
+        },
+        {
+          "chapter": "第3章 药物代谢与结构修饰",
+          "title": "药物代谢的Ⅰ相与Ⅱ相反应",
+          "summary": "能区分氧化还原水解与结合反应，判断代谢产物活性升高或降低的常见情形与临床意义，说明前药可借用的代谢途径。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5.8,
+          "minutes": 65,
+          "prereqs": []
+        },
+        {
+          "chapter": "第3章 药物代谢与结构修饰",
+          "title": "前药原理与结构设计",
+          "summary": "能说明前药改善溶解度、吸收或靶向性的机理，判断某结构修饰是否属于前药设计的范畴。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 8.7,
+          "minutes": 90,
+          "prereqs": [
+            "药物代谢的Ⅰ相与Ⅱ相反应"
+          ]
+        },
+        {
+          "chapter": "第3章 药物代谢与结构修饰",
+          "title": "软药与硬药的设计思想",
+          "summary": "能说明软药在体内可控失活的意图，判断局部作用药物与全身用药采用软药设计的理由，说明软药在局部用药中的优势。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5.8,
+          "minutes": 45,
+          "prereqs": [
+            "前药原理与结构设计"
+          ]
+        },
+        {
+          "chapter": "第4章 麻醉药与镇静催眠药",
+          "title": "局部麻醉药的结构类型",
+          "summary": "能按酯类与酰胺类区分局麻药，判断结构中亲脂部分与离子化部分各自承担的作用，并说明两类药物的稳定性差别。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 2.9,
+          "minutes": 35,
+          "prereqs": []
+        },
+        {
+          "chapter": "第4章 麻醉药与镇静催眠药",
+          "title": "巴比妥类的构效关系",
+          "summary": "能说明5位取代基碳链长度对作用强弱与起效快慢的影响，判断硫喷妥钠作用时间短的原因。",
+          "importance": 2,
+          "difficulty": 1,
+          "weight": 4.8,
+          "minutes": 25,
+          "prereqs": [
+            "局部麻醉药的结构类型"
+          ]
+        },
+        {
+          "chapter": "第5章 解热镇痛药与非甾体抗炎药",
+          "title": "非甾体抗炎药的作用靶点",
+          "summary": "能说明环氧合酶抑制与前列腺素合成的关系，判断选择性抑制COX-2的临床意图与风险来源。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 7.7,
+          "minutes": 55,
+          "prereqs": []
+        },
+        {
+          "chapter": "第5章 解热镇痛药与非甾体抗炎药",
+          "title": "阿司匹林的化学稳定性",
+          "summary": "能说明酰基水解与酯键断裂的条件，判断贮存过程中游离水杨酸升高与色泽变化的成因，说明游离水杨酸检查的必要性。",
+          "importance": 2,
+          "difficulty": 1,
+          "weight": 4.8,
+          "minutes": 30,
+          "prereqs": [
+            "非甾体抗炎药的作用靶点"
+          ]
+        },
+        {
+          "chapter": "第6章 心血管系统药物",
+          "title": "钙通道阻滞剂的结构分类",
+          "summary": "能按二氢吡啶与苯烷胺等类型归类钙拮抗药，判断光敏性与首过代谢对贮存和给药的影响。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 2.9,
+          "minutes": 35,
+          "prereqs": []
+        },
+        {
+          "chapter": "第7章 抗菌药物与抗生素",
+          "title": "β-内酰胺类的构效关系",
+          "summary": "能说明β-内酰胺环与噻唑烷环的作用，判断6位侧链改变对耐酶性与抗菌谱的影响方向。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 8.7,
+          "minutes": 75,
+          "prereqs": []
+        },
+        {
+          "chapter": "第7章 抗菌药物与抗生素",
+          "title": "磺胺类的代谢拮抗原理",
+          "summary": "能说明与对氨基苯甲酸竞争二氢叶酸合成酶的过程，判断抗菌选择性来源与增效剂的协同机理。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 7.7,
+          "minutes": 65,
+          "prereqs": [
+            "β-内酰胺类的构效关系"
+          ]
+        },
+        {
+          "chapter": "第8章 抗肿瘤药物",
+          "title": "抗肿瘤烷化剂的作用机理",
+          "summary": "能说明氮芥类形成碳正离子并烷化DNA的过程，判断交叉耐药与骨髓抑制现象的结构原因。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 8.7,
+          "minutes": 90,
+          "prereqs": []
+        },
+        {
+          "chapter": "第9章 新药研究与开发途径",
+          "title": "先导化合物的发现与优化",
+          "summary": "能列举从天然产物、代谢产物与随机筛选中发现先导物的途径，判断结构优化的常用策略。",
+          "importance": 1,
+          "difficulty": 2,
+          "weight": 3.8,
+          "minutes": 45,
+          "prereqs": []
+        }
+      ]
+    },
+    {
+      "name": "药理学",
+      "points": [
+        {
+          "chapter": "第1章 绪言",
+          "title": "药理学的任务与药物分类",
+          "summary": "能说明药理学研究的两条主线，判断药物、毒物与保健品之间的界限依据及研究方法差别。",
+          "importance": 2,
+          "difficulty": 1,
+          "weight": 4.6,
+          "minutes": 25,
+          "prereqs": []
+        },
+        {
+          "chapter": "第1章 绪言",
+          "title": "新药药理学评价的基本阶段",
+          "summary": "能说出药效学、一般药理学与毒理学评价的内容，判断临床前研究可支持哪一类申报资料。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 2.8,
+          "minutes": 30,
+          "prereqs": [
+            "药理学的任务与药物分类"
+          ]
+        },
+        {
+          "chapter": "第2章 药物效应动力学",
+          "title": "量效关系与效能强度",
+          "summary": "能读量效曲线判断效价强度与最大效能，比较同类药物两个参数的高低差异与临床取舍，说明治疗指数与安全范围的关系。",
+          "importance": 2,
+          "difficulty": 3,
+          "weight": 6.4,
+          "minutes": 75,
+          "prereqs": []
+        },
+        {
+          "chapter": "第2章 药物效应动力学",
+          "title": "受体激动与拮抗的类型",
+          "summary": "能区分完全激动、部分激动与竞争性拮抗，判断加入拮抗剂后量效曲线的移位与压低方向。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 8.1,
+          "minutes": 90,
+          "prereqs": [
+            "量效关系与效能强度"
+          ]
+        },
+        {
+          "chapter": "第2章 药物效应动力学",
+          "title": "受体调节与耐受现象",
+          "summary": "能说明受体上调与下调的产生条件，判断长期应用拮抗剂后停药出现反跳的原因与处理，说明换药时应逐渐减量的理由。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5.5,
+          "minutes": 45,
+          "prereqs": [
+            "受体激动与拮抗的类型"
+          ]
+        },
+        {
+          "chapter": "第3章 药物代谢动力学",
+          "title": "药动学参数的含义",
+          "summary": "能说明表观分布容积、清除率与半衰期的物理意义，判断参数变化所反映的机体状态，说明肝肾功能改变时参数的变化。",
+          "importance": 2,
+          "difficulty": 1,
+          "weight": 4.6,
+          "minutes": 35,
+          "prereqs": []
+        },
+        {
+          "chapter": "第3章 药物代谢动力学",
+          "title": "房室模型与给药方案",
+          "summary": "能说明一级动力学消除的特点，判断按半衰期确定给药间隔与负荷剂量的计算依据，说明稳态浓度到达时间的判断。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 8.3,
+          "minutes": 75,
+          "prereqs": [
+            "药动学参数的含义"
+          ]
+        },
+        {
+          "chapter": "第3章 药物代谢动力学",
+          "title": "首过效应与生物利用度",
+          "summary": "能说明口服给药的首过消除过程，判断绝对生物利用度的计算方法与影响其高低的因素，说明首过效应强的药物不宜口服的原因。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 7.3,
+          "minutes": 55,
+          "prereqs": [
+            "房室模型与给药方案"
+          ]
+        },
+        {
+          "chapter": "第3章 药物代谢动力学",
+          "title": "血浆蛋白结合与药物相互作用",
+          "summary": "能说明结合型与游离型药物的关系，判断竞争结合后游离浓度升高引起毒性反应的原因，说明低蛋白血症患者需减量的理由。",
+          "importance": 1,
+          "difficulty": 2,
+          "weight": 3.7,
+          "minutes": 65,
+          "prereqs": [
+            "药动学参数的含义"
+          ]
+        },
+        {
+          "chapter": "第4章 影响药物效应的因素",
+          "title": "肝药酶诱导与抑制",
+          "summary": "能列举常见肝药酶诱导剂与抑制剂，判断合并用药后血药浓度升高或降低的机制与剂量调整方向。",
+          "importance": 2,
+          "difficulty": 1,
+          "weight": 4.6,
+          "minutes": 25,
+          "prereqs": [
+            "血浆蛋白结合与药物相互作用"
+          ]
+        },
+        {
+          "chapter": "第5章 传出神经系统药理概论",
+          "title": "递质与受体的分布及效应",
+          "summary": "能按乙酰胆碱与去甲肾上腺素分类传出神经，判断效应器上受体兴奋后产生的具体反应，说明两类受体阻断后的整体效应差别。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 2.8,
+          "minutes": 30,
+          "prereqs": []
+        },
+        {
+          "chapter": "第6章 自主神经系统用药",
+          "title": "胆碱受体阻断药的作用",
+          "summary": "能说明阻断M受体后各器官的表现，判断阿托品用于解痉、散瞳与抢救时取舍的依据，说明青光眼与术前给药的应用依据。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5.5,
+          "minutes": 45,
+          "prereqs": [
+            "递质与受体的分布及效应"
+          ]
+        },
+        {
+          "chapter": "第6章 自主神经系统用药",
+          "title": "肾上腺素受体激动药的选用",
+          "summary": "能按对α、β受体的选择性区分拟肾上腺素药，判断过敏性休克与支气管哮喘各自首选药的理由。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 7.3,
+          "minutes": 55,
+          "prereqs": [
+            "递质与受体的分布及效应"
+          ]
+        },
+        {
+          "chapter": "第7章 中枢神经系统药理",
+          "title": "镇静催眠药的作用机制",
+          "summary": "能说明苯二氮类增强GABA能抑制的受体机制，判断其与巴比妥类在安全范围上的差异原因。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5.5,
+          "minutes": 65,
+          "prereqs": []
+        },
+        {
+          "chapter": "第8章 心血管系统药理",
+          "title": "抗高血压药的分类与联用",
+          "summary": "能按作用环节归类降压药，判断利尿药与扩血管药联用增强疗效并减少不良反应的机理，说明联合用药可减少的剂量与不良反应。",
+          "importance": 2,
+          "difficulty": 3,
+          "weight": 6.4,
+          "minutes": 90,
+          "prereqs": []
+        },
+        {
+          "chapter": "第8章 心血管系统药理",
+          "title": "强心苷的正性肌力作用",
+          "summary": "能说明抑制钠钾ATP酶提高细胞内钙的过程，判断中毒时心律失常与低血钾之间的关系。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 8.3,
+          "minutes": 75,
+          "prereqs": []
+        },
+        {
+          "chapter": "第9章 内分泌与代谢药物",
+          "title": "胰岛素与口服降糖药",
+          "summary": "能比较各类口服降糖药与胰岛素的作用环节，判断促泌剂与增敏剂各自适用人群的差别，说明肾功能不全时选药的注意事项。",
+          "importance": 1,
+          "difficulty": 2,
+          "weight": 3.7,
+          "minutes": 45,
+          "prereqs": [
+            "强心苷的正性肌力作用"
+          ]
+        },
+        {
+          "chapter": "第10章 化学治疗药物",
+          "title": "抗菌药物的作用机制分类",
+          "summary": "能按抑制细胞壁、蛋白质与核酸合成归类抗菌药，判断联合用药产生协同或拮抗的依据，说明耐药性产生与用药方案的关系。",
+          "importance": 2,
+          "difficulty": 1,
+          "weight": 4.6,
+          "minutes": 35,
+          "prereqs": []
+        }
+      ]
+    },
+    {
+      "name": "药剂学",
+      "points": [
+        {
+          "chapter": "第1章 绪论",
+          "title": "剂型的作用与分类",
+          "summary": "能说明剂型对药效发挥、毒副作用与用药顺应性的影响，判断按给药途径与分散系统分类的依据。",
+          "importance": 3,
+          "difficulty": 1,
+          "weight": 6.5,
+          "minutes": 25,
+          "prereqs": []
+        },
+        {
+          "chapter": "第1章 绪论",
+          "title": "制剂通则与通用检查项目",
+          "summary": "能说出装置差异、溶出度与无菌等通用检查的适用剂型，判断某制剂必须完成哪些检验项目。",
+          "importance": 2,
+          "difficulty": 1,
+          "weight": 4.6,
+          "minutes": 30,
+          "prereqs": [
+            "剂型的作用与分类"
+          ]
+        },
+        {
+          "chapter": "第2章 药物制剂的稳定性",
+          "title": "制剂化学降解的途径",
+          "summary": "能区分水解、氧化与光解的典型结构，判断加入抗氧剂与避光包装各自针对的降解类型，说明处方中稳定化措施的选择顺序。",
+          "importance": 2,
+          "difficulty": 1,
+          "weight": 4.6,
+          "minutes": 35,
+          "prereqs": []
+        },
+        {
+          "chapter": "第2章 药物制剂的稳定性",
+          "title": "稳定性试验的加速与长期",
+          "summary": "能说出影响因素、加速与长期试验的目的，判断推断有效期所需的数据条件与取样时间点。",
+          "importance": 2,
+          "difficulty": 3,
+          "weight": 6.5,
+          "minutes": 75,
+          "prereqs": [
+            "制剂化学降解的途径"
+          ]
+        },
+        {
+          "chapter": "第3章 表面活性剂与流变学",
+          "title": "表面活性剂的分类与HLB值",
+          "summary": "能按亲水基类型对表面活性剂分类并读取HLB值，判断某HLB值适合做增溶剂、乳化剂还是润湿剂。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 7.4,
+          "minutes": 45,
+          "prereqs": []
+        },
+        {
+          "chapter": "第3章 表面活性剂与流变学",
+          "title": "乳剂的成型与稳定性",
+          "summary": "能说明乳化剂成膜与电屏障作用，判断分层、絮凝、转相与破裂四种不稳定现象的区别，说明分层后能否摇匀使用的判断。",
+          "importance": 2,
+          "difficulty": 3,
+          "weight": 6.5,
+          "minutes": 90,
+          "prereqs": [
+            "表面活性剂的分类与HLB值"
+          ]
+        },
+        {
+          "chapter": "第4章 液体制剂",
+          "title": "溶液剂的溶剂选择与潜溶",
+          "summary": "能按药物极性选择溶剂并用潜溶剂提高溶解度，判断加入助溶剂后溶解度上升的机理，说明潜溶剂比例确定所需的试验依据。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 2.8,
+          "minutes": 25,
+          "prereqs": []
+        },
+        {
+          "chapter": "第4章 液体制剂",
+          "title": "混悬剂的絮凝与沉降",
+          "summary": "能说明絮凝剂调节Zeta电位的原理，判断沉降容积比与再分散性用于评价混悬剂的依据。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5.6,
+          "minutes": 55,
+          "prereqs": [
+            "溶液剂的溶剂选择与潜溶"
+          ]
+        },
+        {
+          "chapter": "第5章 注射剂与灭菌制剂",
+          "title": "注射剂的溶剂与附加剂",
+          "summary": "能说出注射用水、抑菌剂与等渗调节剂的使用限制，判断某附加剂不能用于静脉注射的原因。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 7.4,
+          "minutes": 65,
+          "prereqs": []
+        },
+        {
+          "chapter": "第5章 注射剂与灭菌制剂",
+          "title": "热原的性质与去除",
+          "summary": "能说明热原的耐热性与来源，判断高温、超滤与吸附法各自适用的除热原场合与限度，说明注射用水制备与管道灭菌的要点。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5.6,
+          "minutes": 45,
+          "prereqs": [
+            "注射剂的溶剂与附加剂"
+          ]
+        },
+        {
+          "chapter": "第5章 注射剂与灭菌制剂",
+          "title": "灭菌方法的适用对象",
+          "summary": "能比较湿热、干热、辐射与滤过灭菌的条件，判断不耐热药液与器具应选用的灭菌方式，说明灭菌参数与生物指示剂的意义。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5.6,
+          "minutes": 55,
+          "prereqs": [
+            "注射剂的溶剂与附加剂"
+          ]
+        },
+        {
+          "chapter": "第5章 注射剂与灭菌制剂",
+          "title": "无菌操作与洁净级别",
+          "summary": "能说明洁净区划分与空气净化流程，判断无菌分装与最终灭菌工艺各自适用的产品类型，说明人员与物料进出洁净区的程序。",
+          "importance": 1,
+          "difficulty": 2,
+          "weight": 3.7,
+          "minutes": 65,
+          "prereqs": [
+            "灭菌方法的适用对象"
+          ]
+        },
+        {
+          "chapter": "第6章 粉体学与固体制剂",
+          "title": "粉体的流动性与粒径",
+          "summary": "能用工休止角与粒径分布评价粉体，判断流动性差对混合均匀度与分剂量准确度的影响，说明助流剂改善流动的机理。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5.6,
+          "minutes": 45,
+          "prereqs": []
+        },
+        {
+          "chapter": "第7章 片剂与胶囊剂",
+          "title": "片剂的赋形剂与制备工艺",
+          "summary": "能按作用区分稀释剂、黏合剂、崩解剂与润滑剂，判断湿法制粒各步骤的目的与常见问题。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 7.4,
+          "minutes": 55,
+          "prereqs": [
+            "粉体的流动性与粒径"
+          ]
+        },
+        {
+          "chapter": "第7章 片剂与胶囊剂",
+          "title": "片剂的质量检查项目",
+          "summary": "能说明硬度、脆碎度、崩解时限与溶出度的测定意义，判断某一项不合格对应的工艺原因。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 8.1,
+          "minutes": 75,
+          "prereqs": [
+            "片剂的赋形剂与制备工艺"
+          ]
+        },
+        {
+          "chapter": "第7章 片剂与胶囊剂",
+          "title": "胶囊剂的成型与检查",
+          "summary": "能说明硬胶囊与软胶囊的成型差别，判断囊材处方与装量差异检查对产品质量的影响，说明胶囊贮存中脆碎与粘连的原因。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 2.8,
+          "minutes": 30,
+          "prereqs": [
+            "片剂的赋形剂与制备工艺"
+          ]
+        },
+        {
+          "chapter": "第8章 软膏剂与栓剂",
+          "title": "软膏基质的类型与选用",
+          "summary": "能区分油脂性、乳剂型与水溶性基质，判断不同基质对药物释放与透皮吸收快慢的差别，说明基质选择应考虑的药物性质。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 2.8,
+          "minutes": 35,
+          "prereqs": []
+        },
+        {
+          "chapter": "第9章 新型给药系统",
+          "title": "缓释与靶向制剂的原理",
+          "summary": "能说明骨架、膜控与渗透泵控制释放的机制，判断靶向制剂依靠何种载体实现体内定位，说明缓释制剂突释现象产生的原因。",
+          "importance": 2,
+          "difficulty": 3,
+          "weight": 6.5,
+          "minutes": 90,
+          "prereqs": []
+        }
+      ]
+    }
+  ]
+}

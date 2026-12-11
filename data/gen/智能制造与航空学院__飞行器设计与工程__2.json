@@ -1,0 +1,622 @@
+{
+  "college": "智能制造与航空学院",
+  "major": "飞行器设计与工程",
+  "batch": 2,
+  "courses": [
+    {
+      "name": "数字化仿真",
+      "points": [
+        {
+          "chapter": "第1章 数值仿真与工程分析基础",
+          "title": "仿真在研制流程中的作用",
+          "summary": "能说明仿真在方案论证、详细设计与试验验证各阶段承担的任务，判断哪些问题适合用数值方法求解。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 2.9,
+          "minutes": 25,
+          "prereqs": []
+        },
+        {
+          "chapter": "第1章 数值仿真与工程分析基础",
+          "title": "连续问题的离散化思想",
+          "summary": "能说明把连续体划分为有限单元的近似思路，判断离散误差随单元尺寸减小而变化的趋势与代价。",
+          "importance": 1,
+          "difficulty": 2,
+          "weight": 3.8,
+          "minutes": 45,
+          "prereqs": []
+        },
+        {
+          "chapter": "第2章 有限元法的基本原理",
+          "title": "有限元求解的基本步骤",
+          "summary": "能按前处理、组装、求解与后处理四步描述有限元流程，判断每一步出错时结果异常的表现形式。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 5.8,
+          "minutes": 55,
+          "prereqs": []
+        },
+        {
+          "chapter": "第2章 有限元法的基本原理",
+          "title": "刚度矩阵的组装与约束",
+          "summary": "能由单元刚度矩阵叠加出整体刚度矩阵，判断施加位移约束后方程可解的条件及载荷移置的处理。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 6.7,
+          "minutes": 85,
+          "prereqs": [
+            "有限元求解的基本步骤"
+          ]
+        },
+        {
+          "chapter": "第2章 有限元法的基本原理",
+          "title": "形函数与等参单元概念",
+          "summary": "能说明形函数的插值意义与完备性要求，判断等参单元在畸变网格下精度下降的原因与坐标变换的近似处理。",
+          "importance": 2,
+          "difficulty": 3,
+          "weight": 4.8,
+          "minutes": 70,
+          "prereqs": [
+            "有限元求解的基本步骤"
+          ]
+        },
+        {
+          "chapter": "第3章 单元类型与网格划分",
+          "title": "单元类型的选型依据",
+          "summary": "能按结构几何与受力特点选择实体、壳、梁单元，判断用低维单元替代三维结构时的适用前提。",
+          "importance": 3,
+          "difficulty": 1,
+          "weight": 5.8,
+          "minutes": 35,
+          "prereqs": []
+        },
+        {
+          "chapter": "第3章 单元类型与网格划分",
+          "title": "网格密度与局部加密",
+          "summary": "能说明网格密度对计算结果的影响，判断应力集中区与接触区需要局部加密的位置与过渡方式。",
+          "importance": 1,
+          "difficulty": 2,
+          "weight": 4.8,
+          "minutes": 45,
+          "prereqs": [
+            "单元类型的选型依据"
+          ]
+        },
+        {
+          "chapter": "第3章 单元类型与网格划分",
+          "title": "网格质量的评价指标",
+          "summary": "能读出雅可比、长宽比与翘曲度等指标，判断畸形单元导致求解中断或结果失真的具体情形。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 4.8,
+          "minutes": 30,
+          "prereqs": []
+        },
+        {
+          "chapter": "第4章 边界条件与载荷施加",
+          "title": "约束条件与刚体位移消除",
+          "summary": "能按实际支承施加位移约束，判断约束不足出现刚体位移、约束过多产生虚假应力的原因。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 5.8,
+          "minutes": 55,
+          "prereqs": []
+        },
+        {
+          "chapter": "第4章 边界条件与载荷施加",
+          "title": "载荷类型与等效施加",
+          "summary": "能把分布载荷、集中力与惯性载荷施加到模型上，判断等效换算与加载面选取对结果的影响。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 5.8,
+          "minutes": 50,
+          "prereqs": [
+            "约束条件与刚体位移消除"
+          ]
+        },
+        {
+          "chapter": "第5章 结构静力分析流程",
+          "title": "静力分析的建模流程",
+          "summary": "能独立完成几何简化、材料赋值、网格划分与求解设置，判断简化过度引起的结果偏差，并说明结果外推的合理性。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 5.8,
+          "minutes": 80,
+          "prereqs": [
+            "有限元求解的基本步骤"
+          ]
+        },
+        {
+          "chapter": "第5章 结构静力分析流程",
+          "title": "应力集中与结果提取",
+          "summary": "能选取危险截面提取应力分量，判断应力集中处的网格依赖性与峰值应力的取值处理方式。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 4.8,
+          "minutes": 35,
+          "prereqs": [
+            "静力分析的建模流程"
+          ]
+        },
+        {
+          "chapter": "第6章 模态分析与屈曲分析",
+          "title": "模态分析的频率与振型",
+          "summary": "能说明固有频率与振型的物理意义，判断约束条件改变后频率阶次与振型形态的变化，并说明模态参与质量的含义。",
+          "importance": 2,
+          "difficulty": 3,
+          "weight": 4.8,
+          "minutes": 75,
+          "prereqs": [
+            "静力分析的建模流程"
+          ]
+        },
+        {
+          "chapter": "第6章 模态分析与屈曲分析",
+          "title": "线性与非线性屈曲差别",
+          "summary": "能说明线性屈曲给出临界载荷上限的原因，判断含初始缺陷时需采用非线性屈曲分析的情形。",
+          "importance": 1,
+          "difficulty": 3,
+          "weight": 3.8,
+          "minutes": 70,
+          "prereqs": [
+            "静力分析的建模流程"
+          ]
+        },
+        {
+          "chapter": "第7章 计算流体力学基础",
+          "title": "控制方程与湍流模型选用",
+          "summary": "能说明连续性、动量与能量方程在求解中的角色，判断不同湍流模型对分离流动的适用性。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 4.8,
+          "minutes": 60,
+          "prereqs": []
+        },
+        {
+          "chapter": "第8章 求解设置与收敛控制",
+          "title": "残差曲线与收敛判据",
+          "summary": "能读懂残差曲线与监测量曲线，判断收敛判据设置过松、过严时结果可信度与计算代价的权衡。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 5.8,
+          "minutes": 50,
+          "prereqs": []
+        },
+        {
+          "chapter": "第8章 求解设置与收敛控制",
+          "title": "时间步长与稳定性条件",
+          "summary": "能说明显式与隐式格式对时间步长的要求，判断步长过大引起发散、过小引起耗时激增的原因。",
+          "importance": 2,
+          "difficulty": 3,
+          "weight": 4.8,
+          "minutes": 75,
+          "prereqs": [
+            "残差曲线与收敛判据"
+          ]
+        },
+        {
+          "chapter": "第9章 多物理场耦合分析",
+          "title": "流固耦合的求解策略",
+          "summary": "能区分单向与双向耦合的适用场合，判断耦合面上数据传递顺序对结果稳定性的影响，比较紧耦合与弱耦合的计算代价。",
+          "importance": 1,
+          "difficulty": 2,
+          "weight": 3.8,
+          "minutes": 50,
+          "prereqs": []
+        },
+        {
+          "chapter": "第10章 仿真结果评价与误差分析",
+          "title": "网格无关性验证方法",
+          "summary": "能通过逐级加密网格比较关键量变化，判断结果是否进入稳定区间并给出可信的计算规模。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5.8,
+          "minutes": 55,
+          "prereqs": [
+            "网格密度与局部加密"
+          ]
+        },
+        {
+          "chapter": "第10章 仿真结果评价与误差分析",
+          "title": "仿真与试验的相关性分析",
+          "summary": "能对比仿真与试验的关键曲线与峰值，判断偏差来自模型简化、参数不确定还是边界条件设定。",
+          "importance": 2,
+          "difficulty": 3,
+          "weight": 4.8,
+          "minutes": 80,
+          "prereqs": [
+            "网格无关性验证方法"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "航空复合材料",
+      "points": [
+        {
+          "chapter": "第1章 复合材料概述",
+          "title": "复合材料的组成与分类",
+          "summary": "能按增强相形态区分纤维增强、颗粒增强与层合结构，判断各向异性材料在受力分析上的特殊要求。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 3.0,
+          "minutes": 25,
+          "prereqs": []
+        },
+        {
+          "chapter": "第1章 复合材料概述",
+          "title": "各向异性与可设计性",
+          "summary": "能说明铺层方向与比例可调带来的性能剪裁能力，判断它与金属结构在设计思路上的主要差别。",
+          "importance": 2,
+          "difficulty": 1,
+          "weight": 4.0,
+          "minutes": 30,
+          "prereqs": [
+            "复合材料的组成与分类"
+          ]
+        },
+        {
+          "chapter": "第2章 增强纤维与基体材料",
+          "title": "碳纤维与玻璃纤维差别",
+          "summary": "能比较两类纤维在比强度、比刚度与成本上的差别，判断不同部位选材时优先考虑的指标。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 4.0,
+          "minutes": 30,
+          "prereqs": []
+        },
+        {
+          "chapter": "第2章 增强纤维与基体材料",
+          "title": "树脂基体的作用与要求",
+          "summary": "能说明基体传递载荷、保护纤维与决定耐温性的作用，判断固化工艺对基体性能的影响方向。",
+          "importance": 1,
+          "difficulty": 2,
+          "weight": 4.0,
+          "minutes": 45,
+          "prereqs": [
+            "碳纤维与玻璃纤维差别"
+          ]
+        },
+        {
+          "chapter": "第3章 单层板的刚度与强度",
+          "title": "单层板的正轴刚度参数",
+          "summary": "能写出单层板四个工程弹性常数并说明其含义，判断正轴应力应变关系的矩阵形式与对称性。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 6.0,
+          "minutes": 55,
+          "prereqs": []
+        },
+        {
+          "chapter": "第3章 单层板的刚度与强度",
+          "title": "偏轴应力应变转换",
+          "summary": "能用坐标转换求偏轴刚度与柔度分量，判断铺层角度改变后耦合项出现的原因与量级变化。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 7.0,
+          "minutes": 85,
+          "prereqs": [
+            "单层板的正轴刚度参数"
+          ]
+        },
+        {
+          "chapter": "第3章 单层板的刚度与强度",
+          "title": "单层板强度指标的确定",
+          "summary": "能区分纵向、横向拉伸与剪切强度，判断单层板在复杂应力下的危险方向与试验测定思路。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5.0,
+          "minutes": 50,
+          "prereqs": [
+            "单层板的正轴刚度参数"
+          ]
+        },
+        {
+          "chapter": "第4章 层合板经典层合理论",
+          "title": "层合板的铺层标记方法",
+          "summary": "能读懂并写出铺层顺序的符号表示，判断对称、反对称与均衡铺层在标记方式上的差别，并说明层组重复次数的写法。",
+          "importance": 3,
+          "difficulty": 1,
+          "weight": 5.0,
+          "minutes": 35,
+          "prereqs": []
+        },
+        {
+          "chapter": "第4章 层合板经典层合理论",
+          "title": "层合板刚度矩阵计算",
+          "summary": "能按各层偏轴刚度沿厚度积分求面内刚度与耦合刚度，判断拉伸与弯曲耦合产生的条件，并给出两类刚度的量纲差别。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 7.0,
+          "minutes": 90,
+          "prereqs": [
+            "层合板的铺层标记方法"
+          ]
+        },
+        {
+          "chapter": "第4章 层合板经典层合理论",
+          "title": "对称与均衡铺层的作用",
+          "summary": "能说明对称铺层消除拉弯耦合、均衡铺层消除拉剪耦合的道理，判断铺层设计应避免的缺陷。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5.0,
+          "minutes": 50,
+          "prereqs": [
+            "层合板的铺层标记方法"
+          ]
+        },
+        {
+          "chapter": "第5章 层合板强度与失效判据",
+          "title": "最大应力与最大应变判据",
+          "summary": "能按各方向应力或应变与许用值比较判断失效，说明两类判据忽略层间相互作用的局限，并说明判据选用对设计余量的影响。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 6.0,
+          "minutes": 55,
+          "prereqs": [
+            "单层板强度指标的确定"
+          ]
+        },
+        {
+          "chapter": "第5章 层合板强度与失效判据",
+          "title": "蔡-希尔与蔡-吴判据",
+          "summary": "能写出二次型失效判据并代入应力分量求失效指标，判断指标接近临界值时的安全余量含义。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 6.0,
+          "minutes": 80,
+          "prereqs": [
+            "最大应力与最大应变判据"
+          ]
+        },
+        {
+          "chapter": "第6章 复合材料成型工艺",
+          "title": "预浸料铺放与固化成型",
+          "summary": "能描述手工铺贴、自动铺带与热压罐固化的流程，判断孔隙与富胶等缺陷的形成环节，以及固化温度曲线对残余应力的影响。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 5.0,
+          "minutes": 35,
+          "prereqs": []
+        },
+        {
+          "chapter": "第6章 复合材料成型工艺",
+          "title": "RTM与缠绕工艺适用场景",
+          "summary": "能比较树脂传递模塑与纤维缠绕在形状、批量与纤维取向上的适用性，判断工艺选择的主要依据。",
+          "importance": 1,
+          "difficulty": 2,
+          "weight": 4.0,
+          "minutes": 45,
+          "prereqs": []
+        },
+        {
+          "chapter": "第7章 连接与装配设计",
+          "title": "机械连接与胶接载荷传递",
+          "summary": "能说明螺栓连接与胶接接头的传力路径，判断多排钉载分配不均与胶层剥离的成因，以及钉载与胶层剪应力的关系。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 6.0,
+          "minutes": 55,
+          "prereqs": []
+        },
+        {
+          "chapter": "第7章 连接与装配设计",
+          "title": "连接区的层间剥离风险",
+          "summary": "能指出连接区层间正应力与剪应力集中的位置，判断增加铺层或改变铺层顺序对剥离的抑制作用。",
+          "importance": 2,
+          "difficulty": 3,
+          "weight": 5.0,
+          "minutes": 70,
+          "prereqs": [
+            "机械连接与胶接载荷传递"
+          ]
+        },
+        {
+          "chapter": "第8章 损伤、修理与无损检测",
+          "title": "冲击损伤与分层扩展",
+          "summary": "能描述低速冲击后基体开裂、分层与纤维断裂的先后顺序，判断目视不可见损伤的危害，以及损伤容限设计的关注重点。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5.0,
+          "minutes": 50,
+          "prereqs": []
+        },
+        {
+          "chapter": "第8章 损伤、修理与无损检测",
+          "title": "超声检测与敲击检测",
+          "summary": "能说明超声穿透法与敲击法的检测原理与适用缺陷类型，判断检测结果对修理决策的作用。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 4.0,
+          "minutes": 30,
+          "prereqs": []
+        },
+        {
+          "chapter": "第9章 环境适应性与适航验证",
+          "title": "湿热环境对性能的影响",
+          "summary": "能说明吸湿与温度对基体模量与层间强度的影响，判断湿热老化后设计许用值的折减方向。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5.0,
+          "minutes": 50,
+          "prereqs": []
+        },
+        {
+          "chapter": "第9章 环境适应性与适航验证",
+          "title": "复合材料适航验证路径",
+          "summary": "能说明积木式验证从试样到部件的分级思路，判断材料许用值、设计值与结构验证的关系。",
+          "importance": 1,
+          "difficulty": 2,
+          "weight": 4.0,
+          "minutes": 50,
+          "prereqs": [
+            "层合板的铺层标记方法"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "低空飞行器法规",
+      "points": [
+        {
+          "chapter": "第1章 低空空域管理概述",
+          "title": "低空空域的分层使用规则",
+          "summary": "能说明低空空域的划分层次与各类空域的使用限制，判断飞行活动前应查阅的空域属性信息。",
+          "importance": 2,
+          "difficulty": 1,
+          "weight": 6.3,
+          "minutes": 30,
+          "prereqs": []
+        },
+        {
+          "chapter": "第1章 低空空域管理概述",
+          "title": "空域管理主体的职责划分",
+          "summary": "能区分空管、民航与地方管理部门在低空运行中的职责，判断遇到空域冲突时应报哪一级机构。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 6.3,
+          "minutes": 30,
+          "prereqs": []
+        },
+        {
+          "chapter": "第2章 无人驾驶航空器分类管理",
+          "title": "无人驾驶航空器的分类依据",
+          "summary": "能按重量、速度与运行风险对无人驾驶航空器分类，判断机型所属类别对应的管理要求差别。",
+          "importance": 3,
+          "difficulty": 1,
+          "weight": 8.1,
+          "minutes": 35,
+          "prereqs": []
+        },
+        {
+          "chapter": "第2章 无人驾驶航空器分类管理",
+          "title": "微型与轻型机型差异管理",
+          "summary": "能比较微型、轻型与小型机在登记、操控人员与运行许可上的要求差别，判断豁免适用的条件。",
+          "importance": 2,
+          "difficulty": 1,
+          "weight": 6.3,
+          "minutes": 30,
+          "prereqs": [
+            "无人驾驶航空器的分类依据"
+          ]
+        },
+        {
+          "chapter": "第3章 飞行计划与空域申请",
+          "title": "飞行计划申报的流程",
+          "summary": "能按提出申请、受理审核与批复执行的顺序说明飞行计划申报流程，判断需提前提交的材料。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 8.3,
+          "minutes": 50,
+          "prereqs": []
+        },
+        {
+          "chapter": "第3章 飞行计划与空域申请",
+          "title": "空域申请与临时空域使用",
+          "summary": "能说明固定空域与临时空域的使用条件，判断跨区域飞行时需分别办理的手续与协调对象。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 8.3,
+          "minutes": 70,
+          "prereqs": [
+            "飞行计划申报的流程"
+          ]
+        },
+        {
+          "chapter": "第3章 飞行计划与空域申请",
+          "title": "禁飞区与限飞区的识别",
+          "summary": "能通过官方渠道核查禁飞与限飞区域，判断机场净空区、敏感设施周边飞行活动的合法性边界。",
+          "importance": 3,
+          "difficulty": 1,
+          "weight": 7.3,
+          "minutes": 30,
+          "prereqs": []
+        },
+        {
+          "chapter": "第4章 操控人员资质与培训",
+          "title": "操控员执照的取得条件",
+          "summary": "能说明不同类别机型对操控人员执照与培训的要求，判断无证操控可能面临的责任与处罚。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 6.3,
+          "minutes": 30,
+          "prereqs": []
+        },
+        {
+          "chapter": "第4章 操控人员资质与培训",
+          "title": "训练与考试的内容构成",
+          "summary": "能列出理论、实操与应急处置三类训练内容，判断培训合格证明与执照申请之间的衔接关系。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 4.2,
+          "minutes": 25,
+          "prereqs": [
+            "操控员执照的取得条件"
+          ]
+        },
+        {
+          "chapter": "第5章 运行安全与适航管理",
+          "title": "运行风险评估的主要内容",
+          "summary": "能从人员、设备、环境与任务四方面识别运行风险，判断风险等级升高时应采取的缓解措施。",
+          "importance": 2,
+          "difficulty": 3,
+          "weight": 7.3,
+          "minutes": 75,
+          "prereqs": []
+        },
+        {
+          "chapter": "第5章 运行安全与适航管理",
+          "title": "实名登记与识别标志要求",
+          "summary": "能说明实名登记的对象与信息变更要求，判断未按规定粘贴识别标志时运行活动的合规缺口。",
+          "importance": 2,
+          "difficulty": 1,
+          "weight": 7.3,
+          "minutes": 30,
+          "prereqs": []
+        },
+        {
+          "chapter": "第5章 运行安全与适航管理",
+          "title": "适航与运行许可的适用范围",
+          "summary": "能区分适航要求与运行许可各自约束的对象，判断机型取证状态对商业运行准入的影响，以及不同运行场景的准入条件。",
+          "importance": 1,
+          "difficulty": 2,
+          "weight": 5.2,
+          "minutes": 45,
+          "prereqs": []
+        },
+        {
+          "chapter": "第6章 责任认定与保险",
+          "title": "事故责任划分与举证",
+          "summary": "能说明运营人、操控员与第三方之间的责任分配原则，判断事故调查中需保存的飞行数据。",
+          "importance": 2,
+          "difficulty": 3,
+          "weight": 7.3,
+          "minutes": 75,
+          "prereqs": []
+        },
+        {
+          "chapter": "第6章 责任认定与保险",
+          "title": "第三者责任险的投保要求",
+          "summary": "能说明投保责任险的义务来源与最低保障范围，判断未投保时从事经营活动的后果，以及保额与运行规模的匹配方式。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 6.3,
+          "minutes": 50,
+          "prereqs": [
+            "事故责任划分与举证"
+          ]
+        },
+        {
+          "chapter": "第7章 违规处罚与监管执法",
+          "title": "违规飞行的处罚种类",
+          "summary": "能列举警告、罚款、吊销执照与治安处罚等处置方式，判断不同违规情形对应的处理档次。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 5.2,
+          "minutes": 45,
+          "prereqs": []
+        }
+      ]
+    }
+  ]
+}

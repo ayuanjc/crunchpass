@@ -1,0 +1,638 @@
+{
+  "college": "体育科学学院",
+  "major": "休闲体育",
+  "batch": 3,
+  "courses": [
+    {
+      "name": "健身健美",
+      "points": [
+        {
+          "chapter": "第1章 健身健美运动概述",
+          "title": "健身健美运动的内容体系",
+          "summary": "能说明竞技健美、健身健美操与大众健身三部分之间的关系，判断某项训练内容属于健身健美的哪个分支。",
+          "importance": 2,
+          "difficulty": 1,
+          "weight": 5.7,
+          "minutes": 25,
+          "prereqs": []
+        },
+        {
+          "chapter": "第1章 健身健美运动概述",
+          "title": "竞技健美与大众健身的区别",
+          "summary": "能比较两类活动在评分标准、训练目标与参与人群上的差异，判断一项赛事属于竞技健美还是大众健身。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 4.7,
+          "minutes": 25,
+          "prereqs": [
+            "健身健美运动的内容体系"
+          ]
+        },
+        {
+          "chapter": "第2章 人体测量与体态评估",
+          "title": "身体形态指标的测量方法",
+          "summary": "能正确测量身高、体重与围度并说明各测量部位，判断测量数据出现异常时应检查的操作环节。",
+          "importance": 3,
+          "difficulty": 1,
+          "weight": 6.2,
+          "minutes": 30,
+          "prereqs": []
+        },
+        {
+          "chapter": "第2章 人体测量与体态评估",
+          "title": "体成分评估的常用方法",
+          "summary": "能说明皮褶法、生物电阻抗法与体脂率估算的适用条件，判断不同方法测得的体脂数据差异来源。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5.7,
+          "minutes": 45,
+          "prereqs": []
+        },
+        {
+          "chapter": "第3章 抗阻训练基础",
+          "title": "抗阻训练的动作模式分类",
+          "summary": "能按推、拉、蹲、髋铰链与旋转划分动作模式，判断某一训练动作属于哪种模式及其主要负荷部位。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 6.2,
+          "minutes": 45,
+          "prereqs": []
+        },
+        {
+          "chapter": "第3章 抗阻训练基础",
+          "title": "训练负荷与重复次数的关系",
+          "summary": "能说明负荷重量与最大重复次数之间的对应关系，判断某组训练安排所对应的训练目标是否合理。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 6.2,
+          "minutes": 60,
+          "prereqs": [
+            "抗阻训练的动作模式分类"
+          ]
+        },
+        {
+          "chapter": "第3章 抗阻训练基础",
+          "title": "训练动作的呼吸与节奏",
+          "summary": "能说明向心与离心阶段的呼吸配合与动作速度要求，判断一组动作中长时间憋气带来的风险。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5.2,
+          "minutes": 45,
+          "prereqs": [
+            "训练负荷与重复次数的关系"
+          ]
+        },
+        {
+          "chapter": "第4章 主要肌群的训练动作",
+          "title": "胸大肌训练动作的选择",
+          "summary": "能说明卧推、飞鸟与俯卧撑对胸大肌不同部位的刺激，判断某训练计划中胸部动作安排是否均衡。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 5.6,
+          "minutes": 50,
+          "prereqs": [
+            "抗阻训练的动作模式分类"
+          ]
+        },
+        {
+          "chapter": "第4章 主要肌群的训练动作",
+          "title": "背部肌群训练动作的要点",
+          "summary": "能说明划船与下拉动作的肩胛控制要求，判断练习者用腰部代偿完成动作时错误出现在哪里。",
+          "importance": 2,
+          "difficulty": 3,
+          "weight": 5.6,
+          "minutes": 55,
+          "prereqs": [
+            "抗阻训练的动作模式分类"
+          ]
+        },
+        {
+          "chapter": "第4章 主要肌群的训练动作",
+          "title": "下肢力量训练的动作要领",
+          "summary": "能说明深蹲与硬拉中膝髋踝的配合要求，判断练习者在下蹲深度与躯干角度上出现的常见错误。",
+          "importance": 2,
+          "difficulty": 3,
+          "weight": 5.6,
+          "minutes": 55,
+          "prereqs": [
+            "抗阻训练的动作模式分类"
+          ]
+        },
+        {
+          "chapter": "第5章 有氧与减脂训练",
+          "title": "有氧运动的强度控制方法",
+          "summary": "能用心率储备与自觉用力程度控制强度，判断某次有氧训练的强度区间是否符合减脂的需要。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 6.1,
+          "minutes": 50,
+          "prereqs": []
+        },
+        {
+          "chapter": "第5章 有氧与减脂训练",
+          "title": "减脂训练的处方设计",
+          "summary": "能按频率、强度、时间与形式设计减脂方案，判断一份减脂计划在能量消耗与可持续性上的问题。",
+          "importance": 2,
+          "difficulty": 3,
+          "weight": 6.1,
+          "minutes": 65,
+          "prereqs": [
+            "有氧运动的强度控制方法"
+          ]
+        },
+        {
+          "chapter": "第6章 训练计划编制",
+          "title": "训练计划的周期安排",
+          "summary": "能说明准备期、比赛期与过渡期的负荷变化，判断一份年度训练计划在分期安排上是否合理。",
+          "importance": 2,
+          "difficulty": 3,
+          "weight": 6.1,
+          "minutes": 60,
+          "prereqs": [
+            "训练负荷与重复次数的关系"
+          ]
+        },
+        {
+          "chapter": "第6章 训练计划编制",
+          "title": "初级与进阶计划的差异",
+          "summary": "能比较初级与进阶计划在动作数量、训练频率与负荷上的差别，判断某训练者应选择哪一类计划。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 4.6,
+          "minutes": 40,
+          "prereqs": [
+            "训练计划的周期安排"
+          ]
+        },
+        {
+          "chapter": "第7章 营养与体重控制",
+          "title": "蛋白质摄入与肌肉合成",
+          "summary": "能说明蛋白质需要量与分配时机的原则，判断某健身者的蛋白质摄入安排是否满足增肌需求。",
+          "importance": 1,
+          "difficulty": 2,
+          "weight": 5.6,
+          "minutes": 50,
+          "prereqs": []
+        },
+        {
+          "chapter": "第7章 营养与体重控制",
+          "title": "赛前减脂与脱水的方法",
+          "summary": "能说明赛前减脂与控水的基本做法及其风险，判断某备赛方案在健康与竞技状态上的隐患。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 4.6,
+          "minutes": 40,
+          "prereqs": [
+            "减脂训练的处方设计"
+          ]
+        },
+        {
+          "chapter": "第8章 健身指导与损伤预防",
+          "title": "健身指导的沟通与纠错",
+          "summary": "能说明动作示范、口令提示与即时反馈的指导方式，判断指导者纠正动作时先后顺序是否得当。",
+          "importance": 1,
+          "difficulty": 2,
+          "weight": 5.1,
+          "minutes": 45,
+          "prereqs": []
+        },
+        {
+          "chapter": "第8章 健身指导与损伤预防",
+          "title": "常见训练损伤的预防",
+          "summary": "能说明热身、动作控制与负荷递增的预防作用，判断某训练安排中容易引起运动损伤的环节。",
+          "importance": 3,
+          "difficulty": 1,
+          "weight": 5.1,
+          "minutes": 30,
+          "prereqs": [
+            "抗阻训练的动作模式分类"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "休闲体育项目策划与管理",
+      "points": [
+        {
+          "chapter": "第1章 休闲体育项目策划概述",
+          "title": "休闲体育项目策划的内涵",
+          "summary": "能说明策划在目标设定、创意生成与方案落地上的作用，判断某项工作是否属于项目策划的范畴。",
+          "importance": 2,
+          "difficulty": 1,
+          "weight": 5.2,
+          "minutes": 25,
+          "prereqs": []
+        },
+        {
+          "chapter": "第1章 休闲体育项目策划概述",
+          "title": "项目策划的基本流程环节",
+          "summary": "能按调研、定位、方案、预算与评估排出策划流程，判断某策划案缺失某一环节对实施的影响。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 6.2,
+          "minutes": 50,
+          "prereqs": [
+            "休闲体育项目策划的内涵"
+          ]
+        },
+        {
+          "chapter": "第2章 市场需求调研",
+          "title": "目标人群的需求调研方法",
+          "summary": "能选择问卷、访谈与观察法获取需求信息，判断某次调研设计在样本选择与题项设置上的不足。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 6.2,
+          "minutes": 50,
+          "prereqs": [
+            "项目策划的基本流程环节"
+          ]
+        },
+        {
+          "chapter": "第2章 市场需求调研",
+          "title": "调研数据的整理与解读",
+          "summary": "能对调研数据分类汇总并提炼需求特征，判断调研结论与原始数据之间是否存在明显偏差。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 4.7,
+          "minutes": 40,
+          "prereqs": [
+            "目标人群的需求调研方法"
+          ]
+        },
+        {
+          "chapter": "第3章 项目定位与主题设计",
+          "title": "项目定位的要素与方法",
+          "summary": "能说明目标人群、差异化与价值主张三项定位要素，判断某项目的定位表述是否清晰可行。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 6.2,
+          "minutes": 50,
+          "prereqs": [
+            "调研数据的整理与解读"
+          ]
+        },
+        {
+          "chapter": "第3章 项目定位与主题设计",
+          "title": "项目主题创意的生成路径",
+          "summary": "能说明从资源、人群与场景出发的创意路径，判断一个活动主题是否具有辨识度与可执行性。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 4.7,
+          "minutes": 40,
+          "prereqs": [
+            "项目定位的要素与方法"
+          ]
+        },
+        {
+          "chapter": "第4章 活动方案设计",
+          "title": "活动方案的内容结构",
+          "summary": "能说明方案中的目标、内容、流程与保障四部分，判断一份活动方案在结构上缺失了哪些内容。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5.7,
+          "minutes": 45,
+          "prereqs": [
+            "项目定位的要素与方法"
+          ]
+        },
+        {
+          "chapter": "第4章 活动方案设计",
+          "title": "活动日程与场地动线设计",
+          "summary": "能安排活动各环节的时序并规划人流路线，判断现场出现拥挤或等待过长时问题所在的环节。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 6.2,
+          "minutes": 65,
+          "prereqs": [
+            "活动方案的内容结构"
+          ]
+        },
+        {
+          "chapter": "第4章 活动方案设计",
+          "title": "参与规则与安全预案设计",
+          "summary": "能说明报名条件、分组规则与应急预案的要素，判断方案中安全责任与处置流程是否完整。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 6.2,
+          "minutes": 65,
+          "prereqs": [
+            "活动方案的内容结构"
+          ]
+        },
+        {
+          "chapter": "第5章 项目预算与资源配置",
+          "title": "项目预算的编制方法",
+          "summary": "能按固定成本与变动成本列出预算科目，判断一份预算在科目遗漏与估算偏差上存在的问题。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 6.2,
+          "minutes": 55,
+          "prereqs": [
+            "活动方案的内容结构"
+          ]
+        },
+        {
+          "chapter": "第5章 项目预算与资源配置",
+          "title": "人财物资源的配置",
+          "summary": "能按岗位需求配置人员、器材与场地资源，判断资源配置方式与活动规模之间是否相互匹配。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 4.7,
+          "minutes": 40,
+          "prereqs": [
+            "项目预算的编制方法"
+          ]
+        },
+        {
+          "chapter": "第5章 项目预算与资源配置",
+          "title": "成本控制的关键节点",
+          "summary": "能识别采购、人力与场地三项主要成本的控制点，判断某项目出现预算超支的具体原因，并说明判断依据。",
+          "importance": 2,
+          "difficulty": 3,
+          "weight": 5.7,
+          "minutes": 60,
+          "prereqs": [
+            "项目预算的编制方法"
+          ]
+        },
+        {
+          "chapter": "第6章 项目执行与现场管理",
+          "title": "现场执行的岗位分工",
+          "summary": "能按指挥、执行与保障三类划分现场岗位职责，判断活动现场出现指挥混乱时所暴露的分工问题。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 4.7,
+          "minutes": 40,
+          "prereqs": [
+            "活动方案的内容结构"
+          ]
+        },
+        {
+          "chapter": "第6章 项目执行与现场管理",
+          "title": "突发状况的现场处置",
+          "summary": "能按预警、响应与善后的顺序处置突发事件，判断天气突变或人员受伤时的现场处置是否得当。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 6.2,
+          "minutes": 65,
+          "prereqs": [
+            "现场执行的岗位分工"
+          ]
+        },
+        {
+          "chapter": "第7章 项目推广与招商",
+          "title": "项目推广的渠道组合",
+          "summary": "能说明线上平台、社群与线下渠道的组合方式，判断某推广方案在触达目标人群上的实际效果。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5.2,
+          "minutes": 45,
+          "prereqs": []
+        },
+        {
+          "chapter": "第7章 项目推广与招商",
+          "title": "赞助招商的方案设计",
+          "summary": "能说明赞助权益的分级划分与回报设计，判断一份招商方案对潜在赞助方的吸引力强弱所在。",
+          "importance": 2,
+          "difficulty": 3,
+          "weight": 5.7,
+          "minutes": 60,
+          "prereqs": [
+            "项目推广的渠道组合"
+          ]
+        },
+        {
+          "chapter": "第8章 项目评估与风险控制",
+          "title": "项目效果评估的指标",
+          "summary": "能按参与人数、满意度与传播效果设定指标，判断评估指标能否反映项目目标的实际达成。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 5.7,
+          "minutes": 50,
+          "prereqs": [
+            "活动方案的内容结构"
+          ]
+        },
+        {
+          "chapter": "第8章 项目评估与风险控制",
+          "title": "项目风险的等级评估",
+          "summary": "能按发生概率与影响程度划分风险等级，判断某项目风险清单中应当优先处置的具体事项。",
+          "importance": 1,
+          "difficulty": 2,
+          "weight": 4.6,
+          "minutes": 45,
+          "prereqs": []
+        }
+      ]
+    },
+    {
+      "name": "健身俱乐部经营与管理",
+      "points": [
+        {
+          "chapter": "第1章 健身俱乐部概述",
+          "title": "健身俱乐部的类型与业态",
+          "summary": "能说明综合馆、工作室与社区店的业态差异，判断某一俱乐部属于哪种类型及其经营上的特点。",
+          "importance": 3,
+          "difficulty": 1,
+          "weight": 6.2,
+          "minutes": 30,
+          "prereqs": []
+        },
+        {
+          "chapter": "第1章 健身俱乐部概述",
+          "title": "俱乐部的经营要素构成",
+          "summary": "能列举场地、设备、人员与会员四类经营要素，判断某俱乐部经营困难时主要缺失的是哪类要素。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 5.2,
+          "minutes": 30,
+          "prereqs": [
+            "健身俱乐部的类型与业态"
+          ]
+        },
+        {
+          "chapter": "第2章 选址与空间规划",
+          "title": "俱乐部选址的评估要素",
+          "summary": "能说明商圈人口、交通可达与租金水平的评估要点，判断某备选店址在客源基础上的优劣。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 6.2,
+          "minutes": 50,
+          "prereqs": []
+        },
+        {
+          "chapter": "第2章 选址与空间规划",
+          "title": "功能分区与器械布局",
+          "summary": "能按有氧、力量、操课与休息区划分空间，判断某店面布局在使用效率与安全上存在的问题。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5.7,
+          "minutes": 45,
+          "prereqs": [
+            "俱乐部选址的评估要素"
+          ]
+        },
+        {
+          "chapter": "第3章 组织架构与人员管理",
+          "title": "俱乐部组织架构的设置",
+          "summary": "能按店长、会籍、教练与前台四类岗位划分部门职责，判断某俱乐部岗位设置中存在的职责空缺。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 5.7,
+          "minutes": 50,
+          "prereqs": []
+        },
+        {
+          "chapter": "第3章 组织架构与人员管理",
+          "title": "员工招聘与培训流程",
+          "summary": "能说明岗位需求、面试筛选与岗前培训的步骤，判断某招聘流程在用人标准上出现的疏漏。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 4.7,
+          "minutes": 40,
+          "prereqs": [
+            "俱乐部组织架构的设置"
+          ]
+        },
+        {
+          "chapter": "第3章 组织架构与人员管理",
+          "title": "教练团队的绩效考核",
+          "summary": "能按课时量、续课率与会员评价三方面设计考核指标，判断只用课时量考核带来的服务偏差。",
+          "importance": 2,
+          "difficulty": 3,
+          "weight": 6.2,
+          "minutes": 65,
+          "prereqs": [
+            "俱乐部组织架构的设置"
+          ]
+        },
+        {
+          "chapter": "第4章 会员开发与销售",
+          "title": "会员卡产品的设计",
+          "summary": "能说明年卡、次卡与储值卡的价格与权益设置，判断某卡种设计在现金流与履约上的风险。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 6.1,
+          "minutes": 50,
+          "prereqs": [
+            "俱乐部的经营要素构成"
+          ]
+        },
+        {
+          "chapter": "第4章 会员开发与销售",
+          "title": "会籍销售的流程与话术",
+          "summary": "能按接待、体验、报价与成交推进销售，判断销售过程中出现的过度承诺与服务纠纷隐患。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5.6,
+          "minutes": 45,
+          "prereqs": [
+            "会员卡产品的设计"
+          ]
+        },
+        {
+          "chapter": "第4章 会员开发与销售",
+          "title": "会籍顾问的客户线索管理",
+          "summary": "能说明线索来源、跟进节奏与转化记录的要点，判断某会籍顾问在客户跟进环节出现的具体失误。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 4.6,
+          "minutes": 40,
+          "prereqs": [
+            "会籍销售的流程与话术"
+          ]
+        },
+        {
+          "chapter": "第5章 会员服务与保留",
+          "title": "会员流失的原因分析",
+          "summary": "能从课程、服务、价格与距离四方面分析流失原因，判断某月会员流失率升高背后的主要因素。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 6.1,
+          "minutes": 65,
+          "prereqs": [
+            "会员卡产品的设计"
+          ]
+        },
+        {
+          "chapter": "第5章 会员服务与保留",
+          "title": "会员活动与社群运营",
+          "summary": "能说明会员活动的常见类型与社群维护方式，判断某活动方案在提升会员粘性上的实际效果。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 4.6,
+          "minutes": 45,
+          "prereqs": []
+        },
+        {
+          "chapter": "第6章 私教产品与课程管理",
+          "title": "私教课程的定价策略",
+          "summary": "能说明按课时、套餐与等级定价的差别及其适用情形，判断某私教价格体系在竞争力与毛利上的问题。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5.6,
+          "minutes": 50,
+          "prereqs": [
+            "会员卡产品的设计"
+          ]
+        },
+        {
+          "chapter": "第6章 私教产品与课程管理",
+          "title": "私教服务的交付流程",
+          "summary": "能按体测、方案、授课与复评四个环节交付私教服务，判断某交付环节缺失对续课率的影响。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 5.1,
+          "minutes": 40,
+          "prereqs": [
+            "私教课程的定价策略"
+          ]
+        },
+        {
+          "chapter": "第7章 财务管理与成本控制",
+          "title": "俱乐部收入结构分析",
+          "summary": "能区分会籍收入、私教收入与商品收入三者的占比，判断某俱乐部收入结构过于单一带来的风险。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 6.1,
+          "minutes": 60,
+          "prereqs": []
+        },
+        {
+          "chapter": "第7章 财务管理与成本控制",
+          "title": "运营成本的控制要点",
+          "summary": "能识别人力、房租与能耗三项主要成本，判断某俱乐部压缩成本时不应削减的支出项目与原因。",
+          "importance": 2,
+          "difficulty": 3,
+          "weight": 6.1,
+          "minutes": 65,
+          "prereqs": [
+            "俱乐部收入结构分析"
+          ]
+        },
+        {
+          "chapter": "第8章 连锁经营与品牌建设",
+          "title": "连锁扩张的模式选择",
+          "summary": "能比较直营、加盟与托管三种扩张模式的适用条件，判断某品牌进入新城市时应选择的扩张方式。",
+          "importance": 2,
+          "difficulty": 3,
+          "weight": 5.6,
+          "minutes": 60,
+          "prereqs": [
+            "俱乐部的经营要素构成"
+          ]
+        },
+        {
+          "chapter": "第8章 连锁经营与品牌建设",
+          "title": "俱乐部品牌形象塑造",
+          "summary": "能说明视觉识别、服务体验与口碑传播的作用，判断某俱乐部的品牌定位在传播上的问题。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 4.6,
+          "minutes": 40,
+          "prereqs": []
+        }
+      ]
+    }
+  ]
+}

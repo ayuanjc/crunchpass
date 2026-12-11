@@ -1,0 +1,865 @@
+{
+  "college": "计算机学院",
+  "major": "工业软件",
+  "batch": 4,
+  "courses": [
+    {
+      "name": "工业设计应用软件基础",
+      "points": [
+        {
+          "chapter": "第1章 工业设计与数字化建模流程",
+          "title": "工业设计流程与数字化工具链",
+          "summary": "能说明从概念草图到三维模型再到渲染出图的工具分工，判断不同设计阶段应交付哪些数字文件。",
+          "importance": 2,
+          "difficulty": 1,
+          "weight": 4,
+          "minutes": 30,
+          "prereqs": []
+        },
+        {
+          "chapter": "第1章 工业设计与数字化建模流程",
+          "title": "草图约束与尺寸驱动建模",
+          "summary": "能建立带约束的草图并修改尺寸，说明约束类型对草图自由度的影响与欠约束产生的原因。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 7,
+          "minutes": 59,
+          "prereqs": [
+            "工业设计流程与数字化工具链"
+          ]
+        },
+        {
+          "chapter": "第2章 基础特征与实体建模",
+          "title": "拉伸旋转与扫描特征构建",
+          "summary": "能选用拉伸、旋转、扫描与放样特征构建零件，判断特征顺序变化对实体结果形状与重建的影响。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 7.1,
+          "minutes": 59,
+          "prereqs": [
+            "草图约束与尺寸驱动建模"
+          ]
+        },
+        {
+          "chapter": "第2章 基础特征与实体建模",
+          "title": "基准与定位特征的用法",
+          "summary": "能设置基准面与定位基准，说明参考几何在多层特征建模中的复用方式、注意事项与失效原因。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5.3,
+          "minutes": 52,
+          "prereqs": [
+            "拉伸旋转与扫描特征构建"
+          ]
+        },
+        {
+          "chapter": "第2章 基础特征与实体建模",
+          "title": "特征顺序与模型重建",
+          "summary": "能说明参数修改后模型重建的过程，判断重建失败的常见原因与特征父子关系的修复方式。",
+          "importance": 2,
+          "difficulty": 3,
+          "weight": 6.2,
+          "minutes": 85,
+          "prereqs": [
+            "拉伸旋转与扫描特征构建"
+          ]
+        },
+        {
+          "chapter": "第2章 基础特征与实体建模",
+          "title": "实体与曲面的混用边界",
+          "summary": "能区分实体建模与曲面建模的适用对象，判断混合建模时缝合与剪切的先后顺序以及失败排查方向。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5.3,
+          "minutes": 52,
+          "prereqs": [
+            "基准与定位特征的用法"
+          ]
+        },
+        {
+          "chapter": "第3章 曲面建模与曲面质量",
+          "title": "NURBS曲线的阶次与控制点",
+          "summary": "能说明控制点、阶次与节点向量对曲面形状的影响，判断曲线升阶与降阶的适用场合与副作用。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 8,
+          "minutes": 95,
+          "prereqs": [
+            "基准与定位特征的用法"
+          ]
+        },
+        {
+          "chapter": "第3章 曲面建模与曲面质量",
+          "title": "曲面连续性G1与G2判断",
+          "summary": "能判断曲面之间位置、相切与曲率连续的差别，说明检测曲面质量的方法、常见缺陷与其成因。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 7.1,
+          "minutes": 59,
+          "prereqs": [
+            "NURBS曲线的阶次与控制点"
+          ]
+        },
+        {
+          "chapter": "第3章 曲面建模与曲面质量",
+          "title": "曲面缝合与实体化处理",
+          "summary": "能缝合曲面并转为实体，判断缝隙、重叠面与自相交导致转换失败时的排查顺序与处理办法。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 7.9,
+          "minutes": 95,
+          "prereqs": [
+            "曲面连续性G1与G2判断"
+          ]
+        },
+        {
+          "chapter": "第4章 装配设计与工程图输出",
+          "title": "装配约束与干涉检查",
+          "summary": "能添加装配约束并检查干涉，判断过约束与欠约束在装配体中的表现、报错信息与调整方式。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 7.1,
+          "minutes": 59,
+          "prereqs": [
+            "拉伸旋转与扫描特征构建"
+          ]
+        },
+        {
+          "chapter": "第4章 装配设计与工程图输出",
+          "title": "工程图的视图与尺寸标注",
+          "summary": "能由三维模型生成工程视图并标注尺寸，说明剖视、局部放大与公差标注各自适用的场合与规范。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5.3,
+          "minutes": 52,
+          "prereqs": [
+            "装配约束与干涉检查"
+          ]
+        },
+        {
+          "chapter": "第5章 材质渲染与效果表现",
+          "title": "材质与贴图通道的作用",
+          "summary": "能设置材质与贴图通道，说明粗糙度、反射与透明度参数对表面外观与渲染真实感的影响程度。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5.3,
+          "minutes": 52,
+          "prereqs": [
+            "特征顺序与模型重建"
+          ]
+        },
+        {
+          "chapter": "第5章 材质渲染与效果表现",
+          "title": "光照类型与渲染参数设置",
+          "summary": "能选择光照类型并调整渲染参数，判断环境光、区域光与背景设置对最终画面亮度与层次的作用。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5.3,
+          "minutes": 52,
+          "prereqs": [
+            "材质与贴图通道的作用"
+          ]
+        },
+        {
+          "chapter": "第5章 材质渲染与效果表现",
+          "title": "渲染出图与后期处理",
+          "summary": "能导出渲染图并完成后期调整，说明分辨率、采样与输出格式选择对图像质量与渲染耗时的权衡。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 2.7,
+          "minutes": 25,
+          "prereqs": [
+            "光照类型与渲染参数设置"
+          ]
+        },
+        {
+          "chapter": "第6章 结构设计与样机验证",
+          "title": "产品结构的分件与装配关系",
+          "summary": "能按装配与维修需求拆分零件，判断分件方案对结构强度、模具成本与制造工艺的影响程度。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5.3,
+          "minutes": 52,
+          "prereqs": [
+            "装配约束与干涉检查"
+          ]
+        },
+        {
+          "chapter": "第6章 结构设计与样机验证",
+          "title": "快速成型与文件格式导出",
+          "summary": "能导出适合快速成型的模型文件，判断壁厚、悬空结构与模型封闭性对打印结果与成型精度的影响。",
+          "importance": 2,
+          "difficulty": 1,
+          "weight": 4,
+          "minutes": 30,
+          "prereqs": [
+            "产品结构的分件与装配关系"
+          ]
+        },
+        {
+          "chapter": "第6章 结构设计与样机验证",
+          "title": "机构运动仿真与干涉",
+          "summary": "能设置运动副并运行机构仿真，判断运动过程中出现干涉或卡死时应修改的结构尺寸与约束参数。",
+          "importance": 1,
+          "difficulty": 3,
+          "weight": 4.4,
+          "minutes": 75,
+          "prereqs": [
+            "装配约束与干涉检查"
+          ]
+        },
+        {
+          "chapter": "第6章 结构设计与样机验证",
+          "title": "设计变更与模型版本管理",
+          "summary": "能说明设计变更的传递路径与版本命名规则，判断旧版本模型被误用的风险与规避做法及审查要点。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 2.7,
+          "minutes": 25,
+          "prereqs": [
+            "基准与定位特征的用法"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "工业软件需求分析与项目管理",
+      "points": [
+        {
+          "chapter": "第1章 工业软件需求的特点",
+          "title": "工业软件需求的领域知识依赖",
+          "summary": "能说明工业软件需求对工艺知识与现场约束的依赖，判断需求描述中隐含的专业前提与遗漏风险。",
+          "importance": 2,
+          "difficulty": 1,
+          "weight": 4.1,
+          "minutes": 30,
+          "prereqs": []
+        },
+        {
+          "chapter": "第1章 工业软件需求的特点",
+          "title": "功能需求与非功能需求划分",
+          "summary": "能区分功能需求与非功能需求，把性能、可靠性、接口与安全约束准确归入相应类别并说明依据。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 7.2,
+          "minutes": 59,
+          "prereqs": [
+            "工业软件需求的领域知识依赖"
+          ]
+        },
+        {
+          "chapter": "第2章 需求获取与分析方法",
+          "title": "用户访谈与现场观察方法",
+          "summary": "能设计访谈提纲并记录现场流程，判断用户表述与实际操作不一致时应通过哪些记录核对。",
+          "importance": 2,
+          "difficulty": 1,
+          "weight": 4.1,
+          "minutes": 30,
+          "prereqs": []
+        },
+        {
+          "chapter": "第2章 需求获取与分析方法",
+          "title": "用例建模与场景描述",
+          "summary": "能用用例描述参与者与主成功场景，判断用例粒度、前置条件与异常流程的覆盖是否充分。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5.5,
+          "minutes": 52,
+          "prereqs": [
+            "用户访谈与现场观察方法"
+          ]
+        },
+        {
+          "chapter": "第2章 需求获取与分析方法",
+          "title": "数据流与业务过程建模",
+          "summary": "能画出业务数据流并标注加工与存储，判断现有流程中的瓶颈环节、信息断点与冗余步骤。",
+          "importance": 2,
+          "difficulty": 3,
+          "weight": 6.4,
+          "minutes": 85,
+          "prereqs": [
+            "用例建模与场景描述"
+          ]
+        },
+        {
+          "chapter": "第3章 需求规格说明的编写",
+          "title": "需求规格说明的结构要素",
+          "summary": "能按模板写出需求规格说明的条目，判断每条需求是否具备唯一编号、量化指标与验收依据。",
+          "importance": 3,
+          "difficulty": 1,
+          "weight": 5.9,
+          "minutes": 35,
+          "prereqs": [
+            "功能需求与非功能需求划分"
+          ]
+        },
+        {
+          "chapter": "第3章 需求规格说明的编写",
+          "title": "需求的可验证性与追踪",
+          "summary": "能建立需求与设计、测试的追踪关系，判断需求变更时受影响的工作产品范围与回归验证内容。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 7.2,
+          "minutes": 59,
+          "prereqs": [
+            "需求规格说明的结构要素"
+          ]
+        },
+        {
+          "chapter": "第4章 软件项目管理基础",
+          "title": "项目章程与干系人识别",
+          "summary": "能编写项目章程并识别干系人，判断各方关注点差异对需求优先级与验收标准的影响与协调办法。",
+          "importance": 2,
+          "difficulty": 1,
+          "weight": 4.1,
+          "minutes": 30,
+          "prereqs": []
+        },
+        {
+          "chapter": "第4章 软件项目管理基础",
+          "title": "工作分解结构与任务估算",
+          "summary": "能拆分工作分解结构并估算任务工期，判断估算中遗漏的协调、验证与返工工作量对进度的影响。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 8.2,
+          "minutes": 95,
+          "prereqs": [
+            "项目章程与干系人识别"
+          ]
+        },
+        {
+          "chapter": "第5章 进度与成本控制",
+          "title": "甘特图与关键路径分析",
+          "summary": "能绘制甘特图并计算关键路径，判断任务延误对总工期的影响与可压缩的环节及压缩代价。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 8.1,
+          "minutes": 95,
+          "prereqs": [
+            "工作分解结构与任务估算"
+          ]
+        },
+        {
+          "chapter": "第5章 进度与成本控制",
+          "title": "成本预算与偏差分析",
+          "summary": "能编制成本预算并分析偏差，判断进度偏差与成本偏差同时出现时的处置顺序与预警手段。",
+          "importance": 2,
+          "difficulty": 3,
+          "weight": 6.4,
+          "minutes": 85,
+          "prereqs": [
+            "甘特图与关键路径分析"
+          ]
+        },
+        {
+          "chapter": "第5章 进度与成本控制",
+          "title": "迭代计划与需求优先级",
+          "summary": "能按优先级安排迭代内容，判断需求价值、技术风险与实现成本之间的权衡方式与调整时机。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5.5,
+          "minutes": 52,
+          "prereqs": [
+            "项目章程与干系人识别"
+          ]
+        },
+        {
+          "chapter": "第6章 质量与配置管理",
+          "title": "配置管理与变更控制流程",
+          "summary": "能建立配置库并执行变更控制，判断变更申请、影响分析、评审与基线更新的先后顺序及时序约束。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 7.2,
+          "minutes": 59,
+          "prereqs": [
+            "工作分解结构与任务估算"
+          ]
+        },
+        {
+          "chapter": "第6章 质量与配置管理",
+          "title": "评审与测试的质量保证",
+          "summary": "能组织需求评审与测试设计，判断缺陷发现越晚带来的返工代价与可采取的预防手段与改进措施。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5.5,
+          "minutes": 52,
+          "prereqs": [
+            "需求的可验证性与追踪"
+          ]
+        },
+        {
+          "chapter": "第7章 风险管理与团队协作",
+          "title": "风险识别与应对策略",
+          "summary": "能识别项目风险并制定应对策略，判断规避、转移、减轻与接受四种策略各自的适用情形。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5.5,
+          "minutes": 52,
+          "prereqs": [
+            "工作分解结构与任务估算"
+          ]
+        },
+        {
+          "chapter": "第7章 风险管理与团队协作",
+          "title": "团队沟通与协作机制",
+          "summary": "能设计团队沟通机制与例会节奏，判断信息传递失真时的责任划分、补救措施与改进方向。",
+          "importance": 1,
+          "difficulty": 2,
+          "weight": 3.6,
+          "minutes": 45,
+          "prereqs": [
+            "项目章程与干系人识别"
+          ]
+        },
+        {
+          "chapter": "第8章 项目收尾与交付",
+          "title": "验收交付与项目复盘",
+          "summary": "能组织验收交付并复盘项目，判断验收标准未达成时的处理路径、遗留问题与经验沉淀方式。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5.5,
+          "minutes": 52,
+          "prereqs": [
+            "配置管理与变更控制流程"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "工业大数据与智能分析",
+      "points": [
+        {
+          "chapter": "第1章 工业数据的来源与特征",
+          "title": "工业数据的多源异构特征",
+          "summary": "能说明设备、工艺与管理数据的来源与结构差异，判断多源数据整合时的对齐要求与冲突点。",
+          "importance": 2,
+          "difficulty": 1,
+          "weight": 3.7,
+          "minutes": 30,
+          "prereqs": []
+        },
+        {
+          "chapter": "第1章 工业数据的来源与特征",
+          "title": "数据质量问题的识别",
+          "summary": "能识别重复、缺失、异常与不一致等质量问题，判断其对后续统计与分析结论的影响程度。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5,
+          "minutes": 52,
+          "prereqs": [
+            "工业数据的多源异构特征"
+          ]
+        },
+        {
+          "chapter": "第2章 数据采集与预处理",
+          "title": "传感器采集与时间对齐",
+          "summary": "能说明传感器采集频率与时间戳对齐方式，判断采样不同步造成的错位现象、补偿办法与校验方法。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5,
+          "minutes": 52,
+          "prereqs": [
+            "数据质量问题的识别"
+          ]
+        },
+        {
+          "chapter": "第2章 数据采集与预处理",
+          "title": "缺失值与异常值处理",
+          "summary": "能选择删除、插补与平滑策略处理缺失与异常，判断不同策略带来的偏差风险与适用前提。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 6.6,
+          "minutes": 59,
+          "prereqs": [
+            "传感器采集与时间对齐"
+          ]
+        },
+        {
+          "chapter": "第2章 数据采集与预处理",
+          "title": "数据清洗流程与规则设计",
+          "summary": "能设计数据清洗规则与执行流程，判断规则冲突时的执行顺序、结果校验、回滚方式与审计记录。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 6.6,
+          "minutes": 59,
+          "prereqs": [
+            "缺失值与异常值处理"
+          ]
+        },
+        {
+          "chapter": "第3章 数据存储与计算平台",
+          "title": "关系库与列式存储的取舍",
+          "summary": "能比较行式关系库与列式存储在查询与压缩上的差别，判断分析场景的存储选型依据与成本代价。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5,
+          "minutes": 52,
+          "prereqs": [
+            "数据质量问题的识别"
+          ]
+        },
+        {
+          "chapter": "第3章 数据存储与计算平台",
+          "title": "批处理与流处理的计算模型",
+          "summary": "能说明批处理与流处理的计算模型差异，判断实时性要求下的延迟、吞吐与容错权衡及架构取舍。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 7.5,
+          "minutes": 95,
+          "prereqs": [
+            "关系库与列式存储的取舍"
+          ]
+        },
+        {
+          "chapter": "第3章 数据存储与计算平台",
+          "title": "数据分区与索引设计",
+          "summary": "能按时间与业务维度设计分区与索引，判断分区粒度过粗或过细对查询性能与维护代价的影响。",
+          "importance": 2,
+          "difficulty": 3,
+          "weight": 5.8,
+          "minutes": 85,
+          "prereqs": [
+            "关系库与列式存储的取舍"
+          ]
+        },
+        {
+          "chapter": "第4章 统计分析与特征工程",
+          "title": "描述统计与分布特征分析",
+          "summary": "能计算描述统计量并解读分布形态，判断均值与中位数在偏态与离群数据下适用性的具体差异。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5,
+          "minutes": 52,
+          "prereqs": [
+            "数据质量问题的识别"
+          ]
+        },
+        {
+          "chapter": "第4章 统计分析与特征工程",
+          "title": "相关性分析与显著性判断",
+          "summary": "能计算相关系数并判断显著性，说明相关关系不能直接推出因果关系的原因、验证思路与常见陷阱。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 7.5,
+          "minutes": 95,
+          "prereqs": [
+            "描述统计与分布特征分析"
+          ]
+        },
+        {
+          "chapter": "第4章 统计分析与特征工程",
+          "title": "特征构造与降维方法",
+          "summary": "能构造派生特征并进行降维，判断主成分分析与特征筛选在效果与可解释性上的差别及取舍依据。",
+          "importance": 2,
+          "difficulty": 3,
+          "weight": 5.8,
+          "minutes": 85,
+          "prereqs": [
+            "描述统计与分布特征分析"
+          ]
+        },
+        {
+          "chapter": "第5章 时序数据与工况分析",
+          "title": "时序数据的趋势与周期分解",
+          "summary": "能分解时序数据的趋势、周期与随机项，判断突变点与周期性停机对分解结果造成的干扰。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 7.5,
+          "minutes": 95,
+          "prereqs": [
+            "特征构造与降维方法"
+          ]
+        },
+        {
+          "chapter": "第5章 时序数据与工况分析",
+          "title": "滑动窗口与统计特征提取",
+          "summary": "能选择窗口长度与步长并提取统计特征，判断窗口过短或过长造成的特征失真与平滑过度问题。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 6.6,
+          "minutes": 59,
+          "prereqs": [
+            "特征构造与降维方法"
+          ]
+        },
+        {
+          "chapter": "第5章 时序数据与工况分析",
+          "title": "工况异常的检测思路",
+          "summary": "能按工况分段建立基线并识别偏离，判断阈值设定与误报漏报之间的平衡、维护成本与响应动作。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5,
+          "minutes": 52,
+          "prereqs": [
+            "滑动窗口与统计特征提取"
+          ]
+        },
+        {
+          "chapter": "第6章 数据可视化与报表",
+          "title": "可视化图表类型的选择",
+          "summary": "能按数据关系选择折线、散点、箱线与热力图，判断图表类型与结论表达的匹配度与误导风险。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5,
+          "minutes": 52,
+          "prereqs": [
+            "描述统计与分布特征分析"
+          ]
+        },
+        {
+          "chapter": "第6章 数据可视化与报表",
+          "title": "看板与报表指标设计",
+          "summary": "能设计看板的指标口径与刷新频率，判断指标定义不一致导致的解读分歧与统计口径问题。",
+          "importance": 1,
+          "difficulty": 2,
+          "weight": 3.3,
+          "minutes": 45,
+          "prereqs": [
+            "可视化图表类型的选择"
+          ]
+        },
+        {
+          "chapter": "第7章 分析结果的应用与评估",
+          "title": "分析结论的因果边界",
+          "summary": "能说明观察性数据的混杂因素与因果边界，判断分析结论可以外推的范围与外推失败的原因。",
+          "importance": 2,
+          "difficulty": 3,
+          "weight": 5.8,
+          "minutes": 85,
+          "prereqs": [
+            "相关性分析与显著性判断"
+          ]
+        },
+        {
+          "chapter": "第7章 分析结果的应用与评估",
+          "title": "分析模型的上线评估",
+          "summary": "能设计分析模型的上线评估方案，判断离线指标与现场效果出现差距的原因、验证方式与复核流程。",
+          "importance": 1,
+          "difficulty": 2,
+          "weight": 3.3,
+          "minutes": 45,
+          "prereqs": [
+            "可视化图表类型的选择"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "工业人工智能与智能软件开发",
+      "points": [
+        {
+          "chapter": "第1章 智能制造中的人工智能任务",
+          "title": "工业智能应用的典型任务类型",
+          "summary": "能区分分类、回归、聚类与异常检测在工业场景中的对应问题，判断任务类型的选择依据。",
+          "importance": 2,
+          "difficulty": 1,
+          "weight": 3.6,
+          "minutes": 30,
+          "prereqs": []
+        },
+        {
+          "chapter": "第1章 智能制造中的人工智能任务",
+          "title": "数据驱动与机理模型的结合",
+          "summary": "能说明机理模型与数据模型各自的优势，判断混合建模时两者的耦合方式、数据需求与适用条件。",
+          "importance": 2,
+          "difficulty": 3,
+          "weight": 5.6,
+          "minutes": 85,
+          "prereqs": [
+            "工业智能应用的典型任务类型"
+          ]
+        },
+        {
+          "chapter": "第2章 机器学习基础与模型评估",
+          "title": "监督学习的训练与预测流程",
+          "summary": "能完成数据划分、训练与预测的完整流程，判断训练集与测试集划分不当造成的评估偏差。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 6.5,
+          "minutes": 59,
+          "prereqs": []
+        },
+        {
+          "chapter": "第2章 机器学习基础与模型评估",
+          "title": "过拟合与正则化的判断",
+          "summary": "能判断模型过拟合与欠拟合的表现，说明正则化、早停与数据增强对泛化能力的改善作用。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 7.2,
+          "minutes": 95,
+          "prereqs": [
+            "监督学习的训练与预测流程"
+          ]
+        },
+        {
+          "chapter": "第2章 机器学习基础与模型评估",
+          "title": "分类模型的评价指标选择",
+          "summary": "能按类别不平衡情况选择准确率、召回率与综合指标，判断指标选择对最终结论的影响与解释口径。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 7.3,
+          "minutes": 95,
+          "prereqs": [
+            "监督学习的训练与预测流程"
+          ]
+        },
+        {
+          "chapter": "第3章 工业视觉与缺陷检测",
+          "title": "图像预处理与数据增强",
+          "summary": "能完成图像去噪、尺寸归一与数据增强，判断增强方式与缺陷形态不匹配带来的副作用与偏差。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 6.5,
+          "minutes": 59,
+          "prereqs": [
+            "数据驱动与机理模型的结合"
+          ]
+        },
+        {
+          "chapter": "第3章 工业视觉与缺陷检测",
+          "title": "卷积网络的特征提取过程",
+          "summary": "能说明卷积层与池化层提取特征的过程，判断感受野与下采样对细小缺陷检测灵敏度的影响。",
+          "importance": 2,
+          "difficulty": 3,
+          "weight": 5.6,
+          "minutes": 85,
+          "prereqs": [
+            "监督学习的训练与预测流程"
+          ]
+        },
+        {
+          "chapter": "第3章 工业视觉与缺陷检测",
+          "title": "缺陷检测的标注与漏检分析",
+          "summary": "能设计缺陷标注规范并统计漏检率，判断标注不一致对模型训练与性能评估的干扰程度与改进方向。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 6.5,
+          "minutes": 59,
+          "prereqs": [
+            "卷积网络的特征提取过程"
+          ]
+        },
+        {
+          "chapter": "第4章 时序预测与设备健康管理",
+          "title": "设备剩余寿命的预测建模",
+          "summary": "能构建剩余寿命预测的输入与标签，判断截尾数据与工况差异对预测精度与泛化能力的影响。",
+          "importance": 2,
+          "difficulty": 3,
+          "weight": 5.6,
+          "minutes": 85,
+          "prereqs": [
+            "过拟合与正则化的判断"
+          ]
+        },
+        {
+          "chapter": "第4章 时序预测与设备健康管理",
+          "title": "振动信号的频域特征提取",
+          "summary": "能对振动信号做频谱分析并提取特征，判断故障特征频率与转频之间的对应关系与倍频成分。",
+          "importance": 2,
+          "difficulty": 3,
+          "weight": 5.6,
+          "minutes": 85,
+          "prereqs": [
+            "设备剩余寿命的预测建模"
+          ]
+        },
+        {
+          "chapter": "第4章 时序预测与设备健康管理",
+          "title": "预测结果的可信区间",
+          "summary": "能说明预测结果的区间估计与置信水平意义，判断点预测在维护决策中的局限与适用前提。",
+          "importance": 1,
+          "difficulty": 2,
+          "weight": 3.2,
+          "minutes": 45,
+          "prereqs": [
+            "设备剩余寿命的预测建模"
+          ]
+        },
+        {
+          "chapter": "第5章 智能软件的架构与工程设计",
+          "title": "模型服务与业务系统集成",
+          "summary": "能把模型封装为服务并与业务系统对接，判断同步调用与异步任务在响应时间与可靠性上的取舍。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 6.4,
+          "minutes": 59,
+          "prereqs": [
+            "卷积网络的特征提取过程"
+          ]
+        },
+        {
+          "chapter": "第5章 智能软件的架构与工程设计",
+          "title": "推理接口的输入输出设计",
+          "summary": "能设计推理接口的输入校验与输出结构，判断异常输入、超时、降级情况的处理方式与幂等要求。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 4.8,
+          "minutes": 52,
+          "prereqs": [
+            "模型服务与业务系统集成"
+          ]
+        },
+        {
+          "chapter": "第5章 智能软件的架构与工程设计",
+          "title": "模型版本与实验管理",
+          "summary": "能管理模型版本与实验记录，判断版本回滚、结果复现与线上比对所需的元数据、流程与闭环要求。",
+          "importance": 2,
+          "difficulty": 1,
+          "weight": 3.6,
+          "minutes": 30,
+          "prereqs": [
+            "模型服务与业务系统集成"
+          ]
+        },
+        {
+          "chapter": "第6章 模型部署与工程化",
+          "title": "模型量化与推理加速",
+          "summary": "能说明量化与剪枝对精度和推理速度的影响，判断加速手段在小样本工业场景中的风险与部署代价。",
+          "importance": 2,
+          "difficulty": 3,
+          "weight": 5.6,
+          "minutes": 85,
+          "prereqs": [
+            "模型服务与业务系统集成"
+          ]
+        },
+        {
+          "chapter": "第6章 模型部署与工程化",
+          "title": "边缘端部署的资源约束",
+          "summary": "能评估边缘设备的算力与内存约束，判断模型裁剪、量化与云端推理之间的分工方案与回退方案。",
+          "importance": 2,
+          "difficulty": 1,
+          "weight": 3.6,
+          "minutes": 30,
+          "prereqs": [
+            "模型量化与推理加速"
+          ]
+        },
+        {
+          "chapter": "第6章 模型部署与工程化",
+          "title": "上线监控与漂移告警",
+          "summary": "能设计上线监控指标与漂移告警阈值，判断数据分布变化触发再训练的条件、验证方式与处置动作。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 6.4,
+          "minutes": 59,
+          "prereqs": [
+            "模型服务与业务系统集成"
+          ]
+        },
+        {
+          "chapter": "第7章 智能软件的数据闭环与迭代",
+          "title": "数据回流与模型再训练",
+          "summary": "能设计数据回流与标注闭环流程，判断再训练周期与线上效果衰减之间的关系及触发条件。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 6.4,
+          "minutes": 59,
+          "prereqs": [
+            "上线监控与漂移告警"
+          ]
+        }
+      ]
+    }
+  ]
+}

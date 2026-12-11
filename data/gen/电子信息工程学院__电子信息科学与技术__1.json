@@ -1,0 +1,933 @@
+{
+  "college": "电子信息工程学院",
+  "major": "电子信息科学与技术",
+  "batch": 1,
+  "courses": [
+    {
+      "name": "电路分析基础",
+      "points": [
+        {
+          "chapter": "第1章 电路模型和电路定律",
+          "title": "电路模型与电压电流参考方向",
+          "summary": "能画出给定电路的电路模型并标出电压电流的参考方向，说明计算结果为负值时实际方向与参考方向相反的判断方法。",
+          "importance": 2,
+          "difficulty": 1,
+          "weight": 3.5,
+          "minutes": 30,
+          "prereqs": []
+        },
+        {
+          "chapter": "第1章 电路模型和电路定律",
+          "title": "功率的计算与吸收发出的判断",
+          "summary": "会由电压电流计算元件或支路吸收的功率，并依据实际方向判断元件在电路中是吸收功率还是发出功率，多为选择与计算题。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5.2,
+          "minutes": 45,
+          "prereqs": [
+            "电路模型与电压电流参考方向"
+          ]
+        },
+        {
+          "chapter": "第1章 电路模型和电路定律",
+          "title": "基尔霍夫电流定律与电压定律",
+          "summary": "能对任意结点与回路列写KCL和KVL方程，说明列写前须标定参考方向，以及独立方程个数与结点数、支路数的关系。",
+          "importance": 3,
+          "difficulty": 1,
+          "weight": 5.2,
+          "minutes": 35,
+          "prereqs": [
+            "电路模型与电压电流参考方向"
+          ]
+        },
+        {
+          "chapter": "第2章 电阻电路的等效变换",
+          "title": "电阻的串并联与Y-Δ等效变换",
+          "summary": "会用电桥或串并联公式求等效电阻，能完成电阻星形与三角形连接的互换，把复杂电阻网络化简为单口网络。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5.2,
+          "minutes": 50,
+          "prereqs": []
+        },
+        {
+          "chapter": "第2章 电阻电路的等效变换",
+          "title": "实际电源模型的等效互换",
+          "summary": "能说明电压源与电阻串联、电流源与电阻并联两种实际电源模型的等效互换条件，并用其简化含源单口网络。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 4.3,
+          "minutes": 40,
+          "prereqs": [
+            "电阻的串并联与Y-Δ等效变换"
+          ]
+        },
+        {
+          "chapter": "第2章 电阻电路的等效变换",
+          "title": "输入电阻与等效电阻的求法",
+          "summary": "会用外加电压法或短路电流法求不含独立源二端网络的输入电阻，并能处理含受控源时等效电阻的求解。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 3.5,
+          "minutes": 40,
+          "prereqs": [
+            "电阻的串并联与Y-Δ等效变换"
+          ]
+        },
+        {
+          "chapter": "第3章 电阻电路的一般分析",
+          "title": "支路电流法与独立方程个数",
+          "summary": "能用支路电流法列出全部独立方程，说明方程数与支路数、结点数的关系，并理解该方法在支路较多时的局限。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 2.6,
+          "minutes": 30,
+          "prereqs": [
+            "基尔霍夫电流定律与电压定律"
+          ]
+        },
+        {
+          "chapter": "第3章 电阻电路的一般分析",
+          "title": "网孔电流法与回路电流法",
+          "summary": "会用网孔电流法或回路电流法列写方程，能处理含电流源支路和受控源时的补充方程，多为列写与求解题。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 5.2,
+          "minutes": 55,
+          "prereqs": [
+            "支路电流法与独立方程个数"
+          ]
+        },
+        {
+          "chapter": "第3章 电阻电路的一般分析",
+          "title": "结点电压法及特殊支路处理",
+          "summary": "掌握结点电压法的标准列写规则，能处理无伴电压源、受控源与超结点情形，并比较其与回路电流法的适用场合。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 6.1,
+          "minutes": 60,
+          "prereqs": [
+            "基尔霍夫电流定律与电压定律"
+          ]
+        },
+        {
+          "chapter": "第4章 电路定理",
+          "title": "叠加定理与齐性定理",
+          "summary": "能说明叠加定理的适用条件，用各独立源单独作用求分量再求和，并解释功率不能直接叠加的原因。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5.2,
+          "minutes": 45,
+          "prereqs": [
+            "基尔霍夫电流定律与电压定律"
+          ]
+        },
+        {
+          "chapter": "第4章 电路定理",
+          "title": "戴维南定理与诺顿定理",
+          "summary": "会求含源单口网络的戴维南等效电路与诺顿等效电路，能用开路短路法或外加电源法求含受控源时的等效内阻。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 6.1,
+          "minutes": 60,
+          "prereqs": [
+            "电阻的串并联与Y-Δ等效变换"
+          ]
+        },
+        {
+          "chapter": "第4章 电路定理",
+          "title": "最大功率传输条件",
+          "summary": "能推出负载获得最大功率的匹配条件，计算给定负载所获最大功率，并判断负载变化时功率是否已达最大。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 3.5,
+          "minutes": 35,
+          "prereqs": [
+            "戴维南定理与诺顿定理"
+          ]
+        },
+        {
+          "chapter": "第5章 储能元件",
+          "title": "电容电感的伏安关系与储能",
+          "summary": "能写出电容与电感的伏安关系式，说明其储能表达式以及电压电流不能跃变的物理原因，是暂态分析的基础。",
+          "importance": 2,
+          "difficulty": 1,
+          "weight": 3.5,
+          "minutes": 30,
+          "prereqs": []
+        },
+        {
+          "chapter": "第5章 储能元件",
+          "title": "电容电感的串并联等效",
+          "summary": "会计算电容与电感串并联的等效参数，理解串联分压、并联分流的关系以及与电阻电路之间的对偶性。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 2.6,
+          "minutes": 25,
+          "prereqs": [
+            "电容电感的伏安关系与储能"
+          ]
+        },
+        {
+          "chapter": "第6章 一阶电路和二阶电路的时域分析",
+          "title": "换路定则与初始值的确定",
+          "summary": "能运用换路定则确定电容电压与电感电流的初始值，画出换路后瞬间的等效电路并求出其他电量的初值。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 5.2,
+          "minutes": 45,
+          "prereqs": [
+            "电容电感的伏安关系与储能"
+          ]
+        },
+        {
+          "chapter": "第6章 一阶电路和二阶电路的时域分析",
+          "title": "一阶电路的三要素法",
+          "summary": "会用三要素法写出直流激励下一阶电路的响应表达式，画出响应曲线并说明时间常数对过渡过程快慢的影响。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 7.1,
+          "minutes": 70,
+          "prereqs": [
+            "换路定则与初始值的确定"
+          ]
+        },
+        {
+          "chapter": "第6章 一阶电路和二阶电路的时域分析",
+          "title": "二阶电路的零输入响应与阻尼",
+          "summary": "能由特征根为不等实根、重根或共轭复根判断响应形式，说明过阻尼、临界阻尼与欠阻尼三种情况的差别。",
+          "importance": 2,
+          "difficulty": 3,
+          "weight": 4.3,
+          "minutes": 60,
+          "prereqs": [
+            "换路定则与初始值的确定"
+          ]
+        },
+        {
+          "chapter": "第7章 相量法",
+          "title": "正弦量的相量表示与阻抗导纳",
+          "summary": "能把正弦量写成相量与有效值形式，写出电阻电感电容的相量伏安关系以及阻抗、导纳表达式并画相量图。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 5.2,
+          "minutes": 50,
+          "prereqs": []
+        },
+        {
+          "chapter": "第8章 正弦稳态电路的分析",
+          "title": "正弦稳态电路的相量分析",
+          "summary": "会用相量法列写方程求解正弦稳态电路的电压与电流，完成阻抗串并联化简并用相量图辅助分析。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 5.2,
+          "minutes": 55,
+          "prereqs": [
+            "正弦量的相量表示与阻抗导纳"
+          ]
+        },
+        {
+          "chapter": "第8章 正弦稳态电路的分析",
+          "title": "正弦稳态功率与功率因数",
+          "summary": "会计算有功功率、无功功率、视在功率与功率因数，说明提高功率因数的意义以及并联电容补偿的作用。",
+          "importance": 2,
+          "difficulty": 3,
+          "weight": 4.3,
+          "minutes": 55,
+          "prereqs": [
+            "正弦稳态电路的相量分析"
+          ]
+        },
+        {
+          "chapter": "第9章 含耦合电感的电路与频率响应",
+          "title": "串联谐振与频率响应",
+          "summary": "能写出串联与并联谐振的谐振频率和品质因数，说明谐振时电压电流的特点以及通频带与选择性的关系。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 3.5,
+          "minutes": 40,
+          "prereqs": [
+            "正弦量的相量表示与阻抗导纳"
+          ]
+        },
+        {
+          "chapter": "第9章 含耦合电感的电路与频率响应",
+          "title": "互感耦合电路与理想变压器",
+          "summary": "能写出互感线圈的伏安关系，判断同名端并画出去耦等效电路，说明理想变压器的阻抗变换作用。",
+          "importance": 1,
+          "difficulty": 2,
+          "weight": 3.5,
+          "minutes": 45,
+          "prereqs": [
+            "正弦量的相量表示与阻抗导纳"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "模拟电子技术",
+      "points": [
+        {
+          "chapter": "第1章 常用半导体器件",
+          "title": "PN结的单向导电性与伏安特性",
+          "summary": "能说明PN结的形成过程与单向导电性，会根据伏安特性曲线判断死区、导通与反向击穿的工作区域。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 4.4,
+          "minutes": 30,
+          "prereqs": []
+        },
+        {
+          "chapter": "第1章 常用半导体器件",
+          "title": "晶体管的电流放大与工作状态",
+          "summary": "能说明晶体管三个电极电流之间的关系与电流放大系数含义，会由管压降判断截止、放大与饱和三种状态。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 5.4,
+          "minutes": 50,
+          "prereqs": [
+            "PN结的单向导电性与伏安特性"
+          ]
+        },
+        {
+          "chapter": "第1章 常用半导体器件",
+          "title": "场效应管的转移特性与输出特性",
+          "summary": "能读懂增强型与耗尽型场效应管的转移特性和输出特性曲线，说明其与晶体管在控制方式和输入电阻上的差别。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 3.9,
+          "minutes": 30,
+          "prereqs": [
+            "PN结的单向导电性与伏安特性"
+          ]
+        },
+        {
+          "chapter": "第2章 基本放大电路",
+          "title": "共射放大电路的组成与直流通路",
+          "summary": "能画出共射放大电路并说明各元件的作用，会画直流通路与交流通路，判断信号能否正常传输与放大。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 5.4,
+          "minutes": 50,
+          "prereqs": []
+        },
+        {
+          "chapter": "第2章 基本放大电路",
+          "title": "静态工作点的估算与波形失真",
+          "summary": "会用近似计算法估算静态工作点，分析工作点偏高或偏低时出现的饱和失真与截止失真及相应调节方向。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 5.4,
+          "minutes": 45,
+          "prereqs": [
+            "共射放大电路的组成与直流通路"
+          ]
+        },
+        {
+          "chapter": "第2章 基本放大电路",
+          "title": "微变等效电路法求电压放大倍数",
+          "summary": "能画出晶体管的微变等效电路，用其替换交流通路中的晶体管，推导共射电路的电压放大倍数表达式。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 6.5,
+          "minutes": 70,
+          "prereqs": [
+            "静态工作点的估算与波形失真"
+          ]
+        },
+        {
+          "chapter": "第2章 基本放大电路",
+          "title": "输入电阻与输出电阻的计算",
+          "summary": "会用微变等效电路求放大电路的输入电阻与输出电阻，说明二者对信号源和前级电路的影响。",
+          "importance": 2,
+          "difficulty": 3,
+          "weight": 4.9,
+          "minutes": 55,
+          "prereqs": [
+            "微变等效电路法求电压放大倍数"
+          ]
+        },
+        {
+          "chapter": "第2章 基本放大电路",
+          "title": "分压式偏置电路稳定工作点",
+          "summary": "能说明分压式偏置电路稳定静态工作点的原理，判断满足稳定条件的电阻取值关系并计算静态工作点。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 4.9,
+          "minutes": 45,
+          "prereqs": [
+            "静态工作点的估算与波形失真"
+          ]
+        },
+        {
+          "chapter": "第3章 多级放大电路",
+          "title": "共集与共基放大电路的特点",
+          "summary": "能比较共射、共集、共基三种组态在电压放大倍数、输入输出电阻和相位关系上的差别并选择合适的组态。",
+          "importance": 1,
+          "difficulty": 2,
+          "weight": 4.4,
+          "minutes": 45,
+          "prereqs": [
+            "微变等效电路法求电压放大倍数"
+          ]
+        },
+        {
+          "chapter": "第3章 多级放大电路",
+          "title": "差分放大电路的共模抑制",
+          "summary": "能说明差分放大电路抑制零点漂移的原理，会计算差模增益、共模增益与共模抑制比并判断电路对称性影响。",
+          "importance": 2,
+          "difficulty": 3,
+          "weight": 5.4,
+          "minutes": 60,
+          "prereqs": [
+            "共集与共基放大电路的特点"
+          ]
+        },
+        {
+          "chapter": "第4章 集成运算放大电路",
+          "title": "集成运放的理想化条件与虚短虚断",
+          "summary": "能写出理想运放的参数条件，说明线性工作区虚短与虚断的由来，并用其判断电路是否处于线性工作状态。",
+          "importance": 3,
+          "difficulty": 1,
+          "weight": 5.9,
+          "minutes": 35,
+          "prereqs": []
+        },
+        {
+          "chapter": "第5章 放大电路中的反馈",
+          "title": "反馈类型的判断方法",
+          "summary": "能按反馈信号取自输出端的量、与输入端的连接方式判断电压或电流反馈、串联或并联反馈以及正负反馈。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 6.3,
+          "minutes": 65,
+          "prereqs": [
+            "集成运放的理想化条件与虚短虚断"
+          ]
+        },
+        {
+          "chapter": "第5章 放大电路中的反馈",
+          "title": "负反馈对放大电路性能的影响",
+          "summary": "能说明负反馈对放大倍数稳定性、输入输出电阻、通频带和非线性失真的影响，并判断影响的方向。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 4.9,
+          "minutes": 50,
+          "prereqs": [
+            "反馈类型的判断方法"
+          ]
+        },
+        {
+          "chapter": "第5章 放大电路中的反馈",
+          "title": "深度负反馈下闭环增益的估算",
+          "summary": "能判断电路是否满足深度负反馈条件，用虚短虚断近似估算闭环电压放大倍数并说明近似带来的误差。",
+          "importance": 2,
+          "difficulty": 3,
+          "weight": 4.9,
+          "minutes": 55,
+          "prereqs": [
+            "反馈类型的判断方法"
+          ]
+        },
+        {
+          "chapter": "第6章 信号的运算和处理",
+          "title": "比例运算电路的分析",
+          "summary": "能分析反相与同相比例运算电路的输出输入关系，说明输入电阻与平衡电阻的取值考虑及共模电压问题。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 5.4,
+          "minutes": 45,
+          "prereqs": [
+            "集成运放的理想化条件与虚短虚断"
+          ]
+        },
+        {
+          "chapter": "第6章 信号的运算和处理",
+          "title": "加减运算与积分微分电路",
+          "summary": "会分析加法、减法、积分与微分运算电路的输出表达式，说明积分漂移与微分电路抗干扰能力差的原因。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 4.4,
+          "minutes": 50,
+          "prereqs": [
+            "比例运算电路的分析"
+          ]
+        },
+        {
+          "chapter": "第7章 波形的产生和信号的转换",
+          "title": "电压比较器与滞回比较器",
+          "summary": "能画出过零比较器与滞回比较器的传输特性，确定阈值电压并说明滞回特性提高抗干扰能力的作用。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 4.4,
+          "minutes": 50,
+          "prereqs": [
+            "集成运放的理想化条件与虚短虚断"
+          ]
+        },
+        {
+          "chapter": "第7章 波形的产生和信号的转换",
+          "title": "RC桥式振荡电路的起振条件",
+          "summary": "能写出RC桥式振荡电路的振荡频率与起振条件，说明稳幅环节的作用并判断电路能否产生正弦波振荡。",
+          "importance": 2,
+          "difficulty": 3,
+          "weight": 4.9,
+          "minutes": 55,
+          "prereqs": [
+            "负反馈对放大电路性能的影响"
+          ]
+        },
+        {
+          "chapter": "第8章 功率放大电路",
+          "title": "功率放大电路的效率与交越失真",
+          "summary": "能比较甲类、乙类与甲乙类功放的工作点与效率，说明交越失真的产生原因以及消除它的偏置方法。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 4.4,
+          "minutes": 45,
+          "prereqs": []
+        },
+        {
+          "chapter": "第9章 直流电源",
+          "title": "串联型稳压电路的稳压过程",
+          "summary": "能说明串联型稳压电路由取样、基准、比较放大与调整管构成的稳压过程，分析输出电压的调节原理。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 3.9,
+          "minutes": 40,
+          "prereqs": [
+            "电压比较器与滞回比较器"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "数字电子技术",
+      "points": [
+        {
+          "chapter": "第1章 数制和码制",
+          "title": "常用数制与码制的相互转换",
+          "summary": "能完成二进制、十进制与十六进制之间的相互转换，会写出十进制数的8421BCD码并判断码制的合法性。",
+          "importance": 2,
+          "difficulty": 1,
+          "weight": 4.2,
+          "minutes": 25,
+          "prereqs": []
+        },
+        {
+          "chapter": "第2章 逻辑代数基础",
+          "title": "逻辑代数的基本公式与定理",
+          "summary": "能运用交换律、分配律、摩根定理等基本公式化简逻辑表达式，并说明对偶规则与反演规则的使用条件。",
+          "importance": 2,
+          "difficulty": 1,
+          "weight": 4.2,
+          "minutes": 30,
+          "prereqs": []
+        },
+        {
+          "chapter": "第2章 逻辑代数基础",
+          "title": "逻辑函数的卡诺图化简",
+          "summary": "能由真值表填写卡诺图，按圈组规则求出最简与或式，并判断所得结果是否为最简形式，是化简题的主要考查点。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 7.3,
+          "minutes": 70,
+          "prereqs": [
+            "逻辑代数的基本公式与定理"
+          ]
+        },
+        {
+          "chapter": "第2章 逻辑代数基础",
+          "title": "无关项在化简中的利用",
+          "summary": "能识别约束项与任意项，把无关项按有利取值写入卡诺图，说明无关项处理对化简结果的影响。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 4.2,
+          "minutes": 40,
+          "prereqs": [
+            "逻辑函数的卡诺图化简"
+          ]
+        },
+        {
+          "chapter": "第3章 门电路",
+          "title": "TTL门电路的输入输出特性",
+          "summary": "能读懂TTL与非门的电压传输特性与输入负载特性，说明开门电平、关门电平、扇出系数与噪声容限的含义。",
+          "importance": 1,
+          "difficulty": 2,
+          "weight": 3.7,
+          "minutes": 35,
+          "prereqs": []
+        },
+        {
+          "chapter": "第3章 门电路",
+          "title": "CMOS门电路的特点与接口",
+          "summary": "能说明CMOS反相器的工作原理与功耗特点，判断多余输入端的处理方式以及TTL与CMOS电平的接口方法。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 3.2,
+          "minutes": 25,
+          "prereqs": [
+            "TTL门电路的输入输出特性"
+          ]
+        },
+        {
+          "chapter": "第4章 组合逻辑电路",
+          "title": "组合逻辑电路的分析方法",
+          "summary": "能按写出表达式、化简、列真值表的步骤分析组合电路的功能，并说明该方法对多输出电路的处理。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 5.8,
+          "minutes": 45,
+          "prereqs": [
+            "逻辑代数的基本公式与定理"
+          ]
+        },
+        {
+          "chapter": "第4章 组合逻辑电路",
+          "title": "编码器与译码器的逻辑功能",
+          "summary": "能说明优先编码器与二进制译码器的功能表和使能端作用，判断给定输入下的输出状态与有效电平。",
+          "importance": 2,
+          "difficulty": 1,
+          "weight": 4.2,
+          "minutes": 35,
+          "prereqs": []
+        },
+        {
+          "chapter": "第4章 组合逻辑电路",
+          "title": "数据选择器的功能与位数扩展",
+          "summary": "能写出数据选择器的输出表达式，用使能端把多片选择器扩展为更多位或更多路的选择电路。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 4.2,
+          "minutes": 40,
+          "prereqs": [
+            "编码器与译码器的逻辑功能"
+          ]
+        },
+        {
+          "chapter": "第4章 组合逻辑电路",
+          "title": "用译码器实现组合逻辑函数",
+          "summary": "能把逻辑函数写成最小项之和，用译码器加与非门实现该函数，并说明低电平有效输出时的连接方式。",
+          "importance": 2,
+          "difficulty": 3,
+          "weight": 5.8,
+          "minutes": 55,
+          "prereqs": [
+            "编码器与译码器的逻辑功能"
+          ]
+        },
+        {
+          "chapter": "第4章 组合逻辑电路",
+          "title": "竞争冒险的判断与消除",
+          "summary": "能由逻辑表达式判断是否存在互补变量同时变化的冒险，用增加乘积项或加滤波电容的方法消除。",
+          "importance": 1,
+          "difficulty": 2,
+          "weight": 3.7,
+          "minutes": 35,
+          "prereqs": [
+            "组合逻辑电路的分析方法"
+          ]
+        },
+        {
+          "chapter": "第5章 触发器",
+          "title": "基本RS触发器与电平触发器",
+          "summary": "能写出基本RS触发器的特性方程与约束条件，说明电平触发方式在输入信号期间输出随输入变化的特点。",
+          "importance": 2,
+          "difficulty": 1,
+          "weight": 4.2,
+          "minutes": 30,
+          "prereqs": []
+        },
+        {
+          "chapter": "第5章 触发器",
+          "title": "主从触发器与边沿触发器的动作特点",
+          "summary": "能比较主从触发方式与边沿触发方式在抗干扰和动作时刻上的差别，判断给定波形下的输出波形。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 4.7,
+          "minutes": 45,
+          "prereqs": [
+            "基本RS触发器与电平触发器"
+          ]
+        },
+        {
+          "chapter": "第5章 触发器",
+          "title": "触发器逻辑功能的相互转换",
+          "summary": "能由特性方程和驱动表把JK、D、T触发器相互转换，写出转换电路的激励输入表达式。",
+          "importance": 2,
+          "difficulty": 3,
+          "weight": 5.3,
+          "minutes": 55,
+          "prereqs": [
+            "主从触发器与边沿触发器的动作特点"
+          ]
+        },
+        {
+          "chapter": "第6章 时序逻辑电路",
+          "title": "同步时序逻辑电路的分析步骤",
+          "summary": "能按写驱动方程、状态方程、列状态转换表的步骤分析同步时序电路，并判断其逻辑功能与自启动能力。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 5.8,
+          "minutes": 50,
+          "prereqs": [
+            "主从触发器与边沿触发器的动作特点"
+          ]
+        },
+        {
+          "chapter": "第6章 时序逻辑电路",
+          "title": "状态转换表与状态图的建立",
+          "summary": "能由状态方程列出状态转换表并画出状态转换图，说明等价状态的判别方法与状态化简的意义。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 6.3,
+          "minutes": 60,
+          "prereqs": [
+            "同步时序逻辑电路的分析步骤"
+          ]
+        },
+        {
+          "chapter": "第6章 时序逻辑电路",
+          "title": "同步时序逻辑电路的设计方法",
+          "summary": "能由状态图选择触发器、求驱动方程与输出方程并画出逻辑图，检查所设计电路能否自启动。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 7.4,
+          "minutes": 75,
+          "prereqs": [
+            "状态转换表与状态图的建立"
+          ]
+        },
+        {
+          "chapter": "第6章 时序逻辑电路",
+          "title": "计数器与移位寄存器的应用",
+          "summary": "能分析集成计数器的模值与置数清零方式，用反馈置数法构成任意进制计数器并说明移位寄存器的串并转换。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 5.8,
+          "minutes": 50,
+          "prereqs": [
+            "同步时序逻辑电路的分析步骤"
+          ]
+        },
+        {
+          "chapter": "第7章 脉冲波形的产生和整形",
+          "title": "555定时器的三种基本应用",
+          "summary": "能说明555定时器内部比较器与放电管的作用，会接成施密特触发器、单稳态触发器与多谐振荡器并估算参数。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5.3,
+          "minutes": 50,
+          "prereqs": []
+        },
+        {
+          "chapter": "第8章 数模和模数转换",
+          "title": "A/D与D/A转换的分辨率与精度",
+          "summary": "能说明倒T型电阻网络D/A转换的原理，计算转换分辨率与量化误差，判断采样保持电路的必要性。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 4.7,
+          "minutes": 45,
+          "prereqs": []
+        }
+      ]
+    },
+    {
+      "name": "高频电子线路",
+      "points": [
+        {
+          "chapter": "第1章 绪论",
+          "title": "无线通信系统的基本组成",
+          "summary": "能画出发射机与接收机的组成框图，说明振荡、放大、调制、混频与解调各环节在系统中的位置与作用。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 4.1,
+          "minutes": 25,
+          "prereqs": []
+        },
+        {
+          "chapter": "第2章 高频电路基础",
+          "title": "选频回路与品质因数",
+          "summary": "能写出并联谐振回路的谐振频率、品质因数与通频带表达式，说明品质因数对选择性与带宽的影响。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5.8,
+          "minutes": 45,
+          "prereqs": []
+        },
+        {
+          "chapter": "第2章 高频电路基础",
+          "title": "阻抗变换与抽头接入",
+          "summary": "能说明自耦变压器与电容分压抽头实现阻抗变换的原理，会由接入系数换算折算到回路两端的等效阻抗。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5.2,
+          "minutes": 50,
+          "prereqs": [
+            "选频回路与品质因数"
+          ]
+        },
+        {
+          "chapter": "第3章 高频小信号放大器",
+          "title": "晶体管高频小信号等效模型",
+          "summary": "能写出混合π等效电路中各参数的含义，说明结电容对高频增益的影响以及单向化处理的近似条件。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5.8,
+          "minutes": 45,
+          "prereqs": [
+            "选频回路与品质因数"
+          ]
+        },
+        {
+          "chapter": "第3章 高频小信号放大器",
+          "title": "单调谐放大器的增益与通频带",
+          "summary": "会计算单调谐放大器的谐振电压增益、通频带与矩形系数，分析回路损耗对选择性和增益的影响。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 7.5,
+          "minutes": 60,
+          "prereqs": [
+            "晶体管高频小信号等效模型"
+          ]
+        },
+        {
+          "chapter": "第3章 高频小信号放大器",
+          "title": "多级单调谐放大器的级联特性",
+          "summary": "能说明多级级联后增益相乘、通频带变窄的规律，会由单级指标估算级联后的总增益与总带宽。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5.2,
+          "minutes": 40,
+          "prereqs": [
+            "单调谐放大器的增益与通频带"
+          ]
+        },
+        {
+          "chapter": "第4章 高频功率放大器",
+          "title": "丙类谐振功率放大器的工作原理",
+          "summary": "能说明丙类功放导通角小于九十度时效率提高的原因，写出集电极电流的分解与基波分量的关系。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 7,
+          "minutes": 50,
+          "prereqs": []
+        },
+        {
+          "chapter": "第4章 高频功率放大器",
+          "title": "丙类功放的负载特性与工作状态",
+          "summary": "能画出负载变化时的动态特性曲线，判断欠压、临界与过压三种工作状态及各自对应的电流电压波形。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 7.6,
+          "minutes": 65,
+          "prereqs": [
+            "丙类谐振功率放大器的工作原理"
+          ]
+        },
+        {
+          "chapter": "第4章 高频功率放大器",
+          "title": "功率合成与功率分配的方式",
+          "summary": "能说明高频功率合成与分配网络的构成与隔离要求，判断各路功率能否在负载上有效叠加。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 3.5,
+          "minutes": 30,
+          "prereqs": []
+        },
+        {
+          "chapter": "第5章 正弦波振荡器",
+          "title": "反馈型振荡器的起振与平衡条件",
+          "summary": "能写出振荡的相位平衡条件与振幅平衡条件，说明起振时放大倍数与反馈系数的关系及平衡的稳定方式。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 7,
+          "minutes": 55,
+          "prereqs": [
+            "选频回路与品质因数"
+          ]
+        },
+        {
+          "chapter": "第5章 正弦波振荡器",
+          "title": "LC振荡器与晶体振荡器的电路形式",
+          "summary": "能识别变压器耦合、电感三点式与电容三点式振荡器的构成，判断是否满足相位条件并说明晶体稳频原理。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5.8,
+          "minutes": 50,
+          "prereqs": [
+            "反馈型振荡器的起振与平衡条件"
+          ]
+        },
+        {
+          "chapter": "第6章 频谱搬移电路",
+          "title": "相乘器与调幅波的数学表达式",
+          "summary": "能写出普通调幅、双边带与单边带信号的数学表达式与频谱，说明调制系数对波形包络的影响。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 7,
+          "minutes": 50,
+          "prereqs": []
+        },
+        {
+          "chapter": "第6章 频谱搬移电路",
+          "title": "调幅信号的解调与检波电路",
+          "summary": "能说明二极管包络检波器的工作原理，指出惰性失真与负峰切割失真的产生条件以及避免失真的参数选择。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5.8,
+          "minutes": 45,
+          "prereqs": [
+            "相乘器与调幅波的数学表达式"
+          ]
+        },
+        {
+          "chapter": "第6章 频谱搬移电路",
+          "title": "混频器的工作原理与干扰",
+          "summary": "能说明混频前后的频谱搬移关系，判断中频干扰、镜像干扰与组合频率干扰的成因和抑制措施。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5.8,
+          "minutes": 45,
+          "prereqs": [
+            "相乘器与调幅波的数学表达式"
+          ]
+        },
+        {
+          "chapter": "第7章 角度调制与解调",
+          "title": "调频波与调相波的基本参数",
+          "summary": "能写出调频波与调相波的表达式，说明最大频偏、调制指数与带宽的关系以及两者在性质上的差别。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 7,
+          "minutes": 55,
+          "prereqs": [
+            "相乘器与调幅波的数学表达式"
+          ]
+        },
+        {
+          "chapter": "第7章 角度调制与解调",
+          "title": "变容二极管调频与鉴频电路",
+          "summary": "能说明变容二极管直接调频的电路构成与中心频率稳定问题，比较斜率鉴频与相位鉴频的工作过程。",
+          "importance": 2,
+          "difficulty": 3,
+          "weight": 5.8,
+          "minutes": 55,
+          "prereqs": [
+            "调频波与调相波的基本参数"
+          ]
+        },
+        {
+          "chapter": "第8章 反馈控制电路",
+          "title": "自动增益控制与锁相环的组成",
+          "summary": "能说明AGC电路的控值过程与锁相环由鉴相器、环路滤波器、压控振荡器构成的锁定原理。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 4.1,
+          "minutes": 35,
+          "prereqs": []
+        }
+      ]
+    }
+  ]
+}

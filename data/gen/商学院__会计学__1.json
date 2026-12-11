@@ -1,0 +1,973 @@
+{
+  "college": "商学院",
+  "major": "会计学",
+  "batch": 1,
+  "courses": [
+    {
+      "name": "会计学原理",
+      "points": [
+        {
+          "chapter": "第1章 总论",
+          "title": "会计的基本职能与目标",
+          "summary": "能说明会计核算与会计监督两项基本职能的含义，并判断某项经济活动是否应由会计反映和监督。",
+          "importance": 2,
+          "difficulty": 1,
+          "weight": 4.7,
+          "minutes": 30,
+          "prereqs": []
+        },
+        {
+          "chapter": "第1章 总论",
+          "title": "会计基本假设与会计基础",
+          "summary": "能区分会计主体、持续经营、会计分期和货币计量四项假设，并按权责发生制判断收入费用应归属的期间。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 6,
+          "minutes": 50,
+          "prereqs": [
+            "会计的基本职能与目标"
+          ]
+        },
+        {
+          "chapter": "第1章 总论",
+          "title": "会计信息质量要求",
+          "summary": "能说明可靠性、相关性、可理解性、可比性和谨慎性的含义，判断某项会计处理是否违背谨慎性要求。",
+          "importance": 2,
+          "difficulty": 1,
+          "weight": 4.7,
+          "minutes": 30,
+          "prereqs": []
+        },
+        {
+          "chapter": "第2章 会计要素与会计等式",
+          "title": "会计要素的确认条件",
+          "summary": "能按资产、负债、所有者权益、收入、费用和利润的定义，判断一个项目应归入哪个会计要素并说明理由。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 4.7,
+          "minutes": 50,
+          "prereqs": [
+            "会计的基本职能与目标"
+          ]
+        },
+        {
+          "chapter": "第2章 会计要素与会计等式",
+          "title": "会计等式与业务类型",
+          "summary": "能用资产等于负债加所有者权益的等式，分析经济业务发生后等式两边各项目的增减变动及平衡关系。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 6.1,
+          "minutes": 75,
+          "prereqs": [
+            "会计要素的确认条件"
+          ]
+        },
+        {
+          "chapter": "第2章 会计要素与会计等式",
+          "title": "收入费用与利润的关系",
+          "summary": "能说明收入减去费用等于利润的构成关系，判断直接计入当期利润的利得和损失应列作营业外收支。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 2.8,
+          "minutes": 30,
+          "prereqs": [
+            "会计要素的确认条件"
+          ]
+        },
+        {
+          "chapter": "第3章 会计科目与借贷记账法",
+          "title": "会计科目与账户结构",
+          "summary": "能按经济内容对会计科目分类，说明账户左右两方登记增加还是减少，并写出期末余额的计算公式。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 3.8,
+          "minutes": 30,
+          "prereqs": []
+        },
+        {
+          "chapter": "第3章 会计科目与借贷记账法",
+          "title": "借贷记账法的记账规则",
+          "summary": "能对给定经济业务编制会计分录，做到有借必有贷、借贷金额相等，并说明账户之间的对应关系。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 6.1,
+          "minutes": 50,
+          "prereqs": [
+            "会计科目与账户结构"
+          ]
+        },
+        {
+          "chapter": "第3章 会计科目与借贷记账法",
+          "title": "试算平衡表的编制",
+          "summary": "能根据各账户本期发生额和期末余额编制试算平衡表，并说明借贷不平衡时可能存在的错账类型。",
+          "importance": 2,
+          "difficulty": 1,
+          "weight": 4.7,
+          "minutes": 30,
+          "prereqs": [
+            "借贷记账法的记账规则"
+          ]
+        },
+        {
+          "chapter": "第4章 企业主要经济业务的核算",
+          "title": "筹资业务的账务处理",
+          "summary": "能编制投资者投入货币资金与实物资产、取得和归还短期借款及计提利息的会计分录，确定实收资本金额。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 4.7,
+          "minutes": 50,
+          "prereqs": [
+            "会计科目与账户结构"
+          ]
+        },
+        {
+          "chapter": "第4章 企业主要经济业务的核算",
+          "title": "材料采购成本的构成与核算",
+          "summary": "能归集买价、运杂费和入库前挑选整理费，计算材料采购成本，并编制采购与验收入库的会计分录。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 4.7,
+          "minutes": 50,
+          "prereqs": [
+            "会计科目与账户结构"
+          ]
+        },
+        {
+          "chapter": "第4章 企业主要经济业务的核算",
+          "title": "生产费用的归集与分配",
+          "summary": "能按用途把材料、人工和制造费用归集到生产成本与制造费用账户，并按适当标准分配间接计入费用。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 6.1,
+          "minutes": 75,
+          "prereqs": [
+            "筹资业务的账务处理",
+            "材料采购成本的构成与核算"
+          ]
+        },
+        {
+          "chapter": "第4章 企业主要经济业务的核算",
+          "title": "完工产品成本的计算与结转",
+          "summary": "能划分生产费用与期间费用，计算完工产品总成本和单位成本，并编制结转库存商品的会计分录。",
+          "importance": 2,
+          "difficulty": 3,
+          "weight": 5.2,
+          "minutes": 75,
+          "prereqs": [
+            "材料采购成本的构成与核算"
+          ]
+        },
+        {
+          "chapter": "第4章 企业主要经济业务的核算",
+          "title": "销售业务与收入的确认",
+          "summary": "能在商品控制权转移时确认主营业务收入，编制确认收入、结转销售成本和计提税金及附加的分录。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 4.7,
+          "minutes": 50,
+          "prereqs": [
+            "会计科目与账户结构"
+          ]
+        },
+        {
+          "chapter": "第4章 企业主要经济业务的核算",
+          "title": "期末结转与利润形成",
+          "summary": "能把收入类与费用类账户结转至本年利润，依次计算营业利润和利润总额，并编制相应的结转分录。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 6.1,
+          "minutes": 50,
+          "prereqs": [
+            "收入费用与利润的关系",
+            "完工产品成本的计算与结转"
+          ]
+        },
+        {
+          "chapter": "第5章 会计凭证与会计账簿",
+          "title": "原始凭证的审核内容",
+          "summary": "能从真实性、合法性、合理性和完整性四方面审核原始凭证，并说明发现记载错误时的处理办法。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 2.8,
+          "minutes": 30,
+          "prereqs": []
+        },
+        {
+          "chapter": "第5章 会计凭证与会计账簿",
+          "title": "记账凭证的填制要求",
+          "summary": "能根据原始凭证选用收款、付款或转账凭证，正确填写摘要、会计科目、金额和所附原始凭证张数。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 2.8,
+          "minutes": 30,
+          "prereqs": [
+            "原始凭证的审核内容"
+          ]
+        },
+        {
+          "chapter": "第5章 会计凭证与会计账簿",
+          "title": "错账更正方法的选择",
+          "summary": "能区分划线更正法、红字更正法和补充登记法的适用情形，并对给定错账选择正确的更正方法。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 3.3,
+          "minutes": 30,
+          "prereqs": [
+            "记账凭证的填制要求"
+          ]
+        },
+        {
+          "chapter": "第5章 会计凭证与会计账簿",
+          "title": "银行存款余额调节表",
+          "summary": "能根据企业与银行双方的未达账项编制银行存款余额调节表，并判断调节后余额相等说明的问题。",
+          "importance": 2,
+          "difficulty": 3,
+          "weight": 5.2,
+          "minutes": 75,
+          "prereqs": [
+            "错账更正方法的选择"
+          ]
+        },
+        {
+          "chapter": "第6章 财务报表",
+          "title": "资产负债表的结构与填列",
+          "summary": "能按资产等于负债加所有者权益的结构排列项目，并根据总账、明细账余额直接填列或分析计算填列。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 6.1,
+          "minutes": 75,
+          "prereqs": [
+            "试算平衡表的编制"
+          ]
+        },
+        {
+          "chapter": "第6章 财务报表",
+          "title": "利润表的编制步骤",
+          "summary": "能按营业利润、利润总额和净利润三个层次计算填列利润表，并核对与本年利润账户记录的一致性。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 4.7,
+          "minutes": 50,
+          "prereqs": [
+            "销售业务与收入的确认",
+            "期末结转与利润形成"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "中级财务会计",
+      "points": [
+        {
+          "chapter": "第1章 财务会计基本理论",
+          "title": "财务报告目标与计量属性",
+          "summary": "能说明财务报告的目标，并区分历史成本、重置成本、可变现净值、现值和公允价值五种计量属性的适用情形。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 3.5,
+          "minutes": 30,
+          "prereqs": []
+        },
+        {
+          "chapter": "第1章 财务会计基本理论",
+          "title": "会计要素确认与列报基础",
+          "summary": "能按资产负债观判断报表项目的确认条件，说明持续经营与权责发生制对本期列报金额的影响。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 3,
+          "minutes": 30,
+          "prereqs": [
+            "财务报告目标与计量属性"
+          ]
+        },
+        {
+          "chapter": "第2章 货币资金与应收款项",
+          "title": "应收账款坏账准备的计提",
+          "summary": "能用备抵法估计坏账损失，按账龄分析法计算应计提金额，并编制计提、收回已核销坏账的分录。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 7,
+          "minutes": 50,
+          "prereqs": [
+            "会计要素确认与列报基础"
+          ]
+        },
+        {
+          "chapter": "第2章 货币资金与应收款项",
+          "title": "应收票据贴现的计算",
+          "summary": "能计算票据的到期值、贴现息和贴现所得，并区分带追索权与不带追索权贴现的会计处理差异。",
+          "importance": 2,
+          "difficulty": 3,
+          "weight": 5,
+          "minutes": 75,
+          "prereqs": []
+        },
+        {
+          "chapter": "第3章 存货",
+          "title": "存货初始成本的确定",
+          "summary": "能确定外购存货的采购成本构成，判断运输途中合理损耗、入库后仓储费用是否计入存货成本。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 3,
+          "minutes": 30,
+          "prereqs": []
+        },
+        {
+          "chapter": "第3章 存货",
+          "title": "发出存货的计价方法",
+          "summary": "能分别用先进先出法和月末一次加权平均法计算发出存货成本与期末结存金额，并比较两者对利润的影响。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 6.5,
+          "minutes": 50,
+          "prereqs": [
+            "存货初始成本的确定"
+          ]
+        },
+        {
+          "chapter": "第3章 存货",
+          "title": "存货跌价准备的计提与转回",
+          "summary": "能比较存货成本与可变现净值确定跌价金额，编制计提与转回分录，并说明转回金额的上限。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5,
+          "minutes": 50,
+          "prereqs": [
+            "发出存货的计价方法"
+          ]
+        },
+        {
+          "chapter": "第3章 存货",
+          "title": "计划成本法下的材料核算",
+          "summary": "能设置材料采购与材料成本差异账户，计算材料成本差异率并把发出材料的计划成本调整为实际成本。",
+          "importance": 2,
+          "difficulty": 3,
+          "weight": 5.5,
+          "minutes": 75,
+          "prereqs": [
+            "发出存货的计价方法"
+          ]
+        },
+        {
+          "chapter": "第4章 金融资产",
+          "title": "交易性金融资产的公允价值计量",
+          "summary": "能按公允价值对交易性金融资产进行后续计量，编制取得、公允价值变动和处置的会计分录。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 6.5,
+          "minutes": 50,
+          "prereqs": []
+        },
+        {
+          "chapter": "第4章 金融资产",
+          "title": "债权投资的摊余成本计算",
+          "summary": "能用实际利率法计算债权投资的利息收入与摊余成本，编制分期付息和到期还本的会计分录。",
+          "importance": 2,
+          "difficulty": 3,
+          "weight": 5.5,
+          "minutes": 75,
+          "prereqs": [
+            "交易性金融资产的公允价值计量"
+          ]
+        },
+        {
+          "chapter": "第4章 金融资产",
+          "title": "其他债权投资的公允价值变动",
+          "summary": "能区分其他债权投资的摊余成本与公允价值变动，把累计公允价值变动计入其他综合收益。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5,
+          "minutes": 50,
+          "prereqs": [
+            "债权投资的摊余成本计算"
+          ]
+        },
+        {
+          "chapter": "第5章 长期股权投资",
+          "title": "长期股权投资的初始计量",
+          "summary": "能区分同一控制与非同一控制下企业合并形成的长期股权投资，确定各自的初始投资成本。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5,
+          "minutes": 50,
+          "prereqs": []
+        },
+        {
+          "chapter": "第5章 长期股权投资",
+          "title": "成本法与权益法的适用范围",
+          "summary": "能根据持股比例和是否具有控制、共同控制或重大影响，判断长期股权投资应采用成本法还是权益法。",
+          "importance": 3,
+          "difficulty": 1,
+          "weight": 6,
+          "minutes": 30,
+          "prereqs": [
+            "长期股权投资的初始计量"
+          ]
+        },
+        {
+          "chapter": "第5章 长期股权投资",
+          "title": "权益法下投资收益的确认",
+          "summary": "能按应享有被投资单位净利润的份额确认投资收益，并调整被投资方公允价值与账面价值差额的影响。",
+          "importance": 2,
+          "difficulty": 3,
+          "weight": 5,
+          "minutes": 75,
+          "prereqs": [
+            "成本法与权益法的适用范围"
+          ]
+        },
+        {
+          "chapter": "第6章 固定资产与无形资产",
+          "title": "固定资产初始计量与折旧方法",
+          "summary": "能确定外购和自建固定资产的入账价值，并用年限平均法、工作量法和双倍余额递减法计算折旧额。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 6.5,
+          "minutes": 75,
+          "prereqs": [
+            "会计要素确认与列报基础"
+          ]
+        },
+        {
+          "chapter": "第6章 固定资产与无形资产",
+          "title": "固定资产后续支出与处置",
+          "summary": "能判断固定资产的后续支出应资本化还是费用化，并编制处置时的结转、收款和净损益会计分录。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 3,
+          "minutes": 30,
+          "prereqs": [
+            "固定资产初始计量与折旧方法"
+          ]
+        },
+        {
+          "chapter": "第6章 固定资产与无形资产",
+          "title": "无形资产研发支出的划分",
+          "summary": "能划分研究阶段与开发阶段支出，判断开发支出资本化条件，并处理使用寿命不确定的无形资产。",
+          "importance": 2,
+          "difficulty": 1,
+          "weight": 4.5,
+          "minutes": 30,
+          "prereqs": [
+            "固定资产初始计量与折旧方法"
+          ]
+        },
+        {
+          "chapter": "第7章 负债与职工薪酬",
+          "title": "应付职工薪酬的核算内容",
+          "summary": "能区分短期薪酬、离职后福利和辞退福利，编制计提工资、代扣款项和发放工资的会计分录。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 3,
+          "minutes": 30,
+          "prereqs": []
+        },
+        {
+          "chapter": "第7章 负债与职工薪酬",
+          "title": "应付债券利息调整的摊销",
+          "summary": "能用实际利率法摊销应付债券的利息调整额，计算每期利息费用、溢价折价摊销额和债券摊余成本。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5,
+          "minutes": 50,
+          "prereqs": [
+            "债权投资的摊余成本计算"
+          ]
+        },
+        {
+          "chapter": "第8章 收入与利润",
+          "title": "收入确认的五步法模型",
+          "summary": "能按识别合同、识别履约义务、确定交易价格等步骤判断收入确认时点与金额，并处理可变对价。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 6.5,
+          "minutes": 50,
+          "prereqs": []
+        }
+      ]
+    },
+    {
+      "name": "高级财务会计",
+      "points": [
+        {
+          "chapter": "第1章 非货币性资产交换",
+          "title": "非货币性资产交换的认定",
+          "summary": "能根据换出资产与补价的比例判断交易是否具有商业实质，并区分货币性资产与非货币性资产。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 3.6,
+          "minutes": 30,
+          "prereqs": []
+        },
+        {
+          "chapter": "第1章 非货币性资产交换",
+          "title": "公允价值计量下换入资产成本",
+          "summary": "能以换出资产公允价值和应支付的相关税费确定换入资产成本，并确认换出资产产生的损益。",
+          "importance": 2,
+          "difficulty": 3,
+          "weight": 6.1,
+          "minutes": 75,
+          "prereqs": [
+            "非货币性资产交换的认定"
+          ]
+        },
+        {
+          "chapter": "第2章 债务重组",
+          "title": "债务重组的定义与方式",
+          "summary": "能判断一项安排是否构成债务重组，并区分以资产清偿、债转股和修改其他条款等重组方式。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 3,
+          "minutes": 30,
+          "prereqs": []
+        },
+        {
+          "chapter": "第2章 债务重组",
+          "title": "以资产清偿债务的账务处理",
+          "summary": "能按放弃债权的公允价值确认受让资产，计算债务重组损益并编制债权人和债务人的会计分录。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5.6,
+          "minutes": 50,
+          "prereqs": [
+            "债务重组的定义与方式"
+          ]
+        },
+        {
+          "chapter": "第2章 债务重组",
+          "title": "债转股与修改条款的处理",
+          "summary": "能把债转股按权益工具公允价值计量，并在修改其他条款时判断是否构成实质性修改而终止确认原债务。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5.1,
+          "minutes": 50,
+          "prereqs": [
+            "以资产清偿债务的账务处理"
+          ]
+        },
+        {
+          "chapter": "第3章 外币折算",
+          "title": "外币交易的即期汇率选择",
+          "summary": "能区分买入价、卖出价和中间价，说明即期汇率与近似汇率在初始确认、期末调整时的具体选用规则。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 3,
+          "minutes": 30,
+          "prereqs": []
+        },
+        {
+          "chapter": "第3章 外币折算",
+          "title": "汇兑差额的账务处理",
+          "summary": "能在资产负债表日按期末即期汇率调整外币货币性项目余额，计算汇兑差额并计入当期损益。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5.1,
+          "minutes": 50,
+          "prereqs": [
+            "外币交易的即期汇率选择"
+          ]
+        },
+        {
+          "chapter": "第3章 外币折算",
+          "title": "外币财务报表折算差额",
+          "summary": "能按现行汇率与历史汇率分别折算资产、负债和所有者权益项目，把折算差额列入其他综合收益。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5.1,
+          "minutes": 50,
+          "prereqs": [
+            "汇兑差额的账务处理"
+          ]
+        },
+        {
+          "chapter": "第4章 租赁",
+          "title": "租赁的识别与分类",
+          "summary": "能按是否让渡资产使用控制权识别租赁，判断承租人的租赁是否适用短期租赁或低价值资产简化处理。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 3,
+          "minutes": 30,
+          "prereqs": []
+        },
+        {
+          "chapter": "第4章 租赁",
+          "title": "使用权资产与租赁负债计量",
+          "summary": "能按租赁付款额的现值计量租赁负债，并把租赁激励、初始直接费用计入使用权资产的初始成本。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 6.5,
+          "minutes": 75,
+          "prereqs": [
+            "租赁的识别与分类"
+          ]
+        },
+        {
+          "chapter": "第4章 租赁",
+          "title": "租赁变更与售后租回的判断",
+          "summary": "能判断租赁变更应作为单独租赁还是重新计量租赁负债，并说明售后租回交易中卖方兼承租人的处理思路。",
+          "importance": 1,
+          "difficulty": 2,
+          "weight": 3.6,
+          "minutes": 50,
+          "prereqs": [
+            "使用权资产与租赁负债计量"
+          ]
+        },
+        {
+          "chapter": "第5章 所得税会计",
+          "title": "资产与负债的计税基础",
+          "summary": "能按税法规定确定各项资产、负债的计税基础，并比较账面价值与计税基础得出暂时性差异。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 6.1,
+          "minutes": 50,
+          "prereqs": []
+        },
+        {
+          "chapter": "第5章 所得税会计",
+          "title": "暂时性差异的类别判断",
+          "summary": "能区分应纳税暂时性差异与可抵扣暂时性差异，判断未弥补亏损和税款抵减是否形成可抵扣差异。",
+          "importance": 2,
+          "difficulty": 1,
+          "weight": 4.6,
+          "minutes": 30,
+          "prereqs": [
+            "资产与负债的计税基础"
+          ]
+        },
+        {
+          "chapter": "第5章 所得税会计",
+          "title": "递延所得税资产与负债的确认",
+          "summary": "能按预期收回资产或清偿负债期间的适用税率计量递延所得税，并判断递延所得税资产的确认限额。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 6.6,
+          "minutes": 75,
+          "prereqs": [
+            "暂时性差异的类别判断"
+          ]
+        },
+        {
+          "chapter": "第6章 企业合并",
+          "title": "企业合并类型的判断",
+          "summary": "能根据合并前后是否受同一方最终控制，判断企业合并属于同一控制还是非同一控制，并确定购买日。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5.1,
+          "minutes": 50,
+          "prereqs": []
+        },
+        {
+          "chapter": "第6章 企业合并",
+          "title": "同一控制下合并的初始投资成本",
+          "summary": "能按被合并方所有者权益在最终控制方合并报表中的账面价值份额确定初始投资成本，并处理差额。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 6.1,
+          "minutes": 75,
+          "prereqs": [
+            "企业合并类型的判断"
+          ]
+        },
+        {
+          "chapter": "第6章 企业合并",
+          "title": "非同一控制下商誉的确定",
+          "summary": "能按合并成本大于取得可辨认净资产公允价值份额的差额确认商誉，并处理负商誉计入损益的问题。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 6.6,
+          "minutes": 75,
+          "prereqs": [
+            "企业合并类型的判断"
+          ]
+        },
+        {
+          "chapter": "第7章 合并财务报表",
+          "title": "合并财务报表范围的确定",
+          "summary": "能以控制为基础判断应纳入合并范围的子公司，并说明母公司不能实施控制时不予合并的情形。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 3,
+          "minutes": 30,
+          "prereqs": [
+            "企业合并类型的判断"
+          ]
+        },
+        {
+          "chapter": "第7章 合并财务报表",
+          "title": "合并报表的抵销分录编制",
+          "summary": "能编制母公司长期股权投资与子公司所有者权益的抵销分录，处理少数股东权益和少数股东损益。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 6.6,
+          "minutes": 75,
+          "prereqs": [
+            "合并财务报表范围的确定"
+          ]
+        },
+        {
+          "chapter": "第7章 合并财务报表",
+          "title": "内部交易未实现损益的抵销",
+          "summary": "能抵销内部存货、固定资产交易中的未实现损益，并按持股比例调整少数股东损益与递延所得税。",
+          "importance": 2,
+          "difficulty": 3,
+          "weight": 5.6,
+          "minutes": 75,
+          "prereqs": [
+            "合并报表的抵销分录编制"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "财务管理学",
+      "points": [
+        {
+          "chapter": "第1章 财务管理总论",
+          "title": "财务管理目标的主要观点",
+          "summary": "能比较利润最大化、股东财富最大化和企业价值最大化三种目标的优缺点，并说明利益冲突的协调方式。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 3.2,
+          "minutes": 30,
+          "prereqs": []
+        },
+        {
+          "chapter": "第2章 财务管理的价值观念",
+          "title": "资金时间价值的计算",
+          "summary": "能计算复利终值、复利现值和各类年金的终值现值，并说明名义利率与实际利率的换算关系。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 5.8,
+          "minutes": 50,
+          "prereqs": []
+        },
+        {
+          "chapter": "第2章 财务管理的价值观念",
+          "title": "普通年金与预付年金的换算",
+          "summary": "能区分普通年金、预付年金、递延年金和永续年金，并用系数关系把预付年金换算为普通年金计算。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 4.6,
+          "minutes": 50,
+          "prereqs": [
+            "资金时间价值的计算"
+          ]
+        },
+        {
+          "chapter": "第2章 财务管理的价值观念",
+          "title": "风险与报酬的权衡",
+          "summary": "能用期望值、标准差和变异系数衡量单项资产的风险，说明风险厌恶假设下报酬与风险的对应关系。",
+          "importance": 2,
+          "difficulty": 1,
+          "weight": 4.6,
+          "minutes": 30,
+          "prereqs": [
+            "资金时间价值的计算"
+          ]
+        },
+        {
+          "chapter": "第2章 财务管理的价值观念",
+          "title": "资本资产定价模型的应用",
+          "summary": "能用贝塔系数和市场风险溢价估算股权资本成本，并说明该模型对资本市场有效性的依赖。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 4.6,
+          "minutes": 50,
+          "prereqs": [
+            "风险与报酬的权衡"
+          ]
+        },
+        {
+          "chapter": "第3章 财务分析",
+          "title": "偿债能力指标的计算分析",
+          "summary": "能计算流动比率、速动比率、资产负债率和利息保障倍数，并结合行业特点判断短期与长期偿债能力。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5.5,
+          "minutes": 50,
+          "prereqs": []
+        },
+        {
+          "chapter": "第3章 财务分析",
+          "title": "营运能力指标的计算分析",
+          "summary": "能计算存货周转率、应收账款周转率和总资产周转率，说明周转速度对盈利能力和资金占用的影响。",
+          "importance": 2,
+          "difficulty": 1,
+          "weight": 4.6,
+          "minutes": 30,
+          "prereqs": [
+            "偿债能力指标的计算分析"
+          ]
+        },
+        {
+          "chapter": "第3章 财务分析",
+          "title": "杜邦分析体系的分解",
+          "summary": "能把净资产收益率分解为营业净利率、总资产周转率和权益乘数的乘积，并定位影响盈利的关键环节。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 6,
+          "minutes": 75,
+          "prereqs": [
+            "偿债能力指标的计算分析",
+            "营运能力指标的计算分析"
+          ]
+        },
+        {
+          "chapter": "第4章 长期筹资",
+          "title": "长期借款与债券筹资",
+          "summary": "能比较长期借款与发行债券的筹资条件与成本，说明债券发行价格与市场利率之间的对应关系。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 3.2,
+          "minutes": 30,
+          "prereqs": []
+        },
+        {
+          "chapter": "第4章 长期筹资",
+          "title": "普通股与优先股筹资",
+          "summary": "能说明普通股筹资的优缺点和优先股的混合性质，判断不同表决权安排对企业控制权的影响。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 3.2,
+          "minutes": 30,
+          "prereqs": [
+            "长期借款与债券筹资"
+          ]
+        },
+        {
+          "chapter": "第4章 长期筹资",
+          "title": "融资租赁与商业信用",
+          "summary": "能比较融资租赁与经营租赁在租金构成和报表影响上的差别，并计算放弃现金折扣的信用成本。",
+          "importance": 1,
+          "difficulty": 3,
+          "weight": 3.2,
+          "minutes": 75,
+          "prereqs": [
+            "长期借款与债券筹资"
+          ]
+        },
+        {
+          "chapter": "第5章 资本成本与资本结构",
+          "title": "个别资本成本的计算",
+          "summary": "能计算长期借款、债券、优先股和留存收益的个别资本成本，并说明所得税对债务成本的影响。",
+          "importance": 2,
+          "difficulty": 1,
+          "weight": 4.6,
+          "minutes": 30,
+          "prereqs": [
+            "长期借款与债券筹资",
+            "普通股与优先股筹资"
+          ]
+        },
+        {
+          "chapter": "第5章 资本成本与资本结构",
+          "title": "加权平均资本成本与边际成本",
+          "summary": "能按市场价值权数计算加权平均资本成本，并说明边际资本成本在追加投资决策中的取舍作用。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 5.5,
+          "minutes": 75,
+          "prereqs": [
+            "个别资本成本的计算"
+          ]
+        },
+        {
+          "chapter": "第5章 资本成本与资本结构",
+          "title": "经营杠杆与财务杠杆",
+          "summary": "能计算经营杠杆系数、财务杠杆系数和总杠杆系数，说明销量变动对每股收益的放大效应。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5.5,
+          "minutes": 50,
+          "prereqs": [
+            "个别资本成本的计算"
+          ]
+        },
+        {
+          "chapter": "第5章 资本成本与资本结构",
+          "title": "最优资本结构的判断",
+          "summary": "能比较资本成本比较法和每股收益无差别点法，判断不同息税前利润水平下的筹资方案优劣。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 5.5,
+          "minutes": 75,
+          "prereqs": [
+            "加权平均资本成本与边际成本",
+            "经营杠杆与财务杠杆"
+          ]
+        },
+        {
+          "chapter": "第6章 投资决策",
+          "title": "项目现金流量的估算",
+          "summary": "能区分相关成本与沉没成本，估算项目的初始、营业和终结现金流量，并考虑所得税与折旧抵税。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 6,
+          "minutes": 75,
+          "prereqs": [
+            "资金时间价值的计算"
+          ]
+        },
+        {
+          "chapter": "第6章 投资决策",
+          "title": "净现值与内含报酬率",
+          "summary": "能计算投资项目的净现值和内含报酬率，并说明两者在互斥项目评价中出现排序矛盾的原因。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5.5,
+          "minutes": 50,
+          "prereqs": [
+            "项目现金流量的估算"
+          ]
+        },
+        {
+          "chapter": "第7章 营运资金管理",
+          "title": "现金持有量的确定",
+          "summary": "能用成本分析模式和存货模式确定目标现金余额，说明持有成本与转换成本之间的权衡关系。",
+          "importance": 1,
+          "difficulty": 3,
+          "weight": 3.7,
+          "minutes": 75,
+          "prereqs": []
+        },
+        {
+          "chapter": "第7章 营运资金管理",
+          "title": "应收账款信用政策决策",
+          "summary": "能比较不同信用政策下的收益增加与成本增加，判断放宽信用标准或延长信用期间是否可行。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 6,
+          "minutes": 75,
+          "prereqs": [
+            "现金持有量的确定"
+          ]
+        },
+        {
+          "chapter": "第7章 营运资金管理",
+          "title": "存货经济订货批量",
+          "summary": "能计算经济订货批量、相关总成本和订货次数，说明陆续供货条件下基本批量公式的调整。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 4.6,
+          "minutes": 50,
+          "prereqs": [
+            "现金持有量的确定"
+          ]
+        },
+        {
+          "chapter": "第8章 利润分配",
+          "title": "股利政策类型与选择",
+          "summary": "能比较剩余股利政策、固定股利政策和固定股利支付率政策的适用条件，说明股利分配的影响因素。",
+          "importance": 2,
+          "difficulty": 1,
+          "weight": 4.6,
+          "minutes": 30,
+          "prereqs": [
+            "加权平均资本成本与边际成本"
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,842 @@
+{
+  "college": "音乐舞蹈学院",
+  "major": "音乐表演",
+  "batch": 1,
+  "courses": [
+    {
+      "name": "声乐",
+      "points": [
+        {
+          "chapter": "第1章 歌唱的姿势与身体准备",
+          "title": "歌唱的站立姿势与身体放松",
+          "summary": "能做出双脚承重均匀、脊柱直立、肩颈松而不塌的歌唱站姿，并指出含胸、耸肩、下巴前伸三类常见错误。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 4,
+          "minutes": 30,
+          "prereqs": []
+        },
+        {
+          "chapter": "第1章 歌唱的姿势与身体准备",
+          "title": "歌唱发声器官的组成与分工",
+          "summary": "能说清呼吸器官、发声器官、共鸣器官与咬字器官各自的分工，判断某一发声毛病主要出在哪一组器官上。",
+          "importance": 2,
+          "difficulty": 1,
+          "weight": 4,
+          "minutes": 35,
+          "prereqs": [
+            "歌唱的站立姿势与身体放松"
+          ]
+        },
+        {
+          "chapter": "第2章 呼吸与气息控制",
+          "title": "胸腹式联合呼吸的吸气要领",
+          "summary": "能完成口鼻同时吸气、肋下扩张、腰腹外撑的吸气动作，判断演唱中气息上浮、肩上抬的错误并当场纠正。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 8,
+          "minutes": 50,
+          "prereqs": [
+            "歌唱的站立姿势与身体放松"
+          ]
+        },
+        {
+          "chapter": "第2章 呼吸与气息控制",
+          "title": "气息支点与横膈膜的对抗",
+          "summary": "能体会横膈膜下沉与腰腹对抗形成的气息支点，在长音上保持支撑不塌，并说明支点与音量、音高的关系。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 8,
+          "minutes": 55,
+          "prereqs": [
+            "胸腹式联合呼吸的吸气要领"
+          ]
+        },
+        {
+          "chapter": "第2章 呼吸与气息控制",
+          "title": "漏气与气短毛病的判断",
+          "summary": "能听辨漏气与气短两种现象，从声门闭合、气息用量、身体紧张三方面找出成因，并给出对应的练习调整方向。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5,
+          "minutes": 45,
+          "prereqs": [
+            "气息支点与横膈膜的对抗"
+          ]
+        },
+        {
+          "chapter": "第3章 喉部状态与声区",
+          "title": "打开喉咙与稳定喉位",
+          "summary": "能做出喉头稳定下沉、咽腔适度打开的吞咽式预备动作，判断压喉与挤卡的差别，避免用下巴力量代替打开。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 7,
+          "minutes": 55,
+          "prereqs": [
+            "歌唱发声器官的组成与分工"
+          ]
+        },
+        {
+          "chapter": "第3章 喉部状态与声区",
+          "title": "真声、假声与混声的区分",
+          "summary": "能分辨真声、假声与混声的音色特征与声带状态，在练声中听出学生用哪一种声音在唱，并说明混声的训练价值。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 7,
+          "minutes": 60,
+          "prereqs": [
+            "打开喉咙与稳定喉位"
+          ]
+        },
+        {
+          "chapter": "第3章 喉部状态与声区",
+          "title": "换声区的平滑过渡训练",
+          "summary": "能定位自己的换声区位置，用渐强渐弱与母音转换让换声点平滑通过，判断破音是挤上去还是虚着躲过去的。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 8,
+          "minutes": 75,
+          "prereqs": [
+            "真声、假声与混声的区分",
+            "气息支点与横膈膜的对抗"
+          ]
+        },
+        {
+          "chapter": "第4章 共鸣与音色",
+          "title": "胸腔、口腔与头腔共鸣",
+          "summary": "能分别感受胸腔、口腔与头腔共鸣的振动位置，说明不同音区以哪一腔体为主，并调整音色过暗或过白的问题。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5,
+          "minutes": 55,
+          "prereqs": [
+            "打开喉咙与稳定喉位"
+          ]
+        },
+        {
+          "chapter": "第4章 共鸣与音色",
+          "title": "高音区音色的集中与靠前",
+          "summary": "能在高音区收小风门、抬高软口盖、把声音集中到面罩位置，判断高音发虚、发炸各是由哪种错误造成的。",
+          "importance": 2,
+          "difficulty": 3,
+          "weight": 6,
+          "minutes": 70,
+          "prereqs": [
+            "胸腔、口腔与头腔共鸣",
+            "换声区的平滑过渡训练"
+          ]
+        },
+        {
+          "chapter": "第5章 咬字吐字",
+          "title": "汉语声母的发音部位辨析",
+          "summary": "能按唇、齿、舌、腭的位置区分汉语声母的发音部位，把含混的咬字拆到具体部位上纠正，做到字头清晰有力。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 3,
+          "minutes": 35,
+          "prereqs": []
+        },
+        {
+          "chapter": "第5章 咬字吐字",
+          "title": "韵母归韵与字正腔圆",
+          "summary": "能按韵母的归韵规律收住字尾，说明开口呼与闭口呼在共鸣上的差别，做到咬字清楚又不破坏声音的连贯。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 6,
+          "minutes": 50,
+          "prereqs": [
+            "汉语声母的发音部位辨析"
+          ]
+        },
+        {
+          "chapter": "第5章 咬字吐字",
+          "title": "意大利语五个基本元音",
+          "summary": "能准确发出意大利语 a、e、i、o、u 五个元音的纯正音色，避免用汉语读音替代，并保持元音之间的音色统一。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 3,
+          "minutes": 40,
+          "prereqs": [
+            "韵母归韵与字正腔圆"
+          ]
+        },
+        {
+          "chapter": "第6章 歌曲的艺术处理",
+          "title": "歌曲句法与呼吸气口的布局",
+          "summary": "能按歌词语义划分乐句、标出气口位置，判断换气点是否破坏句法，并在不改变旋律的情况下安排偷气与补气。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 8,
+          "minutes": 70,
+          "prereqs": [
+            "韵母归韵与字正腔圆",
+            "气息支点与横膈膜的对抗"
+          ]
+        },
+        {
+          "chapter": "第6章 歌曲的艺术处理",
+          "title": "强弱层次与情感推进的设计",
+          "summary": "能依据歌词情绪设计整体强弱走向与段落层次，说明高潮点如何铺垫与回落，避免全曲一个力度平铺直叙。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 7,
+          "minutes": 65,
+          "prereqs": [
+            "歌曲句法与呼吸气口的布局"
+          ]
+        },
+        {
+          "chapter": "第7章 舞台演唱与合作",
+          "title": "与钢琴伴奏的速度呼吸配合",
+          "summary": "能听清伴奏的和声与织体变化，在速度变化、间奏进出与结尾收束处与伴奏同步呼吸，判断抢拍与拖拍的原因。",
+          "importance": 2,
+          "difficulty": 3,
+          "weight": 6,
+          "minutes": 60,
+          "prereqs": [
+            "歌曲句法与呼吸气口的布局"
+          ]
+        },
+        {
+          "chapter": "第7章 舞台演唱与合作",
+          "title": "舞台紧张与演唱状态调节",
+          "summary": "能说明紧张引起的呼吸上提、喉部僵紧、手抖等表现，用深呼吸、肌肉放松与注意力转移在登台前把状态调稳。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 5,
+          "minutes": 30,
+          "prereqs": []
+        }
+      ]
+    },
+    {
+      "name": "钢琴",
+      "points": [
+        {
+          "chapter": "第1章 弹奏姿势与基本手型",
+          "title": "坐姿与琴凳高度的调整",
+          "summary": "能按前臂与键盘大致平行、双脚踏实支撑的原则调整琴凳高度与距离，判断坐得过近或过远带来的发力问题。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 3,
+          "minutes": 25,
+          "prereqs": []
+        },
+        {
+          "chapter": "第1章 弹奏姿势与基本手型",
+          "title": "基本手型的支撑与放松",
+          "summary": "能搭出掌关节凸起、手指自然弯曲、腕部平稳的基本手型，判断塌指、僵腕与掌关节下陷三种错误并当场调整。",
+          "importance": 2,
+          "difficulty": 1,
+          "weight": 5,
+          "minutes": 30,
+          "prereqs": [
+            "坐姿与琴凳高度的调整"
+          ]
+        },
+        {
+          "chapter": "第1章 弹奏姿势与基本手型",
+          "title": "手指触键的三个关节发力",
+          "summary": "能说清掌关节、指关节与腕部在触键中的分工，用指尖而非指腹发力，避免用手臂压键造成声音发死。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 6,
+          "minutes": 45,
+          "prereqs": [
+            "基本手型的支撑与放松"
+          ]
+        },
+        {
+          "chapter": "第2章 非连音、连音与断奏",
+          "title": "非连音的下键与起键",
+          "summary": "能完成非连音的下键与干净起键，做到一音一落、声音不粘连，判断起键过早导致发干、过晚导致浑浊的问题。",
+          "importance": 3,
+          "difficulty": 1,
+          "weight": 6,
+          "minutes": 35,
+          "prereqs": [
+            "手指触键的三个关节发力"
+          ]
+        },
+        {
+          "chapter": "第2章 非连音、连音与断奏",
+          "title": "连音弹奏中的重量转移",
+          "summary": "能把手臂重量从一个手指转移到下一个手指，弹出连贯歌唱的连音，判断连音断掉是重量没转移还是手指抬得过高。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 8,
+          "minutes": 50,
+          "prereqs": [
+            "非连音的下键与起键"
+          ]
+        },
+        {
+          "chapter": "第2章 非连音、连音与断奏",
+          "title": "断奏的反弹与手臂放松",
+          "summary": "能在触键后借键盘反弹离键，保持手臂与手腕松弛，弹出短促有弹性的断奏，避免用手臂砸键造成声音发死。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 4,
+          "minutes": 40,
+          "prereqs": [
+            "非连音的下键与起键"
+          ]
+        },
+        {
+          "chapter": "第3章 音阶、琶音与双音技术",
+          "title": "大调音阶的指法规律",
+          "summary": "能说出大调音阶的固定指法规律与拇指穿指的位置，在常见调上不假思索地选对指法，避免穿指时腕部抬起。",
+          "importance": 2,
+          "difficulty": 1,
+          "weight": 6,
+          "minutes": 40,
+          "prereqs": [
+            "连音弹奏中的重量转移"
+          ]
+        },
+        {
+          "chapter": "第3章 音阶、琶音与双音技术",
+          "title": "琶音的手指跨越与转指",
+          "summary": "能完成琶音中的拇指穿指与越指，保持音与音之间不断开，判断琶音发飘是转指太急还是重心没跟上。",
+          "importance": 2,
+          "difficulty": 3,
+          "weight": 8,
+          "minutes": 65,
+          "prereqs": [
+            "大调音阶的指法规律"
+          ]
+        },
+        {
+          "chapter": "第3章 音阶、琶音与双音技术",
+          "title": "三度六度双音的整齐弹奏",
+          "summary": "能让三度、六度双音的两个音同时下键、音量均衡，判断双音不齐是手指高矮不一还是手腕僵硬。",
+          "importance": 2,
+          "difficulty": 3,
+          "weight": 5,
+          "minutes": 70,
+          "prereqs": [
+            "手指触键的三个关节发力"
+          ]
+        },
+        {
+          "chapter": "第4章 和弦与八度弹奏",
+          "title": "三和弦的整齐下键",
+          "summary": "能让三和弦各音同时触键、声音整齐饱满，避免最低音先响，并说明转位和弦在指法上的调整。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 7,
+          "minutes": 50,
+          "prereqs": [
+            "三度六度双音的整齐弹奏"
+          ]
+        },
+        {
+          "chapter": "第4章 和弦与八度弹奏",
+          "title": "八度弹奏的腕部弹跳",
+          "summary": "能借助手腕的上下弹跳完成八度，保持手掌拱形与肩部放松，判断八度发紧是手腕僵死还是前臂用力过度。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 8,
+          "minutes": 75,
+          "prereqs": [
+            "三和弦的整齐下键"
+          ]
+        },
+        {
+          "chapter": "第5章 踏板的使用",
+          "title": "右踏板的三类用法",
+          "summary": "能区分子踏板、切分踏板与全踏板三种用法，按乐句与和声需要选择，判断踏板换晚了造成和声混浊。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5,
+          "minutes": 55,
+          "prereqs": [
+            "三和弦的整齐下键"
+          ]
+        },
+        {
+          "chapter": "第5章 踏板的使用",
+          "title": "和声换踏板的时机判断",
+          "summary": "能按和声变化的时刻安排换踏板，做到换得干净又不留空隙，判断低音区与快速经过句里踏板该如何减少。",
+          "importance": 2,
+          "difficulty": 3,
+          "weight": 6,
+          "minutes": 65,
+          "prereqs": [
+            "右踏板的三类用法"
+          ]
+        },
+        {
+          "chapter": "第6章 复调与声部层次",
+          "title": "复调作品中主题的凸显",
+          "summary": "能在复调作品中把主题声部弹得清楚突出，其余声部退到背景，判断主题被淹没是力度没分开还是触键太连。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 8,
+          "minutes": 70,
+          "prereqs": [
+            "连音弹奏中的重量转移"
+          ]
+        },
+        {
+          "chapter": "第6章 复调与声部层次",
+          "title": "多声部线条的层次控制",
+          "summary": "能在一只手内分出两到三个层次，说明内声部如何控制音量，使旋律线始终听得见而不被伴奏盖住。",
+          "importance": 2,
+          "difficulty": 3,
+          "weight": 6,
+          "minutes": 60,
+          "prereqs": [
+            "复调作品中主题的凸显"
+          ]
+        },
+        {
+          "chapter": "第7章 乐曲风格与力度布局",
+          "title": "力度层次与音色变化",
+          "summary": "能通过触键速度、下键深度与踏板配合弹出从弱到强的层次变化，判断音色发闷或发薄对应的触键问题。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 4,
+          "minutes": 50,
+          "prereqs": [
+            "多声部线条的层次控制"
+          ]
+        },
+        {
+          "chapter": "第7章 乐曲风格与力度布局",
+          "title": "不同时期作品的触键风格",
+          "summary": "能区分巴洛克、古典与浪漫时期作品在连断、力度与踏板上的处理差异，说明不同风格该用哪种触键方式。",
+          "importance": 1,
+          "difficulty": 2,
+          "weight": 5,
+          "minutes": 45,
+          "prereqs": [
+            "力度层次与音色变化"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "器乐",
+      "points": [
+        {
+          "chapter": "第1章 乐器构造与演奏姿势",
+          "title": "乐器构造与发声部件",
+          "summary": "能说出乐器各部件名称与发声相关部位的作用，指出哪一个部件决定音高、哪一个影响音色与音量。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 2.5,
+          "minutes": 25,
+          "prereqs": []
+        },
+        {
+          "chapter": "第1章 乐器构造与演奏姿势",
+          "title": "演奏姿势与身体重心",
+          "summary": "能调整身体与乐器的相对位置，做到肩背放松、重心落在双脚之间，避免演奏时耸肩或身体前后晃动。",
+          "importance": 2,
+          "difficulty": 1,
+          "weight": 4,
+          "minutes": 30,
+          "prereqs": [
+            "乐器构造与发声部件"
+          ]
+        },
+        {
+          "chapter": "第1章 乐器构造与演奏姿势",
+          "title": "双手持器与手型固定",
+          "summary": "能固定双手持器与按键的位置，让手指与音孔或键面保持稳定接触，判断手型塌陷造成的发音不畅。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 4,
+          "minutes": 35,
+          "prereqs": [
+            "演奏姿势与身体重心"
+          ]
+        },
+        {
+          "chapter": "第2章 发音原理与长音训练",
+          "title": "基础发音的起音方法",
+          "summary": "能做出气息或弓速配合的起音动作，使音头干净不炸，判断起音发迟是准备不足还是用力过猛。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 7,
+          "minutes": 45,
+          "prereqs": [
+            "双手持器与手型固定"
+          ]
+        },
+        {
+          "chapter": "第2章 发音原理与长音训练",
+          "title": "长音的稳定与气息分配",
+          "summary": "能把一个长音从头到尾保持音准与音量平稳，合理分配气息或弓段，判断音尾掉下来是支撑不足。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 7,
+          "minutes": 55,
+          "prereqs": [
+            "基础发音的起音方法"
+          ]
+        },
+        {
+          "chapter": "第2章 发音原理与长音训练",
+          "title": "音头与音尾的收放控制",
+          "summary": "能控制音头的爆发与音尾的收束，做出渐弱收干净的效果，判断收尾拖泥带水是气息没停还是手指没松。",
+          "importance": 2,
+          "difficulty": 3,
+          "weight": 6,
+          "minutes": 60,
+          "prereqs": [
+            "长音的稳定与气息分配"
+          ]
+        },
+        {
+          "chapter": "第3章 音阶与指法技术",
+          "title": "自然音阶的指法顺序",
+          "summary": "能按音阶的指法顺序完成一个八度内的上下行，说出各音对应的指序，避免同音换指造成的磕碰。",
+          "importance": 3,
+          "difficulty": 1,
+          "weight": 7,
+          "minutes": 40,
+          "prereqs": []
+        },
+        {
+          "chapter": "第3章 音阶与指法技术",
+          "title": "换把换位时的指法安排",
+          "summary": "能在音阶进行中完成换把或换弦，做到音与音之间不留缝隙，判断换把发涩是提前量不够还是压力过大。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 6,
+          "minutes": 50,
+          "prereqs": [
+            "自然音阶的指法顺序"
+          ]
+        },
+        {
+          "chapter": "第3章 音阶与指法技术",
+          "title": "常用调性的指法变化",
+          "summary": "能说出常用调性下指法与把位的对应变化，遇到升降号较多的调能迅速定位手位，避免按错音。",
+          "importance": 1,
+          "difficulty": 2,
+          "weight": 4.5,
+          "minutes": 50,
+          "prereqs": [
+            "换把换位时的指法安排"
+          ]
+        },
+        {
+          "chapter": "第4章 连断与吐音技术",
+          "title": "连音与断音的发音区别",
+          "summary": "能区分连音与断音在发音与收尾上的差别，在同一乐句里做出连断对比，判断连音不连是气息没接上。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 6,
+          "minutes": 50,
+          "prereqs": [
+            "长音的稳定与气息分配"
+          ]
+        },
+        {
+          "chapter": "第4章 连断与吐音技术",
+          "title": "快速音型的均匀度控制",
+          "summary": "能让快速音型里每个音的时值、力度保持一致，听起来均匀不掉音，判断不均匀是手指独立性不足。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 4,
+          "minutes": 45,
+          "prereqs": [
+            "连音与断音的发音区别"
+          ]
+        },
+        {
+          "chapter": "第5章 音准与节奏控制",
+          "title": "音准的音分听觉判断",
+          "summary": "能靠听觉判断音偏高还是偏低，并用口型、气息或手指位置做微调，避免只靠看指法忽略音准。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 8,
+          "minutes": 55,
+          "prereqs": [
+            "自然音阶的指法顺序"
+          ]
+        },
+        {
+          "chapter": "第5章 音准与节奏控制",
+          "title": "复杂节奏型的准确演奏",
+          "summary": "能在切分、附点与三连音等复杂节奏中保持拍点稳定，判断赶拍是心里没有分拍还是气息太急。",
+          "importance": 2,
+          "difficulty": 3,
+          "weight": 7,
+          "minutes": 65,
+          "prereqs": [
+            "快速音型的均匀度控制"
+          ]
+        },
+        {
+          "chapter": "第5章 音准与节奏控制",
+          "title": "与伴奏的音准节奏对齐",
+          "summary": "能与伴奏对齐速度与音准，在间奏进出、速度变化处保持同步，判断合奏不合是没听伴奏还是自己抢先。",
+          "importance": 1,
+          "difficulty": 3,
+          "weight": 5,
+          "minutes": 60,
+          "prereqs": [
+            "音准的音分听觉判断"
+          ]
+        },
+        {
+          "chapter": "第6章 装饰音与技巧训练",
+          "title": "倚音、波音与颤音的奏法",
+          "summary": "能奏出倚音、波音与颤音等装饰音，说明它们的重音位置与时值占比，避免装饰音抢占主干音的时值。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 8,
+          "minutes": 55,
+          "prereqs": [
+            "连音与断音的发音区别"
+          ]
+        },
+        {
+          "chapter": "第7章 独奏作品的练习与表现",
+          "title": "乐曲分段慢练与难点拆解",
+          "summary": "能把乐曲按乐句分段慢练，标出技术难点单独循环，判断练了多遍仍不顺是速度过快还是分段太粗。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5,
+          "minutes": 50,
+          "prereqs": [
+            "复杂节奏型的准确演奏"
+          ]
+        },
+        {
+          "chapter": "第7章 独奏作品的练习与表现",
+          "title": "乐句呼吸与音乐表现",
+          "summary": "能按乐句的走向安排呼吸与力度，把旋律的起伏交代清楚，避免一句之内多次断气或从头到尾一样响。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 9,
+          "minutes": 65,
+          "prereqs": [
+            "倚音、波音与颤音的奏法"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "形体与舞蹈",
+      "points": [
+        {
+          "chapter": "第1章 形体训练的基本姿态",
+          "title": "站姿与身体方位的辨认",
+          "summary": "能按教室方位辨认前后左右与斜角方向，做出收腹立腰、双脚并拢的站姿，判断塌腰与端肩的体态问题。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 3,
+          "minutes": 25,
+          "prereqs": []
+        },
+        {
+          "chapter": "第1章 形体训练的基本姿态",
+          "title": "古典舞基本手位与脚位",
+          "summary": "能做出古典舞的基本手位与脚位，说出每个位置的名称与路线，避免手位走形、脚位外开不足。",
+          "importance": 2,
+          "difficulty": 1,
+          "weight": 4,
+          "minutes": 30,
+          "prereqs": [
+            "站姿与身体方位的辨认"
+          ]
+        },
+        {
+          "chapter": "第1章 形体训练的基本姿态",
+          "title": "关节活动与课前热身",
+          "summary": "能依次活动颈、肩、腰、髋、膝、踝各关节完成热身，说明热身不足容易造成哪类拉伤与动作僵硬。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 3,
+          "minutes": 30,
+          "prereqs": []
+        },
+        {
+          "chapter": "第2章 软开度与地面训练",
+          "title": "压腿与耗腿的用力方式",
+          "summary": "能按正确的用力顺序完成压腿与耗腿，做到膝盖伸直、髋部摆正，判断用蛮力下压造成的拉伤风险。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 7,
+          "minutes": 45,
+          "prereqs": [
+            "关节活动与课前热身"
+          ]
+        },
+        {
+          "chapter": "第2章 软开度与地面训练",
+          "title": "下腰与胸腰的打开",
+          "summary": "能在保护下完成下腰与胸腰打开，说明腰部发力的顺序与呼吸配合，判断腰部代偿造成的塌腰。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 7,
+          "minutes": 60,
+          "prereqs": [
+            "压腿与耗腿的用力方式"
+          ]
+        },
+        {
+          "chapter": "第2章 软开度与地面训练",
+          "title": "地面踢腿的发力顺序",
+          "summary": "能按大腿带动小腿的顺序完成地面踢腿，保持主力腿与上身稳定，判断踢腿发飘是速度太快还是腹部没劲。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5,
+          "minutes": 45,
+          "prereqs": [
+            "压腿与耗腿的用力方式"
+          ]
+        },
+        {
+          "chapter": "第3章 把杆基本功",
+          "title": "把杆擦地的路线与力量",
+          "summary": "能走出擦地的完整路线，从全脚到脚尖依次离地，判断擦地含糊是脚背没绷还是重心没压住。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 7,
+          "minutes": 50,
+          "prereqs": [
+            "古典舞基本手位与脚位"
+          ]
+        },
+        {
+          "chapter": "第3章 把杆基本功",
+          "title": "蹲与起的力量控制",
+          "summary": "能在蹲与起的过程中控制膝盖方向与速度，做到不起脚跟、不塌腰，判断蹲起晃是腿部力量不足。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 6,
+          "minutes": 50,
+          "prereqs": [
+            "把杆擦地的路线与力量"
+          ]
+        },
+        {
+          "chapter": "第3章 把杆基本功",
+          "title": "小踢腿与大踢腿的区别",
+          "summary": "能区分小踢腿与大踢腿的幅度、速度与发力方式，按训练目的选择，避免把小踢腿做成大踢腿。",
+          "importance": 2,
+          "difficulty": 1,
+          "weight": 4,
+          "minutes": 35,
+          "prereqs": [
+            "蹲与起的力量控制"
+          ]
+        },
+        {
+          "chapter": "第4章 中间动作与重心控制",
+          "title": "重心移动与单腿平衡",
+          "summary": "能在重心移动中保持单腿平衡，控制支撑腿的膝盖与脚踝，判断站不稳是视线没定还是核心没收紧。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 7,
+          "minutes": 55,
+          "prereqs": [
+            "蹲与起的力量控制"
+          ]
+        },
+        {
+          "chapter": "第4章 中间动作与重心控制",
+          "title": "跳跃动作的起跳与落地",
+          "summary": "能完成小跳的蹲、推地、绷脚与落地缓冲，做到落地无声，判断落地砸地是脚踝没缓冲还是重心后坐。",
+          "importance": 2,
+          "difficulty": 3,
+          "weight": 7,
+          "minutes": 65,
+          "prereqs": [
+            "重心移动与单腿平衡"
+          ]
+        },
+        {
+          "chapter": "第4章 中间动作与重心控制",
+          "title": "旋转的重心与留头甩头",
+          "summary": "能在旋转中保持重心垂直、视线留头甩头，判断转不稳是起范儿位置偏了还是留头甩头不及时。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 8,
+          "minutes": 70,
+          "prereqs": [
+            "重心移动与单腿平衡"
+          ]
+        },
+        {
+          "chapter": "第5章 中国古典舞身韵",
+          "title": "提沉与冲靠的身韵元素",
+          "summary": "能做出提、沉、冲、靠四种身韵元素，说明它们与呼吸的配合关系，判断动作发僵是气息没跟上。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 7,
+          "minutes": 55,
+          "prereqs": [
+            "站姿与身体方位的辨认"
+          ]
+        },
+        {
+          "chapter": "第5章 中国古典舞身韵",
+          "title": "云手与圆场步的连贯",
+          "summary": "能把云手与圆场步连成完整动作，做到手眼身法步协调，判断云手走扁是手臂路线没走圆。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5,
+          "minutes": 50,
+          "prereqs": [
+            "提沉与冲靠的身韵元素"
+          ]
+        },
+        {
+          "chapter": "第6章 民族民间舞动律",
+          "title": "藏族舞的屈伸与颤动动律",
+          "summary": "能做出藏族舞的屈伸与颤动动律，保持膝盖松弛与上身稳定，判断屈伸发硬是膝盖锁死还是节奏太赶。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5,
+          "minutes": 50,
+          "prereqs": [
+            "蹲与起的力量控制"
+          ]
+        },
+        {
+          "chapter": "第6章 民族民间舞动律",
+          "title": "汉族秧歌的拧倾与步法",
+          "summary": "能做出汉族秧歌的拧倾与十字步，把握住重心与脚下的碾转，判断动作散是上身与脚下没合上拍。",
+          "importance": 2,
+          "difficulty": 3,
+          "weight": 5,
+          "minutes": 55,
+          "prereqs": [
+            "云手与圆场步的连贯"
+          ]
+        },
+        {
+          "chapter": "第7章 舞蹈组合与舞台呈现",
+          "title": "舞蹈组合的队形与配合",
+          "summary": "能在舞蹈组合中按队形走位并与同伴保持间距，判断队形散乱是路线不熟还是节奏没有统一。",
+          "importance": 1,
+          "difficulty": 2,
+          "weight": 4,
+          "minutes": 45,
+          "prereqs": [
+            "汉族秧歌的拧倾与步法"
+          ]
+        },
+        {
+          "chapter": "第7章 舞蹈组合与舞台呈现",
+          "title": "舞台表情与作品呈现",
+          "summary": "能用眼神与面部表情配合作品情绪，说明不同段落的表情处理，避免全程一个表情或过度夸张。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 6,
+          "minutes": 30,
+          "prereqs": [
+            "舞蹈组合的队形与配合"
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,419 @@
+{
+  "college": "美术设计与建筑学院",
+  "major": "视觉传达设计",
+  "batch": 3,
+  "courses": [
+    {
+      "name": "广告设计",
+      "points": [
+        {
+          "chapter": "第1章 广告的功能与类型",
+          "title": "广告的三项基本作用",
+          "summary": "能说出告知、说服与提醒三项作用，判断一支广告当前承担哪一项，并说明判断所依据的具体线索。",
+          "importance": 3,
+          "difficulty": 1,
+          "weight": 9.0,
+          "minutes": 30,
+          "prereqs": []
+        },
+        {
+          "chapter": "第1章 广告的功能与类型",
+          "title": "商业广告与公益广告的差别",
+          "summary": "能从目的、诉求方式与评价标准比较两类广告，指出公益广告为何更依赖情感与价值观层面的说服。",
+          "importance": 2,
+          "difficulty": 1,
+          "weight": 6.0,
+          "minutes": 35,
+          "prereqs": []
+        },
+        {
+          "chapter": "第1章 广告的功能与类型",
+          "title": "广告与营销推广的关系",
+          "summary": "能说明广告在营销组合中的位置，判断某次活动的成败是否应由广告单独承担，并给出自己的理由。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 3.5,
+          "minutes": 25,
+          "prereqs": []
+        },
+        {
+          "chapter": "第2章 广告策略与受众洞察",
+          "title": "广告策略的推导路径",
+          "summary": "能按问题、受众、承诺与支持点四步写出策略单，判断策略中哪一环最薄弱，并指出补强方向。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 8.5,
+          "minutes": 55,
+          "prereqs": [
+            "广告的三项基本作用"
+          ]
+        },
+        {
+          "chapter": "第2章 广告策略与受众洞察",
+          "title": "受众洞察与人群画像",
+          "summary": "能从使用场景与消费动机构建人群画像，说明画像中哪一项信息对创意方向起决定性作用。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 6.0,
+          "minutes": 50,
+          "prereqs": [
+            "广告策略的推导路径"
+          ]
+        },
+        {
+          "chapter": "第2章 广告策略与受众洞察",
+          "title": "核心诉求点与单一卖点",
+          "summary": "能在多个卖点中选定一个作为核心诉求，说明为何一支广告只保留一条主张，并指出并列卖点的代价。",
+          "importance": 2,
+          "difficulty": 3,
+          "weight": 5.5,
+          "minutes": 65,
+          "prereqs": [
+            "广告策略的推导路径"
+          ]
+        },
+        {
+          "chapter": "第3章 广告创意的概念提炼",
+          "title": "广告创意的概念提炼",
+          "summary": "能把策略陈述压缩为一句可执行的创意概念，判断该概念是否足以支撑多支不同表现形式的作品。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 8.5,
+          "minutes": 70,
+          "prereqs": [
+            "核心诉求点与单一卖点"
+          ]
+        },
+        {
+          "chapter": "第3章 广告创意的概念提炼",
+          "title": "情理之中的意外表达",
+          "summary": "能设计出人意料又在逻辑上成立的转折，判断当前创意是真正的意外，还是仅靠怪诞吸引注意。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5.5,
+          "minutes": 55,
+          "prereqs": [
+            "广告创意的概念提炼"
+          ]
+        },
+        {
+          "chapter": "第3章 广告创意的概念提炼",
+          "title": "广告创意的类比与夸张",
+          "summary": "能借助类比、夸张与置换把抽象承诺可视化，并控制夸张幅度使受众仍然相信所主张的效果。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5.5,
+          "minutes": 50,
+          "prereqs": [
+            "广告创意的概念提炼"
+          ]
+        },
+        {
+          "chapter": "第4章 广告文案与画面构成",
+          "title": "广告标题与正文的写作",
+          "summary": "能写出承诺明确的标题与支撑标题的正文，判断文案是否给出可信依据而非空喊口号，并改写其中一句。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5.5,
+          "minutes": 50,
+          "prereqs": []
+        },
+        {
+          "chapter": "第4章 广告文案与画面构成",
+          "title": "广告画面的视觉主张",
+          "summary": "能确定画面的视觉中心与观看顺序，说明图形如何在一瞬间传达主张，指出画面中分散注意的元素。",
+          "importance": 2,
+          "difficulty": 3,
+          "weight": 5.5,
+          "minutes": 65,
+          "prereqs": [
+            "广告标题与正文的写作"
+          ]
+        },
+        {
+          "chapter": "第4章 广告文案与画面构成",
+          "title": "品牌落款与记忆点设计",
+          "summary": "能安排标志、口号与产品在画面中的落款位置，使受众记住品牌而非只记住情节，说明落款被忽略的原因。",
+          "importance": 2,
+          "difficulty": 1,
+          "weight": 5.0,
+          "minutes": 35,
+          "prereqs": [
+            "广告画面的视觉主张"
+          ]
+        },
+        {
+          "chapter": "第5章 广告媒介与投放规格",
+          "title": "广告媒介的规格与限制",
+          "summary": "能按户外、平面与短视频等媒介说明尺寸、时长与静音播放限制，判断一份稿件是否适配该媒介。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 3.5,
+          "minutes": 40,
+          "prereqs": []
+        },
+        {
+          "chapter": "第5章 广告媒介与投放规格",
+          "title": "媒介选择与投放节奏",
+          "summary": "能按人群触点分布安排媒介组合与投放频次，说明为何集中投放有时优于平均分散到全年投放。",
+          "importance": 1,
+          "difficulty": 2,
+          "weight": 3.5,
+          "minutes": 45,
+          "prereqs": [
+            "广告媒介的规格与限制"
+          ]
+        },
+        {
+          "chapter": "第6章 广告系列与整合传播",
+          "title": "广告系列的统一与变化",
+          "summary": "能在一次广告战役中固定概念与语法，用不同场景演绎同一主张，使系列作品各自成立又互相强化。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5.0,
+          "minutes": 55,
+          "prereqs": []
+        },
+        {
+          "chapter": "第6章 广告系列与整合传播",
+          "title": "整合传播的触点协同",
+          "summary": "能协调线上线下多个触点的信息与视觉，判断各触点说法不一致会造成哪一类认知损耗，并给出统一方案。",
+          "importance": 1,
+          "difficulty": 3,
+          "weight": 3.0,
+          "minutes": 60,
+          "prereqs": [
+            "广告系列的统一与变化"
+          ]
+        },
+        {
+          "chapter": "第7章 广告执行与效果评估",
+          "title": "广告执行的分工与监制",
+          "summary": "能按创意、制作、媒介与客户四方划分职责，说明拍摄与印刷监制环节最容易出现的质量问题。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 3.0,
+          "minutes": 30,
+          "prereqs": []
+        },
+        {
+          "chapter": "第7章 广告执行与效果评估",
+          "title": "广告效果的评估指标",
+          "summary": "能区分到达率、记忆度与转化率三类指标，判断一次投放应以哪一项为主要考核依据并说明限制。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 8.0,
+          "minutes": 70,
+          "prereqs": [
+            "广告执行的分工与监制"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "展示与陈设",
+      "points": [
+        {
+          "chapter": "第1章 展示的功能与类型",
+          "title": "展示设计的三项基本任务",
+          "summary": "能说出传递信息、组织观看与塑造氛围三项任务，判断一个展位在哪一项上失衡，并说明带来的后果。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 9.0,
+          "minutes": 50,
+          "prereqs": []
+        },
+        {
+          "chapter": "第1章 展示的功能与类型",
+          "title": "商业展示与文化展示的差别",
+          "summary": "能从目标、停留时长与信息密度比较两类展示，说明博物馆陈列与零售陈列在节奏安排上的不同取向。",
+          "importance": 2,
+          "difficulty": 1,
+          "weight": 6.0,
+          "minutes": 35,
+          "prereqs": []
+        },
+        {
+          "chapter": "第1章 展示的功能与类型",
+          "title": "展会、展厅与橱窗的类型",
+          "summary": "能按临时与永久、封闭与开放区分展示类型，为给定项目选择合适的类型，说明选址与结构上的差别。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 3.5,
+          "minutes": 30,
+          "prereqs": []
+        },
+        {
+          "chapter": "第2章 展示空间与动线组织",
+          "title": "展示动线的组织方式",
+          "summary": "能设计单向、环行与自由三种动线，判断动线是否存在回流与死角，通过调整出入口位置解决。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 8.5,
+          "minutes": 55,
+          "prereqs": [
+            "展示设计的三项基本任务"
+          ]
+        },
+        {
+          "chapter": "第2章 展示空间与动线组织",
+          "title": "展示空间的尺度与人体工学",
+          "summary": "能按视高、通行宽度与停留面积确定展具高度与通道宽度，判断现有布局是否造成拥挤或空旷。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 6.0,
+          "minutes": 50,
+          "prereqs": [
+            "展示动线的组织方式"
+          ]
+        },
+        {
+          "chapter": "第2章 展示空间与动线组织",
+          "title": "展区划分与空间节奏",
+          "summary": "能划分序厅、主体与收束三段落，说明各段的密度与开合如何控制观看节奏，指出节奏过平的位置。",
+          "importance": 2,
+          "difficulty": 3,
+          "weight": 5.5,
+          "minutes": 65,
+          "prereqs": [
+            "展示动线的组织方式"
+          ]
+        },
+        {
+          "chapter": "第3章 展陈立面与视觉节奏",
+          "title": "展陈立面的构图与重点",
+          "summary": "能确定主立面、次立面与视觉重点，判断参观者在三米距离外的第一落点是否落在应强调的展品上。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 8.5,
+          "minutes": 50,
+          "prereqs": []
+        },
+        {
+          "chapter": "第3章 展陈立面与视觉节奏",
+          "title": "展墙高度与展品的视线关系",
+          "summary": "能按展品尺寸与观看姿势确定挂高与倾斜角，判断小幅平面与立体展品混挂时视线出现的错位。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5.5,
+          "minutes": 55,
+          "prereqs": [
+            "展陈立面的构图与重点"
+          ]
+        },
+        {
+          "chapter": "第3章 展陈立面与视觉节奏",
+          "title": "展示色彩的基调与警示",
+          "summary": "能按主题设定背景基调色并留出提示色，判断背景是否与展品争夺注意，说明降低对比的处理方法。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 3.5,
+          "minutes": 30,
+          "prereqs": [
+            "展陈立面的构图与重点"
+          ]
+        },
+        {
+          "chapter": "第4章 展品陈列与照明",
+          "title": "展品陈列的间距与组合",
+          "summary": "能按展品等级安排间距与组合关系，说明成组陈列何时有助于比较、何时反而造成彼此干扰。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5.5,
+          "minutes": 50,
+          "prereqs": []
+        },
+        {
+          "chapter": "第4章 展品陈列与照明",
+          "title": "展示照明的层次与显色",
+          "summary": "能区分基础照明、重点照明与氛围照明，说明显色指数与色温如何影响色彩还原，指出打光错误。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 8.0,
+          "minutes": 70,
+          "prereqs": [
+            "展品陈列的间距与组合"
+          ]
+        },
+        {
+          "chapter": "第4章 展品陈列与照明",
+          "title": "眩光控制与展品保护",
+          "summary": "能识别直射眩光与反射眩光，通过调整灯具角度与加装遮光板消除，并说明光照时长与紫外限制。",
+          "importance": 2,
+          "difficulty": 1,
+          "weight": 5.5,
+          "minutes": 40,
+          "prereqs": [
+            "展示照明的层次与显色"
+          ]
+        },
+        {
+          "chapter": "第5章 展具与材料构造",
+          "title": "展具系统的模块化设计",
+          "summary": "能设计可拆装重组的展具单元，说明接口与模数如何决定重复使用的灵活度，并指出易损节点。",
+          "importance": 2,
+          "difficulty": 3,
+          "weight": 5.5,
+          "minutes": 65,
+          "prereqs": []
+        },
+        {
+          "chapter": "第5章 展具与材料构造",
+          "title": "展示构造与材料选用",
+          "summary": "能按承重、防火与拆装次数选择木构、桁架与铝型材，说明临时展位为何更倾向使用可回收构件。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 3.5,
+          "minutes": 35,
+          "prereqs": [
+            "展具系统的模块化设计"
+          ]
+        },
+        {
+          "chapter": "第6章 展示信息与导视系统",
+          "title": "展示信息的层级与文字量",
+          "summary": "能按标题、说明与细节三级控制文字量，判断展板是否因字多而被跳过，并给出删减到可读的做法。",
+          "importance": 2,
+          "difficulty": 3,
+          "weight": 5.0,
+          "minutes": 65,
+          "prereqs": []
+        },
+        {
+          "chapter": "第6章 展示信息与导视系统",
+          "title": "导视系统的布点与识别",
+          "summary": "能按决策点布置导视牌，说明字号与安装高度如何配合观看距离，指出当前布点让人迷路的位置。",
+          "importance": 1,
+          "difficulty": 2,
+          "weight": 3.0,
+          "minutes": 45,
+          "prereqs": [
+            "展示信息的层级与文字量"
+          ]
+        },
+        {
+          "chapter": "第7章 展示项目实施与维护",
+          "title": "展示施工图与现场监制",
+          "summary": "能读懂展位平面、立面与电路图，说明现场放线与收口最容易出现偏差的环节，并给出核对顺序。",
+          "importance": 2,
+          "difficulty": 3,
+          "weight": 5.0,
+          "minutes": 70,
+          "prereqs": []
+        },
+        {
+          "chapter": "第7章 展示项目实施与维护",
+          "title": "展后拆撤与展具复用",
+          "summary": "能制定拆撤流程与构件回收清单，判断哪些结构可复用、哪些只能报废，说明复用对成本的影响。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 3.0,
+          "minutes": 30,
+          "prereqs": [
+            "展示施工图与现场监制"
+          ]
+        }
+      ]
+    }
+  ]
+}

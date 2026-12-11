@@ -1,0 +1,741 @@
+{
+  "college": "生命科学学院",
+  "major": "食品营养与健康",
+  "batch": 2,
+  "courses": [
+    {
+      "name": "功能性食品",
+      "points": [
+        {
+          "chapter": "第1章 功能性食品的定义与分类",
+          "title": "功能性食品与普通食品的界限",
+          "summary": "能按功能声称与成分特征区分功能性食品与普通食品，判断产品属于营养素补充还是特定功能调节。",
+          "importance": 2,
+          "difficulty": 1,
+          "weight": 5,
+          "minutes": 25,
+          "prereqs": []
+        },
+        {
+          "chapter": "第1章 功能性食品的定义与分类",
+          "title": "功能因子的量效关系",
+          "summary": "能说明摄入量与效应之间的阈值与平台特征，判断剂量过低无效、过高产生不良反应的原因与评价思路。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 8,
+          "minutes": 45,
+          "prereqs": [
+            "功能性食品与普通食品的界限"
+          ]
+        },
+        {
+          "chapter": "第2章 功能因子的构效与量效",
+          "title": "功能因子的构效关系分析",
+          "summary": "能说明分子量、极性、糖苷化与空间构型对活性的影响，判断同类化合物活性差异的结构原因。",
+          "importance": 2,
+          "difficulty": 3,
+          "weight": 6,
+          "minutes": 70,
+          "prereqs": []
+        },
+        {
+          "chapter": "第2章 功能因子的构效与量效",
+          "title": "生物利用度的影响因素",
+          "summary": "能说明吸收、分布与首过效应环节对生物利用度的限制，判断基质、加工方式与配伍成分对吸收的影响。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 8,
+          "minutes": 52,
+          "prereqs": [
+            "功能因子的构效关系分析"
+          ]
+        },
+        {
+          "chapter": "第3章 活性肽与蛋白质类功能因子",
+          "title": "降血压肽的制备与活性",
+          "summary": "能说明酶解制备活性肽的工艺与活性评价方法，判断肽链长度与末端氨基酸对酶抑制活性的影响。",
+          "importance": 2,
+          "difficulty": 1,
+          "weight": 5,
+          "minutes": 30,
+          "prereqs": []
+        },
+        {
+          "chapter": "第3章 活性肽与蛋白质类功能因子",
+          "title": "乳铁蛋白的抑菌作用",
+          "summary": "能说明乳铁蛋白螯合铁与破坏菌膜的作用方式，判断其在不同pH与加工条件下的活性保持情况。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 3.5,
+          "minutes": 35,
+          "prereqs": []
+        },
+        {
+          "chapter": "第4章 多糖与膳食纤维类功能因子",
+          "title": "活性多糖的免疫调节",
+          "summary": "能说明多糖经受体识别激活免疫细胞的路径，判断分子量、分支度与溶解性对免疫调节活性的影响。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 8,
+          "minutes": 59,
+          "prereqs": []
+        },
+        {
+          "chapter": "第4章 多糖与膳食纤维类功能因子",
+          "title": "膳食纤维的降血脂机制",
+          "summary": "能说明可溶性纤维吸附胆汁酸、延缓吸收的作用，判断黏度与发酵性对胆固醇与餐后血脂的影响。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5.5,
+          "minutes": 45,
+          "prereqs": [
+            "活性多糖的免疫调节"
+          ]
+        },
+        {
+          "chapter": "第5章 功能性脂类",
+          "title": "多不饱和脂肪酸的功能",
+          "summary": "能说明亚油酸与α亚麻酸在体内的衍生产物与作用，判断n-6与n-3比例失衡对炎症反应的影响。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 8,
+          "minutes": 52,
+          "prereqs": []
+        },
+        {
+          "chapter": "第5章 功能性脂类",
+          "title": "植物甾醇的降胆固醇作用",
+          "summary": "能说明植物甾醇竞争抑制胆固醇吸收的机制，判断酯化形式与摄入方式对降脂效果的差异。",
+          "importance": 2,
+          "difficulty": 1,
+          "weight": 5,
+          "minutes": 25,
+          "prereqs": [
+            "多不饱和脂肪酸的功能"
+          ]
+        },
+        {
+          "chapter": "第6章 植物次生代谢产物",
+          "title": "黄酮类化合物的抗氧化活性",
+          "summary": "能说明酚羟基供氢清除自由基的结构基础，判断糖苷化与聚合度对活性的影响及体内的实际暴露水平。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5.5,
+          "minutes": 59,
+          "prereqs": []
+        },
+        {
+          "chapter": "第6章 植物次生代谢产物",
+          "title": "皂苷与生物碱的活性差异",
+          "summary": "能比较皂苷表面活性与生物碱碱性的作用特点，判断两者在溶血性、苦味与剂量安全性上的差别。",
+          "importance": 1,
+          "difficulty": 3,
+          "weight": 4.5,
+          "minutes": 83,
+          "prereqs": [
+            "黄酮类化合物的抗氧化活性"
+          ]
+        },
+        {
+          "chapter": "第7章 益生菌与肠道菌群调节",
+          "title": "益生菌的定植与耐酸特性",
+          "summary": "能说明菌株耐受胃酸胆盐与黏附肠上皮的筛选要求，判断活菌数、基质与服用方式对定植效果的影响。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5.5,
+          "minutes": 45,
+          "prereqs": []
+        },
+        {
+          "chapter": "第7章 益生菌与肠道菌群调节",
+          "title": "益生元的筛选标准",
+          "summary": "能说明益生元不被上消化道消化而选择发酵的条件，判断低聚糖聚合度与纯度对有益菌增殖的效果。",
+          "importance": 2,
+          "difficulty": 1,
+          "weight": 5,
+          "minutes": 30,
+          "prereqs": [
+            "益生菌的定植与耐酸特性"
+          ]
+        },
+        {
+          "chapter": "第8章 功能性食品的制备工艺",
+          "title": "微胶囊化包埋工艺",
+          "summary": "能说明壁材选择与乳化喷雾干燥的工艺环节，判断包埋率、芯壁比与释放行为之间的对应关系。",
+          "importance": 2,
+          "difficulty": 3,
+          "weight": 6,
+          "minutes": 96,
+          "prereqs": []
+        },
+        {
+          "chapter": "第9章 功能评价与安全性",
+          "title": "功能评价的动物实验设计",
+          "summary": "能设计分组、剂量与对照并选择效应指标，判断样本量、喂养周期与模型选择对功能评价结论的影响。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 8,
+          "minutes": 70,
+          "prereqs": []
+        },
+        {
+          "chapter": "第10章 法规与标签管理",
+          "title": "保健食品的注册与备案",
+          "summary": "能说明注册与备案两条路径的适用产品与申报资料要求，判断功能声称、原料目录与标签标示的合规要点。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 3.5,
+          "minutes": 35,
+          "prereqs": []
+        }
+      ]
+    },
+    {
+      "name": "食品营养与健康科学",
+      "points": [
+        {
+          "chapter": "第1章 营养与健康的科学框架",
+          "title": "膳食暴露与健康效应的关联",
+          "summary": "能说明膳食暴露评估与健康效应指标的选择方式，判断相关关系与因果关系之间的差距及混杂控制思路。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5.5,
+          "minutes": 45,
+          "prereqs": []
+        },
+        {
+          "chapter": "第1章 营养与健康的科学框架",
+          "title": "营养流行病学的研究设计",
+          "summary": "能比较横断面、队列与干预研究在证据强度上的差别，判断偏倚来源与研究结论的外推边界。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 8,
+          "minutes": 52,
+          "prereqs": [
+            "膳食暴露与健康效应的关联"
+          ]
+        },
+        {
+          "chapter": "第2章 膳食模式与慢性病",
+          "title": "地中海膳食模式的特点",
+          "summary": "能概括该膳食模式的食物构成与脂肪来源特征，判断其与心血管结局关联研究中的一致性证据。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 3.5,
+          "minutes": 25,
+          "prereqs": []
+        },
+        {
+          "chapter": "第2章 膳食模式与慢性病",
+          "title": "膳食模式与代谢综合征",
+          "summary": "能说明以膳食模式整体分析代替单一营养素的意义，判断不同模式对腰围、血压与血糖指标的影响方向。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5.5,
+          "minutes": 59,
+          "prereqs": [
+            "地中海膳食模式的特点"
+          ]
+        },
+        {
+          "chapter": "第3章 营养与体重管理",
+          "title": "肥胖的能量代谢机制",
+          "summary": "能说明能量摄入与消耗失衡之外的脂肪组织与肠道因素，判断体重反弹与代谢适应形成的生理基础。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 9,
+          "minutes": 70,
+          "prereqs": []
+        },
+        {
+          "chapter": "第3章 营养与体重管理",
+          "title": "体重管理的营养策略",
+          "summary": "能比较限能量平衡膳食与高蛋白、轻断食方案的适用人群，判断减重速度与营养素充足性的权衡。",
+          "importance": 1,
+          "difficulty": 2,
+          "weight": 4,
+          "minutes": 45,
+          "prereqs": [
+            "肥胖的能量代谢机制"
+          ]
+        },
+        {
+          "chapter": "第4章 营养与糖脂代谢",
+          "title": "胰岛素抵抗的营养因素",
+          "summary": "能说明游离脂肪酸、炎症因子与异位脂肪在抵抗形成中的作用，判断膳食构成改善敏感性的可能环节。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 8.5,
+          "minutes": 83,
+          "prereqs": []
+        },
+        {
+          "chapter": "第4章 营养与糖脂代谢",
+          "title": "糖尿病膳食的碳水控制",
+          "summary": "能说明碳水计数、血糖生成指数与餐次分配的应用，判断低血糖风险与膳食纤维摄入之间的平衡。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5.5,
+          "minutes": 52,
+          "prereqs": [
+            "胰岛素抵抗的营养因素"
+          ]
+        },
+        {
+          "chapter": "第5章 营养与心血管健康",
+          "title": "钠钾平衡与血压调节",
+          "summary": "能说明钠摄入与钾摄入对血压的相反作用，判断减钠、增钾与膳食模式调整在血压管理中的优先级。",
+          "importance": 2,
+          "difficulty": 1,
+          "weight": 5,
+          "minutes": 30,
+          "prereqs": []
+        },
+        {
+          "chapter": "第5章 营养与心血管健康",
+          "title": "膳食脂肪与动脉粥样硬化",
+          "summary": "能说明脂肪酸构成对血脂谱与内皮功能的影响，判断反式脂肪与氧化脂质的致病环节，评价干预的可行性。",
+          "importance": 2,
+          "difficulty": 3,
+          "weight": 6.5,
+          "minutes": 96,
+          "prereqs": [
+            "钠钾平衡与血压调节"
+          ]
+        },
+        {
+          "chapter": "第6章 营养与骨骼健康",
+          "title": "钙与维生素D的骨骼效应",
+          "summary": "能说明钙吸收、峰值骨量与骨丢失速率的关系，判断维生素D状况与负重运动对骨健康的协同作用。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5.5,
+          "minutes": 59,
+          "prereqs": []
+        },
+        {
+          "chapter": "第7章 营养与免疫功能",
+          "title": "营养素对免疫功能的调节",
+          "summary": "能说明蛋白质、锌、维生素A与D在免疫细胞分化中的作用，判断缺乏与过量对免疫应答的双向影响。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 3.5,
+          "minutes": 35,
+          "prereqs": []
+        },
+        {
+          "chapter": "第8章 肠道微生态与健康",
+          "title": "肠道菌群与宿主代谢互作",
+          "summary": "能说明菌群发酵产物与宿主受体互作的路径，判断菌群结构改变对能量摄取、胆汁酸代谢与炎症的影响。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 8.5,
+          "minutes": 70,
+          "prereqs": []
+        },
+        {
+          "chapter": "第8章 肠道微生态与健康",
+          "title": "益生菌干预的健康效应",
+          "summary": "能说明菌株特异性与剂量对干预效果的影响，判断现有证据在腹泻、血脂与免疫指标上的确定程度。",
+          "importance": 1,
+          "difficulty": 2,
+          "weight": 4,
+          "minutes": 45,
+          "prereqs": [
+            "肠道菌群与宿主代谢互作"
+          ]
+        },
+        {
+          "chapter": "第9章 生命周期营养",
+          "title": "婴幼儿与老年营养需求",
+          "summary": "能说明婴幼儿快速生长与老年人肌肉衰减对能量和蛋白质需求的不同，判断辅食添加与质地调整的要点。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 3.5,
+          "minutes": 25,
+          "prereqs": []
+        },
+        {
+          "chapter": "第10章 营养干预与健康管理",
+          "title": "营养干预方案的设计",
+          "summary": "能按目标人群设定干预剂量、周期与对照方式，判断依从性下降、失访与混杂对效果评价的影响。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 8.5,
+          "minutes": 83,
+          "prereqs": [
+            "营养流行病学的研究设计"
+          ]
+        },
+        {
+          "chapter": "第10章 营养干预与健康管理",
+          "title": "健康管理的效果评价指标",
+          "summary": "能选择体格、生化与膳食依从性指标构成评价体系，判断短期指标变化与长期健康结局之间的对应关系。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5.5,
+          "minutes": 52,
+          "prereqs": [
+            "营养干预方案的设计"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "营养与代谢",
+      "points": [
+        {
+          "chapter": "第1章 能量代谢与测定",
+          "title": "基础代谢率的测定原理",
+          "summary": "能说明直接测热与间接测热的原理与适用条件，判断体表面积、年龄与体成分对基础代谢率的影响。",
+          "importance": 2,
+          "difficulty": 1,
+          "weight": 5.5,
+          "minutes": 25,
+          "prereqs": []
+        },
+        {
+          "chapter": "第1章 能量代谢与测定",
+          "title": "食物热效应的组成",
+          "summary": "能说明进食后产热增加的来源与三大营养素的热效应差异，判断混食膳食中该部分耗能所占的比例关系。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 3.5,
+          "minutes": 30,
+          "prereqs": [
+            "基础代谢率的测定原理"
+          ]
+        },
+        {
+          "chapter": "第2章 宏量营养素代谢的整合",
+          "title": "糖脂蛋白质代谢的交叉点",
+          "summary": "能说明乙酰辅酶A、丙酮酸与三羧酸循环中间产物作为枢纽的意义，判断一种营养素过量时向另一类转化的路径。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 9.5,
+          "minutes": 70,
+          "prereqs": []
+        },
+        {
+          "chapter": "第2章 宏量营养素代谢的整合",
+          "title": "代谢整合的激素信号",
+          "summary": "能说明餐后与空腹状态下胰岛素、胰高血糖素水平变化，判断各组织在两种状态下燃料选择的切换。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 6,
+          "minutes": 45,
+          "prereqs": [
+            "糖脂蛋白质代谢的交叉点"
+          ]
+        },
+        {
+          "chapter": "第3章 肝脏的代谢枢纽作用",
+          "title": "肝糖原的合成与分解",
+          "summary": "能说明糖原合成酶与磷酸化酶的调节方式，判断肝糖原在空腹早期维持血糖中的作用时限。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 6,
+          "minutes": 52,
+          "prereqs": []
+        },
+        {
+          "chapter": "第3章 肝脏的代谢枢纽作用",
+          "title": "肝脏的脂蛋白合成",
+          "summary": "能说明极低密度脂蛋白的组装与分泌过程，判断肝脏脂质输出受阻时脂肪在肝内蓄积、血脂下降的原因。",
+          "importance": 2,
+          "difficulty": 1,
+          "weight": 5.5,
+          "minutes": 35,
+          "prereqs": [
+            "肝糖原的合成与分解"
+          ]
+        },
+        {
+          "chapter": "第4章 脂肪组织与脂代谢调控",
+          "title": "脂肪组织的内分泌功能",
+          "summary": "能说明脂肪组织分泌的激素与炎症因子对食欲和胰岛素敏感性的影响，判断脂肪分布差异的代谢后果。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 8.5,
+          "minutes": 59,
+          "prereqs": []
+        },
+        {
+          "chapter": "第4章 脂肪组织与脂代谢调控",
+          "title": "脂解作用的关键调控酶",
+          "summary": "能说明激素敏感性脂肪酶与脂蛋白脂肪酶的调节差别，判断胰岛素、儿茶酚胺对脂肪动员方向的作用。",
+          "importance": 2,
+          "difficulty": 3,
+          "weight": 6.5,
+          "minutes": 83,
+          "prereqs": [
+            "脂肪组织的内分泌功能"
+          ]
+        },
+        {
+          "chapter": "第5章 骨骼肌的代谢适应",
+          "title": "运动时肌糖原的动用",
+          "summary": "能说明不同强度与持续时间下糖与脂肪供能比例的变化，判断肌糖原耗竭与运动能力下降的关系。",
+          "importance": 2,
+          "difficulty": 1,
+          "weight": 5.5,
+          "minutes": 25,
+          "prereqs": []
+        },
+        {
+          "chapter": "第5章 骨骼肌的代谢适应",
+          "title": "肌肉蛋白质合成的影响因素",
+          "summary": "能说明氨基酸供应、抗阻运动与胰岛素对肌肉蛋白合成的刺激作用，判断老年人合成抵抗的机制。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 6,
+          "minutes": 45,
+          "prereqs": [
+            "运动时肌糖原的动用"
+          ]
+        },
+        {
+          "chapter": "第6章 微量营养素的代谢参与",
+          "title": "铁的转运与储存蛋白",
+          "summary": "能说明转铁蛋白、铁蛋白与铁调素在铁平衡中的分工，判断炎症状态下血清铁蛋白升高的解释难点。",
+          "importance": 2,
+          "difficulty": 1,
+          "weight": 5.5,
+          "minutes": 30,
+          "prereqs": []
+        },
+        {
+          "chapter": "第6章 微量营养素的代谢参与",
+          "title": "锌与酶的代谢关联",
+          "summary": "能说明锌作为多种酶辅因子参与核酸与蛋白合成的方式，判断锌缺乏时生长迟缓与味觉改变的代谢原因。",
+          "importance": 1,
+          "difficulty": 2,
+          "weight": 4,
+          "minutes": 52,
+          "prereqs": [
+            "铁的转运与储存蛋白"
+          ]
+        },
+        {
+          "chapter": "第7章 激素对代谢的调节",
+          "title": "胰岛素与胰高血糖素拮抗",
+          "summary": "能说明两种激素在糖原代谢、糖异生与脂肪动员上的相反作用，判断其比例变化对血糖稳定的调节意义。",
+          "importance": 3,
+          "difficulty": 1,
+          "weight": 8,
+          "minutes": 35,
+          "prereqs": []
+        },
+        {
+          "chapter": "第7章 激素对代谢的调节",
+          "title": "甲状腺激素的产热效应",
+          "summary": "能说明甲状腺激素提高基础代谢率的途径，判断甲亢与甲减时能量平衡、体重与体温调节的变化方向。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 6,
+          "minutes": 59,
+          "prereqs": [
+            "胰岛素与胰高血糖素拮抗"
+          ]
+        },
+        {
+          "chapter": "第8章 代谢紊乱的分子基础",
+          "title": "代谢综合征的病理生理",
+          "summary": "能说明腹型肥胖、胰岛素抵抗与血脂异常之间的相互促进关系，判断各诊断指标在发病链条中的位置。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 9,
+          "minutes": 96,
+          "prereqs": []
+        },
+        {
+          "chapter": "第9章 代谢研究方法",
+          "title": "稳定同位素示踪代谢研究",
+          "summary": "能说明用标记底物追踪代谢通量的基本思路，判断示踪结果解释时对代谢池大小与混合均匀性的要求。",
+          "importance": 1,
+          "difficulty": 3,
+          "weight": 5,
+          "minutes": 70,
+          "prereqs": []
+        }
+      ]
+    },
+    {
+      "name": "营养与健康大数据管理",
+      "points": [
+        {
+          "chapter": "第1章 健康大数据的来源与特征",
+          "title": "结构化与非结构化健康数据",
+          "summary": "能区分结构化记录与文本、图像等非结构化数据的处理方式，判断各类数据在营养研究中的适用场景。",
+          "importance": 2,
+          "difficulty": 1,
+          "weight": 5.5,
+          "minutes": 25,
+          "prereqs": []
+        },
+        {
+          "chapter": "第1章 健康大数据的来源与特征",
+          "title": "膳食数据的主要来源",
+          "summary": "能比较调查问卷、购物记录与外卖平台数据的覆盖范围与偏差，判断多源数据融合时的对齐难点。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 3.5,
+          "minutes": 30,
+          "prereqs": [
+            "结构化与非结构化健康数据"
+          ]
+        },
+        {
+          "chapter": "第2章 膳食数据的采集与编码",
+          "title": "食物频率问卷的设计",
+          "summary": "能说明食物清单、频率选项与份量估计的设计要点，判断回忆偏倚与问卷长度对数据质量的取舍。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 8.5,
+          "minutes": 45,
+          "prereqs": []
+        },
+        {
+          "chapter": "第2章 膳食数据的采集与编码",
+          "title": "食物成分表的编码匹配",
+          "summary": "能按食物名称与加工方式匹配成分表条目，判断混合菜肴拆解与品牌差异带来的编码误差。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 8.5,
+          "minutes": 52,
+          "prereqs": [
+            "食物频率问卷的设计"
+          ]
+        },
+        {
+          "chapter": "第3章 数据清洗与质量控制",
+          "title": "缺失值与异常值的处理",
+          "summary": "能区分随机缺失与非随机缺失并选择删除或填补策略，判断极端能量摄入值应剔除还是保留的依据。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 6,
+          "minutes": 59,
+          "prereqs": []
+        },
+        {
+          "chapter": "第3章 数据清洗与质量控制",
+          "title": "能量摄入低估的识别",
+          "summary": "能说明报告偏倚造成摄入低估的机制，判断用能量阈值与体重稳定性交叉验证报告可靠性的方法。",
+          "importance": 2,
+          "difficulty": 3,
+          "weight": 6.5,
+          "minutes": 70,
+          "prereqs": [
+            "缺失值与异常值的处理"
+          ]
+        },
+        {
+          "chapter": "第4章 营养数据库的构建",
+          "title": "营养数据库的字段设计",
+          "summary": "能设计食物编码、营养素含量与单位换算等字段，判断不同来源数据库合并时的口径统一与版本管理。",
+          "importance": 2,
+          "difficulty": 1,
+          "weight": 5.5,
+          "minutes": 35,
+          "prereqs": []
+        },
+        {
+          "chapter": "第4章 营养数据库的构建",
+          "title": "食物成分数据的标准化",
+          "summary": "能说明以每百克可食部计的换算规则，判断水分、烹调损失与检测方法差异对可比性的影响。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 6,
+          "minutes": 45,
+          "prereqs": [
+            "营养数据库的字段设计"
+          ]
+        },
+        {
+          "chapter": "第5章 统计分析与建模",
+          "title": "膳食暴露的统计描述",
+          "summary": "能选择均值、中位数与分位数描述偏态分布的摄入量，判断个体内变异对人群分布估计的影响。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 6,
+          "minutes": 52,
+          "prereqs": []
+        },
+        {
+          "chapter": "第5章 统计分析与建模",
+          "title": "多因素回归的混杂控制",
+          "summary": "能说明协变量选择与分层、校正的思路，判断共线性、过度校正与残余混杂对回归系数解释的影响。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 9.5,
+          "minutes": 83,
+          "prereqs": [
+            "膳食暴露的统计描述"
+          ]
+        },
+        {
+          "chapter": "第6章 机器学习与预测模型",
+          "title": "聚类分析在膳食分型中的应用",
+          "summary": "能说明聚类变量选择与距离度量的影响，判断分型结果稳定性与命名解释时的主观性风险。",
+          "importance": 2,
+          "difficulty": 3,
+          "weight": 6.5,
+          "minutes": 96,
+          "prereqs": []
+        },
+        {
+          "chapter": "第6章 机器学习与预测模型",
+          "title": "预测模型的训练与验证",
+          "summary": "能划分训练集与验证集并选择评价指标，判断过拟合、类别不平衡与外部验证不足对泛化能力的影响。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 9.5,
+          "minutes": 70,
+          "prereqs": [
+            "聚类分析在膳食分型中的应用"
+          ]
+        },
+        {
+          "chapter": "第7章 可穿戴设备与实时监测",
+          "title": "可穿戴设备的能量消耗估算",
+          "summary": "能说明加速度计与心率数据推算活动耗能的模型假设，判断设备佩戴依从性与个体差异造成的估算偏差。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 6,
+          "minutes": 59,
+          "prereqs": []
+        },
+        {
+          "chapter": "第8章 数据可视化与解读",
+          "title": "营养数据的可视化表达",
+          "summary": "能按数据类型选择合适的图表形式，判断坐标起点、分组方式与配色对读者理解趋势的误导风险。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 3.5,
+          "minutes": 25,
+          "prereqs": []
+        },
+        {
+          "chapter": "第9章 隐私保护与数据安全",
+          "title": "健康数据的去标识化处理",
+          "summary": "能说明直接标识符与准标识符的区别，判断去标识化后仍存在的重识别风险与访问权限控制要求。",
+          "importance": 2,
+          "difficulty": 1,
+          "weight": 5.5,
+          "minutes": 30,
+          "prereqs": []
+        },
+        {
+          "chapter": "第10章 营养健康管理平台",
+          "title": "营养管理平台的功能架构",
+          "summary": "能说明数据采集、评估、干预推送与随访模块的衔接关系，判断平台指标设计与业务目标的对应程度。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 3.5,
+          "minutes": 35,
+          "prereqs": []
+        }
+      ]
+    }
+  ]
+}

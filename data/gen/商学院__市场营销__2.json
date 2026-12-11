@@ -1,0 +1,799 @@
+{
+  "college": "商学院",
+  "major": "市场营销",
+  "batch": 2,
+  "courses": [
+    {
+      "name": "管理经济学",
+      "points": [
+        {
+          "chapter": "第1章 管理经济学的对象与决策准则",
+          "title": "管理经济学的决策准则与机会成本",
+          "summary": "能区分会计成本与机会成本，用增量分析判断一项决策是否值得做，并说明沉没成本不应进入决策的原因。",
+          "importance": 2,
+          "difficulty": 1,
+          "weight": 7,
+          "minutes": 25,
+          "prereqs": []
+        },
+        {
+          "chapter": "第2章 供求分析与市场均衡",
+          "title": "需求函数与需求曲线的移动",
+          "summary": "能写出线性需求函数，区分沿曲线移动与曲线平移的成因，并说明收入、相关品价格与偏好变化的影响。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 6,
+          "minutes": 30,
+          "prereqs": []
+        },
+        {
+          "chapter": "第2章 供求分析与市场均衡",
+          "title": "供给曲线与市场均衡的变动",
+          "summary": "能由供给与需求的变动判断均衡价格与均衡数量的变化方向，并分析价格上限与下限造成的市场后果。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 6,
+          "minutes": 55,
+          "prereqs": [
+            "需求函数与需求曲线的移动"
+          ]
+        },
+        {
+          "chapter": "第3章 需求弹性与需求估计",
+          "title": "需求价格弹性与总收益关系",
+          "summary": "能计算点弹性与弧弹性，判定弹性区间与总收益变动的关系，并说明提价在何种弹性下反而减少收入。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 8,
+          "minutes": 65,
+          "prereqs": [
+            "需求函数与需求曲线的移动"
+          ]
+        },
+        {
+          "chapter": "第3章 需求弹性与需求估计",
+          "title": "交叉弹性与收入弹性的应用",
+          "summary": "能由交叉弹性符号判断替代或互补关系，由收入弹性判断必需品与奢侈品，并据此预测销量变化幅度。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 6,
+          "minutes": 50,
+          "prereqs": [
+            "需求价格弹性与总收益关系"
+          ]
+        },
+        {
+          "chapter": "第4章 生产理论与边际报酬",
+          "title": "边际报酬递减与生产三阶段",
+          "summary": "能画出总产量、平均产量与边际产量曲线，划分生产的三个阶段，并说明理性厂商的投入区间。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 7,
+          "minutes": 75,
+          "prereqs": []
+        },
+        {
+          "chapter": "第4章 生产理论与边际报酬",
+          "title": "等产量线与最优要素组合",
+          "summary": "能在等产量线与等成本线图上确定最优要素组合，说明边际技术替代率与要素价格比的相等条件。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 6,
+          "minutes": 45,
+          "prereqs": [
+            "边际报酬递减与生产三阶段"
+          ]
+        },
+        {
+          "chapter": "第5章 成本理论与规模经济",
+          "title": "短期成本曲线的相互关系",
+          "summary": "能推导短期总成本、平均成本与边际成本的关系，说明边际成本曲线穿过平均成本最低点的原因。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 6,
+          "minutes": 50,
+          "prereqs": [
+            "边际报酬递减与生产三阶段"
+          ]
+        },
+        {
+          "chapter": "第5章 成本理论与规模经济",
+          "title": "规模经济与范围经济",
+          "summary": "能区分规模经济与范围经济的来源，判断长期平均成本随产量扩大而下降、不变或上升的阶段。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 5,
+          "minutes": 35,
+          "prereqs": [
+            "短期成本曲线的相互关系"
+          ]
+        },
+        {
+          "chapter": "第6章 市场结构与厂商均衡",
+          "title": "完全竞争厂商的短期均衡",
+          "summary": "能在价格等于边际成本处确定完全竞争厂商的短期均衡，并判断其盈利、保本还是应当停产。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 8,
+          "minutes": 65,
+          "prereqs": [
+            "短期成本曲线的相互关系"
+          ]
+        },
+        {
+          "chapter": "第6章 市场结构与厂商均衡",
+          "title": "垄断厂商的定价与产量决策",
+          "summary": "能按边际收益等于边际成本确定垄断产量与价格，并说明垄断造成的福利损失与价格歧视的条件。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 7,
+          "minutes": 70,
+          "prereqs": [
+            "完全竞争厂商的短期均衡"
+          ]
+        },
+        {
+          "chapter": "第6章 市场结构与厂商均衡",
+          "title": "垄断竞争与寡头博弈初步",
+          "summary": "能比较垄断竞争与寡头市场的结构特征，并用简单博弈矩阵说明寡头之间合作与背叛的动机来源。",
+          "importance": 2,
+          "difficulty": 1,
+          "weight": 5,
+          "minutes": 35,
+          "prereqs": [
+            "垄断厂商的定价与产量决策"
+          ]
+        },
+        {
+          "chapter": "第7章 定价实践",
+          "title": "成本加成定价与差别定价",
+          "summary": "能完成成本加成定价的计算，说明三级价格歧视的实施条件，并比较两部制定价与搭售的适用场景。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 6,
+          "minutes": 45,
+          "prereqs": [
+            "垄断厂商的定价与产量决策"
+          ]
+        },
+        {
+          "chapter": "第8章 投资决策与风险分析",
+          "title": "净现值与内部收益率的比较",
+          "summary": "能计算净现值与内部收益率，处理互斥方案的比选，并说明两种指标在排序上出现冲突的原因。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 8,
+          "minutes": 70,
+          "prereqs": []
+        },
+        {
+          "chapter": "第8章 投资决策与风险分析",
+          "title": "风险条件下的决策方法",
+          "summary": "能用期望值、方差与决策树比较不同风险方案，并说明风险偏好差异如何改变同一方案的选择结果。",
+          "importance": 1,
+          "difficulty": 2,
+          "weight": 5,
+          "minutes": 55,
+          "prereqs": [
+            "净现值与内部收益率的比较"
+          ]
+        },
+        {
+          "chapter": "第9章 外部性与政府规制",
+          "title": "外部性与公共物品的政府规制",
+          "summary": "能说明负外部性导致市场失灵的原因，并比较征税、补贴、产权界定与直接管制四种规制手段。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 4,
+          "minutes": 25,
+          "prereqs": []
+        }
+      ]
+    },
+    {
+      "name": "组织行为学",
+      "points": [
+        {
+          "chapter": "第1章 组织行为学的研究对象与方法",
+          "title": "组织行为学的三个分析层次",
+          "summary": "能说明个体、群体与组织三个分析层次各自关注的问题，并判断一项研究结论适用于哪个层次。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 6,
+          "minutes": 25,
+          "prereqs": []
+        },
+        {
+          "chapter": "第2章 个体差异与人格",
+          "title": "大五人格模型与工作行为",
+          "summary": "能用大五人格的五个维度描述个体差异，并推断尽责性与情绪稳定性对工作绩效的不同影响。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5,
+          "minutes": 50,
+          "prereqs": [
+            "组织行为学的三个分析层次"
+          ]
+        },
+        {
+          "chapter": "第3章 知觉与归因",
+          "title": "知觉偏差的常见类型",
+          "summary": "能识别首因效应、近因效应、晕轮效应与刻板印象，并说明它们在选择与考核中的具体表现。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 5,
+          "minutes": 35,
+          "prereqs": []
+        },
+        {
+          "chapter": "第3章 知觉与归因",
+          "title": "归因理论与基本归因错误",
+          "summary": "能用归因理论区分内部与外部归因，并解释基本归因错误与自利偏差为何在评价他人时出现。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 6,
+          "minutes": 45,
+          "prereqs": [
+            "知觉偏差的常见类型"
+          ]
+        },
+        {
+          "chapter": "第4章 价值观与工作态度",
+          "title": "工作满意度的测量与影响",
+          "summary": "能说明工作满意度的主要维度与测量方式，并分析满意度与绩效、缺勤和离职之间的关系。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 5,
+          "minutes": 30,
+          "prereqs": []
+        },
+        {
+          "chapter": "第4章 价值观与工作态度",
+          "title": "组织承诺与公民行为",
+          "summary": "能区分情感承诺、持续承诺与规范承诺，并用组织公民行为说明员工超出职责范围的贡献。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 4,
+          "minutes": 35,
+          "prereqs": [
+            "工作满意度的测量与影响"
+          ]
+        },
+        {
+          "chapter": "第5章 动机与激励理论",
+          "title": "内容型激励理论的比较",
+          "summary": "能比较需要层次、双因素与成就需要理论对激励来源的解释，并指出各自在管理实践中的落点。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 8,
+          "minutes": 45,
+          "prereqs": [
+            "工作满意度的测量与影响"
+          ]
+        },
+        {
+          "chapter": "第5章 动机与激励理论",
+          "title": "期望理论与公平理论的应用",
+          "summary": "能用期望理论拆解努力、绩效与奖酬的联结，并用公平理论解释报酬比较引起的心理失衡。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 8,
+          "minutes": 70,
+          "prereqs": [
+            "内容型激励理论的比较"
+          ]
+        },
+        {
+          "chapter": "第6章 群体行为与团队建设",
+          "title": "目标设置理论与强化理论",
+          "summary": "能说明目标设置理论的五项目标属性，并用正强化、负强化与惩罚区分强化理论的应用方式。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 4,
+          "minutes": 55,
+          "prereqs": [
+            "期望理论与公平理论的应用"
+          ]
+        },
+        {
+          "chapter": "第6章 群体行为与团队建设",
+          "title": "群体规范与群体凝聚力",
+          "summary": "能说明群体规范的形成过程与约束作用，并分析凝聚力高低与生产率方向之间并不必然一致的原因。",
+          "importance": 2,
+          "difficulty": 1,
+          "weight": 5,
+          "minutes": 25,
+          "prereqs": []
+        },
+        {
+          "chapter": "第6章 群体行为与团队建设",
+          "title": "群体决策的极化与群体思维",
+          "summary": "能区分群体决策中的冒险转移现象与群体思维症状，并提出引入外部意见等减少群体思维的对策。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 7,
+          "minutes": 70,
+          "prereqs": [
+            "群体规范与群体凝聚力"
+          ]
+        },
+        {
+          "chapter": "第6章 群体行为与团队建设",
+          "title": "团队角色与高效团队特征",
+          "summary": "能按团队角色分类识别角色缺位，并列出高效团队在目标共识、信任与技能互补上的主要特征。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 6,
+          "minutes": 55,
+          "prereqs": [
+            "群体决策的极化与群体思维"
+          ]
+        },
+        {
+          "chapter": "第7章 沟通与人际关系",
+          "title": "冲突的类型与处理策略",
+          "summary": "能区分任务冲突与关系冲突，并按回避、迁就、竞争、妥协与协作五种方式选择处理策略。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 7,
+          "minutes": 65,
+          "prereqs": [
+            "群体规范与群体凝聚力"
+          ]
+        },
+        {
+          "chapter": "第7章 沟通与人际关系",
+          "title": "沟通渠道与信息失真",
+          "summary": "能比较正式与非正式沟通渠道的传递效率，说明信息过滤、选择性知觉与地位差异造成失真的机制。",
+          "importance": 2,
+          "difficulty": 1,
+          "weight": 4,
+          "minutes": 30,
+          "prereqs": []
+        },
+        {
+          "chapter": "第8章 领导理论与权力",
+          "title": "领导特质与领导行为理论",
+          "summary": "能说明领导特质理论与领导行为理论的主要结论，并指出二者只关注领导者本身而未解释情境的局限。",
+          "importance": 2,
+          "difficulty": 1,
+          "weight": 4,
+          "minutes": 35,
+          "prereqs": [
+            "沟通渠道与信息失真"
+          ]
+        },
+        {
+          "chapter": "第8章 领导理论与权力",
+          "title": "权变领导模型的情境变量",
+          "summary": "能识别费德勒模型与路径目标理论中的情境变量，并判断某种领导风格在何种情境下更有效。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 7,
+          "minutes": 65,
+          "prereqs": [
+            "领导特质与领导行为理论"
+          ]
+        },
+        {
+          "chapter": "第9章 组织文化与组织变革",
+          "title": "组织文化的层次与功能",
+          "summary": "能说明组织文化的物质层、制度层与精神层，并分析文化对员工行为与变革推行的约束作用。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5,
+          "minutes": 50,
+          "prereqs": [
+            "组织行为学的三个分析层次"
+          ]
+        },
+        {
+          "chapter": "第9章 组织文化与组织变革",
+          "title": "组织变革的动力与阻力",
+          "summary": "能分析组织变革中个体阻力与组织阻力的来源，并选择沟通、参与、支持与强制等推进策略。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 4,
+          "minutes": 35,
+          "prereqs": [
+            "组织文化的层次与功能"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "消费者行为学",
+      "points": [
+        {
+          "chapter": "第1章 消费者行为的研究框架",
+          "title": "消费者行为的研究框架与影响因素",
+          "summary": "能说明消费者行为研究的刺激与反应框架，区分文化、社会、个人与心理因素在框架中的位置。",
+          "importance": 2,
+          "difficulty": 1,
+          "weight": 6,
+          "minutes": 25,
+          "prereqs": []
+        },
+        {
+          "chapter": "第2章 消费者需要与动机",
+          "title": "需要层次与消费动机的测量",
+          "summary": "能用需要层次与购买动机分类解释同一商品满足的不同需求，并说明动机冲突的三种形式。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 4,
+          "minutes": 50,
+          "prereqs": [
+            "消费者行为的研究框架与影响因素"
+          ]
+        },
+        {
+          "chapter": "第3章 消费者感知与学习",
+          "title": "感觉阈限与知觉的选择性",
+          "summary": "能说明绝对阈限与差别阈限的含义，并用知觉选择性、理解性与整体性解释广告被注意的条件。",
+          "importance": 2,
+          "difficulty": 1,
+          "weight": 6,
+          "minutes": 35,
+          "prereqs": []
+        },
+        {
+          "chapter": "第3章 消费者感知与学习",
+          "title": "经典条件反射与操作条件反射",
+          "summary": "能区分经典条件反射与操作条件反射，说明品牌联想建立与购买行为强化各自依赖的学习机制。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5,
+          "minutes": 45,
+          "prereqs": [
+            "感觉阈限与知觉的选择性"
+          ]
+        },
+        {
+          "chapter": "第4章 消费者记忆与态度",
+          "title": "记忆系统与品牌联想",
+          "summary": "能区分感觉记忆、短时记忆与长时记忆的容量差异，并说明品牌命名与重复曝光对记忆提取的影响。",
+          "importance": 2,
+          "difficulty": 1,
+          "weight": 5,
+          "minutes": 30,
+          "prereqs": [
+            "经典条件反射与操作条件反射"
+          ]
+        },
+        {
+          "chapter": "第4章 消费者记忆与态度",
+          "title": "态度三成分与改变态度的路径",
+          "summary": "能拆解态度的认知、情感与行为成分，并比较改变认知、改变情感与改变行为三条说服路径。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 8,
+          "minutes": 75,
+          "prereqs": [
+            "记忆系统与品牌联想"
+          ]
+        },
+        {
+          "chapter": "第5章 个性、生活方式与自我概念",
+          "title": "消费者介入度与决策类型",
+          "summary": "能按介入程度高低与品牌差异大小划分四种购买决策类型，并判断某类商品在广告沟通上应强调什么。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 8,
+          "minutes": 65,
+          "prereqs": [
+            "态度三成分与改变态度的路径"
+          ]
+        },
+        {
+          "chapter": "第5章 个性、生活方式与自我概念",
+          "title": "自我概念与生活方式测量",
+          "summary": "能说明自我概念与生活方式的测量思路，并解释理想自我与真实自我差异对消费选择的影响。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 4,
+          "minutes": 30,
+          "prereqs": []
+        },
+        {
+          "chapter": "第6章 参照群体与社会阶层",
+          "title": "参照群体的影响机制",
+          "summary": "能区分参照群体的规范影响、比较影响与认同影响，并判断意见领袖在创新扩散过程中的作用。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 6,
+          "minutes": 55,
+          "prereqs": [
+            "自我概念与生活方式测量"
+          ]
+        },
+        {
+          "chapter": "第6章 参照群体与社会阶层",
+          "title": "社会阶层与消费象征",
+          "summary": "能说明社会阶层的划分依据，并分析不同阶层在消费象征、品牌选择与信息渠道上的差别。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 4,
+          "minutes": 25,
+          "prereqs": []
+        },
+        {
+          "chapter": "第6章 参照群体与社会阶层",
+          "title": "口碑与意见领袖的作用",
+          "summary": "能说明口碑传播的动机与意见领袖的识别特征，并比较正面与负面口碑对购买意向的不对称影响。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 6,
+          "minutes": 50,
+          "prereqs": [
+            "参照群体的影响机制"
+          ]
+        },
+        {
+          "chapter": "第7章 家庭与消费决策",
+          "title": "家庭生命周期与角色分工",
+          "summary": "能按家庭生命周期阶段判断需求的变化方向，并说明夫妻角色分工与子女影响对购买决策参与度的作用。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 4,
+          "minutes": 55,
+          "prereqs": [
+            "社会阶层与消费象征"
+          ]
+        },
+        {
+          "chapter": "第8章 情境因素与购买情境",
+          "title": "情境因素对购买行为的影响",
+          "summary": "能识别物理、社会、时间与任务四类情境因素，并说明情境变化如何改变同一消费者的现场选择。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 4,
+          "minutes": 25,
+          "prereqs": []
+        },
+        {
+          "chapter": "第9章 购买决策过程与购后行为",
+          "title": "问题认知与信息搜寻",
+          "summary": "能说明问题认知的触发条件与信息搜寻的内部外部来源，并判断搜寻成本对搜寻深度的约束。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 8,
+          "minutes": 50,
+          "prereqs": [
+            "情境因素对购买行为的影响"
+          ]
+        },
+        {
+          "chapter": "第9章 购买决策过程与购后行为",
+          "title": "备选方案评价与决策规则",
+          "summary": "能比较补偿性与非补偿性决策规则，并用连接式、析取式与排除式规则逐轮筛选备选品牌。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 8,
+          "minutes": 75,
+          "prereqs": [
+            "问题认知与信息搜寻"
+          ]
+        },
+        {
+          "chapter": "第9章 购买决策过程与购后行为",
+          "title": "购后失调与不满意处理",
+          "summary": "能说明购后失调的成因与缓解方式，并区分不满意时私下行动、公开行动与不作为三类反应。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 6,
+          "minutes": 45,
+          "prereqs": [
+            "备选方案评价与决策规则"
+          ]
+        },
+        {
+          "chapter": "第9章 购买决策过程与购后行为",
+          "title": "品牌忠诚的形成与测量",
+          "summary": "能说明品牌忠诚的行为测量与态度测量方式，并分析转换成本与满意累积对忠诚形成的作用。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 8,
+          "minutes": 70,
+          "prereqs": [
+            "购后失调与不满意处理"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "市场调研与分析",
+      "points": [
+        {
+          "chapter": "第1章 市场调研的流程与角色",
+          "title": "市场调研的六步流程",
+          "summary": "能按界定问题、确定信息需求、设计方案、收集数据、分析到撰写报告的步骤推进一项调研项目。",
+          "importance": 2,
+          "difficulty": 1,
+          "weight": 7,
+          "minutes": 25,
+          "prereqs": []
+        },
+        {
+          "chapter": "第2章 调研设计与数据来源",
+          "title": "探索性、描述性与因果性设计",
+          "summary": "能区分探索性、描述性与因果性调研的适用问题，并为每类设计选择相应的数据来源与方法。",
+          "importance": 1,
+          "difficulty": 2,
+          "weight": 6,
+          "minutes": 50,
+          "prereqs": [
+            "市场调研的六步流程"
+          ]
+        },
+        {
+          "chapter": "第2章 调研设计与数据来源",
+          "title": "二手数据的来源与评价",
+          "summary": "能评价二手数据在时效、口径与来源上的可靠性，并判断其是否可直接用于本次研究目的。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 5,
+          "minutes": 35,
+          "prereqs": [
+            "市场调研的六步流程"
+          ]
+        },
+        {
+          "chapter": "第2章 调研设计与数据来源",
+          "title": "定性访谈与焦点小组的实施",
+          "summary": "能组织一场焦点小组或深度访谈，说明主持提纲设计、样本招募与记录整理的关键控制点。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5,
+          "minutes": 45,
+          "prereqs": [
+            "探索性、描述性与因果性设计"
+          ]
+        },
+        {
+          "chapter": "第3章 量表与问卷设计",
+          "title": "李克特量表的编制与检验",
+          "summary": "能编制李克特量表并检验其内部一致性，说明题项反向表述与中点设置对测量结果的影响。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 7,
+          "minutes": 50,
+          "prereqs": [
+            "探索性、描述性与因果性设计"
+          ]
+        },
+        {
+          "chapter": "第3章 量表与问卷设计",
+          "title": "问卷结构、措辞与预调研",
+          "summary": "能设计问卷的整体结构、题项顺序与措辞，避免诱导性、双重装填与超出记忆范围的提问。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 6,
+          "minutes": 55,
+          "prereqs": [
+            "李克特量表的编制与检验"
+          ]
+        },
+        {
+          "chapter": "第3章 量表与问卷设计",
+          "title": "信度与效度的评估方法",
+          "summary": "能说明重测信度、复本信度与内部一致性信度的适用场合，并区分内容效度、效标效度与构念效度。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 7,
+          "minutes": 45,
+          "prereqs": [
+            "李克特量表的编制与检验"
+          ]
+        },
+        {
+          "chapter": "第4章 抽样设计与样本量",
+          "title": "概率抽样与非概率抽样",
+          "summary": "能比较简单随机、分层、整群与系统抽样的实施方式与误差来源，并说明非概率抽样的适用边界。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 6,
+          "minutes": 50,
+          "prereqs": [
+            "市场调研的六步流程"
+          ]
+        },
+        {
+          "chapter": "第4章 抽样设计与样本量",
+          "title": "样本量与抽样误差的确定",
+          "summary": "能在给定置信水平与允许误差下计算必要样本量，并说明抽样误差随样本量增大的下降规律。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 8,
+          "minutes": 75,
+          "prereqs": [
+            "概率抽样与非概率抽样"
+          ]
+        },
+        {
+          "chapter": "第4章 抽样设计与样本量",
+          "title": "访问误差与非抽样误差",
+          "summary": "能识别访问误差、记录错误与无应答偏差等非抽样误差，并提出降低偏差的访问控制与复核措施。",
+          "importance": 2,
+          "difficulty": 1,
+          "weight": 5,
+          "minutes": 25,
+          "prereqs": [
+            "概率抽样与非概率抽样"
+          ]
+        },
+        {
+          "chapter": "第5章 数据整理与描述统计",
+          "title": "数据清洗与缺失值处理",
+          "summary": "能对原始数据编码与清洗，处理缺失值与异常值，并用集中趋势与离散程度指标描述样本。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 6,
+          "minutes": 50,
+          "prereqs": [
+            "样本量与抽样误差的确定"
+          ]
+        },
+        {
+          "chapter": "第6章 交叉表与假设检验",
+          "title": "交叉表与卡方检验的应用",
+          "summary": "能编制交叉表并计算卡方统计量与自由度，依据显著性水平判断两个类别变量之间是否存在关联。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 7,
+          "minutes": 75,
+          "prereqs": [
+            "数据清洗与缺失值处理"
+          ]
+        },
+        {
+          "chapter": "第6章 交叉表与假设检验",
+          "title": "均值比较与方差分析初步",
+          "summary": "能说明 t 检验与单因素方差分析的使用条件，并依据组间与组内差异判断均值是否显著不同。",
+          "importance": 2,
+          "difficulty": 3,
+          "weight": 6,
+          "minutes": 65,
+          "prereqs": [
+            "交叉表与卡方检验的应用"
+          ]
+        },
+        {
+          "chapter": "第7章 回归与预测模型",
+          "title": "多元回归结果的解读",
+          "summary": "能写出多元回归模型并解释各偏回归系数的含义，说明虚拟变量设置与多重共线性的处理方式。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 8,
+          "minutes": 70,
+          "prereqs": [
+            "均值比较与方差分析初步"
+          ]
+        },
+        {
+          "chapter": "第7章 回归与预测模型",
+          "title": "聚类与因子分析的用途",
+          "summary": "能说明聚类分析在顾客分群中的用途，并比较主成分分析与因子分析在降维目的上的差异。",
+          "importance": 1,
+          "difficulty": 2,
+          "weight": 5,
+          "minutes": 55,
+          "prereqs": [
+            "多元回归结果的解读"
+          ]
+        },
+        {
+          "chapter": "第8章 调研报告的撰写",
+          "title": "调研报告的结论与建议撰写",
+          "summary": "能按背景、方法、发现与建议的结构撰写调研报告，并区分描述性结论与可执行建议之间的界限。",
+          "importance": 2,
+          "difficulty": 1,
+          "weight": 6,
+          "minutes": 25,
+          "prereqs": [
+            "多元回归结果的解读"
+          ]
+        }
+      ]
+    }
+  ]
+}

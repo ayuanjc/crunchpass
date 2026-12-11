@@ -1,0 +1,843 @@
+{
+  "college": "旅游与公共管理学院",
+  "major": "社会工作",
+  "batch": 1,
+  "courses": [
+    {
+      "name": "社会工作概论",
+      "points": [
+        {
+          "chapter": "第1章 社会工作的内涵与功能",
+          "title": "社会工作的三大基本功能",
+          "summary": "能说明复原、资源连接与预防发展三类功能各自针对的问题，并判断一项服务主要发挥了哪类功能。",
+          "importance": 3,
+          "difficulty": 1,
+          "weight": 8,
+          "minutes": 25,
+          "prereqs": []
+        },
+        {
+          "chapter": "第1章 社会工作的内涵与功能",
+          "title": "助人自助与案主自立",
+          "summary": "能说清助人自助与代替包办的区别，判断介入中哪些做法实际削弱了案主自己解决问题的能力。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5.6,
+          "minutes": 45,
+          "prereqs": [
+            "社会工作的三大基本功能"
+          ]
+        },
+        {
+          "chapter": "第1章 社会工作的内涵与功能",
+          "title": "社会工作的专业要素",
+          "summary": "能列出社会工作的价值、理论与方法要素，判断一项助人活动是否具备专业社会工作的基本条件。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 3,
+          "minutes": 30,
+          "prereqs": []
+        },
+        {
+          "chapter": "第2章 社会工作的理论流派",
+          "title": "系统理论在实务中的运用",
+          "summary": "能把案主问题放回家庭、组织与社区系统中分析，判断系统边界与子系统互动对问题维持的作用。",
+          "importance": 2,
+          "difficulty": 3,
+          "weight": 5.6,
+          "minutes": 70,
+          "prereqs": [
+            "社会工作的专业要素"
+          ]
+        },
+        {
+          "chapter": "第2章 社会工作的理论流派",
+          "title": "生态视角与人在环境",
+          "summary": "能按适应度与契合度分析人与环境的匹配状况，判断压力来自个人能力还是环境资源不足。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5.6,
+          "minutes": 55,
+          "prereqs": [
+            "系统理论在实务中的运用"
+          ]
+        },
+        {
+          "chapter": "第2章 社会工作的理论流派",
+          "title": "优势视角的资源识别",
+          "summary": "能从案主的经验、关系与愿望中找可用资源，判断服务计划里哪些表述仍在强化问题标签。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5.6,
+          "minutes": 65,
+          "prereqs": [
+            "生态视角与人在环境"
+          ]
+        },
+        {
+          "chapter": "第2章 社会工作的理论流派",
+          "title": "增能取向的实践原则",
+          "summary": "能说明增能取向减少无权感的做法，判断介入安排中哪些决定权真正交回了案主手中，并说明依据。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 8,
+          "minutes": 90,
+          "prereqs": [
+            "优势视角的资源识别"
+          ]
+        },
+        {
+          "chapter": "第2章 社会工作的理论流派",
+          "title": "认知行为理论的核心假设",
+          "summary": "能说明想法、情绪与行为之间的相互影响，判断案主的自动化想法如何维持其适应不良行为。",
+          "importance": 2,
+          "difficulty": 3,
+          "weight": 5.6,
+          "minutes": 110,
+          "prereqs": []
+        },
+        {
+          "chapter": "第3章 直接服务的助人过程",
+          "title": "接案阶段的任务与工作",
+          "summary": "能完成初次接触中的需求初判与关系建立，判断是否需要转介以及案主是否愿意继续接受服务。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 8,
+          "minutes": 45,
+          "prereqs": [
+            "助人关系建立的条件"
+          ]
+        },
+        {
+          "chapter": "第3章 直接服务的助人过程",
+          "title": "助人关系建立的条件",
+          "summary": "能说明接纳、个别化与真诚一致在关系中的作用，判断关系出现疏离时可能的成因与修补方向。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 8.1,
+          "minutes": 55,
+          "prereqs": []
+        },
+        {
+          "chapter": "第3章 直接服务的助人过程",
+          "title": "预估阶段的信息来源",
+          "summary": "能区分案主叙述、重要他人报告与机构记录的可信度差异，判断信息缺口该向谁补充核实。",
+          "importance": 2,
+          "difficulty": 3,
+          "weight": 5.6,
+          "minutes": 70,
+          "prereqs": [
+            "接案阶段的任务与工作"
+          ]
+        },
+        {
+          "chapter": "第3章 直接服务的助人过程",
+          "title": "服务目标的设定要求",
+          "summary": "能把模糊诉求转成可观察可评估的目标，判断目标过高、过泛或由工作者单方决定的问题。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 8.1,
+          "minutes": 90,
+          "prereqs": [
+            "预估阶段的信息来源"
+          ]
+        },
+        {
+          "chapter": "第3章 直接服务的助人过程",
+          "title": "介入与结案的时机把握",
+          "summary": "能按目标达成度判断应当继续、调整还是结案，说明结案时如何回应案主的分离情绪与问题退回风险。",
+          "importance": 2,
+          "difficulty": 3,
+          "weight": 5.6,
+          "minutes": 110,
+          "prereqs": [
+            "服务目标的设定要求"
+          ]
+        },
+        {
+          "chapter": "第4章 实务领域与工作方法",
+          "title": "个案工作与小组工作的分工",
+          "summary": "能比较两种方法在对象单位与改变机制上的差别，判断同一需求更适合先采用哪种服务形式。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 3,
+          "minutes": 35,
+          "prereqs": []
+        },
+        {
+          "chapter": "第4章 实务领域与工作方法",
+          "title": "社区工作的基本取向",
+          "summary": "能区分地区发展、社会行动与社区照顾三种取向的目标，判断某社区议题适合从哪种取向切入。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 3,
+          "minutes": 25,
+          "prereqs": []
+        },
+        {
+          "chapter": "第4章 实务领域与工作方法",
+          "title": "学校社会工作的介入重点",
+          "summary": "能说明在校生常见的学习与人际困扰的介入路径，判断何时需要联动班主任与家长共同处理。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5.6,
+          "minutes": 65,
+          "prereqs": []
+        },
+        {
+          "chapter": "第4章 实务领域与工作方法",
+          "title": "医务社会工作的服务内容",
+          "summary": "能列出病人及家属在就诊、住院与出院环节的需求，判断出院准备中最易被忽略的支持事项。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 3,
+          "minutes": 30,
+          "prereqs": []
+        },
+        {
+          "chapter": "第4章 实务领域与工作方法",
+          "title": "社会工作记录的专业写法",
+          "summary": "能按事实、评估与计划三部分写服务记录，判断记录中哪些主观评断可能影响后续服务判断。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 3,
+          "minutes": 35,
+          "prereqs": []
+        }
+      ]
+    },
+    {
+      "name": "社会学概论",
+      "points": [
+        {
+          "chapter": "第1章 社会的结构与文化",
+          "title": "社会的构成要素与基础",
+          "summary": "能说明人口、资源、关系与规范在社会构成中的地位，判断某一社会现象主要由哪类要素推动。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 3,
+          "minutes": 25,
+          "prereqs": []
+        },
+        {
+          "chapter": "第1章 社会的结构与文化",
+          "title": "文化的基本构成与功能",
+          "summary": "能区分物质、制度与观念文化的层次，判断文化在整合群体与约束行为方面的具体作用方式。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 3,
+          "minutes": 30,
+          "prereqs": [
+            "社会的构成要素与基础"
+          ]
+        },
+        {
+          "chapter": "第1章 社会的结构与文化",
+          "title": "社会化的基本过程",
+          "summary": "能说明社会化从习得规范到内化价值的过程，判断个体在不同阶段需要完成的关键学习内容。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 8,
+          "minutes": 45,
+          "prereqs": []
+        },
+        {
+          "chapter": "第1章 社会的结构与文化",
+          "title": "社会化的主体与阶段",
+          "summary": "能列举家庭、学校、同辈群体与传媒的作用差异，判断某一发展阶段哪类主体的影响最为突出。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5.6,
+          "minutes": 55,
+          "prereqs": [
+            "社会化的基本过程"
+          ]
+        },
+        {
+          "chapter": "第1章 社会的结构与文化",
+          "title": "社会角色的类型与扮演",
+          "summary": "能区分先赋与自致角色，说明角色期待与角色实践之间的落差如何造成交往中的误解与冲突。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5.6,
+          "minutes": 65,
+          "prereqs": []
+        },
+        {
+          "chapter": "第1章 社会的结构与文化",
+          "title": "角色失调的常见表现",
+          "summary": "能分辨角色冲突、角色不清与角色失败的区别，判断个案中的失调属于哪一种并说明依据。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 8,
+          "minutes": 70,
+          "prereqs": [
+            "社会角色的类型与扮演"
+          ]
+        },
+        {
+          "chapter": "第2章 群体与组织",
+          "title": "初级群体与次级群体",
+          "summary": "能按互动频率、情感投入与关系性质区分两类群体，判断一个群体更接近哪种类型及其实践含义。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 3,
+          "minutes": 35,
+          "prereqs": []
+        },
+        {
+          "chapter": "第2章 群体与组织",
+          "title": "科层制的特征与反功能",
+          "summary": "能说明分工、层级与规则带来的效率，同时判断其可能造成的僵化、推诿与目标置换问题。",
+          "importance": 2,
+          "difficulty": 3,
+          "weight": 5.6,
+          "minutes": 90,
+          "prereqs": [
+            "初级群体与次级群体"
+          ]
+        },
+        {
+          "chapter": "第2章 群体与组织",
+          "title": "社会组织的运行结构",
+          "summary": "能说明正式结构与非正式结构如何共同影响组织运行，判断组织内实际权力与沟通的真实走向。",
+          "importance": 2,
+          "difficulty": 3,
+          "weight": 5.6,
+          "minutes": 110,
+          "prereqs": [
+            "科层制的特征与反功能"
+          ]
+        },
+        {
+          "chapter": "第2章 群体与组织",
+          "title": "社会网络与社会资本",
+          "summary": "能说明弱关系在信息传递中的桥梁作用，判断社会资本对求职、求助与社会支持的实际影响。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5.6,
+          "minutes": 45,
+          "prereqs": []
+        },
+        {
+          "chapter": "第3章 分层与流动",
+          "title": "阶级与阶层的划分依据",
+          "summary": "能比较按收入、职业与教育划分阶层的差别，判断同一人群在不同标准下位置为何出现差异。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5.6,
+          "minutes": 55,
+          "prereqs": []
+        },
+        {
+          "chapter": "第3章 分层与流动",
+          "title": "社会流动的类型与通道",
+          "summary": "能区分垂直与水平、代内与代际流动，判断教育、婚姻与迁移在向上流动中各自起作用的条件。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 8,
+          "minutes": 65,
+          "prereqs": [
+            "阶级与阶层的划分依据"
+          ]
+        },
+        {
+          "chapter": "第3章 分层与流动",
+          "title": "分层结构的理论解释",
+          "summary": "能说明功能论与冲突论对分层必要性的不同回答，判断两种解释各自的适用边界与主要局限。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 8.1,
+          "minutes": 70,
+          "prereqs": []
+        },
+        {
+          "chapter": "第4章 制度、控制与变迁",
+          "title": "社会制度的基本功能",
+          "summary": "能说出制度在满足需要、规范行为与整合社会方面的基本功能，判断制度失灵时的具体表现。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 3,
+          "minutes": 25,
+          "prereqs": []
+        },
+        {
+          "chapter": "第4章 制度、控制与变迁",
+          "title": "社会控制的手段与类型",
+          "summary": "能区分内在控制与外在控制、正式与非正式控制，判断某类越轨行为主要依靠哪种力量约束。",
+          "importance": 2,
+          "difficulty": 1,
+          "weight": 5.6,
+          "minutes": 30,
+          "prereqs": [
+            "社会制度的基本功能"
+          ]
+        },
+        {
+          "chapter": "第4章 制度、控制与变迁",
+          "title": "越轨行为的社会学解释",
+          "summary": "能比较失范、标签与文化传递三种解释的差别，判断同一越轨现象可用哪种视角说明其成因。",
+          "importance": 2,
+          "difficulty": 3,
+          "weight": 5.6,
+          "minutes": 90,
+          "prereqs": [
+            "社会控制的手段与类型"
+          ]
+        },
+        {
+          "chapter": "第4章 制度、控制与变迁",
+          "title": "社会变迁的动力机制",
+          "summary": "能指出技术、人口、冲突与观念在变迁中的作用，判断一次具体变迁的主要推动力量来源。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 3,
+          "minutes": 35,
+          "prereqs": []
+        },
+        {
+          "chapter": "第4章 制度、控制与变迁",
+          "title": "社会问题的界定特征",
+          "summary": "能说明社会问题需具备的公共性与可干预性，判断个人困扰与社会问题之间的界限究竟在哪里。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 8.1,
+          "minutes": 110,
+          "prereqs": [
+            "社会变迁的动力机制"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "社会工作伦理",
+      "points": [
+        {
+          "chapter": "第1章 伦理基础与守则",
+          "title": "伦理守则的功能与层次",
+          "summary": "能说明守则在约束行为、指引判断与保护双方上的作用，判断一条守则属于理想、原则还是规则。",
+          "importance": 3,
+          "difficulty": 1,
+          "weight": 8,
+          "minutes": 25,
+          "prereqs": []
+        },
+        {
+          "chapter": "第1章 伦理基础与守则",
+          "title": "专业价值的核心内容",
+          "summary": "能说出服务、社会正义、人的尊严与诚信等价值的内涵，判断某项做法与专业价值是否一致。",
+          "importance": 2,
+          "difficulty": 1,
+          "weight": 5.6,
+          "minutes": 30,
+          "prereqs": []
+        },
+        {
+          "chapter": "第1章 伦理基础与守则",
+          "title": "伦理决策的一般步骤",
+          "summary": "能按识别问题、查守则、列方案、权衡、决定与复盘的顺序处理两难，说明各步骤的判断依据。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5.6,
+          "minutes": 45,
+          "prereqs": [
+            "伦理守则的功能与层次"
+          ]
+        },
+        {
+          "chapter": "第2章 对服务对象的伦理责任",
+          "title": "自决原则的适用范围",
+          "summary": "能说明尊重自决的前提与限制，判断案主决定明显危及自身或他人时应当如何调整介入方式。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 8,
+          "minutes": 55,
+          "prereqs": [
+            "专业价值的核心内容"
+          ]
+        },
+        {
+          "chapter": "第2章 对服务对象的伦理责任",
+          "title": "保密原则的例外情形",
+          "summary": "能列出伤害自身、伤害他人与法定报告等例外，判断一次信息披露是否已具备可披露的条件。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 8,
+          "minutes": 65,
+          "prereqs": [
+            "自决原则的适用范围"
+          ]
+        },
+        {
+          "chapter": "第2章 对服务对象的伦理责任",
+          "title": "隐私保护与记录要求",
+          "summary": "能说明记录中该写与不该写的内容以及保管与调阅要求，判断某份记录是否存在泄露风险。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 3,
+          "minutes": 35,
+          "prereqs": [
+            "保密原则的例外情形"
+          ]
+        },
+        {
+          "chapter": "第2章 对服务对象的伦理责任",
+          "title": "知情同意的构成要素",
+          "summary": "能说出告知内容、理解能力与自愿三个要件，判断一次服务开始前的告知是否真正充分有效。",
+          "importance": 2,
+          "difficulty": 1,
+          "weight": 5.6,
+          "minutes": 25,
+          "prereqs": []
+        },
+        {
+          "chapter": "第2章 对服务对象的伦理责任",
+          "title": "知情同意的能力评估",
+          "summary": "能按理解、记忆与表达三方面评估案主的同意能力，判断何时需要引入代理人参与决定过程。",
+          "importance": 1,
+          "difficulty": 2,
+          "weight": 3,
+          "minutes": 45,
+          "prereqs": [
+            "知情同意的构成要素"
+          ]
+        },
+        {
+          "chapter": "第2章 对服务对象的伦理责任",
+          "title": "双重关系与专业界限",
+          "summary": "能区分不可避免的交往与有害的双重关系，判断某段私人往来是否已经损害专业判断的独立性。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 8.1,
+          "minutes": 70,
+          "prereqs": []
+        },
+        {
+          "chapter": "第2章 对服务对象的伦理责任",
+          "title": "专业界限的越界预警",
+          "summary": "能识别情感卷入、额外馈赠与私下联系的早期信号，判断界限松动时应当采取的纠正措施。",
+          "importance": 2,
+          "difficulty": 3,
+          "weight": 5.6,
+          "minutes": 90,
+          "prereqs": [
+            "双重关系与专业界限"
+          ]
+        },
+        {
+          "chapter": "第2章 对服务对象的伦理责任",
+          "title": "利益冲突的识别处理",
+          "summary": "能区分个人利益、机构利益与案主利益的冲突，说明申报、回避与记录的处理顺序与理由。",
+          "importance": 2,
+          "difficulty": 3,
+          "weight": 5.6,
+          "minutes": 110,
+          "prereqs": []
+        },
+        {
+          "chapter": "第3章 对机构与专业的责任",
+          "title": "对机构的伦理责任",
+          "summary": "能说明资源使用、工作交代与制度执行的义务，判断机构要求与案主利益冲突时的处理原则。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 3,
+          "minutes": 30,
+          "prereqs": []
+        },
+        {
+          "chapter": "第3章 对机构与专业的责任",
+          "title": "督导关系中的伦理责任",
+          "summary": "能区分督导者对案主、被督导者与机构的三重责任，判断督导关系中权力滥用与责任推诿的风险。",
+          "importance": 1,
+          "difficulty": 2,
+          "weight": 3,
+          "minutes": 55,
+          "prereqs": [
+            "对机构的伦理责任"
+          ]
+        },
+        {
+          "chapter": "第3章 对机构与专业的责任",
+          "title": "同事协作中的伦理要求",
+          "summary": "能说明转介、协作与举报告知时的伦理要求，判断同事间专业分歧与违规行为的不同处理方式。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5.6,
+          "minutes": 65,
+          "prereqs": []
+        },
+        {
+          "chapter": "第3章 对机构与专业的责任",
+          "title": "伦理投诉与问责机制",
+          "summary": "能说明投诉受理、调查与处理的基本流程，判断一次违规事件应当进入哪个层级的问责程序。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 3,
+          "minutes": 35,
+          "prereqs": [
+            "同事协作中的伦理要求"
+          ]
+        },
+        {
+          "chapter": "第3章 对机构与专业的责任",
+          "title": "文化差异下的伦理回应",
+          "summary": "能识别文化规范与专业标准之间的张力，判断处置时是否需要调整沟通方式、决策程序与记录方式。",
+          "importance": 2,
+          "difficulty": 3,
+          "weight": 5.6,
+          "minutes": 70,
+          "prereqs": []
+        },
+        {
+          "chapter": "第3章 对机构与专业的责任",
+          "title": "资源分配中的伦理抉择",
+          "summary": "能按需要程度、受益可能与公平原则比较资源分配方案，说明稀缺名额该优先给谁的理由。",
+          "importance": 2,
+          "difficulty": 3,
+          "weight": 5.6,
+          "minutes": 90,
+          "prereqs": [
+            "伦理决策的一般步骤"
+          ]
+        },
+        {
+          "chapter": "第3章 对机构与专业的责任",
+          "title": "伦理困境的识别与排序",
+          "summary": "能区分伦理问题与伦理困境的判断标准，把相互冲突的义务排出优先次序并说明排序理由。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 8.1,
+          "minutes": 110,
+          "prereqs": [
+            "伦理决策的一般步骤"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "人类行为与社会环境",
+      "points": [
+        {
+          "chapter": "第1章 理论基础",
+          "title": "人在环境中的基本框架",
+          "summary": "能说明个人与环境的持续互动如何塑造行为，判断个案中的问题主要由个人特质还是环境压力导致。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 7,
+          "minutes": 45,
+          "prereqs": []
+        },
+        {
+          "chapter": "第1章 理论基础",
+          "title": "毕生发展视角的核心命题",
+          "summary": "能说明发展贯穿一生且具可塑性的主张，判断某阶段的变化并非衰退而是适应任务的转换。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 4.9,
+          "minutes": 55,
+          "prereqs": []
+        },
+        {
+          "chapter": "第1章 理论基础",
+          "title": "生态系统理论的分析层次",
+          "summary": "能按微观、中观与宏观层次梳理影响因素，判断介入应优先在哪一层次安排改变行动与资源投入。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 7,
+          "minutes": 70,
+          "prereqs": [
+            "人在环境中的基本框架"
+          ]
+        },
+        {
+          "chapter": "第2章 生理与心理基础",
+          "title": "神经系统与行为的关系",
+          "summary": "能说明脑功能受损对情绪与行为的影响，判断行为改变方案中需要纳入生理评估与转介的情形。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 2.7,
+          "minutes": 25,
+          "prereqs": []
+        },
+        {
+          "chapter": "第2章 生理与心理基础",
+          "title": "气质差异的生理基础",
+          "summary": "能说明气质对反应强度与适应速度的影响，判断婴幼儿行为差异中先天生理因素所占的实际位置。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 2.7,
+          "minutes": 30,
+          "prereqs": [
+            "神经系统与行为的关系"
+          ]
+        },
+        {
+          "chapter": "第2章 生理与心理基础",
+          "title": "依恋类型的形成机制",
+          "summary": "能区分安全型与不安全型依恋的表现，判断照料者的回应方式如何塑造婴幼儿的依恋模式。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 7.1,
+          "minutes": 65,
+          "prereqs": [
+            "气质差异的生理基础"
+          ]
+        },
+        {
+          "chapter": "第3章 各阶段的发展任务",
+          "title": "婴幼儿期的发展任务",
+          "summary": "能说出该阶段在信任建立与自主探索上的任务，判断照料安排是否支持婴幼儿的探索与安全感。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 2.7,
+          "minutes": 35,
+          "prereqs": [
+            "依恋类型的形成机制"
+          ]
+        },
+        {
+          "chapter": "第3章 各阶段的发展任务",
+          "title": "儿童期的认知发展",
+          "summary": "能说明具体运算阶段思维的可逆性与守恒特点，判断儿童理解规则与因果时的常见困难与教育应对。",
+          "importance": 2,
+          "difficulty": 1,
+          "weight": 4.9,
+          "minutes": 25,
+          "prereqs": []
+        },
+        {
+          "chapter": "第3章 各阶段的发展任务",
+          "title": "儿童期的同伴交往",
+          "summary": "能说明同伴交往对角色采择的作用，判断被排斥儿童在社交技能与班级环境上的双重困境。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 2.7,
+          "minutes": 30,
+          "prereqs": []
+        },
+        {
+          "chapter": "第3章 各阶段的发展任务",
+          "title": "儿童期行为问题的识别",
+          "summary": "能区分发展性波动与需干预的行为问题，判断注意力、攻击或退缩表现在何时超出常态范围。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 7.1,
+          "minutes": 90,
+          "prereqs": [
+            "儿童期的同伴交往"
+          ]
+        },
+        {
+          "chapter": "第3章 各阶段的发展任务",
+          "title": "青少年期的自我同一性",
+          "summary": "能说明同一性探索与角色混乱之间的张力，判断青少年在价值选择与群体归属上出现的典型困惑。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 7.1,
+          "minutes": 110,
+          "prereqs": []
+        },
+        {
+          "chapter": "第3章 各阶段的发展任务",
+          "title": "青少年亲子冲突的特点",
+          "summary": "能说明冲突多集中在自主权与规则边界，判断冲突强度与家庭沟通方式、教养要求之间的关系。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 4.9,
+          "minutes": 45,
+          "prereqs": [
+            "青少年期的自我同一性"
+          ]
+        },
+        {
+          "chapter": "第3章 各阶段的发展任务",
+          "title": "成年早期的亲密关系",
+          "summary": "能说明亲密对孤独这一任务要求的内涵，判断个体建立长期关系时的依恋模式与承诺能力限制。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 4.9,
+          "minutes": 55,
+          "prereqs": []
+        },
+        {
+          "chapter": "第3章 各阶段的发展任务",
+          "title": "成年早期的职业适应",
+          "summary": "能说明职业选择与自我概念之间的相互影响，判断职业适应困难背后的角色冲突与期待落差来源。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 4.9,
+          "minutes": 65,
+          "prereqs": [
+            "成年早期的亲密关系"
+          ]
+        },
+        {
+          "chapter": "第3章 各阶段的发展任务",
+          "title": "中年期的角色叠加压力",
+          "summary": "能说明多重角色叠加带来的时间与精力争夺，判断压力主要来自角色数量还是角色要求矛盾。",
+          "importance": 2,
+          "difficulty": 3,
+          "weight": 4.9,
+          "minutes": 70,
+          "prereqs": []
+        },
+        {
+          "chapter": "第3章 各阶段的发展任务",
+          "title": "中年期的身心变化适应",
+          "summary": "能说明生理变化与自我评价的相互影响，判断对身体变化的过度关注何时已超出正常适应范围。",
+          "importance": 1,
+          "difficulty": 3,
+          "weight": 2.7,
+          "minutes": 90,
+          "prereqs": [
+            "中年期的角色叠加压力"
+          ]
+        },
+        {
+          "chapter": "第3章 各阶段的发展任务",
+          "title": "老年期的丧失与适应",
+          "summary": "能说明退休、丧偶与健康衰退带来的多重丧失，判断老年案主的社会支持在何处最为薄弱。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 7.1,
+          "minutes": 45,
+          "prereqs": []
+        },
+        {
+          "chapter": "第4章 环境中的风险与保护",
+          "title": "社会支持网络的功能",
+          "summary": "能区分情感支持、工具支持与信息支持的作用，判断案主支持网络的结构缺口与补强方向。",
+          "importance": 2,
+          "difficulty": 1,
+          "weight": 4.9,
+          "minutes": 35,
+          "prereqs": [
+            "老年期的丧失与适应"
+          ]
+        },
+        {
+          "chapter": "第4章 环境中的风险与保护",
+          "title": "家庭环境对发展的影响",
+          "summary": "能说明教养方式与家庭氛围对行为塑造的作用，判断家庭互动模式中可优先调整的具体环节。",
+          "importance": 2,
+          "difficulty": 1,
+          "weight": 4.9,
+          "minutes": 25,
+          "prereqs": []
+        },
+        {
+          "chapter": "第4章 环境中的风险与保护",
+          "title": "贫困与文化环境的影响",
+          "summary": "能说明资源匮乏与文化期待如何共同限制发展机会，判断介入中应同步改动的环境条件与支持方式。",
+          "importance": 2,
+          "difficulty": 3,
+          "weight": 4.9,
+          "minutes": 110,
+          "prereqs": [
+            "家庭环境对发展的影响"
+          ]
+        }
+      ]
+    }
+  ]
+}

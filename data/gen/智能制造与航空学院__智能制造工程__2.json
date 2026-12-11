@@ -1,0 +1,779 @@
+{
+  "college": "智能制造与航空学院",
+  "major": "智能制造工程",
+  "batch": 2,
+  "courses": [
+    {
+      "name": "人工智能计算方法",
+      "points": [
+        {
+          "chapter": "第1章 人工智能与计算方法概论",
+          "title": "人工智能问题的形式化描述",
+          "summary": "能把分类、回归与决策问题写成输入、输出与目标函数的描述，判断给定任务属于哪一类学习问题。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 3.9,
+          "minutes": 25,
+          "prereqs": []
+        },
+        {
+          "chapter": "第1章 人工智能与计算方法概论",
+          "title": "监督学习与无监督学习的区别",
+          "summary": "能根据样本是否带标签区分学习方式，判断聚类与分类任务在数据准备和评价指标上的具体差别。",
+          "importance": 2,
+          "difficulty": 1,
+          "weight": 5.1,
+          "minutes": 30,
+          "prereqs": []
+        },
+        {
+          "chapter": "第2章 搜索与优化方法",
+          "title": "状态空间搜索的基本框架",
+          "summary": "能说明状态、算子与目标测试三者的组成，判断深度优先与广度优先在完备性和内存占用上的差别。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 3.9,
+          "minutes": 30,
+          "prereqs": []
+        },
+        {
+          "chapter": "第2章 搜索与优化方法",
+          "title": "启发式搜索的评价函数",
+          "summary": "能说明评价函数由已付出代价与估计代价组成，判断启发函数满足可采纳性时解的最优性能否保证。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 6.6,
+          "minutes": 55,
+          "prereqs": []
+        },
+        {
+          "chapter": "第2章 搜索与优化方法",
+          "title": "梯度下降的迭代过程",
+          "summary": "能说明参数沿负梯度方向更新的原因，判断学习率过大与过小分别导致的震荡与收敛缓慢现象。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 7.1,
+          "minutes": 85,
+          "prereqs": []
+        },
+        {
+          "chapter": "第3章 线性模型与回归",
+          "title": "最小二乘的参数求解",
+          "summary": "能写出线性回归的损失函数与正规方程形式，判断特征共线或样本不足时求解出现的数值问题。",
+          "importance": 2,
+          "difficulty": 3,
+          "weight": 5.8,
+          "minutes": 95,
+          "prereqs": [
+            "梯度下降的迭代过程"
+          ]
+        },
+        {
+          "chapter": "第3章 线性模型与回归",
+          "title": "逻辑回归的分类边界",
+          "summary": "能说明由线性得分经概率映射得到分类边界的过程，判断判定阈值调整对查准率与查全率的影响。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5.3,
+          "minutes": 55,
+          "prereqs": [
+            "最小二乘的参数求解"
+          ]
+        },
+        {
+          "chapter": "第3章 线性模型与回归",
+          "title": "正则化对过拟合的抑制",
+          "summary": "能区分不同正则项对参数的约束方式，判断正则强度增大时模型偏差与方差之间此消彼长的关系。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5.3,
+          "minutes": 50,
+          "prereqs": [
+            "最小二乘的参数求解"
+          ]
+        },
+        {
+          "chapter": "第4章 神经网络与反向传播",
+          "title": "感知机的结构与局限",
+          "summary": "能说明单层感知机的线性判别能力与局限，判断异或这类问题为什么必须引入隐含层才能解决。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 3.9,
+          "minutes": 25,
+          "prereqs": []
+        },
+        {
+          "chapter": "第4章 神经网络与反向传播",
+          "title": "多层网络的前向计算",
+          "summary": "能按层完成加权求和与激活函数的传播计算，判断激活函数引入非线性对网络表达能力的作用。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 6.6,
+          "minutes": 55,
+          "prereqs": []
+        },
+        {
+          "chapter": "第4章 神经网络与反向传播",
+          "title": "反向传播的梯度推导",
+          "summary": "能按链式法则由输出误差逐层回传梯度，判断梯度消失与梯度爆炸在深层网络中的产生原因。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 8.5,
+          "minutes": 100,
+          "prereqs": [
+            "多层网络的前向计算"
+          ]
+        },
+        {
+          "chapter": "第5章 卷积与循环网络",
+          "title": "卷积核与特征图计算",
+          "summary": "能说明卷积核滑动生成特征图的过程，判断步长与填充设置对输出尺寸和感受野大小的影响。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 6.6,
+          "minutes": 60,
+          "prereqs": [
+            "多层网络的前向计算"
+          ]
+        },
+        {
+          "chapter": "第5章 卷积与循环网络",
+          "title": "池化与感受野的作用",
+          "summary": "能说明池化对特征降维与平移不变性的贡献，判断过度下采样造成的小目标信息丢失问题。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5.3,
+          "minutes": 50,
+          "prereqs": []
+        },
+        {
+          "chapter": "第5章 卷积与循环网络",
+          "title": "循环网络处理序列的方式",
+          "summary": "能说明隐状态沿时间步传递的方式，判断长序列中梯度沿时间回传产生的衰减与记忆失效。",
+          "importance": 1,
+          "difficulty": 2,
+          "weight": 4.1,
+          "minutes": 55,
+          "prereqs": []
+        },
+        {
+          "chapter": "第6章 聚类与降维",
+          "title": "K均值聚类的迭代步骤",
+          "summary": "能按分配样本与更新中心两步说明聚类收敛过程，判断初始中心与簇数选择对结果稳定性的影响。",
+          "importance": 2,
+          "difficulty": 3,
+          "weight": 5.8,
+          "minutes": 90,
+          "prereqs": []
+        },
+        {
+          "chapter": "第6章 聚类与降维",
+          "title": "主成分分析的降维思路",
+          "summary": "能说明按方差最大方向投影的降维依据，判断主成分个数选择与信息保留程度之间的权衡关系。",
+          "importance": 2,
+          "difficulty": 3,
+          "weight": 5.8,
+          "minutes": 85,
+          "prereqs": []
+        },
+        {
+          "chapter": "第7章 模型评估与调优",
+          "title": "交叉验证与评价指标",
+          "summary": "能说明划分训练集与验证集的目的，判断类别不平衡时只看准确率会产生什么样的评价偏差。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 6.6,
+          "minutes": 50,
+          "prereqs": []
+        },
+        {
+          "chapter": "第7章 模型评估与调优",
+          "title": "超参数调优的基本策略",
+          "summary": "能区分网格搜索与随机搜索在计算成本上的取舍，判断调优中反复使用验证集带来的评估偏差。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 3.8,
+          "minutes": 30,
+          "prereqs": []
+        }
+      ]
+    },
+    {
+      "name": "数字化产品设计与仿真",
+      "points": [
+        {
+          "chapter": "第1章 数字化产品设计概述",
+          "title": "数字化设计的流程与数据链",
+          "summary": "能按概念设计、详细设计与验证的顺序说明产品数据链，判断上下游模型交接需要传递哪些信息。",
+          "importance": 2,
+          "difficulty": 1,
+          "weight": 5.5,
+          "minutes": 30,
+          "prereqs": []
+        },
+        {
+          "chapter": "第1章 数字化产品设计概述",
+          "title": "产品模型的层次与表达",
+          "summary": "能区分线框、曲面与实体三种模型的表达特点，判断不同建模层次适合放在哪个设计阶段使用。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 4.1,
+          "minutes": 25,
+          "prereqs": []
+        },
+        {
+          "chapter": "第2章 参数化建模",
+          "title": "草图约束与几何关系",
+          "summary": "能说明尺寸约束与几何约束各自的作用，判断草图欠约束或过约束在修改尺寸时出现的异常。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 7.1,
+          "minutes": 50,
+          "prereqs": []
+        },
+        {
+          "chapter": "第2章 参数化建模",
+          "title": "特征建模的操作顺序",
+          "summary": "能按基体、添加与切除的顺序安排建模特征，判断特征顺序调整后模型更新失败的具体原因。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 7.1,
+          "minutes": 55,
+          "prereqs": [
+            "草图约束与几何关系"
+          ]
+        },
+        {
+          "chapter": "第2章 参数化建模",
+          "title": "参数与方程的驱动方式",
+          "summary": "能建立尺寸参数之间的关系式驱动模型，判断参数之间出现依赖环时求解失败的处理思路。",
+          "importance": 2,
+          "difficulty": 3,
+          "weight": 6.2,
+          "minutes": 85,
+          "prereqs": [
+            "特征建模的操作顺序"
+          ]
+        },
+        {
+          "chapter": "第2章 参数化建模",
+          "title": "曲面建模的连续性要求",
+          "summary": "能说明位置、切线与曲率连续的含义，判断曲面拼接处出现棱线或高光断裂所对应的连续性问题。",
+          "importance": 1,
+          "difficulty": 3,
+          "weight": 4.8,
+          "minutes": 80,
+          "prereqs": []
+        },
+        {
+          "chapter": "第3章 装配设计与干涉检查",
+          "title": "自下而上与自上而下的装配",
+          "summary": "能比较自下而上与自上而下两种装配建模方式的组织差别，判断零件接口频繁变更时哪一种方式更容易维护。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 4.1,
+          "minutes": 30,
+          "prereqs": []
+        },
+        {
+          "chapter": "第3章 装配设计与干涉检查",
+          "title": "装配约束的自由度控制",
+          "summary": "能说明配合约束对零件剩余自由度的限制，判断零件仍可移动或出现约束报警时应当补充哪一类配合。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5.8,
+          "minutes": 55,
+          "prereqs": [
+            "自下而上与自上而下的装配"
+          ]
+        },
+        {
+          "chapter": "第3章 装配设计与干涉检查",
+          "title": "干涉检查与间隙分析",
+          "summary": "能设置干涉检查的范围与间隙阈值，判断静态干涉与运动干涉在装配验证中分别表现为什么现象。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 7.1,
+          "minutes": 55,
+          "prereqs": [
+            "自下而上与自上而下的装配"
+          ]
+        },
+        {
+          "chapter": "第4章 工程图与标注",
+          "title": "工程视图的投影关系",
+          "summary": "能说明主视图与其它视图的投影对应关系，判断剖视图与局部视图表达内部结构的适用场合。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 4.1,
+          "minutes": 30,
+          "prereqs": []
+        },
+        {
+          "chapter": "第4章 工程图与标注",
+          "title": "尺寸公差与形位公差标注",
+          "summary": "能按功能要求选择公差项目与基准要素，判断标注重复或基准缺失给加工和检验带来的具体歧义。",
+          "importance": 2,
+          "difficulty": 1,
+          "weight": 5.5,
+          "minutes": 35,
+          "prereqs": []
+        },
+        {
+          "chapter": "第5章 有限元分析基础",
+          "title": "有限元求解的基本步骤",
+          "summary": "能按前处理、求解与后处理的顺序组织分析流程，判断模型简化与假设对结果可信度的影响。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 7.1,
+          "minutes": 60,
+          "prereqs": []
+        },
+        {
+          "chapter": "第5章 有限元分析基础",
+          "title": "单元类型与网格划分",
+          "summary": "能依据结构特征选择单元类型与网格密度，判断网格过粗或单元畸变引起的应力结果失真。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5.8,
+          "minutes": 55,
+          "prereqs": [
+            "有限元求解的基本步骤"
+          ]
+        },
+        {
+          "chapter": "第5章 有限元分析基础",
+          "title": "边界条件与载荷施加",
+          "summary": "能按实际支撑与受力情况施加约束和载荷，判断约束不足导致的刚体位移与结果异常现象。",
+          "importance": 2,
+          "difficulty": 3,
+          "weight": 6.2,
+          "minutes": 80,
+          "prereqs": [
+            "有限元求解的基本步骤"
+          ]
+        },
+        {
+          "chapter": "第6章 结构静力学仿真",
+          "title": "应力结果的判读方法",
+          "summary": "能识别应力集中区域与危险截面位置，判断网格加密后应力数值是否收敛、分析结果能否采信。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 8.5,
+          "minutes": 95,
+          "prereqs": [
+            "单元类型与网格划分",
+            "边界条件与载荷施加"
+          ]
+        },
+        {
+          "chapter": "第6章 结构静力学仿真",
+          "title": "仿真模型的简化与验证",
+          "summary": "能说明几何简化与对称性利用的适用条件，判断仿真结果与试验数据出现偏差的主要来源。",
+          "importance": 1,
+          "difficulty": 3,
+          "weight": 4.8,
+          "minutes": 80,
+          "prereqs": []
+        },
+        {
+          "chapter": "第7章 设计仿真一体化与优化",
+          "title": "结构优化设计的流程",
+          "summary": "能按设计变量、约束条件与目标函数组织优化问题，判断优化结果在工艺可行性上的取舍。",
+          "importance": 2,
+          "difficulty": 3,
+          "weight": 6.2,
+          "minutes": 90,
+          "prereqs": [
+            "应力结果的判读方法"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "智能测试与传感技术",
+      "points": [
+        {
+          "chapter": "第1章 测试系统与传感器基础",
+          "title": "测试系统的组成与静态特性",
+          "summary": "能说明传感器、调理电路与记录环节的连接关系，判断灵敏度、线性度等静态指标的实际含义。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5.5,
+          "minutes": 50,
+          "prereqs": []
+        },
+        {
+          "chapter": "第1章 测试系统与传感器基础",
+          "title": "传感器的分类与选用原则",
+          "summary": "能按被测参数与转换原理对传感器分类，判断量程、精度与环境条件对选型结果构成的现实限制。",
+          "importance": 2,
+          "difficulty": 1,
+          "weight": 5.3,
+          "minutes": 30,
+          "prereqs": []
+        },
+        {
+          "chapter": "第1章 测试系统与传感器基础",
+          "title": "灵敏度与非线性误差的判断",
+          "summary": "能由校准数据估计灵敏度与非线性误差，判断这两项指标是否满足测量任务的允许偏差要求。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 7.3,
+          "minutes": 85,
+          "prereqs": [
+            "测试系统的组成与静态特性"
+          ]
+        },
+        {
+          "chapter": "第2章 电阻式与电容式传感器",
+          "title": "应变式传感器的工作原理",
+          "summary": "能说明应变片电阻随变形变化的机理，判断粘贴位置与桥路接法对输出灵敏度的具体影响。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 6.8,
+          "minutes": 55,
+          "prereqs": []
+        },
+        {
+          "chapter": "第2章 电阻式与电容式传感器",
+          "title": "电桥电路的温度补偿",
+          "summary": "能说明半桥与全桥的温度补偿原理，判断补偿片布置不当时出现的零点漂移与灵敏度变化。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 7.3,
+          "minutes": 90,
+          "prereqs": [
+            "应变式传感器的工作原理"
+          ]
+        },
+        {
+          "chapter": "第2章 电阻式与电容式传感器",
+          "title": "电容式传感器的测量电路",
+          "summary": "能说明变极距与变面积两种工作方式的输出特点，判断寄生电容对测量电路造成的干扰如何影响读数。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5.5,
+          "minutes": 50,
+          "prereqs": []
+        },
+        {
+          "chapter": "第3章 光电与光纤传感器",
+          "title": "光电效应的类型与器件",
+          "summary": "能区分外光电效应与内光电效应适用的器件，判断光敏电阻与光电二极管正常工作所需条件。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 4,
+          "minutes": 25,
+          "prereqs": []
+        },
+        {
+          "chapter": "第3章 光电与光纤传感器",
+          "title": "光电传感器的检测方式",
+          "summary": "能区分透射、反射与漫反射三种检测方式，判断被测物颜色与表面状态对检测结果的影响。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5.5,
+          "minutes": 50,
+          "prereqs": []
+        },
+        {
+          "chapter": "第3章 光电与光纤传感器",
+          "title": "光纤传感器的调制原理",
+          "summary": "能说明强度、相位与波长三种调制方式的基本思路，判断光纤传感器抗电磁干扰能力较强的原因。",
+          "importance": 1,
+          "difficulty": 3,
+          "weight": 4.6,
+          "minutes": 80,
+          "prereqs": []
+        },
+        {
+          "chapter": "第4章 信号调理与转换",
+          "title": "测量电桥与放大电路",
+          "summary": "能说明电桥输出经差分放大进入采集通道的过程，判断共模干扰与增益设置对测量结果的影响。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5.5,
+          "minutes": 55,
+          "prereqs": [
+            "应变式传感器的工作原理"
+          ]
+        },
+        {
+          "chapter": "第4章 信号调理与转换",
+          "title": "滤波器与噪声抑制",
+          "summary": "能按信号频带选择低通或带通滤波方案，判断截止频率设置不当造成的波形失真与噪声残留。",
+          "importance": 1,
+          "difficulty": 2,
+          "weight": 4.2,
+          "minutes": 45,
+          "prereqs": []
+        },
+        {
+          "chapter": "第4章 信号调理与转换",
+          "title": "模数转换的精度与采样",
+          "summary": "能说明转换位数、量程与采样率对分辨率的影响，判断采样不足造成的信号混叠与信息丢失。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 6.8,
+          "minutes": 55,
+          "prereqs": [
+            "测量电桥与放大电路"
+          ]
+        },
+        {
+          "chapter": "第5章 测试数据处理与误差分析",
+          "title": "随机误差与系统误差的处理",
+          "summary": "能区分随机误差与系统误差的来源，判断多次测量取平均与校准修正分别能削弱哪一类误差。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 8,
+          "minutes": 90,
+          "prereqs": [
+            "模数转换的精度与采样"
+          ]
+        },
+        {
+          "chapter": "第5章 测试数据处理与误差分析",
+          "title": "最小二乘拟合与标定曲线",
+          "summary": "能用拟合直线建立输入与输出的对应关系，判断拟合残差偏大时标定曲线是否需要分段处理。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5.5,
+          "minutes": 55,
+          "prereqs": [
+            "模数转换的精度与采样"
+          ]
+        },
+        {
+          "chapter": "第5章 测试数据处理与误差分析",
+          "title": "动态测试的频响特性",
+          "summary": "能说明幅频与相频特性对动态信号的影响，判断系统带宽不足造成的波形畸变与幅值衰减。",
+          "importance": 1,
+          "difficulty": 2,
+          "weight": 4.2,
+          "minutes": 50,
+          "prereqs": []
+        },
+        {
+          "chapter": "第6章 智能传感器与总线",
+          "title": "智能传感器的功能与接口",
+          "summary": "能说明智能传感器在自校准与自诊断上的功能，判断数字接口输出的数据格式与协议要求。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 4,
+          "minutes": 25,
+          "prereqs": []
+        },
+        {
+          "chapter": "第6章 智能传感器与总线",
+          "title": "现场总线与数字输出",
+          "summary": "能比较模拟输出与总线输出在接线和抗干扰上的差别，判断多点测量系统应当采用的组网方式。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 4,
+          "minutes": 30,
+          "prereqs": []
+        },
+        {
+          "chapter": "第7章 典型参数测试系统设计",
+          "title": "测试方案的设计与验证",
+          "summary": "能按被测参数、精度与环境条件确定测试方案，判断标定、比对与不确定度评定是否完整。",
+          "importance": 2,
+          "difficulty": 3,
+          "weight": 6,
+          "minutes": 85,
+          "prereqs": [
+            "随机误差与系统误差的处理",
+            "最小二乘拟合与标定曲线"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "智能工厂技术基础",
+      "points": [
+        {
+          "chapter": "第1章 智能工厂体系架构",
+          "title": "智能工厂的分层功能架构",
+          "summary": "能说明从现场设备层到经营决策层的功能划分，判断数据在层间的汇聚路径与指令下达顺序。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 7.2,
+          "minutes": 55,
+          "prereqs": []
+        },
+        {
+          "chapter": "第1章 智能工厂体系架构",
+          "title": "智能工厂的关键使能技术",
+          "summary": "能列举工业互联网、数字孪生与人工智能在工厂中的应用形式，说明它们各自解决的实际问题。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 4.2,
+          "minutes": 25,
+          "prereqs": []
+        },
+        {
+          "chapter": "第2章 工厂布局与物流自动化",
+          "title": "车间布局的基本形式与选择",
+          "summary": "能比较工艺原则与对象原则布局的物流特点，判断产品品种和产量变化时布局的适应能力。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5.9,
+          "minutes": 50,
+          "prereqs": []
+        },
+        {
+          "chapter": "第2章 工厂布局与物流自动化",
+          "title": "自动化仓储与输送系统",
+          "summary": "能说明立体仓库、输送线与分拣设备的衔接方式，判断出入库能力与产线节拍之间的匹配关系。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 4.2,
+          "minutes": 30,
+          "prereqs": []
+        },
+        {
+          "chapter": "第2章 工厂布局与物流自动化",
+          "title": "物流路径与节拍平衡",
+          "summary": "能按工位作业时间与搬运距离调整配送路径，判断在制品堆积与等待浪费现象的产生原因。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 8,
+          "minutes": 85,
+          "prereqs": [
+            "车间布局的基本形式与选择"
+          ]
+        },
+        {
+          "chapter": "第3章 工业网络与现场总线",
+          "title": "现场总线的协议层次",
+          "summary": "能说明现场总线在物理层与应用层约定的内容，判断不同协议设备互联时需要网关的原因。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5.8,
+          "minutes": 50,
+          "prereqs": []
+        },
+        {
+          "chapter": "第3章 工业网络与现场总线",
+          "title": "工业以太网的实时性保障",
+          "summary": "能说明时间敏感网络与优先级调度的作用，判断普通以太网在高负载下出现时延抖动的原因。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 7.7,
+          "minutes": 85,
+          "prereqs": [
+            "现场总线的协议层次"
+          ]
+        },
+        {
+          "chapter": "第3章 工业网络与现场总线",
+          "title": "网络冗余与可靠性设计",
+          "summary": "能说明环网冗余与双网备份的切换机制，判断单点故障对整条产线通信造成的影响范围有多大。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 4.2,
+          "minutes": 30,
+          "prereqs": []
+        },
+        {
+          "chapter": "第4章 数据采集与工业互联网平台",
+          "title": "设备数据采集的接口方式",
+          "summary": "能区分控制器寄存器读取、总线采集与网关转发三种方式，判断数据完整性与实时性的差别。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5.8,
+          "minutes": 55,
+          "prereqs": [
+            "现场总线的协议层次"
+          ]
+        },
+        {
+          "chapter": "第4章 数据采集与工业互联网平台",
+          "title": "工业互联网平台的功能层次",
+          "summary": "能说明设备接入、数据存储与应用服务各层的职责，判断平台选型时需要重点考察的对接能力。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5.8,
+          "minutes": 50,
+          "prereqs": []
+        },
+        {
+          "chapter": "第4章 数据采集与工业互联网平台",
+          "title": "制造数据的存储与治理",
+          "summary": "能区分时序数据与业务数据的存储要求，判断数据口径不统一造成的统计偏差与分析结论失真。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 4.2,
+          "minutes": 25,
+          "prereqs": []
+        },
+        {
+          "chapter": "第5章 生产计划与排程",
+          "title": "主生产计划与能力平衡",
+          "summary": "能说明计划产量与设备能力的匹配过程，判断能力不足时调整批量或安排加班的取舍依据。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 7.7,
+          "minutes": 90,
+          "prereqs": []
+        },
+        {
+          "chapter": "第5章 生产计划与排程",
+          "title": "车间排程的约束与目标",
+          "summary": "能列出设备、工装与交期等排程约束条件，判断目标从交期优先改为效率优先后排程的变化。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5.8,
+          "minutes": 50,
+          "prereqs": [
+            "主生产计划与能力平衡"
+          ]
+        },
+        {
+          "chapter": "第6章 设备健康管理",
+          "title": "设备状态的监测与诊断",
+          "summary": "能说明振动、温度等状态量的采集与监测方式，判断异常特征与设备故障类型之间的对应关系。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 7.2,
+          "minutes": 55,
+          "prereqs": []
+        },
+        {
+          "chapter": "第6章 设备健康管理",
+          "title": "预测性维护的实施流程",
+          "summary": "能按数据采集、特征提取与寿命预测组织流程，判断预警过早或过晚分别带来什么样的代价。",
+          "importance": 2,
+          "difficulty": 3,
+          "weight": 6.3,
+          "minutes": 85,
+          "prereqs": [
+            "设备状态的监测与诊断"
+          ]
+        },
+        {
+          "chapter": "第7章 智能工厂安全与实施",
+          "title": "工业控制网络的安全防护",
+          "summary": "能说明区域划分与访问控制的作用，判断办公网与工控网直接连通带来的实际安全风险有多大。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5.8,
+          "minutes": 55,
+          "prereqs": []
+        },
+        {
+          "chapter": "第7章 智能工厂安全与实施",
+          "title": "智能工厂实施的阶段划分",
+          "summary": "能按诊断、试点与推广三个阶段划分实施过程，判断各阶段应当交付的成果与验收依据是什么。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 4.2,
+          "minutes": 25,
+          "prereqs": []
+        }
+      ]
+    }
+  ]
+}

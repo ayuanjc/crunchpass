@@ -1,0 +1,777 @@
+{
+  "college": "音乐舞蹈学院",
+  "major": "舞蹈编导",
+  "batch": 2,
+  "courses": [
+    {
+      "name": "中国古典舞身韵",
+      "points": [
+        {
+          "chapter": "第1章 身韵的动律与呼吸",
+          "title": "身韵的提沉与气息线路",
+          "summary": "能沿脊柱完成提与沉的起伏，判断气息是否贯通到指尖与脚底，而不是只在胸肩浮动，指出憋气的位置。",
+          "importance": 3,
+          "difficulty": 1,
+          "weight": 7.2,
+          "minutes": 40,
+          "prereqs": []
+        },
+        {
+          "chapter": "第1章 身韵的动律与呼吸",
+          "title": "含腆与仰开的胸腔变化",
+          "summary": "能完成含、腆、仰、开四种胸腔变化，说明它们在收与放之间形成的对比作用，判断胸腔是否只是前后摆。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 6.2,
+          "minutes": 51,
+          "prereqs": [
+            "身韵的提沉与气息线路"
+          ]
+        },
+        {
+          "chapter": "第1章 身韵的动律与呼吸",
+          "title": "冲靠动作的重心移动",
+          "summary": "能完成冲与靠并保持重心不散，判断躯干侧移时支撑腿是否跟着做出调整，指出上身先倒的毛病。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 6.2,
+          "minutes": 51,
+          "prereqs": [
+            "身韵的提沉与气息线路"
+          ]
+        },
+        {
+          "chapter": "第2章 手眼身法与步法",
+          "title": "手位运行的圆弧轨迹",
+          "summary": "能让手臂在运行中保持圆弧，判断肘部下塌或手腕僵直造成的线条中断，并说明沉肩坠肘的用力分寸。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 8.2,
+          "minutes": 60,
+          "prereqs": [
+            "身韵的提沉与气息线路"
+          ]
+        },
+        {
+          "chapter": "第2章 手眼身法与步法",
+          "title": "眼神与动作的先后",
+          "summary": "能让眼神领先于手与身体，说明眼先、手随、身到的配合顺序与训练方法，判断眼神是否只是瞪眼。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 8.2,
+          "minutes": 60,
+          "prereqs": [
+            "手位运行的圆弧轨迹"
+          ]
+        },
+        {
+          "chapter": "第2章 手眼身法与步法",
+          "title": "步位变化的落地控制",
+          "summary": "能完成上步、撤步与碾步并控制落脚，判断落地是否先脚掌后脚跟依次着地，指出砸脚与拖脚的区别。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 3.1,
+          "minutes": 24,
+          "prereqs": []
+        },
+        {
+          "chapter": "第2章 手眼身法与步法",
+          "title": "身法与步法的同步",
+          "summary": "能让躯干动律与步位变化同步，判断脚下抢拍或身体滞后的具体表现，说明先合脚下还是先合身体。",
+          "importance": 2,
+          "difficulty": 1,
+          "weight": 5.2,
+          "minutes": 32,
+          "prereqs": [
+            "步位变化的落地控制"
+          ]
+        },
+        {
+          "chapter": "第3章 元素训练的连贯性",
+          "title": "元素串联的动作惯性",
+          "summary": "能把单一元素连成动作流，说明如何借上一动作的惯性启动下一动作而不中断，判断连接是否显得拼接。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 9.3,
+          "minutes": 92,
+          "prereqs": [
+            "手位运行的圆弧轨迹",
+            "步位变化的落地控制"
+          ]
+        },
+        {
+          "chapter": "第3章 元素训练的连贯性",
+          "title": "快慢之间的节奏层次",
+          "summary": "能在组合中做出快慢层次，判断节奏是否只有快慢两极而缺少中间过渡，指出加速与减速的处理位置。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 6.2,
+          "minutes": 51,
+          "prereqs": [
+            "身法与步法的同步"
+          ]
+        },
+        {
+          "chapter": "第3章 元素训练的连贯性",
+          "title": "静止造型的延伸感",
+          "summary": "能在静止造型中保持内在延伸，判断造型是死停还是仍留有余势，并说明呼吸在静止段落里的作用。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 3.1,
+          "minutes": 24,
+          "prereqs": [
+            "元素串联的动作惯性"
+          ]
+        },
+        {
+          "chapter": "第4章 身韵组合的编排",
+          "title": "身韵短句的编创步骤",
+          "summary": "能按选元素、定节奏、排顺序、加呼吸四步编出短句，并说明每步的取舍依据，判断短句是否立得住。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 9.3,
+          "minutes": 92,
+          "prereqs": [
+            "元素串联的动作惯性"
+          ]
+        },
+        {
+          "chapter": "第4章 身韵组合的编排",
+          "title": "组合中的对称与破对称",
+          "summary": "能在组合中安排对称与破对称，说明破对称对观众视觉惯性的打破作用，判断破得是否有充分理由。",
+          "importance": 2,
+          "difficulty": 3,
+          "weight": 7.2,
+          "minutes": 78,
+          "prereqs": [
+            "身韵短句的编创步骤"
+          ]
+        },
+        {
+          "chapter": "第4章 身韵组合的编排",
+          "title": "音乐与呼吸点的对应",
+          "summary": "能把呼吸点落在音乐的句读上，判断呼吸与音乐错位时产生的紧张或松散，并说明错位该用在哪一段。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 6.2,
+          "minutes": 51,
+          "prereqs": [
+            "元素串联的动作惯性"
+          ]
+        },
+        {
+          "chapter": "第5章 身韵与剧目表达",
+          "title": "身韵在剧目中的化用",
+          "summary": "能说明剧目如何把元素化为人物动作，判断元素使用是否服务于人物性格，避免元素堆砌盖过人物。",
+          "importance": 2,
+          "difficulty": 3,
+          "weight": 7.2,
+          "minutes": 78,
+          "prereqs": [
+            "身韵短句的编创步骤"
+          ]
+        },
+        {
+          "chapter": "第5章 身韵与剧目表达",
+          "title": "身韵训练的常见毛病",
+          "summary": "能辨认耸肩、塌腰与憋气等常见毛病，并给出对应的纠正练习与先后顺序，判断毛病来自意识还是能力。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 3.1,
+          "minutes": 24,
+          "prereqs": []
+        },
+        {
+          "chapter": "第5章 身韵与剧目表达",
+          "title": "风格把握与个人表现",
+          "summary": "能在保持风格规范的前提下处理个人表现，判断哪些处理属于风格内变形，哪些已经改变流派气质。",
+          "importance": 1,
+          "difficulty": 2,
+          "weight": 4.1,
+          "minutes": 42,
+          "prereqs": [
+            "身韵训练的常见毛病"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "现代舞",
+      "points": [
+        {
+          "chapter": "第1章 现代舞的观念与身体观",
+          "title": "现代舞的身体观与芭蕾区别",
+          "summary": "能说明现代舞强调重力与个体表达，与芭蕾追求轻盈直立的差别，并举例说明同一动作在两种体系中的处理。",
+          "importance": 3,
+          "difficulty": 1,
+          "weight": 7.1,
+          "minutes": 40,
+          "prereqs": []
+        },
+        {
+          "chapter": "第1章 现代舞的观念与身体观",
+          "title": "收缩与伸展的呼吸驱动",
+          "summary": "能完成以呼吸驱动的收缩与伸展，判断动作是由气息发起还是只模仿外形，指出憋气发力的识别方法。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 6.1,
+          "minutes": 51,
+          "prereqs": [
+            "现代舞的身体观与芭蕾区别"
+          ]
+        },
+        {
+          "chapter": "第1章 现代舞的观念与身体观",
+          "title": "放松技术中的重量释放",
+          "summary": "能在动作中释放不必要的用力，判断肩颈与下颌是否仍处于紧张状态，并说明放松不等于整个人松垮。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 6.1,
+          "minutes": 51,
+          "prereqs": [
+            "现代舞的身体观与芭蕾区别"
+          ]
+        },
+        {
+          "chapter": "第2章 地面技术与呼吸支撑",
+          "title": "地面技术的滚动路径",
+          "summary": "能完成肩、背、胯的滚动路径，说明滚动时身体接触面如何依次替换，判断滚动是否压住关节造成卡顿。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 8.1,
+          "minutes": 60,
+          "prereqs": []
+        },
+        {
+          "chapter": "第2章 地面技术与呼吸支撑",
+          "title": "地面起身的支撑转换",
+          "summary": "能从地面起身并转换支撑，判断起身时是否用腰硬顶而不是借助惯性，说明支撑点从手到脚的转移顺序。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 6.1,
+          "minutes": 51,
+          "prereqs": [
+            "地面技术的滚动路径"
+          ]
+        },
+        {
+          "chapter": "第2章 地面技术与呼吸支撑",
+          "title": "低空动作的重心贴地",
+          "summary": "能让低空动作贴近地面完成，判断臀部与脚跟是否过早离地破坏流畅，并说明贴地时的重心控制点。",
+          "importance": 2,
+          "difficulty": 1,
+          "weight": 5.0,
+          "minutes": 32,
+          "prereqs": [
+            "地面技术的滚动路径"
+          ]
+        },
+        {
+          "chapter": "第3章 重心失衡与恢复",
+          "title": "失衡与恢复的时间控制",
+          "summary": "能在失衡临界点停留再恢复，说明停留时长对观众紧张感的实际影响，判断恢复动作是否显得仓促。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 9.1,
+          "minutes": 92,
+          "prereqs": [
+            "地面起身的支撑转换"
+          ]
+        },
+        {
+          "chapter": "第3章 重心失衡与恢复",
+          "title": "重心转移的螺旋路径",
+          "summary": "能让重心沿螺旋路径转移，判断转身时身体是否整体带动而不是单独扭腰，并指出螺旋的起点与终点。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 9.1,
+          "minutes": 92,
+          "prereqs": [
+            "低空动作的重心贴地"
+          ]
+        },
+        {
+          "chapter": "第3章 重心失衡与恢复",
+          "title": "倒地与起身的缓冲",
+          "summary": "能安全完成倒地并缓冲，说明接触地面时先落哪个部位以分散冲击，判断起身是否借到地面的反作用力。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 6.1,
+          "minutes": 51,
+          "prereqs": [
+            "地面技术的滚动路径"
+          ]
+        },
+        {
+          "chapter": "第4章 接触即兴与双人",
+          "title": "接触即兴的重量交接",
+          "summary": "能在接触即兴中交接重量，判断双方是否持续给出与接收而非单方支撑，说明失衡时的安全退出方式。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 9.1,
+          "minutes": 92,
+          "prereqs": [
+            "失衡与恢复的时间控制"
+          ]
+        },
+        {
+          "chapter": "第4章 接触即兴与双人",
+          "title": "托举中的支点寻找",
+          "summary": "能在双人托举中寻找支点，说明支点靠近重心时省力的原因与调整办法，判断托举是否靠手臂硬抬。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 3.0,
+          "minutes": 24,
+          "prereqs": [
+            "倒地与起身的缓冲"
+          ]
+        },
+        {
+          "chapter": "第4章 接触即兴与双人",
+          "title": "双人配合的视线与呼吸",
+          "summary": "能用视线与呼吸和同伴沟通，判断配合失误是否源于信息发出过早或过晚，并给出重新对齐的做法。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 3.0,
+          "minutes": 24,
+          "prereqs": [
+            "倒地与起身的缓冲"
+          ]
+        },
+        {
+          "chapter": "第5章 现代舞组合与编创",
+          "title": "现代舞组合的动作质感",
+          "summary": "能在组合中切换流畅、顿挫与爆发等质感，判断质感切换是否与音乐层次对应，避免全段同一力度。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 6.0,
+          "minutes": 51,
+          "prereqs": [
+            "失衡与恢复的时间控制"
+          ]
+        },
+        {
+          "chapter": "第5章 现代舞组合与编创",
+          "title": "编创中的任务式生成",
+          "summary": "能用限定任务生成动作，说明任务条件如何约束并激发动作的选择方向，判断生成结果能否进入作品。",
+          "importance": 2,
+          "difficulty": 3,
+          "weight": 7.1,
+          "minutes": 78,
+          "prereqs": [
+            "倒地与起身的缓冲"
+          ]
+        },
+        {
+          "chapter": "第6章 作品赏析与风格辨识",
+          "title": "现代舞作品的风格辨识",
+          "summary": "能从动作语汇、空间使用与音乐关系辨认作品风格，并说明判断依据，避免只按题材给作品贴标签。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 6.0,
+          "minutes": 51,
+          "prereqs": [
+            "双人配合的视线与呼吸"
+          ]
+        },
+        {
+          "chapter": "第6章 作品赏析与风格辨识",
+          "title": "观演反应的描述方法",
+          "summary": "能用身体感受、联想与结构分析三个层次描述观演反应，避免只给好坏评价，并说明三层如何互相印证。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 3.0,
+          "minutes": 24,
+          "prereqs": []
+        }
+      ]
+    },
+    {
+      "name": "中国民族民间舞",
+      "points": [
+        {
+          "chapter": "第1章 民间舞的风格与地域特征",
+          "title": "民间舞风格的三层构成",
+          "summary": "能从动律、节奏与情感三层说明民间舞风格构成，判断只模仿外形为何难以到位，指出情感层如何落地。",
+          "importance": 3,
+          "difficulty": 1,
+          "weight": 7.3,
+          "minutes": 40,
+          "prereqs": []
+        },
+        {
+          "chapter": "第1章 民间舞的风格与地域特征",
+          "title": "地域环境对动律的影响",
+          "summary": "能说明地理与劳作方式如何塑造动律，并把动律特征与当地生活场景对应起来，判断这种类比是否牵强。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 6.3,
+          "minutes": 51,
+          "prereqs": [
+            "民间舞风格的三层构成"
+          ]
+        },
+        {
+          "chapter": "第2章 汉族东北秧歌",
+          "title": "东北秧歌的艮劲与俏劲",
+          "summary": "能做出东北秧歌的艮与俏，判断膝部弹动与上身的反差是否到位，指出只有俏劲没有艮劲的具体表现。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 6.3,
+          "minutes": 51,
+          "prereqs": [
+            "民间舞风格的三层构成"
+          ]
+        },
+        {
+          "chapter": "第2章 汉族东北秧歌",
+          "title": "手绢花的绕花与甩花",
+          "summary": "能完成手绢的绕花与甩花，说明手腕发力与手臂带动之间的关系，判断花型是否散乱或打到身体。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 8.3,
+          "minutes": 60,
+          "prereqs": []
+        },
+        {
+          "chapter": "第2章 汉族东北秧歌",
+          "title": "秧歌步伐的顿与挫",
+          "summary": "能走出秧歌的顿步与挫步，判断脚下顿挫是否与上身流动形成对比，并说明节奏点该落在哪一步。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 3.1,
+          "minutes": 24,
+          "prereqs": [
+            "手绢花的绕花与甩花"
+          ]
+        },
+        {
+          "chapter": "第3章 藏族舞蹈的体态与步法",
+          "title": "藏舞的松胯与前倾",
+          "summary": "能保持松胯与前倾体态，判断前倾是否由髋部带动而不是上身前折，指出塌腰与撅臀的连带问题。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 8.3,
+          "minutes": 60,
+          "prereqs": [
+            "民间舞风格的三层构成"
+          ]
+        },
+        {
+          "chapter": "第3章 藏族舞蹈的体态与步法",
+          "title": "颤膝与屈伸的连贯",
+          "summary": "能完成连贯的颤膝与屈伸，说明膝盖的弹性如何支撑上身的沉稳，判断颤膝是否被做成上下颠。",
+          "importance": 2,
+          "difficulty": 1,
+          "weight": 5.2,
+          "minutes": 32,
+          "prereqs": [
+            "藏舞的松胯与前倾"
+          ]
+        },
+        {
+          "chapter": "第3章 藏族舞蹈的体态与步法",
+          "title": "踢踏与拖步的节奏",
+          "summary": "能完成踢踏与拖步并踩准节奏，判断脚步是否清晰而不至于糊成一片，说明重心该落在哪一只脚。",
+          "importance": 2,
+          "difficulty": 1,
+          "weight": 5.2,
+          "minutes": 32,
+          "prereqs": [
+            "藏舞的松胯与前倾"
+          ]
+        },
+        {
+          "chapter": "第4章 维吾尔族舞蹈的节奏",
+          "title": "维族舞的移颈与动肩",
+          "summary": "能完成移颈与耸肩动作，判断颈侧移动是否独立于头部整体摆动，并说明肩部放松的入手办法。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 6.3,
+          "minutes": 51,
+          "prereqs": [
+            "民间舞风格的三层构成"
+          ]
+        },
+        {
+          "chapter": "第4章 维吾尔族舞蹈的节奏",
+          "title": "维族舞的切分节奏",
+          "summary": "能在切分节奏中保持动作准确，说明附点与切分对动作重音位置的影响，判断动作是否被节奏带着跑。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 9.4,
+          "minutes": 92,
+          "prereqs": [
+            "踢踏与拖步的节奏"
+          ]
+        },
+        {
+          "chapter": "第4章 维吾尔族舞蹈的节奏",
+          "title": "旋转与亮相的收束",
+          "summary": "能在旋转后干净亮相，判断亮相时重心与视线是否同时到位，指出收势散乱与抢拍的具体表现。",
+          "importance": 2,
+          "difficulty": 3,
+          "weight": 7.3,
+          "minutes": 78,
+          "prereqs": [
+            "维族舞的移颈与动肩"
+          ]
+        },
+        {
+          "chapter": "第5章 蒙古族舞蹈的发力",
+          "title": "蒙古族舞的肩背发力",
+          "summary": "能说明硬肩、柔肩与耸肩的发力差异，判断肩部动作是否带动胸腔，指出只动肩头的毛病。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 8.3,
+          "minutes": 60,
+          "prereqs": [
+            "民间舞风格的三层构成"
+          ]
+        },
+        {
+          "chapter": "第5章 蒙古族舞蹈的发力",
+          "title": "马步与碎步的重心",
+          "summary": "能完成马步与碎步并控制重心，判断步伐变化时上身是否仍然保持稳定，说明重心转换的落脚顺序。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 3.1,
+          "minutes": 24,
+          "prereqs": [
+            "蒙古族舞的肩背发力"
+          ]
+        },
+        {
+          "chapter": "第6章 组合编排与风格把握",
+          "title": "民间舞组合的段落安排",
+          "summary": "能把慢板与快板段落组合起来，说明段落速度变化如何推进情绪与层次，判断快板是否来得太早。",
+          "importance": 2,
+          "difficulty": 3,
+          "weight": 7.3,
+          "minutes": 78,
+          "prereqs": [
+            "踢踏与拖步的节奏"
+          ]
+        },
+        {
+          "chapter": "第6章 组合编排与风格把握",
+          "title": "风格组合的采风转化",
+          "summary": "能把采风素材转化为课堂组合，说明提炼时保留什么、舍弃什么的依据，判断组合是否还留有生活质地。",
+          "importance": 1,
+          "difficulty": 3,
+          "weight": 5.2,
+          "minutes": 64,
+          "prereqs": [
+            "民间舞组合的段落安排"
+          ]
+        },
+        {
+          "chapter": "第6章 组合编排与风格把握",
+          "title": "民间舞表演的情感分寸",
+          "summary": "能把握表演中的情感分寸，判断过度夸张为何会削弱民间舞的质朴感，并说明收与放的分界在哪里。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 3.1,
+          "minutes": 24,
+          "prereqs": []
+        }
+      ]
+    },
+    {
+      "name": "乐理",
+      "points": [
+        {
+          "chapter": "第1章 音的高低与音名唱名",
+          "title": "音名唱名与音组标记",
+          "summary": "能写出音名、唱名与音组标记的对应关系，判断同一个音在不同音组中的写法，避免同名异组混写。",
+          "importance": 3,
+          "difficulty": 1,
+          "weight": 7.2,
+          "minutes": 40,
+          "prereqs": []
+        },
+        {
+          "chapter": "第1章 音的高低与音名唱名",
+          "title": "半音全音与变化音级",
+          "summary": "能判断半音与全音关系并写出升降音级，说明等音为何有多种记法，判断临时记号的作用范围。",
+          "importance": 3,
+          "difficulty": 1,
+          "weight": 7.2,
+          "minutes": 40,
+          "prereqs": [
+            "音名唱名与音组标记"
+          ]
+        },
+        {
+          "chapter": "第2章 音符时值与节奏节拍",
+          "title": "音符时值的比例关系",
+          "summary": "能按比例写出全音符到十六分音符的时值，判断附点音符延长的具体份额，说明复附点再延长的关系。",
+          "importance": 2,
+          "difficulty": 1,
+          "weight": 5.2,
+          "minutes": 32,
+          "prereqs": [
+            "音名唱名与音组标记"
+          ]
+        },
+        {
+          "chapter": "第2章 音符时值与节奏节拍",
+          "title": "拍号与每小节的强弱规律",
+          "summary": "能根据拍号判断每小节的强弱规律，说明单拍子与复拍子的区别所在，并指出弱起小节的记法。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 8.2,
+          "minutes": 60,
+          "prereqs": [
+            "音符时值的比例关系"
+          ]
+        },
+        {
+          "chapter": "第2章 音符时值与节奏节拍",
+          "title": "切分与附点节奏的读法",
+          "summary": "能读出切分与附点节奏，判断重音位置移动后小节内强弱关系的变化，说明切分为何造成推动感。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 6.2,
+          "minutes": 51,
+          "prereqs": [
+            "拍号与每小节的强弱规律"
+          ]
+        },
+        {
+          "chapter": "第2章 音符时值与节奏节拍",
+          "title": "节奏型的听记与书写",
+          "summary": "能把听到的节奏型记成谱，判断连音线与休止符在记谱中的正确位置，指出记谱时值不足的常见错误。",
+          "importance": 1,
+          "difficulty": 3,
+          "weight": 5.2,
+          "minutes": 64,
+          "prereqs": [
+            "切分与附点节奏的读法"
+          ]
+        },
+        {
+          "chapter": "第3章 音程的构成与识别",
+          "title": "音程的度数与音数",
+          "summary": "能算出两个音之间的度数与音数，判断大、小、纯音程的区分依据，说明度数相同而音数不同的情况。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 8.2,
+          "minutes": 60,
+          "prereqs": [
+            "半音全音与变化音级"
+          ]
+        },
+        {
+          "chapter": "第3章 音程的构成与识别",
+          "title": "音程转位的度数与性质",
+          "summary": "能把音程转位并说出度数变化，说明转位后大小与增减的对应关系，判断转位前后协和程度是否改变。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 6.2,
+          "minutes": 51,
+          "prereqs": [
+            "音程的度数与音数"
+          ]
+        },
+        {
+          "chapter": "第3章 音程的构成与识别",
+          "title": "协和与不协和音程",
+          "summary": "能判断音程的协和程度，说明它如何影响和声的紧张感与解决方向，指出不完全协和音程的用法。",
+          "importance": 2,
+          "difficulty": 1,
+          "weight": 5.2,
+          "minutes": 32,
+          "prereqs": [
+            "音程的度数与音数"
+          ]
+        },
+        {
+          "chapter": "第4章 和弦与调式基础",
+          "title": "三和弦的构成与转位",
+          "summary": "能构成大、小、增、减三和弦并写出转位，判断转位后的低音位置，说明原位与转位的标记差别。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 6.2,
+          "minutes": 51,
+          "prereqs": [
+            "音程的度数与音数"
+          ]
+        },
+        {
+          "chapter": "第4章 和弦与调式基础",
+          "title": "七和弦的标记与听辨",
+          "summary": "能写出常见七和弦的标记，判断七音与根音的关系对和弦性质的影响，说明属七与减七的听感差别。",
+          "importance": 1,
+          "difficulty": 3,
+          "weight": 5.2,
+          "minutes": 64,
+          "prereqs": [
+            "三和弦的构成与转位"
+          ]
+        },
+        {
+          "chapter": "第4章 和弦与调式基础",
+          "title": "大调与小调的音阶结构",
+          "summary": "能写出自然大调与和声小调音阶，说明两者在音程排列上的差别，判断临时升号出现的音级位置。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 8.2,
+          "minutes": 60,
+          "prereqs": [
+            "音程的度数与音数"
+          ]
+        },
+        {
+          "chapter": "第5章 调号与五声调式",
+          "title": "调号升降号的排列顺序",
+          "summary": "能按升降号的排列顺序推出调号对应调名，判断调号与主音位置的关系，说明关系大小调如何共用调号。",
+          "importance": 1,
+          "difficulty": 2,
+          "weight": 4.1,
+          "minutes": 42,
+          "prereqs": [
+            "大调与小调的音阶结构"
+          ]
+        },
+        {
+          "chapter": "第5章 调号与五声调式",
+          "title": "五声调式的音阶构成",
+          "summary": "能写出宫商角徵羽五声音阶，判断缺音之后调式名称发生的改变，说明五声与七声之间的偏音处理。",
+          "importance": 2,
+          "difficulty": 3,
+          "weight": 7.2,
+          "minutes": 78,
+          "prereqs": [
+            "大调与小调的音阶结构"
+          ]
+        },
+        {
+          "chapter": "第6章 简谱与五线谱互译",
+          "title": "简谱与五线谱的音高对照",
+          "summary": "能把简谱音高与五线谱位置对应起来，判断不同谱表下的实际音高，并说明移调乐器记谱的读法。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 3.1,
+          "minutes": 24,
+          "prereqs": [
+            "音名唱名与音组标记"
+          ]
+        },
+        {
+          "chapter": "第6章 简谱与五线谱互译",
+          "title": "乐曲调性分析的步骤",
+          "summary": "能按看调号、找主音、析音阶的步骤判断调性，并说明判断失误的常见原因，指出转调段落的识别线索。",
+          "importance": 2,
+          "difficulty": 3,
+          "weight": 7.2,
+          "minutes": 78,
+          "prereqs": [
+            "大调与小调的音阶结构",
+            "五声调式的音阶构成"
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,783 @@
+{
+  "college": "生命科学学院",
+  "major": "应用化学",
+  "batch": 1,
+  "courses": [
+    {
+      "name": "复杂物质剖析技术",
+      "points": [
+        {
+          "chapter": "第1章 剖析策略与技术路线",
+          "title": "未知物剖析的技术路线设计",
+          "summary": "能按样品来源与待解问题排出分离、光谱、色谱、热分析的先后顺序，说明每一步要回答的问题。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 7.0,
+          "minutes": 55,
+          "prereqs": []
+        },
+        {
+          "chapter": "第1章 剖析策略与技术路线",
+          "title": "剖析证据链与信息完整性判断",
+          "summary": "会判断谱图、收率与文献数据之间是否相互支持，指出证据缺口并说明还需补做哪一类测试。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5.0,
+          "minutes": 45,
+          "prereqs": [
+            "未知物剖析的技术路线设计"
+          ]
+        },
+        {
+          "chapter": "第2章 样品前处理与分离",
+          "title": "固体样品的采集与缩分操作",
+          "summary": "能说明取样代表性如何保证，按四分法完成缩分操作，并判断样品量是否满足后续各类分析的需要。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 4.0,
+          "minutes": 25,
+          "prereqs": []
+        },
+        {
+          "chapter": "第2章 样品前处理与分离",
+          "title": "索氏提取的溶剂选择与操作",
+          "summary": "会根据待测组分的极性选择溶剂，判断提取是否完全，说明回流次数与虹吸周期对提取率的影响。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 8.0,
+          "minutes": 60,
+          "prereqs": [
+            "固体样品的采集与缩分操作"
+          ]
+        },
+        {
+          "chapter": "第2章 样品前处理与分离",
+          "title": "柱层析洗脱与收集段判断",
+          "summary": "能装柱、上样并选择洗脱剂，按薄层斑点判断收集段是否合并，说明谱带拖尾与分不开的原因。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 8.0,
+          "minutes": 60,
+          "prereqs": [
+            "索氏提取的溶剂选择与操作"
+          ]
+        },
+        {
+          "chapter": "第3章 光谱剖析方法",
+          "title": "红外谱图官能团归属判断",
+          "summary": "会根据特征吸收峰判断羟基、羰基、芳环等官能团是否存在，并解释峰位移动所反映的结构变化。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 7.0,
+          "minutes": 55,
+          "prereqs": []
+        },
+        {
+          "chapter": "第3章 光谱剖析方法",
+          "title": "氢谱积分面积与裂分模式",
+          "summary": "能按积分面积推算氢原子数目，依据裂分重峰判断相邻碳上的氢，说明化学位移与电子效应的关系。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 7.0,
+          "minutes": 80,
+          "prereqs": [
+            "红外谱图官能团归属判断"
+          ]
+        },
+        {
+          "chapter": "第3章 光谱剖析方法",
+          "title": "质谱分子离子与碎片推断",
+          "summary": "会由分子离子峰确定相对分子质量，依据碎片离子与丢失基团推断结构片段，判断谱图是否合理。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 7.0,
+          "minutes": 75,
+          "prereqs": []
+        },
+        {
+          "chapter": "第3章 光谱剖析方法",
+          "title": "紫外可见光谱的定量计算",
+          "summary": "能由最大吸收波长判断共轭程度，用标准曲线完成含量计算，说明偏离比尔定律的浓度范围。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5.0,
+          "minutes": 45,
+          "prereqs": []
+        },
+        {
+          "chapter": "第4章 色谱与联用技术",
+          "title": "气相色谱保留时间定性",
+          "summary": "能依据保留时间比对标准品定性，判断色谱峰是否纯，说明柱温与载气流速对分离度的影响。",
+          "importance": 2,
+          "difficulty": 1,
+          "weight": 7.0,
+          "minutes": 30,
+          "prereqs": []
+        },
+        {
+          "chapter": "第4章 色谱与联用技术",
+          "title": "液相色谱条件选择与峰形",
+          "summary": "会根据样品极性选择正相或反相条件，判断峰形是否拖尾，说明流动相比例调整对保留的影响。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 7.0,
+          "minutes": 60,
+          "prereqs": [
+            "气相色谱保留时间定性"
+          ]
+        },
+        {
+          "chapter": "第4章 色谱与联用技术",
+          "title": "气质联用谱库检索与确认",
+          "summary": "能对总离子流图上的峰做谱库检索，用特征碎片与保留时间双重确认，判断匹配度的可信程度。",
+          "importance": 2,
+          "difficulty": 3,
+          "weight": 6.0,
+          "minutes": 70,
+          "prereqs": [
+            "质谱分子离子与碎片推断",
+            "气相色谱保留时间定性"
+          ]
+        },
+        {
+          "chapter": "第5章 热分析与元素分析",
+          "title": "热重曲线失重台阶解读",
+          "summary": "能划分热重曲线上的失重台阶，由失重率估算组分含量，判断分解温度与残留物的可能归属。",
+          "importance": 2,
+          "difficulty": 3,
+          "weight": 5.0,
+          "minutes": 65,
+          "prereqs": []
+        },
+        {
+          "chapter": "第5章 热分析与元素分析",
+          "title": "差示扫描量热曲线判读",
+          "summary": "会根据吸热或放热峰的位置判断熔融、结晶与固化行为，说明升温速率对峰温与峰形的影响。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 4.0,
+          "minutes": 35,
+          "prereqs": [
+            "热重曲线失重台阶解读"
+          ]
+        },
+        {
+          "chapter": "第5章 热分析与元素分析",
+          "title": "元素分析与灰分结果判断",
+          "summary": "能读懂元素分析给出的各元素质量分数，结合灰分残留判断无机填料与有机基体的比例是否合理。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 3.0,
+          "minutes": 20,
+          "prereqs": []
+        },
+        {
+          "chapter": "第6章 配方还原与报告",
+          "title": "配方组分含量的半定量估算",
+          "summary": "能由分离得到的各组分质量与谱图定性结果估算配方比例，判断估算值的误差来源与可信区间。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 7.0,
+          "minutes": 90,
+          "prereqs": [
+            "柱层析洗脱与收集段判断",
+            "红外谱图官能团归属判断"
+          ]
+        },
+        {
+          "chapter": "第6章 配方还原与报告",
+          "title": "剖析报告的结论表述规范",
+          "summary": "会按样品信息、分离方案、谱图证据、结论四段组织报告，避免在证据不足时给出确定性结论。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 3.0,
+          "minutes": 30,
+          "prereqs": [
+            "剖析证据链与信息完整性判断"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "精细化学品化学",
+      "points": [
+        {
+          "chapter": "第1章 精细化学品概论",
+          "title": "精细化学品的分类与特点",
+          "summary": "能按功能与分子结构给精细化学品归类，说明其产量小、品种多、附加值高的共同特点与分类依据。",
+          "importance": 2,
+          "difficulty": 1,
+          "weight": 5.0,
+          "minutes": 30,
+          "prereqs": []
+        },
+        {
+          "chapter": "第2章 表面活性剂化学",
+          "title": "表面活性剂的亲水亲油结构",
+          "summary": "能指出表面活性剂分子中亲水基与亲油基的位置，按亲水基类型判断其属于哪一类表面活性剂。",
+          "importance": 3,
+          "difficulty": 1,
+          "weight": 7.0,
+          "minutes": 30,
+          "prereqs": []
+        },
+        {
+          "chapter": "第2章 表面活性剂化学",
+          "title": "HLB值与乳化体系选择",
+          "summary": "会根据体系所需的HLB值挑选乳化剂，判断油水两相能否形成稳定乳状液，说明复配的调节方向。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 8.0,
+          "minutes": 50,
+          "prereqs": [
+            "表面活性剂的亲水亲油结构"
+          ]
+        },
+        {
+          "chapter": "第2章 表面活性剂化学",
+          "title": "临界胶束浓度与胶束化判断",
+          "summary": "能由电导率或表面张力突变点确定临界胶束浓度，判断浓度变化时溶液性质发生突变的区间。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 7.0,
+          "minutes": 65,
+          "prereqs": [
+            "表面活性剂的亲水亲油结构"
+          ]
+        },
+        {
+          "chapter": "第2章 表面活性剂化学",
+          "title": "乳化与破乳现象的判别",
+          "summary": "能由分层、絮凝与聚并现象判断乳状液是否稳定，说明电解质、温度与搅拌对破乳的作用方向。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 6.0,
+          "minutes": 45,
+          "prereqs": [
+            "HLB值与乳化体系选择"
+          ]
+        },
+        {
+          "chapter": "第2章 表面活性剂化学",
+          "title": "洗涤剂中助剂的作用辨析",
+          "summary": "能说明助洗剂、螯合剂与增溶剂在洗涤配方中各自承担的作用，判断缺少某一组分后的表现。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5.0,
+          "minutes": 45,
+          "prereqs": [
+            "临界胶束浓度与胶束化判断"
+          ]
+        },
+        {
+          "chapter": "第3章 香料与香精",
+          "title": "香料的分类与香气特征描述",
+          "summary": "能按香气特征给香料归类，说明天然香料与合成香料在组成、挥发性与稳定性上的主要差别。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 3.0,
+          "minutes": 25,
+          "prereqs": []
+        },
+        {
+          "chapter": "第3章 香料与香精",
+          "title": "香精顶调中调底调的搭配",
+          "summary": "能按挥发速率把香料分为顶调、中调与底调，判断一个香精配方的香气释放层次是否平衡。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 3.0,
+          "minutes": 25,
+          "prereqs": [
+            "香料的分类与香气特征描述"
+          ]
+        },
+        {
+          "chapter": "第4章 化妆品与洗涤用品",
+          "title": "化妆品基质原料的功能",
+          "summary": "能说明油脂、蜡、粉体与保湿剂在膏霜中的作用，判断配方中某一原料缺失后的感官变化。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 4.0,
+          "minutes": 30,
+          "prereqs": []
+        },
+        {
+          "chapter": "第4章 化妆品与洗涤用品",
+          "title": "膏霜乳化的稳定性判断",
+          "summary": "能由分层、出水与颗粒聚并判断膏霜的稳定性，说明乳化剂用量与均质条件对稳定性的影响。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 6.0,
+          "minutes": 50,
+          "prereqs": [
+            "乳化与破乳现象的判别",
+            "化妆品基质原料的功能"
+          ]
+        },
+        {
+          "chapter": "第5章 食品与饲料添加剂",
+          "title": "食品添加剂的适用性判断",
+          "summary": "能对照使用范围与限量要求判断某食品添加剂是否可用，说明超范围使用会带来的质量问题。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 3.0,
+          "minutes": 25,
+          "prereqs": []
+        },
+        {
+          "chapter": "第5章 食品与饲料添加剂",
+          "title": "防腐剂与抗氧剂的选择",
+          "summary": "会根据体系的pH与脂溶性选择防腐剂与抗氧剂，判断复配后是否出现失效、变色或析出。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 6.0,
+          "minutes": 50,
+          "prereqs": []
+        },
+        {
+          "chapter": "第6章 合成工艺与质量控制",
+          "title": "精细化学品的合成路线设计",
+          "summary": "能由目标产物反推原料与反应类型，排出合成与后处理的先后顺序，说明关键步骤的控制点。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 9.0,
+          "minutes": 90,
+          "prereqs": []
+        },
+        {
+          "chapter": "第6章 合成工艺与质量控制",
+          "title": "磺化与硫酸化的反应条件",
+          "summary": "能说明磺化与硫酸化在反应对象上的差别，判断反应温度、配比与加料方式对转化率和副产物的影响。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 7.0,
+          "minutes": 70,
+          "prereqs": [
+            "精细化学品的合成路线设计"
+          ]
+        },
+        {
+          "chapter": "第6章 合成工艺与质量控制",
+          "title": "乙氧基化反应的工艺控制",
+          "summary": "能说明环氧乙烷加成中加成数的分布，判断温度、压力与催化剂对产物分布和色泽的影响。",
+          "importance": 2,
+          "difficulty": 3,
+          "weight": 6.0,
+          "minutes": 70,
+          "prereqs": [
+            "精细化学品的合成路线设计"
+          ]
+        },
+        {
+          "chapter": "第6章 合成工艺与质量控制",
+          "title": "复配增效与配伍禁忌判断",
+          "summary": "能判断两种助剂复配后是增效还是拮抗，说明复配比例与加入顺序对最终使用效果的影响。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 8.0,
+          "minutes": 85,
+          "prereqs": [
+            "HLB值与乳化体系选择",
+            "表面活性剂的亲水亲油结构"
+          ]
+        },
+        {
+          "chapter": "第6章 合成工艺与质量控制",
+          "title": "产品指标检测与批次质控",
+          "summary": "能按外观、活性物含量与稳定性指标设计批次检验方案，判断不合格批次应如何追溯工序。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 7.0,
+          "minutes": 45,
+          "prereqs": [
+            "复配增效与配伍禁忌判断"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "表面化学",
+      "points": [
+        {
+          "chapter": "第1章 表面与界面基础",
+          "title": "表面自由能与表面张力的关系",
+          "summary": "能说明表面自由能与表面张力在数值和物理意义上的关系，判断不同温度下表面张力的变化方向。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 7.0,
+          "minutes": 55,
+          "prereqs": []
+        },
+        {
+          "chapter": "第1章 表面与界面基础",
+          "title": "表面张力测定的方法选择",
+          "summary": "会根据体系选择吊环法、吊片法或毛细上升法测表面张力，判断测定值偏离真实值的原因。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 4.0,
+          "minutes": 30,
+          "prereqs": []
+        },
+        {
+          "chapter": "第2章 表面张力与润湿",
+          "title": "润湿类型与接触角的判断",
+          "summary": "能由接触角判断沾湿、浸湿与铺展三种润湿程度，说明固体表面能与液体极性对润湿程度的影响。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 8.0,
+          "minutes": 55,
+          "prereqs": [
+            "表面自由能与表面张力的关系"
+          ]
+        },
+        {
+          "chapter": "第2章 表面张力与润湿",
+          "title": "杨氏方程与铺展系数计算",
+          "summary": "会用杨氏方程建立接触角与界面张力的关系，计算铺展系数并判断液体能否在固体表面铺展。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 8.0,
+          "minutes": 75,
+          "prereqs": [
+            "润湿类型与接触角的判断"
+          ]
+        },
+        {
+          "chapter": "第2章 表面张力与润湿",
+          "title": "毛细上升与拉普拉斯方程",
+          "summary": "能由拉普拉斯方程说明毛细上升高度与曲率半径的关系，判断毛细凝结与多孔材料孔结构之间的关系。",
+          "importance": 2,
+          "difficulty": 3,
+          "weight": 5.0,
+          "minutes": 65,
+          "prereqs": [
+            "表面自由能与表面张力的关系"
+          ]
+        },
+        {
+          "chapter": "第3章 吸附与等温线",
+          "title": "吉布斯吸附等温式的应用",
+          "summary": "能用吉布斯吸附等温式由表面张力曲线的斜率判断正吸附或负吸附，并估算溶液表面的吸附过剩量。",
+          "importance": 2,
+          "difficulty": 3,
+          "weight": 8.0,
+          "minutes": 80,
+          "prereqs": []
+        },
+        {
+          "chapter": "第3章 吸附与等温线",
+          "title": "兰缪尔单分子层吸附模型",
+          "summary": "能写出兰缪尔等温式并判断单分子层吸附的适用条件，由直线斜率与截距求饱和吸附量与吸附常数。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 8.0,
+          "minutes": 60,
+          "prereqs": []
+        },
+        {
+          "chapter": "第3章 吸附与等温线",
+          "title": "物理吸附与化学吸附的判别",
+          "summary": "能由吸附热与吸附速率判断吸附属于物理吸附还是化学吸附，说明两者在脱附行为上的差别。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 4.0,
+          "minutes": 30,
+          "prereqs": []
+        },
+        {
+          "chapter": "第3章 吸附与等温线",
+          "title": "BET法测比表面的基本思路",
+          "summary": "能说明BET方程中多层吸附的假设，判断比表面测定中相对压力取点范围与结果可靠性的关系。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5.0,
+          "minutes": 50,
+          "prereqs": [
+            "兰缪尔单分子层吸附模型"
+          ]
+        },
+        {
+          "chapter": "第4章 胶体与分散体系",
+          "title": "胶粒电动电位与稳定性",
+          "summary": "能说明双电层结构与电动电位的关系，判断电解质浓度与反离子价态升高时胶粒由稳定转为聚沉的条件。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 8.0,
+          "minutes": 80,
+          "prereqs": []
+        },
+        {
+          "chapter": "第4章 胶体与分散体系",
+          "title": "DLVO理论判断聚沉行为",
+          "summary": "能用DLVO理论比较范德华吸引与双电层排斥，判断总势能曲线上势垒高度变化对聚沉速率的影响。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 8.0,
+          "minutes": 85,
+          "prereqs": [
+            "胶粒电动电位与稳定性"
+          ]
+        },
+        {
+          "chapter": "第4章 胶体与分散体系",
+          "title": "溶胶的制备与净化操作",
+          "summary": "能完成溶胶的制备与透析净化操作，用丁达尔效应与电泳方向判断胶体是否形成以及胶粒带何种电荷。",
+          "importance": 2,
+          "difficulty": 1,
+          "weight": 5.0,
+          "minutes": 35,
+          "prereqs": []
+        },
+        {
+          "chapter": "第5章 乳状液与泡沫",
+          "title": "乳状液的制备与类型鉴别",
+          "summary": "能用稀释法、电导法与染色法鉴别乳状液类型，判断乳化剂加入或温度变化后发生转相的条件。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 7.0,
+          "minutes": 50,
+          "prereqs": [
+            "润湿类型与接触角的判断"
+          ]
+        },
+        {
+          "chapter": "第5章 乳状液与泡沫",
+          "title": "起泡与消泡行为的判断",
+          "summary": "能说明起泡过程中表面张力的变化，判断消泡剂是靠降低局部张力还是破坏膜弹性起作用。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 3.0,
+          "minutes": 35,
+          "prereqs": []
+        },
+        {
+          "chapter": "第6章 固体表面与催化",
+          "title": "固体表面表征手段的选择",
+          "summary": "会根据待测信息选择气体吸附、接触角或光谱手段表征固体表面，说明各方法的适用边界。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5.0,
+          "minutes": 45,
+          "prereqs": [
+            "BET法测比表面的基本思路"
+          ]
+        },
+        {
+          "chapter": "第6章 固体表面与催化",
+          "title": "多相催化中的表面吸附作用",
+          "summary": "能说明反应物在催化剂表面的吸附、表面反应与脱附三步，判断吸附强弱对反应速率的影响。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 3.0,
+          "minutes": 30,
+          "prereqs": []
+        },
+        {
+          "chapter": "第6章 固体表面与催化",
+          "title": "表面活性剂在界面的定向排列",
+          "summary": "能说明表面活性剂在气液与固液界面的定向排列方式，判断浓度超过临界胶束浓度后的界面行为。",
+          "importance": 2,
+          "difficulty": 1,
+          "weight": 4.0,
+          "minutes": 25,
+          "prereqs": [
+            "表面自由能与表面张力的关系"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "助剂化学及工艺学",
+      "points": [
+        {
+          "chapter": "第1章 助剂的功能分类",
+          "title": "塑料助剂的功能分类",
+          "summary": "能按在聚合物中的作用把助剂分为稳定化、加工与功能三类，说明同类助剂之间的替代关系。",
+          "importance": 2,
+          "difficulty": 1,
+          "weight": 5.0,
+          "minutes": 30,
+          "prereqs": []
+        },
+        {
+          "chapter": "第1章 助剂的功能分类",
+          "title": "助剂与基材相容性的判断",
+          "summary": "能由溶度参数与极性判断助剂与基材是否相容，说明相容性差时会出现析出、分层还是相分离。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 7.0,
+          "minutes": 55,
+          "prereqs": [
+            "塑料助剂的功能分类"
+          ]
+        },
+        {
+          "chapter": "第2章 增塑剂与软化剂",
+          "title": "增塑机理与增塑效率比较",
+          "summary": "能说明增塑剂插入分子链之间削弱作用力的机理，由玻璃化温度下降幅度比较增塑效率的高低。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 7.0,
+          "minutes": 60,
+          "prereqs": [
+            "助剂与基材相容性的判断"
+          ]
+        },
+        {
+          "chapter": "第2章 增塑剂与软化剂",
+          "title": "增塑剂迁移与抽出的判断",
+          "summary": "能判断增塑制品在高温、油脂或溶剂条件下发生迁移与抽出的倾向，说明分子量与支链的影响。",
+          "importance": 2,
+          "difficulty": 1,
+          "weight": 5.0,
+          "minutes": 35,
+          "prereqs": [
+            "增塑机理与增塑效率比较"
+          ]
+        },
+        {
+          "chapter": "第3章 稳定剂与抗氧剂",
+          "title": "热稳定剂的协同作用",
+          "summary": "能说明热稳定剂吸收氯化氢、置换不稳定氯的协同途径，判断复配后是否出现协同或拮抗。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 7.0,
+          "minutes": 55,
+          "prereqs": []
+        },
+        {
+          "chapter": "第3章 稳定剂与抗氧剂",
+          "title": "抗氧剂的链终止机理",
+          "summary": "能写出抗氧剂终止链增长自由基的反应步骤，判断受阻酚与亚磷酸酯在加工和使用阶段的分工。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 8.0,
+          "minutes": 75,
+          "prereqs": []
+        },
+        {
+          "chapter": "第3章 稳定剂与抗氧剂",
+          "title": "光稳定剂的屏蔽与猝灭",
+          "summary": "能区分光稳定剂的紫外屏蔽、吸收与激发态猝灭作用，判断户外制品应选哪一类光稳定剂。",
+          "importance": 1,
+          "difficulty": 2,
+          "weight": 5.0,
+          "minutes": 45,
+          "prereqs": [
+            "抗氧剂的链终止机理"
+          ]
+        },
+        {
+          "chapter": "第4章 阻燃剂与发泡剂",
+          "title": "阻燃剂的阻燃机理分类",
+          "summary": "能按气相阻燃、凝聚相成炭与中断热交换区分阻燃机理，判断某阻燃剂适用于哪类聚合物。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 8.0,
+          "minutes": 55,
+          "prereqs": []
+        },
+        {
+          "chapter": "第4章 阻燃剂与发泡剂",
+          "title": "阻燃协效体系的判断",
+          "summary": "能判断卤锑、磷氮等协效体系是否形成协同，说明协效比例变化对氧指数与烟量释放量的影响。",
+          "importance": 2,
+          "difficulty": 3,
+          "weight": 6.0,
+          "minutes": 65,
+          "prereqs": [
+            "阻燃剂的阻燃机理分类"
+          ]
+        },
+        {
+          "chapter": "第4章 阻燃剂与发泡剂",
+          "title": "发泡剂分解温度的选择",
+          "summary": "会根据加工温度区间选择分解温度匹配的发泡剂，判断分解放气过程与树脂熔融塑化是否同步匹配。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 5.0,
+          "minutes": 30,
+          "prereqs": []
+        },
+        {
+          "chapter": "第5章 偶联剂与加工助剂",
+          "title": "偶联剂的界面桥接作用",
+          "summary": "能说明偶联剂一端水解接无机填料、一端与树脂缠结的桥接过程，判断界面粘结改善的来源。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 8.0,
+          "minutes": 70,
+          "prereqs": []
+        },
+        {
+          "chapter": "第5章 偶联剂与加工助剂",
+          "title": "润滑剂内外润滑的判别",
+          "summary": "能由熔体流动与脱模表现判断润滑剂偏内润滑还是外润滑，说明用量过量时反而引起析出与粘辊的机理。",
+          "importance": 2,
+          "difficulty": 1,
+          "weight": 6.0,
+          "minutes": 30,
+          "prereqs": []
+        },
+        {
+          "chapter": "第5章 偶联剂与加工助剂",
+          "title": "助剂母粒的制备工艺",
+          "summary": "能完成助剂与载体树脂的预混、挤出造粒与干燥操作，判断母粒中助剂分散与含量是否均匀稳定。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5.0,
+          "minutes": 45,
+          "prereqs": [
+            "偶联剂的界面桥接作用"
+          ]
+        },
+        {
+          "chapter": "第6章 助剂配方与工艺实施",
+          "title": "助剂在挤出中的添加顺序",
+          "summary": "能按挤出各段温度与物料停留时间安排助剂加入位置，判断提前加入导致的分解或挥发损失。",
+          "importance": 2,
+          "difficulty": 3,
+          "weight": 6.0,
+          "minutes": 65,
+          "prereqs": [
+            "助剂母粒的制备工艺"
+          ]
+        },
+        {
+          "chapter": "第6章 助剂配方与工艺实施",
+          "title": "助剂析出与喷霜的排查",
+          "summary": "能由制品表面的雾状析出与粘手现象判断喷霜，从用量、相容性与冷却条件逐项排查原因并提出改进方向。",
+          "importance": 1,
+          "difficulty": 3,
+          "weight": 4.0,
+          "minutes": 65,
+          "prereqs": [
+            "助剂与基材相容性的判断"
+          ]
+        },
+        {
+          "chapter": "第6章 助剂配方与工艺实施",
+          "title": "助剂配方的成本效能权衡",
+          "summary": "能在满足指标的前提下比较不同助剂方案的用量与单价，判断成本下降是否牺牲了耐候性。",
+          "importance": 1,
+          "difficulty": 2,
+          "weight": 3.0,
+          "minutes": 40,
+          "prereqs": []
+        },
+        {
+          "chapter": "第6章 助剂配方与工艺实施",
+          "title": "助剂含量的检测方法选择",
+          "summary": "会根据助剂类型选择萃取、色谱或光谱方法测定含量，判断检出结果能否反映实际添加量。",
+          "importance": 2,
+          "difficulty": 1,
+          "weight": 5.0,
+          "minutes": 25,
+          "prereqs": [
+            "助剂析出与喷霜的排查"
+          ]
+        }
+      ]
+    }
+  ]
+}

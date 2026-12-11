@@ -1,0 +1,764 @@
+{
+  "college": "智能制造与航空学院",
+  "major": "智能制造工程",
+  "batch": 1,
+  "courses": [
+    {
+      "name": "智能制造系统与软件集成",
+      "points": [
+        {
+          "chapter": "第1章 智能制造系统概论",
+          "title": "智能制造系统的组成要素",
+          "summary": "能列出感知、决策、执行与支撑四类要素，说明每类要素在制造闭环中承担的作用与相互制约关系。",
+          "importance": 2,
+          "difficulty": 1,
+          "weight": 5.1,
+          "minutes": 30,
+          "prereqs": []
+        },
+        {
+          "chapter": "第1章 智能制造系统概论",
+          "title": "智能制造与刚性自动化的区别",
+          "summary": "能对照刚性自动化说明智能制造在感知、决策与自适应上的差别，判断一条产线的智能化程度。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 3.9,
+          "minutes": 25,
+          "prereqs": []
+        },
+        {
+          "chapter": "第2章 系统架构与参考模型",
+          "title": "五层体系架构的分层职责",
+          "summary": "能画出由设备层到协同层的五层划分，说明各层的功能边界与相邻层之间的数据流向和接口约定。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 6.6,
+          "minutes": 55,
+          "prereqs": []
+        },
+        {
+          "chapter": "第2章 系统架构与参考模型",
+          "title": "参考模型维度与层级的对应",
+          "summary": "能说明参考模型中各维度与层级所表达的含义，并用它定位给定制造场景涉及的技术要素。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 4.1,
+          "minutes": 45,
+          "prereqs": []
+        },
+        {
+          "chapter": "第2章 系统架构与参考模型",
+          "title": "信息物理系统的闭环机制",
+          "summary": "能描述物理对象与信息模型之间的映射与反馈过程，判断闭环中缺失哪一环会导致系统失效。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 7.1,
+          "minutes": 80,
+          "prereqs": []
+        },
+        {
+          "chapter": "第3章 制造执行系统",
+          "title": "制造执行系统的核心功能",
+          "summary": "能说明制造执行系统在计划下达、过程跟踪与绩效反馈中的功能，区分它与上层计划的分工。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5.4,
+          "minutes": 50,
+          "prereqs": []
+        },
+        {
+          "chapter": "第3章 制造执行系统",
+          "title": "工单下达与生产执行流程",
+          "summary": "能按工单接收、派工、报工与完工的顺序描述执行流程，判断某环节异常对后续工序的传递影响。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5.4,
+          "minutes": 45,
+          "prereqs": []
+        },
+        {
+          "chapter": "第3章 制造执行系统",
+          "title": "生产现场数据的采集方式",
+          "summary": "能区分人工录入、设备接口与自动识别三类采集方式，说明各自适用的现场条件与数据质量特征。",
+          "importance": 1,
+          "difficulty": 2,
+          "weight": 4.1,
+          "minutes": 40,
+          "prereqs": []
+        },
+        {
+          "chapter": "第4章 企业资源计划与业务集成",
+          "title": "企业资源计划与执行的职责边界",
+          "summary": "能划分企业资源计划与制造执行系统在计划粒度、时间尺度上的职责，判断功能重复或空缺之处。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5.4,
+          "minutes": 50,
+          "prereqs": []
+        },
+        {
+          "chapter": "第4章 企业资源计划与业务集成",
+          "title": "主生产计划与物料需求展开",
+          "summary": "能说明由主生产计划到物料需求展开的推算思路，判断提前期与批量设置对物料需求的影响。",
+          "importance": 1,
+          "difficulty": 3,
+          "weight": 4.5,
+          "minutes": 75,
+          "prereqs": []
+        },
+        {
+          "chapter": "第5章 工业软件与产品信息模型",
+          "title": "产品数据管理的作用",
+          "summary": "能说明产品数据管理对图文档、版本与审批流程的管控作用，判断版本混乱带来的集成风险。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 3.8,
+          "minutes": 25,
+          "prereqs": []
+        },
+        {
+          "chapter": "第5章 工业软件与产品信息模型",
+          "title": "物料清单的多视图与转换",
+          "summary": "能区分设计、工艺与制造三类物料清单的差异，说明视图转换中结构与属性的对应关系，并判断转换遗漏的后果。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 9,
+          "minutes": 90,
+          "prereqs": [
+            "产品数据管理的作用"
+          ]
+        },
+        {
+          "chapter": "第5章 工业软件与产品信息模型",
+          "title": "工业软件之间的数据流",
+          "summary": "能梳理设计、工艺、执行与管理软件之间的数据传递顺序，指出数据断点可能造成的返工。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5.3,
+          "minutes": 50,
+          "prereqs": []
+        },
+        {
+          "chapter": "第6章 系统集成接口与数据交换",
+          "title": "OPC UA的信息模型结构",
+          "summary": "能说明地址空间、节点与引用的组织方式，判断给定设备数据应如何映射为可访问的节点。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 7.1,
+          "minutes": 85,
+          "prereqs": [
+            "五层体系架构的分层职责"
+          ]
+        },
+        {
+          "chapter": "第6章 系统集成接口与数据交换",
+          "title": "系统集成接口方式的比较",
+          "summary": "能比较文件交换、数据库直连与统一接口服务三种方式在实时性、耦合度与维护成本上的差别，并据此选型。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5.3,
+          "minutes": 55,
+          "prereqs": []
+        },
+        {
+          "chapter": "第6章 系统集成接口与数据交换",
+          "title": "集成过程中的数据一致性",
+          "summary": "能说明主数据统一、时序对齐与事务处理对一致性的影响，判断重复录入引起的冲突来源。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5.3,
+          "minutes": 55,
+          "prereqs": []
+        },
+        {
+          "chapter": "第7章 数字孪生与集成应用",
+          "title": "数字孪生模型的构建步骤",
+          "summary": "能按几何、行为与规则三个层次说明孪生模型的构建顺序，判断模型精度与实时性之间的取舍。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 8.5,
+          "minutes": 95,
+          "prereqs": [
+            "物料清单的多视图与转换"
+          ]
+        },
+        {
+          "chapter": "第7章 数字孪生与集成应用",
+          "title": "集成方案的实施与验收",
+          "summary": "能列出集成方案从需求梳理到上线验收的主要环节，判断验收指标是否覆盖接口与业务两层。",
+          "importance": 1,
+          "difficulty": 2,
+          "weight": 4.1,
+          "minutes": 45,
+          "prereqs": []
+        }
+      ]
+    },
+    {
+      "name": "机器视觉技术及应用",
+      "points": [
+        {
+          "chapter": "第1章 机器视觉系统组成",
+          "title": "机器视觉系统的典型环节",
+          "summary": "能说明成像、采集、处理与决策四个环节的功能，判断一个检测任务需要哪些硬件与算法组合。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 4,
+          "minutes": 25,
+          "prereqs": []
+        },
+        {
+          "chapter": "第1章 机器视觉系统组成",
+          "title": "工业相机与镜头的选型依据",
+          "summary": "能依据视野、分辨率与工作距离的要求选择相机与镜头，判断选型参数能否满足检测精度。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 6.9,
+          "minutes": 60,
+          "prereqs": []
+        },
+        {
+          "chapter": "第2章 图像采集与照明",
+          "title": "光源类型与照明方式选择",
+          "summary": "能区分背光、同轴与环形照明的成像效果，针对轮廓测量或表面缺陷选用合适的照明方案。",
+          "importance": 1,
+          "difficulty": 2,
+          "weight": 4.2,
+          "minutes": 45,
+          "prereqs": []
+        },
+        {
+          "chapter": "第2章 图像采集与照明",
+          "title": "图像采样与量化参数影响",
+          "summary": "能说明采样间隔与灰度级数对图像细节的影响，判断欠采样造成的混叠与量化带来的阶梯现象。",
+          "importance": 2,
+          "difficulty": 1,
+          "weight": 5.3,
+          "minutes": 35,
+          "prereqs": []
+        },
+        {
+          "chapter": "第3章 图像预处理",
+          "title": "灰度变换与直方图均衡",
+          "summary": "能依据直方图分布选择合适的灰度变换方式，说明均衡化在增强对比度的同时会放大噪声的原因。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5.6,
+          "minutes": 45,
+          "prereqs": []
+        },
+        {
+          "chapter": "第3章 图像预处理",
+          "title": "空间滤波的平滑与锐化",
+          "summary": "能写出均值、中值与梯度算子的卷积过程，判断不同模板对噪声抑制和边缘增强的响应差异。",
+          "importance": 2,
+          "difficulty": 3,
+          "weight": 6,
+          "minutes": 75,
+          "prereqs": []
+        },
+        {
+          "chapter": "第3章 图像预处理",
+          "title": "频域滤波的基本流程",
+          "summary": "能说明傅里叶变换、频域相乘与反变换的处理顺序，判断低通与高通滤波对图像细节的影响。",
+          "importance": 1,
+          "difficulty": 3,
+          "weight": 4.7,
+          "minutes": 70,
+          "prereqs": []
+        },
+        {
+          "chapter": "第4章 图像分割与边缘检测",
+          "title": "阈值分割方法的选择",
+          "summary": "能比较固定阈值、自适应阈值与最大类间方差法的适用条件，判断光照不均时分割失败的原因。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 6.9,
+          "minutes": 55,
+          "prereqs": []
+        },
+        {
+          "chapter": "第4章 图像分割与边缘检测",
+          "title": "边缘检测算子的响应差异",
+          "summary": "能说明一阶与二阶微分算子定位边缘的原理，比较它们在噪声敏感度与定位精度上的差别。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 7.3,
+          "minutes": 80,
+          "prereqs": []
+        },
+        {
+          "chapter": "第4章 图像分割与边缘检测",
+          "title": "形态学运算的去噪作用",
+          "summary": "能组合腐蚀、膨胀与开闭运算处理分割结果，判断运算顺序对孤立噪点与孔洞的消除效果。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5.6,
+          "minutes": 50,
+          "prereqs": []
+        },
+        {
+          "chapter": "第5章 特征提取与描述",
+          "title": "连通域标记与区域特征",
+          "summary": "能说明连通域标记的基本过程，会提取面积、周长与重心等区域特征用于目标筛选和计数。",
+          "importance": 2,
+          "difficulty": 1,
+          "weight": 4,
+          "minutes": 30,
+          "prereqs": []
+        },
+        {
+          "chapter": "第5章 特征提取与描述",
+          "title": "形状描述与不变矩",
+          "summary": "能说明不变矩对平移、旋转与尺度变化的稳定性，判断形状描述子能否用于姿态变化下的识别。",
+          "importance": 2,
+          "difficulty": 3,
+          "weight": 4.7,
+          "minutes": 70,
+          "prereqs": []
+        },
+        {
+          "chapter": "第6章 相机标定与几何测量",
+          "title": "针孔成像模型与坐标变换",
+          "summary": "能写出世界、相机、图像与像素坐标之间的变换关系，判断标定参数缺失时测量结果的偏差方向。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 8.5,
+          "minutes": 95,
+          "prereqs": []
+        },
+        {
+          "chapter": "第6章 相机标定与几何测量",
+          "title": "相机标定的实现步骤",
+          "summary": "能按标定板拍摄、角点提取与参数求解的顺序完成标定，说明重投影误差所反映的标定质量。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5.5,
+          "minutes": 60,
+          "prereqs": [
+            "针孔成像模型与坐标变换"
+          ]
+        },
+        {
+          "chapter": "第6章 相机标定与几何测量",
+          "title": "镜头畸变校正方法",
+          "summary": "能区分径向畸变与切向畸变的表现，说明用畸变系数校正后像素坐标如何映射回理想成像位置。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5.5,
+          "minutes": 55,
+          "prereqs": [
+            "针孔成像模型与坐标变换"
+          ]
+        },
+        {
+          "chapter": "第7章 视觉检测与识别应用",
+          "title": "模板匹配的相似度准则",
+          "summary": "能比较灰度相关与形状匹配的相似度计算方式，判断目标存在缩放或旋转时匹配失效的原因。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 4,
+          "minutes": 35,
+          "prereqs": []
+        },
+        {
+          "chapter": "第7章 视觉检测与识别应用",
+          "title": "表面缺陷检测流程设计",
+          "summary": "能针对划痕、污点与缺件设计成像、分割与判定流程，说明各环节参数对误检与漏检的影响。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 7.3,
+          "minutes": 85,
+          "prereqs": [
+            "阈值分割方法的选择",
+            "形态学运算的去噪作用"
+          ]
+        },
+        {
+          "chapter": "第7章 视觉检测与识别应用",
+          "title": "视觉系统的精度与重复性评估",
+          "summary": "能区分分辨率、精度与重复性的含义，判断检测系统给出的测量值在什么条件下才可以采信。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 4,
+          "minutes": 30,
+          "prereqs": []
+        }
+      ]
+    },
+    {
+      "name": "智能制造技术",
+      "points": [
+        {
+          "chapter": "第1章 智能制造概述",
+          "title": "智能制造的内涵与技术体系",
+          "summary": "能说明智能制造在感知、决策与执行上的特征，区分它与数字化制造、自动化制造的关系。",
+          "importance": 2,
+          "difficulty": 1,
+          "weight": 5.5,
+          "minutes": 30,
+          "prereqs": []
+        },
+        {
+          "chapter": "第1章 智能制造概述",
+          "title": "智能制造的关键使能技术",
+          "summary": "能列举工业互联网、数字孪生与人工智能等使能技术，说明它们各自解决制造中的哪一类问题。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 4.2,
+          "minutes": 25,
+          "prereqs": []
+        },
+        {
+          "chapter": "第2章 数字化设计制造",
+          "title": "设计与工艺的协同设计流程",
+          "summary": "能按产品设计、工艺规划与仿真验证的顺序说明协同流程，判断返工最容易发生在哪一环节。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5.8,
+          "minutes": 55,
+          "prereqs": []
+        },
+        {
+          "chapter": "第2章 数字化设计制造",
+          "title": "数控加工工艺路线的制定",
+          "summary": "能依据零件特征选择加工方法与工序顺序，判断粗精加工分开、基准统一等原则的落实情况。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 7.2,
+          "minutes": 60,
+          "prereqs": [
+            "设计与工艺的协同设计流程"
+          ]
+        },
+        {
+          "chapter": "第2章 数字化设计制造",
+          "title": "增材制造的工艺链组成",
+          "summary": "能说明建模、切片、成形与后处理各环节的任务，判断支撑结构与成形方向对质量的影响。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5.8,
+          "minutes": 50,
+          "prereqs": []
+        },
+        {
+          "chapter": "第3章 制造工艺与装备智能化",
+          "title": "智能装备的感知与执行单元",
+          "summary": "能说出智能装备中传感、控制与执行单元的配置关系，判断某一单元缺失时出现的功能退化。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 4.2,
+          "minutes": 30,
+          "prereqs": []
+        },
+        {
+          "chapter": "第3章 制造工艺与装备智能化",
+          "title": "加工过程的在线监测方法",
+          "summary": "能比较切削力、振动与声发射等监测信号的特点，判断刀具磨损或颤振在信号上呈现的特征。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 7.6,
+          "minutes": 85,
+          "prereqs": [
+            "智能装备的感知与执行单元"
+          ]
+        },
+        {
+          "chapter": "第3章 制造工艺与装备智能化",
+          "title": "工艺参数的智能优化",
+          "summary": "能说明以质量与效率为目标调整切削参数的思路，判断参数改动对表面质量与刀具寿命的影响。",
+          "importance": 2,
+          "difficulty": 3,
+          "weight": 6.2,
+          "minutes": 80,
+          "prereqs": []
+        },
+        {
+          "chapter": "第4章 智能检测与质量控制",
+          "title": "在线检测与离线检测的配合",
+          "summary": "能区分在线检测与离线检测的时机和用途，说明机内测头与三坐标测量在生产中的配合方式。",
+          "importance": 2,
+          "difficulty": 1,
+          "weight": 5.5,
+          "minutes": 35,
+          "prereqs": []
+        },
+        {
+          "chapter": "第4章 智能检测与质量控制",
+          "title": "质量数据的统计过程控制",
+          "summary": "能说明控制图判断过程是否稳定的依据，识别连续偏移与趋势异常所反映的系统原因与随机原因。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 8.5,
+          "minutes": 90,
+          "prereqs": [
+            "在线检测与离线检测的配合"
+          ]
+        },
+        {
+          "chapter": "第4章 智能检测与质量控制",
+          "title": "缺陷判定的规则与阈值",
+          "summary": "能说明缺陷判定中规则与阈值各自的作用，判断阈值放宽后误检与漏检之间此消彼长的关系。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 4.2,
+          "minutes": 25,
+          "prereqs": []
+        },
+        {
+          "chapter": "第5章 制造系统建模与优化",
+          "title": "制造系统的建模方法",
+          "summary": "能区分排队论、Petri网与仿真建模的适用场景，说明建模目的对模型粒度选择的影响。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5.8,
+          "minutes": 55,
+          "prereqs": []
+        },
+        {
+          "chapter": "第5章 制造系统建模与优化",
+          "title": "生产系统性能指标分析",
+          "summary": "能说明在制品、设备利用率与节拍之间的关系，判断瓶颈工序对系统产出能力的限制作用。",
+          "importance": 1,
+          "difficulty": 3,
+          "weight": 4.8,
+          "minutes": 75,
+          "prereqs": [
+            "制造系统的建模方法"
+          ]
+        },
+        {
+          "chapter": "第6章 智能生产调度",
+          "title": "车间调度问题的描述",
+          "summary": "能把加工任务、设备与工艺约束写成调度问题的三要素，判断约束遗漏导致的排程不可行。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 7.2,
+          "minutes": 55,
+          "prereqs": []
+        },
+        {
+          "chapter": "第6章 智能生产调度",
+          "title": "调度规则与启发式算法",
+          "summary": "能比较最短加工时间优先等规则的效果，说明启发式算法在求解效率与解质量之间的取舍。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 7.6,
+          "minutes": 90,
+          "prereqs": [
+            "车间调度问题的描述"
+          ]
+        },
+        {
+          "chapter": "第7章 智能制造新模式",
+          "title": "柔性制造与可重构制造",
+          "summary": "能说明柔性制造在品种切换上的能力来源，区分可重构制造在系统结构与产能调整上的做法。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5.8,
+          "minutes": 50,
+          "prereqs": []
+        },
+        {
+          "chapter": "第7章 智能制造新模式",
+          "title": "服务型制造与个性化定制",
+          "summary": "能说明服务型制造的收入来源与个性化定制的组织方式，判断制造企业适合选择哪一条转型路径。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 4.1,
+          "minutes": 25,
+          "prereqs": []
+        }
+      ]
+    },
+    {
+      "name": "自动化产线集成与应用",
+      "points": [
+        {
+          "chapter": "第1章 自动化产线组成与方案设计",
+          "title": "产线集成的总体方案设计",
+          "summary": "能按工艺分析、单元选型与信息架构的顺序组织总体方案，判断方案在产能与柔性上的取舍。",
+          "importance": 2,
+          "difficulty": 3,
+          "weight": 6.2,
+          "minutes": 95,
+          "prereqs": [
+            "自动化产线的功能单元划分"
+          ]
+        },
+        {
+          "chapter": "第1章 自动化产线组成与方案设计",
+          "title": "自动化产线的功能单元划分",
+          "summary": "能按上料、加工、检测与下料划分产线功能单元，说明单元之间的物流衔接与信息交互方式。",
+          "importance": 2,
+          "difficulty": 1,
+          "weight": 5.5,
+          "minutes": 30,
+          "prereqs": []
+        },
+        {
+          "chapter": "第1章 自动化产线组成与方案设计",
+          "title": "节拍与产能的匹配分析",
+          "summary": "能由各工位作业时间找出瓶颈工位，判断节拍调整对整线产能与在制品数量带来的变化方向。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 8.5,
+          "minutes": 85,
+          "prereqs": [
+            "自动化产线的功能单元划分"
+          ]
+        },
+        {
+          "chapter": "第2章 气动与电气执行元件",
+          "title": "气动回路的组成与动作",
+          "summary": "能识别气源、换向阀与执行元件在回路中的位置，说明换向阀切换时气缸动作的先后顺序。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 4.2,
+          "minutes": 35,
+          "prereqs": []
+        },
+        {
+          "chapter": "第2章 气动与电气执行元件",
+          "title": "变频器与伺服驱动的选用",
+          "summary": "能比较变频调速与伺服控制在定位精度、响应速度上的差别，判断工位应当选用哪一类驱动。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5.8,
+          "minutes": 55,
+          "prereqs": []
+        },
+        {
+          "chapter": "第3章 PLC控制系统",
+          "title": "PLC的扫描工作过程",
+          "summary": "能说明输入采样、程序执行与输出刷新三个阶段的顺序，判断扫描周期对信号响应快慢的影响。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 7.2,
+          "minutes": 50,
+          "prereqs": []
+        },
+        {
+          "chapter": "第3章 PLC控制系统",
+          "title": "梯形图程序的逻辑设计",
+          "summary": "能把工位的启停与互锁要求写成梯形图逻辑，说明自锁与互锁触点为什么能够防止误动作。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5.8,
+          "minutes": 60,
+          "prereqs": [
+            "PLC的扫描工作过程"
+          ]
+        },
+        {
+          "chapter": "第3章 PLC控制系统",
+          "title": "顺序控制与状态转移图",
+          "summary": "能按工序划分状态并写出转移条件，判断状态遗漏或转移条件冲突造成的动作卡死与误动作。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 7.6,
+          "minutes": 90,
+          "prereqs": [
+            "PLC的扫描工作过程"
+          ]
+        },
+        {
+          "chapter": "第4章 传感器与检测装置",
+          "title": "接近开关与光电开关的应用",
+          "summary": "能依据检测对象的材质与安装距离选择开关类型，说明遮挡与反光对检测可靠性造成的实际影响。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 4.2,
+          "minutes": 30,
+          "prereqs": []
+        },
+        {
+          "chapter": "第4章 传感器与检测装置",
+          "title": "传感器信号与PLC输入接线",
+          "summary": "能区分源型与漏型两种接法，判断传感器输出与输入模块电平不匹配时应当做的接线处理。",
+          "importance": 1,
+          "difficulty": 2,
+          "weight": 4.4,
+          "minutes": 45,
+          "prereqs": []
+        },
+        {
+          "chapter": "第5章 工业机器人集成",
+          "title": "机器人末端执行器的集成",
+          "summary": "能说明夹具与机器人法兰的机械、气路与信号接口要求，判断换装后需要重新示教的原因。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5.8,
+          "minutes": 55,
+          "prereqs": []
+        },
+        {
+          "chapter": "第5章 工业机器人集成",
+          "title": "机器人与产线的协同动作",
+          "summary": "能说明机器人与输送线、机床之间的握手信号时序，判断节拍冲突与安全互锁的设计要点。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 7.6,
+          "minutes": 90,
+          "prereqs": [
+            "机器人末端执行器的集成"
+          ]
+        },
+        {
+          "chapter": "第6章 产线通信与信息互联",
+          "title": "现场总线与工业以太网选型",
+          "summary": "能比较现场总线与工业以太网在实时性、拓扑与布线成本上的差别，确定产线的通信方案。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 4.2,
+          "minutes": 35,
+          "prereqs": []
+        },
+        {
+          "chapter": "第6章 产线通信与信息互联",
+          "title": "产线数据的采集与上传",
+          "summary": "能说明从设备控制器取数并上传至管理层的路径，判断采集周期与数据粒度对分析的影响。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5.8,
+          "minutes": 55,
+          "prereqs": [
+            "现场总线与工业以太网选型"
+          ]
+        },
+        {
+          "chapter": "第7章 产线调试与故障诊断",
+          "title": "产线联调的步骤与安全",
+          "summary": "能按单机、单元到整线的顺序安排联调，说明调试中急停与安全回路必须优先验证的原因。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 7.2,
+          "minutes": 60,
+          "prereqs": []
+        },
+        {
+          "chapter": "第7章 产线调试与故障诊断",
+          "title": "常见故障的排查思路",
+          "summary": "能按先外围后本体、先信号后执行的顺序排查停机与误动作，判断故障点所在的功能单元。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5.8,
+          "minutes": 55,
+          "prereqs": [
+            "产线联调的步骤与安全"
+          ]
+        },
+        {
+          "chapter": "第7章 产线调试与故障诊断",
+          "title": "产线改造的接口兼容问题",
+          "summary": "能识别改造中新旧设备在信号电平、通信协议上的差异，判断需要加装转换或隔离的环节。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 4.2,
+          "minutes": 30,
+          "prereqs": []
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,83 @@
+{
+  "college": "计算机学院",
+  "major": "计算机科学与技术",
+  "courses": [
+    {
+      "name": "数据结构与算法",
+      "points": [
+        {"chapter": "第1章 绪论", "title": "数据结构的基本概念", "summary": "考查数据、数据元素与数据项之间的层次关系，要求区分逻辑结构与存储结构，说明抽象数据类型的定义方式，多以选择、填空和简答形式出现。", "importance": 3, "difficulty": 1, "weight": 4.0, "minutes": 30, "prereqs": []},
+        {"chapter": "第1章 绪论", "title": "算法与算法复杂度分析", "summary": "考查算法的五个特性与评价标准，要求对给定的程序段用大O记号写出时间复杂度与空间复杂度，常以计算题和简答题形式出现。", "importance": 3, "difficulty": 2, "weight": 6.0, "minutes": 55, "prereqs": ["数据结构的基本概念"]},
+        {"chapter": "第2章 线性表", "title": "顺序表的存储与基本操作", "summary": "考查顺序表随机存取的特点，要求写出插入与删除算法并说明元素移动方向及平均移动次数，常见于算法填空与程序阅读题。", "importance": 3, "difficulty": 2, "weight": 4.0, "minutes": 45, "prereqs": ["数据结构的基本概念"]},
+        {"chapter": "第2章 线性表", "title": "链表的存储与基本操作", "summary": "考查单链表、双链表与循环链表的结构差异，要求用指针完成头插、尾插、删除与就地逆置，并说明头结点作用，多见于编程与画图题。", "importance": 3, "difficulty": 3, "weight": 6.0, "minutes": 75, "prereqs": ["顺序表的存储与基本操作"]},
+        {"chapter": "第3章 栈和队列", "title": "栈与队列的结构与实现", "summary": "考查栈的后进先出与队列的先进先出特性，要求描述顺序栈栈顶指针的变化和循环队列判空判满的条件，题型以选择、填空和状态推演为主。", "importance": 3, "difficulty": 2, "weight": 4.0, "minutes": 50, "prereqs": ["顺序表的存储与基本操作"]},
+        {"chapter": "第3章 栈和队列", "title": "栈与队列的典型应用", "summary": "考查括号匹配、表达式求值与递归过程中栈的作用，以及队列在层次遍历和缓冲中的应用，要求给出算法思路或手工模拟栈的变化过程。", "importance": 3, "difficulty": 2, "weight": 4.0, "minutes": 50, "prereqs": ["栈与队列的结构与实现"]},
+        {"chapter": "第4章 串", "title": "串与模式匹配算法", "summary": "考查串的顺序与链式存储、子串定位操作，重点比较朴素匹配与KMP算法在主串指针回退上的差别，并要求手工求出next数组，多为计算题。", "importance": 2, "difficulty": 2, "weight": 4.0, "minutes": 45, "prereqs": ["算法与算法复杂度分析"]},
+        {"chapter": "第5章 树与二叉树", "title": "树与二叉树的概念与性质", "summary": "考查树与二叉树的定义、术语及相互转换，要求根据结点数与度的关系推算树高、叶子数等结构量，题型以选择、填空和简单证明为主。", "importance": 3, "difficulty": 3, "weight": 3.0, "minutes": 45, "prereqs": ["数据结构的基本概念"]},
+        {"chapter": "第5章 树与二叉树", "title": "二叉树的遍历", "summary": "考查先序、中序、后序与层序遍历的递归和非递归实现，要求由两种遍历序列还原二叉树并写出遍历结果，常见于画图与编程题。", "importance": 3, "difficulty": 3, "weight": 6.0, "minutes": 80, "prereqs": ["树与二叉树的概念与性质"]},
+        {"chapter": "第5章 树与二叉树", "title": "线索二叉树与树、森林的转换", "summary": "考查线索化的实质与在线索链表中找前驱后继的方法，以及树、森林与二叉树之间的转换规则和遍历对应关系，多为画图与简答题。", "importance": 2, "difficulty": 3, "weight": 4.0, "minutes": 65, "prereqs": ["二叉树的遍历"]},
+        {"chapter": "第5章 树与二叉树", "title": "哈夫曼树与哈夫曼编码", "summary": "考查带权路径长度的含义、哈夫曼树的构造过程与编码生成方法，要求判断编码是否具备前缀性质并分析编码长度，常见于构造与计算题。", "importance": 3, "difficulty": 3, "weight": 5.0, "minutes": 60, "prereqs": ["树与二叉树的概念与性质"]},
+        {"chapter": "第6章 图", "title": "图的基本概念与存储结构", "summary": "考查有向图与无向图、度与连通性的基本概念，要求比较邻接矩阵与邻接表的空间代价和适用场景，并按给定图写出两种存储结构，多为作图题。", "importance": 3, "difficulty": 2, "weight": 4.0, "minutes": 45, "prereqs": []},
+        {"chapter": "第6章 图", "title": "图的遍历", "summary": "考查深度优先与广度优先搜索的执行过程、访问序列及所用辅助结构的差异，要求写出遍历序列或判断连通分量个数，常见于推演与编程题。", "importance": 3, "difficulty": 2, "weight": 4.0, "minutes": 45, "prereqs": ["图的基本概念与存储结构"]},
+        {"chapter": "第6章 图", "title": "最小生成树", "summary": "考查生成树与最小生成树的概念，比较Prim算法与Kruskal算法在邻接矩阵和边集上的执行过程，要求按步骤写出选边顺序，多为过程推演题。", "importance": 3, "difficulty": 3, "weight": 5.0, "minutes": 65, "prereqs": ["图的基本概念与存储结构"]},
+        {"chapter": "第6章 图", "title": "最短路径", "summary": "考查Dijkstra算法与Floyd算法的适用条件和求解思想，要求按步骤填写距离表与路径表并说明负权边的处理限制，常见于计算与填表题。", "importance": 3, "difficulty": 3, "weight": 6.0, "minutes": 70, "prereqs": ["图的基本概念与存储结构"]},
+        {"chapter": "第6章 图", "title": "拓扑排序与关键路径", "summary": "考查有向无环图的判定与拓扑序列的构造方法，以及AOE网中事件的最早最迟时间和关键活动的求解，多为过程推演与计算题。", "importance": 3, "difficulty": 3, "weight": 5.0, "minutes": 70, "prereqs": ["图的基本概念与存储结构"]},
+        {"chapter": "第7章 查找", "title": "顺序查找、折半查找与分块查找", "summary": "考查三种查找结构的判定树形态与平均查找长度分析，要求画出折半查找判定树、比较各自适用条件，题型以选择、计算和简答为主。", "importance": 3, "difficulty": 2, "weight": 4.0, "minutes": 40, "prereqs": ["数据结构的基本概念"]},
+        {"chapter": "第7章 查找", "title": "二叉排序树与平衡二叉树", "summary": "考查二叉排序树的插入、删除与查找过程，平衡因子的含义及四种旋转调整方法，并了解B树的多路平衡思想，常见于构造与调整题。", "importance": 3, "difficulty": 3, "weight": 5.0, "minutes": 80, "prereqs": ["顺序查找、折半查找与分块查找"]},
+        {"chapter": "第7章 查找", "title": "哈希表与冲突处理", "summary": "考查常用哈希函数的构造方法、除留余数与链地址等冲突处理策略，要求计算装填因子以及查找成功和失败时的平均查找长度，多为计算题。", "importance": 3, "difficulty": 3, "weight": 5.0, "minutes": 75, "prereqs": ["顺序查找、折半查找与分块查找"]},
+        {"chapter": "第8章 排序", "title": "插入类排序与交换类排序", "summary": "考查直接插入、希尔、冒泡与快速排序的执行过程和稳定性，要求写出每趟排序结果或一次划分过程，并从时间与空间代价上比较，多为推演题。", "importance": 3, "difficulty": 3, "weight": 6.0, "minutes": 75, "prereqs": ["算法与算法复杂度分析"]},
+        {"chapter": "第8章 排序", "title": "选择类排序、归并排序与排序算法比较", "summary": "考查简单选择、堆排序的筛选调整与二路归并的合并过程，并从复杂度、稳定性与适用场景综合比较各类内部排序，多为综合比较与设计题。", "importance": 3, "difficulty": 3, "weight": 6.0, "minutes": 85, "prereqs": ["插入类排序与交换类排序"]}
+      ]
+    },
+    {
+      "name": "离散数学",
+      "points": [
+        {"chapter": "第1章 命题逻辑", "title": "命题与联结词", "summary": "考查命题的判定与五个基本联结词的真值含义，要求把自然语言语句符号化为命题公式，并判断复合命题的真值，多以填空和符号化题出现。", "importance": 3, "difficulty": 1, "weight": 6.0, "minutes": 30, "prereqs": []},
+        {"chapter": "第1章 命题逻辑", "title": "命题公式的等值演算与范式", "summary": "考查真值表的列写、基本等值式的运用以及主析取范式与主合取范式的求法，要求判断公式类型并完成等值推演，常见于计算与证明题。", "importance": 3, "difficulty": 2, "weight": 6.0, "minutes": 50, "prereqs": ["命题与联结词"]},
+        {"chapter": "第1章 命题逻辑", "title": "命题逻辑的推理理论", "summary": "考查推理的形式结构、常用推理规则与证明方法，要求用直接证明法或归谬法判断推理的有效性，并以演绎推理步骤书写过程，多为证明题。", "importance": 3, "difficulty": 3, "weight": 5.0, "minutes": 70, "prereqs": ["命题公式的等值演算与范式"]},
+        {"chapter": "第2章 谓词逻辑", "title": "谓词逻辑的符号化", "summary": "考查个体词、谓词与量词的含义，要求把含全称与存在量词的语句符号化为谓词公式，并注意量词的辖域与指导变元，多为符号化题。", "importance": 3, "difficulty": 2, "weight": 5.0, "minutes": 50, "prereqs": ["命题与联结词"]},
+        {"chapter": "第2章 谓词逻辑", "title": "谓词公式的解释与等值式", "summary": "考查谓词公式的解释与真值判定，以及量词否定、量词分配、换名与代替规则等等值式，要求化简或判断公式等价，常见于计算与判断题。", "importance": 3, "difficulty": 2, "weight": 4.0, "minutes": 45, "prereqs": ["谓词逻辑的符号化"]},
+        {"chapter": "第2章 谓词逻辑", "title": "谓词逻辑的推理", "summary": "考查谓词逻辑中全称例化、存在例化等推理规则的使用条件，要求在同一论证中处理量词的引入与消去，常见于证明与简答题。", "importance": 2, "difficulty": 3, "weight": 4.0, "minutes": 70, "prereqs": ["谓词公式的解释与等值式"]},
+        {"chapter": "第3章 集合论", "title": "集合的基本概念与运算", "summary": "考查子集、幂集、笛卡尔积等基本概念以及交并补差、对称差的运算律，要求用元素法与恒等变形化简集合表达式，多为计算与证明题。", "importance": 3, "difficulty": 2, "weight": 5.0, "minutes": 40, "prereqs": []},
+        {"chapter": "第3章 集合论", "title": "集合的计数与容斥原理", "summary": "考查有限集合元素个数的计算方法，要求用容斥原理求解交并混合的计数问题并会处理三个集合的情形，常见于应用题与填空题。", "importance": 2, "difficulty": 2, "weight": 4.0, "minutes": 45, "prereqs": ["集合的基本概念与运算"]},
+        {"chapter": "第4章 二元关系", "title": "关系的定义与性质", "summary": "考查有序对与笛卡尔积、关系的集合定义及其矩阵与关系图表示，要求判断自反、反自反、对称、反对称与传递五种性质，多为判断与画图题。", "importance": 3, "difficulty": 2, "weight": 4.0, "minutes": 45, "prereqs": ["集合的基本概念与运算"]},
+        {"chapter": "第4章 二元关系", "title": "关系的复合与闭包", "summary": "考查关系复合与逆关系的运算规则，要求用关系矩阵或关系图求复合结果，并会计算自反、对称与传递闭包，常见于计算与证明题。", "importance": 2, "difficulty": 2, "weight": 4.0, "minutes": 50, "prereqs": ["关系的定义与性质"]},
+        {"chapter": "第4章 二元关系", "title": "等价关系与划分", "summary": "考查等价关系的定义与等价类的性质，要求由等价关系写出商集、验证划分与等价关系的一一对应，常见于计算与证明题。", "importance": 3, "difficulty": 2, "weight": 5.0, "minutes": 50, "prereqs": ["关系的定义与性质"]},
+        {"chapter": "第4章 二元关系", "title": "偏序关系与哈斯图", "summary": "考查偏序关系的判定与哈斯图的画法，要求找出极大元、极小元、最大元、最小元、上界与下界，并判断格的结构，多为作图与分析题。", "importance": 3, "difficulty": 3, "weight": 5.0, "minutes": 65, "prereqs": ["关系的定义与性质"]},
+        {"chapter": "第5章 函数", "title": "函数的定义与性质", "summary": "考查函数、单射、满射与双射的定义判定，以及复合函数与反函数存在的条件，要求分析有限集合上函数的计数问题，多为选择与证明题。", "importance": 2, "difficulty": 2, "weight": 4.0, "minutes": 45, "prereqs": ["关系的定义与性质"]},
+        {"chapter": "第6章 图论基础", "title": "图的基本概念与握手定理", "summary": "考查图的顶点、边、度与子图、通路、回路、连通性等概念，要求用握手定理讨论度序列的可行性，并判断图的连通分支，多为选择与证明题。", "importance": 3, "difficulty": 2, "weight": 5.0, "minutes": 45, "prereqs": []},
+        {"chapter": "第6章 图论基础", "title": "图的矩阵表示与可达性", "summary": "考查邻接矩阵、关联矩阵与可达矩阵的构造及相互关系，要求由矩阵判断连通性与通路长度，并了解最短路径与矩阵运算的联系，多为计算题。", "importance": 2, "difficulty": 3, "weight": 4.0, "minutes": 65, "prereqs": ["图的基本概念与握手定理"]},
+        {"chapter": "第7章 特殊图", "title": "无向树与根树", "summary": "考查树的等价定义、叶数与分支点的关系，以及生成树、最小生成树和根树中的二叉树、最优二叉树与哈夫曼算法，多为性质证明与应用题。", "importance": 3, "difficulty": 3, "weight": 5.0, "minutes": 70, "prereqs": ["图的基本概念与握手定理"]},
+        {"chapter": "第7章 特殊图", "title": "欧拉图与哈密顿图", "summary": "考查欧拉通路与欧拉回路的判定条件、哈密顿图的必要充分条件与判定方法，要求判断给定图能否一笔画并说明理由，常见于判定与证明题。", "importance": 3, "difficulty": 3, "weight": 5.0, "minutes": 70, "prereqs": ["图的基本概念与握手定理"]},
+        {"chapter": "第7章 特殊图", "title": "二部图与平面图", "summary": "考查二部图的判定与匹配、霍尔定理的应用，以及平面图的欧拉公式、面的次数与对偶图，要求判断图的平面性，多为证明与应用题。", "importance": 2, "difficulty": 3, "weight": 4.0, "minutes": 70, "prereqs": ["图的基本概念与握手定理"]},
+        {"chapter": "第8章 组合计数", "title": "组合计数与鸽巢原理", "summary": "考查排列组合的基本计数方法、鸽巢原理的简单形式与加强形式，要求用计数技巧或反证法论证存在性问题，常见于应用与证明题。", "importance": 2, "difficulty": 2, "weight": 4.0, "minutes": 50, "prereqs": []},
+        {"chapter": "第9章 代数系统", "title": "代数系统与群", "summary": "考查二元运算的封闭性与运算律、代数系统的同态同构，以及群、环、域的定义和群的阶与元素的阶等基本性质，多为判断与证明题。", "importance": 3, "difficulty": 3, "weight": 8.0, "minutes": 90, "prereqs": []},
+        {"chapter": "第9章 代数系统", "title": "格与布尔代数", "summary": "考查格的定义与格的性质、分配格与有补格的概念，以及布尔代数的运算律与布尔表达式化简，要求判断代数系统是否为格，多为证明题。", "importance": 2, "difficulty": 3, "weight": 4.0, "minutes": 80, "prereqs": ["偏序关系与哈斯图"]}
+      ]
+    },
+    {
+      "name": "计算机组成与系统结构",
+      "points": [
+        {"chapter": "第1章 计算机系统概论", "title": "计算机的硬件组成与冯·诺依曼结构", "summary": "考查冯·诺依曼计算机的五大部件与存储程序思想，要求说明各部件的功能与指令执行的基本流程，能画出简化结构框图，多为选择与简答题。", "importance": 2, "difficulty": 1, "weight": 4.0, "minutes": 40, "prereqs": []},
+        {"chapter": "第1章 计算机系统概论", "title": "计算机的性能指标", "summary": "考查主频、CPI、MIPS、响应时间与吞吐率等指标的含义及相互换算，并要求用Amdahl定律分析某部件改进后的加速效果，多为计算题。", "importance": 3, "difficulty": 2, "weight": 5.0, "minutes": 45, "prereqs": ["计算机的硬件组成与冯·诺依曼结构"]},
+        {"chapter": "第2章 数据的表示与运算", "title": "数制与定点数编码", "summary": "考查进制转换与机器数的原码、反码、补码、移码表示，要求由真值写出各编码并说明表示范围，常见于转换、填空与判断题。", "importance": 3, "difficulty": 2, "weight": 6.0, "minutes": 50, "prereqs": []},
+        {"chapter": "第2章 数据的表示与运算", "title": "定点加减运算与溢出判断", "summary": "考查补码加减运算规则、溢出的产生原因与双符号位判断方法，要求完成定点数的加减并判定结果是否溢出，常见于计算与选择填空。", "importance": 3, "difficulty": 2, "weight": 6.0, "minutes": 50, "prereqs": ["数制与定点数编码"]},
+        {"chapter": "第2章 数据的表示与运算", "title": "浮点数表示与浮点运算", "summary": "考查浮点数的格式、阶码与尾数的作用、IEEE 754标准的表示方法，要求完成浮点加减的对阶、尾数运算与规格化步骤，多为计算题。", "importance": 3, "difficulty": 3, "weight": 6.0, "minutes": 70, "prereqs": ["数制与定点数编码"]},
+        {"chapter": "第2章 数据的表示与运算", "title": "校验码", "summary": "考查奇偶校验、海明码与循环冗余校验的编码原理和检错纠错能力，要求确定校验位的位数与位置并完成编码，常见于计算与设计题。", "importance": 2, "difficulty": 2, "weight": 4.0, "minutes": 55, "prereqs": []},
+        {"chapter": "第3章 存储系统", "title": "存储器分类与容量扩展", "summary": "考查存储器的层次结构、SRAM与DRAM及只读存储器的特点，要求用芯片完成位扩展与字扩展并写出地址分配，多为分析与设计题。", "importance": 2, "difficulty": 2, "weight": 4.0, "minutes": 45, "prereqs": []},
+        {"chapter": "第3章 存储系统", "title": "Cache的工作原理与映射方式", "summary": "考查Cache与主存的地址划分、直接映射、全相联与组相联映射的地址结构，以及替换算法与写策略，要求计算命中率与地址字段，多为计算题。", "importance": 3, "difficulty": 3, "weight": 8.0, "minutes": 90, "prereqs": ["存储器分类与容量扩展"]},
+        {"chapter": "第3章 存储系统", "title": "虚拟存储器与地址转换", "summary": "考查页式虚拟存储器的逻辑地址到物理地址转换、页表与快表的配合工作过程，要求分析缺页与地址映射并计算访存时间，多为综合分析题。", "importance": 3, "difficulty": 3, "weight": 7.0, "minutes": 90, "prereqs": ["Cache的工作原理与映射方式"]},
+        {"chapter": "第4章 指令系统", "title": "指令格式与寻址方式", "summary": "考查指令的基本格式、操作码扩展方法与各类寻址方式的有效地址计算，要求根据寻址方式写出操作数地址和指令执行结果，多为计算与分析题。", "importance": 3, "difficulty": 2, "weight": 6.0, "minutes": 60, "prereqs": ["计算机的硬件组成与冯·诺依曼结构"]},
+        {"chapter": "第4章 指令系统", "title": "复杂指令系统与精简指令系统", "summary": "考查CISC与RISC的基本特征和设计思想差异，要求从指令数量、寻址方式、控制器实现和流水线适应性等方面比较，多为简答与比较题。", "importance": 2, "difficulty": 1, "weight": 4.0, "minutes": 35, "prereqs": ["指令格式与寻址方式"]},
+        {"chapter": "第5章 中央处理器", "title": "CPU的功能与数据通路", "summary": "考查CPU的组成、指令周期与机器周期的划分，要求说明取指、间址、执行各阶段的数据流向并画出数据通路图，多为分析与作图题。", "importance": 2, "difficulty": 2, "weight": 4.0, "minutes": 50, "prereqs": ["指令格式与寻址方式"]},
+        {"chapter": "第5章 中央处理器", "title": "硬布线控制器与微程序控制器", "summary": "考查控制器的功能与设计方法，要求写出微指令格式、微操作命令序列并比较硬布线与微程序两种实现方式的特点，多见分析与设计题。", "importance": 3, "difficulty": 2, "weight": 4.0, "minutes": 60, "prereqs": ["CPU的功能与数据通路"]},
+        {"chapter": "第5章 中央处理器", "title": "指令流水线", "summary": "考查流水线的时空图、吞吐率与加速比计算，以及结构相关、数据相关和控制相关引起的停顿，要求分析流水线性能，多为综合计算题。", "importance": 3, "difficulty": 3, "weight": 6.0, "minutes": 80, "prereqs": ["CPU的功能与数据通路"]},
+        {"chapter": "第6章 总线系统", "title": "总线的分类、仲裁与定时", "summary": "考查总线的分类与性能指标、集中式仲裁方式与同步异步定时的特点，要求计算总线带宽并分析通信时序，多为选择与简答计算题。", "importance": 2, "difficulty": 2, "weight": 4.0, "minutes": 40, "prereqs": []},
+        {"chapter": "第7章 输入输出系统", "title": "I/O接口与程序查询方式", "summary": "考查I/O接口的功能与端口编址方式、程序查询方式的工作流程，要求说明CPU与设备之间的联络过程并分析其效率，多为简答与分析题。", "importance": 1, "difficulty": 1, "weight": 3.0, "minutes": 30, "prereqs": []},
+        {"chapter": "第7章 输入输出系统", "title": "中断系统", "summary": "考查中断请求、中断判优、中断响应与中断服务流程，要求说明中断隐指令完成的操作和中断屏蔽的作用，并比较中断与子程序调用，多为简答题。", "importance": 3, "difficulty": 3, "weight": 7.0, "minutes": 70, "prereqs": ["I/O接口与程序查询方式"]},
+        {"chapter": "第7章 输入输出系统", "title": "DMA方式", "summary": "考查DMA方式的传送过程、DMA控制器与CPU分时使用总线的方式，要求比较中断方式与DMA方式的数据传送效率，多为分析与比较题。", "importance": 2, "difficulty": 2, "weight": 5.0, "minutes": 45, "prereqs": ["中断系统"]},
+        {"chapter": "第8章 系统结构", "title": "并行处理与Flynn分类", "summary": "考查并行性的层次、Flynn分类中各类系统的结构特点，要求判断给定系统所属类别并说明时间并行与空间并行的区别，多为概念与简答题。", "importance": 1, "difficulty": 1, "weight": 3.0, "minutes": 30, "prereqs": []},
+        {"chapter": "第8章 系统结构", "title": "多处理机系统与互连网络", "summary": "考查多处理机系统的结构与Cache一致性问题的解决思路，以及互连网络的拓扑与性能，要求比较简单系统的可扩展性，多为分析与简答论述题。", "importance": 2, "difficulty": 2, "weight": 4.0, "minutes": 50, "prereqs": ["并行处理与Flynn分类"]}
+      ]
+    }
+  ]
+}

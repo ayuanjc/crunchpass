@@ -1,0 +1,835 @@
+{
+  "college": "智能制造与航空学院",
+  "major": "机械电子工程",
+  "batch": 2,
+  "courses": [
+    {
+      "name": "测试与传感技术",
+      "points": [
+        {
+          "chapter": "第1章 测试系统的基本特性",
+          "title": "测试系统的静态特性指标",
+          "summary": "能说明灵敏度、线性度、回程误差与分辨力的含义，判断某测试系统能否满足测量精度的要求。",
+          "importance": 2,
+          "difficulty": 1,
+          "weight": 5,
+          "minutes": 25,
+          "prereqs": []
+        },
+        {
+          "chapter": "第1章 测试系统的基本特性",
+          "title": "一阶二阶系统的动态响应",
+          "summary": "能写出传递函数并判断系统阶次，分析阶跃响应曲线上的上升时间与超调量，说明阻尼比的影响。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 7,
+          "minutes": 75,
+          "prereqs": [
+            "测试系统的静态特性指标"
+          ]
+        },
+        {
+          "chapter": "第1章 测试系统的基本特性",
+          "title": "不失真测试的条件与判据",
+          "summary": "能说明幅频特性为常数、相频特性为线性的含义，判断给定系统在什么频段内可视为不失真测量。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5,
+          "minutes": 50,
+          "prereqs": [
+            "一阶二阶系统的动态响应"
+          ]
+        },
+        {
+          "chapter": "第2章 传感器的分类与选用",
+          "title": "传感器的灵敏度与线性度",
+          "summary": "能按被测参数选择传感器类型，判断量程与灵敏度是否匹配，说明灵敏度与分辨力之间的配合关系。",
+          "importance": 2,
+          "difficulty": 1,
+          "weight": 4,
+          "minutes": 30,
+          "prereqs": [
+            "测试系统的静态特性指标"
+          ]
+        },
+        {
+          "chapter": "第3章 电阻式传感器",
+          "title": "电阻应变片的工作原理与组桥",
+          "summary": "能说明应变效应的机理与灵敏系数的含义，按测量要求组半桥或全桥，判断电桥输出与应变的关系。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 8,
+          "minutes": 55,
+          "prereqs": []
+        },
+        {
+          "chapter": "第3章 电阻式传感器",
+          "title": "电桥的灵敏度与温度补偿",
+          "summary": "能分析单臂、半桥与全桥的灵敏度差别，判断温度引起的零点漂移，说明补偿片与差动接法的作用。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 7,
+          "minutes": 60,
+          "prereqs": [
+            "电阻应变片的工作原理与组桥"
+          ]
+        },
+        {
+          "chapter": "第4章 电感与电容式传感器",
+          "title": "自感式传感器的电感计算",
+          "summary": "能说明气隙变化引起电感变化的原理，判断传感器的灵敏度与非线性程度，选择合适的测量电路。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5,
+          "minutes": 50,
+          "prereqs": []
+        },
+        {
+          "chapter": "第4章 电感与电容式传感器",
+          "title": "差动变压器的输出特性",
+          "summary": "能画出差动变压器的输出特性曲线，判断零点残余电压产生的原因与消除方法，说明相敏检波的作用。",
+          "importance": 2,
+          "difficulty": 3,
+          "weight": 5,
+          "minutes": 65,
+          "prereqs": [
+            "自感式传感器的电感计算"
+          ]
+        },
+        {
+          "chapter": "第4章 电感与电容式传感器",
+          "title": "电容式传感器的三种类型",
+          "summary": "能区分变极距、变面积与变介质型电容传感器的特性，判断各自的灵敏度高低与适用测量范围。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5,
+          "minutes": 45,
+          "prereqs": []
+        },
+        {
+          "chapter": "第5章 压电与磁电式传感器",
+          "title": "压电效应与压电传感器的等效电路",
+          "summary": "能说明纵向与横向压电效应的方向关系，判断测量电路应选电压放大器还是电荷放大器，解释电缆电容的影响。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 8,
+          "minutes": 90,
+          "prereqs": []
+        },
+        {
+          "chapter": "第5章 压电与磁电式传感器",
+          "title": "磁电式传感器的感应电动势",
+          "summary": "能由电磁感应定律写出输出电动势与振动速度的关系，判断其适用测量的物理量，说明频率下限的成因。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 4,
+          "minutes": 25,
+          "prereqs": [
+            "压电效应与压电传感器的等效电路"
+          ]
+        },
+        {
+          "chapter": "第6章 光电与热电式传感器",
+          "title": "光电效应与光电器件的选用",
+          "summary": "能区分外光电效应与内光电效应，判断光敏电阻、光电二极管与光电池的适用场合与输出特性。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5,
+          "minutes": 50,
+          "prereqs": []
+        },
+        {
+          "chapter": "第6章 光电与热电式传感器",
+          "title": "热电偶的中间导体定律",
+          "summary": "能说明热电偶测温的基本原理与三条基本定律，判断冷端温度变化对测量的影响及常用补偿方法。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 5,
+          "minutes": 30,
+          "prereqs": []
+        },
+        {
+          "chapter": "第7章 信号调理与转换电路",
+          "title": "测量电桥的调制与解调",
+          "summary": "能说明载波调制的作用与解调过程，判断相敏检波器如何辨别被测量的方向，画出调幅波的包络。",
+          "importance": 1,
+          "difficulty": 2,
+          "weight": 4,
+          "minutes": 40,
+          "prereqs": []
+        },
+        {
+          "chapter": "第7章 信号调理与转换电路",
+          "title": "滤波器类型与截止频率",
+          "summary": "能区分低通、高通、带通与带阻滤波器的幅频特性，判断截止频率与带宽，选择合适的滤波方案。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5,
+          "minutes": 45,
+          "prereqs": []
+        },
+        {
+          "chapter": "第8章 信号的描述与分析",
+          "title": "信号的频谱分析与采样定理",
+          "summary": "能把周期信号分解为谐波叠加，判断采样频率是否满足要求，说明频混现象产生的原因与避免方法。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 7,
+          "minutes": 80,
+          "prereqs": []
+        },
+        {
+          "chapter": "第9章 测试系统的抗干扰与标定",
+          "title": "干扰的耦合途径与抑制",
+          "summary": "能区分静电耦合、电磁耦合与公共阻抗耦合，判断屏蔽、接地与隔离措施各自的作用与适用条件。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 4,
+          "minutes": 25,
+          "prereqs": []
+        },
+        {
+          "chapter": "第9章 测试系统的抗干扰与标定",
+          "title": "传感器标定与误差修正方法",
+          "summary": "能说明静态标定的步骤与标定曲线的用途，判断系统误差与随机误差的来源，选择相应的修正方法。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 7,
+          "minutes": 55,
+          "prereqs": [
+            "传感器的灵敏度与线性度"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "控制工程基础",
+      "points": [
+        {
+          "chapter": "第1章 绪论与控制系统的基本概念",
+          "title": "开环与闭环控制的结构差别",
+          "summary": "能画出两种控制方式的方框图，判断反馈环节的有无，说明闭环控制精度高但存在稳定性问题的原因。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 5,
+          "minutes": 25,
+          "prereqs": []
+        },
+        {
+          "chapter": "第1章 绪论与控制系统的基本概念",
+          "title": "对控制系统性能的基本要求",
+          "summary": "能从稳定性、快速性与准确性三方面评价系统，判断具体指标属于哪一类性能要求并说明其含义。",
+          "importance": 2,
+          "difficulty": 1,
+          "weight": 5,
+          "minutes": 25,
+          "prereqs": [
+            "开环与闭环控制的结构差别"
+          ]
+        },
+        {
+          "chapter": "第2章 控制系统的数学模型",
+          "title": "列写系统微分方程的步骤",
+          "summary": "能按元件物理定律列写微分方程并消去中间变量，判断方程的阶次，完成非线性环节的线性化处理。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5,
+          "minutes": 55,
+          "prereqs": []
+        },
+        {
+          "chapter": "第2章 控制系统的数学模型",
+          "title": "传递函数的定义与典型环节",
+          "summary": "能写出传递函数的定义与零初始条件，识别比例、积分、微分与惯性等典型环节，判断环节串并联的等效。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 7,
+          "minutes": 50,
+          "prereqs": [
+            "列写系统微分方程的步骤"
+          ]
+        },
+        {
+          "chapter": "第2章 控制系统的数学模型",
+          "title": "结构图的等效变换与化简",
+          "summary": "能完成串联、并联与反馈连接的等效变换，处理交叉反馈的移动规则，求取系统的闭环传递函数。",
+          "importance": 2,
+          "difficulty": 3,
+          "weight": 5,
+          "minutes": 65,
+          "prereqs": [
+            "传递函数的定义与典型环节"
+          ]
+        },
+        {
+          "chapter": "第2章 控制系统的数学模型",
+          "title": "梅森增益公式求闭环传递函数",
+          "summary": "能找出前向通道与单独回路，判断哪些回路互不接触，用梅森增益公式写出系统的总传递函数。",
+          "importance": 2,
+          "difficulty": 3,
+          "weight": 7,
+          "minutes": 80,
+          "prereqs": [
+            "结构图的等效变换与化简"
+          ]
+        },
+        {
+          "chapter": "第3章 拉普拉斯变换与传递函数",
+          "title": "拉氏变换与反变换的常用性质",
+          "summary": "能查表求常用函数的拉氏变换，用部分分式展开求反变换，判断初值定理与终值定理的适用条件。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 4,
+          "minutes": 30,
+          "prereqs": []
+        },
+        {
+          "chapter": "第4章 系统的时域响应分析",
+          "title": "一阶系统的阶跃响应与时间常数",
+          "summary": "能写出单位阶跃响应表达式，判断时间常数与调节时间的关系，由响应曲线反推系统的参数。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 6,
+          "minutes": 55,
+          "prereqs": [
+            "传递函数的定义与典型环节"
+          ]
+        },
+        {
+          "chapter": "第4章 系统的时域响应分析",
+          "title": "二阶系统的阻尼比与性能指标",
+          "summary": "能由特征参数判断系统的阻尼状态，计算超调量与调节时间，分析阻尼比变化对响应曲线的影响。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 7,
+          "minutes": 80,
+          "prereqs": [
+            "一阶系统的阶跃响应与时间常数"
+          ]
+        },
+        {
+          "chapter": "第4章 系统的时域响应分析",
+          "title": "系统稳定性与闭环极点分布",
+          "summary": "能由闭环特征根在复平面上的位置判断稳定性，说明主导极点法的适用前提，解释稳定的充要条件。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 6,
+          "minutes": 50,
+          "prereqs": [
+            "二阶系统的阻尼比与性能指标"
+          ]
+        },
+        {
+          "chapter": "第5章 系统的频率特性分析",
+          "title": "频率特性的定义与奈氏图绘制",
+          "summary": "能写出频率特性的三种表示形式，由传递函数绘制奈氏图，判断曲线与坐标轴的交点及所在象限。",
+          "importance": 2,
+          "difficulty": 3,
+          "weight": 5,
+          "minutes": 60,
+          "prereqs": []
+        },
+        {
+          "chapter": "第5章 系统的频率特性分析",
+          "title": "伯德图的绘制与渐近线近似",
+          "summary": "能把典型环节的伯德图叠加成系统开环伯德图，判断转折频率处的斜率变化与相频特性的走向。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 6,
+          "minutes": 55,
+          "prereqs": [
+            "频率特性的定义与奈氏图绘制"
+          ]
+        },
+        {
+          "chapter": "第5章 系统的频率特性分析",
+          "title": "频域性能指标与时域指标关系",
+          "summary": "能读出谐振峰值、带宽与相角裕量，判断系统的快速性与相对稳定性，说明两类指标的对应趋势。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5,
+          "minutes": 60,
+          "prereqs": [
+            "伯德图的绘制与渐近线近似"
+          ]
+        },
+        {
+          "chapter": "第6章 系统的稳定性分析",
+          "title": "劳斯判据判断系统稳定性",
+          "summary": "能列出劳斯表并判断第一列的符号变化次数，处理首列为零与全零行的特殊情况，确定参数的稳定范围。",
+          "importance": 3,
+          "difficulty": 1,
+          "weight": 7,
+          "minutes": 25,
+          "prereqs": [
+            "系统稳定性与闭环极点分布"
+          ]
+        },
+        {
+          "chapter": "第6章 系统的稳定性分析",
+          "title": "奈奎斯特稳定判据的应用",
+          "summary": "能判断开环奈氏曲线包围临界点的圈数，结合开环右极点个数确定闭环稳定性，正确补画半闭合曲线。",
+          "importance": 2,
+          "difficulty": 3,
+          "weight": 5,
+          "minutes": 70,
+          "prereqs": [
+            "频率特性的定义与奈氏图绘制"
+          ]
+        },
+        {
+          "chapter": "第6章 系统的稳定性分析",
+          "title": "稳定裕度的物理意义与求取",
+          "summary": "能在伯德图上量取相角裕量与幅值裕量，判断系统的相对稳定性，说明裕量大小与阶跃响应的对应关系。",
+          "importance": 1,
+          "difficulty": 2,
+          "weight": 5,
+          "minutes": 50,
+          "prereqs": [
+            "奈奎斯特稳定判据的应用"
+          ]
+        },
+        {
+          "chapter": "第7章 系统的误差分析与计算",
+          "title": "稳态误差与系统型别的关系",
+          "summary": "能判断系统的型别与输入信号形式，求出给定输入作用下的稳态误差，说明误差与开环增益的关系。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 6,
+          "minutes": 50,
+          "prereqs": [
+            "系统稳定性与闭环极点分布"
+          ]
+        },
+        {
+          "chapter": "第8章 系统的综合与校正",
+          "title": "串联校正装置的类型与作用",
+          "summary": "能比较超前、滞后与滞后超前校正的频率特性，按性能要求选择校正方式，说明校正装置对系统的影响。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 4,
+          "minutes": 30,
+          "prereqs": [
+            "稳态误差与系统型别的关系"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "机电传动控制",
+      "points": [
+        {
+          "chapter": "第1章 机电传动系统的动力学基础",
+          "title": "机电传动系统的运动方程式",
+          "summary": "能写出单轴与多轴系统的运动方程式，判断系统处于加速、减速还是匀速状态，说明动态转矩的方向。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 6,
+          "minutes": 55,
+          "prereqs": []
+        },
+        {
+          "chapter": "第1章 机电传动系统的动力学基础",
+          "title": "负载转矩与飞轮转矩的折算",
+          "summary": "能按功率守恒与动能守恒把负载转矩和飞轮转矩折算到电动机轴上，判断折算前后的等效关系。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5,
+          "minutes": 50,
+          "prereqs": [
+            "机电传动系统的运动方程式"
+          ]
+        },
+        {
+          "chapter": "第1章 机电传动系统的动力学基础",
+          "title": "系统稳定运行的判断条件",
+          "summary": "能画出电动机机械特性与负载特性曲线，判断交点是否为稳定工作点，写出稳定运行的判据。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 5,
+          "minutes": 25,
+          "prereqs": [
+            "机电传动系统的运动方程式"
+          ]
+        },
+        {
+          "chapter": "第2章 直流电动机的工作原理与特性",
+          "title": "直流电动机的电枢反应与机械特性",
+          "summary": "能说明电枢反应对气隙磁场的影响，写出转速与转矩的关系式，判断机械特性的硬度与适用场合。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 7,
+          "minutes": 55,
+          "prereqs": []
+        },
+        {
+          "chapter": "第2章 直流电动机的工作原理与特性",
+          "title": "直流电动机的人为机械特性",
+          "summary": "能分析串电阻、降压与弱磁时机械特性的变化，判断调速方向与调速范围，说明各方法的适用场合。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 6,
+          "minutes": 50,
+          "prereqs": [
+            "直流电动机的电枢反应与机械特性"
+          ]
+        },
+        {
+          "chapter": "第3章 交流电动机的工作原理与特性",
+          "title": "三相异步电动机的转差率与等效电路",
+          "summary": "能由同步转速与实际转速求转差率，画出等效电路并判断转子参数的折算关系，说明功率传递过程。",
+          "importance": 2,
+          "difficulty": 3,
+          "weight": 7,
+          "minutes": 85,
+          "prereqs": []
+        },
+        {
+          "chapter": "第3章 交流电动机的工作原理与特性",
+          "title": "异步电动机的功率与转矩关系",
+          "summary": "能写出电磁转矩与转差率的关系式，判断最大转矩对应的转差率，分析电压下降对转矩的影响。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 6,
+          "minutes": 50,
+          "prereqs": [
+            "三相异步电动机的转差率与等效电路"
+          ]
+        },
+        {
+          "chapter": "第4章 电动机的起动制动与调速",
+          "title": "三相笼型电动机的起动方法",
+          "summary": "能比较直接起动、星三角起动与自耦降压起动的特点，判断起动电流与起动转矩的变化幅度。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 6,
+          "minutes": 60,
+          "prereqs": [
+            "三相异步电动机的转差率与等效电路"
+          ]
+        },
+        {
+          "chapter": "第4章 电动机的起动制动与调速",
+          "title": "异步电动机的制动方式",
+          "summary": "能区分能耗制动、反接制动与回馈制动的实现方法，判断制动时的转矩方向与能量流向，说明各自适用场合。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 4,
+          "minutes": 20,
+          "prereqs": [
+            "三相笼型电动机的起动方法"
+          ]
+        },
+        {
+          "chapter": "第4章 电动机的起动制动与调速",
+          "title": "变极变频与转子串阻调速",
+          "summary": "能说明变极、变频与转子串电阻调速的原理，判断各方法的调速平滑性与经济性，选择合适的方案。",
+          "importance": 2,
+          "difficulty": 3,
+          "weight": 5,
+          "minutes": 65,
+          "prereqs": [
+            "异步电动机的制动方式"
+          ]
+        },
+        {
+          "chapter": "第5章 常用低压电器",
+          "title": "接触器与继电器的功能区别",
+          "summary": "能说出接触器与继电器在触点容量、控制对象上的差别，判断元件在控制线路中的用途并正确选用。",
+          "importance": 2,
+          "difficulty": 1,
+          "weight": 4,
+          "minutes": 25,
+          "prereqs": []
+        },
+        {
+          "chapter": "第5章 常用低压电器",
+          "title": "熔断器与热继电器的选择",
+          "summary": "能区分短路保护与过载保护的作用，按电动机额定电流判断熔体与热元件的整定原则和动作顺序。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 4,
+          "minutes": 25,
+          "prereqs": [
+            "接触器与继电器的功能区别"
+          ]
+        },
+        {
+          "chapter": "第6章 继电器接触器控制线路",
+          "title": "点动与自锁控制线路分析",
+          "summary": "能画出点动与自锁线路并说明自锁触点的作用，判断线路能否长期运行，分析停止按钮的接法。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 6,
+          "minutes": 50,
+          "prereqs": [
+            "接触器与继电器的功能区别"
+          ]
+        },
+        {
+          "chapter": "第6章 继电器接触器控制线路",
+          "title": "正反转互锁与行程控制线路",
+          "summary": "能说明电气互锁与机械互锁的必要性，画出正反转与行程控制线路，判断误操作时线路的保护作用。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 6,
+          "minutes": 50,
+          "prereqs": [
+            "点动与自锁控制线路分析"
+          ]
+        },
+        {
+          "chapter": "第7章 直流调速系统",
+          "title": "晶闸管直流调压调速原理",
+          "summary": "能说明晶闸管触发角与输出直流电压的关系，判断开环与闭环调速系统的静差率差别及反馈的作用。",
+          "importance": 2,
+          "difficulty": 3,
+          "weight": 6,
+          "minutes": 70,
+          "prereqs": []
+        },
+        {
+          "chapter": "第8章 交流变频调速系统",
+          "title": "变频器的调速原理与特性",
+          "summary": "能说明变压变频调速的恒转矩与恒功率区域，判断基频以下与基频以上调速的磁通控制方式。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 6,
+          "minutes": 70,
+          "prereqs": [
+            "晶闸管直流调压调速原理"
+          ]
+        },
+        {
+          "chapter": "第9章 步进电动机与伺服系统",
+          "title": "步进电动机的步距角与驱动",
+          "summary": "能由转子齿数与通电方式计算步距角，判断单三拍、双三拍与六拍的工作特点及失步的原因。",
+          "importance": 2,
+          "difficulty": 1,
+          "weight": 5,
+          "minutes": 25,
+          "prereqs": []
+        },
+        {
+          "chapter": "第9章 步进电动机与伺服系统",
+          "title": "伺服系统的组成与跟随性能",
+          "summary": "能说出伺服系统检测、比较与执行环节的作用，判断系统的跟随误差与动态响应指标之间的关系。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 6,
+          "minutes": 60,
+          "prereqs": [
+            "步进电动机的步距角与驱动"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "可编程序控制器",
+      "points": [
+        {
+          "chapter": "第1章 PLC的组成与工作原理",
+          "title": "PLC的扫描工作方式与响应",
+          "summary": "能说明输入采样、程序执行与输出刷新三个阶段的工作内容，判断扫描周期对输入信号响应时间的影响。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 7,
+          "minutes": 50,
+          "prereqs": []
+        },
+        {
+          "chapter": "第1章 PLC的组成与工作原理",
+          "title": "输入输出映像区的刷新过程",
+          "summary": "能解释映像区与物理端子之间的关系，判断程序执行中使用的是哪一次采样得到的数据及原因。",
+          "importance": 2,
+          "difficulty": 1,
+          "weight": 5,
+          "minutes": 25,
+          "prereqs": [
+            "PLC的扫描工作方式与响应"
+          ]
+        },
+        {
+          "chapter": "第2章 PLC的硬件配置与I/O资源",
+          "title": "PLC的I/O点数分配与接线",
+          "summary": "能按输入输出设备清单估算点数并留出余量，判断源型与漏型接线的差别，编制端子分配表。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5,
+          "minutes": 55,
+          "prereqs": [
+            "PLC的扫描工作方式与响应"
+          ]
+        },
+        {
+          "chapter": "第2章 PLC的硬件配置与I/O资源",
+          "title": "软元件种类与寻址方式",
+          "summary": "能区分输入继电器、输出继电器、辅助继电器与数据寄存器，判断位寻址与字节寻址的书写形式。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 5,
+          "minutes": 30,
+          "prereqs": [
+            "PLC的I/O点数分配与接线"
+          ]
+        },
+        {
+          "chapter": "第3章 基本逻辑指令与梯形图",
+          "title": "梯形图与指令表的对应关系",
+          "summary": "能把梯形图逐行转换为指令表，判断指令的操作对象与执行顺序，说明梯形图从左到右的执行规则。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 7,
+          "minutes": 50,
+          "prereqs": []
+        },
+        {
+          "chapter": "第3章 基本逻辑指令与梯形图",
+          "title": "触点串并联的等效变换",
+          "summary": "能用逻辑代数化简触点网络，判断变换前后逻辑功能是否相同，说明梯形图化简的实用原则。",
+          "importance": 2,
+          "difficulty": 1,
+          "weight": 5,
+          "minutes": 35,
+          "prereqs": [
+            "梯形图与指令表的对应关系"
+          ]
+        },
+        {
+          "chapter": "第3章 基本逻辑指令与梯形图",
+          "title": "置位复位与边沿触发指令",
+          "summary": "能区分置位复位与普通线圈的动作差别，判断上升沿与下降沿指令的触发时刻及使用时的注意点。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5,
+          "minutes": 50,
+          "prereqs": [
+            "梯形图与指令表的对应关系"
+          ]
+        },
+        {
+          "chapter": "第4章 定时器与计数器的应用",
+          "title": "接通延时定时器的时序分析",
+          "summary": "能写出定时器设定值与实际延时时间的关系，画出触点动作时序图，判断定时器复位后的重新计时过程。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 7,
+          "minutes": 70,
+          "prereqs": []
+        },
+        {
+          "chapter": "第4章 定时器与计数器的应用",
+          "title": "计数器的复位与扩展应用",
+          "summary": "能设置计数器设定值并判断触点动作时刻，用多个计数器级联扩大计数范围，说明掉电保持的作用。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5,
+          "minutes": 50,
+          "prereqs": [
+            "接通延时定时器的时序分析"
+          ]
+        },
+        {
+          "chapter": "第5章 数据处理与运算指令",
+          "title": "数据传送与比较指令的应用",
+          "summary": "能用传送指令完成数据初始化，判断比较指令触点导通的条件，实现数值范围判断与报警输出。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5,
+          "minutes": 50,
+          "prereqs": []
+        },
+        {
+          "chapter": "第5章 数据处理与运算指令",
+          "title": "移位寄存器指令的实现",
+          "summary": "能用移位指令实现流水灯与顺序动作，判断移位方向与移位位数的设置方法，说明移位溢出的处理。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 4,
+          "minutes": 35,
+          "prereqs": [
+            "数据传送与比较指令的应用"
+          ]
+        },
+        {
+          "chapter": "第6章 顺序控制与状态转移图",
+          "title": "顺序功能图的绘制规则",
+          "summary": "能把工艺流程分解为步、转换条件与动作，判断步的划分是否合理，画出单序列与选择序列的顺序功能图。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 7,
+          "minutes": 60,
+          "prereqs": []
+        },
+        {
+          "chapter": "第6章 顺序控制与状态转移图",
+          "title": "步进指令实现顺序控制",
+          "summary": "能用步进指令把顺序功能图转换为梯形图，判断转换条件与步的启动停止关系，正确处理并行分支。",
+          "importance": 2,
+          "difficulty": 3,
+          "weight": 6,
+          "minutes": 65,
+          "prereqs": [
+            "顺序功能图的绘制规则"
+          ]
+        },
+        {
+          "chapter": "第7章 程序结构与子程序调用",
+          "title": "主程序与子程序的调用关系",
+          "summary": "能说明主程序、子程序与中断程序的执行顺序，判断子程序调用时的参数传递方式与嵌套层数限制。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5,
+          "minutes": 55,
+          "prereqs": []
+        },
+        {
+          "chapter": "第8章 通信与网络配置",
+          "title": "PLC与上位机的通信方式",
+          "summary": "能区分串口通信与以太网通信的配置差别，判断站号、波特率与数据格式的设置要求及常见故障。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 4,
+          "minutes": 25,
+          "prereqs": []
+        },
+        {
+          "chapter": "第9章 系统设计与调试方法",
+          "title": "控制系统的I/O分配与流程",
+          "summary": "能根据工艺要求画出控制系统框图与流程图，编制I/O分配表，判断各执行元件的动作顺序与连锁关系。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 7,
+          "minutes": 65,
+          "prereqs": [
+            "软元件种类与寻址方式"
+          ]
+        },
+        {
+          "chapter": "第9章 系统设计与调试方法",
+          "title": "程序调试与故障排查方法",
+          "summary": "能用强制输入输出与状态监控定位故障，判断是硬件接线还是程序逻辑的问题，制定合理的排查顺序。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 6,
+          "minutes": 75,
+          "prereqs": [
+            "控制系统的I/O分配与流程"
+          ]
+        },
+        {
+          "chapter": "第9章 系统设计与调试方法",
+          "title": "梯形图程序的可靠性设计",
+          "summary": "能针对误操作、断电与互锁失效增加保护环节，判断程序中可能出现的竞争与双线圈输出问题。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5,
+          "minutes": 60,
+          "prereqs": [
+            "程序调试与故障排查方法"
+          ]
+        }
+      ]
+    }
+  ]
+}

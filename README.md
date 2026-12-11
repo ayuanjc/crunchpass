@@ -8,7 +8,7 @@
 
 离考试只剩几天时，帮你算清楚学哪些、放弃哪些，再把分数拿到手。
 
-`v0.2.0` · 网页版 + Windows 桌面版 · Apache-2.0
+`v0.2.2` · 网页版 + Windows 桌面版 · Apache-2.0
 
 </div>
 
@@ -25,6 +25,7 @@
 - [快速开始](#快速开始)
 - [接入大模型](#接入大模型)
 - [导入你的课程资料](#导入你的课程资料)
+- [课表服务（可选）](#课表服务一键读本人课表可选)
 - [部署](#部署)
 - [数据与隐私](#数据与隐私)
 - [算法说明](#算法说明)
@@ -50,21 +51,23 @@
 
 | 环节 | 做什么 | 实现要点 |
 |---|---|---|
-| 建课 | 写课程名，或导入课件（PDF / Word / Markdown / TXT），或导入**课程包**（课件文字 + 校本真题） | 文件只在本机解析；中文 PDF 用 pdf.js + CMap |
-| 考点图谱 | AI 梳理 12～36 个考点：章节、占分权重、难度、学习耗时、**前置依赖** | 清单 / 思维导图 / 前置依赖图三种视图；可调星级、增删考点 |
+| 选课 / 建课 | 按「学院 → 专业 → 课程」选课：**内置 823 门课、15,093 个考点**，带 ✓ 的课不用调用模型、不填 Key 就能秒建；也可以写课程名，或导入课件（PDF / Word / PowerPoint / Markdown / TXT）、**课程包**（课件文字 + 校本真题） | 考点库 `src/data/syllabus.json` 懒加载；文件只在本机解析；中文 PDF 用 pdf.js + CMap |
+| 读课表 | 把教务系统里的课表整段粘进来自动识别；或接自己部署的只读课表服务，一键读本人课表 | `src/lib/timetable.ts`、`src/lib/roster.ts` |
+| 考点图谱 | 内置课直接用考点库；其它课由 AI 梳理 12～36 个考点：章节、占分权重、难度、学习耗时、**前置依赖** | 清单 / 思维导图 / 前置依赖图三种视图；可调星级、增删考点 |
 | 考点表 CSV | 把考点图谱导出成 CSV，用 Excel 人工校对章节、占分、学习分钟和前置依赖，再导回来 | 导回时同名考点的掌握度会保留；`src/lib/pointsCsv.ts` |
 | 10 题诊断 | 优先考"枢纽考点"（被依赖最多）和高分值考点，难度 3:5:2 | 有校本真题时优先用真题 |
-| 掌握度 | **简化 IRT**：答对难题涨得多、答错简单题跌得多；只显示掌握度，**不预测分数** | `src/lib/engine.ts` `applyResults` |
+| 掌握度 | **贝叶斯后验更新**（考虑猜对率和随难度变化的失误率）：答对难题涨得多、答错简单题跌得多；只显示掌握度，**不预测分数** | `src/lib/engine.ts` `bktPosterior` / `applyResults` |
 | 复习计划 | **带预算的取舍**：每天只排 80% 时间；按「占分 × 可提升掌握度 ÷ 耗时」贪心选；前置先学；第 1/3/7 天回访；放不下的进**放弃清单**；做完的任务自动打勾 | 确定性算法；`buildPlan` |
 | 目标档位 | 「稳过保底」（目标掌握度 75%）或「高分冲刺」（88%） | 可随时切换后重算计划 |
 | 放弃清单 | 每项写明"占卷面 x%、要花 y% 时间"；可「强行加入计划」，先模拟会挤掉谁、覆盖分值掉多少 | `simulateForce` |
 | 引导学习 | 按计划自动带到下一个考点（前置没过关就先学前置）；讲义 + 图解 + 例题 + 易错点 + 速记，学完 3 道过关题 | |
-| AI 图解 | **受控模板**：模型只输出 JSON 参数，前端转成图，渲染不会崩；9 种模板（分步、树/图、对比、状态机、曲线、层级、时间轴、流程/决策、时序） | `src/lib/diagram.ts`；Mermaid 渲染失败可一键让 AI 修复 |
-| 模拟卷 | 可配题型和分值；**答案自校验**：独立盲解 + 选项真值互斥，不通过的重出一次，仍不通过标"答案存疑"；交卷自动批改并点评 | 主观题按要点打分 |
+| AI 图解 | **受控模板**：模型只输出 JSON 参数，前端转成图，渲染不会崩；9 种模板（分步、树/图、对比、状态机、曲线、层级、时间轴、流程/决策、时序）；可下载 PNG / SVG | `src/lib/diagram.ts`、`src/lib/png.ts`；Mermaid 渲染失败可一键让 AI 修复 |
+| 模拟卷 | 可配题型和分值，带「完整期末卷」和「考前 15 分钟速刷」两个预设；**答案自校验**：独立盲解 + 选项真值互斥，不通过的重出一次，仍不通过标"答案存疑"；交卷自动批改并点评 | 主观题按要点打分 |
 | 错题本 | 自动收集；重练连续两次做对就移出；任何题都可以"报错" | 被报错的题不计入掌握度 |
 | 问 AI | 任何页面右下角都能打开；自动带上你正在学的考点和选中的文字；回答基于课程资料并标注出处 | 本地 BM25 检索（中文二元切分），不需要向量模型 |
 | 新手引导 | 首次打开有 3 页引导；每页第一次进入有一句说明；课程页顶部总提示"下一步做什么" | 「使用说明」页可以重看引导 |
 | 课程备份 | 整门课导出成 `.json`，换电脑或分享给同学后「导入课程备份」 | |
+| 作答日志 | 每次作答都留记录，可在「资料与设置」导出 CSV 做分析 | `src/lib/logCsv.ts`（含公式注入防护） |
 | 演示模式 | 内置《数据结构》示例课程，不需要 API Key、不联网，就能把全流程走一遍 | `src/lib/mock.ts`、`src/lib/demoCourse.ts` |
 
 ## 界面预览
@@ -81,7 +84,7 @@
 
 课程页顶部的标签按顺序编了号，跟着走即可：
 
-1. **考点**：看 AI 梳理出的考点图谱，不准的地方调星级、删改，或导出 CSV 精修。
+1. **考点**：看考点图谱（内置考点库或 AI 梳理），不准的地方调星级、删改，或导出 CSV 精修。
 2. **诊断**：做 10 道诊断题（3～5 分钟），测出薄弱点。
 3. **计划**：选目标档位，生成每天的复习计划和放弃清单。
 4. **学习**：按计划逐个考点学，学完做 3 道过关题。
@@ -128,7 +131,7 @@ npm run dev          # 开发模式，浏览器打开 http://localhost:5173
 
 ### 课件文件
 
-在「新建突击课程」或课程里的「资料与设置」导入 **PDF / Word（.docx）/ Markdown / TXT**。文件在本机解析，不上传。导入后课件文字进入本课程的检索库，讲解、出题、答疑都会参考并标注出处。
+在「新建突击课程」或课程里的「资料与设置」导入 **PDF / Word（.docx）/ PowerPoint（.pptx）/ Markdown / TXT**。文件在本机解析，不上传。导入后课件文字进入本课程的检索库，讲解、出题、答疑都会参考并标注出处。
 
 只有页面图片、没有文字的课件，需要先用 OCR 转成文字。
 
@@ -149,6 +152,17 @@ npm run dev          # 开发模式，浏览器打开 http://localhost:5173
 
 - 模板：[docs/考点表模板-数据结构.csv](docs/考点表模板-数据结构.csv)
 - 导回时同名考点的掌握度会保留，复习计划需要重新生成。
+
+## 课表服务（一键读本人课表，可选）
+
+不想手动粘课表，可以自己搭一个只读的课表服务：
+
+```bash
+ROSTER_TOKEN='自己定一个随机串' PORT=8791 node server/roster-service.mjs
+```
+
+然后在应用「设置 → 课表服务」里填地址与口令，新建课程页就会出现「读取我的课表」。
+接口契约、nginx 反代、从已有采集结果生成数据文件的做法见 [docs/roster-service.md](docs/roster-service.md)。
 
 ## 部署
 
@@ -187,16 +201,18 @@ PORT=8080 node server/server.mjs     # 或 npm run serve（默认端口 8080）
 
 ## 数据与隐私
 
-- 课程数据存在本机浏览器的 IndexedDB，设置存在 localStorage；桌面版的 API Key 用系统加密存储。
+- 课程数据存在本机浏览器的 IndexedDB，设置存在 localStorage；桌面版的 API Key 用系统加密存储。免安装版把数据放在 exe 旁边的 `ZhisheAI-data` 文件夹（不可写时回落到系统默认目录）。
 - 课件在本机解析，不会上传到任何服务器。发给大模型的只有生成讲解、出题、答疑所需的文字片段，发往你在「设置」里选的服务商。
 - 自带的网页服务器只做转发，不保存、不记录 Key。
 - 换电脑时，用「资料与设置」里的「导出课程备份」带走数据。
 
 ## 算法说明
 
-- **掌握度**（`applyResults`）：简化 IRT，按题目难度调整涨跌幅度；只显示掌握度，不把它换算成"预测分数"。
+- **掌握度**（`bktPosterior` / `applyResults`）：按贝叶斯后验更新，猜对率取 0.25，失误率随题目难度在 0.02～0.4 之间变化，再按作答次数衰减步长；标了「答案存疑」的题不参与更新；只显示掌握度，不把它换算成"预测分数"。`npm run selftest` 守着这套公式的关键数值。
 - **复习排期**（`buildPlan`）：每天只排可用时间的 80%，留 20% 缓冲；按「占分 × 可提升掌握度 ÷ 耗时」贪心选考点，保证前置先学；在第 1/3/7 天安排回访，另含模拟卷和考前回顾；排不下的进放弃清单。
 - **强行加入**（`simulateForce`）：先模拟加入后会挤掉哪些考点、覆盖分值变化多少，再让你决定。
+
+### 仿真实验
 
 仿真对比实验（本系统 vs 按章节顺序 vs 平均分配）可以一键复现：
 
@@ -215,9 +231,9 @@ crunchpass/
 │  ├─ styles.css
 │  ├─ pages/
 │  │  ├─ Home.tsx              课程列表、示例课程、导入课程备份
-│  │  ├─ NewCourse.tsx         新建突击课程（考试日期、每天可用时间、目标档位、资料）
+│  │  ├─ NewCourse.tsx         新建突击课程（学院→专业→课程、读课表、考试日期、每天可用时间、目标档位、资料）
 │  │  ├─ Course.tsx            课程页框架与"下一步"提示
-│  │  ├─ Settings.tsx          模型服务商与 Key
+│  │  ├─ Settings.tsx          模型服务商与 Key、课表服务地址
 │  │  ├─ Help.tsx              使用说明与常见问题
 │  │  └─ tabs/                 总览、考点、诊断、计划、学习、模拟卷、图解、错题本、资料与设置
 │  ├─ components/
@@ -230,14 +246,21 @@ crunchpass/
 │  │  ├─ PageHint.tsx          每页首次进入的说明
 │  │  ├─ Ring.tsx              环形进度
 │  │  └─ ErrorBoundary.tsx
+│  ├─ data/syllabus.json       内置考点库：823 门课 / 15,093 考点（脚本生成，不要手改）
 │  └─ lib/
-│     ├─ engine.ts             判分、简化 IRT 掌握度、取舍排期、放弃清单、组卷选点
+│     ├─ engine.ts             判分、贝叶斯掌握度、取舍排期、放弃清单、组卷选点、作答日志
 │     ├─ ai.ts                 各环节提示词与输出校验（考点、出题、讲义、批改、图解、答案自校验）
 │     ├─ grading.ts            客观题与主观题批改汇总
 │     ├─ diagram.ts            受控图解模板 → Mermaid
 │     ├─ llm.ts                OpenAI 兼容接口调用（桌面主进程 / 服务器转发 / 直连）与服务商预设
 │     ├─ retrieval.ts          文本切块与 BM25 检索
-│     ├─ materials.ts          PDF / Word / Markdown / TXT 本地解析
+│     ├─ materials.ts          PDF / Word / PowerPoint / Markdown / TXT 本地解析
+│     ├─ catalog.ts            学院 / 专业 / 核心课目录（考点库的唯一源头）
+│     ├─ syllabus.ts           考点库查询与转换
+│     ├─ timetable.ts          课表文字解析
+│     ├─ roster.ts             课表服务客户端
+│     ├─ logCsv.ts             作答日志导出
+│     ├─ png.ts                图解与思维导图导出 PNG
 │     ├─ pack.ts               课程包导入
 │     ├─ pointsCsv.ts          考点表 CSV 导入导出
 │     ├─ store.ts              本地持久化（IndexedDB / localStorage / 系统加密）
@@ -249,12 +272,19 @@ crunchpass/
 ├─ electron/
 │  ├─ main.cjs                桌面壳：窗口、模型请求转发、Key 加密存储
 │  └─ preload.cjs             向页面暴露受限的桌面接口
-├─ server/server.mjs          网页版服务器：静态托管 + /api/llm 白名单转发
+├─ server/
+│  ├─ server.mjs              网页版服务器：静态托管 + /api/llm 白名单转发
+│  └─ roster-service.mjs      可选的只读课表服务（零依赖单文件）
 ├─ scripts/
+│  ├─ selftest.ts             算法自检（掌握度数值、考点与题库完整性）
 │  ├─ experiment.ts           排期仿真实验
-│  ├─ probe1.ts               排期引擎调试脚本
+│  ├─ extract-catalog.mjs     从 catalog.ts 抽出 data/catalog.json
+│  ├─ make-briefs.mjs         生成考点标注任务书
+│  ├─ merge-syllabus.mjs      校验并合并 data/gen/*.json → src/data/syllabus.json
+│  ├─ fix-names.mjs / coverage-check.mjs   课名修正与覆盖率核对
 │  └─ afterPack.cjs           打包后给 Windows exe 写入图标和版本信息
-├─ docs/                      课程包格式与示例、考点表模板、实验报告
+├─ data/                      考点库管线的中间产物（catalog.json、任务书、标注结果）
+├─ docs/                      课程包格式与示例、课表服务契约、考点表模板、实验报告
 ├─ build/                     应用图标
 └─ .github/workflows/release.yml
 ```
@@ -268,10 +298,17 @@ crunchpass/
 | `npm run preview` | 预览生产构建 |
 | `npm run serve` | 用自带服务器托管 `dist/` |
 | `npm run electron` | 构建后用 Electron 打开桌面版 |
-| `npm run dist:win` | 打 Windows 安装包（NSIS，x64） |
+| `npm run dist:win` | 打 Windows 安装包（NSIS，x64），产物 `release/ZhisheAI-Setup-<版本>.exe` |
 | `npm run dist:linux` | 打 Linux AppImage |
 | `npm run dist:win:linux` | 在 Linux 上交叉打 Windows 包（图标和版本信息由 `afterPack.cjs` 写入） |
+| `npm run selftest` | 算法自检；改掌握度公式或题库后必须跑 |
 | `npm run experiment` | 运行排期仿真实验 |
+| `npm run catalog` | 从 `src/lib/catalog.ts` 重新生成 `data/catalog.json` |
+| `npm run merge` / `npm run merge:check` | 重算内置考点库 / 只校验不写盘 |
+
+改完代码建议依次跑：`npx tsc --noEmit` → `npm run selftest` → `npm run build`。
+
+**两个容易踩的坑**：运行时依赖都放在 `devDependencies`（Vite 会全部打进 `dist/`），所以不要用 `npm ci --omit=dev`；`package.json` 里 `build.productName` 决定桌面版数据目录名，改它会让用户读不到原来的课程和 Key。
 
 **技术栈**：React 19、TypeScript、Vite、Electron；Mermaid（图解）、KaTeX（公式）、pdf.js 与 mammoth（课件解析）、marked + DOMPurify（Markdown 安全渲染）、idb-keyval（本地存储）。
 
@@ -311,6 +348,8 @@ crunchpass/
 - 只有图片、没有文字层的课件需要先 OCR。
 - Windows 安装包未做代码签名。
 - 排期实验是基于示例数据的确定性仿真，还没有和"让大模型直接排计划"做对比，也没有真实用户数据。
+- 内置考点库的章节名按公开教学大纲整理，没有对齐具体学校的教材和培养方案；考点的占分是相对权重，不是真实卷面分值。
+- 掌握度模型没有遗忘曲线，题目难度来自人工标注、尚未用作答数据校准。
 
 ## 许可与致谢
 

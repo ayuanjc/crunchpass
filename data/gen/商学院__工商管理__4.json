@@ -1,0 +1,188 @@
+{
+  "college": "商学院",
+  "major": "工商管理",
+  "batch": 4,
+  "courses": [
+    {
+      "name": "风险管理",
+      "points": [
+        {
+          "chapter": "第1章 风险管理导论",
+          "title": "风险的定义与不确定性区别",
+          "summary": "能说明风险是结果偏离预期且可估计概率的情形，区分可度量风险与不可度量的不确定性对决策的不同影响。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 5.7,
+          "minutes": 30,
+          "prereqs": []
+        },
+        {
+          "chapter": "第1章 风险管理导论",
+          "title": "风险管理的目标与基本流程",
+          "summary": "能按目标设定、风险识别、评估、应对、监控与报告描述管理流程，说明损失前目标与损失后目标的差别。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 6.9,
+          "minutes": 50,
+          "prereqs": []
+        },
+        {
+          "chapter": "第1章 风险管理导论",
+          "title": "企业风险管理的框架要素",
+          "summary": "能说明治理与文化、战略与目标设定、执行、审阅与修正、信息沟通与报告五要素如何构成闭环管理框架。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5.7,
+          "minutes": 50,
+          "prereqs": [
+            "风险管理的目标与基本流程"
+          ]
+        },
+        {
+          "chapter": "第2章 风险的识别",
+          "title": "风险识别的常用方法",
+          "summary": "能比较流程图法、财务报表法、现场调查与头脑风暴在识别完整性与成本上的差异，并选择合适组合使用。",
+          "importance": 3,
+          "difficulty": 1,
+          "weight": 6.9,
+          "minutes": 30,
+          "prereqs": []
+        },
+        {
+          "chapter": "第2章 风险的识别",
+          "title": "风险清单与风险地图的编制",
+          "summary": "能按业务环节列出风险事件、诱因与影响对象形成清单，再按可能性与影响把风险标注在风险地图上。",
+          "importance": 1,
+          "difficulty": 2,
+          "weight": 5.7,
+          "minutes": 45,
+          "prereqs": [
+            "风险识别的常用方法"
+          ]
+        },
+        {
+          "chapter": "第3章 风险评估与度量",
+          "title": "风险矩阵的定级方法",
+          "summary": "能设定可能性与影响的分级标准，用矩阵交叉定位风险等级，并指出主观分级带来的排序不一致问题。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 6.9,
+          "minutes": 50,
+          "prereqs": []
+        },
+        {
+          "chapter": "第3章 风险评估与度量",
+          "title": "期望损失与在险价值的含义",
+          "summary": "能由损失分布计算期望损失与给定置信水平下的在险价值，说明两者在反映尾部风险上的差别与局限。",
+          "importance": 2,
+          "difficulty": 3,
+          "weight": 6.9,
+          "minutes": 70,
+          "prereqs": [
+            "风险矩阵的定级方法"
+          ]
+        },
+        {
+          "chapter": "第3章 风险评估与度量",
+          "title": "压力测试与情景分析的应用",
+          "summary": "能设计极端但可能的情景并测算其对资本与现金流冲击，判断常规模型低估尾部损失的环节。",
+          "importance": 2,
+          "difficulty": 3,
+          "weight": 5.7,
+          "minutes": 70,
+          "prereqs": [
+            "期望损失与在险价值的含义"
+          ]
+        },
+        {
+          "chapter": "第4章 风险应对策略",
+          "title": "风险回避与风险转移的适用",
+          "summary": "能说明回避适用于损失频率与幅度均高且无管理优势的风险，比较保险与合同转移在成本与残余风险上的差异。",
+          "importance": 3,
+          "difficulty": 1,
+          "weight": 5.7,
+          "minutes": 30,
+          "prereqs": []
+        },
+        {
+          "chapter": "第4章 风险应对策略",
+          "title": "风险自留与损失融资安排",
+          "summary": "能判断主动自留与被动自留的形成原因，说明专用基金、自保公司与应急授信在吸收损失上的作用。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5.7,
+          "minutes": 45,
+          "prereqs": [
+            "风险回避与风险转移的适用"
+          ]
+        },
+        {
+          "chapter": "第5章 内部控制与合规",
+          "title": "内部控制的目标与要素",
+          "summary": "能说明内控在经营效率、财务可靠与合规三方面的目标，按五要素梳理控制活动并识别不相容职务未分离。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 6.9,
+          "minutes": 50,
+          "prereqs": []
+        },
+        {
+          "chapter": "第5章 内部控制与合规",
+          "title": "合规风险管理的关键环节",
+          "summary": "能说明合规义务识别、制度转化、培训执行与检查整改的闭环，判断合规缺陷演化为操作风险的路径。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 4.6,
+          "minutes": 30,
+          "prereqs": [
+            "内部控制的目标与要素"
+          ]
+        },
+        {
+          "chapter": "第6章 财务风险管理",
+          "title": "信用风险的识别与缓释",
+          "summary": "能从事前准入、事中监控与事后处置梳理信用风险控制，说明担保、抵质押与信用衍生工具的缓释机理。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 6.9,
+          "minutes": 50,
+          "prereqs": []
+        },
+        {
+          "chapter": "第6章 财务风险管理",
+          "title": "流动性风险的来源与监测",
+          "summary": "能区分融资流动性风险与市场流动性风险，说明期限错配、集中度与融资渠道单一如何放大支付危机。",
+          "importance": 2,
+          "difficulty": 3,
+          "weight": 5.7,
+          "minutes": 70,
+          "prereqs": [
+            "信用风险的识别与缓释"
+          ]
+        },
+        {
+          "chapter": "第7章 危机管理与业务连续性",
+          "title": "危机管理的阶段与响应机制",
+          "summary": "能按预防、准备、响应与恢复四阶段说明危机管理，分析预警信号识别与危机沟通对声誉修复的作用。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5.7,
+          "minutes": 50,
+          "prereqs": []
+        },
+        {
+          "chapter": "第7章 危机管理与业务连续性",
+          "title": "业务连续性计划的编制要点",
+          "summary": "能通过业务影响分析确定关键业务与恢复目标，编制应急响应、资源替代与演练改进方案并检验其可行性。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 8.4,
+          "minutes": 70,
+          "prereqs": [
+            "危机管理的阶段与响应机制"
+          ]
+        }
+      ]
+    }
+  ]
+}

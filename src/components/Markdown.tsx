@@ -7,6 +7,7 @@ import DOMPurify from 'dompurify';
 import 'katex/dist/katex.min.css';
 import { fixDiagram, fixMermaid } from '../lib/ai';
 import { CHART_COLORS, TEMPLATE_NAME, compareHtml, parseSpec, toMermaid } from '../lib/diagram';
+import { svgToPng } from '../lib/png';
 import { getSettings } from '../lib/store';
 import { errMsg } from '../lib/util';
 
@@ -138,7 +139,7 @@ function MermaidBlock({ code: initial, title, badge, legend }: { code: string; t
     }
   };
 
-  const download = () => {
+  const downloadSvg = () => {
     const blob = new Blob([svg], { type: 'image/svg+xml' });
     const a = document.createElement('a');
     const url = URL.createObjectURL(blob);
@@ -146,6 +147,15 @@ function MermaidBlock({ code: initial, title, badge, legend }: { code: string; t
     a.download = '图解.svg';
     a.click();
     setTimeout(() => URL.revokeObjectURL(url), 1000);
+  };
+
+  // 优先给 PNG：贴进笔记、Word、PPT 都不用再转格式
+  const downloadPng = async () => {
+    try {
+      await svgToPng(svg, '图解.png');
+    } catch {
+      downloadSvg(); // 转不了 PNG 也不能让用户空手
+    }
   };
 
   if (err)
@@ -167,7 +177,8 @@ function MermaidBlock({ code: initial, title, badge, legend }: { code: string; t
       <div className="mmd-svg" dangerouslySetInnerHTML={{ __html: svg }} />
       {legend}
       <figcaption>
-        <button className="link" onClick={download}>下载图片</button>
+        <button className="link" onClick={downloadPng}>下载 PNG</button>
+        <button className="link" onClick={downloadSvg}>下载 SVG</button>
       </figcaption>
     </figure>
   );

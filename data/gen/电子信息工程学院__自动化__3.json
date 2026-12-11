@@ -1,0 +1,604 @@
+{
+  "college": "电子信息工程学院",
+  "major": "自动化",
+  "batch": 3,
+  "courses": [
+    {
+      "name": "现代控制理论",
+      "points": [
+        {
+          "chapter": "第1章 控制系统的状态空间描述",
+          "title": "状态空间表达式与结构图对应",
+          "summary": "能把状态变量、输入输出关系写成一阶微分方程组与矩阵形式，并说明状态空间表达式与系统结构图的对应关系。",
+          "importance": 3,
+          "difficulty": 1,
+          "weight": 6.8,
+          "minutes": 40,
+          "prereqs": []
+        },
+        {
+          "chapter": "第1章 控制系统的状态空间描述",
+          "title": "由微分方程建立状态空间模型",
+          "summary": "能对高阶微分方程选取状态变量，写出伴随矩阵形式的状态方程与输出方程，并处理输入含导数项的情形。",
+          "importance": 2,
+          "difficulty": 3,
+          "weight": 6.7,
+          "minutes": 70,
+          "prereqs": []
+        },
+        {
+          "chapter": "第1章 控制系统的状态空间描述",
+          "title": "传递函数矩阵与相似变换",
+          "summary": "能由状态空间表达式求传递函数矩阵，理解状态变量选取不唯一以及相似变换下特征值保持不变的性质。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5.7,
+          "minutes": 60,
+          "prereqs": []
+        },
+        {
+          "chapter": "第2章 状态方程的求解",
+          "title": "矩阵指数与状态转移矩阵",
+          "summary": "能计算矩阵指数并说明其性质，用它把线性定常系统的零输入响应、零初态响应合成为完整的自由运动与受控运动。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 6.7,
+          "minutes": 65,
+          "prereqs": [
+            "状态空间表达式与结构图对应"
+          ]
+        },
+        {
+          "chapter": "第2章 状态方程的求解",
+          "title": "线性定常系统的时间响应",
+          "summary": "能在时域和频域两种途径下求取状态响应，比较拉普拉斯变换解法与直接积分法的适用条件与计算步骤。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5.7,
+          "minutes": 50,
+          "prereqs": [
+            "矩阵指数与状态转移矩阵"
+          ]
+        },
+        {
+          "chapter": "第2章 状态方程的求解",
+          "title": "离散系统的状态空间求解",
+          "summary": "能写出离散状态空间表达式，用递推法和z变换法求状态转移矩阵与输出序列，并说明采样周期对解的影响。",
+          "importance": 1,
+          "difficulty": 2,
+          "weight": 5.3,
+          "minutes": 60,
+          "prereqs": []
+        },
+        {
+          "chapter": "第3章 系统的能控性与能观性",
+          "title": "能控性判据与能观性判据",
+          "summary": "能构造能控性判别矩阵与能观性判别矩阵，用秩条件判定系统能控性与能观性，并解释判据的物理含义。",
+          "importance": 3,
+          "difficulty": 1,
+          "weight": 6.7,
+          "minutes": 40,
+          "prereqs": []
+        },
+        {
+          "chapter": "第3章 系统的能控性与能观性",
+          "title": "能控标准型与能观标准型",
+          "summary": "能把能控系统化为能控标准型、把能观系统化为能观标准型，并借助标准型直接读出传递函数分子分母系数。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5.7,
+          "minutes": 60,
+          "prereqs": [
+            "能控性判据与能观性判据"
+          ]
+        },
+        {
+          "chapter": "第3章 系统的能控性与能观性",
+          "title": "系统结构的规范分解",
+          "summary": "能按能控性与能观性把状态空间分解为四个子空间，说明不可控或不可观部分对传递函数与稳定性的影响。",
+          "importance": 1,
+          "difficulty": 2,
+          "weight": 4.3,
+          "minutes": 55,
+          "prereqs": [
+            "能控标准型与能观标准型"
+          ]
+        },
+        {
+          "chapter": "第4章 稳定性与李雅普诺夫方法",
+          "title": "李雅普诺夫第一法与第二法",
+          "summary": "能说明第一法通过线性化判断局部稳定性、第二法通过能量函数判断全局稳定性的思路，并写出正定条件。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 6.2,
+          "minutes": 45,
+          "prereqs": []
+        },
+        {
+          "chapter": "第4章 稳定性与李雅普诺夫方法",
+          "title": "线性系统的李雅普诺夫稳定性分析",
+          "summary": "能选取二次型函数并求解李雅普诺夫方程，由矩阵正定性判定平衡状态的渐近稳定性与稳定范围。",
+          "importance": 2,
+          "difficulty": 3,
+          "weight": 5.7,
+          "minutes": 60,
+          "prereqs": [
+            "李雅普诺夫第一法与第二法"
+          ]
+        },
+        {
+          "chapter": "第5章 线性定常系统的综合",
+          "title": "状态反馈与输出反馈的结构",
+          "summary": "能画出状态反馈与输出反馈的闭环结构，说明两种反馈对极点、能控性和能观性的不同影响。",
+          "importance": 2,
+          "difficulty": 1,
+          "weight": 6.2,
+          "minutes": 40,
+          "prereqs": [
+            "能控性判据与能观性判据"
+          ]
+        },
+        {
+          "chapter": "第5章 线性定常系统的综合",
+          "title": "极点配置与状态反馈设计",
+          "summary": "能按期望极点确定状态反馈增益矩阵，判断极点可任意配置的条件，并分析增益对稳态误差的影响。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 6.7,
+          "minutes": 65,
+          "prereqs": [
+            "状态反馈与输出反馈的结构"
+          ]
+        },
+        {
+          "chapter": "第6章 状态观测器设计",
+          "title": "全维状态观测器的构造",
+          "summary": "能构造全维状态观测器并写出误差方程，说明观测器极点选取与收敛速度、噪声敏感度之间的折中关系。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 6.2,
+          "minutes": 70,
+          "prereqs": [
+            "极点配置与状态反馈设计"
+          ]
+        },
+        {
+          "chapter": "第6章 状态观测器设计",
+          "title": "降维观测器与分离原理",
+          "summary": "能利用可测输出构造降维观测器，说明状态反馈与观测器可独立设计的分离原理及其适用前提。",
+          "importance": 2,
+          "difficulty": 3,
+          "weight": 5.3,
+          "minutes": 60,
+          "prereqs": [
+            "全维状态观测器的构造"
+          ]
+        },
+        {
+          "chapter": "第7章 最优控制初步",
+          "title": "二次型性能指标与加权矩阵",
+          "summary": "能写出二次型性能指标并说明状态加权矩阵与控制加权矩阵的作用，理解其对快速性与控制能量的权衡。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 5.3,
+          "minutes": 35,
+          "prereqs": []
+        },
+        {
+          "chapter": "第7章 最优控制初步",
+          "title": "线性二次型调节器的求解",
+          "summary": "能写出黎卡提方程并说明其稳态解的求法，由最优反馈增益构成闭环系统并分析闭环稳定性与鲁棒性。",
+          "importance": 1,
+          "difficulty": 3,
+          "weight": 4.8,
+          "minutes": 60,
+          "prereqs": [
+            "二次型性能指标与加权矩阵"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "人工智能与机器视觉",
+      "points": [
+        {
+          "chapter": "第1章 人工智能与机器视觉基础",
+          "title": "视觉系统的组成与工作流程",
+          "summary": "能描述光源、镜头、相机、采集卡与处理单元的配合关系，说明从取像到结果输出的完整信号与数据流程。",
+          "importance": 2,
+          "difficulty": 1,
+          "weight": 5.6,
+          "minutes": 35,
+          "prereqs": []
+        },
+        {
+          "chapter": "第1章 人工智能与机器视觉基础",
+          "title": "图像采样与量化表示",
+          "summary": "能说明采样与量化对空间分辨率和灰度级的影响，计算图像数据量与存储开销，判断采样不足引起的失真。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 5.1,
+          "minutes": 30,
+          "prereqs": []
+        },
+        {
+          "chapter": "第2章 数字图像处理基础",
+          "title": "直方图均衡与灰度变换",
+          "summary": "能统计图像直方图并做均衡化处理，比较线性拉伸、对数变换与伽马变换对对比度和亮度的改善效果。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 6.5,
+          "minutes": 50,
+          "prereqs": [
+            "图像采样与量化表示"
+          ]
+        },
+        {
+          "chapter": "第2章 数字图像处理基础",
+          "title": "空间域平滑与锐化滤波",
+          "summary": "能设计均值、中值与高斯模板实现平滑，用拉普拉斯和梯度模板实现锐化，说明模板尺寸与噪声抑制的关系。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 6.5,
+          "minutes": 55,
+          "prereqs": []
+        },
+        {
+          "chapter": "第2章 数字图像处理基础",
+          "title": "频域滤波与傅里叶变换",
+          "summary": "能对图像做二维傅里叶变换，识别低频与高频分量对应的图像内容，用理想、巴特沃斯滤波器完成低通与高通处理。",
+          "importance": 1,
+          "difficulty": 3,
+          "weight": 5.6,
+          "minutes": 60,
+          "prereqs": [
+            "空间域平滑与锐化滤波"
+          ]
+        },
+        {
+          "chapter": "第3章 图像特征与边缘检测",
+          "title": "梯度算子与边缘检测",
+          "summary": "能用Roberts、Sobel与Canny算子提取边缘，说明双阈值判定与滞后连接如何抑制虚假边缘并保持边缘连续。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 6.5,
+          "minutes": 55,
+          "prereqs": [
+            "空间域平滑与锐化滤波"
+          ]
+        },
+        {
+          "chapter": "第3章 图像特征与边缘检测",
+          "title": "角点与斑点特征提取",
+          "summary": "能说明Harris角点响应与尺度空间极值检测的原理，比较角点、斑点特征在旋转和尺度变化下的稳定性。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5.6,
+          "minutes": 60,
+          "prereqs": [
+            "梯度算子与边缘检测"
+          ]
+        },
+        {
+          "chapter": "第3章 图像特征与边缘检测",
+          "title": "特征描述与匹配策略",
+          "summary": "能构造特征描述子并用距离度量完成匹配，说明比值检验与随机采样一致性如何剔除误匹配、估计变换关系。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5.6,
+          "minutes": 60,
+          "prereqs": [
+            "角点与斑点特征提取"
+          ]
+        },
+        {
+          "chapter": "第4章 图像分割与形态学处理",
+          "title": "阈值分割与区域生长",
+          "summary": "能选取全局阈值与自适应阈值完成二值化，用区域生长和分水岭方法处理灰度不均与目标粘连的分割问题。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 5.6,
+          "minutes": 40,
+          "prereqs": []
+        },
+        {
+          "chapter": "第4章 图像分割与形态学处理",
+          "title": "腐蚀膨胀与开闭运算",
+          "summary": "能选取结构元素实现腐蚀、膨胀、开运算与闭运算，用它们去除噪点、填补孔洞并分离粘连的连通区域。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 5.6,
+          "minutes": 40,
+          "prereqs": [
+            "阈值分割与区域生长"
+          ]
+        },
+        {
+          "chapter": "第5章 机器学习与深度学习",
+          "title": "监督学习流程与损失函数",
+          "summary": "能划分训练集与验证集，说明前向计算、损失评价、梯度回传与参数更新的完整流程，并选择合适损失函数。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 6.5,
+          "minutes": 50,
+          "prereqs": []
+        },
+        {
+          "chapter": "第5章 机器学习与深度学习",
+          "title": "卷积神经网络的层级结构",
+          "summary": "能说明卷积层、池化层与全连接层的作用，计算感受野与特征图尺寸，分析卷积核数量对表达能力的影响。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 6.5,
+          "minutes": 65,
+          "prereqs": [
+            "监督学习流程与损失函数"
+          ]
+        },
+        {
+          "chapter": "第5章 机器学习与深度学习",
+          "title": "网络训练与过拟合抑制",
+          "summary": "能设置学习率与批大小训练网络，用数据增强、正则化与早停抑制过拟合，判断欠拟合与过拟合的表现差异。",
+          "importance": 2,
+          "difficulty": 3,
+          "weight": 5.6,
+          "minutes": 65,
+          "prereqs": [
+            "卷积神经网络的层级结构"
+          ]
+        },
+        {
+          "chapter": "第6章 目标检测与图像识别",
+          "title": "两阶段与单阶段检测框架",
+          "summary": "能比较候选区域加分类回归与单次回归两类框架的检测流程，说明检测精度与推理速度之间的取舍关系。",
+          "importance": 2,
+          "difficulty": 3,
+          "weight": 6,
+          "minutes": 60,
+          "prereqs": [
+            "卷积神经网络的层级结构"
+          ]
+        },
+        {
+          "chapter": "第6章 目标检测与图像识别",
+          "title": "交并比与非极大值抑制",
+          "summary": "能计算预测框与真值框的交并比，用它判定正负样本，并用非极大值抑制去除重叠的冗余检测框。",
+          "importance": 1,
+          "difficulty": 2,
+          "weight": 5.1,
+          "minutes": 45,
+          "prereqs": [
+            "两阶段与单阶段检测框架"
+          ]
+        },
+        {
+          "chapter": "第7章 视觉系统标定与工程实现",
+          "title": "相机成像模型与畸变校正",
+          "summary": "能写出针孔成像与像素坐标变换关系，用标定板求内外参数并校正径向与切向畸变引起的定位偏差。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 6.5,
+          "minutes": 65,
+          "prereqs": []
+        },
+        {
+          "chapter": "第7章 视觉系统标定与工程实现",
+          "title": "手眼标定与视觉引导定位",
+          "summary": "能区分眼在手上与眼在手外的坐标链关系，求解相机坐标系与机器人坐标系的变换，完成抓取点的位姿换算。",
+          "importance": 2,
+          "difficulty": 3,
+          "weight": 5.6,
+          "minutes": 65,
+          "prereqs": [
+            "相机成像模型与畸变校正"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "机器人学基础A",
+      "points": [
+        {
+          "chapter": "第1章 机器人运动学数学基础",
+          "title": "位姿描述与齐次变换",
+          "summary": "能用一个位置向量加旋转矩阵描述刚体位姿，写出齐次变换矩阵并完成点、向量在坐标系之间的换算。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 6.4,
+          "minutes": 55,
+          "prereqs": []
+        },
+        {
+          "chapter": "第1章 机器人运动学数学基础",
+          "title": "旋转矩阵与坐标变换关系",
+          "summary": "能写出绕三个坐标轴的基本旋转矩阵，判断旋转矩阵的正交性，用左乘右乘区别绝对变换与相对变换。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 6.4,
+          "minutes": 40,
+          "prereqs": [
+            "位姿描述与齐次变换"
+          ]
+        },
+        {
+          "chapter": "第1章 机器人运动学数学基础",
+          "title": "欧拉角与四元数表示",
+          "summary": "能说明欧拉角表示的组合顺序与万向节死锁问题，用四元数做姿态插值并写出与旋转矩阵的换算关系。",
+          "importance": 1,
+          "difficulty": 2,
+          "weight": 5.5,
+          "minutes": 60,
+          "prereqs": [
+            "旋转矩阵与坐标变换关系"
+          ]
+        },
+        {
+          "chapter": "第2章 机器人正运动学",
+          "title": "连杆参数与关节坐标系建立",
+          "summary": "能按连杆长度、扭角、关节角与偏置四个参数建立各连杆坐标系，判断相邻坐标系的 z 轴与 x 轴选取是否合理。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 7,
+          "minutes": 60,
+          "prereqs": [
+            "位姿描述与齐次变换"
+          ]
+        },
+        {
+          "chapter": "第2章 机器人正运动学",
+          "title": "相邻连杆变换矩阵推导",
+          "summary": "能按相邻连杆坐标系的平移与旋转顺序推导变换矩阵，说明四个参数在矩阵中的位置及其对末端位姿的作用。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 6.4,
+          "minutes": 70,
+          "prereqs": [
+            "连杆参数与关节坐标系建立"
+          ]
+        },
+        {
+          "chapter": "第2章 机器人正运动学",
+          "title": "典型构型机器人正运动学",
+          "summary": "能对串联关节型机器人逐级相乘得到末端位姿矩阵，由矩阵元素读出末端位置与姿态角，分析冗余自由度的影响。",
+          "importance": 2,
+          "difficulty": 3,
+          "weight": 5.5,
+          "minutes": 65,
+          "prereqs": [
+            "相邻连杆变换矩阵推导"
+          ]
+        },
+        {
+          "chapter": "第3章 机器人逆运动学",
+          "title": "逆运动学解的存在性与多解",
+          "summary": "能由工作空间判断逆解是否存在，说明多解产生的原因与选取原则，分析奇异位置附近逆解的敏感性。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 5.5,
+          "minutes": 35,
+          "prereqs": [
+            "典型构型机器人正运动学"
+          ]
+        },
+        {
+          "chapter": "第3章 机器人逆运动学",
+          "title": "解析法与数值法求逆解",
+          "summary": "能用几何分解与代数消元求封闭解，用迭代法求数值解，比较两种方法在求解速度、完备性与实时性上的差异。",
+          "importance": 2,
+          "difficulty": 3,
+          "weight": 6,
+          "minutes": 70,
+          "prereqs": [
+            "逆运动学解的存在性与多解"
+          ]
+        },
+        {
+          "chapter": "第4章 速度分析与雅可比矩阵",
+          "title": "雅可比矩阵的构造方法",
+          "summary": "能用微分变换法和矢量积法构造雅可比矩阵，由关节速度求末端线速度与角速度，说明矩阵各列的物理含义。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 6.4,
+          "minutes": 65,
+          "prereqs": [
+            "相邻连杆变换矩阵推导"
+          ]
+        },
+        {
+          "chapter": "第4章 速度分析与雅可比矩阵",
+          "title": "奇异位形与速度传递分析",
+          "summary": "能由雅可比矩阵行列式判定奇异位形，说明奇异点附近关节速度急剧增大与自由度丢失的原因及规避方法。",
+          "importance": 2,
+          "difficulty": 3,
+          "weight": 5.5,
+          "minutes": 60,
+          "prereqs": [
+            "雅可比矩阵的构造方法"
+          ]
+        },
+        {
+          "chapter": "第5章 机器人静力学与动力学",
+          "title": "静力学分析与力雅可比",
+          "summary": "能建立末端力与关节力矩的映射关系，用虚功原理说明力雅可比与速度雅可比互为转置的依据。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5.5,
+          "minutes": 50,
+          "prereqs": [
+            "雅可比矩阵的构造方法"
+          ]
+        },
+        {
+          "chapter": "第5章 机器人静力学与动力学",
+          "title": "拉格朗日动力学方程建立",
+          "summary": "能写出连杆动能与势能表达式，由拉格朗日函数求导得到关节力矩方程，识别惯性项、科氏项与重力项。",
+          "importance": 1,
+          "difficulty": 3,
+          "weight": 5,
+          "minutes": 70,
+          "prereqs": [
+            "静力学分析与力雅可比"
+          ]
+        },
+        {
+          "chapter": "第6章 机器人轨迹规划",
+          "title": "关节空间与笛卡尔空间规划",
+          "summary": "能比较关节空间与笛卡尔空间规划的特点，说明前者计算简单、后者末端路径可控，并判断插补点是否越界。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 6.4,
+          "minutes": 55,
+          "prereqs": [
+            "解析法与数值法求逆解"
+          ]
+        },
+        {
+          "chapter": "第6章 机器人轨迹规划",
+          "title": "三次与五次多项式插值",
+          "summary": "能按位置、速度、加速度约束条件列出方程组求解多项式系数，说明五次插值消除加速度突变的作用。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 6,
+          "minutes": 50,
+          "prereqs": [
+            "关节空间与笛卡尔空间规划"
+          ]
+        },
+        {
+          "chapter": "第6章 机器人轨迹规划",
+          "title": "直线与圆弧轨迹生成",
+          "summary": "能把笛卡尔空间的直线与圆弧路径离散为节点序列，逐点求逆解并对关节轨迹做速度平滑与限幅处理。",
+          "importance": 2,
+          "difficulty": 1,
+          "weight": 5.5,
+          "minutes": 40,
+          "prereqs": [
+            "三次与五次多项式插值"
+          ]
+        },
+        {
+          "chapter": "第7章 机器人控制与传感器",
+          "title": "独立关节PID控制结构",
+          "summary": "能画出每个关节独立闭环的控制结构，说明比例、积分、微分环节对跟踪误差、超调与稳态精度的影响。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 6,
+          "minutes": 50,
+          "prereqs": [
+            "拉格朗日动力学方程建立"
+          ]
+        },
+        {
+          "chapter": "第7章 机器人控制与传感器",
+          "title": "常用位姿与力传感器应用",
+          "summary": "能说明编码器、惯性器件、力传感器与视觉传感器的测量对象，判断各传感器在闭环控制中的反馈位置。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 5,
+          "minutes": 35,
+          "prereqs": []
+        }
+      ]
+    }
+  ]
+}

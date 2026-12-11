@@ -1,0 +1,805 @@
+{
+  "college": "电子信息工程学院",
+  "major": "通信工程",
+  "batch": 3,
+  "courses": [
+    {
+      "name": "单片机原理",
+      "points": [
+        {
+          "chapter": "第1章 单片机结构与最小系统",
+          "title": "单片机内部结构与引脚功能",
+          "summary": "能指出中央处理器、存储器与并行口在芯片内部的连接关系，说明时钟引脚与复位引脚在最小系统里的作用。",
+          "importance": 2,
+          "difficulty": 1,
+          "weight": 4.2,
+          "minutes": 30,
+          "prereqs": []
+        },
+        {
+          "chapter": "第1章 单片机结构与最小系统",
+          "title": "上电复位电路与晶振时钟电路",
+          "summary": "能画出上电复位与按键复位电路的连接方式，判断晶振频率与起振电容取值对指令执行周期的实际影响。",
+          "importance": 2,
+          "difficulty": 1,
+          "weight": 4.2,
+          "minutes": 35,
+          "prereqs": [
+            "单片机内部结构与引脚功能"
+          ]
+        },
+        {
+          "chapter": "第1章 单片机结构与最小系统",
+          "title": "存储器结构与位寻址空间",
+          "summary": "能区分程序存储器与数据存储器的地址范围划分，判断位寻址区与特殊功能寄存器在访问方式上的限制。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 2.1,
+          "minutes": 30,
+          "prereqs": []
+        },
+        {
+          "chapter": "第2章 指令系统与寻址方式",
+          "title": "寻址方式与操作数来源",
+          "summary": "能识别立即、直接、寄存器与寄存器间接寻址的书写差别，按给定指令判断操作数究竟取自何处。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5.2,
+          "minutes": 45,
+          "prereqs": [
+            "单片机内部结构与引脚功能"
+          ]
+        },
+        {
+          "chapter": "第2章 指令系统与寻址方式",
+          "title": "数据传送与算术运算指令",
+          "summary": "能写出传送与加减指令的执行效果，判断累加器中的结果与进位、溢出标志位之间的对应关系。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5.2,
+          "minutes": 45,
+          "prereqs": [
+            "寻址方式与操作数来源"
+          ]
+        },
+        {
+          "chapter": "第2章 指令系统与寻址方式",
+          "title": "逻辑运算与移位指令",
+          "summary": "能用与或异或指令完成指定比特的清零与置位，说明循环移位与带进位移位在字长扩展运算中的用法。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 2.1,
+          "minutes": 35,
+          "prereqs": [
+            "数据传送与算术运算指令"
+          ]
+        },
+        {
+          "chapter": "第2章 指令系统与寻址方式",
+          "title": "控制转移与子程序调用",
+          "summary": "能区分长调用与绝对调用在跳转范围上的差别，说明子程序调用时返回地址的压栈与返回时的出栈顺序。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5.2,
+          "minutes": 50,
+          "prereqs": [
+            "寻址方式与操作数来源"
+          ]
+        },
+        {
+          "chapter": "第3章 汇编程序设计",
+          "title": "顺序结构与循环程序设计",
+          "summary": "能写出查表与循环累加的汇编程序段，判断循环计数器初值与条件转移指令的搭配是否正确无误。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 9.4,
+          "minutes": 60,
+          "prereqs": [
+            "数据传送与算术运算指令",
+            "控制转移与子程序调用"
+          ]
+        },
+        {
+          "chapter": "第3章 汇编程序设计",
+          "title": "分支程序与查表程序设计",
+          "summary": "能用散转指令实现多分支跳转，说明查表法用基址加偏移量取常数的步骤与表格越界的检查方法。",
+          "importance": 1,
+          "difficulty": 2,
+          "weight": 3.1,
+          "minutes": 50,
+          "prereqs": [
+            "顺序结构与循环程序设计"
+          ]
+        },
+        {
+          "chapter": "第4章 中断系统",
+          "title": "中断源与中断响应过程",
+          "summary": "能列出各中断源及其优先级次序，说明中断响应时保护断点、清除标志与跳转入口的先后顺序安排。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 9.4,
+          "minutes": 70,
+          "prereqs": []
+        },
+        {
+          "chapter": "第4章 中断系统",
+          "title": "中断优先级与嵌套控制",
+          "summary": "能由优先级寄存器的设置判断嵌套能否发生，说明同级中断被屏蔽与中断请求标志被清除的具体时机。",
+          "importance": 2,
+          "difficulty": 3,
+          "weight": 6.2,
+          "minutes": 65,
+          "prereqs": [
+            "中断源与中断响应过程"
+          ]
+        },
+        {
+          "chapter": "第4章 中断系统",
+          "title": "定时器工作方式与初值计算",
+          "summary": "能按定时或计数需求选择工作方式，由机器周期与晶振频率计算定时初值并判断最大定时范围的边界。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 9.4,
+          "minutes": 75,
+          "prereqs": [
+            "中断源与中断响应过程"
+          ]
+        },
+        {
+          "chapter": "第5章 定时器与计数器",
+          "title": "定时器中断输出方波",
+          "summary": "能用定时中断在端口反复取反输出方波，说明初值重装方式对输出周期稳定程度造成的实际影响。",
+          "importance": 2,
+          "difficulty": 3,
+          "weight": 6.2,
+          "minutes": 70,
+          "prereqs": [
+            "定时器工作方式与初值计算",
+            "中断优先级与嵌套控制"
+          ]
+        },
+        {
+          "chapter": "第5章 定时器与计数器",
+          "title": "串行口工作方式与波特率",
+          "summary": "能选择串口工作方式并说明波特率的产生来源，判断发送与接收缓冲寄存器在读写时的先后时机。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 9.4,
+          "minutes": 80,
+          "prereqs": []
+        },
+        {
+          "chapter": "第6章 串行通信接口",
+          "title": "串口双机通信程序设计",
+          "summary": "能写出查询方式发送与中断方式接收的通信程序，说明帧格式约定与接收完成标志的正确清除方法。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5.2,
+          "minutes": 60,
+          "prereqs": [
+            "串行口工作方式与波特率",
+            "中断源与中断响应过程"
+          ]
+        },
+        {
+          "chapter": "第6章 串行通信接口",
+          "title": "并行口驱动数码管与键盘",
+          "summary": "能设计动态扫描显示与矩阵键盘的行列扫描程序，判断消隐与去抖措施对显示稳定性的实际作用。",
+          "importance": 2,
+          "difficulty": 1,
+          "weight": 4.1,
+          "minutes": 40,
+          "prereqs": []
+        },
+        {
+          "chapter": "第7章 系统扩展与接口技术",
+          "title": "存储器与并行接口扩展",
+          "summary": "能画出地址总线、数据总线与控制总线的扩展连接，由片选逻辑确定外扩芯片所占用的地址范围。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 7.3,
+          "minutes": 60,
+          "prereqs": [
+            "存储器结构与位寻址空间"
+          ]
+        },
+        {
+          "chapter": "第7章 系统扩展与接口技术",
+          "title": "应用系统抗干扰与看门狗",
+          "summary": "能说明看门狗、去耦电容与光电隔离在抑制干扰中的作用，判断程序跑飞之后的自动恢复流程。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 2.1,
+          "minutes": 35,
+          "prereqs": [
+            "定时器中断输出方波"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "智能无线通信系统课程设计",
+      "points": [
+        {
+          "chapter": "第1章 设计任务与需求分析",
+          "title": "设计任务书与指标分解",
+          "summary": "能把总体设计指标拆分为收发链路、天线与电源各分项指标，判断各分项指标之间的相互制约关系。",
+          "importance": 2,
+          "difficulty": 1,
+          "weight": 4.5,
+          "minutes": 25,
+          "prereqs": []
+        },
+        {
+          "chapter": "第1章 设计任务与需求分析",
+          "title": "无线系统的总体方案论证",
+          "summary": "能比较分立器件方案与集成模块方案的成本与开发周期，说明选型时需要权衡的关键因素与先后次序。",
+          "importance": 3,
+          "difficulty": 1,
+          "weight": 5.7,
+          "minutes": 30,
+          "prereqs": []
+        },
+        {
+          "chapter": "第2章 无线通信链路预算",
+          "title": "链路预算与通信距离估算",
+          "summary": "能按发射功率、馈线损耗与接收灵敏度列出链路预算表，说明路径损耗指数对覆盖距离的作用程度。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 8,
+          "minutes": 55,
+          "prereqs": []
+        },
+        {
+          "chapter": "第2章 无线通信链路预算",
+          "title": "自由空间损耗与余量预留",
+          "summary": "能用自由空间损耗公式估算不同频段的传播损耗，说明衰落余量与遮挡余量在工程设计中的取法依据。",
+          "importance": 1,
+          "difficulty": 3,
+          "weight": 4.5,
+          "minutes": 60,
+          "prereqs": []
+        },
+        {
+          "chapter": "第2章 无线通信链路预算",
+          "title": "射频收发芯片的功能划分",
+          "summary": "能按数据手册区分收发芯片的调制、本振与功率放大单元，判断外部元件取值对射频指标的影响。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5.7,
+          "minutes": 45,
+          "prereqs": []
+        },
+        {
+          "chapter": "第3章 系统方案与器件选型",
+          "title": "天线选型与阻抗匹配",
+          "summary": "能按频段与增益需求选择天线形式，用矢量网络分析仪判断匹配状态并调整匹配网络的元件参数。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 8,
+          "minutes": 50,
+          "prereqs": []
+        },
+        {
+          "chapter": "第3章 系统方案与器件选型",
+          "title": "电源与低功耗设计",
+          "summary": "能说明线性稳压与开关电源在纹波与效率上的取舍，判断休眠唤醒策略对平均功耗的降低效果。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 2.3,
+          "minutes": 30,
+          "prereqs": []
+        },
+        {
+          "chapter": "第4章 硬件电路与模块接口",
+          "title": "模块接口与时序约束",
+          "summary": "能按数据手册写出串行外设接口的读写时序，判断时钟极性与相位设置错误导致的通信失败原因。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5.7,
+          "minutes": 50,
+          "prereqs": []
+        },
+        {
+          "chapter": "第4章 硬件电路与模块接口",
+          "title": "单片机与射频模块的联调",
+          "summary": "能通过回环测试定位接口电平与时序问题，说明用逻辑分析仪抓取波形时的触发条件与采样设置。",
+          "importance": 2,
+          "difficulty": 3,
+          "weight": 6.8,
+          "minutes": 65,
+          "prereqs": [
+            "模块接口与时序约束"
+          ]
+        },
+        {
+          "chapter": "第5章 嵌入式软件与协议实现",
+          "title": "无线帧格式与协议栈设计",
+          "summary": "能设计含前导码、地址与校验字段的帧结构，说明应答与重传机制对丢包率的实际改善作用。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 8,
+          "minutes": 55,
+          "prereqs": []
+        },
+        {
+          "chapter": "第5章 嵌入式软件与协议实现",
+          "title": "组网与多点接入控制",
+          "summary": "能说明轮询与载波侦听多址在冲突概率上的差别，判断节点数量增加时系统吞吐量的变化趋势。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5.7,
+          "minutes": 50,
+          "prereqs": [
+            "无线帧格式与协议栈设计"
+          ]
+        },
+        {
+          "chapter": "第5章 嵌入式软件与协议实现",
+          "title": "嵌入式软件的模块化实现",
+          "summary": "能按初始化、收发与显示划分软件模块，说明中断服务与主循环之间共享变量的保护方法与时机。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 7.9,
+          "minutes": 45,
+          "prereqs": []
+        },
+        {
+          "chapter": "第5章 嵌入式软件与协议实现",
+          "title": "数据采集与上位机显示",
+          "summary": "能通过串口把采集数据上传到上位机并实时显示，判断数据格式约定不一致造成的解析错误。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 2.3,
+          "minutes": 35,
+          "prereqs": []
+        },
+        {
+          "chapter": "第6章 系统联调与指标测试",
+          "title": "接收灵敏度与误码测试",
+          "summary": "能用衰减器逐步降低输入电平测出误码率曲线，判断灵敏度指标的判定标准与测试环境的要求。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 10.2,
+          "minutes": 70,
+          "prereqs": [
+            "链路预算与通信距离估算"
+          ]
+        },
+        {
+          "chapter": "第6章 系统联调与指标测试",
+          "title": "发射功率与频谱模板测量",
+          "summary": "能用频谱仪测出发射频谱并对照模板判断邻道泄漏，说明功率回退对线性度与效率的改善程度。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 10.2,
+          "minutes": 70,
+          "prereqs": [
+            "射频收发芯片的功能划分"
+          ]
+        },
+        {
+          "chapter": "第7章 设计报告与成果验收",
+          "title": "设计报告撰写与答辩准备",
+          "summary": "能按方案、实现、测试与结论四部分组织报告，说明用数据与波形支撑结论时需要注意的对应关系。",
+          "importance": 2,
+          "difficulty": 1,
+          "weight": 4.5,
+          "minutes": 40,
+          "prereqs": []
+        }
+      ]
+    },
+    {
+      "name": "移动通信技术",
+      "points": [
+        {
+          "chapter": "第1章 移动通信概述",
+          "title": "移动通信的工作方式与频段",
+          "summary": "能区分单工、双工与半双工的工作方式差别，说明上行与下行频段划分对收发双工器的具体要求。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 1.8,
+          "minutes": 30,
+          "prereqs": []
+        },
+        {
+          "chapter": "第1章 移动通信概述",
+          "title": "移动通信系统的组成与接口",
+          "summary": "能画出移动台、基站与移动交换中心的连接关系，指出空中接口与网络内部接口各自的功能分工。",
+          "importance": 2,
+          "difficulty": 1,
+          "weight": 3.6,
+          "minutes": 30,
+          "prereqs": []
+        },
+        {
+          "chapter": "第2章 电波传播与衰落",
+          "title": "多径传播与衰落分类",
+          "summary": "能区分大尺度路径损耗与阴影衰落的作用范围，说明快衰落与慢衰落的成因差别及其分布规律。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 6.4,
+          "minutes": 50,
+          "prereqs": []
+        },
+        {
+          "chapter": "第2章 电波传播与衰落",
+          "title": "多普勒频移与信道时变",
+          "summary": "能由运动速度与载波频率判断多普勒频移的大小，说明相干时间与符号周期之间的匹配要求。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 4.5,
+          "minutes": 50,
+          "prereqs": []
+        },
+        {
+          "chapter": "第2章 电波传播与衰落",
+          "title": "衰落信道的统计模型",
+          "summary": "能说明瑞利分布与莱斯分布的适用条件，判断直视路径分量强弱对包络分布形态造成的改变。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 4.5,
+          "minutes": 50,
+          "prereqs": []
+        },
+        {
+          "chapter": "第2章 电波传播与衰落",
+          "title": "阴影衰落与边缘覆盖概率",
+          "summary": "能由对数正态阴影衰落的标准差估算小区边缘覆盖概率，说明覆盖冗余与小区半径的对应关系。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 6.4,
+          "minutes": 55,
+          "prereqs": []
+        },
+        {
+          "chapter": "第3章 蜂窝组网与频率复用",
+          "title": "蜂窝小区的频率复用",
+          "summary": "能由同频复用距离与小区半径求出复用因子，判断同频干扰的载干比是否满足通话质量要求。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 8.2,
+          "minutes": 65,
+          "prereqs": []
+        },
+        {
+          "chapter": "第3章 蜂窝组网与频率复用",
+          "title": "小区分裂与定向扇区化",
+          "summary": "能说明小区分裂与定向扇区化提高容量的机理，判断其带来的切换次数与干扰分布两方面的变化。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 6.4,
+          "minutes": 50,
+          "prereqs": [
+            "蜂窝小区的频率复用"
+          ]
+        },
+        {
+          "chapter": "第3章 蜂窝组网与频率复用",
+          "title": "切换判决与位置更新",
+          "summary": "能说明切换的测量、判决与执行三个阶段，判断位置区划分大小对寻呼负荷产生的权衡影响。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 8.2,
+          "minutes": 60,
+          "prereqs": [
+            "小区分裂与定向扇区化"
+          ]
+        },
+        {
+          "chapter": "第4章 多址技术与扩频",
+          "title": "频分时分与码分多址",
+          "summary": "能比较三种多址方式在资源划分维度上的差别，说明码分系统中自干扰对系统容量的限制作用。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 6.4,
+          "minutes": 50,
+          "prereqs": []
+        },
+        {
+          "chapter": "第4章 多址技术与扩频",
+          "title": "扩频与地址码的正交性",
+          "summary": "能说明直接序列扩频的处理增益来源，判断沃尔什码的互相关特性对多用户干扰的抑制作用。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 8.2,
+          "minutes": 60,
+          "prereqs": [
+            "频分时分与码分多址"
+          ]
+        },
+        {
+          "chapter": "第4章 多址技术与扩频",
+          "title": "功率控制与前向容量",
+          "summary": "能说明开环与闭环功率控制的作用机理，判断远近效应被抑制之后系统容量得以提升的原因。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 4.5,
+          "minutes": 50,
+          "prereqs": [
+            "扩频与地址码的正交性"
+          ]
+        },
+        {
+          "chapter": "第5章 GSM与通用分组无线业务",
+          "title": "GSM的帧结构与信道映射",
+          "summary": "能说明时分多址帧中时隙与逻辑信道的映射关系，判断业务信道与控制信道的时间位置安排。",
+          "importance": 2,
+          "difficulty": 3,
+          "weight": 5.5,
+          "minutes": 60,
+          "prereqs": []
+        },
+        {
+          "chapter": "第5章 GSM与通用分组无线业务",
+          "title": "通用分组无线业务的承载",
+          "summary": "能说明分组域中附着、寻呼与路由区更新的流程，判断数据业务与话音业务在资源占用上的差别。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 4.5,
+          "minutes": 55,
+          "prereqs": [
+            "GSM的帧结构与信道映射"
+          ]
+        },
+        {
+          "chapter": "第6章 码分多址与第三代系统",
+          "title": "码分多址系统的软切换过程",
+          "summary": "能说明软切换中多条链路同时保持的连接状态，判断合并增益与资源占用之间的利弊权衡关系。",
+          "importance": 2,
+          "difficulty": 3,
+          "weight": 5.5,
+          "minutes": 60,
+          "prereqs": [
+            "切换判决与位置更新"
+          ]
+        },
+        {
+          "chapter": "第6章 码分多址与第三代系统",
+          "title": "第三代系统的承载速率演进",
+          "summary": "能说明从电路交换到分组承载的演进动因，判断承载速率提高对基站功率与覆盖范围的影响。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 1.8,
+          "minutes": 35,
+          "prereqs": []
+        },
+        {
+          "chapter": "第7章 长期演进与第五代系统",
+          "title": "长期演进的关键技术",
+          "summary": "能说明正交频分多址与多输入多输出在频谱效率上的贡献，判断资源块调度对边缘速率的作用。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 6.4,
+          "minutes": 55,
+          "prereqs": [
+            "频分时分与码分多址"
+          ]
+        },
+        {
+          "chapter": "第7章 长期演进与第五代系统",
+          "title": "第五代系统的三大应用场景",
+          "summary": "能对应增强移动宽带、海量机器通信与低时延高可靠三类场景，判断各场景在指标上的侧重。",
+          "importance": 2,
+          "difficulty": 1,
+          "weight": 3.6,
+          "minutes": 30,
+          "prereqs": []
+        },
+        {
+          "chapter": "第7章 长期演进与第五代系统",
+          "title": "网络切片与核心网架构",
+          "summary": "能说明服务化架构下网元注册与发现的流程，判断切片隔离对资源保障与运维复杂度的影响。",
+          "importance": 1,
+          "difficulty": 3,
+          "weight": 3.6,
+          "minutes": 60,
+          "prereqs": [
+            "第五代系统的三大应用场景"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "无线网络规划与优化",
+      "points": [
+        {
+          "chapter": "第1章 无线网络规划流程",
+          "title": "规划流程与阶段划分",
+          "summary": "能按需求分析、预规划、详细规划与验证分阶段列出工作内容，判断各阶段的输入与输出关系。",
+          "importance": 2,
+          "difficulty": 1,
+          "weight": 4.1,
+          "minutes": 30,
+          "prereqs": []
+        },
+        {
+          "chapter": "第1章 无线网络规划流程",
+          "title": "规划目标与设计指标",
+          "summary": "能区分覆盖、容量与质量三类规划目标，说明指标取定偏严或偏松对投资与用户感知的影响。",
+          "importance": 2,
+          "difficulty": 1,
+          "weight": 4.1,
+          "minutes": 30,
+          "prereqs": []
+        },
+        {
+          "chapter": "第2章 覆盖规划与仿真",
+          "title": "链路预算表的编制方法",
+          "summary": "能按发射功率、增益与损耗逐项编制链路预算表，判断最大允许路径损耗的决定性环节所在。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 7.2,
+          "minutes": 55,
+          "prereqs": [
+            "规划目标与设计指标"
+          ]
+        },
+        {
+          "chapter": "第2章 覆盖规划与仿真",
+          "title": "传播模型的选择与校正",
+          "summary": "能比较经验模型与确定性模型在预测精度上的差异，说明用路测数据校正模型时需剔除的异常点。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 9.2,
+          "minutes": 65,
+          "prereqs": [
+            "链路预算表的编制方法"
+          ]
+        },
+        {
+          "chapter": "第2章 覆盖规划与仿真",
+          "title": "覆盖仿真与栅格评估",
+          "summary": "能说明仿真中栅格精度与地物分类的作用，判断仿真结果与实测偏差偏大的常见原因与修正方向。",
+          "importance": 1,
+          "difficulty": 2,
+          "weight": 3.1,
+          "minutes": 45,
+          "prereqs": [
+            "传播模型的选择与校正"
+          ]
+        },
+        {
+          "chapter": "第3章 容量规划与业务模型",
+          "title": "蒙特卡洛容量仿真",
+          "summary": "能用随机撒点的用户分布评估小区负荷，判断负荷门限设置对容量估算结果造成的影响程度。",
+          "importance": 2,
+          "difficulty": 3,
+          "weight": 6.1,
+          "minutes": 60,
+          "prereqs": [
+            "覆盖仿真与栅格评估"
+          ]
+        },
+        {
+          "chapter": "第3章 容量规划与业务模型",
+          "title": "业务模型与话务量预测",
+          "summary": "能由单用户业务强度与用户密度推算小区话务量，判断忙时集中系数对容量规划的修正作用。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5.1,
+          "minutes": 50,
+          "prereqs": []
+        },
+        {
+          "chapter": "第3章 容量规划与业务模型",
+          "title": "单站容量与承载能力",
+          "summary": "能说明吞吐量受限于带宽、调制阶数与调度效率，判断边缘用户速率对小区平均速率的拉低程度。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 7.1,
+          "minutes": 50,
+          "prereqs": [
+            "业务模型与话务量预测"
+          ]
+        },
+        {
+          "chapter": "第4章 频率与码资源规划",
+          "title": "频率复用与同频干扰",
+          "summary": "能由复用因子与邻区关系判断同频干扰强度，说明软频率复用提高边缘信干噪比的基本思路。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 9.2,
+          "minutes": 60,
+          "prereqs": [
+            "传播模型的选择与校正"
+          ]
+        },
+        {
+          "chapter": "第4章 频率与码资源规划",
+          "title": "扰码与码资源分配",
+          "summary": "能说明扰码的相关性与复用距离要求，判断码资源不足时需要调整的规划参数及其先后顺序。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 2,
+          "minutes": 35,
+          "prereqs": [
+            "频率复用与同频干扰"
+          ]
+        },
+        {
+          "chapter": "第5章 站址选择与工程参数",
+          "title": "站址选择与天面条件",
+          "summary": "能说明站址高度、遮挡与机房条件对覆盖的影响，判断站间距过大导致的弱覆盖区分布特征。",
+          "importance": 3,
+          "difficulty": 1,
+          "weight": 5.1,
+          "minutes": 35,
+          "prereqs": []
+        },
+        {
+          "chapter": "第5章 站址选择与工程参数",
+          "title": "天线挂高方位与下倾",
+          "summary": "能由天线挂高与下倾角估算主瓣覆盖距离，判断下倾角过大造成的塔下黑与越区覆盖现象。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 7.1,
+          "minutes": 50,
+          "prereqs": [
+            "站址选择与天面条件"
+          ]
+        },
+        {
+          "chapter": "第5章 站址选择与工程参数",
+          "title": "切换区域与重叠覆盖度",
+          "summary": "能说明切换带宽度与重叠覆盖度的关系，判断重叠不足导致的掉话与重叠过多带来的导频污染。",
+          "importance": 2,
+          "difficulty": 1,
+          "weight": 4.1,
+          "minutes": 40,
+          "prereqs": [
+            "天线挂高方位与下倾"
+          ]
+        },
+        {
+          "chapter": "第6章 网络优化与测试分析",
+          "title": "路测数据采集与指标统计",
+          "summary": "能按测试规范规划测试路线与采样点，说明覆盖率与掉话率的统计口径对结果可比性的影响。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 7.1,
+          "minutes": 50,
+          "prereqs": []
+        },
+        {
+          "chapter": "第6章 网络优化与测试分析",
+          "title": "覆盖与质量问题的定位",
+          "summary": "能由电平、质量与邻区列表判断问题属于弱覆盖、干扰还是切换参数不当，并给出调整方向。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 9.2,
+          "minutes": 70,
+          "prereqs": [
+            "路测数据采集与指标统计"
+          ]
+        },
+        {
+          "chapter": "第6章 网络优化与测试分析",
+          "title": "干扰排查与参数优化",
+          "summary": "能区分系统内干扰与外部干扰的排查路径，说明功率、下倾与邻区参数的联合调整先后顺序。",
+          "importance": 2,
+          "difficulty": 3,
+          "weight": 6.1,
+          "minutes": 65,
+          "prereqs": [
+            "覆盖与质量问题的定位"
+          ]
+        },
+        {
+          "chapter": "第7章 干扰协调与质量评估",
+          "title": "网络质量评估与容量扩容",
+          "summary": "能按话务增长趋势判断小区是否达到扩容门限，说明加站、扩容载波与参数优化的优先次序。",
+          "importance": 1,
+          "difficulty": 3,
+          "weight": 4.1,
+          "minutes": 60,
+          "prereqs": [
+            "单站容量与承载能力",
+            "干扰排查与参数优化"
+          ]
+        }
+      ]
+    }
+  ]
+}

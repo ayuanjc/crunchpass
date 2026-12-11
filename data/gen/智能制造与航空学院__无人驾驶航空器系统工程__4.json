@@ -1,0 +1,753 @@
+{
+  "college": "智能制造与航空学院",
+  "major": "无人驾驶航空器系统工程",
+  "batch": 4,
+  "courses": [
+    {
+      "name": "无人机总体设计",
+      "points": [
+        {
+          "chapter": "第1章 总体设计的任务与流程",
+          "title": "总体设计的内容与流程",
+          "summary": "能说明从需求分析到总体方案的阶段划分，列出各阶段的主要输入、输出以及评审需要提交的文件。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 5,
+          "minutes": 40,
+          "prereqs": []
+        },
+        {
+          "chapter": "第1章 总体设计的任务与流程",
+          "title": "设计要求的量化与权衡",
+          "summary": "能把使用要求转化为航时、载荷与起降距离等可算指标，判断各指标之间相互制约的关系。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5,
+          "minutes": 55,
+          "prereqs": [
+            "总体设计的内容与流程"
+          ]
+        },
+        {
+          "chapter": "第2章 主要参数的选取",
+          "title": "翼载荷与推重比的选取",
+          "summary": "能由巡航升力平衡与功率需求确定翼载荷与推重比，判断取值偏高或偏低对起降与续航的影响。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 8.8,
+          "minutes": 80,
+          "prereqs": []
+        },
+        {
+          "chapter": "第2章 主要参数的选取",
+          "title": "起飞重量的迭代估算",
+          "summary": "能按任务剖面分配各段重量分数，用迭代法使起飞重量收敛并判断估算结果的合理性，再复核载荷与航时指标。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 7.6,
+          "minutes": 80,
+          "prereqs": [
+            "翼载荷与推重比的选取"
+          ]
+        },
+        {
+          "chapter": "第3章 气动布局与外形设计",
+          "title": "总体布局形式的比较",
+          "summary": "能比较常规、飞翼与复合翼布局在升阻特性、装载空间与操稳上的差别，选择适合任务的布局。",
+          "importance": 1,
+          "difficulty": 2,
+          "weight": 6.3,
+          "minutes": 55,
+          "prereqs": []
+        },
+        {
+          "chapter": "第3章 气动布局与外形设计",
+          "title": "机翼平面形状与翼型选择",
+          "summary": "能按巡航速度与雷诺数选择翼型与展弦比，判断诱导阻力下降与结构重量上升之间的折中。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 7.4,
+          "minutes": 60,
+          "prereqs": [
+            "总体布局形式的比较"
+          ]
+        },
+        {
+          "chapter": "第3章 气动布局与外形设计",
+          "title": "尾翼与操纵面的初步布置",
+          "summary": "能由尾容量系数初步确定尾翼面积与尾力臂，判断纵向静稳定裕度是否满足总体要求，并说明尾容量不足的后果。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5,
+          "minutes": 55,
+          "prereqs": []
+        },
+        {
+          "chapter": "第4章 重量与重心估算",
+          "title": "重量分类与重心估算",
+          "summary": "能按结构、动力与设备分类列出重量清单，估算重心位置并判断装载变化引起的重心偏移。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 7.3,
+          "minutes": 60,
+          "prereqs": []
+        },
+        {
+          "chapter": "第4章 重量与重心估算",
+          "title": "重心前后限的确定",
+          "summary": "能按静稳定裕度与操纵性要求定出重心前后限，判断配平损失与配平阻力的来源，并说明后限过大的风险。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 6,
+          "minutes": 60,
+          "prereqs": [
+            "重量分类与重心估算"
+          ]
+        },
+        {
+          "chapter": "第5章 性能计算与操稳初步",
+          "title": "巡航与爬升性能计算",
+          "summary": "能由升阻特性计算巡航速度、航程与爬升率，判断剩余功率对爬升性能的限制，并说明功率不足时的现象。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 8.6,
+          "minutes": 80,
+          "prereqs": [
+            "翼载荷与推重比的选取"
+          ]
+        },
+        {
+          "chapter": "第5章 性能计算与操稳初步",
+          "title": "续航与航程的敏感性分析",
+          "summary": "能改变升阻比、电池比能量与结构重量分数，判断各参数对航时的边际影响大小，排出参数调整的优先级。",
+          "importance": 2,
+          "difficulty": 3,
+          "weight": 6,
+          "minutes": 75,
+          "prereqs": [
+            "巡航与爬升性能计算"
+          ]
+        },
+        {
+          "chapter": "第5章 性能计算与操稳初步",
+          "title": "起降性能与场地要求",
+          "summary": "能估算滑跑距离与爬升梯度，判断场地长度与障碍物限制对翼载荷提出的约束条件，并据此修正取值。",
+          "importance": 1,
+          "difficulty": 2,
+          "weight": 5,
+          "minutes": 55,
+          "prereqs": []
+        },
+        {
+          "chapter": "第5章 性能计算与操稳初步",
+          "title": "操稳特性的初步校核",
+          "summary": "能由气动导数与稳定性判据估计纵向与横航向模态，判断是否出现短周期振荡或螺旋不稳定。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 6,
+          "minutes": 75,
+          "prereqs": [
+            "重心前后限的确定"
+          ]
+        },
+        {
+          "chapter": "第5章 性能计算与操稳初步",
+          "title": "结构强度与刚度的初步约束",
+          "summary": "能按过载系数估计翼根弯矩，判断结构布置与材料选择能否满足强度要求，并说明传力路线的选择依据。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5,
+          "minutes": 60,
+          "prereqs": []
+        },
+        {
+          "chapter": "第6章 总体方案的综合评价",
+          "title": "总体方案的迭代与折中",
+          "summary": "能在一轮设计循环中修正参数并重新计算，说明总体设计为何需要多轮迭代才能收敛，并给出收敛判据。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 6,
+          "minutes": 75,
+          "prereqs": [
+            "续航与航程的敏感性分析"
+          ]
+        },
+        {
+          "chapter": "第6章 总体方案的综合评价",
+          "title": "设计结果的检查与评价",
+          "summary": "能按指标清单核对方案对各条要求的满足程度，判断遗留风险与需要进一步验证的科目，形成改进清单。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5,
+          "minutes": 50,
+          "prereqs": []
+        }
+      ]
+    },
+    {
+      "name": "无人机结构设计",
+      "points": [
+        {
+          "chapter": "第1章 结构设计的任务与载荷",
+          "title": "结构设计的要求与准则",
+          "summary": "能说明强度、刚度、重量与工艺性之间的权衡关系，列出结构设计需要满足的基本准则并能据此取舍。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 5,
+          "minutes": 40,
+          "prereqs": []
+        },
+        {
+          "chapter": "第1章 结构设计的任务与载荷",
+          "title": "飞行载荷与过载系数",
+          "summary": "能按机动与突风情况确定过载系数，画出剪力、弯矩与扭矩沿翼展的分布并找出最大弯矩出现的位置。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 9.3,
+          "minutes": 60,
+          "prereqs": [
+            "结构设计的要求与准则"
+          ]
+        },
+        {
+          "chapter": "第1章 结构设计的任务与载荷",
+          "title": "安全系数与许用应力",
+          "summary": "能说明安全系数的取值依据，判断复合材料与金属结构在许用应力确定方法上的差别并查取设计值。",
+          "importance": 2,
+          "difficulty": 1,
+          "weight": 5,
+          "minutes": 50,
+          "prereqs": []
+        },
+        {
+          "chapter": "第2章 机翼结构设计",
+          "title": "机翼的受力形式与传力路线",
+          "summary": "能区分梁式、单块式与多墙式机翼的受力特点，画出弯矩与扭矩向机身传递的路线并判断蒙皮承力比例。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 8.9,
+          "minutes": 60,
+          "prereqs": [
+            "飞行载荷与过载系数"
+          ]
+        },
+        {
+          "chapter": "第2章 机翼结构设计",
+          "title": "翼梁与翼肋的布置",
+          "summary": "能确定翼梁位置与缘条截面尺寸，说明翼肋对蒙皮的支持作用以及保持翼型的意义，并给出翼肋间距依据。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 7.3,
+          "minutes": 60,
+          "prereqs": [
+            "机翼的受力形式与传力路线"
+          ]
+        },
+        {
+          "chapter": "第2章 机翼结构设计",
+          "title": "蒙皮与壁板的稳定性",
+          "summary": "能按板的屈曲条件估算临界应力，判断加筋间距与蒙皮厚度对局部失稳载荷的影响并提出改进方案。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 8.6,
+          "minutes": 75,
+          "prereqs": [
+            "翼梁与翼肋的布置"
+          ]
+        },
+        {
+          "chapter": "第2章 机翼结构设计",
+          "title": "复合材料层合板设计",
+          "summary": "能按主应力方向选择铺层角度与顺序，判断层间剪切与开孔应力集中带来的强度折减，说明铺层原则。",
+          "importance": 2,
+          "difficulty": 3,
+          "weight": 7,
+          "minutes": 70,
+          "prereqs": []
+        },
+        {
+          "chapter": "第3章 机身结构设计",
+          "title": "机身的受力与开口补强",
+          "summary": "能说明机身弯矩、剪力与扭矩的传递方式，判断大开口处需要补强的理由以及加强框与口盖的配合关系。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 6.9,
+          "minutes": 60,
+          "prereqs": []
+        },
+        {
+          "chapter": "第4章 尾翼与操纵面结构",
+          "title": "尾翼与操纵面的结构特点",
+          "summary": "能说明尾翼采用对称翼型时的受力特点，判断操纵面悬挂点位置与配重对颤振的影响，并说明配重布置。",
+          "importance": 2,
+          "difficulty": 1,
+          "weight": 5,
+          "minutes": 55,
+          "prereqs": []
+        },
+        {
+          "chapter": "第5章 连接与接头设计",
+          "title": "接头与连接件的设计",
+          "summary": "能按钉载分配估算铆钉与螺栓数量，判断挤压与剪切破坏模式以及多排钉载荷不均的影响。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 6,
+          "minutes": 60,
+          "prereqs": [
+            "机身的受力与开口补强"
+          ]
+        },
+        {
+          "chapter": "第5章 连接与接头设计",
+          "title": "胶接与共固化连接",
+          "summary": "能说明胶接接头剪切与剥离受力的差别，判断搭接长度与表面处理对强度的影响并说明减小剥离的措施。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5,
+          "minutes": 55,
+          "prereqs": [
+            "复合材料层合板设计"
+          ]
+        },
+        {
+          "chapter": "第6章 起落架与回收结构",
+          "title": "起落架的结构形式与缓冲",
+          "summary": "能比较前三点与后三点起落架的载荷分配，说明弹簧与油气缓冲器吸收着陆能量的过程并判断过载是否超限。",
+          "importance": 2,
+          "difficulty": 1,
+          "weight": 5,
+          "minutes": 55,
+          "prereqs": []
+        },
+        {
+          "chapter": "第6章 起落架与回收结构",
+          "title": "回收结构的冲击载荷",
+          "summary": "能按着陆速度与缓冲行程估算冲击过载，判断伞降与撞网回收时结构需要加强的部位并提出加强方案。",
+          "importance": 2,
+          "difficulty": 3,
+          "weight": 6,
+          "minutes": 70,
+          "prereqs": [
+            "起落架的结构形式与缓冲"
+          ]
+        },
+        {
+          "chapter": "第7章 结构分析与试验",
+          "title": "结构有限元分析流程",
+          "summary": "能划分网格并施加约束与载荷，判断应力集中区域的数值结果是否受网格密度影响，并检查边界条件。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5,
+          "minutes": 60,
+          "prereqs": []
+        },
+        {
+          "chapter": "第7章 结构分析与试验",
+          "title": "静力试验与强度验证",
+          "summary": "能说明静力试验的加载方案与测点布置，判断试验结果与计算结果的偏差是否可接受并决定是否改结构。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5,
+          "minutes": 55,
+          "prereqs": [
+            "结构有限元分析流程"
+          ]
+        },
+        {
+          "chapter": "第7章 结构分析与试验",
+          "title": "疲劳与损伤容限初步",
+          "summary": "能说明循环载荷下裂纹萌生与扩展的过程，判断检查周期与结构可检性对使用安全的意义。",
+          "importance": 2,
+          "difficulty": 3,
+          "weight": 5,
+          "minutes": 70,
+          "prereqs": []
+        }
+      ]
+    },
+    {
+      "name": "无人机飞行控制",
+      "points": [
+        {
+          "chapter": "第1章 飞行动力学基础",
+          "title": "机体坐标系与运动方程",
+          "summary": "能建立机体坐标系下的六自由度方程，说明气动力与力矩在各轴上的作用方向与符号约定。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 7,
+          "minutes": 60,
+          "prereqs": []
+        },
+        {
+          "chapter": "第1章 飞行动力学基础",
+          "title": "纵向与横航向运动的解耦",
+          "summary": "能按对称性把运动分为纵向与横航向两组，判断小扰动线性化后两组方程之间耦合的来源。",
+          "importance": 2,
+          "difficulty": 3,
+          "weight": 5,
+          "minutes": 70,
+          "prereqs": [
+            "机体坐标系与运动方程"
+          ]
+        },
+        {
+          "chapter": "第2章 飞控系统的组成与功能",
+          "title": "飞控系统的功能与分层",
+          "summary": "能说明传感、控制计算与执行机构的分层结构，判断各层的时间尺度与相互之间的接口关系。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 6,
+          "minutes": 55,
+          "prereqs": []
+        },
+        {
+          "chapter": "第2章 飞控系统的组成与功能",
+          "title": "姿态角的表示与解算",
+          "summary": "能写出欧拉角与四元数的转换关系，用陀螺数据积分解算姿态，判断万向锁的影响并说明归一化的必要性。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 6,
+          "minutes": 60,
+          "prereqs": [
+            "机体坐标系与运动方程"
+          ]
+        },
+        {
+          "chapter": "第3章 姿态与控制回路",
+          "title": "姿态回路的比例微分控制",
+          "summary": "能按角速度阻尼与角度误差设计串级回路，判断增益过大引起的振荡与增益不足造成的迟滞。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 7,
+          "minutes": 80,
+          "prereqs": [
+            "姿态角的表示与解算"
+          ]
+        },
+        {
+          "chapter": "第3章 姿态与控制回路",
+          "title": "增稳与电传操纵的实现",
+          "summary": "能说明增稳回路如何改变机体模态阻尼，判断电传操纵中杆量与实际指令之间的对应关系。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5,
+          "minutes": 55,
+          "prereqs": [
+            "姿态回路的比例微分控制"
+          ]
+        },
+        {
+          "chapter": "第3章 姿态与控制回路",
+          "title": "高度与速度保持回路",
+          "summary": "能说明高度差经俯仰指令、速度差经油门指令的回路结构，判断积分环节消除静差的必要性。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 6,
+          "minutes": 60,
+          "prereqs": []
+        },
+        {
+          "chapter": "第4章 导航与制导回路",
+          "title": "导航回路的航迹跟踪",
+          "summary": "能按侧偏距与航向误差计算滚转指令，判断直线段与圆弧段切换时跟踪出现超调的原因并给出调整方向。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 7,
+          "minutes": 80,
+          "prereqs": []
+        },
+        {
+          "chapter": "第4章 导航与制导回路",
+          "title": "制导律与航路点管理",
+          "summary": "能说明航路点切换判据与盘旋指令的生成方式，判断转弯半径与飞行速度之间的匹配关系。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5,
+          "minutes": 55,
+          "prereqs": [
+            "导航回路的航迹跟踪"
+          ]
+        },
+        {
+          "chapter": "第5章 控制律设计与仿真",
+          "title": "控制律的参数整定",
+          "summary": "能按阶跃响应与频域指标整定回路参数，判断带宽提高与噪声放大之间如何取舍，并说明整定的先后顺序。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 7,
+          "minutes": 80,
+          "prereqs": [
+            "姿态回路的比例微分控制"
+          ]
+        },
+        {
+          "chapter": "第5章 控制律设计与仿真",
+          "title": "配平量与舵面限幅",
+          "summary": "能说明配平量的作用与舵面限幅的设定依据，判断限幅过小带来的操纵能力不足并给出限幅值的确定方法。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 5,
+          "minutes": 50,
+          "prereqs": []
+        },
+        {
+          "chapter": "第5章 控制律设计与仿真",
+          "title": "传感器融合与状态估计",
+          "summary": "能用互补滤波或卡尔曼滤波融合陀螺与加速度计，判断振动与磁干扰下估计结果的漂移，说明滤波参数的作用。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 7,
+          "minutes": 75,
+          "prereqs": [
+            "姿态角的表示与解算"
+          ]
+        },
+        {
+          "chapter": "第5章 控制律设计与仿真",
+          "title": "控制系统的仿真验证",
+          "summary": "能搭建六自由度模型并加入风扰与噪声，判断仿真曲线与试飞结果之间存在差异的原因以及模型简化的影响。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5,
+          "minutes": 60,
+          "prereqs": []
+        },
+        {
+          "chapter": "第6章 余度与故障处理",
+          "title": "余度配置与表决机制",
+          "summary": "能说明双余度与三余度传感器的表决方法，判断单点故障后系统降级运行的边界条件并设置故障检测判据。",
+          "importance": 2,
+          "difficulty": 3,
+          "weight": 6,
+          "minutes": 75,
+          "prereqs": []
+        },
+        {
+          "chapter": "第6章 余度与故障处理",
+          "title": "失控保护与返航逻辑",
+          "summary": "能设定失联、低电量与超界的判定阈值，判断返航高度与迫降策略是否安全可行并理清阈值之间的优先级。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 6,
+          "minutes": 55,
+          "prereqs": [
+            "余度配置与表决机制"
+          ]
+        },
+        {
+          "chapter": "第6章 余度与故障处理",
+          "title": "试飞科目与调参流程",
+          "summary": "能按悬停、航线与特情科目安排试飞顺序，判断每次试飞需要记录的参数与合格判据，并明确异常处置顺序。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 5,
+          "minutes": 60,
+          "prereqs": []
+        },
+        {
+          "chapter": "第6章 余度与故障处理",
+          "title": "飞行品质的评价指标",
+          "summary": "能用等效系统与频域指标评价操纵响应，判断品质等级划分与模态阻尼之间的对应关系以及指标超限的修改方向。",
+          "importance": 1,
+          "difficulty": 2,
+          "weight": 5,
+          "minutes": 55,
+          "prereqs": [
+            "控制律的参数整定"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "无人机通信与导航",
+      "points": [
+        {
+          "chapter": "第1章 无线电通信基础",
+          "title": "无线电波的传播特性",
+          "summary": "能说明自由空间损耗与频率、距离的关系，判断视距传播与绕射对链路质量的影响以及地形遮挡的后果。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5,
+          "minutes": 55,
+          "prereqs": []
+        },
+        {
+          "chapter": "第1章 无线电通信基础",
+          "title": "调制方式与带宽占用",
+          "summary": "能比较调幅、调频与正交频分复用的频谱效率，判断带宽占用与抗干扰能力的取舍以及误码率的变化。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5,
+          "minutes": 55,
+          "prereqs": [
+            "无线电波的传播特性"
+          ]
+        },
+        {
+          "chapter": "第2章 无人机数据链",
+          "title": "数据链的组成与工作方式",
+          "summary": "能说明地面端、机载端与中继设备的组成，判断点对点与组网方式各自适用的规模以及中继扩展距离的原理。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 6.6,
+          "minutes": 55,
+          "prereqs": []
+        },
+        {
+          "chapter": "第2章 无人机数据链",
+          "title": "上行遥控与下行遥测",
+          "summary": "能区分遥控、遥测与图传的速率与实时性要求，判断链路带宽在几种业务之间的分配原则与优先级。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 6.5,
+          "minutes": 55,
+          "prereqs": [
+            "数据链的组成与工作方式"
+          ]
+        },
+        {
+          "chapter": "第2章 无人机数据链",
+          "title": "图传的压缩与延迟",
+          "summary": "能说明分辨率、帧率与码率的关系，判断压缩带来的延迟与画面损伤对操纵的影响以及画质与码率的平衡。",
+          "importance": 1,
+          "difficulty": 2,
+          "weight": 5,
+          "minutes": 55,
+          "prereqs": []
+        },
+        {
+          "chapter": "第3章 天线与链路预算",
+          "title": "天线增益与极化方式",
+          "summary": "能读懂天线方向图与增益，判断全向与定向天线的覆盖差异以及极化失配引起的损耗与安装位置要求。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 6,
+          "minutes": 60,
+          "prereqs": [
+            "无线电波的传播特性"
+          ]
+        },
+        {
+          "chapter": "第3章 天线与链路预算",
+          "title": "链路预算与作用距离",
+          "summary": "能按发射功率、增益与接收灵敏度列出链路方程，计算最大作用距离并判断余量是否充足。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 8.2,
+          "minutes": 80,
+          "prereqs": [
+            "天线增益与极化方式"
+          ]
+        },
+        {
+          "chapter": "第3章 天线与链路预算",
+          "title": "抗干扰与跳频技术",
+          "summary": "能说明扩频与跳频提高抗干扰能力的机理，判断窄带干扰与宽带压制下通信表现的区别以及同步的实现要点。",
+          "importance": 2,
+          "difficulty": 3,
+          "weight": 5,
+          "minutes": 70,
+          "prereqs": []
+        },
+        {
+          "chapter": "第4章 卫星导航原理",
+          "title": "卫星导航的定位原理",
+          "summary": "能说明伪距测量与四星定位的方程构成，判断几何精度因子对定位误差的放大作用并解释为何至少四颗星。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 8,
+          "minutes": 60,
+          "prereqs": []
+        },
+        {
+          "chapter": "第4章 卫星导航原理",
+          "title": "定位误差来源与差分",
+          "summary": "能区分电离层、多路径与钟差的影响，判断差分与实时动态定位能把误差改善到什么程度。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 6,
+          "minutes": 75,
+          "prereqs": [
+            "卫星导航的定位原理"
+          ]
+        },
+        {
+          "chapter": "第5章 惯性导航与组合导航",
+          "title": "惯性导航的积分原理",
+          "summary": "能由角速度与比力积分推算姿态与位置，判断陀螺漂移与加速度零偏随时间累积的误差增长规律。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 7.9,
+          "minutes": 80,
+          "prereqs": []
+        },
+        {
+          "chapter": "第5章 惯性导航与组合导航",
+          "title": "组合导航的滤波结构",
+          "summary": "能说明松组合与紧组合的差别，判断卡尔曼滤波的量测更新对位置漂移的抑制作用与量测噪声的整定方法。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 7.8,
+          "minutes": 80,
+          "prereqs": [
+            "惯性导航的积分原理"
+          ]
+        },
+        {
+          "chapter": "第5章 惯性导航与组合导航",
+          "title": "磁强计与气压高度",
+          "summary": "能说明磁航向受硬磁与软磁干扰的机理，判断气压高度随温度与气流变化产生的偏差以及椭球拟合校准的作用。",
+          "importance": 1,
+          "difficulty": 2,
+          "weight": 5,
+          "minutes": 55,
+          "prereqs": []
+        },
+        {
+          "chapter": "第6章 导航设备与航图",
+          "title": "导航坐标系与坐标转换",
+          "summary": "能说明大地坐标与东北天坐标之间的转换关系，判断航路点坐标在不同坐标系下的偏差与转换顺序的影响。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5,
+          "minutes": 55,
+          "prereqs": [
+            "卫星导航的定位原理"
+          ]
+        },
+        {
+          "chapter": "第6章 导航设备与航图",
+          "title": "航图与空域信息使用",
+          "summary": "能读懂航图上的空域类别与限制区标注，判断任务航线是否需要规避特定空域，并说明航线规划的规避原则。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 3,
+          "minutes": 40,
+          "prereqs": []
+        },
+        {
+          "chapter": "第6章 导航设备与航图",
+          "title": "导航精度与完好性",
+          "summary": "能说明精度、完好性与连续性的含义，判断告警门限的设置与漏警概率之间的关系以及虚警带来的后果。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5,
+          "minutes": 60,
+          "prereqs": [
+            "组合导航的滤波结构"
+          ]
+        },
+        {
+          "chapter": "第6章 导航设备与航图",
+          "title": "导航系统的故障检测",
+          "summary": "能按残差检验判断卫星或惯导的异常输出，说明故障隔离与系统重构的基本流程以及降级后的可用性。",
+          "importance": 2,
+          "difficulty": 3,
+          "weight": 5,
+          "minutes": 70,
+          "prereqs": []
+        }
+      ]
+    }
+  ]
+}

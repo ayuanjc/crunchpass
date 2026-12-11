@@ -4,6 +4,15 @@ const { app, BrowserWindow, ipcMain, safeStorage, shell, Menu, dialog } = requir
 const path = require('node:path');
 const fs = require('node:fs');
 
+// 免安装（electron-builder portable）运行时由启动器注入 PORTABLE_EXECUTABLE_DIR。
+// 把数据目录放到 exe 同级，课程与 Key 跟着包走，不在演示机的 AppData 里留东西。
+// 目录不可写（例如放在只读 U 盘或 Program Files）时静默回落到默认 userData。
+if (process.env.PORTABLE_EXECUTABLE_DIR) {
+  try {
+    app.setPath('userData', path.join(process.env.PORTABLE_EXECUTABLE_DIR, 'ZhisheAI-data'));
+  } catch { /* 回落默认 */ }
+}
+
 // 旧名 CRAMPILOT_DEV_URL 保留兼容，新名优先
 const DEV_URL = process.env.CRUNCHPASS_DEV_URL || process.env.CRAMPILOT_DEV_URL || '';
 const LLM_TIMEOUT_MS = Number(process.env.LLM_TIMEOUT_MS || 180000);

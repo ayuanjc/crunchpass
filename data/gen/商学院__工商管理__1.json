@@ -1,0 +1,883 @@
+{
+  "college": "商学院",
+  "major": "工商管理",
+  "batch": 1,
+  "courses": [
+    {
+      "name": "管理学",
+      "points": [
+        {
+          "chapter": "第1章 管理与管理学",
+          "title": "管理的定义与四项职能",
+          "summary": "能说明管理是在特定环境中通过计划、组织、领导、控制协调他人活动以达成目标的过程，并区分四项职能各自要解决的问题。",
+          "importance": 3,
+          "difficulty": 1,
+          "weight": 5.2,
+          "minutes": 30,
+          "prereqs": []
+        },
+        {
+          "chapter": "第1章 管理与管理学",
+          "title": "管理者的三类角色与技能",
+          "summary": "能按信息、人际、决策三类角色归纳管理者的日常行为，并说明基层、中层、高层对技术技能、人际技能与概念技能的需求差别。",
+          "importance": 2,
+          "difficulty": 1,
+          "weight": 4.3,
+          "minutes": 30,
+          "prereqs": []
+        },
+        {
+          "chapter": "第2章 管理思想与管理理论",
+          "title": "科学管理理论的核心主张",
+          "summary": "能概括工作定额、标准化、差别计件工资制等主张如何提高作业效率，并指出该理论把人视为经济人、忽视心理因素的局限。",
+          "importance": 2,
+          "difficulty": 1,
+          "weight": 4.3,
+          "minutes": 30,
+          "prereqs": []
+        },
+        {
+          "chapter": "第2章 管理思想与管理理论",
+          "title": "一般管理理论的五项职能",
+          "summary": "能复述计划、组织、指挥、协调、控制五项职能的含义，并说明它们与后来通行的四项职能划分之间的对应关系。",
+          "importance": 1,
+          "difficulty": 2,
+          "weight": 4.3,
+          "minutes": 45,
+          "prereqs": []
+        },
+        {
+          "chapter": "第2章 管理思想与管理理论",
+          "title": "行为科学学派的人际关系主张",
+          "summary": "能说明霍桑试验引出的社会人假设与非正式群体结论，并据此解释为什么单纯提高工资未必能提升劳动生产率。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 2.6,
+          "minutes": 25,
+          "prereqs": []
+        },
+        {
+          "chapter": "第2章 管理思想与管理理论",
+          "title": "权变理论的基本思想",
+          "summary": "能说明不存在普遍适用的管理模式，并针对环境不确定性、技术条件与人员素质差异选择合适的组织结构与领导方式。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 4.3,
+          "minutes": 45,
+          "prereqs": []
+        },
+        {
+          "chapter": "第3章 决策",
+          "title": "决策的古典模型与有限理性模型",
+          "summary": "能比较完全理性假设与有限理性假设在信息、目标与备选方案上的差别，并说明满意原则取代最优原则的原因与代价。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5.2,
+          "minutes": 50,
+          "prereqs": []
+        },
+        {
+          "chapter": "第3章 决策",
+          "title": "决策树在方案选择中的运用",
+          "summary": "能根据损益值与概率绘制决策树，逆向计算各方案期望收益并完成剪枝，判断在风险条件下应选择哪一个备选方案。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 7.4,
+          "minutes": 90,
+          "prereqs": [
+            "决策的古典模型与有限理性模型"
+          ]
+        },
+        {
+          "chapter": "第4章 计划",
+          "title": "目标管理的实施步骤",
+          "summary": "能按目标设定、上下协商、过程授权、定期检查与成果评价的顺序说明目标管理如何落地，并指出其重结果轻过程的争议。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 6,
+          "minutes": 50,
+          "prereqs": []
+        },
+        {
+          "chapter": "第4章 计划",
+          "title": "SWOT 分析与战略计划制定",
+          "summary": "能整理优势、劣势、机会、威胁四类信息并两两组合出增长型、扭转型、多元化与防御性策略，据此写出可执行的计划要点。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 6,
+          "minutes": 75,
+          "prereqs": [
+            "目标管理的实施步骤"
+          ]
+        },
+        {
+          "chapter": "第5章 组织",
+          "title": "组织结构设计的部门化方式",
+          "summary": "能比较职能部门化、产品部门化、地区部门化与流程部门化在协作成本、响应速度与责任清晰度上的差别并判断适用情形。",
+          "importance": 1,
+          "difficulty": 2,
+          "weight": 5.2,
+          "minutes": 50,
+          "prereqs": []
+        },
+        {
+          "chapter": "第5章 组织",
+          "title": "管理幅度与管理层级的相互关系",
+          "summary": "能说明管理幅度与组织层级此消彼长的关系，并针对工作标准化程度与人员能力判断应采用扁平结构还是高耸结构。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 6,
+          "minutes": 75,
+          "prereqs": [
+            "组织结构设计的部门化方式"
+          ]
+        },
+        {
+          "chapter": "第5章 组织",
+          "title": "直线职能制与事业部制的适用条件",
+          "summary": "能对比直线职能制的统一指挥优势与事业部制的分权激励优势，并依据产品线数量与市场差异程度选择组织形式。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5.2,
+          "minutes": 50,
+          "prereqs": [
+            "管理幅度与管理层级的相互关系"
+          ]
+        },
+        {
+          "chapter": "第6章 领导",
+          "title": "领导特质理论与行为理论的差别",
+          "summary": "能说明特质理论关注领导者是什么样的人、行为理论关注领导者做什么事，并指出前者难以预测有效领导的原因。",
+          "importance": 2,
+          "difficulty": 1,
+          "weight": 3.4,
+          "minutes": 30,
+          "prereqs": []
+        },
+        {
+          "chapter": "第6章 领导",
+          "title": "权变领导模型的三类情境变量",
+          "summary": "能说明上下级关系、任务结构与职位权力如何共同决定情境的有利程度，并据此判断任务型领导与关系型领导的适用区间。",
+          "importance": 2,
+          "difficulty": 3,
+          "weight": 5.2,
+          "minutes": 75,
+          "prereqs": [
+            "领导特质理论与行为理论的差别"
+          ]
+        },
+        {
+          "chapter": "第6章 领导",
+          "title": "需要层次理论的内容与层级",
+          "summary": "能按生理、安全、社交、尊重、自我实现的顺序说明需要层次，并解释低层次需要满足后其激励作用为何明显减弱。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 5.2,
+          "minutes": 45,
+          "prereqs": []
+        },
+        {
+          "chapter": "第6章 领导",
+          "title": "双因素理论中保健因素的作用",
+          "summary": "能区分保健因素与激励因素各自引起的满意与不满，并说明为什么改善薪酬环境只能消除不满而不能产生持续动力。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 4.3,
+          "minutes": 45,
+          "prereqs": [
+            "需要层次理论的内容与层级"
+          ]
+        },
+        {
+          "chapter": "第7章 控制",
+          "title": "控制过程的三个基本环节",
+          "summary": "能按确立标准、衡量实际绩效、纠正偏差三步说明控制循环如何运转，并指出每一环节常见的失效原因与改进方向。",
+          "importance": 3,
+          "difficulty": 1,
+          "weight": 5.2,
+          "minutes": 30,
+          "prereqs": []
+        },
+        {
+          "chapter": "第7章 控制",
+          "title": "前馈控制与反馈控制的区别",
+          "summary": "能比较事前、事中、事后三种控制时点在信息获取与纠偏成本上的差异，并判断具体管理场景宜采用哪一种控制方式。",
+          "importance": 2,
+          "difficulty": 3,
+          "weight": 4.3,
+          "minutes": 70,
+          "prereqs": [
+            "控制过程的三个基本环节"
+          ]
+        },
+        {
+          "chapter": "第8章 创新",
+          "title": "组织变革的阻力来源与化解",
+          "summary": "能从个体习惯、经济安全、群体规范与结构惯性四方面识别变革阻力，并提出沟通、参与、支持与谈判等化解手段。",
+          "importance": 1,
+          "difficulty": 2,
+          "weight": 4.3,
+          "minutes": 45,
+          "prereqs": []
+        },
+        {
+          "chapter": "第8章 创新",
+          "title": "学习型组织的五项修炼",
+          "summary": "能说出自我超越、改善心智模式、共同愿景、团队学习与系统思考的含义，并说明五项修炼之间的相互支撑关系。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 2.1,
+          "minutes": 20,
+          "prereqs": []
+        }
+      ]
+    },
+    {
+      "name": "管理经济学",
+      "points": [
+        {
+          "chapter": "第1章 需求与供给",
+          "title": "需求函数与需求曲线的移动",
+          "summary": "能区分价格变化引起的需求量变动与收入、偏好、相关品价格变化引起的需求变动，并判断曲线是移动还是沿曲线滑动。",
+          "importance": 2,
+          "difficulty": 1,
+          "weight": 4.9,
+          "minutes": 30,
+          "prereqs": []
+        },
+        {
+          "chapter": "第1章 需求与供给",
+          "title": "市场均衡与比较静态分析",
+          "summary": "能联立需求与供给条件求出均衡价格与均衡数量，并分析供给或需求外生变化后新均衡的移动方向与幅度。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 6.9,
+          "minutes": 75,
+          "prereqs": [
+            "需求函数与需求曲线的移动"
+          ]
+        },
+        {
+          "chapter": "第2章 弹性理论",
+          "title": "需求价格弹性与总收益关系",
+          "summary": "能用弧弹性与点弹性两种口径计算需求价格弹性，并依据弹性大小判断降价或提价对总收益的影响方向。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 5.9,
+          "minutes": 45,
+          "prereqs": [
+            "需求函数与需求曲线的移动"
+          ]
+        },
+        {
+          "chapter": "第2章 弹性理论",
+          "title": "需求收入弹性与交叉弹性",
+          "summary": "能根据收入弹性符号判别正常品与低档品，根据交叉弹性符号判别替代品与互补品，并说明其对定价的参考价值。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 4.9,
+          "minutes": 45,
+          "prereqs": [
+            "需求价格弹性与总收益关系"
+          ]
+        },
+        {
+          "chapter": "第3章 消费者行为",
+          "title": "边际效用递减与消费者均衡",
+          "summary": "能写出消费者均衡的等边际条件，计算给定收入与价格下效用最大的购买组合，并说明边际效用递减如何决定需求曲线向下倾斜。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 5.9,
+          "minutes": 50,
+          "prereqs": []
+        },
+        {
+          "chapter": "第3章 消费者行为",
+          "title": "无差异曲线与预算约束",
+          "summary": "能画出无差异曲线与预算线并说明其斜率含义，判断最优消费点位于何处以及价格或收入变化后均衡点如何移动。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 4.9,
+          "minutes": 50,
+          "prereqs": [
+            "边际效用递减与消费者均衡"
+          ]
+        },
+        {
+          "chapter": "第3章 消费者行为",
+          "title": "替代效应与收入效应的分解",
+          "summary": "能针对价格变化把总效应拆为替代效应与收入效应，判断正常品、低档品与吉芬品三种情形下需求量的变动方向。",
+          "importance": 2,
+          "difficulty": 3,
+          "weight": 5.9,
+          "minutes": 80,
+          "prereqs": [
+            "无差异曲线与预算约束"
+          ]
+        },
+        {
+          "chapter": "第4章 生产理论",
+          "title": "短期生产函数与边际报酬递减",
+          "summary": "能由总产量曲线推出平均产量与边际产量，指出三者相互关系的三个关键交点，并说明生产合理区间的判定依据。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 5.9,
+          "minutes": 50,
+          "prereqs": []
+        },
+        {
+          "chapter": "第4章 生产理论",
+          "title": "等产量线与边际技术替代率",
+          "summary": "能说明等产量线的性质与边际技术替代率递减的原因，并判断两种要素在何种价格比下达到成本最小的组合。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 4.9,
+          "minutes": 50,
+          "prereqs": [
+            "短期生产函数与边际报酬递减"
+          ]
+        },
+        {
+          "chapter": "第4章 生产理论",
+          "title": "规模报酬的三种情形",
+          "summary": "能根据投入同比例变动时产出的变动幅度判别规模报酬递增、不变与递减，并说明其与长期平均成本曲线的关系。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 3.9,
+          "minutes": 25,
+          "prereqs": []
+        },
+        {
+          "chapter": "第5章 成本理论",
+          "title": "短期成本曲线的相互关系",
+          "summary": "能由总成本推导平均固定成本、平均可变成本、平均成本与边际成本，并说明边际成本曲线为何穿过平均成本最低点。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 7.8,
+          "minutes": 85,
+          "prereqs": [
+            "短期生产函数与边际报酬递减"
+          ]
+        },
+        {
+          "chapter": "第5章 成本理论",
+          "title": "长期成本与最优生产规模",
+          "summary": "能说明长期平均成本曲线是短期平均成本曲线的包络线，并据此判断企业应扩张、收缩还是维持现有生产规模。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 4.9,
+          "minutes": 50,
+          "prereqs": [
+            "短期成本曲线的相互关系"
+          ]
+        },
+        {
+          "chapter": "第6章 市场结构",
+          "title": "完全竞争市场的短期均衡",
+          "summary": "能按边际收益等于边际成本的法则确定产量，并比较价格与平均可变成本判断企业是盈利、亏损还是应当停产。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 6.9,
+          "minutes": 50,
+          "prereqs": []
+        },
+        {
+          "chapter": "第6章 市场结构",
+          "title": "垄断厂商的边际收益与定价",
+          "summary": "能推导垄断厂商边际收益低于价格的原因，按边际成本等于边际收益定产定价，并说明垄断造成的社会福利净损失。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 7.8,
+          "minutes": 85,
+          "prereqs": [
+            "完全竞争市场的短期均衡"
+          ]
+        },
+        {
+          "chapter": "第6章 市场结构",
+          "title": "垄断竞争与寡头的基本特征",
+          "summary": "能对比垄断竞争的产品差别与自由进出、寡头的相互依存与策略行为，并说明两种市场结构下企业定价的约束条件。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 3.9,
+          "minutes": 30,
+          "prereqs": []
+        },
+        {
+          "chapter": "第7章 定价与竞争策略",
+          "title": "价格歧视的实施条件与类型",
+          "summary": "能说明实施价格歧视需要具备的市场势力、可分市场与防转售条件，并比较一级、二级、三级歧视对产量与福利的影响。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 5.9,
+          "minutes": 70,
+          "prereqs": [
+            "垄断厂商的边际收益与定价"
+          ]
+        },
+        {
+          "chapter": "第8章 市场失灵与政府规制",
+          "title": "外部性与公共物品的效率损失",
+          "summary": "能判别正负外部性并说明私人成本与社会成本偏离如何导致产量过多或过少，比较征税、补贴与产权界定的矫正效果。",
+          "importance": 2,
+          "difficulty": 3,
+          "weight": 5.9,
+          "minutes": 70,
+          "prereqs": []
+        },
+        {
+          "chapter": "第8章 市场失灵与政府规制",
+          "title": "信息不对称与逆向选择",
+          "summary": "能说明事前信息不对称如何引发逆向选择、事后信息不对称如何引发道德风险，并指出信号传递与激励合同的作用。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 2.9,
+          "minutes": 25,
+          "prereqs": []
+        }
+      ]
+    },
+    {
+      "name": "统计学",
+      "points": [
+        {
+          "chapter": "第1章 数据的类型与来源",
+          "title": "总体样本与统计量的含义",
+          "summary": "能区分总体与样本、参数与统计量，说明抽样为何产生随机性，并判断一项研究中的观测单位与变量分别是什么。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 2.5,
+          "minutes": 25,
+          "prereqs": []
+        },
+        {
+          "chapter": "第1章 数据的类型与来源",
+          "title": "四种计量尺度的数据特征",
+          "summary": "能按定类、定序、定距、定比四种尺度判别变量类型，并说明每种尺度允许使用的集中趋势与离散程度指标。",
+          "importance": 2,
+          "difficulty": 1,
+          "weight": 3.4,
+          "minutes": 30,
+          "prereqs": []
+        },
+        {
+          "chapter": "第2章 数据的整理与描述",
+          "title": "频数分布表的编制步骤",
+          "summary": "能完成分组、确定组距与组限、计算频数与频率的全过程，并说明组距选择对分布形态呈现效果的影响。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 4.2,
+          "minutes": 45,
+          "prereqs": []
+        },
+        {
+          "chapter": "第2章 数据的整理与描述",
+          "title": "直方图与茎叶图的适用场合",
+          "summary": "能根据样本量与数据精度选择直方图或茎叶图，并从图形读出分布的中心位置、离散程度与偏斜方向。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 2.5,
+          "minutes": 25,
+          "prereqs": []
+        },
+        {
+          "chapter": "第3章 集中趋势与离散程度",
+          "title": "均值中位数与众数的比较",
+          "summary": "能计算均值、中位数与众数并说明各自受极端值影响的程度，根据分布对称性判断三者的大小顺序。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 5,
+          "minutes": 45,
+          "prereqs": []
+        },
+        {
+          "chapter": "第3章 集中趋势与离散程度",
+          "title": "方差标准差与离散系数的比较",
+          "summary": "能计算样本方差与标准差并说明自由度修正的原因，在均值水平或计量单位不同时改用离散系数比较离散程度。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 5,
+          "minutes": 45,
+          "prereqs": [
+            "均值中位数与众数的比较"
+          ]
+        },
+        {
+          "chapter": "第4章 概率与随机变量",
+          "title": "概率加法法则与乘法法则",
+          "summary": "能判断事件是否互斥与独立，选用相应法则计算并事件、交事件与条件概率，并用全概率公式处理分情形问题。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 4.2,
+          "minutes": 45,
+          "prereqs": []
+        },
+        {
+          "chapter": "第4章 概率与随机变量",
+          "title": "离散型随机变量的期望与方差",
+          "summary": "能由分布律计算期望、方差与标准差，并利用期望与方差的线性性质求随机变量线性组合的均值与方差。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5,
+          "minutes": 50,
+          "prereqs": []
+        },
+        {
+          "chapter": "第4章 概率与随机变量",
+          "title": "正态分布的标准化与查表",
+          "summary": "能把一般正态变量标准化为标准正态变量，查表求区间概率与分位点，并解决已知概率反求临界值的问题。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 5,
+          "minutes": 45,
+          "prereqs": [
+            "离散型随机变量的期望与方差"
+          ]
+        },
+        {
+          "chapter": "第5章 抽样分布",
+          "title": "样本均值的抽样分布与中心极限定理",
+          "summary": "能写出样本均值的期望与标准误，说明总体分布不正态时样本量增大后分布趋于正态的条件与含义。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 6.7,
+          "minutes": 80,
+          "prereqs": []
+        },
+        {
+          "chapter": "第5章 抽样分布",
+          "title": "抽样误差与标准误的区别",
+          "summary": "能区分单个样本的抽样误差与统计量的标准误，说明总体标准差未知时改用样本标准差估计带来的影响。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 4.2,
+          "minutes": 45,
+          "prereqs": [
+            "样本均值的抽样分布与中心极限定理"
+          ]
+        },
+        {
+          "chapter": "第6章 参数估计",
+          "title": "点估计的评价标准",
+          "summary": "能按无偏性、有效性与一致性三个标准评价估计量优劣，并举例说明有偏但均方误差更小的取舍情形。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 3.4,
+          "minutes": 30,
+          "prereqs": []
+        },
+        {
+          "chapter": "第6章 参数估计",
+          "title": "总体均值的区间估计",
+          "summary": "能根据总体方差是否已知、样本量大小选择统计量，构造置信区间并解释置信水平的实际含义。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 7.9,
+          "minutes": 85,
+          "prereqs": [
+            "样本均值的抽样分布与中心极限定理"
+          ]
+        },
+        {
+          "chapter": "第6章 参数估计",
+          "title": "样本量的确定方法",
+          "summary": "能在给定置信水平、允许误差与总体方差条件下反算所需样本量，并说明总体比例估计时取最保守比例的缘由。",
+          "importance": 1,
+          "difficulty": 2,
+          "weight": 4.2,
+          "minutes": 50,
+          "prereqs": [
+            "总体均值的区间估计"
+          ]
+        },
+        {
+          "chapter": "第7章 假设检验",
+          "title": "假设检验的基本步骤与两类错误",
+          "summary": "能写出原假设与备择假设、选择显著性水平并作出判断，说明第一类错误与第二类错误的权衡关系。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 5.9,
+          "minutes": 50,
+          "prereqs": []
+        },
+        {
+          "chapter": "第7章 假设检验",
+          "title": "单样本均值检验的统计量构造",
+          "summary": "能依据总体方差已知与否选用正态统计量或 t 统计量，完成单侧与双侧检验并给出符合语境的结论表述。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 6.7,
+          "minutes": 80,
+          "prereqs": [
+            "假设检验的基本步骤与两类错误"
+          ]
+        },
+        {
+          "chapter": "第7章 假设检验",
+          "title": "两个总体均值之差的检验",
+          "summary": "能区分独立样本与配对样本两种设计，选择合并方差或配对差值做法，判断两组均值差异是否具有统计显著性。",
+          "importance": 2,
+          "difficulty": 3,
+          "weight": 5,
+          "minutes": 75,
+          "prereqs": [
+            "单样本均值检验的统计量构造"
+          ]
+        },
+        {
+          "chapter": "第8章 方差分析",
+          "title": "单因素方差分析的基本原理",
+          "summary": "能分解总离差平方和为组间与组内两部分，构造 F 统计量检验多组均值是否相等，并说明方差齐性前提的作用。",
+          "importance": 2,
+          "difficulty": 3,
+          "weight": 5,
+          "minutes": 75,
+          "prereqs": [
+            "假设检验的基本步骤与两类错误"
+          ]
+        },
+        {
+          "chapter": "第9章 回归分析",
+          "title": "一元线性回归的最小二乘估计",
+          "summary": "能写出回归模型并说明最小二乘准则，由样本数据求出斜率与截距，解释斜率系数的经济或物理含义。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 6.7,
+          "minutes": 85,
+          "prereqs": []
+        },
+        {
+          "chapter": "第9章 回归分析",
+          "title": "回归方程的拟合优度与显著性检验",
+          "summary": "能计算判定系数并解释其含义，对回归系数作显著性检验，区分统计显著与实际重要两种不同判断。",
+          "importance": 2,
+          "difficulty": 3,
+          "weight": 5,
+          "minutes": 70,
+          "prereqs": [
+            "一元线性回归的最小二乘估计"
+          ]
+        },
+        {
+          "chapter": "第10章 时间序列",
+          "title": "时间序列的构成因素与分解",
+          "summary": "能识别长期趋势、季节变动、循环变动与不规则变动四类因素，说明加法模型与乘法模型的适用差别。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 2.5,
+          "minutes": 25,
+          "prereqs": []
+        }
+      ]
+    },
+    {
+      "name": "会计学",
+      "points": [
+        {
+          "chapter": "第1章 会计基本概念与目标",
+          "title": "会计信息质量要求的八项内容",
+          "summary": "能说出可靠性、相关性、可理解性、可比性、实质重于形式、重要性、谨慎性与及时性，并判断具体处理是否违背要求。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 3.7,
+          "minutes": 30,
+          "prereqs": []
+        },
+        {
+          "chapter": "第1章 会计基本概念与目标",
+          "title": "会计基本假设与权责发生制",
+          "summary": "能说明会计主体、持续经营、会计分期与货币计量四项假设的作用，并据权责发生制判断收入费用应归属的期间。",
+          "importance": 3,
+          "difficulty": 1,
+          "weight": 4.7,
+          "minutes": 30,
+          "prereqs": []
+        },
+        {
+          "chapter": "第2章 会计要素与会计等式",
+          "title": "会计要素的确认条件",
+          "summary": "能按资产、负债、所有者权益、收入、费用、利润六要素的定义判断经济事项应归入哪一要素，并说明确认的两个条件。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5.6,
+          "minutes": 45,
+          "prereqs": []
+        },
+        {
+          "chapter": "第2章 会计要素与会计等式",
+          "title": "会计等式与经济业务的恒等关系",
+          "summary": "能写出资产等于负债加所有者权益的静态等式与扩展的动态等式，说明为何任何业务发生后等式两边仍然相等。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 5.6,
+          "minutes": 45,
+          "prereqs": []
+        },
+        {
+          "chapter": "第2章 会计要素与会计等式",
+          "title": "经济业务对会计等式的影响",
+          "summary": "能把具体业务归为资产内部增减、资产与权益同增、同减等类型，判断其对会计等式的具体影响并核对平衡。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 4.7,
+          "minutes": 45,
+          "prereqs": [
+            "会计等式与经济业务的恒等关系"
+          ]
+        },
+        {
+          "chapter": "第3章 会计科目与账户",
+          "title": "会计科目与账户的区别",
+          "summary": "能说明会计科目是分类名称而账户有结构与余额，按经济内容对科目分类并判断某科目应归属的报表项目。",
+          "importance": 2,
+          "difficulty": 1,
+          "weight": 3.7,
+          "minutes": 30,
+          "prereqs": []
+        },
+        {
+          "chapter": "第4章 复式记账与借贷",
+          "title": "借贷记账法的记账规则",
+          "summary": "能按有借必有贷、借贷必相等的规则确定每笔业务的借贷方向与金额，并说明资产类与负债类账户的结构差异。",
+          "importance": 3,
+          "difficulty": 1,
+          "weight": 5.6,
+          "minutes": 30,
+          "prereqs": []
+        },
+        {
+          "chapter": "第4章 复式记账与借贷",
+          "title": "试算平衡表的编制与局限",
+          "summary": "能编制发生额与余额试算平衡表检查记账差错，并指出借贷平衡不能发现重记、漏记与方向颠倒等错误。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 4.7,
+          "minutes": 45,
+          "prereqs": [
+            "借贷记账法的记账规则"
+          ]
+        },
+        {
+          "chapter": "第5章 凭证账簿与处理程序",
+          "title": "原始凭证与记账凭证的审核",
+          "summary": "能按真实性、合法性、完整性、正确性四项要求审核原始凭证，并说明记账凭证与原始凭证的对应关系。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 2.8,
+          "minutes": 25,
+          "prereqs": []
+        },
+        {
+          "chapter": "第5章 凭证账簿与处理程序",
+          "title": "记账凭证核算形式的基本流程",
+          "summary": "能按取得凭证、编制记账凭证、登记明细账、登记总账、对账结账、编制报表的顺序描述账务处理程序。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 2.8,
+          "minutes": 30,
+          "prereqs": []
+        },
+        {
+          "chapter": "第6章 主要经济业务核算",
+          "title": "采购与销售业务的账务处理",
+          "summary": "能处理采购与销售环节的价款、增值税、运费与预收款，判断应计入存货成本还是当期损益的具体项目。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 6.5,
+          "minutes": 55,
+          "prereqs": [
+            "借贷记账法的记账规则"
+          ]
+        },
+        {
+          "chapter": "第6章 主要经济业务核算",
+          "title": "固定资产取得与折旧的核算",
+          "summary": "能确定固定资产入账价值，按年限平均法或工作量法计算折旧并编制分录，判断后续支出应资本化还是费用化。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 7.5,
+          "minutes": 80,
+          "prereqs": []
+        },
+        {
+          "chapter": "第7章 期末调整与结账",
+          "title": "期末计提与摊销的调整分录",
+          "summary": "能编制计提折旧、摊销待摊费用、计提利息与坏账准备等调整分录，说明为何调整事项必须在结账前完成。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 7.5,
+          "minutes": 80,
+          "prereqs": [
+            "固定资产取得与折旧的核算"
+          ]
+        },
+        {
+          "chapter": "第7章 期末调整与结账",
+          "title": "结转损益与利润形成的核算",
+          "summary": "能把收入与费用类账户余额结转至本年利润，计算营业利润、利润总额与净利润，并处理所得税费用。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 6.5,
+          "minutes": 55,
+          "prereqs": [
+            "期末计提与摊销的调整分录"
+          ]
+        },
+        {
+          "chapter": "第8章 财务报表编制",
+          "title": "资产负债表项目的填列方法",
+          "summary": "能按总账余额直接填列、分析计算填列与明细账余额分析填列三种方法处理各项目，并解释流动性的排列顺序。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5.6,
+          "minutes": 50,
+          "prereqs": []
+        },
+        {
+          "chapter": "第8章 财务报表编制",
+          "title": "利润表的结构与编制步骤",
+          "summary": "能按营业利润、利润总额、净利润三段式结构填列利润表，说明各项目与收入费用类账户的对应关系。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 4.7,
+          "minutes": 50,
+          "prereqs": [
+            "结转损益与利润形成的核算"
+          ]
+        },
+        {
+          "chapter": "第8章 财务报表编制",
+          "title": "现金流量表的三类活动划分",
+          "summary": "能判断现金收支属于经营、投资还是筹资活动，说明直接法与间接法在经营活动现金流列示上的差别。",
+          "importance": 1,
+          "difficulty": 2,
+          "weight": 4.7,
+          "minutes": 45,
+          "prereqs": []
+        },
+        {
+          "chapter": "第9章 财务报表分析",
+          "title": "偿债能力与营运能力指标计算",
+          "summary": "能计算流动比率、速动比率、资产负债率与存货周转率等指标，并结合行业特点判断企业短期与长期偿债压力。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 7.5,
+          "minutes": 75,
+          "prereqs": []
+        },
+        {
+          "chapter": "第9章 财务报表分析",
+          "title": "盈利能力指标与杜邦分析",
+          "summary": "能计算销售净利率、总资产报酬率与净资产收益率，并用杜邦分解说明盈利能力、营运能力与资本结构的贡献。",
+          "importance": 2,
+          "difficulty": 3,
+          "weight": 5.6,
+          "minutes": 70,
+          "prereqs": [
+            "偿债能力与营运能力指标计算"
+          ]
+        }
+      ]
+    }
+  ]
+}

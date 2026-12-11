@@ -1,0 +1,871 @@
+{
+  "college": "美术设计与建筑学院",
+  "major": "动画",
+  "batch": 1,
+  "courses": [
+    {
+      "name": "视听语言与影视美学",
+      "points": [
+        {
+          "chapter": "第1章 画面造型与构图",
+          "title": "画框与画面空间的分割",
+          "summary": "能用画框边界说明叙事空间的内外界限，判断开放构图与封闭构图在同一场景中造成的心理差别，并说明它对观众视线的引导作用。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5,
+          "minutes": 45,
+          "prereqs": []
+        },
+        {
+          "chapter": "第1章 画面造型与构图",
+          "title": "三分构图与视觉中心",
+          "summary": "能按三分法划出四个视觉重点位置，判断主体偏离中心时的画面张力，并说明主体与留白的比例如何影响观看顺序。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 2.5,
+          "minutes": 25,
+          "prereqs": []
+        },
+        {
+          "chapter": "第1章 画面造型与构图",
+          "title": "前中后景的层次安排",
+          "summary": "能区分前景中景背景各自的叙事任务，判断多层景深画面中哪一层承担信息交代，并说明遮挡关系对空间深度的影响。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5,
+          "minutes": 45,
+          "prereqs": []
+        },
+        {
+          "chapter": "第1章 画面造型与构图",
+          "title": "线条构成与画面平衡",
+          "summary": "能辨认水平垂直线与斜线在画面中产生的稳定或动荡感，判断同一构图改用不同主导线条后平衡是否成立。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 2.5,
+          "minutes": 30,
+          "prereqs": [
+            "三分构图与视觉中心"
+          ]
+        },
+        {
+          "chapter": "第2章 景别、角度与镜头运动",
+          "title": "景别划分与叙事功能",
+          "summary": "能按取景范围区分远景全景中景近景特写，判断某段情节该用哪种景别交代环境或情绪，并说明景别跳变的节奏作用。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 8,
+          "minutes": 55,
+          "prereqs": [
+            "画框与画面空间的分割"
+          ]
+        },
+        {
+          "chapter": "第2章 景别、角度与镜头运动",
+          "title": "摄影角度的表意差别",
+          "summary": "能区分平视仰视俯视三种角度带来的权力与情绪暗示，判断同一人物在不同角度下的观感差异，并说明角度与景别的配合。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5,
+          "minutes": 45,
+          "prereqs": []
+        },
+        {
+          "chapter": "第2章 景别、角度与镜头运动",
+          "title": "推拉摇移的运动效果",
+          "summary": "能说明推拉摇移跟升降各自改变的画框范围与视点关系，判断一段运动镜头用哪种方式完成场面调度与情绪推进。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 8,
+          "minutes": 70,
+          "prereqs": [
+            "摄影角度的表意差别"
+          ]
+        },
+        {
+          "chapter": "第2章 景别、角度与镜头运动",
+          "title": "主观镜头与视点调度",
+          "summary": "能辨认主观镜头与客观镜头的视点归属，判断一组镜头中视点是否发生转移，并说明视点切换对观众代入感的影响。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 2.5,
+          "minutes": 35,
+          "prereqs": [
+            "摄影角度的表意差别"
+          ]
+        },
+        {
+          "chapter": "第3章 光影与色彩造型",
+          "title": "光位与影调的基本类型",
+          "summary": "能按主光位置区分顺光侧光逆光顶光，判断画面中光比大小与阴影软硬，并说明布光方案对人物立体感与气氛的作用。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 8,
+          "minutes": 55,
+          "prereqs": []
+        },
+        {
+          "chapter": "第3章 光影与色彩造型",
+          "title": "色温控制与色彩情绪",
+          "summary": "能判断画面偏冷或偏暖的色温倾向，说明同一场景换用不同色温后的情绪变化，并指出色彩基调与叙事情绪的对应关系。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5,
+          "minutes": 50,
+          "prereqs": [
+            "光位与影调的基本类型"
+          ]
+        },
+        {
+          "chapter": "第3章 光影与色彩造型",
+          "title": "高调画面与低调画面",
+          "summary": "能根据明暗面积比例区分高调低调与中间调画面，判断某一场景的影调归属，并说明影调选择与题材情绪是否匹配。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 2.5,
+          "minutes": 25,
+          "prereqs": [
+            "光位与影调的基本类型"
+          ]
+        },
+        {
+          "chapter": "第4章 声音与声画关系",
+          "title": "人声音乐与音响的层次",
+          "summary": "能区分人声音乐音响三类声音元素的功能，判断一段声轨中哪一层在主导叙事，并说明三层声音叠合时的主次处理。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5,
+          "minutes": 45,
+          "prereqs": []
+        },
+        {
+          "chapter": "第4章 声音与声画关系",
+          "title": "声画同步与声画对位",
+          "summary": "能判断声音与画面是同步还是对位关系，说明对位造成的反讽或补充效果，并分析声画错位如何改变镜头的含义。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 8,
+          "minutes": 75,
+          "prereqs": [
+            "人声音乐与音响的层次"
+          ]
+        },
+        {
+          "chapter": "第4章 声音与声画关系",
+          "title": "画外空间的声音建构",
+          "summary": "能说明画外音如何暗示镜头之外的行动与环境，判断某段戏是否依靠声音扩展了可见空间，并指出其叙事作用。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 2.5,
+          "minutes": 30,
+          "prereqs": [
+            "人声音乐与音响的层次"
+          ]
+        },
+        {
+          "chapter": "第5章 剪辑与时间处理",
+          "title": "剪辑点的选择与匹配",
+          "summary": "能在一段连续动作中找到可剪的动接动与静接静位置，判断两个镜头能否按图形或动作匹配，并说明跳切造成的断裂感。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 8,
+          "minutes": 80,
+          "prereqs": [
+            "景别划分与叙事功能"
+          ]
+        },
+        {
+          "chapter": "第5章 剪辑与时间处理",
+          "title": "轴线规律与越轴处理",
+          "summary": "能画出人物关系轴线并判断机位是否越轴，说明越轴后观众空间感混乱的原因，并指出合理越轴可用的过渡手段。",
+          "importance": 2,
+          "difficulty": 3,
+          "weight": 5,
+          "minutes": 75,
+          "prereqs": [
+            "景别划分与叙事功能"
+          ]
+        },
+        {
+          "chapter": "第5章 剪辑与时间处理",
+          "title": "叙事时间与空间压缩",
+          "summary": "能辨认省略剪辑对时间的压缩方式，判断一段蒙太奇序列省略了哪些过程，并说明时间省略对叙事节奏与信息密度的影响。",
+          "importance": 2,
+          "difficulty": 3,
+          "weight": 5,
+          "minutes": 90,
+          "prereqs": [
+            "剪辑点的选择与匹配"
+          ]
+        },
+        {
+          "chapter": "第5章 剪辑与时间处理",
+          "title": "转场方式与选择依据",
+          "summary": "能区分切叠化划像与淡入淡出各自的时空含义，判断两个场景之间该用哪种转场，并说明硬切与软化转场的适用场合。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 2.5,
+          "minutes": 30,
+          "prereqs": [
+            "剪辑点的选择与匹配"
+          ]
+        },
+        {
+          "chapter": "第6章 蒙太奇与叙事结构",
+          "title": "蒙太奇的构成与分类",
+          "summary": "能说明叙事蒙太奇与表现蒙太奇的构成差异，判断一组镜头属于平行交叉还是隐喻积累，并指出其对意义生成的作用。",
+          "importance": 2,
+          "difficulty": 1,
+          "weight": 5,
+          "minutes": 35,
+          "prereqs": []
+        },
+        {
+          "chapter": "第6章 蒙太奇与叙事结构",
+          "title": "叙事视点与结构组织",
+          "summary": "能判断影片采用全知限制还是多视点结构，说明视点选择如何限定观众获知的信息，并分析结构安排对悬念的影响。",
+          "importance": 2,
+          "difficulty": 3,
+          "weight": 5,
+          "minutes": 70,
+          "prereqs": [
+            "蒙太奇的构成与分类"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "数字动画概论",
+      "points": [
+        {
+          "chapter": "第1章 动画本体与起源",
+          "title": "视觉暂留与动画原理",
+          "summary": "能说明视觉暂留与似动现象如何使连续静帧被感知为运动，判断一组画面能否形成连续运动，并指出频率不足时的闪烁问题。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 8,
+          "minutes": 55,
+          "prereqs": []
+        },
+        {
+          "chapter": "第1章 动画本体与起源",
+          "title": "动画与电影的技术同源",
+          "summary": "能说明动画与实拍电影在逐格记录与放映原理上的共同点，判断两者在制作方式上的分歧所在，并举例说明技术同源的表现。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 3,
+          "minutes": 30,
+          "prereqs": []
+        },
+        {
+          "chapter": "第1章 动画本体与起源",
+          "title": "逐格拍摄与帧序列观念",
+          "summary": "能说明逐格拍摄如何把时间拆成离散帧序列，判断一段动作需要多少帧完成，并指出帧率变化对运动速度感知的影响。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5,
+          "minutes": 45,
+          "prereqs": [
+            "视觉暂留与动画原理"
+          ]
+        },
+        {
+          "chapter": "第2章 动画类型与技术形态",
+          "title": "二维三维与定格的分野",
+          "summary": "能按成像方式区分二维三维与定格动画，判断某部作品属于哪一类技术形态，并说明三者在空间感与制作成本上的差别。",
+          "importance": 2,
+          "difficulty": 1,
+          "weight": 5,
+          "minutes": 35,
+          "prereqs": []
+        },
+        {
+          "chapter": "第2章 动画类型与技术形态",
+          "title": "实验动画与商业动画",
+          "summary": "能说明实验动画在形式探索上的取向与商业动画在叙事服务上的取向，判断一部短片更接近哪一类，并指出其形式特征。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 3,
+          "minutes": 30,
+          "prereqs": [
+            "二维三维与定格的分野"
+          ]
+        },
+        {
+          "chapter": "第2章 动画类型与技术形态",
+          "title": "动画短片与系列片形态",
+          "summary": "能区分艺术短片系列片与长片的篇幅与结构差别，判断某项目适合哪种形态，并说明形态选择对制作周期的影响。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 3,
+          "minutes": 30,
+          "prereqs": []
+        },
+        {
+          "chapter": "第3章 数字动画制作流程",
+          "title": "企划与剧本的前期准备",
+          "summary": "能说明动画企划包含的题材定位与预算周期要素，判断一份企划案是否具备可执行性，并指出剧本改编为动画时的取舍。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5,
+          "minutes": 50,
+          "prereqs": []
+        },
+        {
+          "chapter": "第3章 数字动画制作流程",
+          "title": "分镜与动态分镜的作用",
+          "summary": "能读懂分镜表中的景别机位与时长标注，判断一段戏的分镜是否连贯，并说明动态分镜在预演节奏与修改成本上的作用。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 8,
+          "minutes": 60,
+          "prereqs": [
+            "企划与剧本的前期准备"
+          ]
+        },
+        {
+          "chapter": "第3章 数字动画制作流程",
+          "title": "美术设定与风格统一",
+          "summary": "能说明角色设定场景设定与色彩设定的分工，判断同一项目各设定稿风格是否统一，并指出风格冲突常见的来源。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5,
+          "minutes": 50,
+          "prereqs": [
+            "企划与剧本的前期准备"
+          ]
+        },
+        {
+          "chapter": "第3章 数字动画制作流程",
+          "title": "中期制作与后期合成衔接",
+          "summary": "能说明中期原动画与后期合成特效的交接内容，判断一道工序的输出是否满足下一环节要求，并指出常见的交接缺失。",
+          "importance": 2,
+          "difficulty": 3,
+          "weight": 5,
+          "minutes": 65,
+          "prereqs": [
+            "分镜与动态分镜的作用"
+          ]
+        },
+        {
+          "chapter": "第4章 二维动画技术基础",
+          "title": "原画中间画与摄影表",
+          "summary": "能读懂摄影表上的层号与帧位标记，判断一段动作的原画与中间画如何分配，并说明摄影表对拍摄与合成的指令作用。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 8,
+          "minutes": 60,
+          "prereqs": [
+            "逐格拍摄与帧序列观念"
+          ]
+        },
+        {
+          "chapter": "第4章 二维动画技术基础",
+          "title": "分层与背景移动的合成",
+          "summary": "能说明前景中景背景分层的作用，判断移动背景与循环动作如何配合产生前进感，并指出分层错误造成的穿帮。",
+          "importance": 2,
+          "difficulty": 3,
+          "weight": 5,
+          "minutes": 60,
+          "prereqs": [
+            "原画中间画与摄影表"
+          ]
+        },
+        {
+          "chapter": "第4章 二维动画技术基础",
+          "title": "无纸动画的绘制流程",
+          "summary": "能说明无纸动画从草图到上色合成的软件流程，判断各环节的交付物形式，并指出与传统纸上流程在修改效率上的差别。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 3,
+          "minutes": 30,
+          "prereqs": [
+            "原画中间画与摄影表"
+          ]
+        },
+        {
+          "chapter": "第5章 三维动画技术基础",
+          "title": "建模方式与多边形布线",
+          "summary": "能区分多边形建模曲面建模与雕刻建模的适用对象，判断一套布线的疏密是否合理，并说明布线对形变与渲染的影响。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 8,
+          "minutes": 80,
+          "prereqs": []
+        },
+        {
+          "chapter": "第5章 三维动画技术基础",
+          "title": "材质灯光与渲染输出",
+          "summary": "能说明材质参数与灯光布置对最终画面的作用，判断一次渲染输出该选哪种分辨率与格式，并指出渲染时间的主要影响因素。",
+          "importance": 2,
+          "difficulty": 3,
+          "weight": 5,
+          "minutes": 70,
+          "prereqs": [
+            "建模方式与多边形布线"
+          ]
+        },
+        {
+          "chapter": "第5章 三维动画技术基础",
+          "title": "骨骼绑定与动作驱动",
+          "summary": "能说明骨骼层级与权重绑定如何驱动模型形变，判断一套绑定能否完成基本动作，并指出权重分配不当造成的破面。",
+          "importance": 2,
+          "difficulty": 3,
+          "weight": 5,
+          "minutes": 70,
+          "prereqs": [
+            "建模方式与多边形布线"
+          ]
+        },
+        {
+          "chapter": "第6章 动画产业与创作组织",
+          "title": "动画生产的岗位分工",
+          "summary": "能列出企划导演原画动画背景合成等主要岗位职责，判断一份制作名单中各环节的衔接关系，并说明分工对进度的影响。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 3,
+          "minutes": 25,
+          "prereqs": []
+        },
+        {
+          "chapter": "第6章 动画产业与创作组织",
+          "title": "中国动画的民族化表达",
+          "summary": "能说明中国动画在造型与叙事上借鉴传统艺术的具体做法，判断一部作品民族风格的来源，并指出其与现代技术的结合方式。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 8,
+          "minutes": 55,
+          "prereqs": []
+        },
+        {
+          "chapter": "第6章 动画产业与创作组织",
+          "title": "动画节的评审与发行",
+          "summary": "能说明动画节展的评审取向与发行渠道的差别，判断一部作品适合投递哪类影展或平台，并指出投递材料准备的要点。",
+          "importance": 2,
+          "difficulty": 1,
+          "weight": 5,
+          "minutes": 35,
+          "prereqs": []
+        }
+      ]
+    },
+    {
+      "name": "动画运动规律Ⅰ",
+      "points": [
+        {
+          "chapter": "第1章 动画时间与帧的分配",
+          "title": "帧数与运动速度的关系",
+          "summary": "能说明帧数分配如何决定动作快慢，判断同一动作增减帧数后的速度变化，并指出帧率不统一时速度失真的原因。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 8,
+          "minutes": 55,
+          "prereqs": []
+        },
+        {
+          "chapter": "第1章 动画时间与帧的分配",
+          "title": "匀速与变速的时间分配",
+          "summary": "能区分匀速运动与加减速运动的时间曲线，判断一段位移该在哪些帧加速或减速，并说明变速对重量感的暗示。",
+          "importance": 2,
+          "difficulty": 3,
+          "weight": 5,
+          "minutes": 60,
+          "prereqs": [
+            "帧数与运动速度的关系"
+          ]
+        },
+        {
+          "chapter": "第1章 动画时间与帧的分配",
+          "title": "摄影表与曝光节奏",
+          "summary": "能按摄影表读取每一格的曝光次数，判断同一动作拍二或拍三后的节奏差别，并说明曝光方式对动作流畅度的影响。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 4,
+          "minutes": 30,
+          "prereqs": [
+            "帧数与运动速度的关系"
+          ]
+        },
+        {
+          "chapter": "第2章 预备动作与缓冲",
+          "title": "预备动作的判断与设计",
+          "summary": "能说明预备动作如何为主动作蓄势并提示方向，判断一段动作是否缺少预备，并指出预备幅度与动作力度的对应关系。",
+          "importance": 3,
+          "difficulty": 1,
+          "weight": 8,
+          "minutes": 35,
+          "prereqs": []
+        },
+        {
+          "chapter": "第2章 预备动作与缓冲",
+          "title": "缓冲与收势的处理",
+          "summary": "能说明动作结束前的减速与回弹如何形成收势，判断一段动作收尾是否生硬，并指出缓冲帧数该随速度如何调整。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5,
+          "minutes": 50,
+          "prereqs": [
+            "预备动作的判断与设计"
+          ]
+        },
+        {
+          "chapter": "第2章 预备动作与缓冲",
+          "title": "反向动作与力量蓄积",
+          "summary": "能说明身体各部位先后启动形成的反向动作，判断一段用力动作的传导顺序是否正确，并指出力量从脚到手的传递路径。",
+          "importance": 2,
+          "difficulty": 3,
+          "weight": 5,
+          "minutes": 60,
+          "prereqs": [
+            "预备动作的判断与设计"
+          ]
+        },
+        {
+          "chapter": "第3章 挤压与拉伸",
+          "title": "挤压拉伸的体积守恒",
+          "summary": "能说明挤压与拉伸时体积应基本保持不变的道理，判断一张形变图是否失真，并指出落地与起跳瞬间的形变方向。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 8,
+          "minutes": 70,
+          "prereqs": []
+        },
+        {
+          "chapter": "第3章 挤压与拉伸",
+          "title": "弹性形变的幅度控制",
+          "summary": "能判断不同材质在受力后的形变幅度差异，说明硬质与软质物体的回弹次数如何安排，并指出形变过度造成的失真。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5,
+          "minutes": 55,
+          "prereqs": [
+            "挤压拉伸的体积守恒"
+          ]
+        },
+        {
+          "chapter": "第3章 挤压与拉伸",
+          "title": "柔软物与刚性物的差别",
+          "summary": "能区分布料毛发等柔软物与金属石块等刚性物的运动特征，判断同一动作施加在两类物体上的差异，并说明表现要点。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 4,
+          "minutes": 30,
+          "prereqs": [
+            "挤压拉伸的体积守恒"
+          ]
+        },
+        {
+          "chapter": "第4章 弧线与运动轨迹",
+          "title": "弧线运动与抛物线轨迹",
+          "summary": "能说明肢体摆动与抛掷物为何走弧线，判断一条运动轨迹是否自然，并指出以直线代替弧线时动作僵硬的原因。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 8,
+          "minutes": 70,
+          "prereqs": []
+        },
+        {
+          "chapter": "第4章 弧线与运动轨迹",
+          "title": "关键帧与轨迹的修正",
+          "summary": "能在一段动作中定位关键帧并检查其间距，判断轨迹是否需要增删中间画修正，并说明修正后对节奏的影响。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5,
+          "minutes": 55,
+          "prereqs": [
+            "弧线运动与抛物线轨迹"
+          ]
+        },
+        {
+          "chapter": "第4章 弧线与运动轨迹",
+          "title": "旋转运动的重心变化",
+          "summary": "能说明物体绕轴旋转时重心位置的移动规律，判断翻滚与摆动动作的重心是否稳定，并指出失衡感觉的产生原因。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5,
+          "minutes": 60,
+          "prereqs": [
+            "弧线运动与抛物线轨迹"
+          ]
+        },
+        {
+          "chapter": "第5章 跟随动作与重叠动作",
+          "title": "跟随动作的延迟表达",
+          "summary": "能说明主体停止后附属部分仍继续运动的延迟现象，判断一段动作的跟随是否到位，并指出延迟时间与物体软硬的关系。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 8,
+          "minutes": 55,
+          "prereqs": [
+            "缓冲与收势的处理"
+          ]
+        },
+        {
+          "chapter": "第5章 跟随动作与重叠动作",
+          "title": "重叠动作与主次关系",
+          "summary": "能区分主动作与重叠动作的主次，判断多个部位同时运动时的先后次序，并说明重叠处理对动作丰富度的作用。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5,
+          "minutes": 60,
+          "prereqs": [
+            "跟随动作的延迟表达"
+          ]
+        },
+        {
+          "chapter": "第5章 跟随动作与重叠动作",
+          "title": "附属物如头发衣角的运动",
+          "summary": "能说明头发衣角等附属物受惯性与风阻影响产生的摆动，判断其运动方向是否合理，并指出附属物与主体动作的时间差。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 4,
+          "minutes": 35,
+          "prereqs": [
+            "跟随动作的延迟表达"
+          ]
+        },
+        {
+          "chapter": "第6章 原画与中间画绘制",
+          "title": "原画的分层与标号",
+          "summary": "能按层号整理原画并标注帧位与动作提示，判断一套原画的分层是否便于加动画，并指出标号混乱造成的错帧。",
+          "importance": 2,
+          "difficulty": 1,
+          "weight": 5,
+          "minutes": 30,
+          "prereqs": []
+        },
+        {
+          "chapter": "第6章 原画与中间画绘制",
+          "title": "中间画的等分与加动画",
+          "summary": "能按动作幅度决定中间画数量并做等分或非等分处理，判断一组中间画是否保持体积与轨迹，并指出常见的走形问题。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 4,
+          "minutes": 35,
+          "prereqs": [
+            "原画的分层与标号"
+          ]
+        },
+        {
+          "chapter": "第6章 原画与中间画绘制",
+          "title": "动作检查与循环制作",
+          "summary": "能用翻页或预演方式检查动作连贯性，判断循环动作首尾帧能否衔接，并指出循环点选择不当造成的跳动。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 4,
+          "minutes": 30,
+          "prereqs": [
+            "中间画的等分与加动画"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "动画运动规律Ⅱ",
+      "points": [
+        {
+          "chapter": "第1章 人物步态与行走循环",
+          "title": "行走循环的关键姿势",
+          "summary": "能说出行走循环中接触下沉过渡上升四个关键姿势，判断一组走路原画是否完整，并指出缺少姿势导致的滑步。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 8,
+          "minutes": 60,
+          "prereqs": []
+        },
+        {
+          "chapter": "第1章 人物步态与行走循环",
+          "title": "重心转移与跨步节奏",
+          "summary": "能说明行走时重心在两腿间转移的规律，判断跨步节奏与步幅是否匹配，并指出重心不稳造成的漂浮感。",
+          "importance": 2,
+          "difficulty": 3,
+          "weight": 5,
+          "minutes": 65,
+          "prereqs": [
+            "行走循环的关键姿势"
+          ]
+        },
+        {
+          "chapter": "第1章 人物步态与行走循环",
+          "title": "不同体型的步态差别",
+          "summary": "能判断胖瘦老少角色行走时步幅频率与上身摆动的差别，说明体型如何影响步态设计，并指出套用同一套步态的失真。",
+          "importance": 1,
+          "difficulty": 2,
+          "weight": 4,
+          "minutes": 40,
+          "prereqs": [
+            "行走循环的关键姿势"
+          ]
+        },
+        {
+          "chapter": "第1章 人物步态与行走循环",
+          "title": "上下坡与负重行走",
+          "summary": "能说明上坡前倾下坡后仰以及负重时重心前移的处理，判断一段坡道行走是否合理，并指出脚掌贴地角度的调整。",
+          "importance": 2,
+          "difficulty": 3,
+          "weight": 5,
+          "minutes": 60,
+          "prereqs": [
+            "重心转移与跨步节奏"
+          ]
+        },
+        {
+          "chapter": "第2章 奔跑跳跃与身体协调",
+          "title": "跑步的腾空与压缩",
+          "summary": "能说明跑步中腾空与落地压缩的交替节奏，判断一组跑步原画是否具备腾空帧，并指出省略腾空造成的拖沓感。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 8,
+          "minutes": 70,
+          "prereqs": [
+            "行走循环的关键姿势"
+          ]
+        },
+        {
+          "chapter": "第2章 奔跑跳跃与身体协调",
+          "title": "起跳与落地的缓冲",
+          "summary": "能说明起跳前的下蹲蓄力与落地后的屈膝缓冲，判断一段跳跃动作的加速与减速分布，并指出缓冲不足的僵硬感。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5,
+          "minutes": 55,
+          "prereqs": [
+            "跑步的腾空与压缩"
+          ]
+        },
+        {
+          "chapter": "第2章 奔跑跳跃与身体协调",
+          "title": "转身与急停的重心控制",
+          "summary": "能说明转身时重心先行与身体跟随的次序，判断急停时脚掌与上身的配合是否合理，并指出转身缺少过渡的问题。",
+          "importance": 2,
+          "difficulty": 3,
+          "weight": 5,
+          "minutes": 65,
+          "prereqs": [
+            "重心转移与跨步节奏"
+          ]
+        },
+        {
+          "chapter": "第3章 四足动物运动",
+          "title": "四足动物的前后腿配对",
+          "summary": "能说明四足动物前后腿成对交替的步序关系，判断一组奔跑原画的对角腿配合是否正确，并指出同侧腿同出的错误。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 8,
+          "minutes": 55,
+          "prereqs": []
+        },
+        {
+          "chapter": "第3章 四足动物运动",
+          "title": "小跑与奔驰的步序差别",
+          "summary": "能区分小跑与奔驰在落蹄顺序与腾空阶段上的差别，判断一段四足运动属于哪种步态，并说明速度变化对步序的影响。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5,
+          "minutes": 60,
+          "prereqs": [
+            "四足动物的前后腿配对"
+          ]
+        },
+        {
+          "chapter": "第3章 四足动物运动",
+          "title": "猫科与犬科的脊柱屈伸",
+          "summary": "能说明猫科脊柱柔软屈伸幅度大而犬科相对僵硬的结构差异，判断同一跳跃动作在两类动物上的表现差别。",
+          "importance": 1,
+          "difficulty": 2,
+          "weight": 4,
+          "minutes": 55,
+          "prereqs": [
+            "四足动物的前后腿配对"
+          ]
+        },
+        {
+          "chapter": "第4章 禽鸟鱼类与爬行类运动",
+          "title": "鸟类飞行与翅膀扇动",
+          "summary": "能说明鸟类扇翅的下压与回收两阶段如何产生升力，判断一段飞行动作的翅形变化是否合理，并指出滑翔与振翅的区别。",
+          "importance": 1,
+          "difficulty": 2,
+          "weight": 4,
+          "minutes": 45,
+          "prereqs": []
+        },
+        {
+          "chapter": "第4章 禽鸟鱼类与爬行类运动",
+          "title": "鱼类摆尾与身体波动",
+          "summary": "能说明鱼类靠躯干波动与尾鳍摆动推进的方式，判断一条游动曲线的波形传递方向，并指出只摆尾不波动的问题。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 4,
+          "minutes": 30,
+          "prereqs": []
+        },
+        {
+          "chapter": "第4章 禽鸟鱼类与爬行类运动",
+          "title": "爬行类的贴地推进",
+          "summary": "能说明蛇与蜥蜴贴地推进时躯干弯曲与附肢的配合，判断一段爬行动作的支撑点是否合理，并指出身体悬空造成的失真。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 4,
+          "minutes": 25,
+          "prereqs": []
+        },
+        {
+          "chapter": "第5章 表情口型与表演节奏",
+          "title": "口型与元音音节的对应",
+          "summary": "能按汉语韵母口型区分张口圆唇与扁唇等基本嘴形，判断一句台词的口型是否对位，并指出只做开合不做唇形的错误。",
+          "importance": 3,
+          "difficulty": 1,
+          "weight": 8,
+          "minutes": 40,
+          "prereqs": []
+        },
+        {
+          "chapter": "第5章 表情口型与表演节奏",
+          "title": "表情肌与情绪层次",
+          "summary": "能说明眉眼神态与嘴角变化对情绪表达的作用，判断一张表情图传递的情绪是否明确，并指出表情过火造成的失真。",
+          "importance": 2,
+          "difficulty": 1,
+          "weight": 5,
+          "minutes": 35,
+          "prereqs": [
+            "口型与元音音节的对应"
+          ]
+        },
+        {
+          "chapter": "第5章 表情口型与表演节奏",
+          "title": "表演节奏与停顿的把握",
+          "summary": "能说明动作之间的停顿如何形成节奏与强调，判断一段表演的停顿位置是否合理，并指出连续动作缺少呼吸感的问题。",
+          "importance": 2,
+          "difficulty": 1,
+          "weight": 5,
+          "minutes": 35,
+          "prereqs": [
+            "表情肌与情绪层次"
+          ]
+        },
+        {
+          "chapter": "第6章 自然现象与特效运动",
+          "title": "风火水烟的运动形态",
+          "summary": "能说明风火水烟在形态流动与消散上的各自特征，判断一段特效动画的运动是否符合物理直觉，并指出形态重复的呆板。",
+          "importance": 3,
+          "difficulty": 1,
+          "weight": 8,
+          "minutes": 35,
+          "prereqs": []
+        },
+        {
+          "chapter": "第6章 自然现象与特效运动",
+          "title": "雨雪与爆炸的扩散规律",
+          "summary": "能说明雨雪下落与爆炸冲击波扩散的方向与速度层次，判断一段特效的层次安排是否合理，并指出粒子分布过匀的失真。",
+          "importance": 2,
+          "difficulty": 1,
+          "weight": 5,
+          "minutes": 35,
+          "prereqs": [
+            "风火水烟的运动形态"
+          ]
+        }
+      ]
+    }
+  ]
+}

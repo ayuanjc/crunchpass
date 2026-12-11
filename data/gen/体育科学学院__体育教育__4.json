@@ -1,0 +1,751 @@
+{
+ "college": "体育科学学院",
+ "major": "体育教育",
+ "batch": 4,
+ "courses": [
+  {
+   "name": "游泳",
+   "points": [
+    {
+     "chapter": "第1章 游泳运动概述与安全",
+     "title": "游泳运动的特点与健身价值",
+     "summary": "能说明游泳对心肺功能与关节负荷的影响，判断不同泳姿的锻炼侧重，说明游泳在体育教学中的价值。",
+     "importance": 2,
+     "difficulty": 1,
+     "weight": 4.2,
+     "minutes": 30,
+     "prereqs": []
+    },
+    {
+     "chapter": "第1章 游泳运动概述与安全",
+     "title": "游泳安全与救生常识",
+     "summary": "能说明入水前的安全检查与水域风险判断，辨认抽筋与溺水的早期表现，提出岸上施救与呼救要点。",
+     "importance": 3,
+     "difficulty": 1,
+     "weight": 5.9,
+     "minutes": 30,
+     "prereqs": []
+    },
+    {
+     "chapter": "第2章 熟悉水性",
+     "title": "熟悉水性的练习方法",
+     "summary": "能说明浸水、呼吸与漂浮练习的先后顺序，判断学员是否建立基本水感，提出降低惧水心理的引导方法。",
+     "importance": 2,
+     "difficulty": 1,
+     "weight": 4.2,
+     "minutes": 30,
+     "prereqs": []
+    },
+    {
+     "chapter": "第2章 熟悉水性",
+     "title": "水中呼吸与憋气控制",
+     "summary": "能说明水中呼气与水面吸气的节奏要求，判断换气不充分的表现，提出节奏呼吸与呼气入水的引导方法。",
+     "importance": 3,
+     "difficulty": 2,
+     "weight": 6.8,
+     "minutes": 45,
+     "prereqs": [
+      "熟悉水性的练习方法"
+     ]
+    },
+    {
+     "chapter": "第2章 熟悉水性",
+     "title": "水中的漂浮与滑行",
+     "summary": "能说明展体漂浮与蹬壁滑行的身体姿势要求，判断滑行中身体下沉的原因，提出平衡调整的练习措施。",
+     "importance": 2,
+     "difficulty": 2,
+     "weight": 5.1,
+     "minutes": 45,
+     "prereqs": []
+    },
+    {
+     "chapter": "第3章 蛙泳",
+     "title": "蛙泳腿的蹬夹技术",
+     "summary": "能说明收腿、翻脚与蹬夹的动作顺序，判断蹬夹无效与收腿过大的问题，提出针对性的分解练习。",
+     "importance": 3,
+     "difficulty": 3,
+     "weight": 7.8,
+     "minutes": 60,
+     "prereqs": []
+    },
+    {
+     "chapter": "第3章 蛙泳",
+     "title": "蛙泳划臂与呼吸配合",
+     "summary": "能说明外划、内划与伸臂的动作阶段，判断划臂与抬头呼吸的时机是否吻合，提出配合练习方法。",
+     "importance": 3,
+     "difficulty": 3,
+     "weight": 7.6,
+     "minutes": 60,
+     "prereqs": [
+      "蛙泳腿的蹬夹技术"
+     ]
+    },
+    {
+     "chapter": "第3章 蛙泳",
+     "title": "蛙泳完整配合的节奏",
+     "summary": "能说明蹬腿、划臂与呼吸的配合比例，判断配合时机错乱的表现，提出分段练习与完整练习的衔接。",
+     "importance": 3,
+     "difficulty": 3,
+     "weight": 7.6,
+     "minutes": 65,
+     "prereqs": [
+      "蛙泳腿的蹬夹技术"
+     ]
+    },
+    {
+     "chapter": "第4章 爬泳",
+     "title": "爬泳的打腿与身体姿势",
+     "summary": "能说明爬泳打腿的幅度与频率要求，判断身体位置下沉与剪刀腿的原因，提出扶板打腿的练习方法。",
+     "importance": 3,
+     "difficulty": 2,
+     "weight": 6.8,
+     "minutes": 50,
+     "prereqs": []
+    },
+    {
+     "chapter": "第4章 爬泳",
+     "title": "爬泳划臂与移臂技术",
+     "summary": "能说明抱水、划水与移臂的路线要求，判断划水路线偏短的原因，提出划频与划幅的调整方法。",
+     "importance": 3,
+     "difficulty": 3,
+     "weight": 7.6,
+     "minutes": 60,
+     "prereqs": [
+      "爬泳的打腿与身体姿势"
+     ]
+    },
+    {
+     "chapter": "第4章 爬泳",
+     "title": "爬泳换气时机与呼吸节奏",
+     "summary": "能说明转头换气与身体滚动的配合，判断抬头换气与憋气过久的表现，提出侧向换气的分解练习。",
+     "importance": 3,
+     "difficulty": 2,
+     "weight": 6.8,
+     "minutes": 50,
+     "prereqs": [
+      "爬泳的打腿与身体姿势"
+     ]
+    },
+    {
+     "chapter": "第4章 爬泳",
+     "title": "爬泳完整配合与转身",
+     "summary": "能说明两臂、两腿与呼吸的配合比例，判断转身时触壁与蹬离的时机，完成前滚翻转身的动作。",
+     "importance": 2,
+     "difficulty": 3,
+     "weight": 5.9,
+     "minutes": 60,
+     "prereqs": []
+    },
+    {
+     "chapter": "第5章 仰泳与蝶泳",
+     "title": "仰泳的身体姿势与打腿",
+     "summary": "能说明仰泳平躺展体与上踢下压的要求，判断臀部下沉与膝盖露出水面的原因，提出修正手段。",
+     "importance": 2,
+     "difficulty": 2,
+     "weight": 5.1,
+     "minutes": 50,
+     "prereqs": []
+    },
+    {
+     "chapter": "第5章 仰泳与蝶泳",
+     "title": "蝶泳的波浪动作与配合",
+     "summary": "能说明蝶泳腰腹发力与两臂同步划水的特点，判断两次打腿与一次划臂的配合比例，分析常见错误。",
+     "importance": 2,
+     "difficulty": 3,
+     "weight": 5.9,
+     "minutes": 60,
+     "prereqs": []
+    },
+    {
+     "chapter": "第6章 出发转身与教学组织",
+     "title": "游泳出发与转身技术",
+     "summary": "能说明抓台式出发的准备姿势与入水角度，判断出发入水过深的原因，指出转身触壁的技术要求。",
+     "importance": 2,
+     "difficulty": 3,
+     "weight": 5.9,
+     "minutes": 55,
+     "prereqs": []
+    },
+    {
+     "chapter": "第6章 出发转身与教学组织",
+     "title": "游泳教学的分组与安全组织",
+     "summary": "能说明按水性分组与深浅水区安排的要求，判断教学中的安全隐患，提出救生器材配备与清点制度。",
+     "importance": 3,
+     "difficulty": 2,
+     "weight": 6.8,
+     "minutes": 45,
+     "prereqs": []
+    }
+   ]
+  },
+  {
+   "name": "篮球",
+   "points": [
+    {
+     "chapter": "第1章 篮球运动概述",
+     "title": "篮球运动的特点与规则基础",
+     "summary": "能说明篮球对抗性与集体性的特点，判断常见违例与犯规的性质，说明场地与比赛时间的基本规定。",
+     "importance": 2,
+     "difficulty": 1,
+     "weight": 3.6,
+     "minutes": 30,
+     "prereqs": []
+    },
+    {
+     "chapter": "第2章 移动与传接球",
+     "title": "篮球移动的脚步动作",
+     "summary": "能说明起动、变向与急停的脚步要求，判断重心控制与蹬地发力的问题，提出脚步组合的练习手段。",
+     "importance": 3,
+     "difficulty": 2,
+     "weight": 5.7,
+     "minutes": 45,
+     "prereqs": []
+    },
+    {
+     "chapter": "第2章 移动与传接球",
+     "title": "双手胸前传接球技术",
+     "summary": "能说明传球时的持球手型与发力顺序，判断传球不到位与接球脱手的原因，提出对墙与双人练习。",
+     "importance": 3,
+     "difficulty": 2,
+     "weight": 5.7,
+     "minutes": 50,
+     "prereqs": [
+      "篮球移动的脚步动作"
+     ]
+    },
+    {
+     "chapter": "第2章 移动与传接球",
+     "title": "单手肩上传球与反弹传球",
+     "summary": "能说明单手肩上传球的引球与出手线路，判断反弹传球落点选择是否合理，分析传球时机的取舍。",
+     "importance": 2,
+     "difficulty": 2,
+     "weight": 4.3,
+     "minutes": 45,
+     "prereqs": []
+    },
+    {
+     "chapter": "第3章 运球与突破",
+     "title": "高运球与低运球技术",
+     "summary": "能说明运球时的手腕按压与身体护球要求，判断运球过高被断的原因，提出视线与节奏的改进方法。",
+     "importance": 3,
+     "difficulty": 2,
+     "weight": 5.7,
+     "minutes": 45,
+     "prereqs": []
+    },
+    {
+     "chapter": "第3章 运球与突破",
+     "title": "运球变向与背后运球",
+     "summary": "能说明变向运球的重心转移与换手时机，判断变向迟缓与翻腕违例的原因，提出组合运球的练习。",
+     "importance": 3,
+     "difficulty": 3,
+     "weight": 6.6,
+     "minutes": 55,
+     "prereqs": [
+      "高运球与低运球技术"
+     ]
+    },
+    {
+     "chapter": "第3章 运球与突破",
+     "title": "持球突破的脚步动作",
+     "summary": "能说明顺步与交叉步突破的蹬地跨步顺序，判断走步违例与起动不快的原因，提出对抗中的护球。",
+     "importance": 3,
+     "difficulty": 3,
+     "weight": 6.4,
+     "minutes": 60,
+     "prereqs": []
+    },
+    {
+     "chapter": "第4章 投篮",
+     "title": "原地单手肩上投篮",
+     "summary": "能说明投篮时的持球手型与伸臂拨指动作，判断出手角度与用力顺序的错误，提出定点投篮的练习。",
+     "importance": 3,
+     "difficulty": 2,
+     "weight": 5.7,
+     "minutes": 50,
+     "prereqs": []
+    },
+    {
+     "chapter": "第4章 投篮",
+     "title": "行进间单手低手投篮",
+     "summary": "能说明跨步接球与起跳的节奏要求，判断步数与起跳点错误的原因，提出接球上篮的分解练习。",
+     "importance": 3,
+     "difficulty": 3,
+     "weight": 6.4,
+     "minutes": 55,
+     "prereqs": [
+      "原地单手肩上投篮"
+     ]
+    },
+    {
+     "chapter": "第4章 投篮",
+     "title": "跳投与急停跳投技术",
+     "summary": "能说明起跳与举球的同步要求，判断空中身体后仰与出手偏短的原因，提出核心与起跳的衔接练习。",
+     "importance": 3,
+     "difficulty": 3,
+     "weight": 6.4,
+     "minutes": 60,
+     "prereqs": []
+    },
+    {
+     "chapter": "第5章 篮板球与防守",
+     "title": "抢篮板球的判断与卡位",
+     "summary": "能说明投篮出手后的预判与转身挡人动作，判断抢位失败的原因，提出起跳时机与抢球手型练习。",
+     "importance": 3,
+     "difficulty": 3,
+     "weight": 6.4,
+     "minutes": 55,
+     "prereqs": []
+    },
+    {
+     "chapter": "第5章 篮板球与防守",
+     "title": "防守的脚步与选位",
+     "summary": "能说明防守滑步与后撤步的移动要求，判断防守站位偏斜的问题，提出保持人球兼顾的选位方法。",
+     "importance": 3,
+     "difficulty": 2,
+     "weight": 5.7,
+     "minutes": 50,
+     "prereqs": []
+    },
+    {
+     "chapter": "第5章 篮板球与防守",
+     "title": "抢球、打球与断球技术",
+     "summary": "能说明抢打球的手部动作与时机要求，判断伸手过早造成犯规的原因，提出防守预判的判断依据。",
+     "importance": 2,
+     "difficulty": 3,
+     "weight": 5,
+     "minutes": 55,
+     "prereqs": [
+      "防守的脚步与选位"
+     ]
+    },
+    {
+     "chapter": "第6章 战术配合",
+     "title": "传切配合与突分配合时机",
+     "summary": "能说明传切配合的传球与切入时机，判断切入路线被堵的原因，提出突分后的接应与拉开空间。",
+     "importance": 3,
+     "difficulty": 3,
+     "weight": 6.4,
+     "minutes": 55,
+     "prereqs": []
+    },
+    {
+     "chapter": "第6章 战术配合",
+     "title": "掩护配合的基本方法",
+     "summary": "能说明掩护的站位角度与脚步要求，判断移动掩护犯规的表现，提出拆开时机与传球选择的处理。",
+     "importance": 3,
+     "difficulty": 3,
+     "weight": 6.4,
+     "minutes": 60,
+     "prereqs": []
+    },
+    {
+     "chapter": "第6章 战术配合",
+     "title": "快攻发动与防守快攻",
+     "summary": "能说明快攻的发动、推进与结束阶段分工，判断快攻失败的原因，提出退防落位与延缓推进的要求。",
+     "importance": 2,
+     "difficulty": 3,
+     "weight": 5,
+     "minutes": 55,
+     "prereqs": []
+    },
+    {
+     "chapter": "第7章 篮球教学与竞赛组织",
+     "title": "篮球教学的组织与分组",
+     "summary": "能说明按水平分组与场地轮换的安排方式，判断练习密度不足的原因，提出简化规则的比赛设计。",
+     "importance": 2,
+     "difficulty": 2,
+     "weight": 4.3,
+     "minutes": 45,
+     "prereqs": []
+    },
+    {
+     "chapter": "第7章 篮球教学与竞赛组织",
+     "title": "篮球竞赛编排与裁判手势",
+     "summary": "能说明单循环赛制的轮次编排方法，判断记录表填写中的错误，辨认常见违例与犯规的裁判手势。",
+     "importance": 2,
+     "difficulty": 2,
+     "weight": 4.3,
+     "minutes": 50,
+     "prereqs": []
+    }
+   ]
+  },
+  {
+   "name": "排球",
+   "points": [
+    {
+     "chapter": "第1章 排球概述与规则",
+     "title": "排球运动的特点与规则要点",
+     "summary": "能说明排球击球次数与轮转的特点，判断位置错误与触网犯规的表现，说明得分与发球权的规定。",
+     "importance": 2,
+     "difficulty": 1,
+     "weight": 3.7,
+     "minutes": 30,
+     "prereqs": []
+    },
+    {
+     "chapter": "第2章 准备姿势与移动",
+     "title": "准备姿势与移动步法",
+     "summary": "能说明半蹲准备姿势的重心与手臂位置，判断起动慢的原因，提出滑步、交叉步与并步的练习方法。",
+     "importance": 3,
+     "difficulty": 2,
+     "weight": 5.9,
+     "minutes": 45,
+     "prereqs": []
+    },
+    {
+     "chapter": "第3章 传球技术",
+     "title": "正面双手传球技术",
+     "summary": "能说明传球的手型与蹬地伸臂顺序，判断持球与传球不到位的原因，提出对墙传球与自传的练习。",
+     "importance": 3,
+     "difficulty": 2,
+     "weight": 5.9,
+     "minutes": 50,
+     "prereqs": [
+      "准备姿势与移动步法"
+     ]
+    },
+    {
+     "chapter": "第3章 传球技术",
+     "title": "背传与调整传球技术",
+     "summary": "能说明背传的击球点与身体后仰要求，判断调整传球弧度不当的原因，提出移动取位与判断落点。",
+     "importance": 3,
+     "difficulty": 3,
+     "weight": 6.7,
+     "minutes": 55,
+     "prereqs": []
+    },
+    {
+     "chapter": "第4章 垫球技术",
+     "title": "正面双手垫球技术",
+     "summary": "能说明垫球的手臂角度与插托夹送动作，判断垫球方向偏差的原因，提出接发球与接扣球的应用。",
+     "importance": 3,
+     "difficulty": 2,
+     "weight": 5.9,
+     "minutes": 50,
+     "prereqs": []
+    },
+    {
+     "chapter": "第4章 垫球技术",
+     "title": "接发球与防守垫球",
+     "summary": "能说明接发球时的取位与判断要求，判断一传不到位的原因，提出防守中降低重心与移动的要点。",
+     "importance": 3,
+     "difficulty": 3,
+     "weight": 6.7,
+     "minutes": 55,
+     "prereqs": [
+      "正面双手垫球技术"
+     ]
+    },
+    {
+     "chapter": "第5章 发球与扣球",
+     "title": "正面上手发球技术",
+     "summary": "能说明抛球高度与挥臂击球部位的要求，判断发球下网与出界的原因，提出发球落点的控制练习。",
+     "importance": 3,
+     "difficulty": 2,
+     "weight": 5.9,
+     "minutes": 50,
+     "prereqs": []
+    },
+    {
+     "chapter": "第5章 发球与扣球",
+     "title": "扣球的助跑与起跳",
+     "summary": "能说明助跑节奏与起跳时机的要求，判断起跳过早或过晚的原因，提出与二传配合的时机练习。",
+     "importance": 3,
+     "difficulty": 3,
+     "weight": 6.7,
+     "minutes": 60,
+     "prereqs": []
+    },
+    {
+     "chapter": "第5章 发球与扣球",
+     "title": "扣球的挥臂与击球手法",
+     "summary": "能说明挥臂的鞭打动作与击球点位置，判断击球出界与被拦的原因，提出打手出界与轻吊的变化。",
+     "importance": 3,
+     "difficulty": 3,
+     "weight": 6.7,
+     "minutes": 60,
+     "prereqs": [
+      "扣球的助跑与起跳"
+     ]
+    },
+    {
+     "chapter": "第6章 拦网技术",
+     "title": "单人拦网的技术动作",
+     "summary": "能说明拦网时的起跳时机与手型要求，判断拦网出界与球落身后的原因，提出判断扣球线路方法。",
+     "importance": 3,
+     "difficulty": 3,
+     "weight": 6.7,
+     "minutes": 55,
+     "prereqs": []
+    },
+    {
+     "chapter": "第6章 拦网技术",
+     "title": "双人拦网配合与分工",
+     "summary": "能说明双人拦网的并拢与手型配合要求，判断拦网缝隙形成的原因，提出移动配合与拦防分工。",
+     "importance": 2,
+     "difficulty": 3,
+     "weight": 5.2,
+     "minutes": 55,
+     "prereqs": [
+      "单人拦网的技术动作"
+     ]
+    },
+    {
+     "chapter": "第7章 战术与阵容",
+     "title": "阵容配备与轮转位置",
+     "summary": "能说明五一与四二配备的人员安排特点，判断轮转后位置空缺的调整，提出换位与补位的方案。",
+     "importance": 2,
+     "difficulty": 2,
+     "weight": 4.4,
+     "minutes": 45,
+     "prereqs": []
+    },
+    {
+     "chapter": "第7章 战术与阵容",
+     "title": "接发球站位与进攻组织",
+     "summary": "能说明接发球阵型的保护范围，判断一传与二传衔接的问题，提出组织快球与强攻的选择依据。",
+     "importance": 3,
+     "difficulty": 3,
+     "weight": 6.7,
+     "minutes": 60,
+     "prereqs": []
+    },
+    {
+     "chapter": "第7章 战术与阵容",
+     "title": "防守反攻组织与衔接",
+     "summary": "能说明防起球后的调整与反击要求，判断反击组织混乱的原因，提出由守转攻的分工与衔接。",
+     "importance": 2,
+     "difficulty": 3,
+     "weight": 5.2,
+     "minutes": 55,
+     "prereqs": [
+      "接发球站位与进攻组织"
+     ]
+    },
+    {
+     "chapter": "第8章 排球教学与竞赛",
+     "title": "排球教学中的错误动作纠正",
+     "summary": "能说明观察诊断与辅助手段的选择思路，判断技术错误属于判断、移动还是击球环节，提出纠正方案。",
+     "importance": 3,
+     "difficulty": 2,
+     "weight": 5.9,
+     "minutes": 50,
+     "prereqs": []
+    },
+    {
+     "chapter": "第8章 排球教学与竞赛",
+     "title": "排球竞赛编排与裁判方法",
+     "summary": "能说明循环赛与淘汰赛的编排差别，判断记录表与名次判定的错误，辨认发球与击球犯规的手势。",
+     "importance": 2,
+     "difficulty": 2,
+     "weight": 4.4,
+     "minutes": 50,
+     "prereqs": []
+    },
+    {
+     "chapter": "第8章 排球教学与竞赛",
+     "title": "软式排球与气排球的开展",
+     "summary": "能说明软式排球与气排球在球体与场地上的差异，判断其适用对象，提出降低难度的教学改造。",
+     "importance": 1,
+     "difficulty": 2,
+     "weight": 3,
+     "minutes": 40,
+     "prereqs": []
+    },
+    {
+     "chapter": "第8章 排球教学与竞赛",
+     "title": "排球专项体能与损伤预防",
+     "summary": "能说明弹跳与肩关节稳定性的训练要求，判断扣球与拦网中的损伤风险，提出准备活动与保护措施。",
+     "importance": 2,
+     "difficulty": 2,
+     "weight": 4.4,
+     "minutes": 45,
+     "prereqs": []
+    }
+   ]
+  },
+  {
+   "name": "足球",
+   "points": [
+    {
+     "chapter": "第1章 足球概述与规则",
+     "title": "足球运动的特点与比赛规则",
+     "summary": "能说明足球场地分区与比赛时间的规定，判断越位与犯规的判定要点，说明不同赛制的组织形式。",
+     "importance": 2,
+     "difficulty": 1,
+     "weight": 4,
+     "minutes": 30,
+     "prereqs": []
+    },
+    {
+     "chapter": "第2章 踢球技术",
+     "title": "脚内侧踢球的技术要领",
+     "summary": "能说明脚内侧踢球的支撑脚位置与摆腿方式，判断传球不准的原因，提出短传与推射的练习手段。",
+     "importance": 3,
+     "difficulty": 2,
+     "weight": 6.3,
+     "minutes": 50,
+     "prereqs": []
+    },
+    {
+     "chapter": "第2章 踢球技术",
+     "title": "脚背正面与脚背内侧踢球",
+     "summary": "能说明脚背正面踢球的击球部位与摆腿幅度，判断踢球偏高与无力的问题，分析长传与射门的选择。",
+     "importance": 3,
+     "difficulty": 3,
+     "weight": 7.1,
+     "minutes": 55,
+     "prereqs": [
+      "脚内侧踢球的技术要领"
+     ]
+    },
+    {
+     "chapter": "第2章 踢球技术",
+     "title": "脚背外侧踢球与弧线球",
+     "summary": "能说明脚背外侧击球产生弧线的原理，判断弧线不足的原因，提出定位球与传中的落点控制练习。",
+     "importance": 2,
+     "difficulty": 3,
+     "weight": 5.6,
+     "minutes": 55,
+     "prereqs": []
+    },
+    {
+     "chapter": "第3章 接控球与运球",
+     "title": "脚内侧接球与胸部接球",
+     "summary": "能说明接球时的迎撤与缓冲动作，判断接球过大与停球方向错误的原因，提出接球后的衔接处理。",
+     "importance": 3,
+     "difficulty": 2,
+     "weight": 6.3,
+     "minutes": 50,
+     "prereqs": []
+    },
+    {
+     "chapter": "第3章 接控球与运球",
+     "title": "运球与运球变向技术",
+     "summary": "能说明运球时触球部位与步幅的配合，判断运球失控的原因，提出变速变向与护球的练习方法。",
+     "importance": 3,
+     "difficulty": 2,
+     "weight": 6.3,
+     "minutes": 50,
+     "prereqs": [
+      "脚背外侧踢球与弧线球"
+     ]
+    },
+    {
+     "chapter": "第3章 接控球与运球",
+     "title": "运球过人的假动作运用",
+     "summary": "能说明假动作的诱骗与变速脱离要点，判断过人失败的原因，提出上肢晃动与重心变化的应用。",
+     "importance": 2,
+     "difficulty": 3,
+     "weight": 5.6,
+     "minutes": 55,
+     "prereqs": [
+      "运球与运球变向技术"
+     ]
+    },
+    {
+     "chapter": "第4章 头顶球与抢截",
+     "title": "原地与跳起头顶球技术",
+     "summary": "能说明头顶球的击球部位与腰腹发力，判断顶球无力与方向偏差的原因，提出判断落点与起跳时机。",
+     "importance": 3,
+     "difficulty": 3,
+     "weight": 7.1,
+     "minutes": 55,
+     "prereqs": []
+    },
+    {
+     "chapter": "第4章 头顶球与抢截",
+     "title": "正面抢截与侧面抢截",
+     "summary": "能说明抢截时的时机选择与身体对抗要求，判断抢截犯规的原因，提出延缓与压迫的防守方式。",
+     "importance": 3,
+     "difficulty": 3,
+     "weight": 7.1,
+     "minutes": 55,
+     "prereqs": []
+    },
+    {
+     "chapter": "第5章 攻防战术",
+     "title": "个人进攻与二过一配合",
+     "summary": "能说明二过一配合的传球与跑位时机，判断配合中断的原因，提出墙式配合与交叉换位的应用。",
+     "importance": 3,
+     "difficulty": 3,
+     "weight": 7.1,
+     "minutes": 60,
+     "prereqs": []
+    },
+    {
+     "chapter": "第5章 攻防战术",
+     "title": "整体防守与区域盯人",
+     "summary": "能说明防守时的站位层次与保护距离，判断防线被打穿的原因，提出压迫与回收的整体移动要求。",
+     "importance": 2,
+     "difficulty": 3,
+     "weight": 5.6,
+     "minutes": 60,
+     "prereqs": []
+    },
+    {
+     "chapter": "第5章 攻防战术",
+     "title": "定位球的攻防组织",
+     "summary": "能说明角球与任意球的人员布置，判断进攻站位与防守盯人的漏洞，提出攻防分工与跑位安排。",
+     "importance": 2,
+     "difficulty": 3,
+     "weight": 5.6,
+     "minutes": 55,
+     "prereqs": []
+    },
+    {
+     "chapter": "第6章 守门员与专项体能",
+     "title": "守门员的接球与扑救",
+     "summary": "能说明守门员的站位选择与接球手型，判断扑救时机的失误，提出封堵角度与出击判断的练习。",
+     "importance": 2,
+     "difficulty": 3,
+     "weight": 5.6,
+     "minutes": 55,
+     "prereqs": []
+    },
+    {
+     "chapter": "第6章 守门员与专项体能",
+     "title": "足球专项体能与速度训练",
+     "summary": "能说明足球比赛中间歇性跑动的供能特点，判断体能训练手段与比赛需求是否匹配，提出训练安排。",
+     "importance": 2,
+     "difficulty": 2,
+     "weight": 4.8,
+     "minutes": 45,
+     "prereqs": []
+    },
+    {
+     "chapter": "第7章 足球教学与竞赛组织",
+     "title": "足球教学的组织与游戏化设计",
+     "summary": "能说明分组轮换与场地划分的组织方式，判断练习密度与参与度不足的原因，提出小场地比赛改造。",
+     "importance": 2,
+     "difficulty": 2,
+     "weight": 4.8,
+     "minutes": 45,
+     "prereqs": []
+    },
+    {
+     "chapter": "第7章 足球教学与竞赛组织",
+     "title": "足球竞赛编排与裁判方法",
+     "summary": "能说明赛制选择与轮次编排的方法，判断越位与犯规判罚的常见错误，完成记录表与名次统计。",
+     "importance": 2,
+     "difficulty": 2,
+     "weight": 4.8,
+     "minutes": 50,
+     "prereqs": []
+    },
+    {
+     "chapter": "第7章 足球教学与竞赛组织",
+     "title": "足球运动损伤的预防",
+     "summary": "能说明踝膝关节与大腿肌肉的损伤风险点，判断准备活动与护具使用是否到位，提出预防措施。",
+     "importance": 3,
+     "difficulty": 2,
+     "weight": 6.3,
+     "minutes": 45,
+     "prereqs": []
+    }
+   ]
+  }
+ ]
+}

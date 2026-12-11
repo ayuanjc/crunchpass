@@ -1,0 +1,598 @@
+{
+  "college": "物流管理与工程学院",
+  "major": "物流工程",
+  "batch": 3,
+  "courses": [
+    {
+      "name": "物流技术与设备",
+      "points": [
+        {
+          "chapter": "第1章 仓储技术与设备",
+          "title": "货架的类型与选择依据",
+          "summary": "能按承载方式与存取形式区分横梁式、贯通式与密集式货架，判断货品特性与出入库频率决定的货架选型。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 6.4,
+          "minutes": 55,
+          "prereqs": []
+        },
+        {
+          "chapter": "第1章 仓储技术与设备",
+          "title": "托盘的标准与联营共用",
+          "summary": "能说明托盘常见规格与进叉方式对货架、车辆及装卸设备的匹配要求，判断托盘共用组织的可行条件。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5.1,
+          "minutes": 45,
+          "prereqs": []
+        },
+        {
+          "chapter": "第1章 仓储技术与设备",
+          "title": "仓库装卸站台的配置",
+          "summary": "能按车辆吨位与作业量确定站台数量、高度与雨棚形式，判断站台配置与月台调度之间的匹配程度。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 5.5,
+          "minutes": 35,
+          "prereqs": []
+        },
+        {
+          "chapter": "第2章 装卸搬运设备",
+          "title": "叉车的类型与作业能力",
+          "summary": "能区分平衡重式、前移式与侧面式叉车的通道宽度及起升要求，判断场地条件对应的车型与属具选择。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 6.4,
+          "minutes": 55,
+          "prereqs": []
+        },
+        {
+          "chapter": "第2章 装卸搬运设备",
+          "title": "AGV的导航方式与调度",
+          "summary": "能比较磁条、二维码、激光与视觉导航在布设成本与改线灵活性上的差别，判断调度系统的容量约束。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 6.8,
+          "minutes": 85,
+          "prereqs": []
+        },
+        {
+          "chapter": "第2章 装卸搬运设备",
+          "title": "输送机的输送能力计算",
+          "summary": "能按带速、带宽与物料堆积密度计算输送能力，判断输送环节成为瓶颈时的改造方向与投资落点。",
+          "importance": 2,
+          "difficulty": 3,
+          "weight": 6.8,
+          "minutes": 80,
+          "prereqs": [
+            "叉车的类型与作业能力"
+          ]
+        },
+        {
+          "chapter": "第2章 装卸搬运设备",
+          "title": "起重机与堆场作业组织",
+          "summary": "能说明门式与桥式起重机的作业跨度与堆场布置关系，判断堆存高度与作业效率之间的相互制约。",
+          "importance": 1,
+          "difficulty": 2,
+          "weight": 4.2,
+          "minutes": 45,
+          "prereqs": []
+        },
+        {
+          "chapter": "第3章 运输设备与集装单元",
+          "title": "集装单元与集装箱的规格",
+          "summary": "能说明标准集装箱的箱型与载重参数，判断货物尺寸与箱型选择、装载率三者之间的关系与折算方法。",
+          "importance": 2,
+          "difficulty": 1,
+          "weight": 4.7,
+          "minutes": 30,
+          "prereqs": []
+        },
+        {
+          "chapter": "第3章 运输设备与集装单元",
+          "title": "厢式货车与专用车辆配置",
+          "summary": "能按货品温控、体积与装卸方式选择厢式、冷藏与平板车辆，判断车辆配置对配送成本与时效的影响。",
+          "importance": 1,
+          "difficulty": 2,
+          "weight": 5.1,
+          "minutes": 50,
+          "prereqs": []
+        },
+        {
+          "chapter": "第3章 运输设备与集装单元",
+          "title": "多式联运的换装设备",
+          "summary": "能说明岸桥、场桥与正面吊的作业环节与效率差异，判断换装能力对多式联运衔接时间的制约程度。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 4.7,
+          "minutes": 55,
+          "prereqs": []
+        },
+        {
+          "chapter": "第4章 分拣输送与自动化",
+          "title": "自动分拣系统的组成",
+          "summary": "能说明供件、扫描、分拣与格口四个环节的配合关系，判断分拣能力与订单结构之间的匹配程度。",
+          "importance": 2,
+          "difficulty": 1,
+          "weight": 6.4,
+          "minutes": 35,
+          "prereqs": []
+        },
+        {
+          "chapter": "第4章 分拣输送与自动化",
+          "title": "分拣机的类型与分拣效率",
+          "summary": "能比较交叉带、滑块与滚柱分拣机在效率、货品适应性与占地面积上的差别，判断选型的主要依据。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 7,
+          "minutes": 85,
+          "prereqs": [
+            "自动分拣系统的组成"
+          ]
+        },
+        {
+          "chapter": "第4章 分拣输送与自动化",
+          "title": "输送系统的合流与分流",
+          "summary": "能说明合流点的排队规则与分流点的路由判断，判断拥堵发生的位置与缓解手段的先后顺序。",
+          "importance": 2,
+          "difficulty": 3,
+          "weight": 5.5,
+          "minutes": 70,
+          "prereqs": []
+        },
+        {
+          "chapter": "第4章 分拣输送与自动化",
+          "title": "仓储自动化系统的集成",
+          "summary": "能说明立体库、输送线与分拣机之间的接口与节拍匹配，判断系统集成后的整体吞吐能力与短板环节。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5.9,
+          "minutes": 60,
+          "prereqs": []
+        },
+        {
+          "chapter": "第5章 物流设备的选型与维护",
+          "title": "设备选型的技术经济评价",
+          "summary": "能按投资额、运行成本与作业能力比较设备方案，判断回收期与全寿命周期费用两种判据的取舍。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 6.8,
+          "minutes": 75,
+          "prereqs": [
+            "叉车的类型与作业能力"
+          ]
+        },
+        {
+          "chapter": "第5章 物流设备的选型与维护",
+          "title": "物流设备的点检与保养",
+          "summary": "能按日检、月检与年检划分点检项目与责任岗位，说明保养周期与设备故障率之间的关系。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 3.8,
+          "minutes": 30,
+          "prereqs": []
+        },
+        {
+          "chapter": "第5章 物流设备的选型与维护",
+          "title": "设备故障与备件管理",
+          "summary": "能按故障频次与停机损失确定关键备件范围，判断备件库存水平与维修响应速度之间的平衡点。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 3.8,
+          "minutes": 25,
+          "prereqs": []
+        },
+        {
+          "chapter": "第5章 物流设备的选型与维护",
+          "title": "设备更新与折旧的判据",
+          "summary": "能按经济寿命与有形磨损判断设备更新时机，说明继续使用与提前更换两种方案的费用比较方法。",
+          "importance": 2,
+          "difficulty": 1,
+          "weight": 5.1,
+          "minutes": 30,
+          "prereqs": []
+        }
+      ]
+    },
+    {
+      "name": "物流系统分析与设计",
+      "points": [
+        {
+          "chapter": "第1章 系统的观点与物流系统",
+          "title": "物流系统的要素与结构",
+          "summary": "能按流动要素、功能要素与支撑要素拆解物流系统，判断系统边界划分对分析结论与责任归属的影响。",
+          "importance": 2,
+          "difficulty": 1,
+          "weight": 4.7,
+          "minutes": 30,
+          "prereqs": []
+        },
+        {
+          "chapter": "第1章 系统的观点与物流系统",
+          "title": "物流系统的目标与冲突",
+          "summary": "能说明服务、成本、投资与时间目标之间的背反关系，判断提高服务水平所对应的成本代价与可行区间。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 5.9,
+          "minutes": 55,
+          "prereqs": []
+        },
+        {
+          "chapter": "第1章 系统的观点与物流系统",
+          "title": "系统分析的一般步骤",
+          "summary": "能按问题界定、目标确定、方案生成、模型评价的次序推进分析，判断返工常发生在哪一个环节。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 4.7,
+          "minutes": 45,
+          "prereqs": []
+        },
+        {
+          "chapter": "第1章 系统的观点与物流系统",
+          "title": "物流系统的层次划分",
+          "summary": "能按战略层、战术层与作业层区分决策内容与时间跨度，判断一项具体决策应当归属的层次。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 3.9,
+          "minutes": 30,
+          "prereqs": []
+        },
+        {
+          "chapter": "第2章 物流系统分析的方法",
+          "title": "关联矩阵与要素分析",
+          "summary": "能用关联矩阵表达要素之间的强弱联系，判断关键要素在系统中的位置与影响传递的主要路径。",
+          "importance": 1,
+          "difficulty": 2,
+          "weight": 4.3,
+          "minutes": 50,
+          "prereqs": []
+        },
+        {
+          "chapter": "第2章 物流系统分析的方法",
+          "title": "系统建模的常用方法",
+          "summary": "能区分解析模型、仿真模型与启发式方法在精度与计算量上的差别，判断问题适配的建模方式。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 3.9,
+          "minutes": 35,
+          "prereqs": []
+        },
+        {
+          "chapter": "第2章 物流系统分析的方法",
+          "title": "物流需求预测的定性方法",
+          "summary": "能说明意见收集与类比预测的应用场景与偏差来源，判断数据不足时定性与定量方法的选择次序。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 3.9,
+          "minutes": 30,
+          "prereqs": []
+        },
+        {
+          "chapter": "第3章 物流需求预测",
+          "title": "移动平均与指数平滑预测",
+          "summary": "能按时间序列计算移动平均与平滑值，判断平滑系数取值对响应速度与波动抑制之间的影响。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 6.5,
+          "minutes": 85,
+          "prereqs": []
+        },
+        {
+          "chapter": "第3章 物流需求预测",
+          "title": "回归预测的建立与检验",
+          "summary": "能建立一元回归方程并检验拟合优度与显著性，判断预测区间的宽度与解释变量的取舍依据。",
+          "importance": 2,
+          "difficulty": 3,
+          "weight": 6.3,
+          "minutes": 80,
+          "prereqs": [
+            "移动平均与指数平滑预测"
+          ]
+        },
+        {
+          "chapter": "第3章 物流需求预测",
+          "title": "预测误差的度量与选择",
+          "summary": "能计算平均绝对偏差与均方误差并比较模型，判断误差指标口径对模型排序结果的影响程度。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 4.7,
+          "minutes": 55,
+          "prereqs": []
+        },
+        {
+          "chapter": "第4章 物流系统规划与布局",
+          "title": "物流节点的选址因素",
+          "summary": "能说明运费、地价、劳动力与政策因素对选址的影响方向，判断多因素权衡时的先后次序与制约。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5.9,
+          "minutes": 55,
+          "prereqs": []
+        },
+        {
+          "chapter": "第4章 物流系统规划与布局",
+          "title": "重心法与多设施选址",
+          "summary": "能按运量与坐标计算重心位置并迭代修正，判断多设施服务半径与分配关系对选址结果的影响。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 6.3,
+          "minutes": 85,
+          "prereqs": [
+            "物流节点的选址因素"
+          ]
+        },
+        {
+          "chapter": "第4章 物流系统规划与布局",
+          "title": "设施布置的SLP方法",
+          "summary": "能按物流相关图与非物流关系确定作业单位相邻关系，判断布置方案的搬运距离与作业成本差异。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 6.5,
+          "minutes": 90,
+          "prereqs": []
+        },
+        {
+          "chapter": "第4章 物流系统规划与布局",
+          "title": "库区功能分区与动线",
+          "summary": "能按收货、储存、拣选与发货顺序划分库区，判断动线交叉导致的作业干扰与可行的改进方向。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5.1,
+          "minutes": 55,
+          "prereqs": []
+        },
+        {
+          "chapter": "第5章 系统仿真与方案评价",
+          "title": "系统仿真的建模步骤",
+          "summary": "能把作业流程抽象为实体、活动与资源，判断模型假设与简化处理对仿真结论的偏移程度。",
+          "importance": 2,
+          "difficulty": 3,
+          "weight": 5.5,
+          "minutes": 75,
+          "prereqs": []
+        },
+        {
+          "chapter": "第5章 系统仿真与方案评价",
+          "title": "仿真输入分布与运行",
+          "summary": "能按样本数据拟合到达间隔与服务时间分布，判断预热时间与重复次数对结果稳定性的影响。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 4.3,
+          "minutes": 50,
+          "prereqs": []
+        },
+        {
+          "chapter": "第5章 系统仿真与方案评价",
+          "title": "系统方案的评价指标",
+          "summary": "能设定投资、运营成本与服务水平指标并加权，判断权重变化对方案排序结果的敏感程度。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 4.7,
+          "minutes": 50,
+          "prereqs": []
+        },
+        {
+          "chapter": "第5章 系统仿真与方案评价",
+          "title": "方案比选的费用效益分析",
+          "summary": "能按净现值与回收期比较方案，判断折现率与寿命期假设对结论的支配性影响与适用前提。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 5.9,
+          "minutes": 80,
+          "prereqs": [
+            "系统方案的评价指标"
+          ]
+        },
+        {
+          "chapter": "第5章 系统仿真与方案评价",
+          "title": "系统实施的阶段与风险",
+          "summary": "能按立项、设计、施工与试运行划分阶段，判断进度与投资失控的主要风险来源与预警信号。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 3.5,
+          "minutes": 30,
+          "prereqs": []
+        },
+        {
+          "chapter": "第5章 系统仿真与方案评价",
+          "title": "系统后评价与持续改进",
+          "summary": "能按目标达成度与运营指标评价系统效果，判断偏差应当归因于设计缺陷还是运行管理问题。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 3.5,
+          "minutes": 25,
+          "prereqs": []
+        }
+      ]
+    },
+    {
+      "name": "智慧物流技术及应用",
+      "points": [
+        {
+          "chapter": "第1章 物联网与物流感知",
+          "title": "物流物联网的感知层组成",
+          "summary": "能说明条码、RFID、传感器与定位终端在感知层的分工，判断不同识别方式在成本与读取距离上的取舍。",
+          "importance": 2,
+          "difficulty": 1,
+          "weight": 5.3,
+          "minutes": 30,
+          "prereqs": []
+        },
+        {
+          "chapter": "第1章 物联网与物流感知",
+          "title": "RFID系统的组成与读写",
+          "summary": "能说明标签、读写器与天线的配合关系，判断金属与液体环境下读取率下降的原因与可采用的改善措施。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 6.1,
+          "minutes": 50,
+          "prereqs": []
+        },
+        {
+          "chapter": "第1章 物联网与物流感知",
+          "title": "传感器与物流环境监测",
+          "summary": "能按温度、湿度与振动监测需求选择传感器与采样频率，判断监测数据对货损归因的支撑作用。",
+          "importance": 2,
+          "difficulty": 1,
+          "weight": 5.3,
+          "minutes": 35,
+          "prereqs": []
+        },
+        {
+          "chapter": "第1章 物联网与物流感知",
+          "title": "定位技术与在途追踪",
+          "summary": "能比较卫星定位、基站定位与蓝牙信标在精度与功耗上的差别，判断在途追踪方案的选择依据。",
+          "importance": 2,
+          "difficulty": 1,
+          "weight": 5.7,
+          "minutes": 35,
+          "prereqs": []
+        },
+        {
+          "chapter": "第2章 物流大数据与人工智能",
+          "title": "物流数据中台的组成",
+          "summary": "能说明数据采集、清洗、建模与服务四个环节的衔接，判断数据孤岛对分析结论与指标口径的限制。",
+          "importance": 1,
+          "difficulty": 2,
+          "weight": 4.4,
+          "minutes": 45,
+          "prereqs": []
+        },
+        {
+          "chapter": "第2章 物流大数据与人工智能",
+          "title": "订单数据的特征与清洗",
+          "summary": "能识别订单数据的重复、缺失与异常值并作处理，判断清洗规则对需求分析结果造成的偏移。",
+          "importance": 2,
+          "difficulty": 3,
+          "weight": 6.1,
+          "minutes": 65,
+          "prereqs": []
+        },
+        {
+          "chapter": "第2章 物流大数据与人工智能",
+          "title": "需求预测的机器学习方法",
+          "summary": "能按特征构造与训练集划分建立预测模型，判断过拟合与特征泄漏导致的精度虚高及其识别方法。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 7.4,
+          "minutes": 90,
+          "prereqs": [
+            "订单数据的特征与清洗"
+          ]
+        },
+        {
+          "chapter": "第3章 智能仓储与无人配送",
+          "title": "仓储机器人的路径规划",
+          "summary": "能按栅格地图与冲突检测生成多机路径，判断拥堵与死锁发生的位置以及可采用的消解策略。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 7,
+          "minutes": 85,
+          "prereqs": []
+        },
+        {
+          "chapter": "第3章 智能仓储与无人配送",
+          "title": "无人配送车的运行条件",
+          "summary": "能说明无人配送车在路权、通信与接驳环节的运行约束，判断场景开放程度的先后顺序与边界。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5.3,
+          "minutes": 50,
+          "prereqs": []
+        },
+        {
+          "chapter": "第3章 智能仓储与无人配送",
+          "title": "无人机配送的载重与航程",
+          "summary": "能按载重与电池容量估算航程与配送半径，判断机型选择与站点布设之间的匹配关系与限制。",
+          "importance": 1,
+          "difficulty": 2,
+          "weight": 4.4,
+          "minutes": 45,
+          "prereqs": []
+        },
+        {
+          "chapter": "第4章 数字孪生与平台技术",
+          "title": "数字孪生的建模层次",
+          "summary": "能按几何、行为与规则三个层次构建仓库孪生模型，判断数据更新频率对模型保真度的影响。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 6.6,
+          "minutes": 60,
+          "prereqs": []
+        },
+        {
+          "chapter": "第4章 数字孪生与平台技术",
+          "title": "孪生模型与实时数据对接",
+          "summary": "能说明设备状态与作业进度的数据接入方式，判断时延与丢包对孪生同步精度造成的干扰。",
+          "importance": 2,
+          "difficulty": 3,
+          "weight": 5.7,
+          "minutes": 70,
+          "prereqs": []
+        },
+        {
+          "chapter": "第4章 数字孪生与平台技术",
+          "title": "物流平台的接口与开放",
+          "summary": "能说明订单、运单与轨迹接口的字段约定与鉴权方式，判断接口变更对上下游系统的影响范围。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 4.4,
+          "minutes": 35,
+          "prereqs": []
+        },
+        {
+          "chapter": "第4章 数字孪生与平台技术",
+          "title": "云边协同的部署方式",
+          "summary": "能按实时性与带宽要求划分云端与边缘端的任务，判断部署方式对响应时延与运维成本的影响。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5.7,
+          "minutes": 60,
+          "prereqs": []
+        },
+        {
+          "chapter": "第5章 智慧物流的应用场景",
+          "title": "智能调度在配送中的应用",
+          "summary": "能按订单密度与时窗约束生成配送线路，判断算法结果对司机执行意愿与客户体验的适配程度。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 7,
+          "minutes": 85,
+          "prereqs": [
+            "仓储机器人的路径规划"
+          ]
+        },
+        {
+          "chapter": "第5章 智慧物流的应用场景",
+          "title": "智慧园区的车辆管控",
+          "summary": "能说明预约、道闸与月台调度的联动流程，判断车辆排队时长与月台利用率之间的关系，并指出调度规则的调节作用。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 3.9,
+          "minutes": 30,
+          "prereqs": []
+        },
+        {
+          "chapter": "第5章 智慧物流的应用场景",
+          "title": "物流信息安全的防护要点",
+          "summary": "能识别运单数据在传输与存储环节的泄露风险，判断权限分级与脱敏处理的落实顺序与边界。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5.3,
+          "minutes": 50,
+          "prereqs": []
+        },
+        {
+          "chapter": "第5章 智慧物流的应用场景",
+          "title": "智慧物流项目的实施路径",
+          "summary": "能按试点、复制与推广划分实施阶段，判断投入产出验证与组织配套之间的先后关系，并说明验收指标的设定方法。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 4.4,
+          "minutes": 25,
+          "prereqs": []
+        }
+      ]
+    }
+  ]
+}

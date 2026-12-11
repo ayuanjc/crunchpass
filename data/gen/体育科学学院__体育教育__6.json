@@ -1,0 +1,369 @@
+{
+  "college": "体育科学学院",
+  "major": "体育教育",
+  "batch": 6,
+  "courses": [
+    {
+      "name": "武术",
+      "points": [
+        {
+          "chapter": "第1章 武术概述与基本功",
+          "title": "武术的内容分类与运动特点",
+          "summary": "能说明武术套路与搏斗两类运动形式的特点，判断拳种风格的差异，说明武术在健身与育人方面的价值。",
+          "importance": 2,
+          "difficulty": 1,
+          "weight": 3.9,
+          "minutes": 30,
+          "prereqs": []
+        },
+        {
+          "chapter": "第1章 武术概述与基本功",
+          "title": "武术基本功与基本动作",
+          "summary": "能说明弓步、马步与仆步的规格要求，判断腿部力量与柔韧不足的表现，提出基本功的组合练习。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 6.3,
+          "minutes": 45,
+          "prereqs": []
+        },
+        {
+          "chapter": "第1章 武术概述与基本功",
+          "title": "武术的柔韧与平衡练习",
+          "summary": "能说明压腿与踢腿的练习顺序，判断平衡动作不稳的原因，提出柔韧与平衡的针对性练习安排。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 4.7,
+          "minutes": 45,
+          "prereqs": [
+            "武术基本功与基本动作"
+          ]
+        },
+        {
+          "chapter": "第2章 徒手套路",
+          "title": "五步拳的动作顺序",
+          "summary": "能说明五步拳的动作名称与连接顺序，判断动作方向出现的错误，提出分解与完整演练的教学步骤。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 6.3,
+          "minutes": 50,
+          "prereqs": []
+        },
+        {
+          "chapter": "第2章 徒手套路",
+          "title": "初级长拳的套路结构",
+          "summary": "能说明长拳套路的段落划分与节奏要求，判断动作衔接断点的原因，提出分段演练与组合练习。",
+          "importance": 2,
+          "difficulty": 3,
+          "weight": 5.5,
+          "minutes": 55,
+          "prereqs": []
+        },
+        {
+          "chapter": "第2章 徒手套路",
+          "title": "长拳的手型与步型规范",
+          "summary": "能说明拳、掌、勾的手型要求与五种步型的规格，判断动作定型不准的问题，提出定型练习方法。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 6.3,
+          "minutes": 50,
+          "prereqs": []
+        },
+        {
+          "chapter": "第3章 器械套路",
+          "title": "初级剑术的基本剑法",
+          "summary": "能说明刺、劈、撩等剑法的持剑与发力要求，判断剑法路线偏差的原因，提出持械的分解练习。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 6.7,
+          "minutes": 60,
+          "prereqs": []
+        },
+        {
+          "chapter": "第3章 器械套路",
+          "title": "初级棍术的基本棍法",
+          "summary": "能说明劈、扫、戳等棍法的握法变化，判断棍法发力不顺的原因，提出握棍点位与腕力的练习。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 7,
+          "minutes": 60,
+          "prereqs": []
+        },
+        {
+          "chapter": "第4章 攻防与推手",
+          "title": "武术攻防含义的解读",
+          "summary": "能说明套路动作的攻防用法，判断演练中虚实不清的问题，提出结合攻防的讲解与示范方法。",
+          "importance": 2,
+          "difficulty": 3,
+          "weight": 5.5,
+          "minutes": 55,
+          "prereqs": []
+        },
+        {
+          "chapter": "第4章 攻防与推手",
+          "title": "太极推手的基本方法",
+          "summary": "能说明掤、捋、挤、按的动作要求与走化路线，判断顶牛与丢劲的原因，提出沾粘连随的感知练习。",
+          "importance": 2,
+          "difficulty": 3,
+          "weight": 5.5,
+          "minutes": 55,
+          "prereqs": []
+        },
+        {
+          "chapter": "第5章 太极拳",
+          "title": "简化太极拳的动作要领",
+          "summary": "能说明太极拳虚领顶劲与松腰的要求，判断动作僵硬与重心起伏的原因，提出慢速连贯的演练方法。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 6.3,
+          "minutes": 50,
+          "prereqs": []
+        },
+        {
+          "chapter": "第5章 太极拳",
+          "title": "太极拳的呼吸与意念配合",
+          "summary": "能说明动作与呼吸配合的基本规律，判断呼吸急促憋气的原因，提出自然呼吸到意气相随的过渡。",
+          "importance": 2,
+          "difficulty": 3,
+          "weight": 5.5,
+          "minutes": 55,
+          "prereqs": [
+            "简化太极拳的动作要领"
+          ]
+        },
+        {
+          "chapter": "第6章 武术教学与竞赛",
+          "title": "武术教学的组织与示范",
+          "summary": "能说明分解示范与完整示范的选用时机，判断队形与观察面不合理的问题，提出领做与纠错的安排。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 6.3,
+          "minutes": 45,
+          "prereqs": []
+        },
+        {
+          "chapter": "第6章 武术教学与竞赛",
+          "title": "武术动作的劲力与节奏",
+          "summary": "能说明手眼身法步的协调要求，判断劲力断续与节奏平滞的表现，提出发力与停顿的处理方法。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 7,
+          "minutes": 60,
+          "prereqs": []
+        },
+        {
+          "chapter": "第6章 武术教学与竞赛",
+          "title": "武术套路的创编方法",
+          "summary": "能说明套路编排的结构与难度递进要求，判断动作连接不顺的原因，完成带攻防含义的组合创编。",
+          "importance": 2,
+          "difficulty": 3,
+          "weight": 5.5,
+          "minutes": 55,
+          "prereqs": []
+        },
+        {
+          "chapter": "第6章 武术教学与竞赛",
+          "title": "武术竞赛规则与评分方法",
+          "summary": "能说明动作质量与演练水平的评分构成，判断常见的扣分点，说明套路时间与场地的竞赛要求。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 4.7,
+          "minutes": 45,
+          "prereqs": []
+        },
+        {
+          "chapter": "第6章 武术教学与竞赛",
+          "title": "武术运动损伤的预防",
+          "summary": "能说明膝踝与腰部的损伤风险点，判断准备活动与场地条件是否充分，提出针对性的保护措施。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 4.7,
+          "minutes": 45,
+          "prereqs": []
+        },
+        {
+          "chapter": "第6章 武术教学与竞赛",
+          "title": "武术的武德与教学常规",
+          "summary": "能说明武术礼仪与课堂常规的基本要求，判断教学中的安全与纪律问题，提出育人要求的具体做法。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 2.3,
+          "minutes": 30,
+          "prereqs": []
+        }
+      ]
+    },
+    {
+      "name": "舞龙舞狮与英歌舞",
+      "points": [
+        {
+          "chapter": "第1章 项目概述与文化价值",
+          "title": "舞龙舞狮与英歌舞的文化特点",
+          "summary": "能说明三项民俗体育活动的表演形式与精神内涵，判断其健身与文化价值，说明在校园开展的意义。",
+          "importance": 2,
+          "difficulty": 1,
+          "weight": 4.5,
+          "minutes": 30,
+          "prereqs": []
+        },
+        {
+          "chapter": "第1章 项目概述与文化价值",
+          "title": "民俗体育的器材与场地要求",
+          "summary": "能说明龙具、狮头与英歌槌等器材的规格要求，判断场地空间与地面条件是否安全适用，提出布置方案。",
+          "importance": 2,
+          "difficulty": 1,
+          "weight": 4.5,
+          "minutes": 30,
+          "prereqs": []
+        },
+        {
+          "chapter": "第2章 舞龙技术",
+          "title": "舞龙的持杆与基本站位",
+          "summary": "能说明舞龙队员的持杆高度与站位间距，判断龙头与龙身的配合问题，提出整队站位的调整方法。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 7.2,
+          "minutes": 45,
+          "prereqs": []
+        },
+        {
+          "chapter": "第2章 舞龙技术",
+          "title": "舞龙的游龙与穿腾动作",
+          "summary": "能说明游龙、穿腾与盘龙的动作路线，判断龙身脱节的原因，提出跟随龙头节奏的配合练习。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 8.2,
+          "minutes": 60,
+          "prereqs": [
+            "舞龙的持杆与基本站位"
+          ]
+        },
+        {
+          "chapter": "第2章 舞龙技术",
+          "title": "舞龙的造型与收势",
+          "summary": "能说明盘龙造型的层次与收势要求，判断造型散乱的原因，提出定点定位与口令统一的练习。",
+          "importance": 2,
+          "difficulty": 3,
+          "weight": 6.3,
+          "minutes": 55,
+          "prereqs": [
+            "舞龙的游龙与穿腾动作"
+          ]
+        },
+        {
+          "chapter": "第3章 舞狮技术",
+          "title": "南狮的步型与基本动作",
+          "summary": "能说明南狮的探步、碎步与麒麟步的规格，判断步型松散的原因，提出下肢力量与协调的练习。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 7.2,
+          "minutes": 50,
+          "prereqs": []
+        },
+        {
+          "chapter": "第3章 舞狮技术",
+          "title": "舞狮的采青与配合",
+          "summary": "能说明采青过程的程式与狮头狮尾的配合，判断动作不同步的原因，提出以狮尾托举为核心的练习。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 8.1,
+          "minutes": 60,
+          "prereqs": [
+            "南狮的步型与基本动作"
+          ]
+        },
+        {
+          "chapter": "第3章 舞狮技术",
+          "title": "舞狮的鼓乐节奏配合",
+          "summary": "能说明鼓、钹与锣的基本节奏型，判断动作与鼓点脱节的原因，提出听鼓起步的配合训练方法。",
+          "importance": 2,
+          "difficulty": 3,
+          "weight": 6.3,
+          "minutes": 55,
+          "prereqs": []
+        },
+        {
+          "chapter": "第4章 英歌舞技术",
+          "title": "英歌舞的槌法基本动作",
+          "summary": "能说明英歌槌的握法与击槌路线，判断击槌不齐的原因，提出分解节奏与集体击槌的练习。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 7.2,
+          "minutes": 50,
+          "prereqs": []
+        },
+        {
+          "chapter": "第4章 英歌舞技术",
+          "title": "英歌舞的队形与行进",
+          "summary": "能说明英歌舞行进队形的变换要求，判断队形散乱的原因，提出以鼓点为信号的行进组织方法。",
+          "importance": 2,
+          "difficulty": 3,
+          "weight": 6.3,
+          "minutes": 55,
+          "prereqs": [
+            "英歌舞的槌法基本动作"
+          ]
+        },
+        {
+          "chapter": "第4章 英歌舞技术",
+          "title": "英歌舞的脸谱与扮相",
+          "summary": "能说明英歌舞角色扮相与服饰的基本特点，判断扮相与角色不匹配的问题，提出化妆与着装的组织。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 2.7,
+          "minutes": 30,
+          "prereqs": []
+        },
+        {
+          "chapter": "第5章 教学与展演组织",
+          "title": "集体项目的分组与轮换训练",
+          "summary": "能说明按位置分组与替补轮换的安排方式，判断训练效率低的原因，提出分组分段的训练组织形式。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 7.2,
+          "minutes": 45,
+          "prereqs": []
+        },
+        {
+          "chapter": "第5章 教学与展演组织",
+          "title": "民俗体育展演的组织与安全",
+          "summary": "能说明展演场地的观众隔离与行进路线安排，判断器械与人群的风险点，提出应急预案与人员分工。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 7.2,
+          "minutes": 45,
+          "prereqs": []
+        },
+        {
+          "chapter": "第5章 教学与展演组织",
+          "title": "舞龙舞狮的体能训练安排",
+          "summary": "能说明项目所需的下肢力量与耐力要求，判断体能不足导致的动作变形，提出专项体能的训练安排。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5.4,
+          "minutes": 45,
+          "prereqs": []
+        },
+        {
+          "chapter": "第5章 教学与展演组织",
+          "title": "民俗体育的校本课程设计",
+          "summary": "能说明校本课程的目标设定与课时安排，判断内容选择与学段是否匹配，提出评价方式的设计思路。",
+          "importance": 2,
+          "difficulty": 3,
+          "weight": 6.3,
+          "minutes": 55,
+          "prereqs": []
+        },
+        {
+          "chapter": "第5章 教学与展演组织",
+          "title": "民俗体育活动的竞赛与评判",
+          "summary": "能说明舞龙舞狮比赛的评分维度，判断动作完成与编排创意的常见扣分，完成现场记录与名次判定。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5.4,
+          "minutes": 50,
+          "prereqs": []
+        }
+      ]
+    }
+  ]
+}

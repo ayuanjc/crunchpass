@@ -1,0 +1,824 @@
+{
+  "college": "外国语学院",
+  "major": "商务英语",
+  "batch": 2,
+  "courses": [
+    {
+      "name": "综合商务英语",
+      "points": [
+        {
+          "chapter": "第1章 公司组织与岗位职责",
+          "title": "公司组织结构的英文表述",
+          "summary": "能用英文说出董事会、事业部与职能部门的层级关系，读懂组织架构图，并判断某一岗位隶属哪个部门。",
+          "importance": 2,
+          "difficulty": 1,
+          "weight": 4.6,
+          "minutes": 28,
+          "prereqs": []
+        },
+        {
+          "chapter": "第1章 公司组织与岗位职责",
+          "title": "部门职能与岗位职责描述",
+          "summary": "能用职责动词描述岗位工作内容，区分直线与参谋职能，并把中文岗位说明改写成规范的英文表述。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5.3,
+          "minutes": 51,
+          "prereqs": [
+            "公司组织结构的英文表述"
+          ]
+        },
+        {
+          "chapter": "第1章 公司组织与岗位职责",
+          "title": "公司介绍的口头陈述",
+          "summary": "能按成立背景、主营业务、市场地位、发展愿景的顺序组织公司介绍，控制时长并回应听众追问。",
+          "importance": 2,
+          "difficulty": 3,
+          "weight": 6.1,
+          "minutes": 78,
+          "prereqs": [
+            "公司组织结构的英文表述",
+            "部门职能与岗位职责描述"
+          ]
+        },
+        {
+          "chapter": "第2章 产品与服务描述",
+          "title": "产品特性与规格的表达",
+          "summary": "能用尺寸、材质、性能等维度说明产品参数，把技术规格转成客户能理解的利益表述，避免夸大宣传。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 7.6,
+          "minutes": 49,
+          "prereqs": [
+            "部门职能与岗位职责描述"
+          ]
+        },
+        {
+          "chapter": "第2章 产品与服务描述",
+          "title": "售后服务条款的口头说明",
+          "summary": "能向客户说明保修范围、响应时限与费用承担，判断某项故障是否属于保修责任，并给出处理建议。",
+          "importance": 1,
+          "difficulty": 2,
+          "weight": 3.3,
+          "minutes": 48,
+          "prereqs": [
+            "产品特性与规格的表达"
+          ]
+        },
+        {
+          "chapter": "第3章 市场营销基础",
+          "title": "市场细分与目标市场词汇",
+          "summary": "能说出细分变量与目标市场选择的常用英文表达，判断某产品定位描述针对的是哪一类消费群体。",
+          "importance": 3,
+          "difficulty": 1,
+          "weight": 7.1,
+          "minutes": 39,
+          "prereqs": []
+        },
+        {
+          "chapter": "第3章 市场营销基础",
+          "title": "营销组合的英文表达",
+          "summary": "能用产品、价格、渠道、促销四要素分析一个营销案例，说明各要素之间的配合关系与调整方向。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 7.8,
+          "minutes": 49,
+          "prereqs": [
+            "市场细分与目标市场词汇"
+          ]
+        },
+        {
+          "chapter": "第3章 市场营销基础",
+          "title": "广告与推广文案的语言特点",
+          "summary": "能识别广告英语中的省略、押韵与夸张手法，判断一句文案的诉求点是功能、情感还是身份认同。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 3.1,
+          "minutes": 29,
+          "prereqs": [
+            "营销组合的英文表达"
+          ]
+        },
+        {
+          "chapter": "第4章 求职与招聘",
+          "title": "英文简历的结构与要点",
+          "summary": "能按个人信息、教育背景、经历、技能的顺序组织简历，用过去式动词开头写经历，控制篇幅在一页内。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 7.6,
+          "minutes": 59,
+          "prereqs": []
+        },
+        {
+          "chapter": "第4章 求职与招聘",
+          "title": "求职信与面试问答表达",
+          "summary": "能针对岗位要求写求职信，回答优势、劣势与职业规划类面试题，做到举例具体、语气自信而不自夸。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 8.5,
+          "minutes": 68,
+          "prereqs": [
+            "英文简历的结构与要点"
+          ]
+        },
+        {
+          "chapter": "第5章 商务旅行安排",
+          "title": "预订与行程安排的表达",
+          "summary": "能打电话或写邮件预订机票酒店，说明时间、人数与特殊要求，并复述确认信息避免差错。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 2.4,
+          "minutes": 29,
+          "prereqs": []
+        },
+        {
+          "chapter": "第5章 商务旅行安排",
+          "title": "机场与酒店场景用语",
+          "summary": "能处理值机、转机、行李托运与入住退房等场景的问答，听懂广播通知中的登机口与延误信息。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 2.8,
+          "minutes": 33,
+          "prereqs": []
+        },
+        {
+          "chapter": "第6章 会议与商务谈判",
+          "title": "会议议程与主持用语",
+          "summary": "能读懂议程安排，用开场、过渡与总结用语主持会议，控制发言顺序并把跑题讨论拉回议题。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5.7,
+          "minutes": 46,
+          "prereqs": [
+            "公司组织结构的英文表述"
+          ]
+        },
+        {
+          "chapter": "第6章 会议与商务谈判",
+          "title": "表达观点与达成一致的句式",
+          "summary": "能在讨论中礼貌提出异议、部分认同与折中方案，用条件句和缓冲语降低对抗，推动形成结论。",
+          "importance": 2,
+          "difficulty": 3,
+          "weight": 5.5,
+          "minutes": 72,
+          "prereqs": [
+            "会议议程与主持用语"
+          ]
+        },
+        {
+          "chapter": "第6章 会议与商务谈判",
+          "title": "价格与付款条件的磋商",
+          "summary": "能在报价、折扣与付款方式上交换条件，识别对方让步的真实意图，并口头确认成交条款的关键内容。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 8.4,
+          "minutes": 80,
+          "prereqs": [
+            "表达观点与达成一致的句式"
+          ]
+        },
+        {
+          "chapter": "第7章 企业文化与商务伦理",
+          "title": "企业文化与价值观的表述",
+          "summary": "能用英文说明企业的使命、价值观与管理风格，判断某段描述反映的是层级文化还是扁平文化。",
+          "importance": 1,
+          "difficulty": 2,
+          "weight": 2.8,
+          "minutes": 43,
+          "prereqs": [
+            "公司组织结构的英文表述"
+          ]
+        },
+        {
+          "chapter": "第7章 企业文化与商务伦理",
+          "title": "商业伦理情境的英文讨论",
+          "summary": "能就利益冲突、数据真实与环保责任等情境表明立场，给出理由与替代方案，并回应反方质疑。",
+          "importance": 2,
+          "difficulty": 3,
+          "weight": 5.7,
+          "minutes": 72,
+          "prereqs": [
+            "企业文化与价值观的表述"
+          ]
+        },
+        {
+          "chapter": "第8章 商务文书基础",
+          "title": "邮件与备忘录的格式规范",
+          "summary": "能区分邮件与备忘录的适用场合，正确填写主题、称呼与落款，用编号与短句呈现要点，使收件人快速抓到行动项。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5.7,
+          "minutes": 56,
+          "prereqs": [
+            "公司组织结构的英文表述"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "商务英语写作",
+      "points": [
+        {
+          "chapter": "第1章 商务写作基本原则",
+          "title": "商务写作的七C原则",
+          "summary": "能说出清楚、简洁、具体、礼貌等原则的具体要求，用这些标准逐条检查一封邮件并指出需要修改之处。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 7.5,
+          "minutes": 49,
+          "prereqs": []
+        },
+        {
+          "chapter": "第1章 商务写作基本原则",
+          "title": "正式与非正式语体的选择",
+          "summary": "能根据收件人关系与事项性质选择语体，判断一封邮件中哪些表达过于口语或过于生硬，并给出改写建议。",
+          "importance": 2,
+          "difficulty": 1,
+          "weight": 5.0,
+          "minutes": 32,
+          "prereqs": [
+            "商务写作的七C原则"
+          ]
+        },
+        {
+          "chapter": "第1章 商务写作基本原则",
+          "title": "段落组织与信息排序",
+          "summary": "能按结论先行、理由随后、行动收尾的顺序安排段落，把要点前置并用小标题分隔不同事项。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5.7,
+          "minutes": 56,
+          "prereqs": [
+            "正式与非正式语体的选择"
+          ]
+        },
+        {
+          "chapter": "第2章 电子邮件写作",
+          "title": "邮件主题与称呼的写法",
+          "summary": "能写出信息完整且不超过一行的主题，按收件人身份选择称呼与结束语，避免使用模糊的主题词。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 2.6,
+          "minutes": 25,
+          "prereqs": []
+        },
+        {
+          "chapter": "第2章 电子邮件写作",
+          "title": "邮件正文的结构与结尾",
+          "summary": "能按背景、请求、时限、致谢的结构写正文，用一句话说明期望的回复动作，并在结尾给出联系方式。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 8.0,
+          "minutes": 54,
+          "prereqs": [
+            "邮件主题与称呼的写法"
+          ]
+        },
+        {
+          "chapter": "第2章 电子邮件写作",
+          "title": "附件与跟进邮件的写法",
+          "summary": "能在正文中说明附件名称与用途，写跟进邮件时引用上次沟通时间与要点，语气不急迫也不卑微。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5.0,
+          "minutes": 56,
+          "prereqs": [
+            "邮件正文的结构与结尾"
+          ]
+        },
+        {
+          "chapter": "第3章 商务信函写作",
+          "title": "询盘信与报盘信的写作",
+          "summary": "能写清询盘的规格、数量与交货要求，报盘时说明价格条件、有效期与付款方式，并保留还盘余地。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 8.1,
+          "minutes": 68,
+          "prereqs": [
+            "邮件正文的结构与结尾"
+          ]
+        },
+        {
+          "chapter": "第3章 商务信函写作",
+          "title": "订单确认与装运通知函",
+          "summary": "能复述订单号、数量与金额确认成交，通知装运时给出船名、日期与单据清单，避免遗漏关键信息。",
+          "importance": 2,
+          "difficulty": 3,
+          "weight": 5.7,
+          "minutes": 72,
+          "prereqs": [
+            "询盘信与报盘信的写作"
+          ]
+        },
+        {
+          "chapter": "第3章 商务信函写作",
+          "title": "投诉信与索赔信的写作",
+          "summary": "能客观陈述问题、列出证据与损失，提出明确索赔要求，控制情绪化措辞并保留后续交涉空间。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 8.0,
+          "minutes": 80,
+          "prereqs": [
+            "询盘信与报盘信的写作"
+          ]
+        },
+        {
+          "chapter": "第3章 商务信函写作",
+          "title": "道歉与理赔信的语气控制",
+          "summary": "能在承认责任与保护自身之间取得平衡，用缓冲语开头、说明补救措施，并给出可执行的时间承诺。",
+          "importance": 2,
+          "difficulty": 3,
+          "weight": 5.9,
+          "minutes": 66,
+          "prereqs": [
+            "投诉信与索赔信的写作"
+          ]
+        },
+        {
+          "chapter": "第4章 求职文书写作",
+          "title": "英文简历的板块与动词选择",
+          "summary": "能按逆序排列经历，用强动词开头写成果，量化职责范围，删除与岗位无关的信息，让岗位匹配度一眼可见。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 7.5,
+          "minutes": 54,
+          "prereqs": []
+        },
+        {
+          "chapter": "第4章 求职文书写作",
+          "title": "求职信的针对性写作",
+          "summary": "能把岗位要求逐条对应到自身经历，说明选择该公司的理由，避免套用通用模板，并呼应招聘广告中的关键词。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5.3,
+          "minutes": 56,
+          "prereqs": [
+            "英文简历的板块与动词选择"
+          ]
+        },
+        {
+          "chapter": "第5章 商务报告写作",
+          "title": "报告的结构与标题层级",
+          "summary": "能按摘要、背景、方法、发现、结论的框架搭建报告，正确使用多级标题并保持同级标题句式一致。",
+          "importance": 1,
+          "difficulty": 2,
+          "weight": 3.5,
+          "minutes": 43,
+          "prereqs": []
+        },
+        {
+          "chapter": "第5章 商务报告写作",
+          "title": "图表描述与数据陈述",
+          "summary": "能描述图表的总体趋势、峰值与异常点，用比较级与比例表达差异，避免逐格罗列数字，并把数据与结论对应起来。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 8.0,
+          "minutes": 74,
+          "prereqs": [
+            "报告的结构与标题层级"
+          ]
+        },
+        {
+          "chapter": "第5章 商务报告写作",
+          "title": "结论与建议的写法",
+          "summary": "能区分结论与建议的功能，用限定语气陈述推断，把建议写成可执行动作并说明预期效果。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5.5,
+          "minutes": 56,
+          "prereqs": [
+            "图表描述与数据陈述"
+          ]
+        },
+        {
+          "chapter": "第6章 会议与通知文书",
+          "title": "会议纪要的要素与格式",
+          "summary": "能记录时间、出席人、议题与决议，把讨论过程压缩为结论，标注责任人与完成时限，使未参会者也能据此跟进。",
+          "importance": 1,
+          "difficulty": 2,
+          "weight": 2.8,
+          "minutes": 43,
+          "prereqs": []
+        },
+        {
+          "chapter": "第6章 会议与通知文书",
+          "title": "通知与备忘录的写作",
+          "summary": "能用一句话标题说明事由，按何人何时何地何事组织内容，重要变更单独成段加以强调，并检查时间地点有无歧义。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 2.8,
+          "minutes": 29,
+          "prereqs": [
+            "会议纪要的要素与格式"
+          ]
+        },
+        {
+          "chapter": "第7章 写作规范与校对",
+          "title": "标点、数字与格式规范",
+          "summary": "能正确使用英文标点与大小写，统一日期、货币与计量单位的写法，检查拼写与格式的一致性。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 3.1,
+          "minutes": 33,
+          "prereqs": []
+        }
+      ]
+    },
+    {
+      "name": "商务英语视听说",
+      "points": [
+        {
+          "chapter": "第1章 商务接待与问候",
+          "title": "见面问候与自我介绍",
+          "summary": "能听懂寒暄中的职务与公司信息，用一到两句话完成自我介绍，并把握握手、递名片时的应答时机。",
+          "importance": 2,
+          "difficulty": 1,
+          "weight": 4.5,
+          "minutes": 28,
+          "prereqs": []
+        },
+        {
+          "chapter": "第1章 商务接待与问候",
+          "title": "接待客户与安排日程",
+          "summary": "能听懂客户对行程的调整要求，复述确认时间与地点，用礼貌用语说明变更后的安排，并请对方再次确认。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5.3,
+          "minutes": 51,
+          "prereqs": [
+            "见面问候与自我介绍"
+          ]
+        },
+        {
+          "chapter": "第2章 电话与预约沟通",
+          "title": "电话转接与留言的听记",
+          "summary": "能听清来电人姓名、公司与事由，准确记录号码与回电时间，转述时保留原意不走样，并在挂断前复述核对。",
+          "importance": 2,
+          "difficulty": 1,
+          "weight": 5.3,
+          "minutes": 36,
+          "prereqs": []
+        },
+        {
+          "chapter": "第2章 电话与预约沟通",
+          "title": "预约与改期对话的听力要点",
+          "summary": "能捕捉预约中的时间、地点与人数信息，识别改期请求中的委婉表达，并作出确认或提出替代方案。",
+          "importance": 2,
+          "difficulty": 1,
+          "weight": 4.7,
+          "minutes": 28,
+          "prereqs": [
+            "电话转接与留言的听记"
+          ]
+        },
+        {
+          "chapter": "第3章 产品介绍与演示",
+          "title": "产品介绍的演讲结构",
+          "summary": "能按问题、方案、优势、案例的顺序组织产品介绍，使用路标语提示结构，并在结尾总结核心卖点。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5.5,
+          "minutes": 51,
+          "prereqs": []
+        },
+        {
+          "chapter": "第3章 产品介绍与演示",
+          "title": "图表与幻灯片的解说",
+          "summary": "能边指图边解说趋势与对比，用上升、持平、回落等动词替换数字罗列，并回答听众的追问。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 7.8,
+          "minutes": 80,
+          "prereqs": [
+            "产品介绍的演讲结构"
+          ]
+        },
+        {
+          "chapter": "第4章 价格与条件磋商",
+          "title": "询价与报价的听力抓取",
+          "summary": "能听出报价中的单价、数量折扣与交货期，区分报价有效期与付款条件，并在笔记中分栏记录。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 7.8,
+          "minutes": 49,
+          "prereqs": [
+            "产品介绍的演讲结构"
+          ]
+        },
+        {
+          "chapter": "第4章 价格与条件磋商",
+          "title": "折扣与付款条件的回应",
+          "summary": "能听懂对方对价格与账期的异议，给出有条件让步，用条件句把让步与订单量或预付比例挂钩。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 8.4,
+          "minutes": 74,
+          "prereqs": [
+            "询价与报价的听力抓取"
+          ]
+        },
+        {
+          "chapter": "第5章 会议发言与讨论",
+          "title": "会议发言的衔接用语",
+          "summary": "能用承接、补充与总结用语接续他人发言，在换题时给出过渡句，避免讨论出现空档或重复。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5.1,
+          "minutes": 56,
+          "prereqs": []
+        },
+        {
+          "chapter": "第5章 会议发言与讨论",
+          "title": "讨论中的赞同与反对",
+          "summary": "能区分完全赞同、部分认同与明确反对的表达强度，用缓冲语提出异议并给出替代建议，避免在会议中造成对立。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 8.0,
+          "minutes": 49,
+          "prereqs": [
+            "会议发言的衔接用语"
+          ]
+        },
+        {
+          "chapter": "第5章 会议发言与讨论",
+          "title": "会议记录的要点摘录",
+          "summary": "能在听会时用缩写与符号速记决议与责任人，会后整理成条目，核对数字与时间是否准确。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 2.4,
+          "minutes": 29,
+          "prereqs": [
+            "会议发言的衔接用语"
+          ]
+        },
+        {
+          "chapter": "第6章 商务旅行场景",
+          "title": "订票与酒店入住场景",
+          "summary": "能听懂航班号、舱位与入住天数的问询，说明特殊需求如无烟房与延迟退房，并确认押金方式。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 2.7,
+          "minutes": 33,
+          "prereqs": []
+        },
+        {
+          "chapter": "第6章 商务旅行场景",
+          "title": "问路与交通安排的听力",
+          "summary": "能听懂方向指示与换乘信息，复述路线要点，判断对方建议的交通方式是否适合自己的时间安排。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 3.1,
+          "minutes": 25,
+          "prereqs": []
+        },
+        {
+          "chapter": "第7章 客户投诉与危机应对",
+          "title": "客户投诉的听力理解",
+          "summary": "能从语速较快的不满陈述中提取事实、诉求与情绪，区分合理投诉与误解，并判断责任归属。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 8.0,
+          "minutes": 74,
+          "prereqs": [
+            "讨论中的赞同与反对"
+          ]
+        },
+        {
+          "chapter": "第7章 客户投诉与危机应对",
+          "title": "解释与补救的口头表达",
+          "summary": "能先共情再说明原因，提出两套补救方案并说明时限，避免推诿措辞，把对话引向具体行动。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 8.3,
+          "minutes": 80,
+          "prereqs": [
+            "客户投诉的听力理解"
+          ]
+        },
+        {
+          "chapter": "第8章 求职面试",
+          "title": "面试问答的听力与应答",
+          "summary": "能听懂行为面试题的指向，用情境、任务、行动、结果的结构作答，控制语速并主动补充细节。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 7.8,
+          "minutes": 68,
+          "prereqs": []
+        },
+        {
+          "chapter": "第8章 求职面试",
+          "title": "职业规划的口头陈述",
+          "summary": "能说明三到五年的职业目标与准备路径，把个人规划与应聘岗位的发展通道对应起来，避免流于空泛表态。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5.3,
+          "minutes": 51,
+          "prereqs": [
+            "面试问答的听力与应答"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "商务英语阅读",
+      "points": [
+        {
+          "chapter": "第1章 商务语篇特征",
+          "title": "商务语篇的衔接与指代",
+          "summary": "能找出段内的照应与替代关系，判断代词与省略成分指向的具体内容，理清长段落的信息链条。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5.4,
+          "minutes": 46,
+          "prereqs": []
+        },
+        {
+          "chapter": "第1章 商务语篇特征",
+          "title": "长难句的主干提取",
+          "summary": "能剥离插入语与多重修饰，找出主谓宾，把一句长句压缩成一句主干，再还原各修饰成分的作用。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 9.0,
+          "minutes": 74,
+          "prereqs": [
+            "商务语篇的衔接与指代"
+          ]
+        },
+        {
+          "chapter": "第1章 商务语篇特征",
+          "title": "商务文本的正式度识别",
+          "summary": "能通过词汇选择与句法特征判断文本的正式程度，区分合同、报告与新闻稿的语体差异，并据此调整阅读速度。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 3.4,
+          "minutes": 33,
+          "prereqs": [
+            "商务语篇的衔接与指代"
+          ]
+        },
+        {
+          "chapter": "第2章 经济新闻阅读",
+          "title": "经济新闻的标题特点",
+          "summary": "能读懂标题中的省略、时态与修辞，判断标题所指的是增长、下滑还是持平，避免误读倾向。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 2.8,
+          "minutes": 25,
+          "prereqs": []
+        },
+        {
+          "chapter": "第2章 经济新闻阅读",
+          "title": "数据与趋势表述的解读",
+          "summary": "能区分增幅、总量与占比的表述，判断同比与环比的差别，并核对文中数据与结论是否匹配。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 6.0,
+          "minutes": 51,
+          "prereqs": [
+            "经济新闻的标题特点"
+          ]
+        },
+        {
+          "chapter": "第2章 经济新闻阅读",
+          "title": "引语与消息来源的辨析",
+          "summary": "能分辨直接引语与转述，判断消息来源的立场，识别报道中未加证实的主张，并说明倾向性从何而来。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 2.6,
+          "minutes": 33,
+          "prereqs": [
+            "商务语篇的衔接与指代"
+          ]
+        },
+        {
+          "chapter": "第3章 公司年报阅读",
+          "title": "年报的章节结构与关键指标",
+          "summary": "能定位董事长致辞、经营讨论与财务报表的位置，找出营收、毛利与现金流等关键指标，说明它们之间的勾稽关系。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 8.6,
+          "minutes": 49,
+          "prereqs": [
+            "数据与趋势表述的解读"
+          ]
+        },
+        {
+          "chapter": "第3章 公司年报阅读",
+          "title": "董事会报告的语气与立场",
+          "summary": "能识别报告中的乐观、谨慎与免责表述，判断管理层对风险的承认程度与措辞强度，并找出风险提示段落。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 6.2,
+          "minutes": 51,
+          "prereqs": [
+            "年报的章节结构与关键指标"
+          ]
+        },
+        {
+          "chapter": "第4章 市场调研报告阅读",
+          "title": "调研方法与样本的描述",
+          "summary": "能读懂抽样方式、样本量与调查时间，判断结论的适用范围，识别以偏概全的表述，指出问卷设计的可能偏差。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5.6,
+          "minutes": 56,
+          "prereqs": [
+            "数据与趋势表述的解读"
+          ]
+        },
+        {
+          "chapter": "第4章 市场调研报告阅读",
+          "title": "结论与建议部分的推断",
+          "summary": "能区分数据支持的结论与作者的推断，检验建议与发现之间的逻辑跳跃，指出证据不足之处。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 9.4,
+          "minutes": 68,
+          "prereqs": [
+            "调研方法与样本的描述"
+          ]
+        },
+        {
+          "chapter": "第5章 合同与条款阅读",
+          "title": "合同条款的条件与例外",
+          "summary": "能识别条件句、除外条款与但书，判断某项义务在特定情形下是否被免除或延后，并说明条款的适用顺序。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 8.6,
+          "minutes": 74,
+          "prereqs": [
+            "商务语篇的衔接与指代"
+          ]
+        },
+        {
+          "chapter": "第5章 合同与条款阅读",
+          "title": "权利义务句的解读",
+          "summary": "能找出情态动词背后的义务强度，区分应当、可以与之类表述，判断违约后果的承担主体。",
+          "importance": 2,
+          "difficulty": 3,
+          "weight": 6.2,
+          "minutes": 78,
+          "prereqs": [
+            "合同条款的条件与例外"
+          ]
+        },
+        {
+          "chapter": "第6章 图表与数据解读",
+          "title": "图表类型的识别与描述",
+          "summary": "能按折线、柱状、饼图与表格的功能选择读法，找出坐标轴单位与图例，避免把累计值读成单期值。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 3.4,
+          "minutes": 25,
+          "prereqs": []
+        },
+        {
+          "chapter": "第6章 图表与数据解读",
+          "title": "同比与环比的读法",
+          "summary": "能计算并比较同比与环比的差异，判断增长率变化是趋势反转还是基数效应，避免结论夸大。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5.6,
+          "minutes": 51,
+          "prereqs": [
+            "图表类型的识别与描述"
+          ]
+        },
+        {
+          "chapter": "第7章 阅读技巧与推断",
+          "title": "略读与查读的定位策略",
+          "summary": "能按题干关键词回到原文定位，用略读抓段落主旨，用查读找数字与专有名词，控制答题时间，避免逐词精读。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 3.2,
+          "minutes": 33,
+          "prereqs": []
+        },
+        {
+          "chapter": "第7章 阅读技巧与推断",
+          "title": "词义猜测与上下文线索",
+          "summary": "能利用定义、举例与对比关系推断生词含义，判断同一词在不同语篇中的褒贬变化，并说明推断依据在原文何处。",
+          "importance": 2,
+          "difficulty": 1,
+          "weight": 5.0,
+          "minutes": 28,
+          "prereqs": [
+            "略读与查读的定位策略"
+          ]
+        },
+        {
+          "chapter": "第7章 阅读技巧与推断",
+          "title": "作者态度与观点的判断",
+          "summary": "能从评价性形容词、转折与让步结构推断作者立场，区分客观陈述与带有倾向的判断，并指出立场标记词。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 9.0,
+          "minutes": 74,
+          "prereqs": [
+            "长难句的主干提取"
+          ]
+        }
+      ]
+    }
+  ]
+}

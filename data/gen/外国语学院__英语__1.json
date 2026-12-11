@@ -1,0 +1,755 @@
+{
+  "college": "外国语学院",
+  "major": "英语",
+  "batch": 1,
+  "courses": [
+    {
+      "name": "综合英语",
+      "points": [
+        {
+          "chapter": "第1章 记叙文语篇精读",
+          "title": "记叙文六要素的梳理",
+          "summary": "能标出时间、地点、人物、起因、经过与结果六项信息，并用一句话概括事件主线与最终结局。",
+          "importance": 2,
+          "difficulty": 1,
+          "weight": 4.7,
+          "minutes": 24,
+          "prereqs": []
+        },
+        {
+          "chapter": "第1章 记叙文语篇精读",
+          "title": "叙事视角与人称的判断",
+          "summary": "能判断选文采用第一人称还是第三人称叙述，说明不同视角对信息范围与可信度的影响，并找出对应语句。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5.8,
+          "minutes": 47,
+          "prereqs": [
+            "记叙文六要素的梳理"
+          ]
+        },
+        {
+          "chapter": "第1章 记叙文语篇精读",
+          "title": "情节推进中的转折识别",
+          "summary": "能找出情节转折的信号句，说明转折前后人物处境与关系的变化，并归纳转折对主题表达的作用。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 7.4,
+          "minutes": 52,
+          "prereqs": [
+            "叙事视角与人称的判断"
+          ]
+        },
+        {
+          "chapter": "第1章 记叙文语篇精读",
+          "title": "细节描写与人物塑造分析",
+          "summary": "能从外貌、动作、语言、心理四类细节中提取例证，说明该细节如何塑造人物性格与情感态度。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5.7,
+          "minutes": 57,
+          "prereqs": [
+            "记叙文六要素的梳理"
+          ]
+        },
+        {
+          "chapter": "第2章 说明文与议论文精读",
+          "title": "说明文说明顺序的判定",
+          "summary": "能判定选文采用时间、空间还是逻辑顺序，并说明判定所依据的连接词、段落安排与层次标志。",
+          "importance": 2,
+          "difficulty": 1,
+          "weight": 5.1,
+          "minutes": 24,
+          "prereqs": []
+        },
+        {
+          "chapter": "第2章 说明文与议论文精读",
+          "title": "议论文论点与论据的区分",
+          "summary": "能划出中心论点与分论点，区分事实论据与道理论据，说明论据与论点之间的支撑关系是否成立。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 6.8,
+          "minutes": 42,
+          "prereqs": [
+            "说明文说明顺序的判定"
+          ]
+        },
+        {
+          "chapter": "第2章 说明文与议论文精读",
+          "title": "论证方法与逻辑谬误识别",
+          "summary": "能识别举例、对比、引用等论证方法，指出以偏概全、循环论证等常见谬误在文中的具体表现。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 8,
+          "minutes": 84,
+          "prereqs": [
+            "议论文论点与论据的区分"
+          ]
+        },
+        {
+          "chapter": "第2章 说明文与议论文精读",
+          "title": "长难句主干与修饰成分切分",
+          "summary": "能找出长句的主谓宾主干，剥离定语、状语与插入成分，按汉语习惯重排句意后准确复述。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 8.3,
+          "minutes": 93,
+          "prereqs": []
+        },
+        {
+          "chapter": "第3章 词汇与构词法",
+          "title": "常见前缀后缀的意义辨析",
+          "summary": "能依据前缀与后缀判断派生词的词性与大致词义，说明同一词根不同词缀之间的意义差别。",
+          "importance": 2,
+          "difficulty": 1,
+          "weight": 4.8,
+          "minutes": 24,
+          "prereqs": []
+        },
+        {
+          "chapter": "第3章 词汇与构词法",
+          "title": "近义词的搭配与语域区分",
+          "summary": "能比较近义词的固定搭配、搭配对象与正式程度，在具体语境中选出更贴切的一个并说明理由。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 7.3,
+          "minutes": 62,
+          "prereqs": [
+            "常见前缀后缀的意义辨析"
+          ]
+        },
+        {
+          "chapter": "第3章 词汇与构词法",
+          "title": "熟词僻义的语境推断",
+          "summary": "能识别常用词的非常见义项，依据上下文线索与搭配限制推断其在句中的确切含义并给出依据。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5.6,
+          "minutes": 42,
+          "prereqs": [
+            "近义词的搭配与语域区分"
+          ]
+        },
+        {
+          "chapter": "第4章 语法结构与句型转换",
+          "title": "定语从句关系词的选择",
+          "summary": "能根据先行词类型与从句成分缺省情况选择关系代词或关系副词，判断限制与非限制从句的差别。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 7.1,
+          "minutes": 47,
+          "prereqs": [
+            "长难句主干与修饰成分切分"
+          ]
+        },
+        {
+          "chapter": "第4章 语法结构与句型转换",
+          "title": "虚拟语气三种时态的表达",
+          "summary": "能写出与现在、过去、将来事实相反的虚拟句，说明主从句时态呼应的规则与常见例外情形。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 8.3,
+          "minutes": 66,
+          "prereqs": []
+        },
+        {
+          "chapter": "第4章 语法结构与句型转换",
+          "title": "非谓语动词作状语的用法",
+          "summary": "能判断不定式与分词作状语时的逻辑主语，在状语从句与非谓语结构之间改写并保持句意不变。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5.7,
+          "minutes": 57,
+          "prereqs": [
+            "定语从句关系词的选择"
+          ]
+        },
+        {
+          "chapter": "第5章 语篇写作与改写",
+          "title": "段落主题句的提炼与写作",
+          "summary": "能为给定段落补写主题句，或从段落中提炼主题句，检验其是否覆盖全段并限定讨论范围。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 6,
+          "minutes": 62,
+          "prereqs": [
+            "议论文论点与论据的区分"
+          ]
+        },
+        {
+          "chapter": "第5章 语篇写作与改写",
+          "title": "句子改写与同义转换",
+          "summary": "能用不同句式改写同义句并保持原意不变，说明改写后语气轻重与信息重心的变化，避免生硬直译。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 3.4,
+          "minutes": 36,
+          "prereqs": [
+            "非谓语动词作状语的用法"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "英语阅读",
+      "points": [
+        {
+          "chapter": "第1章 阅读方法与技巧",
+          "title": "略读与扫读的操作要领",
+          "summary": "能在限定时间内用略读抓取文章大意，用扫读定位具体信息，说明两种方法在材料与目的上的差别。",
+          "importance": 2,
+          "difficulty": 1,
+          "weight": 4.7,
+          "minutes": 24,
+          "prereqs": []
+        },
+        {
+          "chapter": "第1章 阅读方法与技巧",
+          "title": "不同体裁的阅读路径选择",
+          "summary": "能针对记叙、说明、议论与新闻等体裁选择相应的阅读顺序，指出各体裁信息分布的常见位置。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5.8,
+          "minutes": 47,
+          "prereqs": [
+            "略读与扫读的操作要领"
+          ]
+        },
+        {
+          "chapter": "第2章 主旨与篇章结构",
+          "title": "文章主旨与标题匹配",
+          "summary": "能用一句话概括全文主旨，并在备选标题中选出最贴切的一项，说明其余标题偏窄或偏宽的原因。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 7.4,
+          "minutes": 52,
+          "prereqs": [
+            "略读与扫读的操作要领"
+          ]
+        },
+        {
+          "chapter": "第2章 主旨与篇章结构",
+          "title": "段落主题句与结构层次",
+          "summary": "能找出各段主题句，划分文章的引入、展开与收束层次，并说明段落之间的逻辑推进关系。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 7,
+          "minutes": 57,
+          "prereqs": [
+            "文章主旨与标题匹配"
+          ]
+        },
+        {
+          "chapter": "第2章 主旨与篇章结构",
+          "title": "指代关系的回指判断",
+          "summary": "能确定代词与省略成分所指代的前文内容，说明判定依据是数的一致、语义连贯还是句法位置。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 7.3,
+          "minutes": 62,
+          "prereqs": [
+            "段落主题句与结构层次"
+          ]
+        },
+        {
+          "chapter": "第3章 细节定位与推理判断",
+          "title": "转折与让步信号词识别",
+          "summary": "能识别转折、让步与对比的信号词，判断作者真正的强调点落在信号词之前还是之后，并举例说明。",
+          "importance": 2,
+          "difficulty": 1,
+          "weight": 4.7,
+          "minutes": 28,
+          "prereqs": []
+        },
+        {
+          "chapter": "第3章 细节定位与推理判断",
+          "title": "因果与条件逻辑的推断",
+          "summary": "能区分文中明示的因果与需要推断的因果，判断条件句的充分与必要关系，避免把相关当作因果。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 7.1,
+          "minutes": 47,
+          "prereqs": [
+            "转折与让步信号词识别"
+          ]
+        },
+        {
+          "chapter": "第3章 细节定位与推理判断",
+          "title": "事实与观点的区分",
+          "summary": "能判断句子陈述的是可核实的事实还是作者的评价与主张，说明判断所依据的措辞与信息来源。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 6.1,
+          "minutes": 52,
+          "prereqs": []
+        },
+        {
+          "chapter": "第3章 细节定位与推理判断",
+          "title": "判断题与细节题常见陷阱",
+          "summary": "能识别绝对化、偷换范围与张冠李戴等常见设错方式，逐项比对原文信息后排除干扰选项。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 7,
+          "minutes": 57,
+          "prereqs": [
+            "事实与观点的区分"
+          ]
+        },
+        {
+          "chapter": "第4章 词义猜测与指代关系",
+          "title": "根据上下文猜测词义",
+          "summary": "能利用定义、举例、同反义复现与构词线索推测生词含义，并用代入法检验推测是否通顺。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 7.3,
+          "minutes": 62,
+          "prereqs": [
+            "转折与让步信号词识别"
+          ]
+        },
+        {
+          "chapter": "第4章 词义猜测与指代关系",
+          "title": "长句难点拆解与句群理解",
+          "summary": "能把含多重修饰的长句切分为若干意群，说明意群之间的修饰与并列关系，并译出准确句意。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 7.8,
+          "minutes": 84,
+          "prereqs": [
+            "根据上下文猜测词义"
+          ]
+        },
+        {
+          "chapter": "第4章 词义猜测与指代关系",
+          "title": "数字与图表信息定位",
+          "summary": "能快速定位文中的数字、比例与图表说明，判断题目所求与原文数据是否属于同一比较对象。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 3.7,
+          "minutes": 36,
+          "prereqs": []
+        },
+        {
+          "chapter": "第5章 阅读速度与应试策略",
+          "title": "作者态度与语气判断",
+          "summary": "能根据形容词、情态动词与修辞选择判断作者态度是支持、中立还是批评，并指出依据所在句。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 8.1,
+          "minutes": 66,
+          "prereqs": [
+            "事实与观点的区分"
+          ]
+        },
+        {
+          "chapter": "第5章 阅读速度与应试策略",
+          "title": "篇章回填与句子插入题",
+          "summary": "能依据指代、连接词与话题一致性确定待插入句的位置，说明每个候选位置成立或不成立的理由。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 7.9,
+          "minutes": 75,
+          "prereqs": [
+            "指代关系的回指判断"
+          ]
+        },
+        {
+          "chapter": "第5章 阅读速度与应试策略",
+          "title": "限时阅读的节奏控制",
+          "summary": "能为不同题型分配答题顺序与时间，说明先易后难的取舍依据，并在剩余时间内完成复查。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 3.8,
+          "minutes": 32,
+          "prereqs": [
+            "略读与扫读的操作要领"
+          ]
+        },
+        {
+          "chapter": "第5章 阅读速度与应试策略",
+          "title": "阅读中的文化背景补足",
+          "summary": "能识别因文化背景缺失造成的理解障碍，说明该背景信息在文中的作用，并调整对句意的解读。",
+          "importance": 1,
+          "difficulty": 2,
+          "weight": 4.3,
+          "minutes": 42,
+          "prereqs": [
+            "作者态度与语气判断"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "英语写作",
+      "points": [
+        {
+          "chapter": "第1章 句子层面的写作",
+          "title": "简单句与复合句的转换",
+          "summary": "能把简单句合并为复合句或把长句拆分，说明合并后逻辑关系是否清晰，避免连接词堆砌与句子失衡。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5.7,
+          "minutes": 42,
+          "prereqs": []
+        },
+        {
+          "chapter": "第1章 句子层面的写作",
+          "title": "句子平行结构的构建",
+          "summary": "能把并列成分改写为结构一致的平行形式，判断平行项是否属于同一语法层次与语义类别。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5.9,
+          "minutes": 47,
+          "prereqs": [
+            "简单句与复合句的转换"
+          ]
+        },
+        {
+          "chapter": "第1章 句子层面的写作",
+          "title": "主语一致与指代清晰",
+          "summary": "能检查句子的悬垂修饰与指代不明，改写后使主语明确、代词所指唯一，避免读者产生误解。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 7.5,
+          "minutes": 52,
+          "prereqs": [
+            "简单句与复合句的转换"
+          ]
+        },
+        {
+          "chapter": "第2章 段落写作",
+          "title": "段落主题句的写作",
+          "summary": "能写出限定范围、可被展开的主题句，判断其是否过宽或过窄，并据此调整段落的讨论边界。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 7.1,
+          "minutes": 57,
+          "prereqs": []
+        },
+        {
+          "chapter": "第2章 段落写作",
+          "title": "段落展开的支撑细节",
+          "summary": "能为主题句选择举例、因果、对比等展开方式，补充具体细节，并剔除与主题无关的句子。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 7.4,
+          "minutes": 62,
+          "prereqs": [
+            "段落主题句的写作"
+          ]
+        },
+        {
+          "chapter": "第2章 段落写作",
+          "title": "段落之间的过渡与衔接",
+          "summary": "能使用连接词、代词与重复关键词实现段落衔接，说明过渡句如何承接上文并自然引出下文。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5.7,
+          "minutes": 42,
+          "prereqs": [
+            "段落展开的支撑细节"
+          ]
+        },
+        {
+          "chapter": "第3章 短文结构与提纲",
+          "title": "短文三段式的提纲设计",
+          "summary": "能围绕题目列出引入、主体与结论三部分的要点提纲，检查各要点是否互相支撑且不重复。",
+          "importance": 2,
+          "difficulty": 1,
+          "weight": 5,
+          "minutes": 32,
+          "prereqs": [
+            "段落之间的过渡与衔接"
+          ]
+        },
+        {
+          "chapter": "第3章 短文结构与提纲",
+          "title": "议论文论点与论证展开",
+          "summary": "能提出明确论点，安排分论点顺序，为每个分论点配置论据，并说明反驳对立观点的位置。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 8.4,
+          "minutes": 93,
+          "prereqs": [
+            "短文三段式的提纲设计"
+          ]
+        },
+        {
+          "chapter": "第3章 短文结构与提纲",
+          "title": "图表作文的数据描述",
+          "summary": "能概括图表的总体趋势，选取关键数据作对比说明，避免逐项罗列数据或主观臆断变化原因。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 8,
+          "minutes": 66,
+          "prereqs": []
+        },
+        {
+          "chapter": "第4章 文体与写作类型",
+          "title": "应用文格式与语域",
+          "summary": "能按书信、通知、邮件等格式写作，选择与对象匹配的称呼、语气和结束语，避免口语化。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 7.4,
+          "minutes": 62,
+          "prereqs": []
+        },
+        {
+          "chapter": "第4章 文体与写作类型",
+          "title": "摘要写作的信息压缩",
+          "summary": "能提取原文的研究目的、方法、结果与结论，压缩为一段连贯短文，不加入原文没有的评价与推测。",
+          "importance": 2,
+          "difficulty": 3,
+          "weight": 6.6,
+          "minutes": 84,
+          "prereqs": [
+            "议论文论点与论证展开"
+          ]
+        },
+        {
+          "chapter": "第4章 文体与写作类型",
+          "title": "句式的多样性与长短句搭配",
+          "summary": "能在同一篇短文中交替使用长句与短句，说明长短交替如何调节节奏并突出关键信息，避免句式重复单调。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5.9,
+          "minutes": 47,
+          "prereqs": [
+            "句子平行结构的构建"
+          ]
+        },
+        {
+          "chapter": "第4章 文体与写作类型",
+          "title": "中式英语的识别与改写",
+          "summary": "能识别搭配不当、冗余重复与直译痕迹，按英语表达习惯改写并说明原句不合习惯的原因。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 7.5,
+          "minutes": 52,
+          "prereqs": []
+        },
+        {
+          "chapter": "第5章 修改与润色",
+          "title": "冠词与介词的惯用搭配",
+          "summary": "能判断可数与不可数名词前的冠词选择，掌握常见介词与动词、形容词的固定搭配，减少细节失分。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 3.6,
+          "minutes": 28,
+          "prereqs": []
+        },
+        {
+          "chapter": "第5章 修改与润色",
+          "title": "修改与校对清单的使用",
+          "summary": "能按内容、结构、语言三个层次逐项校对，标出需修改处并给出改法，形成可复用的检查清单。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 3.9,
+          "minutes": 32,
+          "prereqs": [
+            "中式英语的识别与改写"
+          ]
+        },
+        {
+          "chapter": "第5章 修改与润色",
+          "title": "写作字数与时间的分配",
+          "summary": "能在限定时间内完成审题、列提纲、写作与检查四步，说明各步的时间比例与超时后的取舍。",
+          "importance": 1,
+          "difficulty": 2,
+          "weight": 4.4,
+          "minutes": 42,
+          "prereqs": [
+            "短文三段式的提纲设计"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "英语演讲与辩论",
+      "points": [
+        {
+          "chapter": "第1章 演讲准备与选题",
+          "title": "演讲选题与受众分析",
+          "summary": "能根据场合与听众背景缩小选题范围，判断选题是否具体可讲，并说明受众可能关心的切入点。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5.5,
+          "minutes": 42,
+          "prereqs": []
+        },
+        {
+          "chapter": "第1章 演讲准备与选题",
+          "title": "演讲目的的确定与开场设计",
+          "summary": "能明确演讲要告知、说服还是感染，据此设计提问、故事或数据式开场，判断开场是否抓住注意力。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 7,
+          "minutes": 47,
+          "prereqs": [
+            "演讲选题与受众分析"
+          ]
+        },
+        {
+          "chapter": "第2章 演讲稿的结构与语言",
+          "title": "演讲主体结构的三段安排",
+          "summary": "能把主体分为若干要点并排定顺序，说明时间顺序、问题解决顺序与重要性顺序各自的适用场合。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 7.3,
+          "minutes": 52,
+          "prereqs": []
+        },
+        {
+          "chapter": "第2章 演讲稿的结构与语言",
+          "title": "支撑材料的选取与引用",
+          "summary": "能为每个要点选取事例、数据或权威引语，判断材料是否切题可信，并规范交代出处以避免断章取义。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5.6,
+          "minutes": 57,
+          "prereqs": [
+            "演讲主体结构的三段安排"
+          ]
+        },
+        {
+          "chapter": "第2章 演讲稿的结构与语言",
+          "title": "演讲语言的口语化处理",
+          "summary": "能把书面长句改写为便于听懂的短句，删去生僻词与复杂插入语，保留关键信息与节奏感。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5.9,
+          "minutes": 62,
+          "prereqs": [
+            "支撑材料的选取与引用"
+          ]
+        },
+        {
+          "chapter": "第3章 演讲表达与体态",
+          "title": "语音语调与重音停顿",
+          "summary": "能标出句子的重音与停顿位置，用升降调表达陈述、疑问与强调，避免平铺直叙的单调语调。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 6.8,
+          "minutes": 42,
+          "prereqs": []
+        },
+        {
+          "chapter": "第3章 演讲表达与体态",
+          "title": "体态语与目光交流",
+          "summary": "能说明站姿、手势与目光接触的基本要求，判断哪些习惯动作会分散听众注意并加以调整。",
+          "importance": 2,
+          "difficulty": 1,
+          "weight": 4.9,
+          "minutes": 32,
+          "prereqs": []
+        },
+        {
+          "chapter": "第3章 演讲表达与体态",
+          "title": "演讲中的紧张控制与临场应对",
+          "summary": "能识别紧张的生理与心理表现，运用呼吸、预演与备用稿等办法应对忘词、设备故障等突发情况。",
+          "importance": 1,
+          "difficulty": 2,
+          "weight": 4.8,
+          "minutes": 52,
+          "prereqs": [
+            "体态语与目光交流"
+          ]
+        },
+        {
+          "chapter": "第3章 演讲表达与体态",
+          "title": "即兴演讲的快速构思",
+          "summary": "能在短时间内确定中心观点，用要点加例证的方式搭起框架，边讲边补充细节而不偏离主题。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 7.8,
+          "minutes": 66,
+          "prereqs": [
+            "演讲主体结构的三段安排"
+          ]
+        },
+        {
+          "chapter": "第4章 辩论规则与立论",
+          "title": "辩论赛制的流程与角色分工",
+          "summary": "能说明立论、质询、自由辩论与总结各环节的顺序与时限，明确一辩至四辩各自的职责差别。",
+          "importance": 2,
+          "difficulty": 1,
+          "weight": 5,
+          "minutes": 28,
+          "prereqs": []
+        },
+        {
+          "chapter": "第4章 辩论规则与立论",
+          "title": "辩题分析与双方立场界定",
+          "summary": "能拆解辩题的关键词与比较标准，界定正方与反方的核心主张，找出双方争议的真正焦点。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 6.8,
+          "minutes": 42,
+          "prereqs": [
+            "辩论赛制的流程与角色分工"
+          ]
+        },
+        {
+          "chapter": "第4章 辩论规则与立论",
+          "title": "立论陈词的论证结构",
+          "summary": "能按定义、标准、论证与结论的顺序组织立论稿，说明每个分论点的论据如何回应对方可能的攻击。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 7.9,
+          "minutes": 93,
+          "prereqs": [
+            "辩题分析与双方立场界定"
+          ]
+        },
+        {
+          "chapter": "第5章 质询与反驳",
+          "title": "质询中的提问策略",
+          "summary": "能设计封闭式与递进式提问，通过连续追问逼出对方立场矛盾，并在限时内控制问答节奏。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 8.1,
+          "minutes": 66,
+          "prereqs": [
+            "立论陈词的论证结构"
+          ]
+        },
+        {
+          "chapter": "第5章 质询与反驳",
+          "title": "反驳的逻辑错误识别",
+          "summary": "能识别对方论证中的以偏概全、类比不当与因果混淆，指出错误所在并给出针对性的反驳。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 7.8,
+          "minutes": 75,
+          "prereqs": [
+            "质询中的提问策略"
+          ]
+        },
+        {
+          "chapter": "第5章 质询与反驳",
+          "title": "证据与例证的现场调用",
+          "summary": "能按论点快速调取准备好的事例与数据，判断证据是否足以支撑主张，避免堆砌无关材料。",
+          "importance": 1,
+          "difficulty": 2,
+          "weight": 4.6,
+          "minutes": 62,
+          "prereqs": [
+            "支撑材料的选取与引用"
+          ]
+        },
+        {
+          "chapter": "第5章 质询与反驳",
+          "title": "总结陈词的价值升华",
+          "summary": "能归纳双方交锋的核心分歧，重申己方立场并回应关键攻击，用价值层面的比较收束全场。",
+          "importance": 1,
+          "difficulty": 2,
+          "weight": 4.2,
+          "minutes": 42,
+          "prereqs": [
+            "立论陈词的论证结构"
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,438 @@
+{
+  "college": "健康学院",
+  "major": "护理学",
+  "batch": 3,
+  "courses": [
+    {
+      "name": "妇产科护理学",
+      "points": [
+        {
+          "chapter": "第1章 女性生殖系统解剖与生理",
+          "title": "骨盆的平面与径线",
+          "summary": "能说出骨盆入口、中骨盆与出口三个平面的主要径线，判断骨盆狭小对分娩机转与产程进展的影响。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 4,
+          "minutes": 55,
+          "prereqs": []
+        },
+        {
+          "chapter": "第1章 女性生殖系统解剖与生理",
+          "title": "子宫内膜的周期性变化",
+          "summary": "能按增生期、分泌期与月经期说明子宫内膜的层次变化，判断各期对应的卵巢激素水平特点。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 2,
+          "minutes": 30,
+          "prereqs": []
+        },
+        {
+          "chapter": "第1章 女性生殖系统解剖与生理",
+          "title": "卵巢的激素与功能",
+          "summary": "能说明雌激素与孕激素对子宫内膜和宫颈黏液的不同作用，判断两种激素协同与拮抗时的表现。",
+          "importance": 2,
+          "difficulty": 1,
+          "weight": 2.5,
+          "minutes": 35,
+          "prereqs": [
+            "子宫内膜的周期性变化"
+          ]
+        },
+        {
+          "chapter": "第2章 妊娠期妇女的护理",
+          "title": "早期妊娠的临床表现与诊断",
+          "summary": "能说明停经、早孕反应与辅助检查在早孕诊断中的价值，判断妊娠试验与超声检查的适用时机。",
+          "importance": 3,
+          "difficulty": 1,
+          "weight": 6.5,
+          "minutes": 35,
+          "prereqs": []
+        },
+        {
+          "chapter": "第2章 妊娠期妇女的护理",
+          "title": "预产期的推算方法",
+          "summary": "能按末次月经第一日推算预产期，判断月经周期不规则时需要用早期超声核对孕周的原因。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 2,
+          "minutes": 30,
+          "prereqs": [
+            "早期妊娠的临床表现与诊断"
+          ]
+        },
+        {
+          "chapter": "第2章 妊娠期妇女的护理",
+          "title": "妊娠期妇女的健康指导",
+          "summary": "能说明孕期营养、休息体位与乳房护理的要点，判断出现阴道流血、头痛眼花时须立即就诊的情形。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 4.5,
+          "minutes": 60,
+          "prereqs": []
+        },
+        {
+          "chapter": "第2章 妊娠期妇女的护理",
+          "title": "胎心与胎动的监测",
+          "summary": "能说明胎心听诊部位随胎方位改变的位置，判断胎动计数减少时需要进一步评估的处理流程。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 7,
+          "minutes": 65,
+          "prereqs": [
+            "早期妊娠的临床表现与诊断"
+          ]
+        },
+        {
+          "chapter": "第3章 分娩期妇女的护理",
+          "title": "临产的诊断与产程分期",
+          "summary": "能按规律宫缩、宫口扩张与胎先露下降判断临产，说明三个产程的时间划分与观察重点，说明操作与观察的先后顺序。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 7.5,
+          "minutes": 65,
+          "prereqs": []
+        },
+        {
+          "chapter": "第3章 分娩期妇女的护理",
+          "title": "第一产程的观察与护理",
+          "summary": "能说明宫缩、宫口与胎心的观察间隔，判断潜伏期与活跃期产妇在活动、进食与排空膀胱上的安排。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 8,
+          "minutes": 95,
+          "prereqs": [
+            "临产的诊断与产程分期"
+          ]
+        },
+        {
+          "chapter": "第3章 分娩期妇女的护理",
+          "title": "第二产程的接产配合",
+          "summary": "能说明宫缩时指导用力的时机与保护会阴的手法，判断胎头娩出前后需要停止用力的具体情况。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 8,
+          "minutes": 100,
+          "prereqs": [
+            "第一产程的观察与护理"
+          ]
+        },
+        {
+          "chapter": "第3章 分娩期妇女的护理",
+          "title": "第三产程与胎盘检查",
+          "summary": "能说明胎盘剥离的征象与娩出后的检查内容，判断产后出血早期需要观察的宫缩强度与阴道流血。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 4.5,
+          "minutes": 60,
+          "prereqs": [
+            "第一产程的观察与护理"
+          ]
+        },
+        {
+          "chapter": "第4章 产褥期妇女的护理",
+          "title": "子宫复旧与恶露观察",
+          "summary": "能说明产后宫底下降的规律与恶露三期的性状，判断恶露量多、有臭味时需要警惕的子宫问题。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 4.5,
+          "minutes": 55,
+          "prereqs": []
+        },
+        {
+          "chapter": "第4章 产褥期妇女的护理",
+          "title": "母乳喂养的方法与指导",
+          "summary": "能说明早接触、早吸吮与按需哺乳的意义，判断含接姿势不正确导致乳头皲裂时的纠正方法。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 2.5,
+          "minutes": 35,
+          "prereqs": []
+        },
+        {
+          "chapter": "第4章 产褥期妇女的护理",
+          "title": "产后出血的预防与护理",
+          "summary": "能说明产后两小时内观察宫缩、膀胱与出血量的要点，判断宫缩乏力时按摩子宫与用药的配合。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 7.5,
+          "minutes": 95,
+          "prereqs": [
+            "第三产程与胎盘检查",
+            "子宫复旧与恶露观察"
+          ]
+        },
+        {
+          "chapter": "第5章 妊娠期并发症妇女的护理",
+          "title": "妊娠高血压疾病的护理",
+          "summary": "能按血压与蛋白尿判断病情轻重，说明子痫发作时的体位、防坠床与硫酸镁用药的观察要点。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 7.5,
+          "minutes": 100,
+          "prereqs": []
+        },
+        {
+          "chapter": "第5章 妊娠期并发症妇女的护理",
+          "title": "前置胎盘与胎盘早剥",
+          "summary": "能比较无痛性阴道流血与腹痛伴阴道流血的特点，判断两种情况的期待治疗与终止妊娠时机。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 7,
+          "minutes": 90,
+          "prereqs": []
+        },
+        {
+          "chapter": "第6章 分娩期并发症妇女的护理",
+          "title": "羊水栓塞的急救配合",
+          "summary": "能识别分娩中突发呛咳、呼吸困难与血压下降的先兆，说明立即给氧、用药与抢救分工的配合。",
+          "importance": 2,
+          "difficulty": 3,
+          "weight": 5.5,
+          "minutes": 85,
+          "prereqs": [
+            "第二产程的接产配合"
+          ]
+        },
+        {
+          "chapter": "第7章 妇科常见疾病病人的护理",
+          "title": "妇科手术前后的护理",
+          "summary": "能说明腹部与阴式手术前的阴道准备与肠道准备，判断术后留置尿管、活动与切口的观察要点。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 4.5,
+          "minutes": 60,
+          "prereqs": []
+        },
+        {
+          "chapter": "第7章 妇科常见疾病病人的护理",
+          "title": "妇科化疗病人的护理",
+          "summary": "能说明化疗药物外渗的预防与处理，判断骨髓抑制期需要观察的感染征象与出血倾向，并说明其临床判断依据。",
+          "importance": 1,
+          "difficulty": 2,
+          "weight": 2.5,
+          "minutes": 50,
+          "prereqs": []
+        },
+        {
+          "chapter": "第8章 计划生育与妇女保健",
+          "title": "宫内节育器的护理指导",
+          "summary": "能说明放置与取出宫内节育器的时间选择，判断放置后出血、腹痛与节育器脱落需要复查的情形。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 2,
+          "minutes": 30,
+          "prereqs": []
+        }
+      ]
+    },
+    {
+      "name": "儿科护理学",
+      "points": [
+        {
+          "chapter": "第1章 儿童生长发育",
+          "title": "体格生长的常用指标",
+          "summary": "能说明体重、身长与头围的增长规律与估算公式，判断各年龄段指标低于正常时的评估方向。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 7,
+          "minutes": 60,
+          "prereqs": []
+        },
+        {
+          "chapter": "第1章 儿童生长发育",
+          "title": "生长发育的规律与影响因素",
+          "summary": "能说明生长发育由上到下、由近到远的顺序，判断营养、疾病与遗传对生长速度的不同影响。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 2,
+          "minutes": 30,
+          "prereqs": []
+        },
+        {
+          "chapter": "第1章 儿童生长发育",
+          "title": "感知与运动的发育",
+          "summary": "能按年龄说出抬头、独坐、爬行与行走的出现时间，判断运动发育落后时需进一步评估的内容。",
+          "importance": 2,
+          "difficulty": 1,
+          "weight": 2.5,
+          "minutes": 35,
+          "prereqs": [
+            "体格生长的常用指标"
+          ]
+        },
+        {
+          "chapter": "第2章 儿童保健与预防接种",
+          "title": "儿童计划免疫的程序",
+          "summary": "能按年龄说出卡介苗、乙肝疫苗与麻疹疫苗的接种时间，判断接种禁忌证与暂缓接种的情形。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 6.5,
+          "minutes": 60,
+          "prereqs": []
+        },
+        {
+          "chapter": "第2章 儿童保健与预防接种",
+          "title": "预防接种的反应处理",
+          "summary": "能区分一般反应与异常反应的临床表现，判断局部红肿、发热与过敏性休克时的处理顺序。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 4.5,
+          "minutes": 50,
+          "prereqs": [
+            "儿童计划免疫的程序"
+          ]
+        },
+        {
+          "chapter": "第3章 新生儿与新生儿疾病患儿的护理",
+          "title": "足月儿与早产儿的特点",
+          "summary": "能比较足月儿与早产儿在体温调节、呼吸与吸吮上的差别，判断早产儿保暖与喂养的特殊要求。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 7,
+          "minutes": 60,
+          "prereqs": []
+        },
+        {
+          "chapter": "第3章 新生儿与新生儿疾病患儿的护理",
+          "title": "新生儿黄疸的观察",
+          "summary": "能区分生理性与病理性黄疸的出现时间与程度，判断光疗时皮肤、眼罩与液量摄入的护理要点。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 7.5,
+          "minutes": 90,
+          "prereqs": [
+            "足月儿与早产儿的特点"
+          ]
+        },
+        {
+          "chapter": "第3章 新生儿与新生儿疾病患儿的护理",
+          "title": "新生儿窒息复苏的配合",
+          "summary": "能按保暖、摆正体位与清理气道说明初步复苏步骤，判断依据心率与呼吸决定下一步复苏。",
+          "importance": 2,
+          "difficulty": 3,
+          "weight": 5.5,
+          "minutes": 85,
+          "prereqs": [
+            "足月儿与早产儿的特点"
+          ]
+        },
+        {
+          "chapter": "第3章 新生儿与新生儿疾病患儿的护理",
+          "title": "新生儿脐部与皮肤护理",
+          "summary": "能说明脐带残端保持干燥与清洁的方法，判断脐周红肿、渗液时需要警惕的感染征象，并指出需要立即处理的情形。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 2,
+          "minutes": 30,
+          "prereqs": [
+            "足月儿与早产儿的特点"
+          ]
+        },
+        {
+          "chapter": "第4章 营养障碍性疾病患儿的护理",
+          "title": "母乳喂养与人工喂养",
+          "summary": "能说明母乳的成分优势与哺乳方法，判断人工喂养时奶量计算、奶具消毒与冲调浓度的要求。",
+          "importance": 2,
+          "difficulty": 1,
+          "weight": 4.5,
+          "minutes": 40,
+          "prereqs": []
+        },
+        {
+          "chapter": "第4章 营养障碍性疾病患儿的护理",
+          "title": "维生素D缺乏性佝偻病",
+          "summary": "能说出佝偻病各期的骨骼改变特点，判断早期多汗、夜惊与后期方颅、肋骨串珠的观察要点。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5,
+          "minutes": 60,
+          "prereqs": [
+            "母乳喂养与人工喂养"
+          ]
+        },
+        {
+          "chapter": "第5章 呼吸系统疾病患儿的护理",
+          "title": "支气管肺炎患儿的护理",
+          "summary": "能观察呼吸困难、发绀与三凹征的程度，判断肺炎患儿氧疗、体位与液体输入速度的安排。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 8,
+          "minutes": 95,
+          "prereqs": []
+        },
+        {
+          "chapter": "第6章 循环与血液系统疾病患儿的护理",
+          "title": "先天性心脏病的分类",
+          "summary": "能按左向右与右向左分流区分常见先心病，判断法洛四联症缺氧发作时的体位与处理顺序。",
+          "importance": 2,
+          "difficulty": 3,
+          "weight": 5.5,
+          "minutes": 85,
+          "prereqs": []
+        },
+        {
+          "chapter": "第6章 循环与血液系统疾病患儿的护理",
+          "title": "营养性缺铁性贫血",
+          "summary": "能说明贫血的病因与血象特点，判断铁剂服用方法、疗程与饮食搭配上的护理指导要点，说明操作与观察的先后顺序。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 2.5,
+          "minutes": 35,
+          "prereqs": []
+        },
+        {
+          "chapter": "第7章 消化系统疾病患儿的护理",
+          "title": "婴幼儿腹泻的护理",
+          "summary": "能说明腹泻时的饮食调整与臀部护理，判断脱水、酸中毒与低钾表现需要补液的指征，并指出需要立即处理的情形。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5,
+          "minutes": 60,
+          "prereqs": []
+        },
+        {
+          "chapter": "第7章 消化系统疾病患儿的护理",
+          "title": "小儿腹泻的液体疗法",
+          "summary": "能按脱水程度判断累积损失量与补液速度，说明口服补液与静脉补液的适用情形与观察指标。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 8,
+          "minutes": 100,
+          "prereqs": [
+            "婴幼儿腹泻的护理"
+          ]
+        },
+        {
+          "chapter": "第8章 泌尿系统疾病患儿的护理",
+          "title": "急性肾小球肾炎患儿的护理",
+          "summary": "能说明急性期卧床与限盐限水的依据，判断尿量、血压与水肿变化的观察要点与复课条件。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5,
+          "minutes": 60,
+          "prereqs": []
+        },
+        {
+          "chapter": "第9章 儿科常用护理技术与急救",
+          "title": "小儿用药剂量与给药",
+          "summary": "能按体重或体表面积计算药量，判断口服、肌注与静脉给药时需注意的剂量与浓度限制，并指出需要立即处理的情形。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 4.5,
+          "minutes": 55,
+          "prereqs": []
+        },
+        {
+          "chapter": "第9章 儿科常用护理技术与急救",
+          "title": "小儿心肺复苏的特点",
+          "summary": "能说明小儿按压部位、深度与通气比例同成人的差别，判断婴儿与儿童在手法选择上的依据。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 7.5,
+          "minutes": 95,
+          "prereqs": []
+        }
+      ]
+    }
+  ]
+}

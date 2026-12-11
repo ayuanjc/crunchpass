@@ -2,7 +2,7 @@ import { useEffect, useMemo, useRef, useState } from 'react';
 import type { TabProps } from '../Course';
 import type { Course, KnowledgePoint, MockPaper, QType, Question } from '../../lib/types';
 import { genPaperComment, genQuestions, verifyQuestions } from '../../lib/ai';
-import { DEFAULT_PAPER, addWrong, applyResults, markPlanDone, pickPoints, type PaperConfig } from '../../lib/engine';
+import { DEFAULT_PAPER, addWrong, appendLog, applyResults, markPlanDone, pickPoints, type PaperConfig } from '../../lib/engine';
 import PageHint from '../../components/PageHint';
 import { gradeAll } from '../../lib/grading';
 import { getSettings, updateCourse } from '../../lib/store';
@@ -94,7 +94,16 @@ function Config({ onGo }: { onGo: (c: PaperConfig) => void }) {
           </select>
         </div>
       </div>
-      <p className="muted small">题型和分值可以按你们老师往年卷子的结构调整。生成一套卷子大约需要 1 分钟。</p>
+      <div className="row wrap">
+        <button
+          className="btn sm"
+          onClick={() => setCfg({ ...cfg, durationMin: 15, counts: { single: 8, multi: 0, judge: 4, fill: 2, short: 0 } })}
+        >
+          考前速刷小卷（15 分钟）
+        </button>
+        <button className="btn sm ghost" onClick={() => setCfg(DEFAULT_PAPER)}>恢复默认期末卷</button>
+      </div>
+      <p className="muted small">题型和分值可以按你们老师往年卷子的结构调整；也可以用上面两个按钮一键切换「考前最后一晚速刷」和「完整期末卷」。生成一套卷子大约需要 1 分钟。</p>
       <div className="row end">
         <button className="btn primary lg" onClick={() => onGo(cfg)}>生成模拟卷</button>
       </div>
@@ -166,6 +175,7 @@ function PaperView({ paper, course, go }: { paper: MockPaper; course: TabProps['
       } catch { /* 点评失败不影响成绩 */ }
       await updateCourse(course.id, (c) => {
         let next: Course = { ...c, points: applyResults(c.points, paper.questions, graded, 0.8), masteryAt: Date.now() };
+        next = appendLog(next, `模拟卷·${paper.title}`, paper.questions, records);
         next = markPlanDone(next, (t) => t.kind === 'mock', true);
         next = addWrong(next, paper.questions, graded, paper.title);
         next.papers = next.papers.map((p) => (p.id === paper.id ? { ...p, answers, result: { total, full, records, finishedAt: Date.now(), comment } } : p));

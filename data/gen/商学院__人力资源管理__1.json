@@ -1,0 +1,905 @@
+{
+  "college": "商学院",
+  "major": "人力资源管理",
+  "batch": 1,
+  "courses": [
+    {
+      "name": "管理学",
+      "points": [
+        {
+          "chapter": "第1章 管理与管理学",
+          "title": "管理的四项基本职能",
+          "summary": "能说明计划、组织、领导、控制四项职能各自解决什么问题，并判断具体管理活动属于哪项职能。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 6.1,
+          "minutes": 65,
+          "prereqs": []
+        },
+        {
+          "chapter": "第1章 管理与管理学",
+          "title": "管理者角色与技能结构",
+          "summary": "能区分不同层级管理者在技术技能、人际技能与概念技能上的侧重差异，并对具体岗位作出判断。",
+          "importance": 2,
+          "difficulty": 1,
+          "weight": 4.6,
+          "minutes": 30,
+          "prereqs": [
+            "管理的四项基本职能"
+          ]
+        },
+        {
+          "chapter": "第2章 管理思想的演进",
+          "title": "科学管理理论的核心主张",
+          "summary": "能概括以作业标准化和差别计酬提高效率的主张，说明管理由经验判断转向规则化控制的意义。",
+          "importance": 2,
+          "difficulty": 1,
+          "weight": 4.6,
+          "minutes": 30,
+          "prereqs": []
+        },
+        {
+          "chapter": "第2章 管理思想的演进",
+          "title": "行为科学学派的人际关系主张",
+          "summary": "能说明工人是社会人、非正式群体影响效率的基本判断，并解释其与科学管理假设的分歧。",
+          "importance": 1,
+          "difficulty": 2,
+          "weight": 3.1,
+          "minutes": 45,
+          "prereqs": [
+            "科学管理理论的核心主张"
+          ]
+        },
+        {
+          "chapter": "第3章 决策",
+          "title": "理性决策的基本步骤",
+          "summary": "能按识别问题、确定目标、拟定方案、比较选择、实施与反馈的顺序复述决策过程并指出易漏环节。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 6.1,
+          "minutes": 65,
+          "prereqs": []
+        },
+        {
+          "chapter": "第3章 决策",
+          "title": "确定型与风险型决策判别",
+          "summary": "能依据备选方案的结果与概率是否已知，判断决策问题属于确定型、风险型还是不确定型。",
+          "importance": 2,
+          "difficulty": 3,
+          "weight": 5.1,
+          "minutes": 85,
+          "prereqs": [
+            "理性决策的基本步骤"
+          ]
+        },
+        {
+          "chapter": "第3章 决策",
+          "title": "决策树的多阶段期望值计算",
+          "summary": "能画出决策树并按期望收益从后向前逐级逆推，比较各方案的结果并说明剪枝与取舍的根据。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 6.8,
+          "minutes": 100,
+          "prereqs": [
+            "确定型与风险型决策判别"
+          ]
+        },
+        {
+          "chapter": "第4章 计划与战略",
+          "title": "计划工作的基本要素",
+          "summary": "能识别计划中的目标、前提条件、行动方案与预算四类要素，判断一份计划缺少哪些必要内容。",
+          "importance": 2,
+          "difficulty": 1,
+          "weight": 4.6,
+          "minutes": 30,
+          "prereqs": []
+        },
+        {
+          "chapter": "第4章 计划与战略",
+          "title": "目标管理的过程与要点",
+          "summary": "能说明目标由上下级共同设定、以结果衡量、强调自我控制的过程，并指出实施中的常见偏差。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 6.1,
+          "minutes": 65,
+          "prereqs": [
+            "计划工作的基本要素"
+          ]
+        },
+        {
+          "chapter": "第4章 计划与战略",
+          "title": "行业竞争结构的五力分析",
+          "summary": "能从现有竞争者、潜在进入者、替代品、供方与买方议价力五个方面评价行业吸引力并判断进入意愿。",
+          "importance": 1,
+          "difficulty": 2,
+          "weight": 3.1,
+          "minutes": 45,
+          "prereqs": [
+            "计划工作的基本要素"
+          ]
+        },
+        {
+          "chapter": "第5章 组织设计与组织结构",
+          "title": "管理幅度与管理层次的权衡",
+          "summary": "能说明管理幅度与组织层次的替代关系，判断扁平化或高耸化对沟通效率与监督成本的影响。",
+          "importance": 2,
+          "difficulty": 3,
+          "weight": 5.1,
+          "minutes": 85,
+          "prereqs": []
+        },
+        {
+          "chapter": "第5章 组织设计与组织结构",
+          "title": "直线制与事业部制的适用差异",
+          "summary": "能比较两类结构在决策集中度、责任清晰度与资源重复配置上的差别，判断企业适用哪种。",
+          "importance": 2,
+          "difficulty": 3,
+          "weight": 5.1,
+          "minutes": 85,
+          "prereqs": [
+            "管理幅度与管理层次的权衡"
+          ]
+        },
+        {
+          "chapter": "第5章 组织设计与组织结构",
+          "title": "集权与分权的判断标准",
+          "summary": "能依据决策重要性、下级能力与环境不确定性，判断哪些权限应当上收、哪些应当下放并说明理由。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 3.1,
+          "minutes": 25,
+          "prereqs": [
+            "管理幅度与管理层次的权衡"
+          ]
+        },
+        {
+          "chapter": "第6章 组织文化",
+          "title": "组织文化的层次与功能",
+          "summary": "能区分精神层、制度层与物质层文化，说明文化对成员行为起到的导向、凝聚与约束作用。",
+          "importance": 2,
+          "difficulty": 1,
+          "weight": 4.6,
+          "minutes": 30,
+          "prereqs": []
+        },
+        {
+          "chapter": "第6章 组织文化",
+          "title": "组织文化对行为的影响路径",
+          "summary": "能说明价值观通过规范、仪式与榜样传导为成员行为的过程，判断强文化在变革中的双面作用。",
+          "importance": 1,
+          "difficulty": 2,
+          "weight": 3.1,
+          "minutes": 45,
+          "prereqs": [
+            "组织文化的层次与功能"
+          ]
+        },
+        {
+          "chapter": "第7章 领导",
+          "title": "领导风格与管理方格定位",
+          "summary": "能按对生产和对人的关心程度定位领导风格，判断特定情境下偏任务型还是偏关系型更合适。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 6.1,
+          "minutes": 65,
+          "prereqs": []
+        },
+        {
+          "chapter": "第7章 领导",
+          "title": "领导权变思想的基本逻辑",
+          "summary": "能说明有效领导取决于领导者特征、下属特征与情境的匹配，解释同一风格效果不同的原因。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 4.6,
+          "minutes": 55,
+          "prereqs": [
+            "领导风格与管理方格定位"
+          ]
+        },
+        {
+          "chapter": "第7章 领导",
+          "title": "正式沟通网络的类型比较",
+          "summary": "能比较链式、轮式与全通道式沟通网络在传递速度、准确性与成员满意度上的差异并作出选择。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 3.1,
+          "minutes": 25,
+          "prereqs": []
+        },
+        {
+          "chapter": "第8章 激励",
+          "title": "需要层次与双因素的区别",
+          "summary": "能区分缺失性需要与激励性需要，判断薪酬、安全感、成就感等因素属于保健还是激励因素。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 6.8,
+          "minutes": 100,
+          "prereqs": []
+        },
+        {
+          "chapter": "第8章 激励",
+          "title": "期望理论与公平理论的激励含义",
+          "summary": "能用努力、绩效、结果与价值的链条解释激励强度，并说明不公平感如何改变投入与产出的比较。",
+          "importance": 2,
+          "difficulty": 3,
+          "weight": 5.1,
+          "minutes": 85,
+          "prereqs": [
+            "需要层次与双因素的区别"
+          ]
+        },
+        {
+          "chapter": "第9章 控制",
+          "title": "控制过程的三环节与偏差纠正",
+          "summary": "能按确立标准、衡量绩效、纠正偏差的顺序分析控制过程，判断纠偏应调整行动还是调整标准。",
+          "importance": 1,
+          "difficulty": 2,
+          "weight": 3.1,
+          "minutes": 45,
+          "prereqs": []
+        }
+      ]
+    },
+    {
+      "name": "组织行为学",
+      "points": [
+        {
+          "chapter": "第1章 组织行为学导论",
+          "title": "组织行为学的三个分析层次",
+          "summary": "能区分个体、群体与组织三个分析层次各自关注的行为变量，并判断研究问题属于哪个层次。",
+          "importance": 2,
+          "difficulty": 1,
+          "weight": 4.8,
+          "minutes": 30,
+          "prereqs": []
+        },
+        {
+          "chapter": "第1章 组织行为学导论",
+          "title": "组织行为学的研究方法类型",
+          "summary": "能辨别实验、问卷、访谈与观察方法在因果推断与外部效度上的差别，判断结论的可靠程度。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 3.2,
+          "minutes": 25,
+          "prereqs": [
+            "组织行为学的三个分析层次"
+          ]
+        },
+        {
+          "chapter": "第2章 个体差异与知觉",
+          "title": "人格特质与工作行为的关联",
+          "summary": "能说明大五人格各维度与工作绩效、协作行为的可能联系，避免把特质差异直接当作优劣。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 3.2,
+          "minutes": 25,
+          "prereqs": []
+        },
+        {
+          "chapter": "第2章 个体差异与知觉",
+          "title": "知觉偏差的常见类型",
+          "summary": "能识别首因效应、晕轮效应、刻板印象与近因效应在评价他人时的具体表现并提出纠偏思路。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 6.3,
+          "minutes": 65,
+          "prereqs": []
+        },
+        {
+          "chapter": "第2章 个体差异与知觉",
+          "title": "归因偏差及其管理含义",
+          "summary": "能区分基本归因错误与自利性偏差，说明管理者评价下属绩效时低估情境因素的原因与后果。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 6.3,
+          "minutes": 65,
+          "prereqs": [
+            "知觉偏差的常见类型"
+          ]
+        },
+        {
+          "chapter": "第3章 态度与工作满意度",
+          "title": "工作满意度的构成与测量",
+          "summary": "能说明满意度由工作本身、报酬、晋升、同事与上级等方面构成，并判断测量结果的解释边界。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 4.8,
+          "minutes": 55,
+          "prereqs": []
+        },
+        {
+          "chapter": "第3章 态度与工作满意度",
+          "title": "组织承诺的三种形态",
+          "summary": "能区分情感承诺、持续承诺与规范承诺在成因与行为后果上的差异，判断员工留任的真实动因。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 3.2,
+          "minutes": 25,
+          "prereqs": [
+            "工作满意度的构成与测量"
+          ]
+        },
+        {
+          "chapter": "第4章 动机与激励理论",
+          "title": "内容型激励理论的共同假设",
+          "summary": "能概括需要驱动行为、未满足需要具有激励力的共同假设，比较各理论所列需要的层次差别。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 4.8,
+          "minutes": 55,
+          "prereqs": []
+        },
+        {
+          "chapter": "第4章 动机与激励理论",
+          "title": "过程型激励理论的解释链条",
+          "summary": "能用期望、工具性与效价的连接解释努力如何转为绩效与结果，判断激励失效出现在哪一环。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 7,
+          "minutes": 100,
+          "prereqs": [
+            "内容型激励理论的共同假设"
+          ]
+        },
+        {
+          "chapter": "第4章 动机与激励理论",
+          "title": "公平感的比较对象与反应",
+          "summary": "能说明个体以投入与产出的比值同他人比较形成公平感，并列举恢复公平感的常见行为方式。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 6.3,
+          "minutes": 65,
+          "prereqs": [
+            "过程型激励理论的解释链条"
+          ]
+        },
+        {
+          "chapter": "第4章 动机与激励理论",
+          "title": "目标设置与反馈的激励条件",
+          "summary": "能说明目标具体、难度适中且有及时反馈时激励效果更强，判断目标设置中削弱动机的做法。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 4.7,
+          "minutes": 55,
+          "prereqs": [
+            "内容型激励理论的共同假设"
+          ]
+        },
+        {
+          "chapter": "第5章 群体行为与团队",
+          "title": "群体发展的阶段特征",
+          "summary": "能按形成、震荡、规范、执行与解散的顺序描述群体在各阶段的任务重点与人际关系特征。",
+          "importance": 2,
+          "difficulty": 1,
+          "weight": 4.7,
+          "minutes": 30,
+          "prereqs": []
+        },
+        {
+          "chapter": "第5章 群体行为与团队",
+          "title": "群体规范与从众压力",
+          "summary": "能说明群体规范如何形成并约束成员行为，解释从众与服从在群体决策中的表现及其风险。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 4.7,
+          "minutes": 55,
+          "prereqs": [
+            "群体发展的阶段特征"
+          ]
+        },
+        {
+          "chapter": "第5章 群体行为与团队",
+          "title": "群体决策的利弊与规避",
+          "summary": "能比较群体决策在信息量与责任分散上的利弊，识别群体思维的征兆并提出可操作的改进办法。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 7,
+          "minutes": 100,
+          "prereqs": [
+            "群体规范与从众压力"
+          ]
+        },
+        {
+          "chapter": "第5章 群体行为与团队",
+          "title": "团队与工作群体的区别",
+          "summary": "能从目标互依程度、责任分担方式与协同水平判断团队与群体的差异，说明高效团队的关键条件。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 4.7,
+          "minutes": 55,
+          "prereqs": [
+            "群体发展的阶段特征"
+          ]
+        },
+        {
+          "chapter": "第6章 沟通与人际关系",
+          "title": "组织沟通的障碍与克服",
+          "summary": "能识别语义差异、信息过滤、情绪与地位差异造成的沟通障碍，并判断对应的改进措施是否对症。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 4.7,
+          "minutes": 55,
+          "prereqs": []
+        },
+        {
+          "chapter": "第7章 领导与权力",
+          "title": "权力来源与影响策略",
+          "summary": "能区分法定、奖赏、强制、专家与参照权力的作用机理，判断管理者施用影响策略的后果。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 7,
+          "minutes": 100,
+          "prereqs": []
+        },
+        {
+          "chapter": "第7章 领导与权力",
+          "title": "领导与管理的区别",
+          "summary": "能从目标设定、秩序维持与变革推动上区分领导行为与管理行为，判断岗位更需要哪种能力。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 3.2,
+          "minutes": 25,
+          "prereqs": []
+        },
+        {
+          "chapter": "第8章 组织文化与组织变革",
+          "title": "组织文化的维持机制",
+          "summary": "能说明人员选拔、组织社会化、榜样示范与奖惩如何维持文化，判断文化变迁的阻力来自哪些环节。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 4.7,
+          "minutes": 55,
+          "prereqs": []
+        },
+        {
+          "chapter": "第8章 组织文化与组织变革",
+          "title": "组织变革的阻力与化解",
+          "summary": "能识别个体心理与经济两方面的变革阻力来源，判断沟通、参与和培训等对策各自适用的条件。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 4.7,
+          "minutes": 55,
+          "prereqs": [
+            "组织文化的维持机制"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "人力资源管理",
+      "points": [
+        {
+          "chapter": "第1章 人力资源管理概论",
+          "title": "人力资源管理的基本职能模块",
+          "summary": "能列举获取、开发、激励与保持等职能模块及其相互关系，并判断具体管理活动归属哪个模块。",
+          "importance": 2,
+          "difficulty": 1,
+          "weight": 4.8,
+          "minutes": 30,
+          "prereqs": []
+        },
+        {
+          "chapter": "第1章 人力资源管理概论",
+          "title": "人事管理与人力资源管理的区别",
+          "summary": "能从管理视角、工作重心与员工地位三方面比较两者的差异，说明观念转变在实际管理中的含义。",
+          "importance": 2,
+          "difficulty": 1,
+          "weight": 4.7,
+          "minutes": 30,
+          "prereqs": [
+            "人力资源管理的基本职能模块"
+          ]
+        },
+        {
+          "chapter": "第1章 人力资源管理概论",
+          "title": "人力资源管理者的角色定位",
+          "summary": "能说明人力资源部门在战略伙伴、专业顾问与员工支持上的多重角色，判断角色冲突的表现形式。",
+          "importance": 1,
+          "difficulty": 2,
+          "weight": 3.2,
+          "minutes": 45,
+          "prereqs": []
+        },
+        {
+          "chapter": "第2章 工作分析与职位管理",
+          "title": "工作分析的信息收集方法",
+          "summary": "能比较观察、访谈、问卷与工作日志法在适用岗位与信息完整性上的差别，并据此作出选择。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 6.3,
+          "minutes": 65,
+          "prereqs": []
+        },
+        {
+          "chapter": "第2章 工作分析与职位管理",
+          "title": "职位说明书的构成要素",
+          "summary": "能识别职位标识、职责权限与任职资格等要素，判断一份职位说明书能否直接用于招聘与考核。",
+          "importance": 2,
+          "difficulty": 1,
+          "weight": 4.7,
+          "minutes": 30,
+          "prereqs": [
+            "工作分析的信息收集方法"
+          ]
+        },
+        {
+          "chapter": "第2章 工作分析与职位管理",
+          "title": "工作设计的激励性思路",
+          "summary": "能说明工作扩大化、丰富化与轮换对任务完整性与自主性的影响，并判断各自的适用情形。",
+          "importance": 1,
+          "difficulty": 2,
+          "weight": 3.2,
+          "minutes": 45,
+          "prereqs": [
+            "职位说明书的构成要素"
+          ]
+        },
+        {
+          "chapter": "第3章 人力资源规划",
+          "title": "人力资源需求预测的方法",
+          "summary": "能区分定性判断与定量推算两类方法在数据与经验依赖上的差异，判断何种情形适合哪种方法。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 6.3,
+          "minutes": 65,
+          "prereqs": []
+        },
+        {
+          "chapter": "第3章 人力资源规划",
+          "title": "人力资源供给的来源分析",
+          "summary": "能从内部晋升与外部招聘两方面分析供给来源，判断关键岗位供给不足时应采取的应对方向。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 4.7,
+          "minutes": 55,
+          "prereqs": [
+            "人力资源需求预测的方法"
+          ]
+        },
+        {
+          "chapter": "第3章 人力资源规划",
+          "title": "人力资源供需平衡的调节",
+          "summary": "能针对供大于求与供小于求两种情形提出缩减、调剂或补充的调节措施，并说明各自的代价。",
+          "importance": 2,
+          "difficulty": 3,
+          "weight": 5.2,
+          "minutes": 85,
+          "prereqs": [
+            "人力资源供给的来源分析"
+          ]
+        },
+        {
+          "chapter": "第4章 员工招聘与甄选",
+          "title": "招聘渠道的选择依据",
+          "summary": "能从岗位层级、稀缺程度与成本时间约束比较内部与外部招聘渠道的适用性，并作出取舍。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 6.3,
+          "minutes": 65,
+          "prereqs": []
+        },
+        {
+          "chapter": "第4章 员工招聘与甄选",
+          "title": "结构化面试的设计要点",
+          "summary": "能围绕岗位胜任要求设计同一组题目与统一的评分标准，判断面试效度最易受影响的关键环节。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 7,
+          "minutes": 100,
+          "prereqs": [
+            "招聘渠道的选择依据"
+          ]
+        },
+        {
+          "chapter": "第4章 员工招聘与甄选",
+          "title": "面试中的评价偏差控制",
+          "summary": "能识别首因效应、对比效应与相似性偏差在面试评分中的表现，并提出可操作的控制办法。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 4.7,
+          "minutes": 55,
+          "prereqs": [
+            "结构化面试的设计要点"
+          ]
+        },
+        {
+          "chapter": "第4章 员工招聘与甄选",
+          "title": "人员甄选的效标关联效度",
+          "summary": "能说明测评分数与后续工作绩效之间的关联如何检验，判断一种甄选工具是否值得长期采用。",
+          "importance": 1,
+          "difficulty": 3,
+          "weight": 3.5,
+          "minutes": 70,
+          "prereqs": [
+            "结构化面试的设计要点"
+          ]
+        },
+        {
+          "chapter": "第5章 培训与开发",
+          "title": "培训需求分析的三个层面",
+          "summary": "能从组织、任务与人员三个层面确定培训需求，判断培训目标是否与真实的绩效差距相对应。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 6.3,
+          "minutes": 65,
+          "prereqs": []
+        },
+        {
+          "chapter": "第5章 培训与开发",
+          "title": "培训方法与实践结合的选择",
+          "summary": "能比较讲授、案例、角色扮演与在岗训练在知识技能转化上的差别，并说明选择某项的理由。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 4.7,
+          "minutes": 55,
+          "prereqs": [
+            "培训需求分析的三个层面"
+          ]
+        },
+        {
+          "chapter": "第5章 培训与开发",
+          "title": "培训效果评估的层次",
+          "summary": "能按反应、学习、行为与结果四个层次设计评估指标，判断现有证据能支持到哪一层的结论。",
+          "importance": 2,
+          "difficulty": 3,
+          "weight": 5.2,
+          "minutes": 85,
+          "prereqs": [
+            "培训需求分析的三个层面"
+          ]
+        },
+        {
+          "chapter": "第6章 绩效管理",
+          "title": "绩效管理循环的环节",
+          "summary": "能按目标设定、过程辅导、考核评价与结果应用描述绩效管理循环，指出各环节的衔接要求。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 6.3,
+          "minutes": 65,
+          "prereqs": []
+        },
+        {
+          "chapter": "第6章 绩效管理",
+          "title": "绩效指标与标准的区分",
+          "summary": "能区分指标与标准，判断一组考核要素在可衡量性与可控性上是否成立，并提出修改方向。",
+          "importance": 1,
+          "difficulty": 3,
+          "weight": 3.5,
+          "minutes": 70,
+          "prereqs": [
+            "绩效管理循环的环节"
+          ]
+        },
+        {
+          "chapter": "第7章 薪酬与福利",
+          "title": "薪酬构成与付酬依据",
+          "summary": "能说明基本工资、绩效工资与各项福利各自承担的付酬依据，判断薪酬结构失衡的具体表现。",
+          "importance": 2,
+          "difficulty": 1,
+          "weight": 4.7,
+          "minutes": 30,
+          "prereqs": []
+        },
+        {
+          "chapter": "第8章 员工关系与劳动保护",
+          "title": "劳动关系中双方的权利义务",
+          "summary": "能依据劳动合同的订立、履行与解除说明双方权利义务，判断一项管理措施是否具备依据。",
+          "importance": 2,
+          "difficulty": 1,
+          "weight": 4.7,
+          "minutes": 30,
+          "prereqs": []
+        }
+      ]
+    },
+    {
+      "name": "人力资源战略与规划",
+      "points": [
+        {
+          "chapter": "第1章 战略管理与人力资源战略",
+          "title": "战略管理的基本层次",
+          "summary": "能区分公司层、业务层与职能层战略各自的关注重点，判断人力资源战略所处位置与作用方式。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 3.4,
+          "minutes": 25,
+          "prereqs": []
+        },
+        {
+          "chapter": "第1章 战略管理与人力资源战略",
+          "title": "人力资源战略与经营战略的匹配",
+          "summary": "能说明人力资源战略如何支撑成本领先或差异化取向，判断二者错配时在基层执行中出现的问题。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 6.9,
+          "minutes": 65,
+          "prereqs": [
+            "战略管理的基本层次"
+          ]
+        },
+        {
+          "chapter": "第1章 战略管理与人力资源战略",
+          "title": "战略人力资源管理的基本主张",
+          "summary": "能概括人力资源实践通过员工能力与动机传导影响组织绩效的逻辑，判断实践组合的一致性。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 7.5,
+          "minutes": 100,
+          "prereqs": [
+            "人力资源战略与经营战略的匹配"
+          ]
+        },
+        {
+          "chapter": "第2章 人力资源战略的环境分析",
+          "title": "外部环境对人力资源的影响",
+          "summary": "能从劳动力市场、法规变化与技术更替三方面分析对人员数量与能力要求的影响，判断应对方向。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5.2,
+          "minutes": 55,
+          "prereqs": []
+        },
+        {
+          "chapter": "第2章 人力资源战略的环境分析",
+          "title": "内部条件与人力资源优势",
+          "summary": "能从资源的稀缺性与难以模仿性出发，判断人力资源能否构成竞争优势的来源并说明条件。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5.1,
+          "minutes": 55,
+          "prereqs": [
+            "外部环境对人力资源的影响"
+          ]
+        },
+        {
+          "chapter": "第2章 人力资源战略的环境分析",
+          "title": "利益相关者期望的平衡",
+          "summary": "能识别股东、员工、客户与监管方对同一人力资源政策的不同期望，判断冲突时的取舍依据。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 3.4,
+          "minutes": 25,
+          "prereqs": []
+        },
+        {
+          "chapter": "第3章 人力资源战略的类型与选择",
+          "title": "吸引战略与投资战略的差异",
+          "summary": "能比较以外部吸引为主与以内部培养为主的两类战略在人工成本、灵活性与员工承诺上的差别。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 6.9,
+          "minutes": 65,
+          "prereqs": []
+        },
+        {
+          "chapter": "第3章 人力资源战略的类型与选择",
+          "title": "参与战略的适用条件",
+          "summary": "能说明提高授权与参与程度所需的管理基础，判断组织在何种条件下适合采用参与型的人力资源战略。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5.1,
+          "minutes": 55,
+          "prereqs": [
+            "吸引战略与投资战略的差异"
+          ]
+        },
+        {
+          "chapter": "第3章 人力资源战略的类型与选择",
+          "title": "人力资源战略与生命周期的匹配",
+          "summary": "能结合组织初创、成长、成熟与衰退阶段的特征，判断人员配置与激励政策应做的侧重调整。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 7.5,
+          "minutes": 100,
+          "prereqs": [
+            "吸引战略与投资战略的差异"
+          ]
+        },
+        {
+          "chapter": "第4章 人力资源规划的内容与流程",
+          "title": "人力资源规划的内容体系",
+          "summary": "能说明人员数量、人员结构与能力三类规划之间的差别，判断一份规划文件缺少哪一类内容。",
+          "importance": 2,
+          "difficulty": 1,
+          "weight": 5.1,
+          "minutes": 30,
+          "prereqs": []
+        },
+        {
+          "chapter": "第4章 人力资源规划的内容与流程",
+          "title": "人力资源规划的编制流程",
+          "summary": "能按信息收集、需求预测、供需平衡与方案形成描述编制流程，指出各步骤之间的输入输出关系。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5.1,
+          "minutes": 55,
+          "prereqs": [
+            "人力资源规划的内容体系"
+          ]
+        },
+        {
+          "chapter": "第5章 人力资源需求与供给预测",
+          "title": "需求预测的统计推算方法",
+          "summary": "能说明趋势外推与回归思路在人员需求预测中的用法与前提，判断数据不足时结论的可靠程度。",
+          "importance": 2,
+          "difficulty": 3,
+          "weight": 5.7,
+          "minutes": 85,
+          "prereqs": [
+            "人力资源规划的编制流程"
+          ]
+        },
+        {
+          "chapter": "第5章 人力资源需求与供给预测",
+          "title": "技能清单与继任计划的用途",
+          "summary": "能说明技能清单与继任计划如何支持内部供给判断，指出其日常维护要求与失效的常见原因。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 3.4,
+          "minutes": 25,
+          "prereqs": [
+            "人力资源规划的编制流程"
+          ]
+        },
+        {
+          "chapter": "第5章 人力资源需求与供给预测",
+          "title": "转移矩阵法预测内部供给",
+          "summary": "能用岗位之间的历史转移比例构造矩阵推算未来各岗位人数，判断转移率稳定的假设是否成立。",
+          "importance": 2,
+          "difficulty": 3,
+          "weight": 5.7,
+          "minutes": 85,
+          "prereqs": [
+            "技能清单与继任计划的用途"
+          ]
+        },
+        {
+          "chapter": "第6章 人力资源规划的供需平衡",
+          "title": "供需缺口的识别与度量",
+          "summary": "能对比预测需求与内部可供人数确定缺口的规模与结构，判断缺口究竟集中在数量还是能力上。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 6.9,
+          "minutes": 65,
+          "prereqs": [
+            "需求预测的统计推算方法"
+          ]
+        },
+        {
+          "chapter": "第6章 人力资源规划的供需平衡",
+          "title": "冗余人员的安置途径",
+          "summary": "能说明自然减员、内部调剂与裁员等途径的适用情形与代价，判断一份安置方案的可行次序。",
+          "importance": 2,
+          "difficulty": 1,
+          "weight": 5.1,
+          "minutes": 30,
+          "prereqs": [
+            "供需缺口的识别与度量"
+          ]
+        },
+        {
+          "chapter": "第7章 人力资源规划的实施与控制",
+          "title": "规划实施的资源与责任落实",
+          "summary": "能把规划目标分解为责任部门、时间节点与预算额度，判断实施过程中最易出现脱节的环节。",
+          "importance": 2,
+          "difficulty": 1,
+          "weight": 5.1,
+          "minutes": 30,
+          "prereqs": []
+        },
+        {
+          "chapter": "第7章 人力资源规划的实施与控制",
+          "title": "规划执行的监控指标",
+          "summary": "能选取人员结构、流动情况与关键岗位到位率等指标监控执行，判断指标异常背后的含义。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 6.9,
+          "minutes": 65,
+          "prereqs": [
+            "规划实施的资源与责任落实"
+          ]
+        }
+      ]
+    }
+  ]
+}

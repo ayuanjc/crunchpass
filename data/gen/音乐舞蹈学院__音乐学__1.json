@@ -1,0 +1,869 @@
+{
+  "college": "音乐舞蹈学院",
+  "major": "音乐学",
+  "batch": 1,
+  "courses": [
+    {
+      "name": "音乐心理学",
+      "points": [
+        {
+          "chapter": "第1章 音乐心理学的学科定位",
+          "title": "音乐心理学的学科边界",
+          "summary": "能说明音乐心理学研究听觉加工、情绪唤起与音乐行为之间的因果关系，并区分它与音乐美学、音乐教育学的分工。",
+          "importance": 2,
+          "difficulty": 1,
+          "weight": 5.3,
+          "minutes": 35,
+          "prereqs": []
+        },
+        {
+          "chapter": "第1章 音乐心理学的学科定位",
+          "title": "音乐行为的基本心理过程",
+          "summary": "能把音乐活动拆成感知、注意、记忆、情绪与动作执行几个环节，指出每个环节可能出现的心理现象。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 3.6,
+          "minutes": 28,
+          "prereqs": [
+            "音乐心理学的学科边界"
+          ]
+        },
+        {
+          "chapter": "第2章 听觉心理与心理声学",
+          "title": "听觉系统的构造与传导",
+          "summary": "能说出外耳、中耳与内耳各部分的机能，解释声音从鼓膜经听骨链到耳蜗毛细胞的传导与感音路径。",
+          "importance": 2,
+          "difficulty": 1,
+          "weight": 6,
+          "minutes": 32,
+          "prereqs": [
+            "音乐心理学的学科边界"
+          ]
+        },
+        {
+          "chapter": "第2章 听觉心理与心理声学",
+          "title": "音高响度音色的心理量",
+          "summary": "能区分声波的物理量与听觉的心理量，说明频率、声压与频谱分别对应音高、响度与音色的关系。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 7.1,
+          "minutes": 55,
+          "prereqs": [
+            "听觉系统的构造与传导"
+          ]
+        },
+        {
+          "chapter": "第2章 听觉心理与心理声学",
+          "title": "听觉掩蔽与临界带宽",
+          "summary": "能判断同时掩蔽与继时掩蔽的发生条件，用临界带宽解释强音附近的弱音为何听不清，并说明它对配器的意义。",
+          "importance": 1,
+          "difficulty": 3,
+          "weight": 3.6,
+          "minutes": 90,
+          "prereqs": [
+            "音高响度音色的心理量"
+          ]
+        },
+        {
+          "chapter": "第3章 音乐知觉与认知加工",
+          "title": "音高知觉与旋律轮廓",
+          "summary": "能说明人对绝对音高的分辨有限、对旋律轮廓与音程关系的把握更稳定，并据此解释听辨中的偏差。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 7.7,
+          "minutes": 45,
+          "prereqs": [
+            "音高响度音色的心理量"
+          ]
+        },
+        {
+          "chapter": "第3章 音乐知觉与认知加工",
+          "title": "节奏知觉与拍感同步",
+          "summary": "能解释拍感如何从等时脉冲中建立，说明同步拍击、节奏分层与速度变化对节奏知觉的影响。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 7.1,
+          "minutes": 60,
+          "prereqs": [
+            "音乐行为的基本心理过程"
+          ]
+        },
+        {
+          "chapter": "第3章 音乐知觉与认知加工",
+          "title": "和声与调性知觉机制",
+          "summary": "能说明调性中心感如何形成，判断各和弦在调内的稳定程度，解释不协和音解决时的期待与延迟。",
+          "importance": 2,
+          "difficulty": 3,
+          "weight": 5.6,
+          "minutes": 75,
+          "prereqs": [
+            "音高知觉与旋律轮廓"
+          ]
+        },
+        {
+          "chapter": "第3章 音乐知觉与认知加工",
+          "title": "音乐组织的格式塔原则",
+          "summary": "能运用接近性、相似性、连续性与闭合原则划分旋律的分组，指出听觉流分离的常见条件。",
+          "importance": 2,
+          "difficulty": 3,
+          "weight": 6,
+          "minutes": 100,
+          "prereqs": [
+            "音高知觉与旋律轮廓"
+          ]
+        },
+        {
+          "chapter": "第4章 音乐情绪与情感反应",
+          "title": "音乐情绪的三维模型",
+          "summary": "能用愉悦度、唤醒度与紧张度描述音乐引发的情绪状态，说明各维度与音乐参数之间的对应关系。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 7.1,
+          "minutes": 48,
+          "prereqs": []
+        },
+        {
+          "chapter": "第4章 音乐情绪与情感反应",
+          "title": "音乐期待与情绪唤起",
+          "summary": "能说明期待被延迟、被违背或被满足时产生的情绪差异，并据此解释终止式与高潮处的情绪效果。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 7.4,
+          "minutes": 110,
+          "prereqs": [
+            "音乐情绪的三维模型"
+          ]
+        },
+        {
+          "chapter": "第4章 音乐情绪与情感反应",
+          "title": "音乐情绪的生理测量",
+          "summary": "能列举心率、皮电、呼吸与肌电等指标，判断哪些指标适合反映唤醒度，哪些更适合反映情绪效价。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5.9,
+          "minutes": 52,
+          "prereqs": [
+            "音乐情绪的三维模型"
+          ]
+        },
+        {
+          "chapter": "第5章 音乐记忆与学习心理",
+          "title": "音乐记忆的编码与提取",
+          "summary": "能区分感觉记忆、工作记忆与长时记忆中音乐信息的存留方式，说明旋律记忆依靠哪些线索提取。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5.3,
+          "minutes": 58,
+          "prereqs": [
+            "音高知觉与旋律轮廓"
+          ]
+        },
+        {
+          "chapter": "第5章 音乐记忆与学习心理",
+          "title": "绝对音高与相对音高",
+          "summary": "能区分绝对音高的命名能力与相对音高的音程判断能力，说明两者在演唱、移调与听写中的不同作用。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 3.6,
+          "minutes": 38,
+          "prereqs": [
+            "听觉系统的构造与传导"
+          ]
+        },
+        {
+          "chapter": "第6章 音乐能力与个体差异",
+          "title": "音乐能力倾向测验",
+          "summary": "能说明音乐能力测验通常测量音高、节奏、和声与记忆几个维度，判断测验结果能推断什么、不能推断什么。",
+          "importance": 2,
+          "difficulty": 1,
+          "weight": 5.9,
+          "minutes": 26,
+          "prereqs": [
+            "音乐心理学的学科边界"
+          ]
+        },
+        {
+          "chapter": "第6章 音乐能力与个体差异",
+          "title": "音乐表演焦虑的调节",
+          "summary": "能分析表演焦虑在生理、认知与行为上的表现，说出呼吸调节、模拟演出与注意转移等应对方式的适用条件。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5.3,
+          "minutes": 50,
+          "prereqs": [
+            "音乐情绪的三维模型"
+          ]
+        },
+        {
+          "chapter": "第7章 音乐治疗与心理健康",
+          "title": "音乐治疗的基本原理",
+          "summary": "能说明音乐治疗以聆听、演奏、即兴与歌唱为媒介，区分它与音乐欣赏课、音乐技能训练在目标上的差异。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 3.6,
+          "minutes": 30,
+          "prereqs": [
+            "音乐心理学的学科边界"
+          ]
+        },
+        {
+          "chapter": "第8章 音乐心理学的研究方法",
+          "title": "音乐心理学实验范式",
+          "summary": "能设计一个简单的听辨实验，说明自变量、因变量、控制组与随机分配的作用，判断结果能否支持因果结论。",
+          "importance": 1,
+          "difficulty": 3,
+          "weight": 3.9,
+          "minutes": 85,
+          "prereqs": [
+            "听觉掩蔽与临界带宽"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "音乐教学法",
+      "points": [
+        {
+          "chapter": "第1章 音乐教育的基本理念",
+          "title": "音乐教育的价值取向",
+          "summary": "能比较审美教育、文化传承与技能训练三种取向的差别，判断一份教学设计背后隐含的教育价值观。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 3.4,
+          "minutes": 35,
+          "prereqs": []
+        },
+        {
+          "chapter": "第1章 音乐教育的基本理念",
+          "title": "音乐课程的基本理念",
+          "summary": "能复述以审美为核心、面向全体学生的课程理念，并指出它在教材选择与活动安排上的具体要求。",
+          "importance": 2,
+          "difficulty": 1,
+          "weight": 5.9,
+          "minutes": 28,
+          "prereqs": [
+            "音乐教育的价值取向"
+          ]
+        },
+        {
+          "chapter": "第2章 音乐课程目标与内容",
+          "title": "课程目标的领域划分",
+          "summary": "能把课程目标拆成情感态度、过程方法与知识技能几个领域，判断某一课例侧重达成哪一领域的目标。",
+          "importance": 3,
+          "difficulty": 1,
+          "weight": 8.1,
+          "minutes": 32,
+          "prereqs": [
+            "音乐课程的基本理念"
+          ]
+        },
+        {
+          "chapter": "第2章 音乐课程目标与内容",
+          "title": "教材内容的取舍与重组",
+          "summary": "能根据学生基础与课时条件删去超出能力的曲目，把单元内容重排成由易到难的教学序列。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5.5,
+          "minutes": 55,
+          "prereqs": [
+            "课程目标的领域划分"
+          ]
+        },
+        {
+          "chapter": "第3章 音乐教学的基本原则",
+          "title": "音乐教学的基本原则",
+          "summary": "能说出直观性、循序渐进与启发创造等原则，并针对具体课例判断某条原则是否真正得到落实。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5.8,
+          "minutes": 45,
+          "prereqs": [
+            "课程目标的领域划分"
+          ]
+        },
+        {
+          "chapter": "第3章 音乐教学的基本原则",
+          "title": "教学目标的维度与表述",
+          "summary": "能把笼统的教学目的改写成可观察的行为目标，做到主体明确、行为动词具体、达成条件清楚。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 8.1,
+          "minutes": 90,
+          "prereqs": [
+            "音乐教学的基本原则"
+          ]
+        },
+        {
+          "chapter": "第4章 唱歌教学法",
+          "title": "唱歌教学的发声训练",
+          "summary": "能设计短小的发声练习解决喊唱与气息浅的问题，判断练习的音域与元音选择是否适合学生年龄。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 7.4,
+          "minutes": 60,
+          "prereqs": [
+            "音乐教学的基本原则"
+          ]
+        },
+        {
+          "chapter": "第4章 唱歌教学法",
+          "title": "唱歌教学的咬字处理",
+          "summary": "能针对不同字音安排归韵与收声，指出歌词中容易含混的字，给出放慢速度分句练习的具体步骤。",
+          "importance": 2,
+          "difficulty": 1,
+          "weight": 5.8,
+          "minutes": 38,
+          "prereqs": [
+            "唱歌教学的发声训练"
+          ]
+        },
+        {
+          "chapter": "第5章 器乐与欣赏教学法",
+          "title": "器乐教学的集体组织",
+          "summary": "能安排集体器乐课的乐器分配、声部配置与轮换练习，处理进度差异带来的课堂管理问题。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 6.2,
+          "minutes": 48,
+          "prereqs": [
+            "音乐教学的基本原则"
+          ]
+        },
+        {
+          "chapter": "第5章 器乐与欣赏教学法",
+          "title": "欣赏教学的聆听引导",
+          "summary": "能设计由整体到局部的聆听任务，用图形谱、动作或问题单把注意力引向主题、音色与结构变化。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 7.4,
+          "minutes": 52,
+          "prereqs": [
+            "音乐教学的基本原则"
+          ]
+        },
+        {
+          "chapter": "第5章 器乐与欣赏教学法",
+          "title": "欣赏中的联觉与想象",
+          "summary": "能区分由音响直接引起的联觉体验与凭经验附加的联想，判断哪些引导语有助于理解而不越界。",
+          "importance": 2,
+          "difficulty": 1,
+          "weight": 5.8,
+          "minutes": 26,
+          "prereqs": [
+            "欣赏教学的聆听引导"
+          ]
+        },
+        {
+          "chapter": "第6章 音乐教学活动设计",
+          "title": "音乐活动的情境创设",
+          "summary": "能围绕一个音乐要素设计情境与任务，说明情境怎样服务于听觉目标，而不是只充当背景装饰。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 6.2,
+          "minutes": 58,
+          "prereqs": [
+            "音乐教学的基本原则"
+          ]
+        },
+        {
+          "chapter": "第6章 音乐教学活动设计",
+          "title": "律动与音乐游戏设计",
+          "summary": "能把节奏型与强弱规律转化为可操作的身体动作或游戏规则，并预判活动中可能出现的混乱场面。",
+          "importance": 1,
+          "difficulty": 3,
+          "weight": 3.4,
+          "minutes": 75,
+          "prereqs": [
+            "音乐活动的情境创设"
+          ]
+        },
+        {
+          "chapter": "第6章 音乐教学活动设计",
+          "title": "即兴与创造活动设计",
+          "summary": "能给出限定音高或节奏的即兴任务，说明怎样在不评判对错的前提下引导学生完成简短创作。",
+          "importance": 1,
+          "difficulty": 3,
+          "weight": 3.7,
+          "minutes": 100,
+          "prereqs": [
+            "音乐活动的情境创设"
+          ]
+        },
+        {
+          "chapter": "第7章 音乐教学评价",
+          "title": "音乐学业评价的方式",
+          "summary": "能组合课堂观察、演唱演奏表现与作品档案等证据，判断一次评价是否覆盖了过程与结果两个方面。",
+          "importance": 2,
+          "difficulty": 3,
+          "weight": 6.2,
+          "minutes": 110,
+          "prereqs": [
+            "音乐教学的基本原则"
+          ]
+        },
+        {
+          "chapter": "第7章 音乐教学评价",
+          "title": "音乐课教案的结构",
+          "summary": "能按教学目标、重难点、教学过程与教学反思的框架写出完整教案，检查各环节时间分配是否合理。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 7.4,
+          "minutes": 85,
+          "prereqs": [
+            "音乐教学的基本原则"
+          ]
+        },
+        {
+          "chapter": "第8章 音乐教师的专业成长",
+          "title": "听课记录与教学反思",
+          "summary": "能从目标达成度、学生参与度与环节衔接三个方面记录听课笔记，指出问题并写出可操作的改进意见。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 3.7,
+          "minutes": 30,
+          "prereqs": [
+            "音乐课教案的结构"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "声乐",
+      "points": [
+        {
+          "chapter": "第1章 声乐艺术的基本认识",
+          "title": "声乐艺术的审美特征",
+          "summary": "能说明人声在音色变化与语言表达上的独特优势，区分声乐与器乐在表现方式与创作依赖上的差异。",
+          "importance": 2,
+          "difficulty": 1,
+          "weight": 5.3,
+          "minutes": 35,
+          "prereqs": []
+        },
+        {
+          "chapter": "第1章 声乐艺术的基本认识",
+          "title": "歌唱姿态与身体松弛",
+          "summary": "能判断站姿中脊柱、肩颈与下颌是否处在合理状态，指出紧张部位并给出由上到下的放松顺序。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 3.6,
+          "minutes": 28,
+          "prereqs": [
+            "声乐艺术的审美特征"
+          ]
+        },
+        {
+          "chapter": "第2章 歌唱的呼吸",
+          "title": "胸腹式联合呼吸法",
+          "summary": "能说明吸气时肋间肌与膈肌如何同时工作，比较胸式、腹式与联合呼吸在容量与控制上的差别。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 7.7,
+          "minutes": 55,
+          "prereqs": [
+            "歌唱姿态与身体松弛"
+          ]
+        },
+        {
+          "chapter": "第2章 歌唱的呼吸",
+          "title": "气息支点的建立与控制",
+          "summary": "能解释气息支点的位置与作用，判断漏气、气短与声音发飘分别对应哪一类气息控制问题。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 7.1,
+          "minutes": 45,
+          "prereqs": [
+            "胸腹式联合呼吸法"
+          ]
+        },
+        {
+          "chapter": "第2章 歌唱的呼吸",
+          "title": "起音方式与声带闭合",
+          "summary": "能区分硬起音、软起音与气声起音的效果，判断起音时声带闭合过紧或过松造成的音质问题。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 7.4,
+          "minutes": 90,
+          "prereqs": [
+            "气息支点的建立与控制"
+          ]
+        },
+        {
+          "chapter": "第3章 歌唱的发声与共鸣",
+          "title": "共鸣腔体的调节运用",
+          "summary": "能说出胸腔、口咽腔与头腔共鸣各自的作用，说明打开喉咙与调整软腭对音色明暗的影响，并判断喉位过高时声音发紧的成因。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 6,
+          "minutes": 60,
+          "prereqs": [
+            "胸腹式联合呼吸法"
+          ]
+        },
+        {
+          "chapter": "第3章 歌唱的发声与共鸣",
+          "title": "真声假声与混声的辨别",
+          "summary": "能辨别真声、假声与混声的音色差别，说明混声在中声区衔接高低声区时的作用与训练步骤。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 7.1,
+          "minutes": 75,
+          "prereqs": [
+            "起音方式与声带闭合"
+          ]
+        },
+        {
+          "chapter": "第3章 歌唱的发声与共鸣",
+          "title": "换声区的过渡训练",
+          "summary": "能指出换声区常见的破音与音色突变，说明用母音变形与渐强渐弱练习完成平滑过渡的方法。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 7.4,
+          "minutes": 100,
+          "prereqs": [
+            "真声假声与混声的辨别"
+          ]
+        },
+        {
+          "chapter": "第4章 歌唱的语言",
+          "title": "母音的发声与音色统一",
+          "summary": "能按开口度安排单元音的练习顺序，判断某个母音唱得含混时应当调整喉位、舌位还是唇形。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 3.9,
+          "minutes": 32,
+          "prereqs": [
+            "共鸣腔体的调节运用"
+          ]
+        },
+        {
+          "chapter": "第4章 歌唱的语言",
+          "title": "咬字吐字与归韵规律",
+          "summary": "能把歌词拆成字头、字腹与字尾，说明快速乐句里怎样兼顾咬字清晰与声音的连贯统一，并指出吞字的成因。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5.3,
+          "minutes": 48,
+          "prereqs": [
+            "母音的发声与音色统一"
+          ]
+        },
+        {
+          "chapter": "第4章 歌唱的语言",
+          "title": "意大利语语音要点",
+          "summary": "能读准意大利语的五个元音与常见辅音组合，指出中文母语者容易混淆的清浊辅音与双辅音。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 3.6,
+          "minutes": 38,
+          "prereqs": [
+            "母音的发声与音色统一"
+          ]
+        },
+        {
+          "chapter": "第5章 声区与换声",
+          "title": "民族语言风格的把握",
+          "summary": "能说明方言语音、润腔与装饰音对民歌风格的作用，判断演唱中过分规范化带来的风格流失。",
+          "importance": 2,
+          "difficulty": 3,
+          "weight": 6,
+          "minutes": 110,
+          "prereqs": [
+            "咬字吐字与归韵规律"
+          ]
+        },
+        {
+          "chapter": "第6章 歌曲的艺术处理",
+          "title": "歌曲的强弱与速度布局",
+          "summary": "能为整首歌曲标出力度与速度的起伏节点，说明高潮前的铺垫与结尾收束的处理依据，并解释它对情绪走向的作用。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5.3,
+          "minutes": 52,
+          "prereqs": [
+            "共鸣腔体的调节运用"
+          ]
+        },
+        {
+          "chapter": "第6章 歌曲的艺术处理",
+          "title": "抒情歌曲的演唱处理",
+          "summary": "能根据歌词情绪安排音色明暗与连断，判断演唱中过度用力或过度虚弱造成的表达偏差，并给出调整手段。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5.6,
+          "minutes": 58,
+          "prereqs": [
+            "歌曲的强弱与速度布局"
+          ]
+        },
+        {
+          "chapter": "第6章 歌曲的艺术处理",
+          "title": "歌剧咏叹调的表达",
+          "summary": "能结合剧情与人物关系设计语气与力度对比，说明宣叙性段落与咏叹性段落的衔接处理，指出常见的情感误置。",
+          "importance": 2,
+          "difficulty": 3,
+          "weight": 5.9,
+          "minutes": 85,
+          "prereqs": [
+            "歌曲的强弱与速度布局"
+          ]
+        },
+        {
+          "chapter": "第7章 嗓音保护与练习",
+          "title": "艺术歌曲的钢琴合作",
+          "summary": "能说明钢琴前奏、间奏与人声进出的配合要点，判断速度弹性处理中演唱与伴奏的主次关系。",
+          "importance": 1,
+          "difficulty": 2,
+          "weight": 3.3,
+          "minutes": 50,
+          "prereqs": [
+            "歌曲的强弱与速度布局"
+          ]
+        },
+        {
+          "chapter": "第7章 嗓音保护与练习",
+          "title": "嗓音疲劳与声带保护",
+          "summary": "能识别声音嘶哑、咽喉干痛等疲劳信号，说出练声时长控制、饮水与休声的具体做法，判断何时应当暂停训练。",
+          "importance": 2,
+          "difficulty": 1,
+          "weight": 5.6,
+          "minutes": 26,
+          "prereqs": [
+            "胸腹式联合呼吸法"
+          ]
+        },
+        {
+          "chapter": "第8章 不同体裁的演唱",
+          "title": "练声与开嗓的流程",
+          "summary": "能按由中声区到高低声区、由慢到快的顺序编排开嗓练习，判断当天嗓音状态是否适合继续训练。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 3.9,
+          "minutes": 30,
+          "prereqs": [
+            "胸腹式联合呼吸法"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "钢琴",
+      "points": [
+        {
+          "chapter": "第1章 钢琴演奏的基本姿势",
+          "title": "坐姿与手型的基本要求",
+          "summary": "能调整琴凳高度与身体到键盘的距离，判断手腕塌陷、掌关节凹陷等常见手型问题的成因与纠正办法。",
+          "importance": 2,
+          "difficulty": 1,
+          "weight": 5.3,
+          "minutes": 35,
+          "prereqs": []
+        },
+        {
+          "chapter": "第1章 钢琴演奏的基本姿势",
+          "title": "手臂重量与放松状态",
+          "summary": "能说明肩、肘、腕三个关节的放松与支撑关系，判断演奏中的僵硬来自用力过度还是支撑不足。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 7.4,
+          "minutes": 55,
+          "prereqs": [
+            "坐姿与手型的基本要求"
+          ]
+        },
+        {
+          "chapter": "第2章 触键与音色",
+          "title": "非连音连音与跳音",
+          "summary": "能区分三种基本触键的手部动作与离键方式，根据乐句要求选择贴键、抬指或反弹的奏法。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 7.7,
+          "minutes": 45,
+          "prereqs": [
+            "手臂重量与放松状态"
+          ]
+        },
+        {
+          "chapter": "第2章 触键与音色",
+          "title": "触键角度与音色变化",
+          "summary": "能说明指腹、指尖与指侧触键对音色的影响，判断同一乐句中音色发闷或发硬时的调整方向。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 7.1,
+          "minutes": 60,
+          "prereqs": [
+            "非连音连音与跳音"
+          ]
+        },
+        {
+          "chapter": "第3章 音阶琶音与基本技术",
+          "title": "音阶指法与穿跨指",
+          "summary": "能按大小调说出常用音阶指法，说明穿指与跨指时拇指和手腕动作的要领，指出造成音阶不匀的原因。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 7.4,
+          "minutes": 48,
+          "prereqs": [
+            "非连音连音与跳音"
+          ]
+        },
+        {
+          "chapter": "第3章 音阶琶音与基本技术",
+          "title": "琶音与分解和弦的奏法",
+          "summary": "能安排三和弦与七和弦琶音的指法，判断大跨度琶音中手腕转动与重心转移是否合理，指出声音断裂的原因。",
+          "importance": 2,
+          "difficulty": 3,
+          "weight": 6,
+          "minutes": 90,
+          "prereqs": [
+            "音阶指法与穿跨指"
+          ]
+        },
+        {
+          "chapter": "第3章 音阶琶音与基本技术",
+          "title": "双音与八度的演奏技术",
+          "summary": "能说明三度、六度与八度双音的触键要求，判断八度连奏中手腕抖动与声音断裂之间的关系。",
+          "importance": 2,
+          "difficulty": 3,
+          "weight": 5.3,
+          "minutes": 75,
+          "prereqs": [
+            "琶音与分解和弦的奏法"
+          ]
+        },
+        {
+          "chapter": "第3章 音阶琶音与基本技术",
+          "title": "装饰音的弹奏方法",
+          "summary": "能区分倚音、回音、颤音与波音的写法，判断不同时期作品中装饰音应从拍上还是拍前起奏。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 3.6,
+          "minutes": 28,
+          "prereqs": [
+            "非连音连音与跳音"
+          ]
+        },
+        {
+          "chapter": "第4章 复调作品的演奏",
+          "title": "复调声部的层次控制",
+          "summary": "能指出赋格中主题、对题与答题所处的声部位置，说明用不同触键深度突出各声部的具体做法。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 7.7,
+          "minutes": 100,
+          "prereqs": [
+            "触键角度与音色变化"
+          ]
+        },
+        {
+          "chapter": "第4章 复调作品的演奏",
+          "title": "赋格的主题与答题",
+          "summary": "能辨认主题进入的次数与调性关系，说明答题对主题所作的音程调整以及密接和应处的处理。",
+          "importance": 2,
+          "difficulty": 3,
+          "weight": 5.3,
+          "minutes": 110,
+          "prereqs": [
+            "复调声部的层次控制"
+          ]
+        },
+        {
+          "chapter": "第5章 奏鸣曲与大型作品",
+          "title": "奏鸣曲式的结构处理",
+          "summary": "能划分呈示部、展开部与再现部的界限，说明副部主题调性回归对全曲张力布局的意义，指出再现部的常见处理差异。",
+          "importance": 1,
+          "difficulty": 3,
+          "weight": 3.6,
+          "minutes": 85,
+          "prereqs": [
+            "赋格的主题与答题"
+          ]
+        },
+        {
+          "chapter": "第5章 奏鸣曲与大型作品",
+          "title": "大型作品的整体布局",
+          "summary": "能为多乐章作品安排速度、力度与音色的对比方案，判断各乐章的处理是否彼此冲突或层次重复。",
+          "importance": 1,
+          "difficulty": 2,
+          "weight": 3.9,
+          "minutes": 52,
+          "prereqs": [
+            "奏鸣曲式的结构处理"
+          ]
+        },
+        {
+          "chapter": "第6章 踏板运用",
+          "title": "踏板的分级与和声更换",
+          "summary": "能按和声变化点安排踏板更换，区分全踏板、半踏板与抖踏板的使用场合与听觉效果，判断和声混浊的成因。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5.3,
+          "minutes": 58,
+          "prereqs": [
+            "触键角度与音色变化"
+          ]
+        },
+        {
+          "chapter": "第6章 踏板运用",
+          "title": "力度层次的设计与实现",
+          "summary": "能在一段音乐中标出力度层级，说明依靠手臂重量、触键速度与踏板共同构建强弱对比的方法。",
+          "importance": 2,
+          "difficulty": 1,
+          "weight": 5.6,
+          "minutes": 32,
+          "prereqs": [
+            "手臂重量与放松状态"
+          ]
+        },
+        {
+          "chapter": "第7章 练习方法与背谱",
+          "title": "慢练与分段练习的方法",
+          "summary": "能按乐句与技术难点切分练习段落，说明慢练时仍然保持动作规格与声音要求的具体做法。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 3.9,
+          "minutes": 38,
+          "prereqs": [
+            "非连音连音与跳音"
+          ]
+        },
+        {
+          "chapter": "第7章 练习方法与背谱",
+          "title": "背谱的记忆路径与方法",
+          "summary": "能结合听觉、动觉与乐谱分析三条线索记谱，判断背谱中段落后半部分容易断裂的原因，给出加固办法。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5.3,
+          "minutes": 50,
+          "prereqs": [
+            "慢练与分段练习的方法"
+          ]
+        },
+        {
+          "chapter": "第8章 舞台演奏与风格",
+          "title": "舞台紧张与演奏稳定",
+          "summary": "能说出上台前手抖、心跳加快等现象的应对办法，说明固定速度与呼吸对稳定演奏的作用。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 3.6,
+          "minutes": 26,
+          "prereqs": [
+            "慢练与分段练习的方法"
+          ]
+        },
+        {
+          "chapter": "第8章 舞台演奏与风格",
+          "title": "不同时期作品的风格",
+          "summary": "能比较巴洛克、古典与浪漫时期作品在分句、装饰与踏板上的差别，据此调整具体的演奏方式。",
+          "importance": 2,
+          "difficulty": 1,
+          "weight": 6,
+          "minutes": 30,
+          "prereqs": [
+            "奏鸣曲式的结构处理"
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,759 @@
+{
+  "college": "商学院",
+  "major": "工商管理",
+  "batch": 3,
+  "courses": [
+    {
+      "name": "数字化管理",
+      "points": [
+        {
+          "chapter": "第1章 数字化转型的概念与框架",
+          "title": "数字化转型的内涵与驱动因素",
+          "summary": "能说明数字化不只是技术替换而是业务模式与组织能力的重构，并从技术、需求与竞争三方面归纳转型动因。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 6,
+          "minutes": 30,
+          "prereqs": []
+        },
+        {
+          "chapter": "第1章 数字化转型的概念与框架",
+          "title": "信息化与数字化的区别",
+          "summary": "能对比信息化以流程固化为目标、数字化以数据驱动决策为目标，判断企业某项举措处于哪一阶段。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 6,
+          "minutes": 30,
+          "prereqs": []
+        },
+        {
+          "chapter": "第1章 数字化转型的概念与框架",
+          "title": "数字化成熟度模型的评估维度",
+          "summary": "能按战略、组织、流程、数据与技术五个维度设计评估项，依据评分结果判断企业所处成熟度阶段与短板。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 6.9,
+          "minutes": 70,
+          "prereqs": []
+        },
+        {
+          "chapter": "第2章 数据要素与数据治理",
+          "title": "数据要素的特征与价值实现",
+          "summary": "能说明数据可复制、非竞争性与边际成本低的特征，解释数据只有经过确权、清洗与场景化才能形成价值。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 7.1,
+          "minutes": 50,
+          "prereqs": []
+        },
+        {
+          "chapter": "第2章 数据要素与数据治理",
+          "title": "数据治理的组织与制度安排",
+          "summary": "能说明数据责任人、数据管家与数据委员会的职责分工，并列出元数据管理、主数据管理与权限控制的制度要点。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 6,
+          "minutes": 45,
+          "prereqs": [
+            "数据要素的特征与价值实现"
+          ]
+        },
+        {
+          "chapter": "第2章 数据要素与数据治理",
+          "title": "数据质量维度的评价方法",
+          "summary": "能从完整性、准确性、一致性、及时性与唯一性五个维度设计核查规则，定位质量问题并追溯责任环节。",
+          "importance": 2,
+          "difficulty": 3,
+          "weight": 6,
+          "minutes": 70,
+          "prereqs": [
+            "数据治理的组织与制度安排"
+          ]
+        },
+        {
+          "chapter": "第2章 数据要素与数据治理",
+          "title": "数据安全与合规管理要点",
+          "summary": "能按分类分级、最小必要与全生命周期保护梳理安全要求，判断采集、共享与跨境环节的主要合规风险。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 4.8,
+          "minutes": 30,
+          "prereqs": []
+        },
+        {
+          "chapter": "第3章 数字化组织与人才",
+          "title": "数字化组织的结构特征",
+          "summary": "能说明敏捷小组、中台化与网络化协作如何缩短决策链条，分析其对层级授权与考核方式带来的改变。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 6,
+          "minutes": 45,
+          "prereqs": []
+        },
+        {
+          "chapter": "第3章 数字化组织与人才",
+          "title": "数字化人才的岗位与能力结构",
+          "summary": "能区分业务分析、数据工程、算法应用与产品运营类岗位的职责，归纳其共同需要的复合能力要求。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 4.8,
+          "minutes": 30,
+          "prereqs": []
+        },
+        {
+          "chapter": "第4章 业务流程数字化",
+          "title": "业务流程再造与数字化的关系",
+          "summary": "能说明流程再造强调根本性重设计而数字化提供实现手段，判断仅把线下流程搬到线上为何难以产生效益。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 7.1,
+          "minutes": 50,
+          "prereqs": []
+        },
+        {
+          "chapter": "第4章 业务流程数字化",
+          "title": "流程挖掘与流程优化的步骤",
+          "summary": "能从事件日志还原实际流程并识别返工与瓶颈，据此提出简化、并行与自动化改造方案并评估改进幅度。",
+          "importance": 2,
+          "difficulty": 3,
+          "weight": 7.1,
+          "minutes": 70,
+          "prereqs": [
+            "业务流程再造与数字化的关系"
+          ]
+        },
+        {
+          "chapter": "第5章 平台化与生态化运营",
+          "title": "平台模式的双边市场特征",
+          "summary": "能说明平台连接两类用户、需求相互依存并存在网络效应的特征，分析补贴一侧以启动正反馈的定价逻辑。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 7.1,
+          "minutes": 50,
+          "prereqs": []
+        },
+        {
+          "chapter": "第5章 平台化与生态化运营",
+          "title": "生态系统的角色与治理机制",
+          "summary": "能区分平台主、互补者与终端用户三类角色，说明接口开放、规则制定与收益分配对生态健康的影响。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 6,
+          "minutes": 50,
+          "prereqs": [
+            "平台模式的双边市场特征"
+          ]
+        },
+        {
+          "chapter": "第6章 数字化绩效与风险控制",
+          "title": "数字化绩效指标的选取原则",
+          "summary": "能按可归因、可测量与业务相关三项原则筛选指标，区分投入类、过程类与结果类指标的不同用途。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 6,
+          "minutes": 50,
+          "prereqs": []
+        },
+        {
+          "chapter": "第6章 数字化绩效与风险控制",
+          "title": "数字化投入的效益评估方法",
+          "summary": "能比较成本节约、收入增量与期权价值三种评估口径，说明无形收益难以量化时采用情景对比的处理方式。",
+          "importance": 2,
+          "difficulty": 3,
+          "weight": 7.1,
+          "minutes": 70,
+          "prereqs": [
+            "数字化绩效指标的选取原则"
+          ]
+        },
+        {
+          "chapter": "第6章 数字化绩效与风险控制",
+          "title": "数字化转型的风险与应对",
+          "summary": "能识别技术选型失误、组织抵触、数据泄露与投入沉没四类风险，并提出分阶段验证与试点推广的应对措施。",
+          "importance": 2,
+          "difficulty": 3,
+          "weight": 6,
+          "minutes": 70,
+          "prereqs": []
+        }
+      ]
+    },
+    {
+      "name": "数字经济与管理",
+      "points": [
+        {
+          "chapter": "第1章 数字经济的内涵与测度",
+          "title": "数字经济的构成与统计口径",
+          "summary": "能区分数字产业化与产业数字化两大部分，说明核心层、狭义层与广义层口径的差别及其对规模统计的影响。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 7,
+          "minutes": 45,
+          "prereqs": []
+        },
+        {
+          "chapter": "第1章 数字经济的内涵与测度",
+          "title": "数字经济规模的测度方法",
+          "summary": "能比较增加值法、投入产出法与指数法的适用条件，判断某地区数字经济规模数据可能存在的口径偏差。",
+          "importance": 2,
+          "difficulty": 3,
+          "weight": 7,
+          "minutes": 70,
+          "prereqs": [
+            "数字经济的构成与统计口径"
+          ]
+        },
+        {
+          "chapter": "第2章 数字技术基础",
+          "title": "云计算与大数据的支撑作用",
+          "summary": "能说明云计算的按需分配与弹性扩展如何降低信息化门槛，解释数据采集、存储与计算能力对业务的前置作用。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 4.7,
+          "minutes": 30,
+          "prereqs": []
+        },
+        {
+          "chapter": "第2章 数字技术基础",
+          "title": "人工智能与区块链的产业影响",
+          "summary": "能说明人工智能替代与增强的具体环节，以及区块链在信任建立与交易溯源上的作用边界与性能约束。",
+          "importance": 2,
+          "difficulty": 1,
+          "weight": 4.7,
+          "minutes": 30,
+          "prereqs": []
+        },
+        {
+          "chapter": "第2章 数字技术基础",
+          "title": "数字技术的通用目的技术属性",
+          "summary": "能说明通用目的技术普遍适用、持续改进与催生互补创新的特征，据此解释数字技术为何具有广泛溢出效应。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5.8,
+          "minutes": 45,
+          "prereqs": []
+        },
+        {
+          "chapter": "第3章 平台经济与市场结构",
+          "title": "平台经济的网络效应类型",
+          "summary": "能区分直接网络效应与间接网络效应，说明负网络效应出现时平台规模扩张为何反而降低用户价值。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 7,
+          "minutes": 50,
+          "prereqs": []
+        },
+        {
+          "chapter": "第3章 平台经济与市场结构",
+          "title": "平台市场的赢者通吃机制",
+          "summary": "能说明网络效应、转换成本与数据积累如何共同形成市场集中，并分析多归属行为对集中度的削弱作用。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 8,
+          "minutes": 70,
+          "prereqs": [
+            "平台经济的网络效应类型"
+          ]
+        },
+        {
+          "chapter": "第3章 平台经济与市场结构",
+          "title": "平台定价与补贴策略",
+          "summary": "能依据两侧用户的价格敏感度与交叉外部性确定补贴对象，说明渗透定价与动态调价在启动期的激励相容条件。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 8.1,
+          "minutes": 70,
+          "prereqs": [
+            "平台市场的赢者通吃机制"
+          ]
+        },
+        {
+          "chapter": "第4章 数字商业模式创新",
+          "title": "长尾理论与数字产品供给",
+          "summary": "能说明数字产品复制成本低使小众需求聚合后具备盈利性，并分析搜索成本与推荐机制对长尾实现的作用。",
+          "importance": 2,
+          "difficulty": 1,
+          "weight": 5.8,
+          "minutes": 30,
+          "prereqs": []
+        },
+        {
+          "chapter": "第4章 数字商业模式创新",
+          "title": "免费模式与交叉补贴的盈利逻辑",
+          "summary": "能区分免费增值、广告补贴与交叉补贴三种模式，判断其可持续性取决于付费转化率与获客成本的对比。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 7,
+          "minutes": 50,
+          "prereqs": [
+            "长尾理论与数字产品供给"
+          ]
+        },
+        {
+          "chapter": "第4章 数字商业模式创新",
+          "title": "数字服务化的商业模式类型",
+          "summary": "能说明产品服务化、订阅制与按使用付费三种形态的收入结构差异，分析其对现金流与客户关系的影响。",
+          "importance": 1,
+          "difficulty": 2,
+          "weight": 4.7,
+          "minutes": 45,
+          "prereqs": []
+        },
+        {
+          "chapter": "第5章 数字营销与用户运营",
+          "title": "用户画像与精准营销的实现",
+          "summary": "能说明标签体系如何由行为数据构建，描述从人群圈选、触达、转化到复购的运营闭环及效果衡量指标。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 7,
+          "minutes": 50,
+          "prereqs": []
+        },
+        {
+          "chapter": "第5章 数字营销与用户运营",
+          "title": "社交网络与内容分发机制",
+          "summary": "能说明社交关系链与算法推荐两种分发的差别，分析信息茧房与流量集中对内容生态的双向影响。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5.8,
+          "minutes": 45,
+          "prereqs": [
+            "用户画像与精准营销的实现"
+          ]
+        },
+        {
+          "chapter": "第6章 数据要素市场与治理",
+          "title": "数据确权与数据交易的难点",
+          "summary": "能说明数据产权在来源者、处理者与使用者之间难以界定的原因，分析定价、隐私保护与二次传播带来的交易障碍。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 8.1,
+          "minutes": 75,
+          "prereqs": []
+        },
+        {
+          "chapter": "第6章 数据要素市场与治理",
+          "title": "算法治理与平台责任",
+          "summary": "能识别算法歧视、价格操纵与信息操纵三类风险，说明算法备案、审计与可解释性要求对平台的约束方式。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5.8,
+          "minutes": 50,
+          "prereqs": [
+            "数据确权与数据交易的难点"
+          ]
+        },
+        {
+          "chapter": "第6章 数据要素市场与治理",
+          "title": "数字鸿沟与包容性发展",
+          "summary": "能区分接入鸿沟、使用鸿沟与能力鸿沟三个层次，分析数字普惠措施在缩小差距上的作用与局限。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 3.5,
+          "minutes": 25,
+          "prereqs": []
+        }
+      ]
+    },
+    {
+      "name": "管理运筹学",
+      "points": [
+        {
+          "chapter": "第1章 线性规划模型",
+          "title": "线性规划模型的建立与标准形",
+          "summary": "能把资源分配、配料与运输类问题写成目标函数与约束条件，并化为含松弛变量的标准形便于求解。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 5.2,
+          "minutes": 50,
+          "prereqs": []
+        },
+        {
+          "chapter": "第1章 线性规划模型",
+          "title": "线性规划的图解法与解的类型",
+          "summary": "能在二维平面上画出可行域与等值线，判断唯一最优解、多重最优解、无界解与无可行解四种情形。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 5.2,
+          "minutes": 50,
+          "prereqs": [
+            "线性规划模型的建立与标准形"
+          ]
+        },
+        {
+          "chapter": "第2章 单纯形法",
+          "title": "单纯形法的迭代步骤",
+          "summary": "能建立初始单纯形表，按检验数确定入基变量与出基变量完成换基迭代，读出最优解与最优值。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 6.8,
+          "minutes": 85,
+          "prereqs": [
+            "线性规划的图解法与解的类型"
+          ]
+        },
+        {
+          "chapter": "第2章 单纯形法",
+          "title": "人工变量与大 M 法处理",
+          "summary": "能对含大于等于约束或等式约束的模型引入人工变量，用大 M 罚因子构造初始基并判断原问题是否可行。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5.2,
+          "minutes": 55,
+          "prereqs": [
+            "单纯形法的迭代步骤"
+          ]
+        },
+        {
+          "chapter": "第3章 对偶理论与灵敏度分析",
+          "title": "对偶问题的写出与经济解释",
+          "summary": "能按对称与不对称规则写出对偶模型，说明对偶变量对应资源影子价格的经济含义及强弱对偶关系。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 6,
+          "minutes": 75,
+          "prereqs": [
+            "单纯形法的迭代步骤"
+          ]
+        },
+        {
+          "chapter": "第3章 对偶理论与灵敏度分析",
+          "title": "影子价格的含义与应用",
+          "summary": "能由最优单纯形表读出资源影子价格，判断增加某资源投入是否值得，并解释影子价格为零的资源剩余情形。",
+          "importance": 2,
+          "difficulty": 1,
+          "weight": 5.2,
+          "minutes": 30,
+          "prereqs": [
+            "对偶问题的写出与经济解释"
+          ]
+        },
+        {
+          "chapter": "第3章 对偶理论与灵敏度分析",
+          "title": "灵敏度分析中的目标系数变化",
+          "summary": "能确定目标函数系数的允许变化区间，判断系数越界后最优解是否改变，并说明基变量与检验数的联动。",
+          "importance": 2,
+          "difficulty": 3,
+          "weight": 5.2,
+          "minutes": 70,
+          "prereqs": [
+            "影子价格的含义与应用"
+          ]
+        },
+        {
+          "chapter": "第4章 运输与指派问题",
+          "title": "运输问题的表上作业法",
+          "summary": "能用最小元素法或伏格尔法求初始方案，以位势法检验并沿闭回路调整，直至得到最优调运方案。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 6.9,
+          "minutes": 85,
+          "prereqs": []
+        },
+        {
+          "chapter": "第4章 运输与指派问题",
+          "title": "产销不平衡的运输问题转化",
+          "summary": "能判断总产量与总销量的关系，通过增设虚拟产地或虚拟销地并令其运价为零化为平衡问题求解。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 4.3,
+          "minutes": 35,
+          "prereqs": [
+            "运输问题的表上作业法"
+          ]
+        },
+        {
+          "chapter": "第4章 运输与指派问题",
+          "title": "指派问题的匈牙利法",
+          "summary": "能对效率矩阵作行列归约与独立零元素覆盖，通过调整矩阵求得使总成本最小的人员与任务对应方案。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5.2,
+          "minutes": 55,
+          "prereqs": [
+            "运输问题的表上作业法"
+          ]
+        },
+        {
+          "chapter": "第5章 整数规划",
+          "title": "分支定界法的求解思路",
+          "summary": "能说明分支、定界与剪枝三步如何缩小搜索范围，对松弛问题的最优解取整后判断是否需要继续分支。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5.2,
+          "minutes": 55,
+          "prereqs": []
+        },
+        {
+          "chapter": "第5章 整数规划",
+          "title": "0-1 规划与互斥约束建模",
+          "summary": "能用 0-1 变量表示选与不选，借助大 M 常数写出互斥、蕴含与固定成本类约束并保持模型线性。",
+          "importance": 1,
+          "difficulty": 2,
+          "weight": 5.2,
+          "minutes": 55,
+          "prereqs": [
+            "分支定界法的求解思路"
+          ]
+        },
+        {
+          "chapter": "第6章 图与网络优化",
+          "title": "最小生成树与最短路的算法",
+          "summary": "能用避圈法与破圈法求最小生成树，用标号法求两点间最短路，并说明两种问题在适用场景上的区别。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 6,
+          "minutes": 55,
+          "prereqs": []
+        },
+        {
+          "chapter": "第6章 图与网络优化",
+          "title": "最大流与最小割的关系",
+          "summary": "能构造网络流模型并用标号法寻找增广链，理解最大流值等于最小割容量这一对偶结论的含义。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 6,
+          "minutes": 75,
+          "prereqs": [
+            "最小生成树与最短路的算法"
+          ]
+        },
+        {
+          "chapter": "第6章 图与网络优化",
+          "title": "网络计划的关键路线法",
+          "summary": "能依据活动清单绘制网络图，计算事项最早与最迟时间及时差，确定关键路线并判断工期压缩的着力点。",
+          "importance": 1,
+          "difficulty": 2,
+          "weight": 4.3,
+          "minutes": 50,
+          "prereqs": [
+            "最小生成树与最短路的算法"
+          ]
+        },
+        {
+          "chapter": "第7章 排队论基础",
+          "title": "排队系统的组成与指标",
+          "summary": "能说明输入过程、排队规则与服务机构三要素，写出队长、等待时间与忙期等指标的含义与相互关系。",
+          "importance": 2,
+          "difficulty": 1,
+          "weight": 4.3,
+          "minutes": 35,
+          "prereqs": []
+        },
+        {
+          "chapter": "第7章 排队论基础",
+          "title": "单服务台排队模型的应用",
+          "summary": "能在泊松到达与服务时间服从负指数分布的假设下计算平均队长与等待时间，判断增设服务台的合理性。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5.2,
+          "minutes": 60,
+          "prereqs": [
+            "排队系统的组成与指标"
+          ]
+        },
+        {
+          "chapter": "第8章 决策分析",
+          "title": "不确定型决策的决策准则",
+          "summary": "能按乐观、悲观、折中、等可能与后悔值五条准则对同一损益矩阵排序，说明准则差异导致的方案变化。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 3.4,
+          "minutes": 30,
+          "prereqs": []
+        },
+        {
+          "chapter": "第8章 决策分析",
+          "title": "期望值准则与信息的价值",
+          "summary": "能计算各方案期望损益并按期望值选优，比较完全信息前后的期望收益差额以确定信息价值上限。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5.2,
+          "minutes": 55,
+          "prereqs": [
+            "不确定型决策的决策准则"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "低空经济理论与实践",
+      "points": [
+        {
+          "chapter": "第1章 低空经济的概念与政策",
+          "title": "低空经济的定义与产业边界",
+          "summary": "能说明低空经济以低空空域资源利用为基础、覆盖制造运营保障多环节，并区分其与通用航空的包含关系。",
+          "importance": 2,
+          "difficulty": 1,
+          "weight": 5.9,
+          "minutes": 30,
+          "prereqs": []
+        },
+        {
+          "chapter": "第1章 低空经济的概念与政策",
+          "title": "低空经济的产业链构成",
+          "summary": "能按上游材料与零部件、中游整机与系统、下游运营与服务的结构梳理链条，指出各环节的价值分布特征。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 7.1,
+          "minutes": 50,
+          "prereqs": []
+        },
+        {
+          "chapter": "第1章 低空经济的概念与政策",
+          "title": "低空经济政策体系的层级",
+          "summary": "能区分国家规划、部门规章与地方实施细则三类政策的作用，判断某项支持措施属于哪一层级与工具类型。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5.9,
+          "minutes": 45,
+          "prereqs": [
+            "低空经济的定义与产业边界"
+          ]
+        },
+        {
+          "chapter": "第2章 低空空域管理",
+          "title": "空域分类与低空空域划分",
+          "summary": "能说明空域按管制、监视与报告等类别划分的依据，解释低空空域划设对飞行准入与安全间隔的影响。",
+          "importance": 3,
+          "difficulty": 1,
+          "weight": 7.1,
+          "minutes": 30,
+          "prereqs": []
+        },
+        {
+          "chapter": "第2章 低空空域管理",
+          "title": "飞行计划审批的基本流程",
+          "summary": "能描述从任务申报、计划受理、放飞许可到动态通报的流程环节，说明各环节的责任主体与时限要求。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5.9,
+          "minutes": 45,
+          "prereqs": [
+            "空域分类与低空空域划分"
+          ]
+        },
+        {
+          "chapter": "第2章 低空空域管理",
+          "title": "无人驾驶航空器的分类管理",
+          "summary": "能按重量、用途与运行风险对无人机分类，说明微型、轻型与小型机在实名登记与操控资质上的差别。",
+          "importance": 3,
+          "difficulty": 1,
+          "weight": 5.9,
+          "minutes": 30,
+          "prereqs": []
+        },
+        {
+          "chapter": "第3章 低空基础设施与保障",
+          "title": "起降场与通信导航监视设施",
+          "summary": "能说明起降点选址需考虑的空域条件、地面保障与噪声影响，列举通信、导航与监视设施的基本配置要求。",
+          "importance": 1,
+          "difficulty": 2,
+          "weight": 5.9,
+          "minutes": 45,
+          "prereqs": []
+        },
+        {
+          "chapter": "第3章 低空基础设施与保障",
+          "title": "低空智联网的技术架构",
+          "summary": "能按感知层、网络层与平台层描述低空智联网的组成，说明通感一体与算力调度对飞行服务支撑的作用。",
+          "importance": 2,
+          "difficulty": 3,
+          "weight": 5.9,
+          "minutes": 70,
+          "prereqs": [
+            "起降场与通信导航监视设施"
+          ]
+        },
+        {
+          "chapter": "第4章 无人机产业与运行",
+          "title": "无人机系统的基本组成",
+          "summary": "能说出飞行平台、动力系统、飞控导航、任务载荷与地面站的分工，并解释各子系统失效对任务的影响。",
+          "importance": 3,
+          "difficulty": 1,
+          "weight": 5.9,
+          "minutes": 30,
+          "prereqs": []
+        },
+        {
+          "chapter": "第4章 无人机产业与运行",
+          "title": "无人机运行的安全管理要求",
+          "summary": "能归纳实名登记、电子围栏、视距内运行与避让优先规则等要求，判断某次作业计划是否符合运行条件。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 7.1,
+          "minutes": 50,
+          "prereqs": [
+            "无人机系统的基本组成"
+          ]
+        },
+        {
+          "chapter": "第4章 无人机产业与运行",
+          "title": "适航审定与运行许可的区别",
+          "summary": "能说明适航审定针对航空器设计与制造的安全性，运行许可针对具体作业活动的条件，区分两者适用范围。",
+          "importance": 1,
+          "difficulty": 3,
+          "weight": 5.9,
+          "minutes": 70,
+          "prereqs": [
+            "无人机运行的安全管理要求"
+          ]
+        },
+        {
+          "chapter": "第5章 低空应用场景与商业模式",
+          "title": "低空物流配送的场景特征",
+          "summary": "能分析航线条件、载重航程与末端接驳对配送可行性的约束，判断何种品类与地形适合采用低空配送。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5.9,
+          "minutes": 45,
+          "prereqs": []
+        },
+        {
+          "chapter": "第5章 低空应用场景与商业模式",
+          "title": "低空文旅与城市巡检的应用",
+          "summary": "能说明观光体验与巡检作业在空域使用、审批频次与安全风险上的差异，归纳两类场景的运营要点。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 4.7,
+          "minutes": 30,
+          "prereqs": []
+        },
+        {
+          "chapter": "第5章 低空应用场景与商业模式",
+          "title": "低空经济的商业模式与盈利来源",
+          "summary": "能区分整机销售、作业服务、平台运营与数据服务四类收入结构，分析规模效应与空域资源约束对盈利的影响。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 7.9,
+          "minutes": 70,
+          "prereqs": [
+            "低空物流配送的场景特征"
+          ]
+        },
+        {
+          "chapter": "第6章 低空安全与规制",
+          "title": "低空飞行风险与事故致因",
+          "summary": "能从人、机、环、管四方面梳理失控、碰撞与坠落的致因，说明风险分级与隐患排查在运行管理中的作用。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5.9,
+          "minutes": 45,
+          "prereqs": []
+        },
+        {
+          "chapter": "第6章 低空安全与规制",
+          "title": "低空经济的监管协调机制",
+          "summary": "能说明民航、军方与地方政府在空域与运行管理上的分工，分析多头管理造成的审批衔接难题与协调路径。",
+          "importance": 2,
+          "difficulty": 3,
+          "weight": 7.1,
+          "minutes": 70,
+          "prereqs": [
+            "低空飞行风险与事故致因"
+          ]
+        }
+      ]
+    }
+  ]
+}

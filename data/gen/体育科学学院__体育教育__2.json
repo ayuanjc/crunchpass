@@ -1,0 +1,711 @@
+{
+  "college": "体育科学学院",
+  "major": "体育教育",
+  "batch": 2,
+  "courses": [
+    {
+      "name": "运动生物化学",
+      "points": [
+        {
+          "chapter": "第1章 运动与能量代谢的物质基础",
+          "title": "ATP与磷酸原供能系统",
+          "summary": "能说明三磷酸腺苷分解与再合成的途径，判断磷酸原系统在短时高强度运动中的供能地位与耗竭特点。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 6.7,
+          "minutes": 50,
+          "prereqs": []
+        },
+        {
+          "chapter": "第1章 运动与能量代谢的物质基础",
+          "title": "糖酵解供能过程与乳酸生成",
+          "summary": "能说明糖原分解为乳酸的过程与关键酶，判断糖酵解供能的速度与容量特点，解释其与运动强度的关系。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 7.5,
+          "minutes": 60,
+          "prereqs": [
+            "ATP与磷酸原供能系统"
+          ]
+        },
+        {
+          "chapter": "第1章 运动与能量代谢的物质基础",
+          "title": "糖的有氧氧化与三羧酸循环",
+          "summary": "能说明丙酮酸进入三羧酸循环的途径，判断有氧氧化供能的效率与条件，比较它与糖酵解供能的差别。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 7.5,
+          "minutes": 65,
+          "prereqs": []
+        },
+        {
+          "chapter": "第2章 糖代谢与血糖维持",
+          "title": "糖异生与血糖的维持",
+          "summary": "能说明糖异生的原料与主要器官，判断长时间运动中血糖维持的机制，解释低血糖出现的条件与表现。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5,
+          "minutes": 45,
+          "prereqs": []
+        },
+        {
+          "chapter": "第2章 糖代谢与血糖维持",
+          "title": "运动时肌糖原的利用与恢复",
+          "summary": "能说明运动强度与时间对肌糖原消耗的影响，判断恢复期的填充规律，提出促进糖原恢复的营养安排。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 6.7,
+          "minutes": 50,
+          "prereqs": []
+        },
+        {
+          "chapter": "第3章 脂类代谢与运动",
+          "title": "脂肪动员与脂肪酸氧化",
+          "summary": "能说明脂肪酶动员甘油三酯的过程，判断脂肪酸氧化的条件与限速环节，解释长时间运动脂肪供能比例上升。",
+          "importance": 2,
+          "difficulty": 3,
+          "weight": 5.8,
+          "minutes": 60,
+          "prereqs": []
+        },
+        {
+          "chapter": "第3章 脂类代谢与运动",
+          "title": "酮体生成与脂肪供能限制",
+          "summary": "能说明酮体的生成与利用部位，判断脂肪供能受糖代谢影响的机制，解释运动中出现酮体的条件与意义。",
+          "importance": 1,
+          "difficulty": 2,
+          "weight": 3.3,
+          "minutes": 40,
+          "prereqs": []
+        },
+        {
+          "chapter": "第4章 蛋白质代谢",
+          "title": "蛋白质与氨基酸的代谢去路",
+          "summary": "能说明氨基酸脱氨基与转氨基的途径，判断运动时蛋白质供能的条件，解释尿素生成与排出的生理意义。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5,
+          "minutes": 45,
+          "prereqs": []
+        },
+        {
+          "chapter": "第5章 酶与激素的代谢调节",
+          "title": "运动对酶活性的影响",
+          "summary": "能说明限速酶活性对代谢通量的调节，判断耐力训练后氧化酶活性升高的意义，解释酶适应的项目差异。",
+          "importance": 2,
+          "difficulty": 3,
+          "weight": 5.8,
+          "minutes": 55,
+          "prereqs": []
+        },
+        {
+          "chapter": "第5章 酶与激素的代谢调节",
+          "title": "激素对代谢的调节作用",
+          "summary": "能说明胰岛素与胰高血糖素对血糖的反向调节，判断运动时儿茶酚胺升高的代谢后果，解释激素应答的时相。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5,
+          "minutes": 50,
+          "prereqs": []
+        },
+        {
+          "chapter": "第6章 不同运动的供能特征",
+          "title": "不同运动项目的能量供应特征",
+          "summary": "能判断短跑、长跑与球类项目的三大供能系统比例，说明供能特征与训练手段选择的对应关系。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 7.5,
+          "minutes": 65,
+          "prereqs": [
+            "ATP与磷酸原供能系统"
+          ]
+        },
+        {
+          "chapter": "第7章 疲劳与训练的生化适应",
+          "title": "运动性疲劳的生化机制",
+          "summary": "能说明磷酸原耗竭、乳酸堆积与糖原亏空等机制，判断不同运动中疲劳的主导因素，提出针对性恢复措施。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 7.5,
+          "minutes": 65,
+          "prereqs": []
+        },
+        {
+          "chapter": "第7章 疲劳与训练的生化适应",
+          "title": "训练适应的生化基础",
+          "summary": "能说明训练对能源物质储备与酶活性的影响，判断适应形成的时间进程，解释过度训练时的生化异常。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 6.7,
+          "minutes": 55,
+          "prereqs": []
+        },
+        {
+          "chapter": "第8章 生化指标的监控应用",
+          "title": "血乳酸测定的训练学意义",
+          "summary": "能说明血乳酸的采血时点与测定方法，判断乳酸值与运动强度的关系，用于训练负荷与恢复状态评价。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 6.7,
+          "minutes": 50,
+          "prereqs": []
+        },
+        {
+          "chapter": "第8章 生化指标的监控应用",
+          "title": "血红蛋白与尿蛋白的监控应用",
+          "summary": "能说明血红蛋白与尿蛋白变化的可能原因，判断其反映的机能状态，指出单一指标解释的局限。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5,
+          "minutes": 45,
+          "prereqs": []
+        },
+        {
+          "chapter": "第9章 运动营养的生化基础",
+          "title": "运动补糖的时机与形式",
+          "summary": "能说明运动前、中、后补糖的目的与糖类选择，判断补糖浓度与渗透压对胃排空的影响，提出可行方案。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5,
+          "minutes": 45,
+          "prereqs": []
+        },
+        {
+          "chapter": "第9章 运动营养的生化基础",
+          "title": "肌酸补充的作用与争议",
+          "summary": "能说明肌酸补充对磷酸原系统的影响，判断其适用项目与个体反应差异，说明使用中需要观察的指标。",
+          "importance": 1,
+          "difficulty": 2,
+          "weight": 3.3,
+          "minutes": 40,
+          "prereqs": []
+        }
+      ]
+    },
+    {
+      "name": "学校体育学",
+      "points": [
+        {
+          "chapter": "第1章 学校体育的地位与目标",
+          "title": "学校体育的地位与功能",
+          "summary": "能说明学校体育在教育体系中的位置，判断其促进身体发展、传授运动技能与培养品德的多重功能。",
+          "importance": 2,
+          "difficulty": 1,
+          "weight": 4.4,
+          "minutes": 30,
+          "prereqs": []
+        },
+        {
+          "chapter": "第1章 学校体育的地位与目标",
+          "title": "学校体育的目标体系",
+          "summary": "能区分学校体育的总目标与学段目标，说明目标在课程与课外活动中的分解方式，判断目标表述是否可操作。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 7.1,
+          "minutes": 45,
+          "prereqs": []
+        },
+        {
+          "chapter": "第2章 体育课程",
+          "title": "体育课程的性质与类型",
+          "summary": "能说明体育课程以身体练习为主要手段的学科特点，判断学科课程与活动课程在体育中的配置方式。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5.3,
+          "minutes": 40,
+          "prereqs": []
+        },
+        {
+          "chapter": "第2章 体育课程",
+          "title": "体育课程标准的结构与要求",
+          "summary": "能说明课程标准中课程目标、内容要求与学业质量的层次，判断教学计划是否落实课程标准的要求。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 7.1,
+          "minutes": 50,
+          "prereqs": []
+        },
+        {
+          "chapter": "第3章 体育教学过程",
+          "title": "体育教学过程的基本规律",
+          "summary": "能运用动作技能形成与人体机能变化规律分析体育课进程，判断负荷安排是否符合生理与心理规律。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 7.9,
+          "minutes": 60,
+          "prereqs": []
+        },
+        {
+          "chapter": "第3章 体育教学过程",
+          "title": "体育教学原则的贯彻",
+          "summary": "能依据身心全面发展、直观与启发等原则判断教学安排，说明原则在动作教学中的具体落实方式。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 7.1,
+          "minutes": 50,
+          "prereqs": []
+        },
+        {
+          "chapter": "第4章 体育教学方法与组织",
+          "title": "体育教学方法的分类与选用",
+          "summary": "能区分语言法、直观法与练习法的适用环节，判断讲解示范与练习的比例是否合理，为动作选择教法。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 7.1,
+          "minutes": 50,
+          "prereqs": []
+        },
+        {
+          "chapter": "第4章 体育教学方法与组织",
+          "title": "体育课的组织与密度调控",
+          "summary": "能说明分组轮换与分组不轮换的组织形式，判断练习密度与运动负荷的调控手段，分析课堂组织松散的原因。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 8,
+          "minutes": 60,
+          "prereqs": []
+        },
+        {
+          "chapter": "第4章 体育教学方法与组织",
+          "title": "体育课的结构与类型",
+          "summary": "能说明准备、基本与结束部分的任务与时间分配，判断课的类型与教材搭配是否合理，指出结构安排的常见问题。",
+          "importance": 2,
+          "difficulty": 1,
+          "weight": 4.4,
+          "minutes": 35,
+          "prereqs": []
+        },
+        {
+          "chapter": "第5章 体育教学评价",
+          "title": "体育学习评价的内容与方法",
+          "summary": "能说明体能、技能、态度与情意表现的评价要点，判断评价方法的选择是否与目标匹配，指出常见偏差。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 7.1,
+          "minutes": 50,
+          "prereqs": []
+        },
+        {
+          "chapter": "第5章 体育教学评价",
+          "title": "体育教学质量评价指标",
+          "summary": "能说明教学目标、内容、组织与效果等评价维度，判断一堂体育课的优劣，提出具体改进建议。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5.3,
+          "minutes": 45,
+          "prereqs": []
+        },
+        {
+          "chapter": "第6章 课外体育活动",
+          "title": "课外体育活动的组织形式",
+          "summary": "能说明早操、课间活动与班级锻炼的组织要求，判断活动安排与场地器材条件的匹配程度。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 2.7,
+          "minutes": 25,
+          "prereqs": []
+        },
+        {
+          "chapter": "第6章 课外体育活动",
+          "title": "课余体育训练的特点与原则",
+          "summary": "能说明课余训练在时间与对象上的特点，判断选材、负荷与恢复安排的合理性，说明与文化课学习的协调。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5.3,
+          "minutes": 50,
+          "prereqs": []
+        },
+        {
+          "chapter": "第7章 学校体育竞赛",
+          "title": "学校体育竞赛的组织与编排",
+          "summary": "能说明竞赛规程的主要内容，判断淘汰制与循环制的适用规模，完成轮次与场次的编排计算。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 8,
+          "minutes": 65,
+          "prereqs": []
+        },
+        {
+          "chapter": "第8章 体育教师与教研",
+          "title": "体育教师的专业素养",
+          "summary": "能说明体育教师在专业技能、教学能力与师德方面的要求，判断具体教学行为反映的素养水平。",
+          "importance": 2,
+          "difficulty": 1,
+          "weight": 4.4,
+          "minutes": 30,
+          "prereqs": []
+        },
+        {
+          "chapter": "第8章 体育教师与教研",
+          "title": "体育教研与教学反思",
+          "summary": "能说明集体备课与看课评课的基本流程，判断反思的着眼点是否具体，提出改进教学的可操作措施。",
+          "importance": 1,
+          "difficulty": 2,
+          "weight": 3.5,
+          "minutes": 40,
+          "prereqs": []
+        },
+        {
+          "chapter": "第9章 学校体育管理",
+          "title": "学校体育工作的组织管理",
+          "summary": "能说明学校体育管理体制与各方职责，判断场地器材与安全管理制度的落实要点，指出常见管理漏洞。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5.3,
+          "minutes": 45,
+          "prereqs": []
+        }
+      ]
+    },
+    {
+      "name": "体育心理学",
+      "points": [
+        {
+          "chapter": "第1章 体育心理学概述",
+          "title": "体育心理学的研究对象与任务",
+          "summary": "能说明体育心理学研究人在体育活动中的心理现象，区分它与运动心理学、锻炼心理学的侧重与联系。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 2.7,
+          "minutes": 25,
+          "prereqs": []
+        },
+        {
+          "chapter": "第2章 运动动机",
+          "title": "运动动机的类型与激发",
+          "summary": "能区分内部动机与外部动机，判断运动动机不足的原因，提出目标设置与及时反馈等激发策略。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 7.2,
+          "minutes": 50,
+          "prereqs": []
+        },
+        {
+          "chapter": "第2章 运动动机",
+          "title": "目标设置的原则与效果",
+          "summary": "能说明目标的具体性、难度与反馈对成绩的影响，判断训练目标设置是否合理，提出改进建议。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5.4,
+          "minutes": 45,
+          "prereqs": []
+        },
+        {
+          "chapter": "第3章 归因与自我效能",
+          "title": "运动归因的维度与偏向",
+          "summary": "能按内外源、稳定性与可控性分析归因，判断运动员的归因偏向，说明归因训练对情绪与努力的影响。",
+          "importance": 2,
+          "difficulty": 3,
+          "weight": 6.3,
+          "minutes": 55,
+          "prereqs": []
+        },
+        {
+          "chapter": "第3章 归因与自我效能",
+          "title": "自我效能感的形成途径",
+          "summary": "能说明成败经验、替代经验与言语劝说对自我效能的作用，判断运动情境中效能信念的表现与干预点。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 7.2,
+          "minutes": 50,
+          "prereqs": []
+        },
+        {
+          "chapter": "第4章 唤醒、焦虑与情绪",
+          "title": "唤醒水平与运动表现的关系",
+          "summary": "能说明倒U形假说与驱力理论对唤醒的解释，判断不同项目适宜唤醒水平的差异，提出调节手段。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 8.2,
+          "minutes": 60,
+          "prereqs": []
+        },
+        {
+          "chapter": "第4章 唤醒、焦虑与情绪",
+          "title": "竞赛焦虑的成分与应对",
+          "summary": "能区分认知焦虑与躯体焦虑，判断赛前焦虑的表现与影响，提出放松训练与认知重评等应对方法。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 7.2,
+          "minutes": 50,
+          "prereqs": []
+        },
+        {
+          "chapter": "第5章 注意与心理技能训练",
+          "title": "注意方式与运动情境匹配",
+          "summary": "能按广阔与狭窄、内部与外部划分注意方式，判断不同项目所要求的注意类型，说明注意转移训练。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5.4,
+          "minutes": 45,
+          "prereqs": []
+        },
+        {
+          "chapter": "第5章 注意与心理技能训练",
+          "title": "表象训练的作用与实施",
+          "summary": "能说明表象训练对动作学习与情绪调节的作用，判断表象内容与时机安排是否合理，指出实施要点。",
+          "importance": 2,
+          "difficulty": 3,
+          "weight": 6.3,
+          "minutes": 55,
+          "prereqs": []
+        },
+        {
+          "chapter": "第6章 运动技能学习心理",
+          "title": "运动技能学习的阶段与指导",
+          "summary": "能说明认知、联结与自动化阶段的特征，判断学习者所处阶段，提出相应的示范、反馈与练习安排。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 7.2,
+          "minutes": 50,
+          "prereqs": []
+        },
+        {
+          "chapter": "第6章 运动技能学习心理",
+          "title": "反馈与强化在技能学习中的作用",
+          "summary": "能区分结果反馈与表现反馈，判断反馈频率与时机对学习的影响，说明强化安排与学习动机的关系。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 7.2,
+          "minutes": 50,
+          "prereqs": []
+        },
+        {
+          "chapter": "第7章 团队与领导心理",
+          "title": "团队凝聚力的构成与培养",
+          "summary": "能区分任务凝聚力与社会凝聚力，判断团队氛围的表现，提出角色分工与共同目标等培养措施。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5.4,
+          "minutes": 45,
+          "prereqs": []
+        },
+        {
+          "chapter": "第7章 团队与领导心理",
+          "title": "教练领导行为与队员关系",
+          "summary": "能说明领导行为在训练指导与民主决策上的差异，判断教练行为对队员满意度和努力程度的影响。",
+          "importance": 1,
+          "difficulty": 2,
+          "weight": 3.6,
+          "minutes": 40,
+          "prereqs": []
+        },
+        {
+          "chapter": "第8章 运动中的社会心理",
+          "title": "观众效应与主场优势",
+          "summary": "能说明社会助长与社会惰性的发生条件，判断观众人数与评价对技能发挥的影响，解释主场优势的成因。",
+          "importance": 1,
+          "difficulty": 2,
+          "weight": 3.6,
+          "minutes": 40,
+          "prereqs": []
+        },
+        {
+          "chapter": "第9章 锻炼心理与心理健康",
+          "title": "体育锻炼对心理健康的效益",
+          "summary": "能说明锻炼缓解焦虑与改善情绪的可能机制，判断运动处方在心理健康促进中的适用条件与限度。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5.4,
+          "minutes": 45,
+          "prereqs": []
+        },
+        {
+          "chapter": "第9章 锻炼心理与心理健康",
+          "title": "运动坚持性与锻炼行为促进",
+          "summary": "能说明影响锻炼坚持的个人与环境因素，判断干预策略的着力点，提出提高锻炼依从性的具体做法。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5.4,
+          "minutes": 45,
+          "prereqs": []
+        },
+        {
+          "chapter": "第9章 锻炼心理与心理健康",
+          "title": "运动中的心理疲劳与倦怠",
+          "summary": "能区分心理疲劳与训练倦怠的表现，判断其成因与早期信号，提出负荷调整与心理疏导的应对措施。",
+          "importance": 2,
+          "difficulty": 3,
+          "weight": 6.3,
+          "minutes": 55,
+          "prereqs": []
+        }
+      ]
+    },
+    {
+      "name": "体育保健学",
+      "points": [
+        {
+          "chapter": "第1章 体质与健康评价",
+          "title": "体质与健康的评价指标",
+          "summary": "能说明体质测试的主要方面与健康评价的基本维度，判断指标组合能否反映个体的身体机能状态。",
+          "importance": 2,
+          "difficulty": 1,
+          "weight": 4.2,
+          "minutes": 30,
+          "prereqs": []
+        },
+        {
+          "chapter": "第1章 体质与健康评价",
+          "title": "体格检查与健康分组",
+          "summary": "能说明病史询问与体格检查的要点，判断健康分组的依据，指出各组体育活动的禁忌与注意事项。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 6.7,
+          "minutes": 50,
+          "prereqs": []
+        },
+        {
+          "chapter": "第2章 运动与环境",
+          "title": "运动环境的卫生要求",
+          "summary": "能说明气温、湿度与空气质量对运动的影响，判断场地与室内通风条件是否适宜，提出调整锻炼的安排。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5,
+          "minutes": 40,
+          "prereqs": []
+        },
+        {
+          "chapter": "第2章 运动与环境",
+          "title": "高原与高温环境的运动适应",
+          "summary": "能说明高原低氧与高温高湿环境下的生理反应，判断适应过程中的风险，提出补液与负荷调整措施。",
+          "importance": 2,
+          "difficulty": 3,
+          "weight": 5.9,
+          "minutes": 55,
+          "prereqs": []
+        },
+        {
+          "chapter": "第3章 营养与运动",
+          "title": "运动与三大营养素的需求",
+          "summary": "能说明糖、脂肪与蛋白质在运动中的作用与配比，判断膳食安排是否满足项目特点，指出常见误区。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 6.7,
+          "minutes": 50,
+          "prereqs": []
+        },
+        {
+          "chapter": "第3章 营养与运动",
+          "title": "维生素与无机盐的补充",
+          "summary": "能说明维生素与钙铁等无机盐在运动中的意义，判断缺乏与过量的表现，提出合理补充的基本原则。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5,
+          "minutes": 40,
+          "prereqs": []
+        },
+        {
+          "chapter": "第3章 营养与运动",
+          "title": "运动补液的原则与方法",
+          "summary": "能说明脱水对运动能力的影响，判断补液的时机、温度与糖盐配比，提出大强度运动中的补液方案。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 6.7,
+          "minutes": 50,
+          "prereqs": []
+        },
+        {
+          "chapter": "第4章 儿童少年与女子体育卫生",
+          "title": "儿童少年体育卫生要求",
+          "summary": "能说明儿童少年骨骼与心肺发育的特点，判断体育教学中的负荷与项目限制，提出适宜的活动安排。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 6.7,
+          "minutes": 50,
+          "prereqs": []
+        },
+        {
+          "chapter": "第4章 儿童少年与女子体育卫生",
+          "title": "女子月经期的运动安排",
+          "summary": "能说明月经周期的生理变化，判断经期运动的强度与项目选择，指出需要暂停运动的异常表现。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5,
+          "minutes": 45,
+          "prereqs": []
+        },
+        {
+          "chapter": "第5章 运动性疾病",
+          "title": "运动性腹痛与肌肉痉挛",
+          "summary": "能说明运动中腹痛与肌肉痉挛的常见原因，判断现场处理步骤，提出准备活动与补液等预防措施。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5,
+          "minutes": 45,
+          "prereqs": []
+        },
+        {
+          "chapter": "第5章 运动性疾病",
+          "title": "运动性中暑与溺水的处置",
+          "summary": "能识别中暑与溺水的表现，判断现场急救的顺序与要点，说明降温、控水与心肺复苏之间的衔接。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 7.9,
+          "minutes": 60,
+          "prereqs": []
+        },
+        {
+          "chapter": "第5章 运动性疾病",
+          "title": "过度训练与运动性疲劳",
+          "summary": "能说明过度训练的早期信号与评定指标，判断疲劳程度，提出调整负荷与促进恢复的具体措施。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 6.7,
+          "minutes": 50,
+          "prereqs": []
+        },
+        {
+          "chapter": "第6章 运动损伤",
+          "title": "运动损伤的成因与预防",
+          "summary": "能分析准备不足、技术错误与场地因素等致伤原因，判断预防措施是否到位，提出针对性改进。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 6.7,
+          "minutes": 50,
+          "prereqs": []
+        },
+        {
+          "chapter": "第6章 运动损伤",
+          "title": "闭合性软组织损伤的处理",
+          "summary": "能说明损伤早期的制动、冷敷与加压原则，判断各期的处理重点，指出热敷与按摩的使用时机。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 6.7,
+          "minutes": 55,
+          "prereqs": []
+        },
+        {
+          "chapter": "第6章 运动损伤",
+          "title": "骨折与关节脱位的急救",
+          "summary": "能识别骨折与脱位的表现，判断临时固定的范围与搬运要求，说明开放性损伤的止血与防感染处理。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 7.6,
+          "minutes": 60,
+          "prereqs": []
+        },
+        {
+          "chapter": "第7章 按摩与理疗",
+          "title": "运动按摩的手法与运用",
+          "summary": "能说明推、揉、捏等基本手法的作用，判断按摩在赛前、赛中与恢复期的运用时机与禁忌。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5,
+          "minutes": 45,
+          "prereqs": []
+        },
+        {
+          "chapter": "第7章 按摩与理疗",
+          "title": "常用理疗手段的适应证",
+          "summary": "能说明冷疗、热疗与电疗的作用层次，判断不同损伤阶段适宜的手段，指出使用中的注意事项。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 2.5,
+          "minutes": 30,
+          "prereqs": []
+        }
+      ]
+    }
+  ]
+}

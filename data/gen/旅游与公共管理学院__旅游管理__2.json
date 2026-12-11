@@ -1,0 +1,867 @@
+{
+  "college": "旅游与公共管理学院",
+  "major": "旅游管理",
+  "batch": 2,
+  "courses": [
+    {
+      "name": "市场营销学",
+      "points": [
+        {
+          "chapter": "第1章 市场营销与营销观念",
+          "title": "市场的构成要素与营销核心概念",
+          "summary": "能说出市场由人口、购买力与购买欲望构成，区分需要、欲望与需求，说明交换与关系营销的含义。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 4,
+          "minutes": 30,
+          "prereqs": []
+        },
+        {
+          "chapter": "第1章 市场营销与营销观念",
+          "title": "营销观念演变的五个阶段",
+          "summary": "能按生产观念、产品观念、推销观念、市场营销观念与社会营销观念的顺序，判断某企业行为属于哪一观念。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 4.5,
+          "minutes": 45,
+          "prereqs": [
+            "市场的构成要素与营销核心概念"
+          ]
+        },
+        {
+          "chapter": "第2章 市场营销环境分析",
+          "title": "微观环境与宏观环境的构成",
+          "summary": "能区分供应商、中间商、顾客、竞争者、公众与人口、经济、技术等宏观力量，判断环境带来的机会与威胁。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5,
+          "minutes": 50,
+          "prereqs": []
+        },
+        {
+          "chapter": "第3章 消费者市场与购买行为",
+          "title": "购买行为模式与影响因素",
+          "summary": "能用刺激反应模式说明购买决策的形成，判断文化、社会、个人与心理因素对产品选择的作用方向。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 6.5,
+          "minutes": 75,
+          "prereqs": []
+        },
+        {
+          "chapter": "第3章 消费者市场与购买行为",
+          "title": "消费者购买决策的五个阶段",
+          "summary": "能按确认需要、信息搜集、方案评价、购买决策与购后行为描述过程，判断购后失调的成因与化解办法。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 6,
+          "minutes": 55,
+          "prereqs": [
+            "购买行为模式与影响因素"
+          ]
+        },
+        {
+          "chapter": "第4章 市场细分与目标市场",
+          "title": "市场细分的标准与有效性检验",
+          "summary": "能按地理、人口、心理与行为变量细分市场，用可衡量、可进入、有规模与可区分等标准检验细分是否有效。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 7,
+          "minutes": 80,
+          "prereqs": []
+        },
+        {
+          "chapter": "第4章 市场细分与目标市场",
+          "title": "目标市场选择的三种策略",
+          "summary": "能比较无差异营销、差异性营销与集中性营销在投入、覆盖与风险上的差别，说明选择时需考虑的资源条件。",
+          "importance": 2,
+          "difficulty": 3,
+          "weight": 6,
+          "minutes": 70,
+          "prereqs": [
+            "市场细分的标准与有效性检验"
+          ]
+        },
+        {
+          "chapter": "第4章 市场细分与目标市场",
+          "title": "市场定位的步骤与差异化",
+          "summary": "能按识别优势、选择优势、显示优势的顺序完成定位，判断定位图上的空档是否值得进入以及定位的表达方式。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 6.5,
+          "minutes": 80,
+          "prereqs": [
+            "目标市场选择的三种策略"
+          ]
+        },
+        {
+          "chapter": "第5章 产品策略",
+          "title": "产品整体概念与产品组合",
+          "summary": "能区分核心产品、形式产品与附加产品三个层次，用宽度、长度、深度与关联度描述并调整产品组合。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5,
+          "minutes": 50,
+          "prereqs": []
+        },
+        {
+          "chapter": "第5章 产品策略",
+          "title": "产品生命周期各阶段的策略",
+          "summary": "能判断产品处于投入期、成长期、成熟期还是衰退期，说明各阶段在价格、渠道与促销上的策略差异。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 6.5,
+          "minutes": 75,
+          "prereqs": [
+            "产品整体概念与产品组合"
+          ]
+        },
+        {
+          "chapter": "第5章 产品策略",
+          "title": "新产品开发的程序",
+          "summary": "能按构思、筛选、概念测试、商业分析、试销与商品化的顺序描述开发程序，说明新产品失败的主要原因。",
+          "importance": 1,
+          "difficulty": 2,
+          "weight": 4.5,
+          "minutes": 50,
+          "prereqs": []
+        },
+        {
+          "chapter": "第5章 产品策略",
+          "title": "品牌与包装策略的选择",
+          "summary": "能比较统一品牌、多品牌与品牌延伸策略的利弊，说明包装在保护商品、便利使用与促进销售上的功能。",
+          "importance": 1,
+          "difficulty": 2,
+          "weight": 4.5,
+          "minutes": 45,
+          "prereqs": [
+            "产品整体概念与产品组合"
+          ]
+        },
+        {
+          "chapter": "第6章 定价策略",
+          "title": "影响定价的主要因素",
+          "summary": "能说明成本、需求与竞争对价格区间的约束，判断需求价格弹性大小对提价或降价决策的影响。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 6,
+          "minutes": 55,
+          "prereqs": []
+        },
+        {
+          "chapter": "第6章 定价策略",
+          "title": "定价方法与定价策略",
+          "summary": "能用成本加成、目标收益与认知价值方法定价，判断撇脂定价、渗透定价、折扣定价与心理定价的适用条件。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 7,
+          "minutes": 85,
+          "prereqs": [
+            "影响定价的主要因素"
+          ]
+        },
+        {
+          "chapter": "第7章 分销渠道策略",
+          "title": "分销渠道的层级与宽度",
+          "summary": "能区分直接渠道与间接渠道、渠道长度与渠道宽度，比较密集分销、选择分销与独家分销的适用情形。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5,
+          "minutes": 50,
+          "prereqs": []
+        },
+        {
+          "chapter": "第7章 分销渠道策略",
+          "title": "渠道成员的选择与渠道冲突",
+          "summary": "能说明选择中间商应考虑的市场覆盖、财务能力与配合意愿，判断水平冲突与垂直冲突的成因及化解方式。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 4,
+          "minutes": 40,
+          "prereqs": [
+            "分销渠道的层级与宽度"
+          ]
+        },
+        {
+          "chapter": "第8章 促销策略",
+          "title": "促销组合与整合营销传播",
+          "summary": "能比较广告、人员推销、营业推广与公共关系在覆盖范围与成本上的特征，说明推式与拉式策略的区别。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5,
+          "minutes": 50,
+          "prereqs": []
+        },
+        {
+          "chapter": "第8章 促销策略",
+          "title": "广告媒体选择与效果评价",
+          "summary": "能按覆盖范围、接触频次与千人成本比较媒体，判断广告目标与评价指标是否匹配，说明到达率与频次的权衡。",
+          "importance": 1,
+          "difficulty": 2,
+          "weight": 4,
+          "minutes": 45,
+          "prereqs": [
+            "促销组合与整合营销传播"
+          ]
+        },
+        {
+          "chapter": "第9章 营销组织与控制",
+          "title": "营销组织的形式与营销控制",
+          "summary": "能区分职能型、产品型、地区型与矩阵型营销组织，说明年度计划控制与盈利能力控制的用途。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 3,
+          "minutes": 25,
+          "prereqs": []
+        }
+      ]
+    },
+    {
+      "name": "高等数学",
+      "points": [
+        {
+          "chapter": "第1章 函数与极限",
+          "title": "函数的概念与基本初等函数",
+          "summary": "能判断函数的定义域、奇偶性与单调性，写出复合函数与反函数的表达式并说明其分解与还原方式。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 2.5,
+          "minutes": 30,
+          "prereqs": []
+        },
+        {
+          "chapter": "第1章 函数与极限",
+          "title": "极限的定义与四则运算法则",
+          "summary": "能用四则运算与等价无穷小替换求极限，判断何时需要先通分、有理化或化简再代入求值。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 4.5,
+          "minutes": 50,
+          "prereqs": []
+        },
+        {
+          "chapter": "第1章 函数与极限",
+          "title": "两个重要极限的应用",
+          "summary": "能识别正弦比型与底数趋于一的幂指型两种形式，通过变量替换化为标准形式并求出极限值。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 5,
+          "minutes": 75,
+          "prereqs": [
+            "极限的定义与四则运算法则"
+          ]
+        },
+        {
+          "chapter": "第1章 函数与极限",
+          "title": "无穷小比较与连续性判定",
+          "summary": "能比较无穷小的阶，判断函数在分界点处的连续性与间断点类型，说明闭区间上连续函数的性质。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 4.5,
+          "minutes": 55,
+          "prereqs": [
+            "极限的定义与四则运算法则"
+          ]
+        },
+        {
+          "chapter": "第2章 导数与微分",
+          "title": "导数定义与分段点可导性",
+          "summary": "能用定义求导并判断分段点处的可导性，说明可导与连续的关系以及左右导数存在且相等的条件。",
+          "importance": 1,
+          "difficulty": 2,
+          "weight": 4.5,
+          "minutes": 55,
+          "prereqs": []
+        },
+        {
+          "chapter": "第2章 导数与微分",
+          "title": "复合函数与隐函数的求导",
+          "summary": "能熟练运用链式法则求复合函数导数，用隐函数求导法与对数求导法处理幂指函数与乘积形式。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 5.5,
+          "minutes": 85,
+          "prereqs": [
+            "导数定义与分段点可导性"
+          ]
+        },
+        {
+          "chapter": "第2章 导数与微分",
+          "title": "高阶导数与微分的应用",
+          "summary": "能求二阶及更高阶导数，写出微分形式并用于近似计算，说明微分与函数增量的区别与联系。",
+          "importance": 1,
+          "difficulty": 2,
+          "weight": 4,
+          "minutes": 50,
+          "prereqs": [
+            "复合函数与隐函数的求导"
+          ]
+        },
+        {
+          "chapter": "第3章 微分中值定理与导数应用",
+          "title": "微分中值定理的条件与结论",
+          "summary": "能叙述罗尔定理、拉格朗日中值定理与柯西中值定理的条件与结论，判断给定函数满足哪个定理的前提。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 5,
+          "minutes": 60,
+          "prereqs": []
+        },
+        {
+          "chapter": "第3章 微分中值定理与导数应用",
+          "title": "洛必达法则与未定式极限",
+          "summary": "能判断零比零型与无穷比无穷型未定式，连续使用洛必达法则并说明法则失效时应改用其它方法。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 5,
+          "minutes": 80,
+          "prereqs": [
+            "微分中值定理的条件与结论"
+          ]
+        },
+        {
+          "chapter": "第3章 微分中值定理与导数应用",
+          "title": "函数单调性与极值的判定",
+          "summary": "能用一阶导数符号确定单调区间，求驻点并用二阶导数或符号变化判断极大值与极小值，注意不可导点也可能是极值点。",
+          "importance": 2,
+          "difficulty": 3,
+          "weight": 5,
+          "minutes": 75,
+          "prereqs": [
+            "微分中值定理的条件与结论"
+          ]
+        },
+        {
+          "chapter": "第3章 微分中值定理与导数应用",
+          "title": "闭区间最值与曲线凹凸性",
+          "summary": "能求闭区间上的最大值与最小值并解简单应用最值问题，用二阶导数判断凹凸性与拐点位置。",
+          "importance": 1,
+          "difficulty": 3,
+          "weight": 4.5,
+          "minutes": 70,
+          "prereqs": [
+            "函数单调性与极值的判定"
+          ]
+        },
+        {
+          "chapter": "第4章 不定积分",
+          "title": "不定积分的凑微分换元法",
+          "summary": "能识别第一类换元中的凑微分形式，用第二类换元处理含根式的被积函数并把结果回代为原变量。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 5.5,
+          "minutes": 85,
+          "prereqs": []
+        },
+        {
+          "chapter": "第4章 不定积分",
+          "title": "分部积分法与有理函数积分",
+          "summary": "能按被积函数的类型选择分部积分的先后次序，把有理函数分解为部分分式后逐项积分，并处理循环积分。",
+          "importance": 2,
+          "difficulty": 3,
+          "weight": 5,
+          "minutes": 85,
+          "prereqs": [
+            "不定积分的凑微分换元法"
+          ]
+        },
+        {
+          "chapter": "第5章 定积分及其应用",
+          "title": "变上限积分与牛顿-莱布尼茨公式",
+          "summary": "能用变上限积分求导，按牛顿-莱布尼茨公式计算定积分，处理分段函数与含绝对值的被积函数。",
+          "importance": 2,
+          "difficulty": 3,
+          "weight": 5,
+          "minutes": 80,
+          "prereqs": [
+            "不定积分的凑微分换元法"
+          ]
+        },
+        {
+          "chapter": "第5章 定积分及其应用",
+          "title": "定积分的换元与对称性简化",
+          "summary": "能在换元时同步改变积分上下限，利用奇偶对称性与周期性简化计算，判断整周期上的积分结果。",
+          "importance": 1,
+          "difficulty": 3,
+          "weight": 4.5,
+          "minutes": 70,
+          "prereqs": [
+            "变上限积分与牛顿-莱布尼茨公式"
+          ]
+        },
+        {
+          "chapter": "第5章 定积分及其应用",
+          "title": "定积分求面积与旋转体体积",
+          "summary": "能用定积分求平面图形面积、旋转体体积与弧长，正确选择积分变量并确定上下限，判断是否宜改用极坐标。",
+          "importance": 2,
+          "difficulty": 3,
+          "weight": 5,
+          "minutes": 85,
+          "prereqs": [
+            "定积分的换元与对称性简化"
+          ]
+        },
+        {
+          "chapter": "第6章 多元函数微积分",
+          "title": "偏导数与全微分的计算",
+          "summary": "能求二元函数的偏导数与全微分，判断函数在一点是否可微，说明偏导数存在与可微之间的关系。",
+          "importance": 2,
+          "difficulty": 3,
+          "weight": 5,
+          "minutes": 80,
+          "prereqs": []
+        },
+        {
+          "chapter": "第6章 多元函数微积分",
+          "title": "多元复合函数与隐函数求导",
+          "summary": "能画出变量关系图后按链式法则求多元复合函数的偏导数，用公式法求隐函数的一阶与二阶偏导。",
+          "importance": 2,
+          "difficulty": 3,
+          "weight": 5,
+          "minutes": 85,
+          "prereqs": [
+            "偏导数与全微分的计算"
+          ]
+        },
+        {
+          "chapter": "第6章 多元函数微积分",
+          "title": "二重积分化为累次积分",
+          "summary": "能把二重积分化为累次积分，判断先对哪个变量积分更简便，用极坐标处理圆域与环域上的积分。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 5.5,
+          "minutes": 90,
+          "prereqs": [
+            "偏导数与全微分的计算"
+          ]
+        },
+        {
+          "chapter": "第7章 无穷级数",
+          "title": "正项级数的收敛判别",
+          "summary": "能用比值判别法与比较判别法判断正项级数敛散，识别几何级数与 p 级数的收敛条件并判断交错级数。",
+          "importance": 1,
+          "difficulty": 2,
+          "weight": 4.5,
+          "minutes": 65,
+          "prereqs": []
+        },
+        {
+          "chapter": "第8章 微分方程",
+          "title": "一阶微分方程的求解",
+          "summary": "能识别可分离变量方程、齐次方程与一阶线性方程的标准形式，用常数变易法或积分因子求出通解。",
+          "importance": 2,
+          "difficulty": 3,
+          "weight": 5,
+          "minutes": 80,
+          "prereqs": []
+        }
+      ]
+    },
+    {
+      "name": "旅游学概论",
+      "points": [
+        {
+          "chapter": "第1章 旅游与旅游学的基本概念",
+          "title": "旅游的定义与本质属性",
+          "summary": "能说明旅游是离开惯常环境、停留时间有限且不以谋生为目的的活动，判断某次出行是否构成旅游。",
+          "importance": 2,
+          "difficulty": 1,
+          "weight": 5.5,
+          "minutes": 30,
+          "prereqs": []
+        },
+        {
+          "chapter": "第1章 旅游与旅游学的基本概念",
+          "title": "旅游活动的三个构成要素",
+          "summary": "能说出旅游者、旅游资源与旅游业各自的作用，说明三者相互依存共同构成旅游活动的关系。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 5,
+          "minutes": 30,
+          "prereqs": [
+            "旅游的定义与本质属性"
+          ]
+        },
+        {
+          "chapter": "第1章 旅游与旅游学的基本概念",
+          "title": "旅游活动的类型划分",
+          "summary": "能按出游目的、地域范围与组织形式划分旅游类型，判断观光旅游、度假旅游、商务旅游与专项旅游的差别。",
+          "importance": 1,
+          "difficulty": 2,
+          "weight": 5,
+          "minutes": 40,
+          "prereqs": []
+        },
+        {
+          "chapter": "第2章 旅游活动的历史发展",
+          "title": "古代旅行与现代旅游的差别",
+          "summary": "能说明产业革命后旅游规模扩大的技术与经济条件，比较古代旅行在目的、参与者与规模上的特点。",
+          "importance": 1,
+          "difficulty": 2,
+          "weight": 4,
+          "minutes": 40,
+          "prereqs": []
+        },
+        {
+          "chapter": "第3章 旅游者",
+          "title": "旅游者的界定标准",
+          "summary": "能按离开惯常环境、停留时间与访问目的三项标准判断游客身份，区分一日游游客与过夜旅游者。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 6.5,
+          "minutes": 50,
+          "prereqs": [
+            "旅游活动的三个构成要素"
+          ]
+        },
+        {
+          "chapter": "第3章 旅游者",
+          "title": "影响旅游需求的主要因素",
+          "summary": "能区分收入水平、闲暇时间、交通条件、人口结构与安全状况等因素对出游决策的作用方向与强度。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 6,
+          "minutes": 50,
+          "prereqs": []
+        },
+        {
+          "chapter": "第3章 旅游者",
+          "title": "旅游动机的类型与作用",
+          "summary": "能按消遣、文化、社交、商务与探亲等动机归类，说明动机如何影响目的地选择与活动安排。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5.5,
+          "minutes": 45,
+          "prereqs": [
+            "影响旅游需求的主要因素"
+          ]
+        },
+        {
+          "chapter": "第4章 旅游资源",
+          "title": "旅游资源的分类与特性",
+          "summary": "能按自然与人文两大类划分旅游资源，说明其不可移动性、可替代性与季节性的具体表现。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 6.5,
+          "minutes": 50,
+          "prereqs": []
+        },
+        {
+          "chapter": "第4章 旅游资源",
+          "title": "旅游资源开发的基本原则",
+          "summary": "能说明突出特色、市场导向、保护优先与综合效益四项原则，判断某项开发方案违背了哪一条原则。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5.5,
+          "minutes": 45,
+          "prereqs": [
+            "旅游资源的分类与特性"
+          ]
+        },
+        {
+          "chapter": "第4章 旅游资源",
+          "title": "旅游资源保护与旅游承载力",
+          "summary": "能区分自然风化与人为破坏两种损耗，说明旅游承载力的构成并判断超载时可行的限流与分流手段。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 6.5,
+          "minutes": 70,
+          "prereqs": [
+            "旅游资源开发的基本原则"
+          ]
+        },
+        {
+          "chapter": "第5章 旅游业",
+          "title": "旅游业的构成与产业特征",
+          "summary": "能说明旅行社、饭店、交通与景区在旅游业中的地位，判断旅游业作为综合性、关联性产业的特征。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 6,
+          "minutes": 50,
+          "prereqs": []
+        },
+        {
+          "chapter": "第5章 旅游业",
+          "title": "旅行社的业务与中介职能",
+          "summary": "能区分组团社与接待社的职责，说明旅行社在产品组合、销售与接待服务中承担的中介作用。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5.5,
+          "minutes": 45,
+          "prereqs": [
+            "旅游业的构成与产业特征"
+          ]
+        },
+        {
+          "chapter": "第5章 旅游业",
+          "title": "旅游交通与住宿设施类型",
+          "summary": "能比较航空、铁路、公路与水运在速度、成本与舒适度上的差异，说出住宿设施的主要分类依据。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 3.5,
+          "minutes": 30,
+          "prereqs": [
+            "旅游业的构成与产业特征"
+          ]
+        },
+        {
+          "chapter": "第6章 旅游产品与旅游市场",
+          "title": "旅游产品的构成与特点",
+          "summary": "能说明旅游产品由吸引物、设施与服务综合而成，判断其无形性、不可储存性与生产消费同步性的表现。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 6.5,
+          "minutes": 55,
+          "prereqs": []
+        },
+        {
+          "chapter": "第6章 旅游产品与旅游市场",
+          "title": "旅游市场划分与客流规律",
+          "summary": "能按客源地与目的地划分旅游市场，说明国际客流集中于近距离与高收入地区的规律及影响因素。",
+          "importance": 2,
+          "difficulty": 3,
+          "weight": 5.5,
+          "minutes": 65,
+          "prereqs": [
+            "旅游产品的构成与特点"
+          ]
+        },
+        {
+          "chapter": "第7章 旅游的影响",
+          "title": "旅游对经济的积极与消极影响",
+          "summary": "能说明旅游创汇、就业与乘数效应的作用路径，判断旅游收入漏损与物价上涨等负面影响的成因。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 7,
+          "minutes": 75,
+          "prereqs": []
+        },
+        {
+          "chapter": "第7章 旅游的影响",
+          "title": "旅游的社会文化与环境影响",
+          "summary": "能判断示范效应、文化商品化与生态破坏的具体表现，说明可持续旅游需平衡的经济、社会与环境利益。",
+          "importance": 2,
+          "difficulty": 3,
+          "weight": 6.5,
+          "minutes": 70,
+          "prereqs": [
+            "旅游对经济的积极与消极影响"
+          ]
+        },
+        {
+          "chapter": "第8章 旅游组织与旅游政策",
+          "title": "旅游组织与行业管理手段",
+          "summary": "能区分政府旅游主管部门、行业协会与国际旅游组织的职能，说明法规、标准与规划在行业管理中的作用。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 3.5,
+          "minutes": 30,
+          "prereqs": []
+        }
+      ]
+    },
+    {
+      "name": "旅游接待业",
+      "points": [
+        {
+          "chapter": "第1章 旅游接待业概述",
+          "title": "旅游接待业的构成与特征",
+          "summary": "能说明住宿、餐饮、景区与旅行社接待在接待业中的位置，判断其服务性、综合性与时效性特征。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 4.5,
+          "minutes": 30,
+          "prereqs": []
+        },
+        {
+          "chapter": "第2章 接待服务的基本要求",
+          "title": "接待服务礼仪的基本规范",
+          "summary": "能说明仪容仪表、称呼问候、迎送与电话礼仪的要点，判断接待人员在具体情境中的得体做法。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5.5,
+          "minutes": 45,
+          "prereqs": []
+        },
+        {
+          "chapter": "第2章 接待服务的基本要求",
+          "title": "接待服务流程的基本环节",
+          "summary": "能按预订、迎候、办理、服务、送别与回访的顺序描述流程，指出各环节的关键控制点与交接要求。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 6,
+          "minutes": 50,
+          "prereqs": [
+            "接待服务礼仪的基本规范"
+          ]
+        },
+        {
+          "chapter": "第3章 前厅接待服务",
+          "title": "前厅预订的种类与变更处理",
+          "summary": "能说明预订的种类与确认方式，处理超额预订、取消与变更，判断担保预订与未担保预订的违约责任。",
+          "importance": 2,
+          "difficulty": 3,
+          "weight": 5.5,
+          "minutes": 70,
+          "prereqs": []
+        },
+        {
+          "chapter": "第3章 前厅接待服务",
+          "title": "入住登记与客房分配",
+          "summary": "能说明验证、登记、分房与发卡的先后顺序，判断房态与客情不符时的调整办法与沟通要点。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5.5,
+          "minutes": 55,
+          "prereqs": [
+            "前厅预订的种类与变更处理"
+          ]
+        },
+        {
+          "chapter": "第3章 前厅接待服务",
+          "title": "前厅收银与结账服务",
+          "summary": "能说明押金收取、挂账与快速结账的处理方式，判断账目争议与发票开具环节的风险控制要点。",
+          "importance": 1,
+          "difficulty": 3,
+          "weight": 4.5,
+          "minutes": 65,
+          "prereqs": [
+            "入住登记与客房分配"
+          ]
+        },
+        {
+          "chapter": "第4章 客房接待服务",
+          "title": "客房清洁作业规范",
+          "summary": "能按进房、整理、清洁、检查与离房的顺序作业，说明不同房态对应的清洁标准与客用品补充要求。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 6.5,
+          "minutes": 55,
+          "prereqs": []
+        },
+        {
+          "chapter": "第4章 客房接待服务",
+          "title": "客房服务与布草管理",
+          "summary": "能说明客用品配置、布草收发与盘点流程，判断遗留物品登记、借物服务与洗衣服务的处理规范。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5.5,
+          "minutes": 45,
+          "prereqs": [
+            "客房清洁作业规范"
+          ]
+        },
+        {
+          "chapter": "第5章 餐饮接待服务",
+          "title": "餐饮服务方式与摆台要求",
+          "summary": "能区分中餐共餐、西餐分餐与自助餐的服务方式，说明摆台、上菜、斟酒与撤盘的次序要求。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 6,
+          "minutes": 50,
+          "prereqs": []
+        },
+        {
+          "chapter": "第5章 餐饮接待服务",
+          "title": "菜单设计与出品质量控制",
+          "summary": "能说明菜单结构对成本与销售的作用，判断标准菜谱、成本卡与出品检查在质量控制中的具体用途。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5,
+          "minutes": 45,
+          "prereqs": [
+            "餐饮服务方式与摆台要求"
+          ]
+        },
+        {
+          "chapter": "第5章 餐饮接待服务",
+          "title": "餐饮成本与毛利率核算",
+          "summary": "能计算食品成本率与毛利率，用标准成本与实际成本的差额查找差异来源并判断成本控制的重点环节。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 6.5,
+          "minutes": 75,
+          "prereqs": [
+            "菜单设计与出品质量控制"
+          ]
+        },
+        {
+          "chapter": "第6章 导游与景区接待",
+          "title": "导游接待服务程序",
+          "summary": "能按接站、途中讲解、入住、游览与送站的顺序提供服务，判断各阶段应核对的单据、人数与时间节点。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 6.5,
+          "minutes": 55,
+          "prereqs": []
+        },
+        {
+          "chapter": "第6章 导游与景区接待",
+          "title": "景区接待与客流组织",
+          "summary": "能说明验票、导览、排队与疏散的组织方式，判断高峰时段分流、限流与预约措施的实施要点。",
+          "importance": 1,
+          "difficulty": 2,
+          "weight": 5,
+          "minutes": 45,
+          "prereqs": [
+            "导游接待服务程序"
+          ]
+        },
+        {
+          "chapter": "第7章 接待服务质量管理",
+          "title": "服务质量标准与差距分析",
+          "summary": "能说明服务规范、服务承诺与顾客感知质量的关系，用差距模型判断质量问题产生在哪个环节。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 6.5,
+          "minutes": 70,
+          "prereqs": []
+        },
+        {
+          "chapter": "第7章 接待服务质量管理",
+          "title": "顾客投诉处理与满意度挽回",
+          "summary": "能按倾听、致歉、分析、解决与回访的步骤处理投诉，判断补偿方案与授权额度对挽回顾客的作用。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 6.5,
+          "minutes": 70,
+          "prereqs": [
+            "服务质量标准与差距分析"
+          ]
+        },
+        {
+          "chapter": "第8章 接待业安全与应急",
+          "title": "接待业安全管理要点",
+          "summary": "能说明消防、食品、治安与设施设备四类安全的检查要点，判断隐患整改的优先顺序与责任分工。",
+          "importance": 1,
+          "difficulty": 2,
+          "weight": 5,
+          "minutes": 45,
+          "prereqs": []
+        },
+        {
+          "chapter": "第8章 接待业安全与应急",
+          "title": "突发事件的应急处置流程",
+          "summary": "能按预警、报告、处置与善后描述应急流程，判断火灾、食物中毒与客人突发伤病时各自的处置要点。",
+          "importance": 2,
+          "difficulty": 3,
+          "weight": 6,
+          "minutes": 65,
+          "prereqs": [
+            "接待业安全管理要点"
+          ]
+        },
+        {
+          "chapter": "第9章 接待业信息化管理",
+          "title": "接待业信息系统与客户档案",
+          "summary": "能说明预订系统、房态管理与客户档案的功能，判断信息化工具在提高服务效率与复购率上的作用。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 3.5,
+          "minutes": 25,
+          "prereqs": []
+        }
+      ]
+    }
+  ]
+}

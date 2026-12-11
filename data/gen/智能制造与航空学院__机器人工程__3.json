@@ -1,0 +1,395 @@
+{
+  "college": "智能制造与航空学院",
+  "major": "机器人工程",
+  "batch": 3,
+  "courses": [
+    {
+      "name": "机器人控制技术",
+      "points": [
+        {
+          "chapter": "第1章 控制系统概述",
+          "title": "机器人控制系统的分层结构",
+          "summary": "能说清任务规划、运动控制与伺服驱动三个层次的分工，判断给定功能应当由哪一层完成并说明理由。",
+          "importance": 2,
+          "difficulty": 1,
+          "weight": 6,
+          "minutes": 32,
+          "prereqs": []
+        },
+        {
+          "chapter": "第1章 控制系统概述",
+          "title": "开环与闭环控制的性能对比",
+          "summary": "能比较开环与闭环在抗扰能力、稳态精度与实现代价上的差别，判断给定场合是否有必要采用闭环。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 4.8,
+          "minutes": 28,
+          "prereqs": [
+            "机器人控制系统的分层结构"
+          ]
+        },
+        {
+          "chapter": "第1章 控制系统概述",
+          "title": "关节伺服系统的组成环节",
+          "summary": "能画出控制器、驱动器、电机与反馈元件组成的闭环链路，说明各环节输入输出量的物理含义与量纲。",
+          "importance": 2,
+          "difficulty": 1,
+          "weight": 6,
+          "minutes": 35,
+          "prereqs": [
+            "机器人控制系统的分层结构"
+          ]
+        },
+        {
+          "chapter": "第2章 机器人动力学建模",
+          "title": "刚体动力学方程的一般形式",
+          "summary": "能写出含惯性项、科氏项与重力项的动力学方程，说明各矩阵的维数与对称正定性质所反映的物理约束。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 7.1,
+          "minutes": 75,
+          "prereqs": []
+        },
+        {
+          "chapter": "第2章 机器人动力学建模",
+          "title": "惯性矩阵与科氏项的性质",
+          "summary": "能说明惯性矩阵对称正定与有界性的含义，判断科氏项在低速运动时可忽略的条件与近似带来的误差。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 6,
+          "minutes": 62,
+          "prereqs": [
+            "刚体动力学方程的一般形式"
+          ]
+        },
+        {
+          "chapter": "第2章 机器人动力学建模",
+          "title": "单连杆与双连杆动力学建模",
+          "summary": "能对单连杆与平面双连杆完整写出动能、势能与力矩方程，并核对各项在特定姿态下的取值是否合理。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 7.1,
+          "minutes": 75,
+          "prereqs": [
+            "刚体动力学方程的一般形式"
+          ]
+        },
+        {
+          "chapter": "第3章 关节伺服控制",
+          "title": "直流伺服电机的传递函数",
+          "summary": "能由电枢回路方程与转矩方程消去中间量，得到电压到转速的传递函数，并说明机电时间常数的来源。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 7.1,
+          "minutes": 60,
+          "prereqs": [
+            "关节伺服系统的组成环节"
+          ]
+        },
+        {
+          "chapter": "第3章 关节伺服控制",
+          "title": "关节位置环与速度环设计",
+          "summary": "能按内环快外环慢的原则配置双环结构，说明速度反馈对阻尼的提升，并判断带宽不匹配引起的振荡。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 8.2,
+          "minutes": 80,
+          "prereqs": [
+            "直流伺服电机的传递函数"
+          ]
+        },
+        {
+          "chapter": "第3章 关节伺服控制",
+          "title": "PID参数的整定方法",
+          "summary": "能按阶跃响应判断比例、积分、微分参数偏大或偏小，说明积分饱和与微分噪声的抑制办法。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 7.1,
+          "minutes": 60,
+          "prereqs": [
+            "关节位置环与速度环设计"
+          ]
+        },
+        {
+          "chapter": "第4章 位置控制与力控制",
+          "title": "计算力矩控制律的推导",
+          "summary": "能写出以动力学模型为基础的补偿控制律，说明它把非线性系统化为线性系统的思路与建模误差的影响。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 8.2,
+          "minutes": 85,
+          "prereqs": [
+            "惯性矩阵与科氏项的性质"
+          ]
+        },
+        {
+          "chapter": "第4章 位置控制与力控制",
+          "title": "阻抗控制与导纳控制",
+          "summary": "能说明二者在因果性上的差别与适用对象，判断给定期望刚度下机器人应当表现出怎样的位姿响应。",
+          "importance": 2,
+          "difficulty": 3,
+          "weight": 6,
+          "minutes": 64,
+          "prereqs": [
+            "计算力矩控制律的推导"
+          ]
+        },
+        {
+          "chapter": "第4章 位置控制与力控制",
+          "title": "力与位置混合控制的实现",
+          "summary": "能按任务拆出受约束与自由方向并分别施加力控与位控，说明选择矩阵的作用与约束切换的处理。",
+          "importance": 1,
+          "difficulty": 2,
+          "weight": 6,
+          "minutes": 60,
+          "prereqs": [
+            "阻抗控制与导纳控制"
+          ]
+        },
+        {
+          "chapter": "第5章 先进控制方法",
+          "title": "滑模变结构控制的基本思想",
+          "summary": "能说明滑模面设计与趋近律的作用，判断系统到达滑模面后的不变性以及抖振产生的原因与削弱手段。",
+          "importance": 2,
+          "difficulty": 3,
+          "weight": 6,
+          "minutes": 65,
+          "prereqs": [
+            "计算力矩控制律的推导"
+          ]
+        },
+        {
+          "chapter": "第5章 先进控制方法",
+          "title": "自适应与迭代学习控制",
+          "summary": "能说明参数自适应律的调整依据与迭代学习按重复轨迹修正的机制，判断二者各自适用的任务特征。",
+          "importance": 1,
+          "difficulty": 2,
+          "weight": 6,
+          "minutes": 60,
+          "prereqs": [
+            "滑模变结构控制的基本思想"
+          ]
+        },
+        {
+          "chapter": "第6章 控制系统实现",
+          "title": "控制器的硬件与实时性要求",
+          "summary": "能说明控制周期、抖动与通信延迟对稳定性的影响，判断给定实时性指标下应选择何种硬件方案。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 4.8,
+          "minutes": 45,
+          "prereqs": [
+            "关节位置环与速度环设计"
+          ]
+        },
+        {
+          "chapter": "第6章 控制系统实现",
+          "title": "控制算法的仿真与实验验证",
+          "summary": "能按模型仿真、半实物联调到整机实验的次序验证算法，说明仿真与实测偏差的常见来源与排查顺序。",
+          "importance": 1,
+          "difficulty": 2,
+          "weight": 3.6,
+          "minutes": 42,
+          "prereqs": [
+            "控制器的硬件与实时性要求"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "机器人集成技术",
+      "points": [
+        {
+          "chapter": "第1章 系统集成概述",
+          "title": "集成项目的实施流程",
+          "summary": "能按需求分析、方案设计、制造装配、调试交付的顺序排出项目阶段，说明各阶段的输入输出与评审节点。",
+          "importance": 2,
+          "difficulty": 1,
+          "weight": 6.3,
+          "minutes": 32,
+          "prereqs": []
+        },
+        {
+          "chapter": "第1章 系统集成概述",
+          "title": "集成方案的选型依据",
+          "summary": "能按工件特征、节拍要求与投资规模权衡机器人型号与工位形式，判断给定方案在可行性上的短板。",
+          "importance": 2,
+          "difficulty": 1,
+          "weight": 5,
+          "minutes": 35,
+          "prereqs": [
+            "集成项目的实施流程"
+          ]
+        },
+        {
+          "chapter": "第1章 系统集成概述",
+          "title": "节拍与产能的估算方法",
+          "summary": "能把取放、搬运与工艺时间逐段累加得到单件节拍，判断瓶颈工步位置并说明提高产能的可行途径。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 7.4,
+          "minutes": 70,
+          "prereqs": [
+            "集成项目的实施流程"
+          ]
+        },
+        {
+          "chapter": "第2章 末端执行器与工装设计",
+          "title": "夹爪类型与夹持力设计",
+          "summary": "能按工件材质与形状选择平行、角形或吸附式夹爪，估算所需夹持力并判断工件是否会滑移或压伤。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 7.4,
+          "minutes": 55,
+          "prereqs": [
+            "集成方案的选型依据"
+          ]
+        },
+        {
+          "chapter": "第2章 末端执行器与工装设计",
+          "title": "快换装置与工具坐标系",
+          "summary": "能说明快换盘重复定位精度的意义，标定工具坐标系并判断换装后示教点发生偏移的处理办法。",
+          "importance": 1,
+          "difficulty": 2,
+          "weight": 5,
+          "minutes": 48,
+          "prereqs": [
+            "夹爪类型与夹持力设计"
+          ]
+        },
+        {
+          "chapter": "第2章 末端执行器与工装设计",
+          "title": "工装夹具的定位与夹紧",
+          "summary": "能按六点定位原理判断自由度被限制的情况，说明过定位与欠定位的后果以及夹紧力作用点的选择。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 6.3,
+          "minutes": 50,
+          "prereqs": [
+            "夹爪类型与夹持力设计"
+          ]
+        },
+        {
+          "chapter": "第3章 工作站布局设计",
+          "title": "工作范围与可达性校核",
+          "summary": "能按机器人工作空间图核对待取放点位是否可达，判断姿态约束与奇异区对布局的限制并要求调整方案。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 7.4,
+          "minutes": 75,
+          "prereqs": [
+            "节拍与产能的估算方法"
+          ]
+        },
+        {
+          "chapter": "第3章 工作站布局设计",
+          "title": "安全防护与围栏布置",
+          "summary": "能按危险区域划分确定围栏、光幕与安全门的位置，说明安全距离与停止时间的对应关系。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 6.3,
+          "minutes": 50,
+          "prereqs": [
+            "工作范围与可达性校核"
+          ]
+        },
+        {
+          "chapter": "第3章 工作站布局设计",
+          "title": "人机协作工位的设计要点",
+          "summary": "能说明协作机器人在速度与力限制上的约束，判断人机共处工位在布局与节拍分配上的注意事项。",
+          "importance": 1,
+          "difficulty": 2,
+          "weight": 5,
+          "minutes": 45,
+          "prereqs": [
+            "安全防护与围栏布置"
+          ]
+        },
+        {
+          "chapter": "第4章 外围设备与接口技术",
+          "title": "气动与电气回路的接口设计",
+          "summary": "能按动作顺序设计电磁阀与检测元件的回路，说明信号交接的时序配合，并判断误动作的接线原因。",
+          "importance": 1,
+          "difficulty": 2,
+          "weight": 6.3,
+          "minutes": 50,
+          "prereqs": [
+            "快换装置与工具坐标系"
+          ]
+        },
+        {
+          "chapter": "第4章 外围设备与接口技术",
+          "title": "视觉与力觉传感器的集成",
+          "summary": "能说明相机与力传感器接入控制系统的通信方式，安排触发与结果回传的时序，判断数据延迟的影响。",
+          "importance": 2,
+          "difficulty": 3,
+          "weight": 6.3,
+          "minutes": 65,
+          "prereqs": [
+            "气动与电气回路的接口设计"
+          ]
+        },
+        {
+          "chapter": "第4章 外围设备与接口技术",
+          "title": "PLC与机器人的信号交互",
+          "summary": "能按握手方式设计交互信号，说明等待与应答位的设置，并判断信号竞争与丢失造成的停机原因。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 7.4,
+          "minutes": 70,
+          "prereqs": [
+            "气动与电气回路的接口设计"
+          ]
+        },
+        {
+          "chapter": "第5章 机器人编程与通信",
+          "title": "现场总线与通信协议选择",
+          "summary": "能比较现场总线与工业以太网在实时性、布线成本上的差别，按设备数量与节拍要求选择通信方案。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 6.3,
+          "minutes": 50,
+          "prereqs": [
+            "PLC与机器人的信号交互"
+          ]
+        },
+        {
+          "chapter": "第5章 机器人编程与通信",
+          "title": "机器人程序的模块化组织",
+          "summary": "能按工位与工艺把程序拆成主程序与子程序，说明参数传递与中断处理的写法，判断程序复用的条件。",
+          "importance": 2,
+          "difficulty": 3,
+          "weight": 6.3,
+          "minutes": 62,
+          "prereqs": [
+            "PLC与机器人的信号交互"
+          ]
+        },
+        {
+          "chapter": "第6章 调试与验收",
+          "title": "联机调试的步骤与故障定位",
+          "summary": "能按单机调试、联动空跑、带料试运行的顺序推进，用分段屏蔽法定位故障并逐条记录处理过程与结果。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 7.5,
+          "minutes": 58,
+          "prereqs": [
+            "机器人程序的模块化组织"
+          ]
+        },
+        {
+          "chapter": "第6章 调试与验收",
+          "title": "集成系统的验收指标与文档",
+          "summary": "能列出节拍、重复定位精度与合格率等验收项，说明交付文档应包含的内容与整改闭环的要求。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 3.8,
+          "minutes": 26,
+          "prereqs": [
+            "联机调试的步骤与故障定位"
+          ]
+        }
+      ]
+    }
+  ]
+}

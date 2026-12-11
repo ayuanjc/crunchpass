@@ -1,0 +1,804 @@
+{
+  "college": "生命科学学院",
+  "major": "化学工程与工艺",
+  "batch": 2,
+  "courses": [
+    {
+      "name": "化工设计基础",
+      "points": [
+        {
+          "chapter": "第1章 化工设计的程序与内容",
+          "title": "化工设计的阶段划分与设计文件",
+          "summary": "能区分机会研究、可行性研究、初步设计与施工图设计的深度差异，判断各阶段应交付的设计文件与图纸。",
+          "importance": 2,
+          "difficulty": 1,
+          "weight": 5,
+          "minutes": 27,
+          "prereqs": []
+        },
+        {
+          "chapter": "第1章 化工设计的程序与内容",
+          "title": "厂址选择与总图布置原则",
+          "summary": "能按原料、市场、运输与环保条件比较厂址，判断总图分区、消防通道与安全间距的布置要求。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 3.1,
+          "minutes": 25,
+          "prereqs": []
+        },
+        {
+          "chapter": "第2章 工艺流程设计与物料衡算",
+          "title": "工艺流程方案的比较与确定",
+          "summary": "能列出候选流程并按转化率、能耗与设备投资逐项比较，判断方案取舍的主要矛盾与决定依据。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 7.5,
+          "minutes": 91,
+          "prereqs": []
+        },
+        {
+          "chapter": "第2章 工艺流程设计与物料衡算",
+          "title": "物料衡算的基本方法与步骤",
+          "summary": "能划定衡算体系与计算基准，列单元与总物料衡算表，判断关键组分、惰性组分与循环量的处理方式。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 8,
+          "minutes": 92,
+          "prereqs": []
+        },
+        {
+          "chapter": "第2章 工艺流程设计与物料衡算",
+          "title": "带循环与排放流程的物料衡算",
+          "summary": "能对含循环与弛放的流程列方程组求解，判断循环比与弛放率对总收率及原料单耗的影响幅度。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 8.6,
+          "minutes": 94,
+          "prereqs": [
+            "物料衡算的基本方法与步骤"
+          ]
+        },
+        {
+          "chapter": "第3章 能量衡算与设备工艺计算",
+          "title": "能量衡算与公用工程消耗",
+          "summary": "能列热量衡算表并折算蒸汽、冷却水与电的消耗，判断热集成后公用工程量与操作费用的下降幅度。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 8.1,
+          "minutes": 92,
+          "prereqs": [
+            "物料衡算的基本方法与步骤"
+          ]
+        },
+        {
+          "chapter": "第3章 能量衡算与设备工艺计算",
+          "title": "反应器的工艺计算与选型",
+          "summary": "能由动力学与产量要求算反应器容积与换热面积，判断反应器型式、台数与操作条件的确定依据。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 7.5,
+          "minutes": 91,
+          "prereqs": [
+            "能量衡算与公用工程消耗"
+          ]
+        },
+        {
+          "chapter": "第3章 能量衡算与设备工艺计算",
+          "title": "精馏塔的工艺计算与选型",
+          "summary": "能确定理论板数、回流比与实际板数，判断塔径、塔高以及塔板或填料型式的选择依据与裕量。",
+          "importance": 2,
+          "difficulty": 3,
+          "weight": 6.2,
+          "minutes": 88,
+          "prereqs": [
+            "能量衡算与公用工程消耗"
+          ]
+        },
+        {
+          "chapter": "第3章 能量衡算与设备工艺计算",
+          "title": "换热器与泵的选型计算",
+          "summary": "能由热负荷与流量算换热面积和泵的流量、扬程，判断选型时裕量、材质与压降之间的权衡。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5,
+          "minutes": 56,
+          "prereqs": [
+            "能量衡算与公用工程消耗"
+          ]
+        },
+        {
+          "chapter": "第4章 车间布置与管道设计",
+          "title": "管道尺寸与阻力核算",
+          "summary": "能按经济流速定管径，核算管路阻力与所需压头，判断管径放大对操作费与投资的影响关系。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5,
+          "minutes": 56,
+          "prereqs": []
+        },
+        {
+          "chapter": "第4章 车间布置与管道设计",
+          "title": "车间设备布置的原则",
+          "summary": "能按流程顺序、操作与检修空间布置设备，判断竖向布置、操作通道与防火间距的取舍理由。",
+          "importance": 2,
+          "difficulty": 1,
+          "weight": 3.7,
+          "minutes": 26,
+          "prereqs": []
+        },
+        {
+          "chapter": "第4章 车间布置与管道设计",
+          "title": "管道布置与管道等级",
+          "summary": "能按介质性质与温压条件确定管道等级与材质，判断坡度、热补偿与支吊架的设置要求与安装位置。",
+          "importance": 1,
+          "difficulty": 2,
+          "weight": 3.7,
+          "minutes": 54,
+          "prereqs": []
+        },
+        {
+          "chapter": "第5章 技术经济分析与安全环保",
+          "title": "投资估算与成本构成",
+          "summary": "能划分设备、安装、土建与其他费用估算投资，判断固定成本与可变成本的构成比例与影响因素。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5,
+          "minutes": 56,
+          "prereqs": []
+        },
+        {
+          "chapter": "第5章 技术经济分析与安全环保",
+          "title": "技术经济指标与方案比选",
+          "summary": "能算投资回收期、净现值与内部收益率，判断多方案比选时各指标结论不一致的取舍原则。",
+          "importance": 2,
+          "difficulty": 3,
+          "weight": 6.8,
+          "minutes": 89,
+          "prereqs": [
+            "投资估算与成本构成"
+          ]
+        },
+        {
+          "chapter": "第5章 技术经济分析与安全环保",
+          "title": "安全与环保设施的设计要求",
+          "summary": "能识别装置的危险与污染环节，判断安全阀、放空系统、围堰与污水处理设施的设计要求。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5,
+          "minutes": 56,
+          "prereqs": []
+        },
+        {
+          "chapter": "第6章 设计文件编制与图纸",
+          "title": "工艺流程图与设备布置图的绘制",
+          "summary": "能按图例绘制流程框图与设备布置草图，判断图面表达是否满足施工、审查与操作使用的深度要求。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5.6,
+          "minutes": 56,
+          "prereqs": []
+        },
+        {
+          "chapter": "第6章 设计文件编制与图纸",
+          "title": "设计说明书的编写与校核",
+          "summary": "能按工艺、设备、公用工程分章编写说明书，判断物料与热量数据一致性、图与表对应的校核检查点。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 3.1,
+          "minutes": 25,
+          "prereqs": []
+        },
+        {
+          "chapter": "第6章 设计文件编制与图纸",
+          "title": "设计中的标准规范选用",
+          "summary": "能按压力、介质与使用场合检索并引用相应设计规范，判断规范与业主要求冲突时的处理顺序。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 3.1,
+          "minutes": 25,
+          "prereqs": []
+        }
+      ]
+    },
+    {
+      "name": "化工过程分析与合成",
+      "points": [
+        {
+          "chapter": "第1章 化工过程系统与模型化",
+          "title": "过程系统的结构与模型表达",
+          "summary": "能画过程系统的节点与流股连接图，判断单元模型、流股变量与信息流的传递方向及层次。",
+          "importance": 2,
+          "difficulty": 1,
+          "weight": 5.2,
+          "minutes": 27,
+          "prereqs": []
+        },
+        {
+          "chapter": "第2章 过程系统的自由度与序贯求解",
+          "title": "自由度分析与变量设定",
+          "summary": "能按单元与全系统算自由度，判断需给定的设计变量数目，找出变量给定不当造成的矛盾。",
+          "importance": 3,
+          "difficulty": 1,
+          "weight": 6.5,
+          "minutes": 29,
+          "prereqs": []
+        },
+        {
+          "chapter": "第2章 过程系统的自由度与序贯求解",
+          "title": "序贯模块法与联立方程法",
+          "summary": "能说明两种求解策略的计算顺序与存储要求，判断流程规模与回路数目对方法选择的影响。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 7,
+          "minutes": 59,
+          "prereqs": [
+            "自由度分析与变量设定"
+          ]
+        },
+        {
+          "chapter": "第2章 过程系统的自由度与序贯求解",
+          "title": "断裂与收敛策略的选择",
+          "summary": "能选断裂流股使回路断开，判断直接迭代、威格斯坦法与牛顿法的收敛快慢、稳定性与适用场合。",
+          "importance": 2,
+          "difficulty": 3,
+          "weight": 7,
+          "minutes": 90,
+          "prereqs": [
+            "序贯模块法与联立方程法"
+          ]
+        },
+        {
+          "chapter": "第3章 换热网络合成",
+          "title": "换热网络的夹点确定",
+          "summary": "能画冷热复合曲线并平移定出夹点温度，判断最小传热温差对公用工程用量与投资的影响。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 7.6,
+          "minutes": 59,
+          "prereqs": []
+        },
+        {
+          "chapter": "第3章 换热网络合成",
+          "title": "最小公用工程用量与夹点原则",
+          "summary": "能由问题表格法算最小加热与冷却公用工程量，判断夹点处不得跨传热等原则对网络设计的约束。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 8.3,
+          "minutes": 93,
+          "prereqs": [
+            "换热网络的夹点确定"
+          ]
+        },
+        {
+          "chapter": "第3章 换热网络合成",
+          "title": "换热网络匹配与流股分支",
+          "summary": "能按夹点原则做冷热流股匹配并处理分支，判断换热单元数目、投资与可操作性之间的权衡。",
+          "importance": 2,
+          "difficulty": 3,
+          "weight": 6.5,
+          "minutes": 88,
+          "prereqs": [
+            "最小公用工程用量与夹点原则"
+          ]
+        },
+        {
+          "chapter": "第4章 分离序列合成",
+          "title": "分离序列的合成规则",
+          "summary": "能按组分挥发度排序生成分离序列，判断序列数目随组分数增长的速度与常用优选规则的含义。",
+          "importance": 3,
+          "difficulty": 1,
+          "weight": 5.8,
+          "minutes": 28,
+          "prereqs": []
+        },
+        {
+          "chapter": "第4章 分离序列合成",
+          "title": "精馏序列的能耗比较",
+          "summary": "能比较直接序列与间接序列的再沸与冷凝负荷，判断难分离组分位置对序列优劣的影响程度。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5.2,
+          "minutes": 56,
+          "prereqs": [
+            "分离序列的合成规则"
+          ]
+        },
+        {
+          "chapter": "第4章 分离序列合成",
+          "title": "共沸与萃取精馏的流程组织",
+          "summary": "能判断共沸物系能否用普通精馏分开，选用萃取精馏或变压精馏并说明溶剂回收的流程安排。",
+          "importance": 2,
+          "difficulty": 3,
+          "weight": 5.2,
+          "minutes": 85,
+          "prereqs": [
+            "分离序列的合成规则"
+          ]
+        },
+        {
+          "chapter": "第5章 反应器网络合成",
+          "title": "反应器网络的合成原则",
+          "summary": "能按反应与混合的几何表示构造反应器网络，判断返混、浓度分布与温度序列对收率的影响。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5.2,
+          "minutes": 56,
+          "prereqs": []
+        },
+        {
+          "chapter": "第6章 过程集成与优化",
+          "title": "过程集成的质量与能量交换",
+          "summary": "能识别质量交换网络与能量集成的机会，判断水网络、氢网络的最小新鲜资源用量与改造顺序。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 3.9,
+          "minutes": 26,
+          "prereqs": []
+        },
+        {
+          "chapter": "第6章 过程集成与优化",
+          "title": "过程模拟软件的建模步骤",
+          "summary": "能按选组分、选物性方法、搭流程、设变量、收敛的顺序建模，判断物性方法选择对结果的影响。",
+          "importance": 2,
+          "difficulty": 1,
+          "weight": 5.2,
+          "minutes": 27,
+          "prereqs": []
+        },
+        {
+          "chapter": "第6章 过程集成与优化",
+          "title": "模拟结果的收敛判断与校核",
+          "summary": "能读收敛报告与物料平衡表，判断结果不收敛或平衡失配的常见原因，并给出参数调整的先后顺序。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5.2,
+          "minutes": 56,
+          "prereqs": [
+            "过程模拟软件的建模步骤"
+          ]
+        },
+        {
+          "chapter": "第6章 过程集成与优化",
+          "title": "过程优化目标与决策变量",
+          "summary": "能写出以年度总费用为目标的目标函数，判断决策变量、约束条件与灵敏度分析的设定方式。",
+          "importance": 2,
+          "difficulty": 3,
+          "weight": 6.5,
+          "minutes": 88,
+          "prereqs": [
+            "过程模拟软件的建模步骤"
+          ]
+        },
+        {
+          "chapter": "第6章 过程集成与优化",
+          "title": "热集成与公用工程系统优化",
+          "summary": "能安排蒸汽等级与透平布置，判断热电联产、余热锅炉与蒸汽匹配对全厂能耗的改善程度。",
+          "importance": 1,
+          "difficulty": 2,
+          "weight": 3.9,
+          "minutes": 54,
+          "prereqs": [
+            "换热网络的夹点确定"
+          ]
+        },
+        {
+          "chapter": "第6章 过程集成与优化",
+          "title": "过程流程的柔性分析",
+          "summary": "能识别操作波动与设备能力限制，判断流程在负荷变化与原料变更下的弹性区间与瓶颈位置。",
+          "importance": 1,
+          "difficulty": 3,
+          "weight": 5.8,
+          "minutes": 87,
+          "prereqs": []
+        }
+      ]
+    },
+    {
+      "name": "化工环保与安全",
+      "points": [
+        {
+          "chapter": "第1章 化工污染与环境保护",
+          "title": "化工污染物的来源与特征",
+          "summary": "能按工序指认废气、废水、废渣与噪声的来源，判断各污染物的毒性、浓度与排放波动特征。",
+          "importance": 2,
+          "difficulty": 1,
+          "weight": 5,
+          "minutes": 27,
+          "prereqs": []
+        },
+        {
+          "chapter": "第1章 化工污染与环境保护",
+          "title": "环境标准与排放指标的应用",
+          "summary": "能查排放标准确定限值与监测口径，判断达标判定中折算浓度、基准排水量与监测频次的用法。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 3.1,
+          "minutes": 25,
+          "prereqs": [
+            "化工污染物的来源与特征"
+          ]
+        },
+        {
+          "chapter": "第2章 化工废水处理",
+          "title": "废水的水质指标与可生化性",
+          "summary": "能读化学需氧量、生化需氧量与悬浮物指标，判断废水可生化性与毒性对处理工艺选择的影响。",
+          "importance": 2,
+          "difficulty": 1,
+          "weight": 6.2,
+          "minutes": 28,
+          "prereqs": []
+        },
+        {
+          "chapter": "第2章 化工废水处理",
+          "title": "混凝沉淀与气浮的处理条件",
+          "summary": "能判断投药量、酸碱度与搅拌条件对絮体形成的影响，选用沉淀或气浮分离悬浮物与油类。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5.6,
+          "minutes": 56,
+          "prereqs": []
+        },
+        {
+          "chapter": "第2章 化工废水处理",
+          "title": "活性污泥法的运行控制",
+          "summary": "能判断污泥负荷、溶解氧与回流比对处理效果的影响，识别污泥膨胀与泡沫的成因与对策。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 8.2,
+          "minutes": 93,
+          "prereqs": [
+            "废水的水质指标与可生化性"
+          ]
+        },
+        {
+          "chapter": "第2章 化工废水处理",
+          "title": "厌氧生物处理与污泥处置",
+          "summary": "能说明水解酸化与产甲烷阶段的划分，判断厌氧工艺的启动条件与污泥脱水、处置的路径。",
+          "importance": 2,
+          "difficulty": 3,
+          "weight": 6.2,
+          "minutes": 88,
+          "prereqs": [
+            "废水的水质指标与可生化性"
+          ]
+        },
+        {
+          "chapter": "第3章 化工废气与废渣治理",
+          "title": "废气吸收与吸附净化的选择",
+          "summary": "能按污染物溶解度、浓度与风量选择吸收或吸附，判断吸收剂再生与吸附剂更换的操作条件。",
+          "importance": 2,
+          "difficulty": 1,
+          "weight": 5.6,
+          "minutes": 28,
+          "prereqs": []
+        },
+        {
+          "chapter": "第3章 化工废气与废渣治理",
+          "title": "催化燃烧与热力焚烧的条件",
+          "summary": "能判断起燃温度、停留时间与浓度对焚烧效率的影响，说明余热回收、浓度预警与防爆措施的配合。",
+          "importance": 2,
+          "difficulty": 3,
+          "weight": 6.9,
+          "minutes": 89,
+          "prereqs": []
+        },
+        {
+          "chapter": "第3章 化工废气与废渣治理",
+          "title": "固废的分类与资源化途径",
+          "summary": "能按来源与危险性对废渣分类，判断综合利用、焚烧与填埋的适用顺序及各自的预处理要求。",
+          "importance": 1,
+          "difficulty": 2,
+          "weight": 3.7,
+          "minutes": 54,
+          "prereqs": []
+        },
+        {
+          "chapter": "第4章 清洁生产与循环经济",
+          "title": "清洁生产的审核步骤",
+          "summary": "能按筹划、预评估、评估、方案产生与实施推进审核，判断物料平衡中损耗环节的定位方法。",
+          "importance": 2,
+          "difficulty": 3,
+          "weight": 6.8,
+          "minutes": 89,
+          "prereqs": []
+        },
+        {
+          "chapter": "第5章 化工安全基础与危险辨识",
+          "title": "危险化学品的分类与标志",
+          "summary": "能按危险特性归入相应类别并识别标签与警示标志，判断储存、运输中的隔离与配装要求。",
+          "importance": 2,
+          "difficulty": 1,
+          "weight": 4.3,
+          "minutes": 26,
+          "prereqs": []
+        },
+        {
+          "chapter": "第5章 化工安全基础与危险辨识",
+          "title": "火灾爆炸危险性的辨识",
+          "summary": "能按物质特性与操作条件辨识火灾爆炸危险，判断爆炸危险区域划分与点火源控制的依据。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 6.2,
+          "minutes": 57,
+          "prereqs": []
+        },
+        {
+          "chapter": "第5章 化工安全基础与危险辨识",
+          "title": "闪点、燃点与爆炸极限的判断",
+          "summary": "能说明闪点、燃点与自燃点的区别，判断可燃气体浓度落在爆炸极限内外时的危险性差别。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 6.2,
+          "minutes": 57,
+          "prereqs": [
+            "危险化学品的分类与标志"
+          ]
+        },
+        {
+          "chapter": "第6章 防火防爆与职业防护",
+          "title": "防火防爆的技术措施",
+          "summary": "能按控制可燃物、隔绝助燃物、消除点火源的思路配置措施，判断泄压与阻火装置的设置位置。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 6.8,
+          "minutes": 58,
+          "prereqs": [
+            "火灾爆炸危险性的辨识",
+            "闪点、燃点与爆炸极限的判断"
+          ]
+        },
+        {
+          "chapter": "第6章 防火防爆与职业防护",
+          "title": "职业危害与个体防护选择",
+          "summary": "能识别粉尘、毒物与噪声的职业危害，按暴露途径选用呼吸、皮肤与听力防护用品并判断有效性。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 3.7,
+          "minutes": 26,
+          "prereqs": []
+        },
+        {
+          "chapter": "第7章 事故应急与安全管理",
+          "title": "化工事故的应急预案编制",
+          "summary": "能划分应急响应分级与处置流程，判断泄漏、火灾场景下报警、疏散与堵漏处置的先后顺序。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5.6,
+          "minutes": 56,
+          "prereqs": [
+            "火灾爆炸危险性的辨识"
+          ]
+        },
+        {
+          "chapter": "第7章 事故应急与安全管理",
+          "title": "安全评价方法与风险分级",
+          "summary": "能用安全检查表与危险可操作性分析查找隐患，判断风险等级划分与整改措施优先级的排序依据。",
+          "importance": 1,
+          "difficulty": 2,
+          "weight": 3.7,
+          "minutes": 54,
+          "prereqs": []
+        },
+        {
+          "chapter": "第7章 事故应急与安全管理",
+          "title": "事故致因分析与防范措施",
+          "summary": "能沿事件链找出直接、间接与根本原因，判断技术措施与管理措施的对应关系与落实层级。",
+          "importance": 2,
+          "difficulty": 3,
+          "weight": 6.2,
+          "minutes": 88,
+          "prereqs": [
+            "火灾爆炸危险性的辨识"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "化工制图与CAD",
+      "points": [
+        {
+          "chapter": "第1章 制图基本知识与国家标准",
+          "title": "图幅、比例与图线的规范使用",
+          "summary": "能按国家标准选图幅与比例，用粗实线、细实线、虚线与点画线分别表达可见轮廓与中心线。",
+          "importance": 2,
+          "difficulty": 1,
+          "weight": 5,
+          "minutes": 27,
+          "prereqs": []
+        },
+        {
+          "chapter": "第1章 制图基本知识与国家标准",
+          "title": "尺寸标注的四要素与常见错误",
+          "summary": "能完整标注尺寸界线、尺寸线、箭头与数字，判断重复标注、封闭尺寸链与漏标等错误并逐一改正。",
+          "importance": 2,
+          "difficulty": 1,
+          "weight": 4.4,
+          "minutes": 26,
+          "prereqs": [
+            "图幅、比例与图线的规范使用"
+          ]
+        },
+        {
+          "chapter": "第2章 投影法与三视图",
+          "title": "三视图的投影规律与对应关系",
+          "summary": "能按长对正、高平齐、宽相等的规律摆放三视图，由两视图补画第三视图并判断可见与不可见轮廓。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 7.4,
+          "minutes": 59,
+          "prereqs": []
+        },
+        {
+          "chapter": "第3章 组合体与机件表达方法",
+          "title": "基本体与组合体的视图绘制",
+          "summary": "能按形体分析法拆分组合体，选定主视图方向，按先大后小、先实后虚的顺序画出三视图。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 6.9,
+          "minutes": 89,
+          "prereqs": [
+            "三视图的投影规律与对应关系"
+          ]
+        },
+        {
+          "chapter": "第3章 组合体与机件表达方法",
+          "title": "剖视图与断面图的画法选择",
+          "summary": "能判断内部结构是否需要剖开，选择全剖、半剖或局部剖，正确画出剖面符号、剖面线与断面图。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5.6,
+          "minutes": 56,
+          "prereqs": [
+            "基本体与组合体的视图绘制"
+          ]
+        },
+        {
+          "chapter": "第3章 组合体与机件表达方法",
+          "title": "螺纹与标准件的规定画法",
+          "summary": "能按标准画出内外螺纹、螺栓连接与键连接的规定画法，判断啮合段的线型、粗细与遮挡关系。",
+          "importance": 2,
+          "difficulty": 1,
+          "weight": 3.8,
+          "minutes": 26,
+          "prereqs": []
+        },
+        {
+          "chapter": "第4章 零件图与装配图",
+          "title": "零件图的尺寸与技术要求识读",
+          "summary": "能读零件图的定形定位尺寸、公差与表面粗糙度，判断加工基准与关键配合面的技术要求。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 7.5,
+          "minutes": 91,
+          "prereqs": [
+            "剖视图与断面图的画法选择"
+          ]
+        },
+        {
+          "chapter": "第4章 零件图与装配图",
+          "title": "装配图的序号与明细栏识读",
+          "summary": "能按序号指引查找零件并读明细栏，判断配合代号、装配连接关系与拆卸检修的先后顺序。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 4.4,
+          "minutes": 55,
+          "prereqs": [
+            "零件图的尺寸与技术要求识读"
+          ]
+        },
+        {
+          "chapter": "第5章 化工设备图",
+          "title": "化工设备图的接管与法兰表达",
+          "summary": "能读设备图的管口表与接管方位，判断法兰密封面型式、规格与开孔补强的图面表达方法。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 6.9,
+          "minutes": 58,
+          "prereqs": []
+        },
+        {
+          "chapter": "第5章 化工设备图",
+          "title": "化工设备图的技术特性表",
+          "summary": "能读技术特性表与技术要求，判断设计压力、设计温度与物料名称在图面上的对应位置与含义。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 3.1,
+          "minutes": 25,
+          "prereqs": [
+            "化工设备图的接管与法兰表达"
+          ]
+        },
+        {
+          "chapter": "第6章 化工工艺流程图",
+          "title": "工艺流程图中的设备与物流编号",
+          "summary": "能按设备位号与物流编号读流程图，判断主物料、公用工程与循环流的走向及各自的去向。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 7.5,
+          "minutes": 59,
+          "prereqs": []
+        },
+        {
+          "chapter": "第6章 化工工艺流程图",
+          "title": "带控制点工艺流程图的识读",
+          "summary": "能识别仪表位号与信号线，判断控制回路、联锁与调节阀在流程中的位置及所起的调节作用。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 6.3,
+          "minutes": 57,
+          "prereqs": [
+            "工艺流程图中的设备与物流编号"
+          ]
+        },
+        {
+          "chapter": "第7章 管道布置图",
+          "title": "管道布置图的管段与阀门表达",
+          "summary": "能读管段表与轴测图，判断管道走向、坡度、阀门与支架在图面上的表达方式及安装方位。",
+          "importance": 2,
+          "difficulty": 3,
+          "weight": 5.6,
+          "minutes": 86,
+          "prereqs": []
+        },
+        {
+          "chapter": "第8章 AutoCAD绘图操作",
+          "title": "CAD图层与线型的设置操作",
+          "summary": "能建立图层并分层设置颜色、线型与线宽，按图线用途分别绘制，判断打印后线宽显示是否正确。",
+          "importance": 2,
+          "difficulty": 1,
+          "weight": 4.4,
+          "minutes": 26,
+          "prereqs": []
+        },
+        {
+          "chapter": "第8章 AutoCAD绘图操作",
+          "title": "CAD基本绘图与修改命令的使用",
+          "summary": "能用直线、圆、偏移、修剪与镜像等命令按尺寸绘制图形，判断对象捕捉与极轴追踪的设置。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 7.5,
+          "minutes": 59,
+          "prereqs": [
+            "CAD图层与线型的设置操作"
+          ]
+        },
+        {
+          "chapter": "第8章 AutoCAD绘图操作",
+          "title": "CAD图块的制作与属性应用",
+          "summary": "能把重复图形做成带属性的图块并插入，判断属性编辑、块参照重定义与分解后的效果差异。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5,
+          "minutes": 56,
+          "prereqs": [
+            "CAD基本绘图与修改命令的使用"
+          ]
+        },
+        {
+          "chapter": "第8章 AutoCAD绘图操作",
+          "title": "CAD尺寸标注与文字样式设置",
+          "summary": "能建立标注样式与文字样式，按制图规范设置箭头、字高与小数位数，判断标注比例因子的作用。",
+          "importance": 2,
+          "difficulty": 3,
+          "weight": 5.6,
+          "minutes": 86,
+          "prereqs": [
+            "CAD基本绘图与修改命令的使用"
+          ]
+        },
+        {
+          "chapter": "第8章 AutoCAD绘图操作",
+          "title": "图纸的打印输出与比例校核",
+          "summary": "能设置打印范围与出图比例，校核图框、字高与线宽，判断输出图纸是否满足归档与交底要求。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 3.1,
+          "minutes": 25,
+          "prereqs": [
+            "CAD尺寸标注与文字样式设置"
+          ]
+        }
+      ]
+    }
+  ]
+}

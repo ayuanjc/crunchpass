@@ -1,0 +1,192 @@
+{
+  "college": "旅游与公共管理学院",
+  "major": "会展经济与管理",
+  "batch": 3,
+  "courses": [
+    {
+      "name": "策划学",
+      "points": [
+        {
+          "chapter": "第1章 策划的本质与功能",
+          "title": "策划的含义与本质特征",
+          "summary": "能说明策划是面向未来的系统谋划而非简单出点子，判断一项工作安排是否具备目标性、前瞻性与可行性的统一。",
+          "importance": 3,
+          "difficulty": 1,
+          "weight": 6.1,
+          "minutes": 25,
+          "prereqs": []
+        },
+        {
+          "chapter": "第1章 策划的本质与功能",
+          "title": "策划与计划决策的关系",
+          "summary": "能区分策划、计划与决策在时序与职能上的差别，说明策划成果如何转化为可执行的计划与最终决定。",
+          "importance": 2,
+          "difficulty": 1,
+          "weight": 5.1,
+          "minutes": 30,
+          "prereqs": []
+        },
+        {
+          "chapter": "第1章 策划的本质与功能",
+          "title": "策划的类型与适用场景",
+          "summary": "能按对象与周期划分战略策划、项目策划与活动策划，判断一项任务应当启动哪一层次的策划工作。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 5.1,
+          "minutes": 35,
+          "prereqs": []
+        },
+        {
+          "chapter": "第2章 策划原理与策划者素养",
+          "title": "策划的基本原则与原理",
+          "summary": "能说明系统、创新、可行与效益四项原则的要求，判断一份方案在哪条原则上失守并说明可能后果。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 6.1,
+          "minutes": 60,
+          "prereqs": [
+            "策划的含义与本质特征"
+          ]
+        },
+        {
+          "chapter": "第2章 策划原理与策划者素养",
+          "title": "策划者的知识结构与素养",
+          "summary": "能说出策划者应具备的知识面、信息敏感度与表达能力，判断一名策划者在方案陈述中暴露的明显短板。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 4.1,
+          "minutes": 25,
+          "prereqs": []
+        },
+        {
+          "chapter": "第3章 策划程序与工作流程",
+          "title": "策划工作的基本程序",
+          "summary": "能按调研、定位、创意、成文、评估五步描述策划流程，说明每一步的输入与输出如何衔接。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 6.1,
+          "minutes": 50,
+          "prereqs": []
+        },
+        {
+          "chapter": "第4章 策划调研与信息分析",
+          "title": "策划调研的内容与方法",
+          "summary": "能针对目标人群设计问卷与访谈提纲，区分案头调研与实地调研的适用条件及各自的数据局限。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 7.2,
+          "minutes": 75,
+          "prereqs": [
+            "策划工作的基本程序"
+          ]
+        },
+        {
+          "chapter": "第4章 策划调研与信息分析",
+          "title": "信息整理与竞争分析",
+          "summary": "能用对比表整理竞品价格、卖点与渠道信息，判断一份调研资料在样本与统计口径上是否存在偏差。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 7.2,
+          "minutes": 60,
+          "prereqs": []
+        },
+        {
+          "chapter": "第4章 策划调研与信息分析",
+          "title": "环境分析与机会识别",
+          "summary": "能用外部机会与威胁、内部优势与劣势的框架梳理条件，据此指出可以切入的市场空档在哪里。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5.1,
+          "minutes": 45,
+          "prereqs": []
+        },
+        {
+          "chapter": "第5章 策划定位与目标设定",
+          "title": "目标设定与定位方法",
+          "summary": "能把模糊意图转化为可衡量的目标，用差异化定位确定主张并检验其能否被目标对象记住与复述。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 7.2,
+          "minutes": 70,
+          "prereqs": [
+            "环境分析与机会识别"
+          ]
+        },
+        {
+          "chapter": "第6章 创意方法与方案生成",
+          "title": "创意思维的常用方法",
+          "summary": "能运用头脑风暴、类比联想与逆向思考生成备选创意，判断一组创意在原创性与可执行性上的差距。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 6.1,
+          "minutes": 55,
+          "prereqs": []
+        },
+        {
+          "chapter": "第6章 创意方法与方案生成",
+          "title": "创意筛选与可行性检验",
+          "summary": "能按目标契合、资源投入与风险三项标准筛选创意，说明被否方案应当记录的理由与后续利用价值。",
+          "importance": 2,
+          "difficulty": 3,
+          "weight": 6.1,
+          "minutes": 80,
+          "prereqs": [
+            "创意思维的常用方法"
+          ]
+        },
+        {
+          "chapter": "第7章 策划文案与方案呈现",
+          "title": "方案结构与文案撰写",
+          "summary": "能按背景、目标、策略、执行与预算组织方案结构，检查文案在逻辑衔接与承诺表述上的漏洞。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 6.1,
+          "minutes": 45,
+          "prereqs": []
+        },
+        {
+          "chapter": "第7章 策划文案与方案呈现",
+          "title": "方案呈现与提案沟通",
+          "summary": "能说明提案陈述中重点前置与视觉辅助的作用，判断一次提案在回应质疑环节的应对是否充分。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 4.1,
+          "minutes": 30,
+          "prereqs": []
+        },
+        {
+          "chapter": "第8章 方案评估与执行控制",
+          "title": "方案评估的指标与标准",
+          "summary": "能从效果、成本与风险三方面设定评估指标，说明事前评估与事后评估在判断依据上的差别。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 6.1,
+          "minutes": 55,
+          "prereqs": []
+        },
+        {
+          "chapter": "第8章 方案评估与执行控制",
+          "title": "执行控制与效果复盘",
+          "summary": "能设置关键节点与检查清单跟踪执行进度，说明复盘应聚焦目标偏差的原因而非仅罗列结果。",
+          "importance": 1,
+          "difficulty": 2,
+          "weight": 5.1,
+          "minutes": 60,
+          "prereqs": []
+        },
+        {
+          "chapter": "第9章 专项策划实务",
+          "title": "会展与节事活动策划",
+          "summary": "能把主题、流程、场地与预算组合成一份活动方案，说明大型活动在安保与人流组织上的前置条件。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 7.1,
+          "minutes": 65,
+          "prereqs": [
+            "方案结构与文案撰写"
+          ]
+        }
+      ]
+    }
+  ]
+}

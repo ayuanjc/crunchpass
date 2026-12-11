@@ -1,0 +1,951 @@
+{
+  "college": "计算机学院",
+  "major": "信息管理与信息系统",
+  "batch": 1,
+  "courses": [
+    {
+      "name": "信息系统分析与设计",
+      "points": [
+        {
+          "chapter": "第1章 信息系统导论",
+          "title": "信息系统与管理决策的关系",
+          "summary": "说明信息系统在管理决策中的作用，能按处理对象和决策层次对信息系统分类并各举一例说明。",
+          "importance": 2,
+          "difficulty": 1,
+          "minutes": 30,
+          "weight": 5.8,
+          "prereqs": []
+        },
+        {
+          "chapter": "第1章 信息系统导论",
+          "title": "信息系统生命周期的阶段划分",
+          "summary": "能顺序说出规划、分析、设计、实施与维护各阶段的主要任务与交付物，判断某项工作属于哪个阶段。",
+          "importance": 2,
+          "difficulty": 1,
+          "minutes": 30,
+          "weight": 4.9,
+          "prereqs": [
+            "信息系统与管理决策的关系"
+          ]
+        },
+        {
+          "chapter": "第2章 系统规划与可行性分析",
+          "title": "BSP 法的步骤与数据类识别",
+          "summary": "能按企业系统规划法的步骤识别业务过程与数据类，用 U/C 矩阵判断子系统划分是否合理。",
+          "importance": 2,
+          "difficulty": 2,
+          "minutes": 50,
+          "weight": 5.8,
+          "prereqs": [
+            "信息系统生命周期的阶段划分"
+          ]
+        },
+        {
+          "chapter": "第2章 系统规划与可行性分析",
+          "title": "可行性分析的四方面内容",
+          "summary": "能从技术、经济、运行与法律四方面给出可行性结论，判断某方案在给定条件下是否值得立项。",
+          "importance": 2,
+          "difficulty": 1,
+          "minutes": 25,
+          "weight": 4.9,
+          "prereqs": [
+            "信息系统生命周期的阶段划分"
+          ]
+        },
+        {
+          "chapter": "第3章 需求分析",
+          "title": "需求获取的常用方法与选择",
+          "summary": "能针对给定调研对象选择访谈、问卷、观察或原型演示，说明每种方法适用的场合与主要局限。",
+          "importance": 1,
+          "difficulty": 1,
+          "minutes": 25,
+          "weight": 3.9,
+          "prereqs": [
+            "信息系统生命周期的阶段划分"
+          ]
+        },
+        {
+          "chapter": "第4章 结构化分析与数据流图",
+          "title": "数据流图的四种基本元素",
+          "summary": "能识别外部实体、处理、数据流与数据存储四类元素，判断一张图中是否把数据流与控制的流动画混。",
+          "importance": 3,
+          "difficulty": 2,
+          "minutes": 50,
+          "weight": 6.8,
+          "prereqs": [
+            "需求获取的常用方法与选择"
+          ]
+        },
+        {
+          "chapter": "第4章 结构化分析与数据流图",
+          "title": "数据流图的分层与父子图平衡",
+          "summary": "能按自顶向下逐层分解画出分层数据流图，检查父子图输入输出是否守恒并指出常见的失衡错误。",
+          "importance": 3,
+          "difficulty": 3,
+          "minutes": 80,
+          "weight": 7.8,
+          "prereqs": [
+            "数据流图的四种基本元素"
+          ]
+        },
+        {
+          "chapter": "第4章 结构化分析与数据流图",
+          "title": "数据字典的条目组成与编写",
+          "summary": "能写出数据项、数据结构、数据流、数据存储与处理五类条目，判断某条定义是否缺少组成成分。",
+          "importance": 3,
+          "difficulty": 1,
+          "minutes": 35,
+          "weight": 5.8,
+          "prereqs": [
+            "数据流图的四种基本元素"
+          ]
+        },
+        {
+          "chapter": "第5章 系统设计",
+          "title": "模块划分的耦合与内聚类型",
+          "summary": "能判断给定模块划分属于哪种耦合与内聚，说明为什么高内聚低耦合的划分更利于修改与复用。",
+          "importance": 3,
+          "difficulty": 2,
+          "minutes": 55,
+          "weight": 6.8,
+          "prereqs": [
+            "数据流图的分层与父子图平衡"
+          ]
+        },
+        {
+          "chapter": "第5章 系统设计",
+          "title": "代码设计的原则与校验位",
+          "summary": "能按唯一性、可扩展性与校验位原则设计编码，说明校验位如何发现录入过程中的常见错误。",
+          "importance": 1,
+          "difficulty": 3,
+          "minutes": 75,
+          "weight": 5.8,
+          "prereqs": [
+            "模块划分的耦合与内聚类型"
+          ]
+        },
+        {
+          "chapter": "第5章 系统设计",
+          "title": "系统设计中数据库结构的设计",
+          "summary": "能由数据流图导出实体与属性，规划表结构并说明为什么要把某些联系单独建表或合并进实体。",
+          "importance": 2,
+          "difficulty": 3,
+          "minutes": 75,
+          "weight": 6.8,
+          "prereqs": [
+            "模块划分的耦合与内聚类型"
+          ]
+        },
+        {
+          "chapter": "第5章 系统设计",
+          "title": "输入输出与界面设计原则",
+          "summary": "能按用户友好、减少录入量、及时反馈的原则评价界面方案，指出报表与屏幕格式设计中的问题。",
+          "importance": 1,
+          "difficulty": 1,
+          "minutes": 25,
+          "weight": 3.9,
+          "prereqs": []
+        },
+        {
+          "chapter": "第6章 面向对象分析与UML建模",
+          "title": "用例图的参与者与用例关系",
+          "summary": "能识别参与者、用例及包含、扩展与泛化关系，判断用例图中把内部处理步骤画成用例的错误。",
+          "importance": 3,
+          "difficulty": 2,
+          "minutes": 55,
+          "weight": 6.8,
+          "prereqs": [
+            "需求获取的常用方法与选择"
+          ]
+        },
+        {
+          "chapter": "第6章 面向对象分析与UML建模",
+          "title": "类图中关联与泛化的表示",
+          "summary": "能读懂类图中的关联、聚合、组合与泛化符号，并按多重性说明对象之间允许的数量约束关系。",
+          "importance": 1,
+          "difficulty": 2,
+          "minutes": 45,
+          "weight": 5.3,
+          "prereqs": [
+            "用例图的参与者与用例关系"
+          ]
+        },
+        {
+          "chapter": "第6章 面向对象分析与UML建模",
+          "title": "顺序图的消息与时序判断",
+          "summary": "能按事件先后排列顺序图的消息，判断同步消息、异步消息与返回消息的画法是否与场景一致。",
+          "importance": 2,
+          "difficulty": 3,
+          "minutes": 75,
+          "weight": 5.8,
+          "prereqs": [
+            "用例图的参与者与用例关系"
+          ]
+        },
+        {
+          "chapter": "第6章 面向对象分析与UML建模",
+          "title": "状态图与活动图的适用场景",
+          "summary": "能根据对象的状态变化或业务流程选择状态图与活动图，说明两者在描述重点与使用场合上的差别。",
+          "importance": 1,
+          "difficulty": 2,
+          "minutes": 40,
+          "weight": 3.9,
+          "prereqs": [
+            "类图中关联与泛化的表示"
+          ]
+        },
+        {
+          "chapter": "第7章 系统实施、测试与维护",
+          "title": "系统测试的层次与常用方法",
+          "summary": "能区分单元测试、集成测试、确认测试与系统测试的对象，按黑盒与白盒方法设计基本测试用例。",
+          "importance": 2,
+          "difficulty": 2,
+          "minutes": 50,
+          "weight": 5.3,
+          "prereqs": [
+            "系统设计中数据库结构的设计"
+          ]
+        },
+        {
+          "chapter": "第7章 系统实施、测试与维护",
+          "title": "系统转换方式与切换风险",
+          "summary": "能比较直接、并行与分阶段转换三种切换方式的风险，说明新旧系统并行运行期的数据核对要点。",
+          "importance": 1,
+          "difficulty": 1,
+          "minutes": 25,
+          "weight": 3.9,
+          "prereqs": [
+            "系统测试的层次与常用方法"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "数据库技术与应用",
+      "points": [
+        {
+          "chapter": "第1章 数据库系统概述",
+          "title": "数据库系统的三级模式结构",
+          "summary": "能画出外模式、模式与内模式的三级结构，说明两级映像如何保证数据的逻辑与物理独立性。",
+          "importance": 3,
+          "difficulty": 1,
+          "minutes": 35,
+          "weight": 5.8,
+          "prereqs": []
+        },
+        {
+          "chapter": "第1章 数据库系统概述",
+          "title": "数据模型的三要素与常见模型",
+          "summary": "能说出数据模型的数据结构、数据操作与完整性约束三要素，比较层次、网状与关系模型的差别。",
+          "importance": 2,
+          "difficulty": 1,
+          "minutes": 30,
+          "weight": 3.8,
+          "prereqs": [
+            "数据库系统的三级模式结构"
+          ]
+        },
+        {
+          "chapter": "第1章 数据库系统概述",
+          "title": "数据库系统的组成与数据独立性",
+          "summary": "能说明数据库系统由硬件、软件、数据与人员组成，判断某项工作应由数据库管理员还是开发者承担。",
+          "importance": 1,
+          "difficulty": 1,
+          "minutes": 30,
+          "weight": 3.3,
+          "prereqs": [
+            "数据库系统的三级模式结构"
+          ]
+        },
+        {
+          "chapter": "第2章 关系数据模型与关系运算",
+          "title": "关系模型中的键与候选键判定",
+          "summary": "能由给定关系模式的函数依赖找出候选键与主键，判断外键取值必须参照哪个关系的哪些属性。",
+          "importance": 3,
+          "difficulty": 2,
+          "minutes": 50,
+          "weight": 5.8,
+          "prereqs": [
+            "数据库系统的三级模式结构"
+          ]
+        },
+        {
+          "chapter": "第2章 关系数据模型与关系运算",
+          "title": "关系代数的选择投影与连接",
+          "summary": "能用选择、投影、连接与笛卡尔积写出查询的关系代数表达式，判断结果关系中的属性个数。",
+          "importance": 2,
+          "difficulty": 3,
+          "minutes": 75,
+          "weight": 6.8,
+          "prereqs": [
+            "关系模型中的键与候选键判定"
+          ]
+        },
+        {
+          "chapter": "第2章 关系数据模型与关系运算",
+          "title": "关系代数的除运算与象集",
+          "summary": "能按象集定义完成除运算，把含有全部量词的查询改写成关系代数表达式，并核对结果元组的个数。",
+          "importance": 1,
+          "difficulty": 3,
+          "minutes": 70,
+          "weight": 4.3,
+          "prereqs": [
+            "关系代数的选择投影与连接"
+          ]
+        },
+        {
+          "chapter": "第3章 SQL 语言",
+          "title": "SELECT 语句的逻辑执行顺序",
+          "summary": "能按 FROM、WHERE、GROUP BY、HAVING、ORDER BY 的次序说明执行过程，判断别名能否在 WHERE 中使用。",
+          "importance": 3,
+          "difficulty": 2,
+          "minutes": 50,
+          "weight": 5.8,
+          "prereqs": [
+            "关系模型中的键与候选键判定"
+          ]
+        },
+        {
+          "chapter": "第3章 SQL 语言",
+          "title": "分组统计与 HAVING 的子句过滤",
+          "summary": "能用聚合函数与 GROUP BY 统计分组结果，说明 WHERE 与 HAVING 的过滤时机差别并改写错误语句。",
+          "importance": 2,
+          "difficulty": 2,
+          "minutes": 55,
+          "weight": 5.3,
+          "prereqs": [
+            "SELECT 语句的逻辑执行顺序"
+          ]
+        },
+        {
+          "chapter": "第3章 SQL 语言",
+          "title": "多表连接与嵌套查询的改写",
+          "summary": "能把多表连接查询改写为嵌套查询或反之，判断相关子查询与外连接在结果集上的差异并比较写法效率。",
+          "importance": 2,
+          "difficulty": 2,
+          "minutes": 60,
+          "weight": 5.8,
+          "prereqs": [
+            "SELECT 语句的逻辑执行顺序"
+          ]
+        },
+        {
+          "chapter": "第3章 SQL 语言",
+          "title": "视图的定义与更新限制",
+          "summary": "能创建视图并说明视图在简化查询与权限控制中的作用，判断哪些视图可以更新、哪些只能查询。",
+          "importance": 1,
+          "difficulty": 1,
+          "minutes": 30,
+          "weight": 3.8,
+          "prereqs": [
+            "SELECT 语句的逻辑执行顺序"
+          ]
+        },
+        {
+          "chapter": "第4章 数据库安全与完整性",
+          "title": "GRANT 与 REVOKE 的权限控制",
+          "summary": "能用授权与收回语句管理表级或列级权限，说明 WITH GRANT OPTION 带来的权限传播效果。",
+          "importance": 1,
+          "difficulty": 1,
+          "minutes": 30,
+          "weight": 3.3,
+          "prereqs": [
+            "数据库系统的三级模式结构"
+          ]
+        },
+        {
+          "chapter": "第4章 数据库安全与完整性",
+          "title": "参照完整性的违约处理策略",
+          "summary": "能说明插入、删除与更新时参照完整性如何被破坏，并按拒绝、级联或置空策略给出处理方案。",
+          "importance": 2,
+          "difficulty": 2,
+          "minutes": 45,
+          "weight": 3.8,
+          "prereqs": [
+            "关系模型中的键与候选键判定"
+          ]
+        },
+        {
+          "chapter": "第5章 关系数据库设计理论",
+          "title": "函数依赖与属性闭包求解",
+          "summary": "能由函数依赖集求属性闭包与候选键，判断某个函数依赖是否冗余、依赖集是否已是最小依赖集。",
+          "importance": 3,
+          "difficulty": 3,
+          "minutes": 90,
+          "weight": 6.8,
+          "prereqs": [
+            "关系模型中的键与候选键判定"
+          ]
+        },
+        {
+          "chapter": "第5章 关系数据库设计理论",
+          "title": "2NF 与 3NF 的判定与分解",
+          "summary": "能判定给定关系模式属于第几范式，并按投影分解的方法把它提高到 3NF 同时保持函数依赖。",
+          "importance": 3,
+          "difficulty": 3,
+          "minutes": 90,
+          "weight": 6.8,
+          "prereqs": [
+            "函数依赖与属性闭包求解"
+          ]
+        },
+        {
+          "chapter": "第5章 关系数据库设计理论",
+          "title": "BCNF 判定与无损连接分解",
+          "summary": "能判定模式是否满足 BCNF，并用分解算法检查所得分解是否无损连接、是否保持原有的函数依赖。",
+          "importance": 2,
+          "difficulty": 3,
+          "minutes": 80,
+          "weight": 4.8,
+          "prereqs": [
+            "2NF 与 3NF 的判定与分解"
+          ]
+        },
+        {
+          "chapter": "第6章 数据库设计与 E-R 模型",
+          "title": "E-R 图向关系模式的转换",
+          "summary": "能把 E-R 图中的实体与联系转换为关系模式，判断一对多与多对多联系转换后的码应如何选取。",
+          "importance": 2,
+          "difficulty": 2,
+          "minutes": 55,
+          "weight": 5.3,
+          "prereqs": [
+            "函数依赖与属性闭包求解"
+          ]
+        },
+        {
+          "chapter": "第7章 事务与并发控制",
+          "title": "事务的 ACID 特性与状态",
+          "summary": "能说明事务的原子性、一致性、隔离性与持久性，判断一条语句执行中断后事务应处于哪个状态。",
+          "importance": 3,
+          "difficulty": 1,
+          "minutes": 30,
+          "weight": 4.8,
+          "prereqs": []
+        },
+        {
+          "chapter": "第7章 事务与并发控制",
+          "title": "并发调度的可串行化判定",
+          "summary": "能用优先图判断并发调度是否可串行化，指出冲突操作并说明冲突可串行化与结果等价的区别。",
+          "importance": 2,
+          "difficulty": 3,
+          "minutes": 80,
+          "weight": 4.8,
+          "prereqs": [
+            "事务的 ACID 特性与状态"
+          ]
+        },
+        {
+          "chapter": "第7章 事务与并发控制",
+          "title": "两段锁协议与封锁粒度",
+          "summary": "能写出两段锁协议的加锁与解锁规则，判断给定调度是否遵守协议，说明封锁粒度对并发度的影响。",
+          "importance": 2,
+          "difficulty": 2,
+          "minutes": 55,
+          "weight": 4.8,
+          "prereqs": [
+            "事务的 ACID 特性与状态"
+          ]
+        },
+        {
+          "chapter": "第8章 数据库恢复技术",
+          "title": "日志文件与检查点恢复",
+          "summary": "能说明登记日志的先写原则与检查点的作用，按故障类型选择撤销或重做并确定恢复的起点。",
+          "importance": 1,
+          "difficulty": 2,
+          "minutes": 50,
+          "weight": 4.3,
+          "prereqs": [
+            "事务的 ACID 特性与状态"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "数据结构与算法",
+      "points": [
+        {
+          "chapter": "第1章 绪论",
+          "title": "逻辑结构与存储结构的区分",
+          "summary": "能区分逻辑结构与存储结构，说明四种基本逻辑结构的差别，并判断具体问题适合用哪种结构表示。",
+          "importance": 1,
+          "difficulty": 1,
+          "minutes": 30,
+          "weight": 3.3,
+          "prereqs": []
+        },
+        {
+          "chapter": "第1章 绪论",
+          "title": "算法时间复杂度的估算",
+          "summary": "能由语句频度推导算法的大 O 阶，比较不同量级算法在输入规模增长时的执行次数差别。",
+          "importance": 3,
+          "difficulty": 2,
+          "minutes": 55,
+          "weight": 5.2,
+          "prereqs": [
+            "逻辑结构与存储结构的区分"
+          ]
+        },
+        {
+          "chapter": "第2章 线性表",
+          "title": "顺序表的插入与删除移动",
+          "summary": "能写出顺序表插入与删除时的元素移动过程，说明平均移动次数与表长、插入位置之间的关系。",
+          "importance": 1,
+          "difficulty": 1,
+          "minutes": 35,
+          "weight": 4.7,
+          "prereqs": [
+            "逻辑结构与存储结构的区分"
+          ]
+        },
+        {
+          "chapter": "第2章 线性表",
+          "title": "单链表插入删除的指针操作",
+          "summary": "能在单链表中完成指定位置的插入与删除，正确改写前驱与后继指针并判断边界情况的处理。",
+          "importance": 2,
+          "difficulty": 2,
+          "minutes": 60,
+          "weight": 6.2,
+          "prereqs": [
+            "顺序表的插入与删除移动"
+          ]
+        },
+        {
+          "chapter": "第3章 栈与队列",
+          "title": "栈的特性与表达式求值",
+          "summary": "能说明栈的后进先出特性，用栈完成中缀转后缀与表达式求值，判断给定出栈序列是否合法。",
+          "importance": 2,
+          "difficulty": 2,
+          "minutes": 60,
+          "weight": 5.7,
+          "prereqs": [
+            "顺序表的插入与删除移动"
+          ]
+        },
+        {
+          "chapter": "第3章 栈与队列",
+          "title": "循环队列的判空与判满",
+          "summary": "能写出循环队列的入队出队条件，判断队空队满的三种判别方式各需要牺牲几个存储单元。",
+          "importance": 2,
+          "difficulty": 2,
+          "minutes": 55,
+          "weight": 5.2,
+          "prereqs": [
+            "顺序表的插入与删除移动"
+          ]
+        },
+        {
+          "chapter": "第4章 串与数组",
+          "title": "KMP 算法 next 数组的求解",
+          "summary": "能由模式串手工求出 next 数组，说明失配后模式串右移的距离并比较与朴素匹配的复杂度差别。",
+          "importance": 2,
+          "difficulty": 3,
+          "minutes": 90,
+          "weight": 5.2,
+          "prereqs": [
+            "单链表插入删除的指针操作"
+          ]
+        },
+        {
+          "chapter": "第5章 树与二叉树",
+          "title": "二叉树的性质与顺序存储",
+          "summary": "能运用二叉树的性质推算结点数、叶子数与高度的关系，说明完全二叉树的顺序存储下标规律。",
+          "importance": 2,
+          "difficulty": 2,
+          "minutes": 50,
+          "weight": 4.7,
+          "prereqs": [
+            "逻辑结构与存储结构的区分"
+          ]
+        },
+        {
+          "chapter": "第5章 树与二叉树",
+          "title": "二叉树三种遍历的递归过程",
+          "summary": "能写出先序、中序与后序遍历的递归过程，由遍历结果判断树形，并说明递归工作栈的变化。",
+          "importance": 3,
+          "difficulty": 2,
+          "minutes": 60,
+          "weight": 5.2,
+          "prereqs": [
+            "二叉树的性质与顺序存储"
+          ]
+        },
+        {
+          "chapter": "第5章 树与二叉树",
+          "title": "由遍历序列还原二叉树",
+          "summary": "能由先序与中序序列唯一确定一棵二叉树，说明为什么后序与中序可以而先序与后序不可以。",
+          "importance": 2,
+          "difficulty": 3,
+          "minutes": 80,
+          "weight": 4.3,
+          "prereqs": [
+            "二叉树三种遍历的递归过程"
+          ]
+        },
+        {
+          "chapter": "第5章 树与二叉树",
+          "title": "哈夫曼树的构造与编码",
+          "summary": "能按权值构造哈夫曼树并计算带权路径长度，写出各字符的编码并判断所得编码是否满足前缀性质。",
+          "importance": 3,
+          "difficulty": 3,
+          "minutes": 85,
+          "weight": 5.2,
+          "prereqs": [
+            "二叉树的性质与顺序存储"
+          ]
+        },
+        {
+          "chapter": "第6章 图",
+          "title": "邻接矩阵与邻接表的取舍",
+          "summary": "能按稠密与稀疏的差别选择邻接矩阵或邻接表，说明两种存储结构在求度与判边上的开销。",
+          "importance": 1,
+          "difficulty": 1,
+          "minutes": 30,
+          "weight": 4.3,
+          "prereqs": [
+            "二叉树的性质与顺序存储"
+          ]
+        },
+        {
+          "chapter": "第6章 图",
+          "title": "图的深度优先与广度优先遍历",
+          "summary": "能写出图的深度优先与广度优先遍历访问序列，说明辅助队列或递归栈在遍历过程中所起的作用。",
+          "importance": 3,
+          "difficulty": 2,
+          "minutes": 65,
+          "weight": 5.2,
+          "prereqs": [
+            "邻接矩阵与邻接表的取舍"
+          ]
+        },
+        {
+          "chapter": "第6章 图",
+          "title": "Kruskal 与 Prim 求最小树",
+          "summary": "能按 Kruskal 与 Prim 的步骤逐次选边构造最小生成树，判断哪种算法更适合稠密图并说明理由。",
+          "importance": 3,
+          "difficulty": 3,
+          "minutes": 85,
+          "weight": 5.2,
+          "prereqs": [
+            "图的深度优先与广度优先遍历"
+          ]
+        },
+        {
+          "chapter": "第6章 图",
+          "title": "Dijkstra 求单源最短路径",
+          "summary": "能按 Dijkstra 算法逐步更新距离向量求出单源最短路径，说明该算法为什么不能处理带负权的边。",
+          "importance": 3,
+          "difficulty": 3,
+          "minutes": 85,
+          "weight": 5.2,
+          "prereqs": [
+            "邻接矩阵与邻接表的取舍"
+          ]
+        },
+        {
+          "chapter": "第6章 图",
+          "title": "拓扑排序与关键路径判定",
+          "summary": "能对 AOV 网做拓扑排序并判断是否存在回路，在 AOE 网上求事件与活动的最早最迟时间。",
+          "importance": 2,
+          "difficulty": 3,
+          "minutes": 80,
+          "weight": 4.3,
+          "prereqs": [
+            "图的深度优先与广度优先遍历"
+          ]
+        },
+        {
+          "chapter": "第7章 查找",
+          "title": "折半查找的过程与判定树",
+          "summary": "能在有序表上写出折半查找的判定树与比较次数，说明查找成功与失败的平均查找长度差别。",
+          "importance": 2,
+          "difficulty": 2,
+          "minutes": 50,
+          "weight": 4.3,
+          "prereqs": [
+            "顺序表的插入与删除移动"
+          ]
+        },
+        {
+          "chapter": "第7章 查找",
+          "title": "二叉排序树的插入与删除",
+          "summary": "能在二叉排序树上完成插入与删除，说明删除度为二的结点时用中序前驱或后继替代的理由。",
+          "importance": 2,
+          "difficulty": 2,
+          "minutes": 60,
+          "weight": 4.7,
+          "prereqs": [
+            "折半查找的过程与判定树"
+          ]
+        },
+        {
+          "chapter": "第7章 查找",
+          "title": "哈希表的构造与冲突处理",
+          "summary": "能设计哈希函数并用线性探测或链地址法处理冲突，计算给定关键字集合的装填因子与查找长度。",
+          "importance": 1,
+          "difficulty": 3,
+          "minutes": 75,
+          "weight": 3.8,
+          "prereqs": [
+            "折半查找的过程与判定树"
+          ]
+        },
+        {
+          "chapter": "第8章 排序",
+          "title": "快速排序的划分与复杂度",
+          "summary": "能写出快速排序一趟划分后的序列，说明基准元素选取对递归深度与最坏时间复杂度的影响。",
+          "importance": 3,
+          "difficulty": 3,
+          "minutes": 85,
+          "weight": 4.8,
+          "prereqs": [
+            "算法时间复杂度的估算"
+          ]
+        },
+        {
+          "chapter": "第8章 排序",
+          "title": "堆排序与归并排序的比较",
+          "summary": "能说明建堆与筛选的调整过程以及归并的合并步骤，比较两者在时间、空间与稳定性上的差别。",
+          "importance": 1,
+          "difficulty": 1,
+          "minutes": 30,
+          "weight": 3.3,
+          "prereqs": [
+            "快速排序的划分与复杂度"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "计算机网络",
+      "points": [
+        {
+          "chapter": "第1章 计算机网络概述",
+          "title": "OSI 参考模型与 TCP/IP 体系",
+          "summary": "能说出各层功能与相邻层之间的服务关系，把给定协议或设备归入两种模型的对应层次并说明分层的好处。",
+          "importance": 3,
+          "difficulty": 1,
+          "minutes": 30,
+          "weight": 5.5,
+          "prereqs": []
+        },
+        {
+          "chapter": "第1章 计算机网络概述",
+          "title": "时延的组成与吞吐量计算",
+          "summary": "能按公式计算发送时延、传播时延与往返时间，判断带宽提高后哪一部分时延不会随之减小。",
+          "importance": 2,
+          "difficulty": 2,
+          "minutes": 50,
+          "weight": 5,
+          "prereqs": [
+            "OSI 参考模型与 TCP/IP 体系"
+          ]
+        },
+        {
+          "chapter": "第2章 物理层",
+          "title": "奈氏准则与香农定理的应用",
+          "summary": "能在给定带宽与信噪比下用奈氏准则和香农定理估算极限数据率，说明两者适用条件的差别。",
+          "importance": 2,
+          "difficulty": 3,
+          "minutes": 80,
+          "weight": 6.5,
+          "prereqs": [
+            "OSI 参考模型与 TCP/IP 体系"
+          ]
+        },
+        {
+          "chapter": "第2章 物理层",
+          "title": "常用编码与调制方式",
+          "summary": "能画出不归零、曼彻斯特与差分曼彻斯特编码的波形，判断接收端如何从波形中提取位同步信号。",
+          "importance": 1,
+          "difficulty": 1,
+          "minutes": 25,
+          "weight": 3.5,
+          "prereqs": [
+            "OSI 参考模型与 TCP/IP 体系"
+          ]
+        },
+        {
+          "chapter": "第2章 物理层",
+          "title": "信道复用技术的分类",
+          "summary": "能说明频分、时分、波分与码分复用的划分依据，判断码分多址中码片序列正交的条件与复用代价。",
+          "importance": 1,
+          "difficulty": 2,
+          "minutes": 45,
+          "weight": 3,
+          "prereqs": [
+            "常用编码与调制方式"
+          ]
+        },
+        {
+          "chapter": "第3章 数据链路层",
+          "title": "CRC 校验的生成与检错",
+          "summary": "能由生成多项式写出循环冗余校验的模二除法过程，判断接收端余式是否为零以及可检出的错误范围。",
+          "importance": 2,
+          "difficulty": 3,
+          "minutes": 80,
+          "weight": 6.5,
+          "prereqs": [
+            "奈氏准则与香农定理的应用"
+          ]
+        },
+        {
+          "chapter": "第3章 数据链路层",
+          "title": "停止等待与滑动窗口协议",
+          "summary": "能画出滑动窗口的发送与接收过程，比较停止等待、后退 N 帧与选择重传协议的信道利用率。",
+          "importance": 3,
+          "difficulty": 3,
+          "minutes": 85,
+          "weight": 7,
+          "prereqs": [
+            "CRC 校验的生成与检错"
+          ]
+        },
+        {
+          "chapter": "第3章 数据链路层",
+          "title": "CSMA/CD 与以太网帧结构",
+          "summary": "能说明争用期与最小帧长的关系，写出以太网 MAC 帧各字段的作用与长度并判断冲突检测过程。",
+          "importance": 2,
+          "difficulty": 2,
+          "minutes": 55,
+          "weight": 6,
+          "prereqs": [
+            "CRC 校验的生成与检错"
+          ]
+        },
+        {
+          "chapter": "第3章 数据链路层",
+          "title": "交换机自学习与转发表",
+          "summary": "能描述交换机通过自学习建立转发表的过程，判断收到未知目的地址帧或广播帧时的转发行为。",
+          "importance": 2,
+          "difficulty": 2,
+          "minutes": 45,
+          "weight": 4.5,
+          "prereqs": [
+            "CSMA/CD 与以太网帧结构"
+          ]
+        },
+        {
+          "chapter": "第4章 网络层",
+          "title": "IP 地址与子网划分计算",
+          "summary": "能由 IP 地址与子网掩码求出网络地址与可用主机范围，判断给定划分是否满足子网数量要求。",
+          "importance": 3,
+          "difficulty": 3,
+          "minutes": 90,
+          "weight": 7.5,
+          "prereqs": [
+            "奈氏准则与香农定理的应用"
+          ]
+        },
+        {
+          "chapter": "第4章 网络层",
+          "title": "CIDR 与路由聚合的计算",
+          "summary": "能按最长前缀匹配完成 CIDR 地址块的聚合与划分，判断路由表中多条表项的最优匹配结果。",
+          "importance": 3,
+          "difficulty": 3,
+          "minutes": 85,
+          "weight": 6.5,
+          "prereqs": [
+            "IP 地址与子网划分计算"
+          ]
+        },
+        {
+          "chapter": "第4章 网络层",
+          "title": "ARP 与 ICMP 的作用",
+          "summary": "能说明 ARP 在同一网段内的解析过程与 ICMP 差错报文的用途，判断跨网段通信时 ARP 请求的目标。",
+          "importance": 2,
+          "difficulty": 1,
+          "minutes": 30,
+          "weight": 4,
+          "prereqs": [
+            "OSI 参考模型与 TCP/IP 体系"
+          ]
+        },
+        {
+          "chapter": "第4章 网络层",
+          "title": "路由器转发与路由表查找",
+          "summary": "能按目的地址查路由表并选择下一跳，说明路由器在转发过程中如何修改源与目的 MAC 地址。",
+          "importance": 2,
+          "difficulty": 2,
+          "minutes": 55,
+          "weight": 5,
+          "prereqs": [
+            "IP 地址与子网划分计算"
+          ]
+        },
+        {
+          "chapter": "第5章 传输层",
+          "title": "TCP 三次握手与四次挥手",
+          "summary": "能画出三次握手与四次挥手的报文交换过程，说明序号确认号的变化以及 TIME_WAIT 状态的作用。",
+          "importance": 3,
+          "difficulty": 3,
+          "minutes": 85,
+          "weight": 7.5,
+          "prereqs": [
+            "路由器转发与路由表查找"
+          ]
+        },
+        {
+          "chapter": "第5章 传输层",
+          "title": "TCP 流量控制与拥塞控制",
+          "summary": "能说明接收窗口与拥塞窗口的区别，画出慢开始、拥塞避免、快重传与快恢复的门限变化过程。",
+          "importance": 3,
+          "difficulty": 3,
+          "minutes": 90,
+          "weight": 7.5,
+          "prereqs": [
+            "TCP 三次握手与四次挥手"
+          ]
+        },
+        {
+          "chapter": "第5章 传输层",
+          "title": "UDP 的特点与适用场景",
+          "summary": "能说明 UDP 无连接与不保证可靠的特点，判断实时语音、域名查询等场景该选哪种传输层协议。",
+          "importance": 1,
+          "difficulty": 1,
+          "minutes": 25,
+          "weight": 3,
+          "prereqs": [
+            "OSI 参考模型与 TCP/IP 体系"
+          ]
+        },
+        {
+          "chapter": "第6章 应用层",
+          "title": "DNS 域名解析的查询过程",
+          "summary": "能描述递归查询与迭代查询的解析过程，说明本地域名服务器与根域名服务器各自返回什么。",
+          "importance": 2,
+          "difficulty": 2,
+          "minutes": 45,
+          "weight": 4.5,
+          "prereqs": [
+            "ARP 与 ICMP 的作用"
+          ]
+        },
+        {
+          "chapter": "第6章 应用层",
+          "title": "HTTP 请求响应与状态码",
+          "summary": "能写出 HTTP 请求报文的主要方法与首部，按状态码判断请求结果并说明持续连接所起的作用。",
+          "importance": 1,
+          "difficulty": 1,
+          "minutes": 30,
+          "weight": 4,
+          "prereqs": [
+            "UDP 的特点与适用场景"
+          ]
+        },
+        {
+          "chapter": "第6章 应用层",
+          "title": "电子邮件与文件传输的协议",
+          "summary": "能说明 SMTP、POP3 与 IMAP 在邮件收发中的分工，判断 FTP 控制连接与数据连接的建立顺序。",
+          "importance": 1,
+          "difficulty": 1,
+          "minutes": 25,
+          "weight": 3,
+          "prereqs": [
+            "HTTP 请求响应与状态码"
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,847 @@
+{
+  "college": "文学院",
+  "major": "广告学",
+  "batch": 2,
+  "courses": [
+    {
+      "name": "营销学概论",
+      "points": [
+        {
+          "chapter": "第1章 市场营销与营销观念",
+          "title": "市场营销的核心概念",
+          "summary": "能区分需要、欲望与需求三个层次，判断企业把欲望误当作需求时出现的偏差，并说明交换关系成立的条件。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 4.8,
+          "minutes": 50,
+          "prereqs": []
+        },
+        {
+          "chapter": "第1章 市场营销与营销观念",
+          "title": "五种营销观念的演变",
+          "summary": "能按生产、产品、推销、营销与社会营销五种观念排出演变顺序，判断具体企业行为属于哪一种观念。",
+          "importance": 1,
+          "difficulty": 2,
+          "weight": 4.8,
+          "minutes": 45,
+          "prereqs": []
+        },
+        {
+          "chapter": "第2章 市场营销环境",
+          "title": "营销环境的构成层次",
+          "summary": "能区分微观环境与宏观环境各自包含的要素，判断某一外部变化属于哪一层次并影响哪个环节。",
+          "importance": 1,
+          "difficulty": 2,
+          "weight": 4.4,
+          "minutes": 45,
+          "prereqs": []
+        },
+        {
+          "chapter": "第2章 市场营销环境",
+          "title": "PEST 分析的四个维度",
+          "summary": "能按政治、经济、社会与技术四个维度整理环境信息，判断各维度对广告与渠道决策的具体影响。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 5.2,
+          "minutes": 50,
+          "prereqs": [
+            "营销环境的构成层次"
+          ]
+        },
+        {
+          "chapter": "第2章 市场营销环境",
+          "title": "SWOT 分析与策略匹配",
+          "summary": "能把内部优势劣势与外部机会威胁交叉配对，判断四种组合下可选的总体策略方向及其静态局限。",
+          "importance": 2,
+          "difficulty": 3,
+          "weight": 5.2,
+          "minutes": 60,
+          "prereqs": [
+            "PEST 分析的四个维度"
+          ]
+        },
+        {
+          "chapter": "第3章 消费者市场与购买行为",
+          "title": "消费者购买决策的五个阶段",
+          "summary": "能按问题确认、信息搜集、方案评价、购买与购后行为排出决策阶段，判断各阶段所需的信息支持。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 5.2,
+          "minutes": 50,
+          "prereqs": []
+        },
+        {
+          "chapter": "第3章 消费者市场与购买行为",
+          "title": "影响购买行为的四类因素",
+          "summary": "能从文化、社会、个人与心理四类因素解释购买差异，判断其中哪一类在具体情境中起主导作用。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 4.8,
+          "minutes": 50,
+          "prereqs": []
+        },
+        {
+          "chapter": "第4章 市场细分与目标市场",
+          "title": "市场细分的四类标准",
+          "summary": "能按地理、人口、心理与行为四类标准细分市场，判断细分结果是否满足可衡量与可进入的要求。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 5.2,
+          "minutes": 50,
+          "prereqs": [
+            "消费者购买决策的五个阶段"
+          ]
+        },
+        {
+          "chapter": "第4章 市场细分与目标市场",
+          "title": "目标市场选择的三种策略",
+          "summary": "能比较无差异、差异与集中三种覆盖策略，判断企业资源与竞争格局对策略选择的影响和风险。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 5.2,
+          "minutes": 60,
+          "prereqs": [
+            "市场细分的四类标准"
+          ]
+        },
+        {
+          "chapter": "第4章 市场细分与目标市场",
+          "title": "市场定位的三种方法",
+          "summary": "能按属性、利益与竞争者对比确定定位点，判断定位陈述是否具体可感，并说明重新定位的时机。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 5.2,
+          "minutes": 65,
+          "prereqs": [
+            "目标市场选择的三种策略"
+          ]
+        },
+        {
+          "chapter": "第5章 产品策略",
+          "title": "产品整体概念的层次",
+          "summary": "能区分核心、形式与附加产品三个层次，判断同一产品在不同层次上的竞争着力点与设计取舍。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 4.8,
+          "minutes": 45,
+          "prereqs": []
+        },
+        {
+          "chapter": "第5章 产品策略",
+          "title": "产品生命周期的阶段策略",
+          "summary": "能按投入、成长、成熟与衰退判断阶段特征，选择相应的产品与促销组合，并说明判断阶段的指标。",
+          "importance": 2,
+          "difficulty": 3,
+          "weight": 6,
+          "minutes": 65,
+          "prereqs": [
+            "产品整体概念的层次"
+          ]
+        },
+        {
+          "chapter": "第5章 产品策略",
+          "title": "产品组合的宽度与深度",
+          "summary": "能计算产品线的宽度、长度与深度，判断企业扩展或收缩产品组合的动机，并说明品牌延伸的风险。",
+          "importance": 1,
+          "difficulty": 2,
+          "weight": 4.4,
+          "minutes": 45,
+          "prereqs": [
+            "产品整体概念的层次"
+          ]
+        },
+        {
+          "chapter": "第5章 产品策略",
+          "title": "品牌资产的构成与含义",
+          "summary": "能说明品牌认知、联想、忠诚与感知质量如何构成品牌资产，判断品牌延伸的适用条件与测量思路。",
+          "importance": 1,
+          "difficulty": 2,
+          "weight": 4.4,
+          "minutes": 45,
+          "prereqs": []
+        },
+        {
+          "chapter": "第6章 价格策略",
+          "title": "定价的三种导向方法",
+          "summary": "能按成本、需求与竞争三种导向设计定价，判断各导向隐含的价格弹性假设与适用的市场条件。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 5.6,
+          "minutes": 65,
+          "prereqs": [
+            "产品整体概念的层次"
+          ]
+        },
+        {
+          "chapter": "第6章 价格策略",
+          "title": "新产品定价的两种策略",
+          "summary": "能比较撇脂定价与渗透定价的适用条件，判断产品新颖度与价格敏感度对策略选择的影响。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 4.8,
+          "minutes": 50,
+          "prereqs": [
+            "定价的三种导向方法"
+          ]
+        },
+        {
+          "chapter": "第7章 分销渠道策略",
+          "title": "分销渠道的层级结构",
+          "summary": "能说明零级到三级渠道的层级差别，判断渠道长度与产品特性、市场分散程度之间的对应关系。",
+          "importance": 1,
+          "difficulty": 2,
+          "weight": 4.8,
+          "minutes": 45,
+          "prereqs": []
+        },
+        {
+          "chapter": "第7章 分销渠道策略",
+          "title": "渠道冲突的类型与化解",
+          "summary": "能区分水平冲突与垂直冲突，判断冲突成因并给出协调或重构的处理方向，识别窜货的典型表现。",
+          "importance": 2,
+          "difficulty": 3,
+          "weight": 4.8,
+          "minutes": 60,
+          "prereqs": [
+            "分销渠道的层级结构"
+          ]
+        },
+        {
+          "chapter": "第8章 促销与整合营销传播",
+          "title": "促销组合的四个工具",
+          "summary": "能说明广告、人员推销、销售促进与公关各自的适用场合，判断组合比例如何随产品与市场调整。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5.2,
+          "minutes": 50,
+          "prereqs": []
+        },
+        {
+          "chapter": "第8章 促销与整合营销传播",
+          "title": "整合营销传播的基本主张",
+          "summary": "能说明以统一声音面向顾客的主张，判断多渠道信息不一致造成的传播损耗，并指出落实的组织条件。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 5.2,
+          "minutes": 65,
+          "prereqs": [
+            "促销组合的四个工具"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "传播伦理与广告法规",
+      "points": [
+        {
+          "chapter": "第1章 传播伦理的基本问题",
+          "title": "伦理与法律的区分",
+          "summary": "能说明伦理要求高于法律底线的理由，判断某一行为合法却不合伦理的情形，并说明行业自律的作用。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5.7,
+          "minutes": 45,
+          "prereqs": []
+        },
+        {
+          "chapter": "第1章 传播伦理的基本问题",
+          "title": "功利主义与义务论的分析框架",
+          "summary": "能用后果计算与普遍化检验两种思路分析同一广告争议，判断两种结论分歧的根源与各自局限。",
+          "importance": 1,
+          "difficulty": 3,
+          "weight": 6.2,
+          "minutes": 65,
+          "prereqs": []
+        },
+        {
+          "chapter": "第2章 传播职业伦理与真实原则",
+          "title": "真实原则与误导性表达",
+          "summary": "能区分虚假陈述与误导性表达，判断省略关键信息、制造错误联想是否构成欺骗，并说明举证归属。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 6.2,
+          "minutes": 50,
+          "prereqs": [
+            "伦理与法律的区分"
+          ]
+        },
+        {
+          "chapter": "第2章 传播职业伦理与真实原则",
+          "title": "隐私边界与知情同意",
+          "summary": "能说明个人信息收集中的告知与同意要求，判断隐性收集与二次利用的伦理问题及场景合理原则。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 5.7,
+          "minutes": 50,
+          "prereqs": [
+            "伦理与法律的区分"
+          ]
+        },
+        {
+          "chapter": "第2章 传播职业伦理与真实原则",
+          "title": "隐性广告的伦理争议",
+          "summary": "能说明广告与内容混同对受众信任的损害，判断植入式广告与软文应当如何作出显著标识。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5.2,
+          "minutes": 45,
+          "prereqs": [
+            "真实原则与误导性表达"
+          ]
+        },
+        {
+          "chapter": "第3章 广告法律体系与审查制度",
+          "title": "广告审查制度的基本流程",
+          "summary": "能说明广告经营者与发布者的查验义务及行政审查环节，判断不同主体在同一违法广告中的责任分担。",
+          "importance": 1,
+          "difficulty": 2,
+          "weight": 6.2,
+          "minutes": 55,
+          "prereqs": []
+        },
+        {
+          "chapter": "第3章 广告法律体系与审查制度",
+          "title": "广告法与相关法律的衔接",
+          "summary": "能说明广告法与消费者权益保护、反不正当竞争之间的关系，判断同一行为可能触及的多重规范。",
+          "importance": 1,
+          "difficulty": 2,
+          "weight": 5.7,
+          "minutes": 50,
+          "prereqs": [
+            "广告审查制度的基本流程"
+          ]
+        },
+        {
+          "chapter": "第4章 广告内容的合法性边界",
+          "title": "绝对化用语的判断",
+          "summary": "能识别最高级与唯一性表述的常见形式，判断特定语境下是否构成绝对化用语，并给出替代表达。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 6.2,
+          "minutes": 60,
+          "prereqs": [
+            "广告法与相关法律的衔接"
+          ]
+        },
+        {
+          "chapter": "第4章 广告内容的合法性边界",
+          "title": "比较广告的合法性边界",
+          "summary": "能说明比较广告在比较对象、依据与贬损上的限制，判断对比性表述是否构成不正当竞争。",
+          "importance": 2,
+          "difficulty": 3,
+          "weight": 6.2,
+          "minutes": 65,
+          "prereqs": [
+            "绝对化用语的判断"
+          ]
+        },
+        {
+          "chapter": "第4章 广告内容的合法性边界",
+          "title": "特殊商品广告的限制",
+          "summary": "能说明药品、医疗器械、烟草与酒类广告在媒介与内容上的特别限制，判断常见的违规表现形式。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 6.7,
+          "minutes": 55,
+          "prereqs": [
+            "广告法与相关法律的衔接"
+          ]
+        },
+        {
+          "chapter": "第5章 广告活动主体的责任",
+          "title": "广告代言人的责任",
+          "summary": "能说明代言人须使用商品、核对证明且不得推荐未使用商品，判断明知虚假仍代言应承担的责任。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5.7,
+          "minutes": 50,
+          "prereqs": [
+            "特殊商品广告的限制"
+          ]
+        },
+        {
+          "chapter": "第5章 广告活动主体的责任",
+          "title": "虚假广告的法律责任",
+          "summary": "能区分行政责任、民事责任与刑事责任，判断虚假广告认定中欺骗与误导两种情形的构成要件。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 6.7,
+          "minutes": 65,
+          "prereqs": [
+            "广告代言人的责任"
+          ]
+        },
+        {
+          "chapter": "第6章 互联网广告与数据合规",
+          "title": "互联网广告的可识别性",
+          "summary": "能说明互联网广告须显著标明广告的要求，判断信息流、搜索结果与直播中广告标识的合规做法。",
+          "importance": 1,
+          "difficulty": 2,
+          "weight": 5.7,
+          "minutes": 50,
+          "prereqs": [
+            "广告审查制度的基本流程"
+          ]
+        },
+        {
+          "chapter": "第6章 互联网广告与数据合规",
+          "title": "弹窗广告与用户选择权",
+          "summary": "能说明弹窗广告应显著标明关闭标志且不得误导点击，判断强制观看与诱导跳转的具体违规点。",
+          "importance": 1,
+          "difficulty": 2,
+          "weight": 5.2,
+          "minutes": 45,
+          "prereqs": [
+            "互联网广告的可识别性"
+          ]
+        },
+        {
+          "chapter": "第6章 互联网广告与数据合规",
+          "title": "个人信息处理的基本原则",
+          "summary": "能说明合法正当必要与最小化原则的含义，判断收集范围超出服务所需时存在的合规风险。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 5.7,
+          "minutes": 50,
+          "prereqs": [
+            "隐私边界与知情同意"
+          ]
+        },
+        {
+          "chapter": "第6章 互联网广告与数据合规",
+          "title": "算法推荐的伦理风险",
+          "summary": "能说明过滤气泡与差别定价的形成机制，判断算法推荐应承担的透明度与可解释义务，以及用户可主张的救济方式。",
+          "importance": 2,
+          "difficulty": 3,
+          "weight": 6.2,
+          "minutes": 60,
+          "prereqs": [
+            "个人信息处理的基本原则"
+          ]
+        },
+        {
+          "chapter": "第6章 互联网广告与数据合规",
+          "title": "广告伦理的自律机制",
+          "summary": "能说明行业协会与平台规则在事前约束中的作用，判断自律失效时转向法律他律的条件，并说明自律规则通常约束的环节。",
+          "importance": 1,
+          "difficulty": 2,
+          "weight": 4.8,
+          "minutes": 40,
+          "prereqs": [
+            "伦理与法律的区分"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "广告创意学",
+      "points": [
+        {
+          "chapter": "第1章 广告创意的本质",
+          "title": "广告创意与艺术创作的差别",
+          "summary": "能说明广告创意受传播目标、媒介条件与预算约束的特点，判断纯艺术表达难以直接移植的原因。",
+          "importance": 1,
+          "difficulty": 2,
+          "weight": 5.9,
+          "minutes": 45,
+          "prereqs": []
+        },
+        {
+          "chapter": "第1章 广告创意的本质",
+          "title": "创意的原创性与相关性",
+          "summary": "能说明新颖与切题两个评价维度，判断只为求新奇而与产品无关的创意为何无法带来转化。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 6.3,
+          "minutes": 50,
+          "prereqs": [
+            "广告创意与艺术创作的差别"
+          ]
+        },
+        {
+          "chapter": "第2章 创意思维方法",
+          "title": "头脑风暴法的四条规则",
+          "summary": "能说出延迟评判、自由联想、追求数量与组合改进四条规则，判断讨论走偏时应当如何纠正。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5.9,
+          "minutes": 45,
+          "prereqs": []
+        },
+        {
+          "chapter": "第2章 创意思维方法",
+          "title": "垂直思维与水平思维",
+          "summary": "能区分沿逻辑深挖与横向跳转两种思维方式，判断创意卡壳时应当切换到哪一种并说明理由。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5.4,
+          "minutes": 45,
+          "prereqs": [
+            "头脑风暴法的四条规则"
+          ]
+        },
+        {
+          "chapter": "第2章 创意思维方法",
+          "title": "思维导图在创意发想中的用法",
+          "summary": "能以核心词为中心向外发散关键词层级，判断发散结果如何收敛筛选为可执行的创意方向。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 4.4,
+          "minutes": 30,
+          "prereqs": [
+            "头脑风暴法的四条规则"
+          ]
+        },
+        {
+          "chapter": "第3章 创意策略的三种路径",
+          "title": "创意简报的构成要素",
+          "summary": "能说出传播目标、目标受众、单一诉求与调性等要素，判断简报含糊会导致的反复返工与失焦。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 5.9,
+          "minutes": 45,
+          "prereqs": []
+        },
+        {
+          "chapter": "第3章 创意策略的三种路径",
+          "title": "独特销售主张的三项条件",
+          "summary": "能说明主张须包含具体利益、独一无二且足够有力，判断产品同质化时提炼卖点的可行路径。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 6.3,
+          "minutes": 55,
+          "prereqs": [
+            "创意简报的构成要素"
+          ]
+        },
+        {
+          "chapter": "第3章 创意策略的三种路径",
+          "title": "品牌形象论的创意取向",
+          "summary": "能说明以形象与个性建立长期偏好的主张，判断形象广告与促销广告的分工及适用的品类条件。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5.9,
+          "minutes": 50,
+          "prereqs": [
+            "创意简报的构成要素"
+          ]
+        },
+        {
+          "chapter": "第3章 创意策略的三种路径",
+          "title": "定位论对创意的约束",
+          "summary": "能说明占据心智位置的定位要求如何限定创意方向，判断定位与创意冲突时应当保留哪一方。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 6.3,
+          "minutes": 60,
+          "prereqs": [
+            "独特销售主张的三项条件"
+          ]
+        },
+        {
+          "chapter": "第4章 创意表现手法",
+          "title": "理性诉求与感性诉求",
+          "summary": "能按购买动机与信息加工方式选择诉求类型，判断高卷入与低卷入产品在诉求比例上的差异。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 5.9,
+          "minutes": 45,
+          "prereqs": [
+            "创意简报的构成要素"
+          ]
+        },
+        {
+          "chapter": "第4章 创意表现手法",
+          "title": "比喻与夸张的表现力",
+          "summary": "能说明比喻建立相似联想、夸张放大产品利益的手法，判断夸张越过可信边界后的传播后果。",
+          "importance": 1,
+          "difficulty": 2,
+          "weight": 5.4,
+          "minutes": 45,
+          "prereqs": [
+            "理性诉求与感性诉求"
+          ]
+        },
+        {
+          "chapter": "第4章 创意表现手法",
+          "title": "视觉隐喻的构建方式",
+          "summary": "能由产品属性提取视觉元素并组织隐喻关系，判断图形歧义造成误读时应当如何修正画面。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 6.6,
+          "minutes": 65,
+          "prereqs": [
+            "比喻与夸张的表现力"
+          ]
+        },
+        {
+          "chapter": "第4章 创意表现手法",
+          "title": "系列广告的创意延展",
+          "summary": "能设计统一母题下可替换的执行版本，判断系列延展中一致性与新鲜感之间需要把握的平衡。",
+          "importance": 1,
+          "difficulty": 3,
+          "weight": 6.3,
+          "minutes": 60,
+          "prereqs": [
+            "视觉隐喻的构建方式"
+          ]
+        },
+        {
+          "chapter": "第5章 广告文案写作",
+          "title": "广告标语的写作要求",
+          "summary": "能写出简短、上口且便于记忆的标语，判断标语与品牌名、产品利益之间的连接是否自然顺畅。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 5.9,
+          "minutes": 45,
+          "prereqs": [
+            "创意简报的构成要素"
+          ]
+        },
+        {
+          "chapter": "第5章 广告文案写作",
+          "title": "文案标题与正文的结构",
+          "summary": "能按引起注意、展开利益与给出行动组织文案，判断长文案与短文案各自适用的媒介与品类。",
+          "importance": 1,
+          "difficulty": 2,
+          "weight": 5.4,
+          "minutes": 45,
+          "prereqs": [
+            "广告标语的写作要求"
+          ]
+        },
+        {
+          "chapter": "第6章 创意评估与执行",
+          "title": "创意评估的常用指标",
+          "summary": "能从记忆度、理解度与好感度评估创意，判断评估结果受投放条件干扰的情形，区分前测与后测。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5.9,
+          "minutes": 50,
+          "prereqs": [
+            "系列广告的创意延展"
+          ]
+        },
+        {
+          "chapter": "第6章 创意评估与执行",
+          "title": "创意与媒介形式的匹配",
+          "summary": "能说明竖屏、户外与音频媒介对创意的形式要求，判断同一创意跨媒介移植时出现的信息损耗。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 6.3,
+          "minutes": 50,
+          "prereqs": [
+            "创意评估的常用指标"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "广告心理学",
+      "points": [
+        {
+          "chapter": "第1章 广告心理学的研究对象",
+          "title": "广告心理学的三种研究取向",
+          "summary": "能区分实验、调查与个案三种取向各自适合的问题，判断某一研究结论可以推广的范围与限度。",
+          "importance": 1,
+          "difficulty": 2,
+          "weight": 5.4,
+          "minutes": 45,
+          "prereqs": []
+        },
+        {
+          "chapter": "第1章 广告心理学的研究对象",
+          "title": "广告心理效果的发生顺序",
+          "summary": "能按接触、注意、理解、记忆与行动排出心理反应链，判断某一环节失效导致的整体效果下降。",
+          "importance": 1,
+          "difficulty": 2,
+          "weight": 5,
+          "minutes": 45,
+          "prereqs": [
+            "广告心理学的三种研究取向"
+          ]
+        },
+        {
+          "chapter": "第2章 注意与知觉",
+          "title": "注意的类型与广告策略",
+          "summary": "能区分有意注意与无意注意，判断低介入情境下引发注意的常用手法及其对品牌记忆的代价。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5.9,
+          "minutes": 50,
+          "prereqs": []
+        },
+        {
+          "chapter": "第2章 注意与知觉",
+          "title": "绝对阈限与差别阈限",
+          "summary": "能说明刚能察觉的最小刺激量与最小可觉差，判断包装改版与价格调整必须越过差别阈限的理由。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 5.9,
+          "minutes": 60,
+          "prereqs": [
+            "注意的类型与广告策略"
+          ]
+        },
+        {
+          "chapter": "第2章 注意与知觉",
+          "title": "知觉的整体性与构图",
+          "summary": "能说明受众按整体组织信息的特点，判断画面元素过散造成的识别困难，并说明接近与相似原则。",
+          "importance": 1,
+          "difficulty": 2,
+          "weight": 5,
+          "minutes": 45,
+          "prereqs": []
+        },
+        {
+          "chapter": "第2章 注意与知觉",
+          "title": "图形与背景关系的运用",
+          "summary": "能说明主体与背景相互分离的知觉规律，判断正负形设计中信息被误读的原因并给出修正办法。",
+          "importance": 1,
+          "difficulty": 2,
+          "weight": 5,
+          "minutes": 45,
+          "prereqs": [
+            "知觉的整体性与构图"
+          ]
+        },
+        {
+          "chapter": "第2章 注意与知觉",
+          "title": "知觉的选择性与广告干扰",
+          "summary": "能说明选择性注意、选择性理解与选择性记忆三层过滤，判断广告信息在传递中被削减的环节。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 5.4,
+          "minutes": 50,
+          "prereqs": [
+            "图形与背景关系的运用"
+          ]
+        },
+        {
+          "chapter": "第3章 学习与记忆",
+          "title": "经典条件反射与品牌联想",
+          "summary": "能说明中性品牌与愉快刺激反复配对形成联结，判断联想建立所需的重复次数与时空接近条件。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 5.9,
+          "minutes": 60,
+          "prereqs": []
+        },
+        {
+          "chapter": "第3章 学习与记忆",
+          "title": "操作性条件反射与强化",
+          "summary": "能说明购后奖励如何强化重复购买，判断积分、试用与返券在强化安排中的作用及消退风险。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5.4,
+          "minutes": 50,
+          "prereqs": [
+            "经典条件反射与品牌联想"
+          ]
+        },
+        {
+          "chapter": "第3章 学习与记忆",
+          "title": "记忆的三级加工模型",
+          "summary": "能区分感觉记忆、短时记忆与长时记忆的容量与保持时间，判断信息进入长时记忆所需的条件。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5.4,
+          "minutes": 50,
+          "prereqs": []
+        },
+        {
+          "chapter": "第3章 学习与记忆",
+          "title": "遗忘规律与重复投放",
+          "summary": "能说明遗忘先快后慢的规律，判断广告重复间隔应如何安排以维持记忆，并指出过度重复的副作用。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 6.4,
+          "minutes": 65,
+          "prereqs": [
+            "记忆的三级加工模型"
+          ]
+        },
+        {
+          "chapter": "第3章 学习与记忆",
+          "title": "品牌联想网络的激活",
+          "summary": "能说明节点与连结构成的联想结构，判断广告如何激活已有联想并扩展新连结，并说明测量思路。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 5.9,
+          "minutes": 60,
+          "prereqs": [
+            "经典条件反射与品牌联想"
+          ]
+        },
+        {
+          "chapter": "第4章 需要、动机与态度",
+          "title": "需要层次与广告诉求",
+          "summary": "能说明由生理需要到自我实现需要的层级，判断同一产品面向不同需要层级时的诉求转换方式。",
+          "importance": 1,
+          "difficulty": 2,
+          "weight": 5,
+          "minutes": 45,
+          "prereqs": []
+        },
+        {
+          "chapter": "第4章 需要、动机与态度",
+          "title": "显性动机与隐性动机",
+          "summary": "能区分受访者愿意陈述的动机与深层动机，判断采用投射技术研究购买动机的理由与解释限度。",
+          "importance": 2,
+          "difficulty": 3,
+          "weight": 5.4,
+          "minutes": 60,
+          "prereqs": [
+            "需要层次与广告诉求"
+          ]
+        },
+        {
+          "chapter": "第4章 需要、动机与态度",
+          "title": "态度的三种成分构成",
+          "summary": "能说明认知、情感与行为倾向三成分之间的关系，判断态度与购买行为不一致时可能出现的原因。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 5.4,
+          "minutes": 50,
+          "prereqs": []
+        },
+        {
+          "chapter": "第5章 情感与情绪",
+          "title": "情感唤起与广告记忆",
+          "summary": "能说明情绪唤醒强度对记忆编码的影响，判断恐惧诉求越过适度水平后出现的回避与反感。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 5.9,
+          "minutes": 65,
+          "prereqs": [
+            "态度的三种成分构成"
+          ]
+        },
+        {
+          "chapter": "第6章 决策与说服过程",
+          "title": "说服的中心路径与边缘路径",
+          "summary": "能说明高卷入走中心路径、低卷入走边缘路径，判断论据质量与代言人吸引力各自起作用的条件。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 6.3,
+          "minutes": 70,
+          "prereqs": [
+            "态度的三种成分构成"
+          ]
+        },
+        {
+          "chapter": "第6章 决策与说服过程",
+          "title": "决策中的启发式偏差",
+          "summary": "能说明锚定、可得性与损失厌恶在比价中的表现，判断价格呈现顺序对消费者判断的实际影响。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5.4,
+          "minutes": 50,
+          "prereqs": [
+            "说服的中心路径与边缘路径"
+          ]
+        }
+      ]
+    }
+  ]
+}

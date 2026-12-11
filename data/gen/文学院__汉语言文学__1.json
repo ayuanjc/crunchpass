@@ -1,0 +1,933 @@
+{
+  "college": "文学院",
+  "major": "汉语言文学",
+  "batch": 1,
+  "courses": [
+    {
+      "name": "古代汉语",
+      "points": [
+        {
+          "chapter": "第1章 绪论与学习门径",
+          "title": "古代汉语的两种书面语系统",
+          "summary": "能说明文言与古白话在词汇、语法上的主要差别，判断一段材料属于哪种书面语系统并说出判断依据。",
+          "importance": 2,
+          "difficulty": 1,
+          "weight": 5,
+          "minutes": 30,
+          "prereqs": []
+        },
+        {
+          "chapter": "第1章 绪论与学习门径",
+          "title": "古今汉语差异的对照阅读",
+          "summary": "能对照现代汉语译文找出原文中的省略、活用与语序变化，独立读懂浅近文言短文并准确翻译关键句。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 4,
+          "minutes": 25,
+          "prereqs": [
+            "古代汉语的两种书面语系统"
+          ]
+        },
+        {
+          "chapter": "第2章 汉字的形体演变",
+          "title": "甲骨文金文到小篆的演变",
+          "summary": "能按时代顺序排列甲骨文、金文、小篆、隶书的代表字形，说明各阶段笔画与结构的简化趋势。",
+          "importance": 2,
+          "difficulty": 1,
+          "weight": 6,
+          "minutes": 30,
+          "prereqs": []
+        },
+        {
+          "chapter": "第2章 汉字的形体演变",
+          "title": "隶变对汉字结构的影响",
+          "summary": "能指出隶变后由圆转方、偏旁变形与讹混的典型字例，判断某字的形体变化属于隶变结果还是后来简化。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5,
+          "minutes": 45,
+          "prereqs": [
+            "甲骨文金文到小篆的演变"
+          ]
+        },
+        {
+          "chapter": "第3章 汉字的构造与通假",
+          "title": "六书的分类与判别",
+          "summary": "能按象形、指事、会意、形声、转注、假借的定义判别具体汉字的构造方式，说明形声字形旁与声旁的组合关系。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 7,
+          "minutes": 60,
+          "prereqs": [
+            "甲骨文金文到小篆的演变"
+          ]
+        },
+        {
+          "chapter": "第3章 汉字的构造与通假",
+          "title": "通假字与本字的辨认",
+          "summary": "能依据上下文与古音关系确定通假字所对应的本字，区分通假、古今字与异体字三种不同的用字现象。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 6,
+          "minutes": 50,
+          "prereqs": [
+            "六书的分类与判别"
+          ]
+        },
+        {
+          "chapter": "第4章 古今词义的演变",
+          "title": "词义扩大缩小与转移",
+          "summary": "能举出词义扩大、缩小、转移的典型例子，判断一个古今异义词的演变类型并解释其古义与今义的具体差别。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 6,
+          "minutes": 50,
+          "prereqs": []
+        },
+        {
+          "chapter": "第4章 古今词义的演变",
+          "title": "古今词义褒贬色彩的变化",
+          "summary": "能辨别词义感情色彩由褒转贬或由贬转褒的现象，在翻译中选准带色彩的对应词而不误用今义。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5,
+          "minutes": 45,
+          "prereqs": [
+            "词义扩大缩小与转移"
+          ]
+        },
+        {
+          "chapter": "第5章 词的本义与引申义",
+          "title": "本义与本字本形的对应",
+          "summary": "能借助字形与本义材料确定词的本义，说明本义与引申义、假借义的区别，判断注释中哪一义项属于本义。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 4,
+          "minutes": 40,
+          "prereqs": [
+            "通假字与本字的辨认"
+          ]
+        },
+        {
+          "chapter": "第5章 词的本义与引申义",
+          "title": "引申义的两种方式",
+          "summary": "能按辐射式与链条式两种途径梳理多义词的义项关系，画出引申序列并解释相邻义项之间的关联依据。",
+          "importance": 1,
+          "difficulty": 3,
+          "weight": 4,
+          "minutes": 55,
+          "prereqs": [
+            "本义与本字本形的对应"
+          ]
+        },
+        {
+          "chapter": "第6章 实词活用与词类",
+          "title": "名词活用为动词的条件",
+          "summary": "能依据句中位置、前后搭配与副词修饰判断名词是否活用为动词，并准确译出活用后所带的动作意义。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 6,
+          "minutes": 50,
+          "prereqs": []
+        },
+        {
+          "chapter": "第6章 实词活用与词类",
+          "title": "使动用法与意动用法的区别",
+          "summary": "能区分名词、形容词、动词的使动与意动，按使宾语怎样与认为宾语怎样两种格式翻译，并说明判断依据。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 6,
+          "minutes": 60,
+          "prereqs": [
+            "名词活用为动词的条件"
+          ]
+        },
+        {
+          "chapter": "第7章 虚词与常见句式",
+          "title": "之乎者也的常见用法",
+          "summary": "能归纳之、其、而、以、于、也等常见虚词的主要用法，在具体句子中确定其词性与语法作用。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 7,
+          "minutes": 55,
+          "prereqs": []
+        },
+        {
+          "chapter": "第7章 虚词与常见句式",
+          "title": "判断句与被动句的标记",
+          "summary": "能识别者……也、乃、即等判断格式与为……所、见、被等被动标记，说明无标记被动句的判定依据。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 6,
+          "minutes": 50,
+          "prereqs": []
+        },
+        {
+          "chapter": "第7章 虚词与常见句式",
+          "title": "宾语前置的三种条件",
+          "summary": "能说出疑问代词作宾语、否定句代词作宾语、用是或之提宾三种前置条件，还原前置宾语并解释语序规律。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 6,
+          "minutes": 60,
+          "prereqs": [
+            "之乎者也的常见用法"
+          ]
+        },
+        {
+          "chapter": "第8章 古书注解与工具书",
+          "title": "古注术语的辨读方法",
+          "summary": "能读懂传、笺、疏、注、正义等注释体例，解释曰、为、犹、读为、如字等术语所表示的注音释义关系。",
+          "importance": 2,
+          "difficulty": 1,
+          "weight": 4,
+          "minutes": 30,
+          "prereqs": []
+        },
+        {
+          "chapter": "第8章 古书注解与工具书",
+          "title": "说文解字与辞书的查检",
+          "summary": "能按部首与笔画查检说文解字、康熙字典与常用古汉语词典，说明部首归并与检字时容易出错的情形。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 4,
+          "minutes": 25,
+          "prereqs": [
+            "古注术语的辨读方法"
+          ]
+        },
+        {
+          "chapter": "第9章 音韵与诗词格律",
+          "title": "平仄与近体诗格律",
+          "summary": "能标注五言七言的平仄格式，判断粘对、拗救与孤平问题，说明近体诗在押韵与对仗上的基本要求。",
+          "importance": 2,
+          "difficulty": 3,
+          "weight": 5,
+          "minutes": 60,
+          "prereqs": []
+        },
+        {
+          "chapter": "第9章 音韵与诗词格律",
+          "title": "古音通假与韵部关系",
+          "summary": "能说明上古韵部与今音的对应差异，用韵部关系解释诗押韵与通假现象，不把今音当作判断依据。",
+          "importance": 1,
+          "difficulty": 3,
+          "weight": 4,
+          "minutes": 55,
+          "prereqs": [
+            "平仄与近体诗格律"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "现代汉语",
+      "points": [
+        {
+          "chapter": "第1章 绪论",
+          "title": "现代汉语方言分区概况",
+          "summary": "能说出官话、吴、湘、赣、客家、闽、粤七区的分布与代表点，判断某地方言大致归属并说明语音依据。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 4,
+          "minutes": 30,
+          "prereqs": []
+        },
+        {
+          "chapter": "第1章 绪论",
+          "title": "现代汉语的语体与规范",
+          "summary": "能区分口语与书面语、文学语体与科学语体的差别，判断具体表达是否合乎普通话的规范要求。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 3,
+          "minutes": 25,
+          "prereqs": [
+            "现代汉语方言分区概况"
+          ]
+        },
+        {
+          "chapter": "第2章 语音",
+          "title": "声母的发音部位与方法",
+          "summary": "能按双唇、唇齿、舌尖前、舌尖后、舌面等部位与塞、擦、塞擦、鼻、边等发音方法给声母归类。",
+          "importance": 3,
+          "difficulty": 1,
+          "weight": 6,
+          "minutes": 35,
+          "prereqs": []
+        },
+        {
+          "chapter": "第2章 语音",
+          "title": "韵母的结构与四呼",
+          "summary": "能划分韵头、韵腹、韵尾，按四呼给韵母归类，判断具体音节中韵母各部分的构成与主元音位置。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5,
+          "minutes": 45,
+          "prereqs": [
+            "声母的发音部位与方法"
+          ]
+        },
+        {
+          "chapter": "第2章 语音",
+          "title": "声调的调值与调类",
+          "summary": "能用五度标记法写出普通话四个调类的调值，判断方言调类与普通话调类的对应关系，说明入声的消失。",
+          "importance": 3,
+          "difficulty": 1,
+          "weight": 5,
+          "minutes": 35,
+          "prereqs": [
+            "声母的发音部位与方法"
+          ]
+        },
+        {
+          "chapter": "第2章 语音",
+          "title": "音节结构分析与拼写规则",
+          "summary": "能按声母、韵头、韵腹、韵尾、声调拆分音节，判断拼写中隔音字母、ü上两点省略与标调位置的正确用法。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 5.5,
+          "minutes": 60,
+          "prereqs": [
+            "声母的发音部位与方法",
+            "声调的调值与调类"
+          ]
+        },
+        {
+          "chapter": "第2章 语音",
+          "title": "语流音变中的上声变调",
+          "summary": "能说明上声连读、一与不的变调规律，判断具体语句中每个音节的调值变化并标出实际读音。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5,
+          "minutes": 45,
+          "prereqs": [
+            "声母的发音部位与方法"
+          ]
+        },
+        {
+          "chapter": "第3章 文字",
+          "title": "汉字的笔画与笔顺规则",
+          "summary": "能数出具体汉字的笔画数，按先横后竖、先外后内等规则判断笔顺，说明常见易错字的笔顺分歧所在。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 3,
+          "minutes": 25,
+          "prereqs": []
+        },
+        {
+          "chapter": "第3章 文字",
+          "title": "形声字的形旁与声旁",
+          "summary": "能拆出形声字的形旁与声旁，说明形旁表义、声旁表音的局限，判断声旁在今天是否仍能准确提示读音。",
+          "importance": 2,
+          "difficulty": 1,
+          "weight": 4,
+          "minutes": 30,
+          "prereqs": []
+        },
+        {
+          "chapter": "第4章 词汇",
+          "title": "语素与词的两级区分",
+          "summary": "能用替换法与剩余法判断一个语言单位是语素还是词，说明词与短语在扩展性上的差别并确定词的数量。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 6,
+          "minutes": 50,
+          "prereqs": []
+        },
+        {
+          "chapter": "第4章 词汇",
+          "title": "合成词的构造方式",
+          "summary": "能按联合、偏正、动宾、补充、主谓五种方式给合成词归类，判断附加式与重叠式的构造层次。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 6,
+          "minutes": 60,
+          "prereqs": [
+            "语素与词的两级区分"
+          ]
+        },
+        {
+          "chapter": "第4章 词汇",
+          "title": "同义词与反义词的辨析",
+          "summary": "能从语义轻重、范围大小、感情色彩、搭配对象四方面辨析同义词，判断反义词的绝对与相对类型。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5,
+          "minutes": 45,
+          "prereqs": [
+            "语素与词的两级区分"
+          ]
+        },
+        {
+          "chapter": "第4章 词汇",
+          "title": "基本词汇与一般词汇",
+          "summary": "能说明基本词汇的稳固性、能产性与全民常用性，判断新词、古语词、方言词与外来词的归属。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 3,
+          "minutes": 25,
+          "prereqs": []
+        },
+        {
+          "chapter": "第5章 语法（词类）",
+          "title": "词类划分的功能标准",
+          "summary": "能按组合能力、充当句法成分的能力与形态变化给词归类，说明意义标准为何不能单独作为划分依据。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 6,
+          "minutes": 50,
+          "prereqs": []
+        },
+        {
+          "chapter": "第5章 语法（词类）",
+          "title": "副词与形容词的区分",
+          "summary": "能区分副词修饰动词形容词与形容词修饰名词的功能差别，判断程度副词与形容词重叠形式在句中充当的成分。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5,
+          "minutes": 45,
+          "prereqs": [
+            "词类划分的功能标准"
+          ]
+        },
+        {
+          "chapter": "第5章 语法（词类）",
+          "title": "兼类词与词类活用",
+          "summary": "能区分兼类词的固定归属与临时活用的语境性质，判断同一形式在不同句中的词性并说明判定理由。",
+          "importance": 2,
+          "difficulty": 3,
+          "weight": 4,
+          "minutes": 55,
+          "prereqs": [
+            "词类划分的功能标准",
+            "副词与形容词的区分"
+          ]
+        },
+        {
+          "chapter": "第6章 语法（句子）",
+          "title": "短语的五种结构类型",
+          "summary": "能按联合、偏正、动宾、补充、主谓划分短语，判断多层短语的层次关系与直接成分的切分位置。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 6,
+          "minutes": 50,
+          "prereqs": []
+        },
+        {
+          "chapter": "第6章 语法（句子）",
+          "title": "句子的成分分析法",
+          "summary": "能用中心词分析法与层次分析法分析单句，确定主谓宾定状补并说明两种方法各自的适用条件与局限。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 6.5,
+          "minutes": 65,
+          "prereqs": [
+            "短语的五种结构类型"
+          ]
+        },
+        {
+          "chapter": "第6章 语法（句子）",
+          "title": "复句的类型与关联词",
+          "summary": "能按并列、承接、递进、选择、转折、因果、条件、假设区分复句，判断关联词搭配与多重复句的层次。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5,
+          "minutes": 45,
+          "prereqs": [
+            "短语的五种结构类型"
+          ]
+        },
+        {
+          "chapter": "第7章 修辞",
+          "title": "比喻比拟借代的辨析",
+          "summary": "能按本体喻体是否出现、是否把物当人写、是否以特征代本体区分三种辞格，判断具体语句的辞格归属。",
+          "importance": 2,
+          "difficulty": 1,
+          "weight": 4,
+          "minutes": 30,
+          "prereqs": []
+        },
+        {
+          "chapter": "第7章 修辞",
+          "title": "辞格综合运用的层次",
+          "summary": "能说明连用、兼用与套用三种综合方式，分析一段话语中辞格的嵌套层次并判断其表达效果。",
+          "importance": 1,
+          "difficulty": 2,
+          "weight": 3,
+          "minutes": 35,
+          "prereqs": [
+            "比喻比拟借代的辨析"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "中国古代文学",
+      "points": [
+        {
+          "chapter": "第1章 先秦文学",
+          "title": "诗经的赋比兴手法",
+          "summary": "能区分赋、比、兴三种表现方式，判断具体诗篇属于哪种手法，并说明它们在叙事与抒情上的不同作用。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 6,
+          "minutes": 50,
+          "prereqs": []
+        },
+        {
+          "chapter": "第1章 先秦文学",
+          "title": "楚辞的文体与句式特征",
+          "summary": "能说明楚辞在句式、方言词与抒情主体上的特点，判断骚体与诗经四言体的差别并指出其句式来源。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5,
+          "minutes": 45,
+          "prereqs": [
+            "诗经的赋比兴手法"
+          ]
+        },
+        {
+          "chapter": "第1章 先秦文学",
+          "title": "先秦诸子散文的文体演变",
+          "summary": "能按语录体、对话体、专题论文三个阶段排列论语、孟子、庄子、荀子的文体形态，说明说理方式的演进。",
+          "importance": 2,
+          "difficulty": 1,
+          "weight": 5,
+          "minutes": 30,
+          "prereqs": []
+        },
+        {
+          "chapter": "第2章 秦汉文学",
+          "title": "汉赋的铺陈与体式",
+          "summary": "能说明骚体赋、大赋、抒情小赋的体制差别，判断具体赋作的体式并指出铺陈、夸饰与卒章显志的结构。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 3,
+          "minutes": 25,
+          "prereqs": []
+        },
+        {
+          "chapter": "第2章 秦汉文学",
+          "title": "史记的纪传体与叙事",
+          "summary": "能说明本纪、世家、列传、表、书的体例分工，分析互见法与细节选择如何塑造人物并评价其叙事效果。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 5,
+          "minutes": 60,
+          "prereqs": []
+        },
+        {
+          "chapter": "第2章 秦汉文学",
+          "title": "汉乐府与古诗十九首",
+          "summary": "能说明乐府诗缘事而发的叙事性与古诗十九首的文人抒情特征，比较二者在语言风格与情感基调上的差异。",
+          "importance": 2,
+          "difficulty": 1,
+          "weight": 4,
+          "minutes": 30,
+          "prereqs": [
+            "诗经的赋比兴手法"
+          ]
+        },
+        {
+          "chapter": "第3章 魏晋南北朝文学",
+          "title": "建安风骨的内涵与表现",
+          "summary": "能概括建安诗歌慷慨悲凉、直面现实的风貌，判断具体诗作是否体现风骨，并说明其与时代乱离的关系。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 6,
+          "minutes": 45,
+          "prereqs": [
+            "楚辞的文体与句式特征"
+          ]
+        },
+        {
+          "chapter": "第3章 魏晋南北朝文学",
+          "title": "陶渊明田园诗的风格",
+          "summary": "能说明陶诗平淡自然中含深味的特征，分析田园意象与日常劳动描写如何构成其人生选择与精神境界的表达。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5,
+          "minutes": 40,
+          "prereqs": [
+            "建安风骨的内涵与表现"
+          ]
+        },
+        {
+          "chapter": "第3章 魏晋南北朝文学",
+          "title": "志怪与志人小说的区别",
+          "summary": "能按写作目的、题材来源与叙事方式区分志怪与志人小说，判断具体条目属于哪一类并说明其史料与文学价值。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 3,
+          "minutes": 25,
+          "prereqs": []
+        },
+        {
+          "chapter": "第4章 隋唐五代文学",
+          "title": "唐诗的初盛中晚分期",
+          "summary": "能按四唐分期排列代表诗人与诗风变化，判断具体作品大致所属阶段，并说明分期依据与其中的争议。",
+          "importance": 2,
+          "difficulty": 1,
+          "weight": 5,
+          "minutes": 30,
+          "prereqs": []
+        },
+        {
+          "chapter": "第4章 隋唐五代文学",
+          "title": "李白与杜甫诗风比较",
+          "summary": "能从想象方式、语言风格、题材取向比较李杜的差异，结合具体作品说明飘逸与沉郁在句法与意象上的表现。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 6,
+          "minutes": 65,
+          "prereqs": [
+            "唐诗的初盛中晚分期"
+          ]
+        },
+        {
+          "chapter": "第4章 隋唐五代文学",
+          "title": "唐传奇的叙事艺术",
+          "summary": "能说明唐传奇在情节完整、人物刻画与诗笔议论结合上的特点，分析具体作品的叙事视角与结构安排。",
+          "importance": 1,
+          "difficulty": 2,
+          "weight": 3,
+          "minutes": 35,
+          "prereqs": [
+            "唐诗的初盛中晚分期"
+          ]
+        },
+        {
+          "chapter": "第5章 宋辽金文学",
+          "title": "宋词的婉约与豪放",
+          "summary": "能按题材、句式与声情区分婉约与豪放，判断具体词作的风格归属，并说明词牌与内容之间的配合关系。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 5,
+          "minutes": 50,
+          "prereqs": []
+        },
+        {
+          "chapter": "第5章 宋辽金文学",
+          "title": "宋诗以文为诗的倾向",
+          "summary": "能说明宋诗在句法、议论与题材日常化上的特点，判断具体诗作是否体现以文为诗，并评价其得失。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5,
+          "minutes": 45,
+          "prereqs": [
+            "宋词的婉约与豪放"
+          ]
+        },
+        {
+          "chapter": "第5章 宋辽金文学",
+          "title": "唐宋八大家的古文主张",
+          "summary": "能说明文以明道、务去陈言等古文主张，判断具体文章的文体归属，并指出其对骈文文风的矫正之处。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5,
+          "minutes": 45,
+          "prereqs": []
+        },
+        {
+          "chapter": "第6章 元代文学",
+          "title": "元杂剧的体制结构",
+          "summary": "能说明四折一楔子、一人主唱与曲白科结合的体制，判断具体剧本的折次安排与角色分工。",
+          "importance": 3,
+          "difficulty": 1,
+          "weight": 6,
+          "minutes": 35,
+          "prereqs": []
+        },
+        {
+          "chapter": "第6章 元代文学",
+          "title": "西厢记的人物与冲突",
+          "summary": "能分析崔莺莺、张生、红娘的性格功能，说明礼教压力与爱情追求构成的冲突如何推动情节转折。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 6,
+          "minutes": 60,
+          "prereqs": [
+            "元杂剧的体制结构"
+          ]
+        },
+        {
+          "chapter": "第7章 明代文学",
+          "title": "明代章回小说的成书方式",
+          "summary": "能说明世代累积与文人加工两种成书路径，判断具体小说的素材来源与定型过程，并解释其结构上的痕迹。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5,
+          "minutes": 45,
+          "prereqs": []
+        },
+        {
+          "chapter": "第7章 明代文学",
+          "title": "牡丹亭的情理冲突",
+          "summary": "能说明情不知所起、一往而深的主张，分析杜丽娘由梦到死、由死复生的情节所承载的情理对立。",
+          "importance": 2,
+          "difficulty": 3,
+          "weight": 4,
+          "minutes": 55,
+          "prereqs": [
+            "明代章回小说的成书方式"
+          ]
+        },
+        {
+          "chapter": "第8章 清代文学",
+          "title": "红楼梦的叙事与人物",
+          "summary": "能说明多条线索交织与草蛇灰线的叙事安排，分析人物性格的复杂性与判词、谶语对结局的暗示作用。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 5,
+          "minutes": 70,
+          "prereqs": [
+            "明代章回小说的成书方式"
+          ]
+        },
+        {
+          "chapter": "第8章 清代文学",
+          "title": "桐城派的义理考据辞章",
+          "summary": "能说明义理、考据、辞章三者统一的主张与雅洁的文风要求，判断具体文章是否合乎桐城派的文体标准。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 3,
+          "minutes": 25,
+          "prereqs": []
+        }
+      ]
+    },
+    {
+      "name": "中国现当代文学",
+      "points": [
+        {
+          "chapter": "第1章 晚清民初的文学变革",
+          "title": "晚清小说界革命的主张",
+          "summary": "能说明小说界革命抬高小说地位、以小说改良群治的主张，判断具体作品与这一思潮的关联及其局限。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 3,
+          "minutes": 25,
+          "prereqs": []
+        },
+        {
+          "chapter": "第1章 晚清民初的文学变革",
+          "title": "林译小说与翻译文学影响",
+          "summary": "能说明早期翻译在删改、意译与文言表达上的特点，分析外来叙事技巧如何进入本土创作并改变小说写法。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 2.5,
+          "minutes": 25,
+          "prereqs": [
+            "晚清小说界革命的主张"
+          ]
+        },
+        {
+          "chapter": "第2章 五四文学革命",
+          "title": "文学革命的发生与主张",
+          "summary": "能说明白话文取代文言、人的文学与平民文学等主张，判断具体文章在文学革命进程中的位置与论争焦点。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 8,
+          "minutes": 55,
+          "prereqs": []
+        },
+        {
+          "chapter": "第2章 五四文学革命",
+          "title": "狂人日记的现代性",
+          "summary": "能分析日记体、第一人称与象征结构如何承载批判，说明狂人与周围环境的对立所构成的启蒙困境。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 6.5,
+          "minutes": 65,
+          "prereqs": [
+            "文学革命的发生与主张"
+          ]
+        },
+        {
+          "chapter": "第2章 五四文学革命",
+          "title": "新月派的新格律诗主张",
+          "summary": "能说明三美主张与音乐美、绘画美、建筑美的具体要求，判断具体诗作在格律与意象上的实践程度。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5,
+          "minutes": 45,
+          "prereqs": [
+            "文学革命的发生与主张"
+          ]
+        },
+        {
+          "chapter": "第2章 五四文学革命",
+          "title": "五四问题小说的题材",
+          "summary": "能说明问题小说以社会议题为结构中心的写法，判断具体作品提出的问题与其解决方式上的观念局限。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 4.5,
+          "minutes": 40,
+          "prereqs": [
+            "狂人日记的现代性"
+          ]
+        },
+        {
+          "chapter": "第3章 三十年代文学",
+          "title": "左翼文学的运动与论争",
+          "summary": "能说明革命文学论争与两个口号论争的核心分歧，判断具体主张在文学与政治关系上的立场差异。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5,
+          "minutes": 45,
+          "prereqs": [
+            "五四问题小说的题材"
+          ]
+        },
+        {
+          "chapter": "第3章 三十年代文学",
+          "title": "沈从文的湘西世界",
+          "summary": "能说明湘西题材中人性理想与乡土衰败的并存，分析抒情笔调与叙事距离如何构成其对现代文明的反衬。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 5.5,
+          "minutes": 45,
+          "prereqs": []
+        },
+        {
+          "chapter": "第3章 三十年代文学",
+          "title": "现代派诗歌的意象经营",
+          "summary": "能说明现代派诗在都市经验、意象跳跃与智性抒情上的特点，判断具体诗作的意象逻辑与情绪线索。",
+          "importance": 2,
+          "difficulty": 3,
+          "weight": 5,
+          "minutes": 55,
+          "prereqs": [
+            "新月派的新格律诗主张"
+          ]
+        },
+        {
+          "chapter": "第3章 三十年代文学",
+          "title": "曹禺话剧的戏剧冲突",
+          "summary": "能分析雷雨、日出中血缘秘密与阶级压迫交织的冲突结构，说明突转与发现如何造成悲剧效果。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 6.5,
+          "minutes": 50,
+          "prereqs": []
+        },
+        {
+          "chapter": "第4章 四十年代文学",
+          "title": "延安文艺座谈会的方向",
+          "summary": "能说明文艺为工农兵服务、普及与提高关系等主张，判断解放区创作在题材、语言与人物上的相应变化。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 6.5,
+          "minutes": 45,
+          "prereqs": [
+            "左翼文学的运动与论争"
+          ]
+        },
+        {
+          "chapter": "第4章 四十年代文学",
+          "title": "张爱玲小说的都市叙事",
+          "summary": "能说明其小说在都市日常、细节反讽与苍凉基调上的特点，分析叙事视角的冷眼与人物心理的裂隙。",
+          "importance": 2,
+          "difficulty": 3,
+          "weight": 5,
+          "minutes": 55,
+          "prereqs": [
+            "五四问题小说的题材"
+          ]
+        },
+        {
+          "chapter": "第5章 十七年与文革文学",
+          "title": "十七年长篇小说的题材",
+          "summary": "能说明革命历史与农村合作化两类题材的叙事模式，判断具体作品的人物配置与成长叙事的基本框架。",
+          "importance": 2,
+          "difficulty": 1,
+          "weight": 4.5,
+          "minutes": 30,
+          "prereqs": [
+            "延安文艺座谈会的方向"
+          ]
+        },
+        {
+          "chapter": "第5章 十七年与文革文学",
+          "title": "样板戏的艺术特征",
+          "summary": "能说明三突出原则与唱腔、舞美上的程式化处理，判断具体作品在人物设置与冲突安排上的模式特征。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 3,
+          "minutes": 25,
+          "prereqs": [
+            "十七年长篇小说的题材"
+          ]
+        },
+        {
+          "chapter": "第6章 新时期文学",
+          "title": "伤痕文学与反思文学",
+          "summary": "能区分控诉性书写与历史追问的差别，判断具体作品属于伤痕还是反思，并说明其叙事视角的变化。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 6.5,
+          "minutes": 45,
+          "prereqs": []
+        },
+        {
+          "chapter": "第6章 新时期文学",
+          "title": "朦胧诗的语言策略",
+          "summary": "能说明朦胧诗在意象跳接、人称含混与象征多义上的手法，判断具体诗作的意义开放程度与解读边界。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 4.5,
+          "minutes": 40,
+          "prereqs": [
+            "文学革命的发生与主张"
+          ]
+        },
+        {
+          "chapter": "第6章 新时期文学",
+          "title": "寻根文学的文化取向",
+          "summary": "能说明寻根写作对地域文化与民间生存形态的挖掘，分析其批判与认同并存的态度及由此产生的矛盾。",
+          "importance": 2,
+          "difficulty": 3,
+          "weight": 5,
+          "minutes": 55,
+          "prereqs": [
+            "伤痕文学与反思文学"
+          ]
+        },
+        {
+          "chapter": "第7章 九十年代以来的文学",
+          "title": "先锋小说的叙事实验",
+          "summary": "能说明先锋小说在叙事圈套、时间错置与人物虚化上的手法，判断具体文本的叙事可靠性与意义悬置。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 6,
+          "minutes": 60,
+          "prereqs": [
+            "现代派诗歌的意象经营"
+          ]
+        },
+        {
+          "chapter": "第7章 九十年代以来的文学",
+          "title": "新写实小说的日常叙事",
+          "summary": "能说明零度情感与生活流结构的特点，判断具体作品在消解典型化之后的叙事策略与价值取向。",
+          "importance": 2,
+          "difficulty": 3,
+          "weight": 4.5,
+          "minutes": 55,
+          "prereqs": [
+            "先锋小说的叙事实验"
+          ]
+        },
+        {
+          "chapter": "第7章 九十年代以来的文学",
+          "title": "网络文学的媒介特征",
+          "summary": "能说明连载更新、读者互动与类型化标签对文本形态的影响，判断具体作品在结构节奏上的媒介印记。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 3,
+          "minutes": 25,
+          "prereqs": []
+        }
+      ]
+    }
+  ]
+}

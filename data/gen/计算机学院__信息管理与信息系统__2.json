@@ -1,0 +1,919 @@
+{
+  "college": "计算机学院",
+  "major": "信息管理与信息系统",
+  "batch": 2,
+  "courses": [
+    {
+      "name": "信息资源管理",
+      "points": [
+        {
+          "chapter": "第1章 信息资源管理概述",
+          "title": "信息与信息资源的特征",
+          "summary": "能说出信息的客观性、时效性与可共享性等特征，判断给定材料属于数据、信息还是知识范畴。",
+          "importance": 1,
+          "difficulty": 1,
+          "minutes": 25,
+          "weight": 5.4,
+          "prereqs": []
+        },
+        {
+          "chapter": "第1章 信息资源管理概述",
+          "title": "信息资源管理的三个层次",
+          "summary": "能区分微观、中观与宏观三个管理层次的任务，判断某项工作属于技术管理还是政策管理范畴。",
+          "importance": 2,
+          "difficulty": 1,
+          "minutes": 30,
+          "weight": 6,
+          "prereqs": [
+            "信息与信息资源的特征"
+          ]
+        },
+        {
+          "chapter": "第2章 信息资源的生命周期",
+          "title": "信息资源生命周期的阶段",
+          "summary": "能按产生、采集、组织、存储、检索、利用与淘汰说明各阶段任务，判断管理工作应落在哪一阶段。",
+          "importance": 2,
+          "difficulty": 1,
+          "minutes": 30,
+          "weight": 5.9,
+          "prereqs": [
+            "信息与信息资源的特征"
+          ]
+        },
+        {
+          "chapter": "第3章 信息采集与组织",
+          "title": "信息采集的原则与方法",
+          "summary": "能按针对性、系统性与及时性原则选择问卷、访谈、观察或文献调查，说明各方法获取数据的可靠性差别。",
+          "importance": 2,
+          "difficulty": 1,
+          "minutes": 30,
+          "weight": 5.4,
+          "prereqs": [
+            "信息资源生命周期的阶段"
+          ]
+        },
+        {
+          "chapter": "第3章 信息采集与组织",
+          "title": "分类法与主题法的区别",
+          "summary": "能比较分类语言的族性检索与主题语言的特性检索，判断给定检索需求更适合用哪种语言来组织。",
+          "importance": 2,
+          "difficulty": 2,
+          "minutes": 50,
+          "weight": 6.5,
+          "prereqs": [
+            "信息资源生命周期的阶段"
+          ]
+        },
+        {
+          "chapter": "第3章 信息采集与组织",
+          "title": "元数据与都柏林核心元素集",
+          "summary": "能说明元数据描述、定位与管理的功能，按都柏林核心元素集给一条网络资源写出基本描述记录。",
+          "importance": 2,
+          "difficulty": 3,
+          "minutes": 65,
+          "weight": 5.9,
+          "prereqs": [
+            "信息资源生命周期的阶段"
+          ]
+        },
+        {
+          "chapter": "第3章 信息采集与组织",
+          "title": "信息组织的标引与著录",
+          "summary": "能说明标引词选取与著录项目的填写要求，判断一条书目记录在著录项目上是否完整、是否便于检索。",
+          "importance": 1,
+          "difficulty": 2,
+          "minutes": 45,
+          "weight": 4.9,
+          "prereqs": [
+            "元数据与都柏林核心元素集"
+          ]
+        },
+        {
+          "chapter": "第4章 信息检索",
+          "title": "布尔逻辑与截词检索",
+          "summary": "能写出与、或、非三种逻辑组配的检索式，用截词与字段限定调整查全率并判断检索式的宽窄。",
+          "importance": 3,
+          "difficulty": 3,
+          "minutes": 70,
+          "weight": 7,
+          "prereqs": [
+            "分类法与主题法的区别"
+          ]
+        },
+        {
+          "chapter": "第4章 信息检索",
+          "title": "查全率与查准率的权衡",
+          "summary": "能计算查全率与查准率并说明两者的互逆关系，判断扩大或缩小检索范围会分别带来什么变化。",
+          "importance": 3,
+          "difficulty": 3,
+          "minutes": 75,
+          "weight": 7.5,
+          "prereqs": [
+            "布尔逻辑与截词检索"
+          ]
+        },
+        {
+          "chapter": "第4章 信息检索",
+          "title": "网络信息检索的工具类型",
+          "summary": "能区分目录型、全文索引型与元搜索引擎的工作原理，判断给定检索任务应选哪一类检索工具。",
+          "importance": 1,
+          "difficulty": 1,
+          "minutes": 25,
+          "weight": 4.4,
+          "prereqs": [
+            "布尔逻辑与截词检索"
+          ]
+        },
+        {
+          "chapter": "第5章 知识管理",
+          "title": "知识管理与信息管理的区别",
+          "summary": "能从管理对象与目标上比较信息管理与知识管理，说明为什么知识管理更强调人的经验与协作。",
+          "importance": 3,
+          "difficulty": 2,
+          "minutes": 45,
+          "weight": 5.9,
+          "prereqs": [
+            "信息与信息资源的特征"
+          ]
+        },
+        {
+          "chapter": "第5章 知识管理",
+          "title": "隐性知识与显性知识的转化",
+          "summary": "能按社会化、外化、组合与内化的循环说明知识转化路径，判断某次经验分享属于哪一种转化。",
+          "importance": 3,
+          "difficulty": 3,
+          "minutes": 70,
+          "weight": 7,
+          "prereqs": [
+            "知识管理与信息管理的区别"
+          ]
+        },
+        {
+          "chapter": "第6章 信息资源规划与标准",
+          "title": "信息资源规划的内容与步骤",
+          "summary": "能说出业务梳理、数据标准化与系统建模三步的任务，判断规划成果能否直接支撑后续系统开发。",
+          "importance": 3,
+          "difficulty": 2,
+          "minutes": 55,
+          "weight": 6.5,
+          "prereqs": [
+            "信息资源生命周期的阶段"
+          ]
+        },
+        {
+          "chapter": "第6章 信息资源规划与标准",
+          "title": "信息资源标准化的体系",
+          "summary": "能说明技术标准、管理标准与工作标准的划分，判断一项标准属于数据标准还是业务规范。",
+          "importance": 1,
+          "difficulty": 2,
+          "minutes": 40,
+          "weight": 4.9,
+          "prereqs": [
+            "信息资源规划的内容与步骤"
+          ]
+        },
+        {
+          "chapter": "第7章 信息政策与信息安全",
+          "title": "信息政策与信息法律的关系",
+          "summary": "能区分政策的引导性与法律的强制性，说明两者在调整信息活动关系时的分工与衔接方式。",
+          "importance": 1,
+          "difficulty": 1,
+          "minutes": 25,
+          "weight": 4.4,
+          "prereqs": [
+            "信息与信息资源的特征"
+          ]
+        },
+        {
+          "chapter": "第7章 信息政策与信息安全",
+          "title": "信息安全的基本属性",
+          "summary": "能说明保密性、完整性与可用性的含义，判断一次数据泄露或篡改事件破坏了其中哪些属性。",
+          "importance": 2,
+          "difficulty": 2,
+          "minutes": 45,
+          "weight": 5.4,
+          "prereqs": [
+            "信息政策与信息法律的关系"
+          ]
+        },
+        {
+          "chapter": "第7章 信息政策与信息安全",
+          "title": "个人信息保护的基本原则",
+          "summary": "能按目的明确、最小必要与知情同意原则评价信息收集方案，指出过度采集与二次利用的问题。",
+          "importance": 2,
+          "difficulty": 2,
+          "minutes": 50,
+          "weight": 7,
+          "prereqs": [
+            "信息安全的基本属性"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "IT项目管理",
+      "points": [
+        {
+          "chapter": "第1章 IT项目管理概述",
+          "title": "项目与日常运营的区别",
+          "summary": "能按临时性、独特性与目标导向判断某项工作是否属于项目，说明项目与日常运营在管理重点上的差别。",
+          "importance": 2,
+          "difficulty": 1,
+          "minutes": 25,
+          "weight": 4.7,
+          "prereqs": []
+        },
+        {
+          "chapter": "第1章 IT项目管理概述",
+          "title": "项目管理知识体系的领域划分",
+          "summary": "能说出范围、时间、成本与质量等知识领域，判断一项具体工作应归入哪个领域并由谁负责。",
+          "importance": 2,
+          "difficulty": 1,
+          "minutes": 30,
+          "weight": 4.7,
+          "prereqs": [
+            "项目与日常运营的区别"
+          ]
+        },
+        {
+          "chapter": "第2章 项目整体与范围管理",
+          "title": "项目章程与干系人识别",
+          "summary": "能说明项目章程的授权作用，按权力与利益两个维度给干系人分类并确定沟通的优先顺序。",
+          "importance": 2,
+          "difficulty": 2,
+          "minutes": 45,
+          "weight": 5.2,
+          "prereqs": [
+            "项目管理知识体系的领域划分"
+          ]
+        },
+        {
+          "chapter": "第2章 项目整体与范围管理",
+          "title": "工作分解结构的编制规则",
+          "summary": "能按可交付成果逐层分解出工作包，判断分解是否满足百分之百原则、是否与责任分工对齐。",
+          "importance": 3,
+          "difficulty": 2,
+          "minutes": 55,
+          "weight": 6.1,
+          "prereqs": [
+            "项目章程与干系人识别"
+          ]
+        },
+        {
+          "chapter": "第2章 项目整体与范围管理",
+          "title": "范围确认与范围蔓延控制",
+          "summary": "能区分范围确认与质量控制，说明变更请求的流转路径并判断某次需求追加是否属于范围蔓延。",
+          "importance": 2,
+          "difficulty": 2,
+          "minutes": 50,
+          "weight": 5.2,
+          "prereqs": [
+            "工作分解结构的编制规则"
+          ]
+        },
+        {
+          "chapter": "第3章 项目时间管理",
+          "title": "前导图与活动排序",
+          "summary": "能按紧前关系画出单代号网络图，判断完成到开始、开始到开始等四种依赖类型的画法是否正确。",
+          "importance": 3,
+          "difficulty": 3,
+          "minutes": 70,
+          "weight": 5.7,
+          "prereqs": [
+            "工作分解结构的编制规则"
+          ]
+        },
+        {
+          "chapter": "第3章 项目时间管理",
+          "title": "关键路径与总时差计算",
+          "summary": "能顺推最早时间、逆推最迟时间求出总时差，确定关键路径并判断压缩某活动能否缩短总工期。",
+          "importance": 3,
+          "difficulty": 3,
+          "minutes": 85,
+          "weight": 7.6,
+          "prereqs": [
+            "前导图与活动排序"
+          ]
+        },
+        {
+          "chapter": "第3章 项目时间管理",
+          "title": "三点估算与计划评审技术",
+          "summary": "能用乐观、最可能与悲观三个值算出活动的期望工期与方差，判断哪条路径的完工风险更大。",
+          "importance": 2,
+          "difficulty": 3,
+          "minutes": 70,
+          "weight": 5.7,
+          "prereqs": [
+            "关键路径与总时差计算"
+          ]
+        },
+        {
+          "chapter": "第4章 项目成本管理",
+          "title": "挣值分析的三个基准值",
+          "summary": "能算出计划值、挣值与实际成本三个基准值，由偏差与绩效指数判断项目是进度落后还是成本超支。",
+          "importance": 3,
+          "difficulty": 3,
+          "minutes": 85,
+          "weight": 7.6,
+          "prereqs": [
+            "关键路径与总时差计算"
+          ]
+        },
+        {
+          "chapter": "第4章 项目成本管理",
+          "title": "成本估算方法与储备",
+          "summary": "能比较类比估算、参数估算与自下而上估算的适用场合，说明应急储备与管理储备的区别。",
+          "importance": 1,
+          "difficulty": 2,
+          "minutes": 40,
+          "weight": 4.2,
+          "prereqs": [
+            "挣值分析的三个基准值"
+          ]
+        },
+        {
+          "chapter": "第5章 项目质量管理",
+          "title": "质量保证与质量控制的区别",
+          "summary": "能说明质量保证关注过程、质量控制关注结果，判断一项活动属于预防性工作还是检查性工作。",
+          "importance": 2,
+          "difficulty": 2,
+          "minutes": 45,
+          "weight": 5.2,
+          "prereqs": [
+            "范围确认与范围蔓延控制"
+          ]
+        },
+        {
+          "chapter": "第5章 项目质量管理",
+          "title": "质量管理常用工具",
+          "summary": "能按因果图、帕累托图与直方图的用途分析质量问题，判断哪种工具适合找出主要影响因素。",
+          "importance": 2,
+          "difficulty": 1,
+          "minutes": 30,
+          "weight": 3.7,
+          "prereqs": [
+            "质量保证与质量控制的区别"
+          ]
+        },
+        {
+          "chapter": "第6章 项目风险管理",
+          "title": "风险识别与风险登记册",
+          "summary": "能用核对表、访谈与假设分析识别风险，按概率与影响给风险排序并登记应对责任人与触发条件。",
+          "importance": 2,
+          "difficulty": 2,
+          "minutes": 45,
+          "weight": 5.2,
+          "prereqs": [
+            "项目管理知识体系的领域划分"
+          ]
+        },
+        {
+          "chapter": "第6章 项目风险管理",
+          "title": "消极风险的四种应对策略",
+          "summary": "能区分回避、转移、减轻与接受四种策略，判断某份保险合同或原型验证属于哪种应对方式。",
+          "importance": 3,
+          "difficulty": 3,
+          "minutes": 75,
+          "weight": 5.7,
+          "prereqs": [
+            "风险识别与风险登记册"
+          ]
+        },
+        {
+          "chapter": "第7章 人力资源与沟通管理",
+          "title": "团队建设阶段与激励",
+          "summary": "能按组建、震荡、规范与成熟阶段判断团队状态，说明不同阶段应采取的领导方式与沟通方式。",
+          "importance": 2,
+          "difficulty": 1,
+          "minutes": 35,
+          "weight": 4.7,
+          "prereqs": [
+            "项目管理知识体系的领域划分"
+          ]
+        },
+        {
+          "chapter": "第7章 人力资源与沟通管理",
+          "title": "沟通渠道与沟通计划",
+          "summary": "能按人数算出沟通渠道数量，说明沟通计划应包含的对象、内容、方式与频率并指出信息遗漏点。",
+          "importance": 3,
+          "difficulty": 2,
+          "minutes": 40,
+          "weight": 4.7,
+          "prereqs": [
+            "团队建设阶段与激励"
+          ]
+        },
+        {
+          "chapter": "第8章 采购与收尾管理",
+          "title": "整体变更控制的流程",
+          "summary": "能按提出、评估、审批、实施与记录的顺序处理变更，判断未经审批直接修改范围会带来什么后果。",
+          "importance": 3,
+          "difficulty": 3,
+          "minutes": 70,
+          "weight": 5.7,
+          "prereqs": [
+            "范围确认与范围蔓延控制"
+          ]
+        },
+        {
+          "chapter": "第8章 采购与收尾管理",
+          "title": "合同类型与风险分担",
+          "summary": "能比较总价合同、成本补偿合同与工料合同的适用条件，判断需求不确定时哪种合同对买方更有利。",
+          "importance": 1,
+          "difficulty": 2,
+          "minutes": 40,
+          "weight": 4.2,
+          "prereqs": [
+            "整体变更控制的流程"
+          ]
+        },
+        {
+          "chapter": "第8章 采购与收尾管理",
+          "title": "项目验收与经验教训总结",
+          "summary": "能说明验收标准、移交清单与收尾报告的内容，判断项目在什么条件下才算真正完成并可以归档。",
+          "importance": 1,
+          "difficulty": 1,
+          "minutes": 30,
+          "weight": 4.2,
+          "prereqs": [
+            "整体变更控制的流程"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "管理信息系统",
+      "points": [
+        {
+          "chapter": "第1章 管理信息系统概论",
+          "title": "管理信息系统的基本构成",
+          "summary": "能说明管理信息系统由输入、处理、输出与反馈构成，判断一个业务系统缺少哪一部分功能。",
+          "importance": 2,
+          "difficulty": 1,
+          "minutes": 25,
+          "weight": 5.3,
+          "prereqs": []
+        },
+        {
+          "chapter": "第1章 管理信息系统概论",
+          "title": "数据、信息与知识的层次",
+          "summary": "能按加工深度区分数据、信息与知识，判断给定材料处在哪个层次以及需要什么处理才能升级。",
+          "importance": 2,
+          "difficulty": 1,
+          "minutes": 25,
+          "weight": 4.8,
+          "prereqs": [
+            "管理信息系统的基本构成"
+          ]
+        },
+        {
+          "chapter": "第2章 组织与信息系统",
+          "title": "信息系统对组织结构的影响",
+          "summary": "能说明信息系统如何改变管理层级、管理幅度与决策权分布，判断扁平化改造背后的技术条件。",
+          "importance": 2,
+          "difficulty": 1,
+          "minutes": 30,
+          "weight": 4.7,
+          "prereqs": [
+            "管理信息系统的基本构成"
+          ]
+        },
+        {
+          "chapter": "第2章 组织与信息系统",
+          "title": "信息系统与竞争优势",
+          "summary": "能按成本领先、差异化与聚焦三种战略分析信息系统的支撑作用，判断某项应用能否形成进入壁垒。",
+          "importance": 3,
+          "difficulty": 2,
+          "minutes": 45,
+          "weight": 5.8,
+          "prereqs": [
+            "信息系统对组织结构的影响"
+          ]
+        },
+        {
+          "chapter": "第2章 组织与信息系统",
+          "title": "诺兰模型的信息化阶段",
+          "summary": "能说出初装、蔓延、控制、集成、数据管理与成熟各阶段的特征，判断一个单位当前处在哪个阶段。",
+          "importance": 1,
+          "difficulty": 1,
+          "minutes": 30,
+          "weight": 4.7,
+          "prereqs": [
+            "信息系统对组织结构的影响"
+          ]
+        },
+        {
+          "chapter": "第3章 技术基础与数据管理",
+          "title": "数据库与数据仓库的差别",
+          "summary": "能从事务处理与分析处理的差别说明两者的数据组织方式，判断某项统计需求该用哪种数据环境。",
+          "importance": 2,
+          "difficulty": 2,
+          "minutes": 45,
+          "weight": 5.3,
+          "prereqs": [
+            "数据、信息与知识的层次"
+          ]
+        },
+        {
+          "chapter": "第3章 技术基础与数据管理",
+          "title": "网络与云平台的技术支撑",
+          "summary": "能说明局域网、互联网与云计算在系统部署中的分工，判断自建机房与租用云服务的取舍依据。",
+          "importance": 1,
+          "difficulty": 1,
+          "minutes": 25,
+          "weight": 3.7,
+          "prereqs": [
+            "数据库与数据仓库的差别"
+          ]
+        },
+        {
+          "chapter": "第4章 系统开发方法",
+          "title": "结构化生命周期法的步骤",
+          "summary": "能按阶段列出结构化开发的里程碑与交付文档，判断需求频繁变化时这种方法暴露出什么局限。",
+          "importance": 3,
+          "difficulty": 2,
+          "minutes": 55,
+          "weight": 6.8,
+          "prereqs": [
+            "数据、信息与知识的层次"
+          ]
+        },
+        {
+          "chapter": "第4章 系统开发方法",
+          "title": "原型法与敏捷开发的适用",
+          "summary": "能比较原型法与敏捷迭代在需求明确程度上的差别，判断给定项目更适合哪种系统开发方式。",
+          "importance": 2,
+          "difficulty": 3,
+          "minutes": 70,
+          "weight": 5.8,
+          "prereqs": [
+            "结构化生命周期法的步骤"
+          ]
+        },
+        {
+          "chapter": "第4章 系统开发方法",
+          "title": "自行开发与外购的选择",
+          "summary": "能按成本、周期与可控性比较自行开发、外购与外包，说明选型评估应包含哪些关键指标。",
+          "importance": 1,
+          "difficulty": 2,
+          "minutes": 40,
+          "weight": 4.7,
+          "prereqs": [
+            "原型法与敏捷开发的适用"
+          ]
+        },
+        {
+          "chapter": "第5章 企业资源计划与流程管理",
+          "title": "ERP 的核心思想与模块",
+          "summary": "能说明 ERP 以统一数据模型集成财务、生产与采购，判断某模块上线后消除了哪些信息孤岛。",
+          "importance": 3,
+          "difficulty": 3,
+          "minutes": 75,
+          "weight": 6.8,
+          "prereqs": [
+            "结构化生命周期法的步骤"
+          ]
+        },
+        {
+          "chapter": "第5章 企业资源计划与流程管理",
+          "title": "业务流程重组的原则",
+          "summary": "能按以流程为中心、面向客户的原则识别可删除的非增值环节，说明重组与单纯信息化的区别。",
+          "importance": 3,
+          "difficulty": 3,
+          "minutes": 75,
+          "weight": 6.3,
+          "prereqs": [
+            "ERP 的核心思想与模块"
+          ]
+        },
+        {
+          "chapter": "第6章 决策支持与商务智能",
+          "title": "决策支持系统的组成",
+          "summary": "能说出数据部件、模型部件与对话部件的分工，判断一个决策支持系统缺少哪一类支撑能力。",
+          "importance": 3,
+          "difficulty": 2,
+          "minutes": 45,
+          "weight": 5.3,
+          "prereqs": [
+            "数据库与数据仓库的差别"
+          ]
+        },
+        {
+          "chapter": "第6章 决策支持与商务智能",
+          "title": "数据挖掘的常见任务",
+          "summary": "能区分分类、聚类、关联规则与回归的任务类型，判断给定业务问题应选哪一类挖掘方法。",
+          "importance": 2,
+          "difficulty": 3,
+          "minutes": 70,
+          "weight": 5.8,
+          "prereqs": [
+            "数据库与数据仓库的差别"
+          ]
+        },
+        {
+          "chapter": "第6章 决策支持与商务智能",
+          "title": "OLAP 的多维分析操作",
+          "summary": "能说出切片、切块、钻取与旋转的含义，判断一次从年度到季度的查看属于哪种多维分析操作。",
+          "importance": 1,
+          "difficulty": 2,
+          "minutes": 40,
+          "weight": 4.2,
+          "prereqs": [
+            "数据库与数据仓库的差别"
+          ]
+        },
+        {
+          "chapter": "第7章 电子商务与供应链",
+          "title": "电子商务的主要模式",
+          "summary": "能区分企业与消费者、企业与企业等交易模式的参与方与收入来源，判断某平台属于哪种模式。",
+          "importance": 1,
+          "difficulty": 2,
+          "minutes": 45,
+          "weight": 4.2,
+          "prereqs": [
+            "管理信息系统的基本构成"
+          ]
+        },
+        {
+          "chapter": "第7章 电子商务与供应链",
+          "title": "供应链管理与系统集成",
+          "summary": "能说明供应链上需求、库存与物流信息的共享价值，判断牛鞭效应由哪一环的信息失真引起。",
+          "importance": 2,
+          "difficulty": 2,
+          "minutes": 45,
+          "weight": 5.3,
+          "prereqs": [
+            "电子商务的主要模式"
+          ]
+        },
+        {
+          "chapter": "第8章 信息系统战略与治理",
+          "title": "信息系统战略规划的方法",
+          "summary": "能比较关键成功因素法与业务系统规划法的着眼点，说明规划成果如何转化为可立项的项目清单。",
+          "importance": 2,
+          "difficulty": 3,
+          "minutes": 70,
+          "weight": 5.8,
+          "prereqs": [
+            "信息系统与竞争优势"
+          ]
+        },
+        {
+          "chapter": "第8章 信息系统战略与治理",
+          "title": "IT 治理与信息化绩效",
+          "summary": "能说明治理在决策权、责任与监督上的安排，判断信息化投入的绩效评价应关注哪些维度。",
+          "importance": 1,
+          "difficulty": 2,
+          "minutes": 45,
+          "weight": 4.7,
+          "prereqs": [
+            "信息系统战略规划的方法"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "管理统计学",
+      "points": [
+        {
+          "chapter": "第1章 数据的描述性统计",
+          "title": "统计数据的类型与计量尺度",
+          "summary": "能按定类、定序、定距与定比区分数据，判断某一指标可否做加减乘除并据此选择统计方法。",
+          "importance": 2,
+          "difficulty": 1,
+          "minutes": 25,
+          "weight": 3.9,
+          "prereqs": []
+        },
+        {
+          "chapter": "第1章 数据的描述性统计",
+          "title": "均值中位数与众数的适用",
+          "summary": "能计算三种集中趋势指标，说明分布偏斜或存在极端值时哪一个更能代表数据的典型水平。",
+          "importance": 1,
+          "difficulty": 1,
+          "minutes": 30,
+          "weight": 4.4,
+          "prereqs": [
+            "统计数据的类型与计量尺度"
+          ]
+        },
+        {
+          "chapter": "第1章 数据的描述性统计",
+          "title": "方差与标准差的计算",
+          "summary": "能按样本与总体的不同公式算出方差与标准差，说明离散系数在比较不同量纲数据时的作用。",
+          "importance": 3,
+          "difficulty": 2,
+          "minutes": 55,
+          "weight": 5.4,
+          "prereqs": [
+            "均值中位数与众数的适用"
+          ]
+        },
+        {
+          "chapter": "第2章 概率与随机变量",
+          "title": "随机变量与概率分布",
+          "summary": "能区分离散型与连续型随机变量，由分布列或密度函数求出期望与方差并判断取值的概率。",
+          "importance": 2,
+          "difficulty": 2,
+          "minutes": 45,
+          "weight": 4.4,
+          "prereqs": [
+            "统计数据的类型与计量尺度"
+          ]
+        },
+        {
+          "chapter": "第2章 概率与随机变量",
+          "title": "正态分布与标准化变换",
+          "summary": "能把一般正态变量标准化后查表求出区间概率，说明三倍标准差原则在异常值判断中的用法。",
+          "importance": 2,
+          "difficulty": 2,
+          "minutes": 55,
+          "weight": 5.4,
+          "prereqs": [
+            "随机变量与概率分布"
+          ]
+        },
+        {
+          "chapter": "第2章 概率与随机变量",
+          "title": "中心极限定理的含义",
+          "summary": "能说明样本均值在大样本下趋近正态的条件，判断总体分布未知时能否用正态近似做推断。",
+          "importance": 3,
+          "difficulty": 2,
+          "minutes": 50,
+          "weight": 4.9,
+          "prereqs": [
+            "正态分布与标准化变换"
+          ]
+        },
+        {
+          "chapter": "第3章 抽样分布与参数估计",
+          "title": "抽样误差与标准误",
+          "summary": "能区分样本标准差与均值标准误，说明样本量增大时标准误如何变化以及它对估计精度的影响。",
+          "importance": 2,
+          "difficulty": 2,
+          "minutes": 55,
+          "weight": 4.9,
+          "prereqs": [
+            "中心极限定理的含义"
+          ]
+        },
+        {
+          "chapter": "第3章 抽样分布与参数估计",
+          "title": "点估计与区间估计的构造",
+          "summary": "能由样本均值与标准误写出总体均值的置信区间，判断置信水平提高后区间宽度如何变化。",
+          "importance": 3,
+          "difficulty": 3,
+          "minutes": 85,
+          "weight": 6.4,
+          "prereqs": [
+            "抽样误差与标准误"
+          ]
+        },
+        {
+          "chapter": "第3章 抽样分布与参数估计",
+          "title": "样本量的影响因素",
+          "summary": "能说明置信水平、允许误差与总体方差对所需样本量的影响，判断缩小误差限需要多大代价。",
+          "importance": 1,
+          "difficulty": 2,
+          "minutes": 40,
+          "weight": 3.4,
+          "prereqs": [
+            "点估计与区间估计的构造"
+          ]
+        },
+        {
+          "chapter": "第4章 假设检验",
+          "title": "原假设与两类错误",
+          "summary": "能写出原假设与备择假设，说明弃真与取伪错误此消彼长的关系并判断检验该取单侧还是双侧。",
+          "importance": 3,
+          "difficulty": 2,
+          "minutes": 55,
+          "weight": 5.9,
+          "prereqs": [
+            "点估计与区间估计的构造"
+          ]
+        },
+        {
+          "chapter": "第4章 假设检验",
+          "title": "单样本 t 检验的步骤",
+          "summary": "能按提出假设、选统计量、定显著性水平与比较临界值的顺序完成检验，并写出结论的正确表述。",
+          "importance": 3,
+          "difficulty": 3,
+          "minutes": 80,
+          "weight": 6.4,
+          "prereqs": [
+            "原假设与两类错误"
+          ]
+        },
+        {
+          "chapter": "第4章 假设检验",
+          "title": "两个总体均值差的检验",
+          "summary": "能判断两样本是否独立、方差是否齐性，选择相应的检验统计量并解释检验结果的实际含义。",
+          "importance": 2,
+          "difficulty": 3,
+          "minutes": 80,
+          "weight": 5.4,
+          "prereqs": [
+            "单样本 t 检验的步骤"
+          ]
+        },
+        {
+          "chapter": "第4章 假设检验",
+          "title": "卡方检验与拟合优度",
+          "summary": "能写出卡方统计量并计算期望频数，判断观测分布与理论分布是否一致以及列联表的独立性结论。",
+          "importance": 2,
+          "difficulty": 2,
+          "minutes": 60,
+          "weight": 4.9,
+          "prereqs": [
+            "两个总体均值差的检验"
+          ]
+        },
+        {
+          "chapter": "第5章 方差分析",
+          "title": "方差分析的假设与平方和分解",
+          "summary": "能说明正态、独立与方差齐性三个前提，把总平方和分解为组间与组内并判断因素是否显著。",
+          "importance": 3,
+          "difficulty": 3,
+          "minutes": 85,
+          "weight": 6.4,
+          "prereqs": [
+            "单样本 t 检验的步骤"
+          ]
+        },
+        {
+          "chapter": "第6章 相关与回归分析",
+          "title": "相关系数的计算与显著性",
+          "summary": "能算出皮尔逊相关系数并判断其正负号与强弱程度，说明相关显著不等于存在因果关系的原因。",
+          "importance": 2,
+          "difficulty": 2,
+          "minutes": 50,
+          "weight": 5.4,
+          "prereqs": [
+            "统计数据的类型与计量尺度"
+          ]
+        },
+        {
+          "chapter": "第6章 相关与回归分析",
+          "title": "一元线性回归与判定系数",
+          "summary": "能由最小二乘估计写出回归方程，用判定系数与残差判断拟合优劣并给出给定自变量的预测值。",
+          "importance": 3,
+          "difficulty": 3,
+          "minutes": 85,
+          "weight": 6.4,
+          "prereqs": [
+            "相关系数的计算与显著性"
+          ]
+        },
+        {
+          "chapter": "第6章 相关与回归分析",
+          "title": "多元回归与多重共线性",
+          "summary": "能说明多重共线性对系数估计的影响，判断自变量高度相关时应采取剔除或合并的处理方式。",
+          "importance": 1,
+          "difficulty": 3,
+          "minutes": 80,
+          "weight": 3.9,
+          "prereqs": [
+            "一元线性回归与判定系数"
+          ]
+        },
+        {
+          "chapter": "第7章 时间序列与统计指数",
+          "title": "时间序列的构成因素",
+          "summary": "能识别长期趋势、季节变动、循环变动与不规则变动，判断一组月度数据适合用哪种分解模型。",
+          "importance": 1,
+          "difficulty": 1,
+          "minutes": 30,
+          "weight": 3.9,
+          "prereqs": [
+            "统计数据的类型与计量尺度"
+          ]
+        },
+        {
+          "chapter": "第7章 时间序列与统计指数",
+          "title": "移动平均与季节指数",
+          "summary": "能用移动平均剔除季节影响并算出季节指数，判断季节调整后的序列是否更适合观察趋势变化。",
+          "importance": 2,
+          "difficulty": 2,
+          "minutes": 60,
+          "weight": 4.9,
+          "prereqs": [
+            "时间序列的构成因素"
+          ]
+        },
+        {
+          "chapter": "第7章 时间序列与统计指数",
+          "title": "综合指数的编制方法",
+          "summary": "能区分数量指标指数与质量指标指数，按加权公式编制指数并判断同度量因素的选择是否合理。",
+          "importance": 1,
+          "difficulty": 1,
+          "minutes": 35,
+          "weight": 3.4,
+          "prereqs": [
+            "时间序列的构成因素"
+          ]
+        }
+      ]
+    }
+  ]
+}

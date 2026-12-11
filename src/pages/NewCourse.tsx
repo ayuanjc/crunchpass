@@ -1,4 +1,4 @@
-import { useState } from 'react';
+import { useEffect, useState } from 'react';
 import { navigate } from '../App';
 import { genOutline } from '../lib/ai';
 import { ACCEPT, parseFile } from '../lib/materials';
@@ -6,6 +6,10 @@ import { getSettings, saveCourse, setChunks } from '../lib/store';
 import type { Chunk, Course, Material } from '../lib/types';
 import { attachToPoints, parsePack, type PackResult } from '../lib/pack';
 import { addDays, errMsg, todayStr, uid } from '../lib/util';
+import { COLLEGES, contextOf, findMajor, majorsOf } from '../lib/catalog';
+import { builtCourseNames, findSyllabus, loadSyllabus, looseCourseName, syllabusToPoints } from '../lib/syllabus';
+import { parseTimetable, rankParsed, type ParsedCourse } from '../lib/timetable';
+import { fetchRoster } from '../lib/roster';
 
 const EXAMPLES = ['数据结构', '高等数学（上）', '线性代数', '大学物理', '计算机组成原理', '概率论与数理统计', '马克思主义基本原理'];
 
@@ -22,6 +26,64 @@ export default function NewCourse() {
   const [goal, setGoal] = useState<'pass' | 'high'>('pass');
   const [consent, setConsent] = useState(false);
   const [creating, setCreating] = useState(false);
+  const [college, setCollege] = useState('');
+  const [major, setMajor] = useState('');
+  const [builtSet, setBuiltSet] = useState<Set<string>>(new Set());
+  const [showPaste, setShowPaste] = useState(false);
+  const [tt, setTt] = useState('');
+  const [parsed, setParsed] = useState<ParsedCourse[]>([]);
+  const [parseTried, setParseTried] = useState(false);
+  const [rosterBusy, setRosterBusy] = useState(false);
+
+  const doParse = () => {
+    const list = rankParsed(parseTimetable(tt));
+    setParsed(list);
+    setParseTried(true);
+  };
+
+  // 从用户自建课表服务直接拉本人本学期课程（设置里填了地址才可用）
+  const pullRoster = async () => {
+    if (rosterBusy) return;
+    const st = getSettings();
+    setRosterBusy(true);
+    setErr('');
+    try {
+      const list = await fetchRoster({ baseUrl: st.rosterUrl, token: st.rosterToken });
+      setParsed(list);
+      setParseTried(true);
+      setShowPaste(true);
+      if (list.length === 1) setName(list[0].name);
+    } catch (e) {
+      setErr(errMsg(e) + '（也可以直接把课表文字粘进来）');
+    } finally {
+      setRosterBusy(false);
+    }
+  };
+
+  // 挂载时就预热考点库：用户选学院/专业时数据已在内存，点课程不用等下载
+  useEffect(() => {
+    void loadSyllabus();
+  }, []);
+
+  // 选定专业后标出哪些课已经内置考点（选中即秒建，不用等 AI、不用填 Key）
+  useEffect(() => {
+    let alive = true;
+    if (!college || !major) {
+      setBuiltSet(new Set());
+      return;
+    }
+    builtCourseNames(college, major)
+      .then((s) => { if (alive) setBuiltSet(s); })
+      .catch(() => {});
+    return () => { alive = false; };
+  }, [college, major]);
+
+  // 选了学院+专业后：课程推荐换成该专业真实课程，考点梳理带上课程体系语境
+  const majorInfo = college && major ? findMajor(college, major) : undefined;
+  const majorCourses = majorInfo ? Array.from(new Set([...majorInfo.core, ...majorInfo.elective])).slice(0, 24) : [];
+  // 内置判定走宽松名：catalog 里的「机械制图Ⅰ」「机械制图Ⅱ」与考点库里的「机械制图Ⅰ/Ⅱ」应视为同一门
+  const hasBuilt = (name: string) => builtSet.has(name) || builtSet.has(looseCourseName(name));
+  const majorMeta = majorInfo ? majorInfo.meta + ' · ' + majorInfo.core.length + ' 门核心课程' : '';
 
   const loadPack = async (f?: File) => {
     if (!f) return;
@@ -55,9 +117,12 @@ export default function NewCourse() {
         materials.push(r.material);
         chunks = chunks.concat(r.chunks);
       }
-      setStep(files.length ? 'AI 正在阅读资料、梳理考点（约 30～60 秒）…' : 'AI 正在按常见教学大纲梳理考点…');
-      const fullDesc = [desc.trim(), pack?.progressNote ? '课程进度：' + pack.progressNote : ''].filter(Boolean).join('\n');
-      const points = pack?.points?.length ? pack.points : await genOutline(getSettings(), { name: name.trim(), description: fullDesc }, chunks);
+      // 优先级：课程包自带精标考点 > 内置考点骨架（零等待、零 Key） > AI 现场梳理
+      const built = pack?.points?.length ? null : await findSyllabus(college, major, name.trim());
+      setStep(built ? '正在装载这门课的内置考点…' : files.length ? 'AI 正在阅读资料、梳理考点（约 30～60 秒）…' : 'AI 正在按常见教学大纲梳理考点…');
+      const ctx = majorInfo ? contextOf(majorInfo, name.trim() || undefined) : '';
+      const fullDesc = [ctx, desc.trim(), pack?.progressNote ? '课程进度：' + pack.progressNote : ''].filter(Boolean).join('\n');
+      const points = pack?.points?.length ? pack.points : built ? syllabusToPoints(built) : await genOutline(getSettings(), { name: name.trim(), description: fullDesc }, chunks);
       const course: Course = {
         id,
         name: name.trim(),
@@ -117,13 +182,81 @@ export default function NewCourse() {
         )}
       </section>
       <section className="card">
+        <div className="row between">
+          <div>
+            <b>不知道课叫什么？粘贴课表自动识别</b>
+            <p className="muted small">从教务系统或课表 App 里把课程列表整段复制进来，一行一门、或者直接贴表格都行。</p>
+          </div>
+          <div className="row">
+            <button className="btn sm ghost" onClick={pullRoster} disabled={rosterBusy}>
+              {rosterBusy ? '读取中…' : '读取我的课表'}
+            </button>
+            <button className="btn sm ghost" onClick={() => setShowPaste(!showPaste)}>{showPaste ? '收起' : '粘贴课表'}</button>
+          </div>
+        </div>
+        {showPaste && (
+          <>
+            <textarea
+              rows={5}
+              value={tt}
+              onChange={(e) => setTt(e.target.value)}
+              placeholder={'例如：\n数据结构与算法\n离散数学\n计算机组成与系统结构\n大学英语（张老师）'}
+            />
+            <div className="row">
+              <button className="btn primary sm" onClick={doParse} disabled={!tt.trim()}>识别课程</button>
+              {parsed.length > 0 && <span className="muted small">识别到 {parsed.length} 门，点一门就填进课程名称</span>}
+            </div>
+            {parsed.length > 0 && (
+              <div className="chips">
+                {parsed.map((c) => (
+                  <button key={c.name} className="chip" onClick={() => { setName(c.name); setShowPaste(false); }}>
+                    {hasBuilt(c.name) ? '✓ ' : ''}{c.name}
+                    {c.teacher ? <span className="muted small">（{c.teacher}）</span> : null}
+                  </button>
+                ))}
+              </div>
+            )}
+            {parseTried && !parsed.length && <p className="muted small">没识别出课程名。可以先试试一行只贴一个课程名。</p>}
+          </>
+        )}
+      </section>
+
+      <section className="card">
+        <div className="row between">
+          <b>我是本校学生：先选学院专业</b>
+          {(college || major) && <button className="link" onClick={() => { setCollege(''); setMajor(''); }}>清除</button>}
+        </div>
+        <p className="muted small">选了专业，下面的推荐课程会变成这个专业的真实课程，点一门就能开始；梳理考点时会带上该专业的课程体系，比只填课名准得多。</p>
+        <div className="row two">
+          <div>
+            <label>学院</label>
+            <select value={college} onChange={(e) => { setCollege(e.target.value); setMajor(''); }}>
+              <option value="">请选择学院</option>
+              {COLLEGES.map((c) => <option key={c} value={c}>{c}</option>)}
+            </select>
+          </div>
+          <div>
+            <label>专业</label>
+            <select value={major} onChange={(e) => setMajor(e.target.value)} disabled={!college}>
+              <option value="">{college ? '请选择专业' : '先选学院'}</option>
+              {majorsOf(college).map((m) => <option key={m.name} value={m.name}>{m.name}</option>)}
+            </select>
+          </div>
+        </div>
+        {majorMeta && <p className="muted small">已选：{major}（{majorMeta}）</p>}
+      </section>
+
+      <section className="card">
         <label>课程名称 *</label>
         <input value={name} onChange={(e) => setName(e.target.value)} placeholder="例如：数据结构" />
         <div className="chips">
-          {EXAMPLES.map((x) => (
-            <button key={x} className="chip" onClick={() => setName(x)}>{x}</button>
+          {(majorCourses.length ? majorCourses : EXAMPLES).map((x) => (
+            <button key={x} className="chip" onClick={() => setName(x)}>{hasBuilt(x) ? '✓ ' : ''}{x}</button>
           ))}
         </div>
+        {builtSet.size > 0 && (
+          <p className="muted small">打 ✓ 的 {builtSet.size} 门课已内置考点骨架，选中后创建只需几秒，也不消耗模型额度；其余课程由 AI 现场梳理（约 30～60 秒）。</p>
+        )}
 
         <div className="row two">
           <div>

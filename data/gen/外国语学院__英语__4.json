@@ -1,0 +1,801 @@
+{
+  "college": "外国语学院",
+  "major": "英语",
+  "batch": 4,
+  "courses": [
+    {
+      "name": "商务英语谈判技巧",
+      "points": [
+        {
+          "chapter": "第1章 谈判准备与目标设定",
+          "title": "谈判目标与底线区间",
+          "summary": "能区分理想目标、可接受区间与底线，说明底线由成本与替代方案决定，判断让步空间的实际边界。",
+          "importance": 2,
+          "difficulty": 1,
+          "weight": 4.5,
+          "minutes": 24,
+          "prereqs": []
+        },
+        {
+          "chapter": "第1章 谈判准备与目标设定",
+          "title": "利益与立场的区分",
+          "summary": "能把对方的立场表述还原为背后的利益诉求，说明立场对立而利益相容时如何寻找共同方案。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 6.9,
+          "minutes": 47,
+          "prereqs": [
+            "谈判目标与底线区间"
+          ]
+        },
+        {
+          "chapter": "第1章 谈判准备与目标设定",
+          "title": "谈判信息的准备清单",
+          "summary": "能整理对方资信、市场行情与自身替代方案三类信息，判断信息缺口对议价能力的具体影响。",
+          "importance": 2,
+          "difficulty": 1,
+          "weight": 5.1,
+          "minutes": 32,
+          "prereqs": [
+            "谈判目标与底线区间"
+          ]
+        },
+        {
+          "chapter": "第1章 谈判准备与目标设定",
+          "title": "替代方案的评估与运用",
+          "summary": "能测算最佳替代方案的条件与价值，说明其如何提高议价底气，并判断何时应当中止谈判。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5.5,
+          "minutes": 57,
+          "prereqs": [
+            "谈判信息的准备清单"
+          ]
+        },
+        {
+          "chapter": "第2章 谈判开局与议程控制",
+          "title": "开局报价的锚定效应",
+          "summary": "能说明首次报价对后续区间的影响，判断先出价与后出价的适用条件与风险，并说明理由。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 7.1,
+          "minutes": 62,
+          "prereqs": [
+            "利益与立场的区分"
+          ]
+        },
+        {
+          "chapter": "第2章 谈判开局与议程控制",
+          "title": "议程设置与时间安排",
+          "summary": "能按议题的轻重缓急安排顺序，说明把易达成项前置对建立共识气氛的作用与局限所在，并结合实际情境说明。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5.4,
+          "minutes": 42,
+          "prereqs": [
+            "开局报价的锚定效应"
+          ]
+        },
+        {
+          "chapter": "第2章 谈判开局与议程控制",
+          "title": "提问与倾听的引导作用",
+          "summary": "能用开放式与封闭式问题引导信息流向，判断何时需要复述确认以避免双方理解偏差，并说明判断依据。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5.7,
+          "minutes": 47,
+          "prereqs": [
+            "议程设置与时间安排"
+          ]
+        },
+        {
+          "chapter": "第3章 让步与条件交换",
+          "title": "让步的原则与节奏",
+          "summary": "能说明让步必须换取对价、幅度递减与节奏可控三条原则，判断无条件让步带来的后果，并说明理由。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 7.2,
+          "minutes": 52,
+          "prereqs": []
+        },
+        {
+          "chapter": "第3章 让步与条件交换",
+          "title": "条件交换的表述方式",
+          "summary": "能用条件句把让步与要求绑定，判断模糊承诺与明确交换在履约阶段的差别，并说明理由。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 6.8,
+          "minutes": 57,
+          "prereqs": [
+            "让步的原则与节奏"
+          ]
+        },
+        {
+          "chapter": "第3章 让步与条件交换",
+          "title": "价格谈判中的非价格筹码",
+          "summary": "能识别交期、付款方式、包装与售后等可交换筹码，说明其在价格僵持时的替代作用，并说明判断依据。",
+          "importance": 2,
+          "difficulty": 3,
+          "weight": 6.7,
+          "minutes": 75,
+          "prereqs": [
+            "条件交换的表述方式"
+          ]
+        },
+        {
+          "chapter": "第4章 僵局处理与文化差异",
+          "title": "僵局的成因与破解",
+          "summary": "能判断僵局源于利益冲突还是沟通方式，说明暂停、换议题与引入第三方各自的适用条件。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 7.6,
+          "minutes": 84,
+          "prereqs": [
+            "价格谈判中的非价格筹码"
+          ]
+        },
+        {
+          "chapter": "第4章 僵局处理与文化差异",
+          "title": "最后通牒与期限施压",
+          "summary": "能评估设定期限的可信度与代价，判断虚张声势被识破后对谈判关系的损害，并说明理由。",
+          "importance": 1,
+          "difficulty": 3,
+          "weight": 5.3,
+          "minutes": 93,
+          "prereqs": [
+            "僵局的成因与破解"
+          ]
+        },
+        {
+          "chapter": "第4章 僵局处理与文化差异",
+          "title": "跨文化谈判风格差异",
+          "summary": "能说明不同文化在直接程度、决策方式与合同观念上的差异，判断对应的话术与节奏调整。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5.9,
+          "minutes": 52,
+          "prereqs": [
+            "僵局的成因与破解"
+          ]
+        },
+        {
+          "chapter": "第4章 僵局处理与文化差异",
+          "title": "谈判记录与要点复述",
+          "summary": "能在每轮结束时复述已达成的共识与待定事项，判断记录缺失在履约争议中的不利后果，并结合实际情境说明。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 3.4,
+          "minutes": 28,
+          "prereqs": []
+        },
+        {
+          "chapter": "第5章 成交与合同落实",
+          "title": "成交信号的识别与确认",
+          "summary": "能识别对方在语言与非语言上的成交信号，判断何时适合提出明确条件并要求书面确认，并说明判断依据。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5.8,
+          "minutes": 62,
+          "prereqs": [
+            "谈判记录与要点复述"
+          ]
+        },
+        {
+          "chapter": "第5章 成交与合同落实",
+          "title": "合同条款的落实与跟踪",
+          "summary": "能核对价格、交期与付款条款是否与谈判结果一致，说明口头承诺书面化的必要与顺序，并给出具体例证。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 6.7,
+          "minutes": 42,
+          "prereqs": [
+            "成交信号的识别与确认"
+          ]
+        },
+        {
+          "chapter": "第5章 成交与合同落实",
+          "title": "谈判复盘的评估指标",
+          "summary": "能按目标达成度、关系维护与时间成本三项复盘，说明哪些让步在事后看属于过度让出，并给出具体例证。",
+          "importance": 1,
+          "difficulty": 2,
+          "weight": 4.4,
+          "minutes": 47,
+          "prereqs": [
+            "合同条款的落实与跟踪"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "英语教学法",
+      "points": [
+        {
+          "chapter": "第1章 语言观与教学法流派",
+          "title": "语法翻译法与直接法比较",
+          "summary": "能比较两种方法在母语使用、规则讲解与练习形式上的差别，判断其适用对象与主要局限。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5.2,
+          "minutes": 42,
+          "prereqs": []
+        },
+        {
+          "chapter": "第1章 语言观与教学法流派",
+          "title": "听说法与交际法的取向",
+          "summary": "能说明机械操练与意义交际在课堂组织上的差异，判断活动设计是否真正指向交际目的，并说明理由。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 6.7,
+          "minutes": 47,
+          "prereqs": [
+            "语法翻译法与直接法比较"
+          ]
+        },
+        {
+          "chapter": "第1章 语言观与教学法流派",
+          "title": "任务型教学的基本环节",
+          "summary": "能按任务前、任务中与任务后三阶段设计教学，说明任务与练习在目标与评价上的区别，并说明判断依据。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 7.8,
+          "minutes": 84,
+          "prereqs": [
+            "听说法与交际法的取向"
+          ]
+        },
+        {
+          "chapter": "第2章 教学目标与教学设计",
+          "title": "课程标准的素养目标解读",
+          "summary": "能说明语言能力、文化意识、思维品质与学习能力四者的关系，判断教学目标表述的层次。",
+          "importance": 2,
+          "difficulty": 1,
+          "weight": 4.5,
+          "minutes": 36,
+          "prereqs": []
+        },
+        {
+          "chapter": "第2章 教学目标与教学设计",
+          "title": "教学目标的表述规范",
+          "summary": "能用可观察的行为动词表述目标，判断目标是否具体、可测且与课堂活动保持一致方向，并给出具体例证。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 6.8,
+          "minutes": 62,
+          "prereqs": [
+            "课程标准的素养目标解读"
+          ]
+        },
+        {
+          "chapter": "第2章 教学目标与教学设计",
+          "title": "学情分析与起点确定",
+          "summary": "能通过前测与访谈判断学生的语言基础与学习困难，说明学情结论如何影响内容取舍，并结合实际情境说明。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5.2,
+          "minutes": 42,
+          "prereqs": [
+            "教学目标的表述规范"
+          ]
+        },
+        {
+          "chapter": "第2章 教学目标与教学设计",
+          "title": "教学环节的衔接设计",
+          "summary": "能按导入、呈现、操练与产出组织环节，判断各环节时间分配与过渡语是否服务于目标，并说明理由。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5.5,
+          "minutes": 47,
+          "prereqs": [
+            "教学目标的表述规范"
+          ]
+        },
+        {
+          "chapter": "第3章 听说读写技能教学",
+          "title": "听力教学的三阶段设计",
+          "summary": "能在听前激活图式、听中设置分层任务、听后做语言聚焦，判断任务难度是否匹配语速，并给出具体例证。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 7,
+          "minutes": 52,
+          "prereqs": [
+            "教学环节的衔接设计"
+          ]
+        },
+        {
+          "chapter": "第3章 听说读写技能教学",
+          "title": "口语活动的互动组织",
+          "summary": "能设计信息差与角色扮演活动提高开口率，判断活动规则是否清楚、反馈是否及时有效，并给出具体例证。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 6.6,
+          "minutes": 57,
+          "prereqs": [
+            "听力教学的三阶段设计"
+          ]
+        },
+        {
+          "chapter": "第3章 听说读写技能教学",
+          "title": "阅读策略的显性教学",
+          "summary": "能示范略读、查读与猜词策略并安排迁移练习，判断策略训练是否停留在术语讲解层面，并结合实际情境说明。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 6.8,
+          "minutes": 62,
+          "prereqs": [
+            "听力教学的三阶段设计"
+          ]
+        },
+        {
+          "chapter": "第3章 听说读写技能教学",
+          "title": "写作过程的指导与反馈",
+          "summary": "能按写前构思、起草与修改组织教学，说明同伴互评与教师批改在学生作文改进中的作用。",
+          "importance": 2,
+          "difficulty": 3,
+          "weight": 6.1,
+          "minutes": 84,
+          "prereqs": [
+            "阅读策略的显性教学"
+          ]
+        },
+        {
+          "chapter": "第4章 语言知识与课堂活动",
+          "title": "词汇的呈现与复现安排",
+          "summary": "能选择语境化呈现方式并规划复现间隔，判断词汇教学的深度是否与学生的使用需求匹配。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5.5,
+          "minutes": 47,
+          "prereqs": []
+        },
+        {
+          "chapter": "第4章 语言知识与课堂活动",
+          "title": "语法教学的归纳与演绎",
+          "summary": "能比较归纳与演绎两种路径的课堂步骤，判断在哪些语言点上更宜先给例证再总结规则，并结合实际情境说明。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5.8,
+          "minutes": 52,
+          "prereqs": [
+            "词汇的呈现与复现安排"
+          ]
+        },
+        {
+          "chapter": "第4章 语言知识与课堂活动",
+          "title": "课堂提问的类型与等待时间",
+          "summary": "能区分展示性问题与参考性问题，说明等待时间长短对学生输出长度与质量的直接影响，并给出具体例证。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5.4,
+          "minutes": 57,
+          "prereqs": [
+            "语法教学的归纳与演绎"
+          ]
+        },
+        {
+          "chapter": "第5章 评价与教师发展",
+          "title": "形成性评价的工具设计",
+          "summary": "能设计课堂观察表、自评表与档案袋收集学习证据，判断评价结果如何用于调整后续教学。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5.6,
+          "minutes": 62,
+          "prereqs": [
+            "课堂提问的类型与等待时间"
+          ]
+        },
+        {
+          "chapter": "第5章 评价与教师发展",
+          "title": "终结性评价的命题原则",
+          "summary": "能说明试题在内容效度、难度分布与题型搭配上的要求，判断命题与教学目标的一致性，并给出具体例证。",
+          "importance": 2,
+          "difficulty": 3,
+          "weight": 6.1,
+          "minutes": 93,
+          "prereqs": [
+            "形成性评价的工具设计"
+          ]
+        },
+        {
+          "chapter": "第5章 评价与教师发展",
+          "title": "教师反思与课堂观察",
+          "summary": "能用课堂实录与同伴观察记录教学问题，说明反思结论如何转化为下一步的改进措施，并给出具体例证。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 3.4,
+          "minutes": 24,
+          "prereqs": [
+            "形成性评价的工具设计"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "智慧教育技术与英语教学",
+      "points": [
+        {
+          "chapter": "第1章 教育技术的基本概念",
+          "title": "教育技术的定义与范畴",
+          "summary": "能说明教育技术在教学资源与教学过程两方面的所指，判断常见概念混用带来的具体差别。",
+          "importance": 2,
+          "difficulty": 1,
+          "weight": 4.9,
+          "minutes": 24,
+          "prereqs": []
+        },
+        {
+          "chapter": "第1章 教育技术的基本概念",
+          "title": "技术接受模型的核心变量",
+          "summary": "能说明感知有用性与感知易用性如何影响使用意愿，判断教师采纳新工具时的主要障碍，并说明判断依据。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 6.1,
+          "minutes": 47,
+          "prereqs": [
+            "教育技术的定义与范畴"
+          ]
+        },
+        {
+          "chapter": "第1章 教育技术的基本概念",
+          "title": "多媒体学习的认知理论",
+          "summary": "能说明双通道与认知负荷假设，判断课件中冗余文字与动画过多为何降低学习效果，并说明判断依据。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 7.8,
+          "minutes": 52,
+          "prereqs": [
+            "教育技术的定义与范畴"
+          ]
+        },
+        {
+          "chapter": "第2章 数字资源与课件制作",
+          "title": "数字资源的类型与选用",
+          "summary": "能区分素材库、微课与互动课件的特点，判断资源选用是否与教学目标及学生水平匹配，并给出具体例证。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 6,
+          "minutes": 57,
+          "prereqs": []
+        },
+        {
+          "chapter": "第2章 数字资源与课件制作",
+          "title": "微课的结构与制作流程",
+          "summary": "能按导入、讲解与小结控制微课时长，判断画面、字幕与讲解节奏对注意力的影响，并结合实际情境说明。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 6.3,
+          "minutes": 62,
+          "prereqs": [
+            "数字资源的类型与选用"
+          ]
+        },
+        {
+          "chapter": "第2章 数字资源与课件制作",
+          "title": "课件版式与视觉设计",
+          "summary": "能控制每页信息量与字号对比，判断色彩、留白与图表使用是否妨碍关键信息的读取，并结合实际情境说明。",
+          "importance": 2,
+          "difficulty": 1,
+          "weight": 4.9,
+          "minutes": 28,
+          "prereqs": [
+            "数字资源的类型与选用"
+          ]
+        },
+        {
+          "chapter": "第3章 线上线下混合教学",
+          "title": "在线学习平台的功能配置",
+          "summary": "能说明课程搭建、作业提交与讨论区设置的作用，判断平台功能选择与教学需要的对应，并给出具体例证。",
+          "importance": 2,
+          "difficulty": 1,
+          "weight": 5.2,
+          "minutes": 32,
+          "prereqs": []
+        },
+        {
+          "chapter": "第3章 线上线下混合教学",
+          "title": "混合式教学的模式设计",
+          "summary": "能说明翻转课堂中线上自学与线下深化的分工，判断学时分配是否与任务难度相匹配，并给出具体例证。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 7.8,
+          "minutes": 52,
+          "prereqs": [
+            "在线学习平台的功能配置"
+          ]
+        },
+        {
+          "chapter": "第3章 线上线下混合教学",
+          "title": "线上互动的组织策略",
+          "summary": "能设计讨论、投票与协作文档任务维持参与度，判断沉默学生被边缘化的原因与对策，并给出具体例证。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 6,
+          "minutes": 57,
+          "prereqs": [
+            "混合式教学的模式设计"
+          ]
+        },
+        {
+          "chapter": "第4章 学习分析与智能工具",
+          "title": "学习数据的采集与指标",
+          "summary": "能说明登录、观看时长与作业提交等数据的含义，判断用单一指标推断学习效果的偏差，并说明理由。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 7.6,
+          "minutes": 62,
+          "prereqs": [
+            "在线学习平台的功能配置"
+          ]
+        },
+        {
+          "chapter": "第4章 学习分析与智能工具",
+          "title": "学习分析结果的解读边界",
+          "summary": "能区分相关性描述与因果判断，说明数据结论在课堂决策中的适用限度与验证方式，并给出具体例证。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 8.2,
+          "minutes": 84,
+          "prereqs": [
+            "学习数据的采集与指标"
+          ]
+        },
+        {
+          "chapter": "第4章 学习分析与智能工具",
+          "title": "智能批改与语音评测工具",
+          "summary": "能说明自动评分在语法与发音反馈上的能力边界，判断其反馈应如何与教师评价结合，并结合实际情境说明。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 6.1,
+          "minutes": 47,
+          "prereqs": [
+            "学习分析结果的解读边界"
+          ]
+        },
+        {
+          "chapter": "第4章 学习分析与智能工具",
+          "title": "生成式工具辅助备课的用法",
+          "summary": "能用生成式工具起草活动与练习并逐条核验，判断内容准确性与适切性由谁最终负责，并说明判断依据。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 6.4,
+          "minutes": 52,
+          "prereqs": [
+            "智能批改与语音评测工具"
+          ]
+        },
+        {
+          "chapter": "第5章 技术应用的伦理与评价",
+          "title": "技术应用中的数据与隐私",
+          "summary": "能说明学生数据的收集范围与保存期限要求，判断哪些做法构成对个人信息的不当使用，并说明判断依据。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 6,
+          "minutes": 57,
+          "prereqs": []
+        },
+        {
+          "chapter": "第5章 技术应用的伦理与评价",
+          "title": "技术应用的效果评价",
+          "summary": "能从学习结果、参与度与教师负担三方面评价技术成效，判断证据不足时的常见归因错误。",
+          "importance": 2,
+          "difficulty": 3,
+          "weight": 7.2,
+          "minutes": 84,
+          "prereqs": [
+            "技术应用中的数据与隐私"
+          ]
+        },
+        {
+          "chapter": "第5章 技术应用的伦理与评价",
+          "title": "数字资源的知识产权",
+          "summary": "能区分合理使用与侵权使用的界限，说明引用图片、音频与视频时需要标注的来源信息，并说明判断依据。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 3.5,
+          "minutes": 36,
+          "prereqs": [
+            "技术应用中的数据与隐私"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "教育心理学",
+      "points": [
+        {
+          "chapter": "第1章 学习理论的基本流派",
+          "title": "行为主义与认知主义的差别",
+          "summary": "能比较两种取向对学习实质的解释，判断强化、惩罚与信息加工在学习过程中的不同作用。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 6.3,
+          "minutes": 42,
+          "prereqs": []
+        },
+        {
+          "chapter": "第1章 学习理论的基本流派",
+          "title": "建构主义的知识观",
+          "summary": "能说明知识由学习者主动建构的主张，判断课堂中为何强调情境、协作与原有经验的作用。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5.4,
+          "minutes": 47,
+          "prereqs": [
+            "行为主义与认知主义的差别"
+          ]
+        },
+        {
+          "chapter": "第1章 学习理论的基本流派",
+          "title": "最近发展区与支架式教学",
+          "summary": "能说明最近发展区的含义，判断支架式教学如何随学生能力提升而逐步撤除具体支持，并给出具体例证。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 7.7,
+          "minutes": 84,
+          "prereqs": [
+            "建构主义的知识观"
+          ]
+        },
+        {
+          "chapter": "第2章 学习动机与自我调节",
+          "title": "内在动机与外在动机",
+          "summary": "能区分两类动机的来源与效果，判断外部奖励在什么条件下会削弱原本存在的学习兴趣，并说明判断依据。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 6.4,
+          "minutes": 57,
+          "prereqs": []
+        },
+        {
+          "chapter": "第2章 学习动机与自我调节",
+          "title": "自我效能感的来源",
+          "summary": "能说明成败经验、替代经验与言语劝说对效能感的影响，判断反馈方式如何改变学习信心。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5.5,
+          "minutes": 62,
+          "prereqs": [
+            "内在动机与外在动机"
+          ]
+        },
+        {
+          "chapter": "第2章 学习动机与自我调节",
+          "title": "成就目标定向的差异",
+          "summary": "能区分掌握目标与表现目标，判断学生在遇到困难时选择坚持还是回避背后的动机原因，并结合实际情境说明。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5.1,
+          "minutes": 42,
+          "prereqs": [
+            "内在动机与外在动机"
+          ]
+        },
+        {
+          "chapter": "第2章 学习动机与自我调节",
+          "title": "学习策略与元认知监控",
+          "summary": "能说明计划、监控与调节三个环节，判断学生在考试后归因方式对其后续策略选择的影响。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 6.5,
+          "minutes": 47,
+          "prereqs": [
+            "自我效能感的来源"
+          ]
+        },
+        {
+          "chapter": "第3章 知识建构与迁移",
+          "title": "记忆与遗忘的规律应用",
+          "summary": "能说明间隔、提取练习与过度学习对保持的作用，判断集中复习为何在长期保持上效果较差。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 6.8,
+          "minutes": 52,
+          "prereqs": []
+        },
+        {
+          "chapter": "第3章 知识建构与迁移",
+          "title": "迁移的条件与促进",
+          "summary": "能说明迁移依赖的共同要素与理解程度，判断练习设计如何避免只记住表面形式而无法应用。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 7.2,
+          "minutes": 66,
+          "prereqs": [
+            "记忆与遗忘的规律应用"
+          ]
+        },
+        {
+          "chapter": "第3章 知识建构与迁移",
+          "title": "概念学习与错误概念转变",
+          "summary": "能识别学生的前科学概念，说明认知冲突如何促使其修正原有理解，并判断转变的困难所在。",
+          "importance": 2,
+          "difficulty": 3,
+          "weight": 6.3,
+          "minutes": 75,
+          "prereqs": [
+            "迁移的条件与促进"
+          ]
+        },
+        {
+          "chapter": "第3章 知识建构与迁移",
+          "title": "问题解决与专家新手差异",
+          "summary": "能说明专家在知识组织与问题表征上的优势，判断教学应如何帮助学生建立图式与解题程序。",
+          "importance": 2,
+          "difficulty": 3,
+          "weight": 5.9,
+          "minutes": 84,
+          "prereqs": [
+            "迁移的条件与促进"
+          ]
+        },
+        {
+          "chapter": "第4章 个体差异与学习困难",
+          "title": "智力与能力的个体差异",
+          "summary": "能说明能力差异的多维表现，判断以单一测验分数推断学生潜力的偏差与可能带来的风险。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5.4,
+          "minutes": 47,
+          "prereqs": []
+        },
+        {
+          "chapter": "第4章 个体差异与学习困难",
+          "title": "学习困难与特殊需要识别",
+          "summary": "能区分发展性滞后与学习障碍的表现，说明筛查、转介与课堂调整的先后顺序与判断依据。",
+          "importance": 2,
+          "difficulty": 3,
+          "weight": 6.4,
+          "minutes": 66,
+          "prereqs": [
+            "智力与能力的个体差异"
+          ]
+        },
+        {
+          "chapter": "第4章 个体差异与学习困难",
+          "title": "焦虑与学习表现的关系",
+          "summary": "能说明适度焦虑与过度焦虑对表现的不同影响，判断降低评价压力的可行课堂做法与限度。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5.2,
+          "minutes": 57,
+          "prereqs": [
+            "学习困难与特殊需要识别"
+          ]
+        },
+        {
+          "chapter": "第5章 课堂管理与教师心理",
+          "title": "课堂规则的建立与执行",
+          "summary": "能说明规则清晰、一致执行与及时反馈的作用，判断惩罚滥用对课堂关系造成的实际损害。",
+          "importance": 2,
+          "difficulty": 1,
+          "weight": 4.6,
+          "minutes": 32,
+          "prereqs": []
+        },
+        {
+          "chapter": "第5章 课堂管理与教师心理",
+          "title": "师生关系与期望效应",
+          "summary": "能说明教师期望如何通过互动方式传递，判断标签化评价对学生自我概念产生的长远影响。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5.1,
+          "minutes": 42,
+          "prereqs": [
+            "课堂规则的建立与执行"
+          ]
+        },
+        {
+          "chapter": "第5章 课堂管理与教师心理",
+          "title": "教师职业倦怠的成因与调节",
+          "summary": "能说明情绪耗竭、去个性化与低成就感的表征，判断工作负荷与支持系统各自所起的作用。",
+          "importance": 1,
+          "difficulty": 2,
+          "weight": 4.2,
+          "minutes": 47,
+          "prereqs": [
+            "师生关系与期望效应"
+          ]
+        }
+      ]
+    }
+  ]
+}

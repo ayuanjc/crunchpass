@@ -1,0 +1,891 @@
+{
+  "college": "电子信息工程学院",
+  "major": "微电子科学与工程",
+  "batch": 2,
+  "courses": [
+    {
+      "name": "半导体物理学",
+      "points": [
+        {
+          "chapter": "第1章 半导体中的电子状态",
+          "title": "能带结构与E-k关系曲线",
+          "summary": "能说明原子能级分裂为能带的物理成因，画出E-k关系曲线并指出导带底、价带顶与禁带宽度所在的能量区间。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 4,
+          "minutes": 30,
+          "prereqs": []
+        },
+        {
+          "chapter": "第1章 半导体中的电子状态",
+          "title": "有效质量与晶体中电子的运动",
+          "summary": "能说明引入有效质量的原因，区分电子与空穴有效质量的符号差别，并解释外场下加速度与惯性质量的关系。",
+          "importance": 2,
+          "difficulty": 1,
+          "weight": 5,
+          "minutes": 40,
+          "prereqs": [
+            "能带结构与E-k关系曲线"
+          ]
+        },
+        {
+          "chapter": "第2章 半导体中杂质和缺陷能级",
+          "title": "施主与受主能级的电离过程",
+          "summary": "能画出硅中施主与受主能级相对禁带的位置，说明浅能级杂质电离提供载流子的过程与杂质补偿作用。",
+          "importance": 2,
+          "difficulty": 1,
+          "weight": 5.5,
+          "minutes": 35,
+          "prereqs": []
+        },
+        {
+          "chapter": "第2章 半导体中杂质和缺陷能级",
+          "title": "深能级中心的复合与陷阱作用",
+          "summary": "能说明深能级杂质与缺陷在禁带中部充当复合中心或陷阱的机理，判断其对非平衡载流子寿命的影响方向。",
+          "importance": 1,
+          "difficulty": 2,
+          "weight": 4,
+          "minutes": 45,
+          "prereqs": [
+            "施主与受主能级的电离过程"
+          ]
+        },
+        {
+          "chapter": "第3章 半导体中载流子的统计分布",
+          "title": "状态密度与费米分布函数",
+          "summary": "能写出导带与价带状态密度随能量变化的规律，用费米分布函数说明载流子按能量的统计占据概率与简并条件。",
+          "importance": 2,
+          "difficulty": 1,
+          "weight": 5.5,
+          "minutes": 40,
+          "prereqs": [
+            "深能级中心的复合与陷阱作用"
+          ]
+        },
+        {
+          "chapter": "第3章 半导体中载流子的统计分布",
+          "title": "本征与杂质半导体的载流子浓度",
+          "summary": "能推导本征载流子浓度与禁带宽度、温度的依赖关系，写出杂质半导体中多数与少数载流子浓度的乘积关系。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 7.5,
+          "minutes": 75,
+          "prereqs": [
+            "状态密度与费米分布函数"
+          ]
+        },
+        {
+          "chapter": "第3章 半导体中载流子的统计分布",
+          "title": "载流子浓度随温度的三段变化",
+          "summary": "能划分低温弱电离区、饱和区与本征激发区，说明各区间费米能级位置与载流子浓度随温度的变化规律。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 6,
+          "minutes": 60,
+          "prereqs": [
+            "本征与杂质半导体的载流子浓度"
+          ]
+        },
+        {
+          "chapter": "第4章 半导体的导电性",
+          "title": "散射机制与迁移率的温度特性",
+          "summary": "能区分电离杂质散射与晶格振动散射，说明温度与掺杂浓度变化时迁移率、电导率的变化趋势及原因。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 6.5,
+          "minutes": 55,
+          "prereqs": [
+            "载流子浓度随温度的三段变化"
+          ]
+        },
+        {
+          "chapter": "第4章 半导体的导电性",
+          "title": "电导率与霍尔效应的测量",
+          "summary": "能写出电导率与载流子浓度、迁移率的关系式，说明霍尔效应如何判别导电类型并求出载流子浓度与迁移率。",
+          "importance": 2,
+          "difficulty": 1,
+          "weight": 5.5,
+          "minutes": 40,
+          "prereqs": [
+            "散射机制与迁移率的温度特性"
+          ]
+        },
+        {
+          "chapter": "第5章 非平衡载流子",
+          "title": "非平衡载流子的注入与复合",
+          "summary": "能说明非平衡载流子的产生方式与注入条件，区分直接复合与间接复合，并解释复合过程对载流子浓度的削减。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 6,
+          "minutes": 50,
+          "prereqs": [
+            "电导率与霍尔效应的测量"
+          ]
+        },
+        {
+          "chapter": "第5章 非平衡载流子",
+          "title": "寿命与扩散长度的物理含义",
+          "summary": "能写出非平衡载流子随时间衰减的规律，说明寿命与扩散长度、扩散系数之间的关系及各自的物理含义。",
+          "importance": 2,
+          "difficulty": 1,
+          "weight": 5.5,
+          "minutes": 40,
+          "prereqs": [
+            "非平衡载流子的注入与复合"
+          ]
+        },
+        {
+          "chapter": "第5章 非平衡载流子",
+          "title": "扩散电流与连续性方程",
+          "summary": "能写出扩散电流密度表达式与连续性方程，结合边界条件求解稳态注入条件下少数载流子的浓度分布。",
+          "importance": 2,
+          "difficulty": 3,
+          "weight": 6,
+          "minutes": 65,
+          "prereqs": [
+            "寿命与扩散长度的物理含义"
+          ]
+        },
+        {
+          "chapter": "第6章 pn结",
+          "title": "pn结空间电荷区与内建电场",
+          "summary": "能说明平衡态下pn结空间电荷区、内建电场的形成过程，写出接触电势差与掺杂浓度、温度之间的定量关系。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 7,
+          "minutes": 55,
+          "prereqs": [
+            "扩散电流与连续性方程"
+          ]
+        },
+        {
+          "chapter": "第6章 pn结",
+          "title": "pn结的伏安特性与温度影响",
+          "summary": "能写出pn结伏安特性方程，说明正向注入与反向抽取的电流成分，并解释温度升高对正向电流的影响。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 7,
+          "minutes": 70,
+          "prereqs": [
+            "pn结空间电荷区与内建电场"
+          ]
+        },
+        {
+          "chapter": "第6章 pn结",
+          "title": "势垒电容与雪崩击穿机制",
+          "summary": "能区分势垒电容与扩散电容的成因，说明雪崩击穿与齐纳击穿的物理机理及其对击穿电压温度系数的不同影响。",
+          "importance": 1,
+          "difficulty": 3,
+          "weight": 5,
+          "minutes": 60,
+          "prereqs": [
+            "pn结的伏安特性与温度影响"
+          ]
+        },
+        {
+          "chapter": "第7章 金属和半导体的接触",
+          "title": "肖特基势垒与欧姆接触的形成",
+          "summary": "能画出金属与半导体接触的能带图，判断形成整流接触或欧姆接触的条件，并说明势垒高度的影响因素。",
+          "importance": 1,
+          "difficulty": 2,
+          "weight": 4.5,
+          "minutes": 50,
+          "prereqs": [
+            "势垒电容与雪崩击穿机制"
+          ]
+        },
+        {
+          "chapter": "第8章 半导体表面与MIS结构",
+          "title": "MIS结构的电容电压特性",
+          "summary": "能画出理想MIS结构的电容电压曲线，说明积累、耗尽与反型三个区间的形成条件及其与表面势的对应关系。",
+          "importance": 2,
+          "difficulty": 3,
+          "weight": 6,
+          "minutes": 70,
+          "prereqs": [
+            "肖特基势垒与欧姆接触的形成"
+          ]
+        },
+        {
+          "chapter": "第9章 半导体异质结构",
+          "title": "异质结能带与二维电子气",
+          "summary": "能画出异质结界面处的能带不连续性，说明调制掺杂结构中二维电子气的形成原因与高迁移率的来源。",
+          "importance": 1,
+          "difficulty": 2,
+          "weight": 3.5,
+          "minutes": 45,
+          "prereqs": [
+            "MIS结构的电容电压特性"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "半导体器件物理",
+      "points": [
+        {
+          "chapter": "第1章 半导体物理基础",
+          "title": "载流子的漂移与扩散运动",
+          "summary": "能分别写出漂移电流与扩散电流的表达式，说明爱因斯坦关系如何把迁移率与扩散系数联系起来并估算数量级。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 4.5,
+          "minutes": 35,
+          "prereqs": []
+        },
+        {
+          "chapter": "第1章 半导体物理基础",
+          "title": "过剩载流子的产生与复合过程",
+          "summary": "能说明过剩载流子在外场与浓度梯度下的运动方式，判断复合过程如何改变注入区内的载流子分布。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 4,
+          "minutes": 30,
+          "prereqs": [
+            "载流子的漂移与扩散运动"
+          ]
+        },
+        {
+          "chapter": "第2章 pn结的电流电压特性",
+          "title": "耗尽层宽度与电场分布的求解",
+          "summary": "能由泊松方程解出突变结与线性缓变结的电场和电势分布，说明耗尽层宽度随反向偏压增大的规律。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 6,
+          "minutes": 80,
+          "prereqs": [
+            "过剩载流子的产生与复合过程"
+          ]
+        },
+        {
+          "chapter": "第2章 pn结的电流电压特性",
+          "title": "pn结的正向与反向电流成分",
+          "summary": "能区分扩散电流、复合电流与产生电流的占比，说明短结与长结在不同偏置下由哪种电流机制主导。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5.5,
+          "minutes": 65,
+          "prereqs": [
+            "耗尽层宽度与电场分布的求解"
+          ]
+        },
+        {
+          "chapter": "第2章 pn结的电流电压特性",
+          "title": "pn结电容与击穿特性",
+          "summary": "能把结电容分解为势垒电容与扩散电容，说明击穿电压随掺杂浓度下降而升高的原因及其对器件的限制。",
+          "importance": 2,
+          "difficulty": 1,
+          "weight": 5.5,
+          "minutes": 40,
+          "prereqs": [
+            "pn结的正向与反向电流成分"
+          ]
+        },
+        {
+          "chapter": "第3章 双极型晶体管",
+          "title": "晶体管的电流放大与基区输运",
+          "summary": "能写出共基与共射电流增益的关系式，说明基区输运系数与发射效率如何共同决定电流放大能力。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 8,
+          "minutes": 80,
+          "prereqs": [
+            "pn结电容与击穿特性"
+          ]
+        },
+        {
+          "chapter": "第3章 双极型晶体管",
+          "title": "输出特性曲线与工作区划分",
+          "summary": "能由输出特性曲线区分放大区、饱和区与截止区，说明各区内两个结的偏置状态与集电极电流的变化规律。",
+          "importance": 3,
+          "difficulty": 1,
+          "weight": 6,
+          "minutes": 40,
+          "prereqs": [
+            "晶体管的电流放大与基区输运"
+          ]
+        },
+        {
+          "chapter": "第3章 双极型晶体管",
+          "title": "厄尔利效应与频率特性",
+          "summary": "能说明基区宽度调制对输出电阻的影响，用渡越时间解释共射截止频率与特征频率的相互关系。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5.5,
+          "minutes": 65,
+          "prereqs": [
+            "输出特性曲线与工作区划分"
+          ]
+        },
+        {
+          "chapter": "第4章 结型场效应晶体管",
+          "title": "沟道夹断与饱和电流的形成",
+          "summary": "能说明栅源电压改变耗尽层宽度从而控制沟道的机理，画出夹断前后沟道形状并解释饱和电流的来源。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 7,
+          "minutes": 70,
+          "prereqs": [
+            "厄尔利效应与频率特性"
+          ]
+        },
+        {
+          "chapter": "第4章 结型场效应晶体管",
+          "title": "转移特性与跨导的计算",
+          "summary": "能由转移特性曲线求跨导，说明跨导随栅源电压与漏源电压变化的规律及其对放大能力的影响。",
+          "importance": 2,
+          "difficulty": 1,
+          "weight": 5,
+          "minutes": 40,
+          "prereqs": [
+            "沟道夹断与饱和电流的形成"
+          ]
+        },
+        {
+          "chapter": "第5章 金属氧化物半导体场效应晶体管",
+          "title": "阈值电压与强反型的形成",
+          "summary": "能写出阈值电压表达式，说明氧化层厚度、衬底掺杂与平带电压偏移对阈值电压的影响方向。",
+          "importance": 2,
+          "difficulty": 3,
+          "weight": 6,
+          "minutes": 85,
+          "prereqs": [
+            "转移特性与跨导的计算"
+          ]
+        },
+        {
+          "chapter": "第5章 金属氧化物半导体场效应晶体管",
+          "title": "输出特性与饱和区的工作条件",
+          "summary": "能由输出特性曲线区分线性区、饱和区与截止区，写出饱和区漏极电流表达式并判断夹断点的位置。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 6,
+          "minutes": 60,
+          "prereqs": [
+            "阈值电压与强反型的形成"
+          ]
+        },
+        {
+          "chapter": "第5章 金属氧化物半导体场效应晶体管",
+          "title": "亚阈值导电与亚阈值摆幅",
+          "summary": "能说明栅压低于阈值时漏极电流随栅压指数变化的机理，写出亚阈值摆幅与温度、界面态的关系。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5.5,
+          "minutes": 65,
+          "prereqs": [
+            "输出特性与饱和区的工作条件"
+          ]
+        },
+        {
+          "chapter": "第6章 短沟道效应与器件按比例缩小",
+          "title": "沟道长度调制与短沟道效应",
+          "summary": "能说明短沟道下阈值电压下降、漏致势垒降低与穿通的成因，判断沟道变短对器件特性的削弱方向。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 7,
+          "minutes": 80,
+          "prereqs": [
+            "亚阈值导电与亚阈值摆幅"
+          ]
+        },
+        {
+          "chapter": "第6章 短沟道效应与器件按比例缩小",
+          "title": "按比例缩小的规则与限制",
+          "summary": "能说明恒定电场与恒定电压两种缩小方案的差别，判断缩小后电场、功耗与互连电流密度的变化。",
+          "importance": 1,
+          "difficulty": 2,
+          "weight": 4,
+          "minutes": 55,
+          "prereqs": [
+            "沟道长度调制与短沟道效应"
+          ]
+        },
+        {
+          "chapter": "第7章 功率器件与微波器件",
+          "title": "功率MOSFET的耐压与导通电阻",
+          "summary": "能说明垂直结构功率器件提高耐压的原理，分析耐压与导通电阻之间的相互制约及其折中途径。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5,
+          "minutes": 70,
+          "prereqs": [
+            "按比例缩小的规则与限制"
+          ]
+        },
+        {
+          "chapter": "第8章 半导体光电器件",
+          "title": "光生伏特效应与太阳电池",
+          "summary": "能说明光照下pn结产生光生载流子并被内建电场分离的过程，画出光照下的伏安特性并指出开路与短路状态。",
+          "importance": 1,
+          "difficulty": 2,
+          "weight": 5,
+          "minutes": 50,
+          "prereqs": [
+            "功率MOSFET的耐压与导通电阻"
+          ]
+        },
+        {
+          "chapter": "第8章 半导体光电器件",
+          "title": "发光二极管与半导体激光器",
+          "summary": "能说明正向注入下电子空穴复合发光的条件，比较发光二极管与激光器在谐振腔与光谱上的差别。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 4.5,
+          "minutes": 40,
+          "prereqs": [
+            "光生伏特效应与太阳电池"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "集成电路制造技术",
+      "points": [
+        {
+          "chapter": "第1章 硅片制备与净化技术",
+          "title": "直拉法单晶生长与晶向选择",
+          "summary": "能说明直拉法拉制单晶硅的工艺过程，解释掺杂、拉速与转速对晶体直径和杂质分布的控制作用。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 4.5,
+          "minutes": 35,
+          "prereqs": []
+        },
+        {
+          "chapter": "第1章 硅片制备与净化技术",
+          "title": "洁净室的颗粒污染控制",
+          "summary": "能按洁净度等级判断工艺环境的颗粒允许量，说明超纯水、化学试剂与人员操作对污染来源的影响。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 3.5,
+          "minutes": 25,
+          "prereqs": [
+            "直拉法单晶生长与晶向选择"
+          ]
+        },
+        {
+          "chapter": "第2章 硅的热氧化工艺",
+          "title": "热氧化生长动力学规律",
+          "summary": "能说明干氧与湿氧氧化速率的差别，用线性与抛物线规律判断氧化层厚度随氧化时间的变化趋势。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 6.5,
+          "minutes": 75,
+          "prereqs": [
+            "洁净室的颗粒污染控制"
+          ]
+        },
+        {
+          "chapter": "第2章 硅的热氧化工艺",
+          "title": "氧化层的掩蔽能力与介质特性",
+          "summary": "能判断氧化层对硼磷等杂质的掩蔽能力，说明氧化层作栅介质与场氧时对厚度和致密度的不同要求。",
+          "importance": 2,
+          "difficulty": 1,
+          "weight": 5,
+          "minutes": 40,
+          "prereqs": [
+            "热氧化生长动力学规律"
+          ]
+        },
+        {
+          "chapter": "第3章 扩散工艺",
+          "title": "扩散方程与杂质分布",
+          "summary": "能写出恒定表面源与有限表面源两种扩散的杂质分布形式，说明扩散温度与时间对结深和表面浓度的影响。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 7,
+          "minutes": 80,
+          "prereqs": [
+            "氧化层的掩蔽能力与介质特性"
+          ]
+        },
+        {
+          "chapter": "第3章 扩散工艺",
+          "title": "结深控制与扩散层方块电阻",
+          "summary": "能由杂质分布求出结深与方块电阻，说明扩散工艺中再分布过程对表面浓度和结深的调节作用。",
+          "importance": 2,
+          "difficulty": 1,
+          "weight": 5,
+          "minutes": 40,
+          "prereqs": [
+            "扩散方程与杂质分布"
+          ]
+        },
+        {
+          "chapter": "第4章 离子注入工艺",
+          "title": "注入射程与浓度分布",
+          "summary": "能说明注入能量与剂量分别控制杂质深度和浓度的原因，判断射程分布的高斯形状与峰值所在位置。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 6.5,
+          "minutes": 75,
+          "prereqs": [
+            "结深控制与扩散层方块电阻"
+          ]
+        },
+        {
+          "chapter": "第4章 离子注入工艺",
+          "title": "沟道效应与注入损伤退火",
+          "summary": "能说明晶向沟道效应造成杂质分布拖尾的机理，解释退火在修复晶格损伤与激活杂质上的双重作用。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5.5,
+          "minutes": 65,
+          "prereqs": [
+            "注入射程与浓度分布"
+          ]
+        },
+        {
+          "chapter": "第5章 化学气相淀积",
+          "title": "薄膜生长的反应过程与台阶覆盖",
+          "summary": "能说明常压、低压与等离子增强化学气相淀积在气压和温度上的差别，判断台阶覆盖能力的优劣。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5.5,
+          "minutes": 55,
+          "prereqs": [
+            "沟道效应与注入损伤退火"
+          ]
+        },
+        {
+          "chapter": "第5章 化学气相淀积",
+          "title": "多晶硅与氮化硅薄膜的应用",
+          "summary": "能说明多晶硅作栅电极、氮化硅作掩蔽与钝化层的理由，判断薄膜应力对后续工序的影响方式。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 4.5,
+          "minutes": 40,
+          "prereqs": [
+            "薄膜生长的反应过程与台阶覆盖"
+          ]
+        },
+        {
+          "chapter": "第6章 光刻工艺",
+          "title": "光刻流程与光刻胶特性",
+          "summary": "能按涂胶、前烘、曝光、显影、坚膜的顺序复述光刻流程，说明正胶与负胶在溶解行为上的区别。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 7,
+          "minutes": 85,
+          "prereqs": [
+            "多晶硅与氮化硅薄膜的应用"
+          ]
+        },
+        {
+          "chapter": "第6章 光刻工艺",
+          "title": "曝光方式与分辨率极限",
+          "summary": "能比较接触式、接近式与投影式曝光的分辨率与缺陷水平，说明数值孔径与波长对分辨率极限的限制。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 6,
+          "minutes": 70,
+          "prereqs": [
+            "光刻流程与光刻胶特性"
+          ]
+        },
+        {
+          "chapter": "第6章 光刻工艺",
+          "title": "对准套刻与掩模版制作",
+          "summary": "能说明套刻精度的含义及其对线宽控制的影响，判断套刻误差超差时器件结构出现的错位现象。",
+          "importance": 2,
+          "difficulty": 1,
+          "weight": 5,
+          "minutes": 40,
+          "prereqs": [
+            "曝光方式与分辨率极限"
+          ]
+        },
+        {
+          "chapter": "第7章 刻蚀工艺",
+          "title": "湿法刻蚀与各向异性腐蚀",
+          "summary": "能说明湿法刻蚀的等向性造成钻蚀的原因，比较不同晶向腐蚀速率差异带来的各向异性结构。",
+          "importance": 1,
+          "difficulty": 2,
+          "weight": 5,
+          "minutes": 45,
+          "prereqs": [
+            "对准套刻与掩模版制作"
+          ]
+        },
+        {
+          "chapter": "第7章 刻蚀工艺",
+          "title": "等离子体干法刻蚀的机理",
+          "summary": "能说明反应离子刻蚀中化学刻蚀与物理溅射的共同作用，判断选择比、刻蚀速率与侧壁形貌的关系。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 6.5,
+          "minutes": 70,
+          "prereqs": [
+            "湿法刻蚀与各向异性腐蚀"
+          ]
+        },
+        {
+          "chapter": "第8章 金属化与平坦化工艺",
+          "title": "金属互连与接触电阻",
+          "summary": "能说明溅射铝与铜互连的工艺差别，解释阻挡层与粘附层在抑制互扩散和改善附着上的作用。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5.5,
+          "minutes": 50,
+          "prereqs": [
+            "等离子体干法刻蚀的机理"
+          ]
+        },
+        {
+          "chapter": "第8章 金属化与平坦化工艺",
+          "title": "化学机械平坦化的原理",
+          "summary": "能说明化学腐蚀与机械研磨共同作用的平坦化机理，判断抛光液与压力对去除速率和均匀性的影响。",
+          "importance": 1,
+          "difficulty": 2,
+          "weight": 5,
+          "minutes": 50,
+          "prereqs": [
+            "金属互连与接触电阻"
+          ]
+        },
+        {
+          "chapter": "第9章 CMOS工艺集成流程",
+          "title": "双阱CMOS的前道工艺顺序",
+          "summary": "能排出双阱、隔离、栅氧化、多晶硅栅与源漏注入的先后顺序，说明每步工序对器件结构的形成作用。",
+          "importance": 2,
+          "difficulty": 3,
+          "weight": 6.5,
+          "minutes": 80,
+          "prereqs": [
+            "化学机械平坦化的原理"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "模拟集成电路设计基础",
+      "points": [
+        {
+          "chapter": "第1章 模拟设计的基本考量",
+          "title": "模拟指标的折中关系",
+          "summary": "能说明增益、带宽、功耗、噪声与输出摆幅之间的相互制约，判断改善某一指标时其它指标付出的代价。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 3.5,
+          "minutes": 40,
+          "prereqs": []
+        },
+        {
+          "chapter": "第1章 模拟设计的基本考量",
+          "title": "MOS管工作状态的判断",
+          "summary": "能由栅源电压与漏源电压判断MOS管处于截止、线性还是饱和区，说明模拟电路为何偏置在饱和区。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 4,
+          "minutes": 30,
+          "prereqs": []
+        },
+        {
+          "chapter": "第2章 MOS器件的物理模型",
+          "title": "平方律模型与跨导",
+          "summary": "能写出饱和区漏极电流与跨导表达式，说明过驱动电压增大时跨导与功耗、输出摆幅之间的变化关系。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5.5,
+          "minutes": 45,
+          "prereqs": [
+            "MOS管工作状态的判断"
+          ]
+        },
+        {
+          "chapter": "第2章 MOS器件的物理模型",
+          "title": "沟道长度调制与输出电阻",
+          "summary": "能说明沟道长度调制使漏极电流随漏源电压缓慢变化的原因，写出本征增益与输出电阻的乘积关系。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 6,
+          "minutes": 50,
+          "prereqs": [
+            "平方律模型与跨导"
+          ]
+        },
+        {
+          "chapter": "第2章 MOS器件的物理模型",
+          "title": "体效应与寄生电容",
+          "summary": "能说明源衬电压不为零时阈值电压升高的体效应，判断栅源、栅漏与结电容对高频特性的影响。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 4.5,
+          "minutes": 40,
+          "prereqs": [
+            "沟道长度调制与输出电阻"
+          ]
+        },
+        {
+          "chapter": "第3章 单级放大器",
+          "title": "共源放大器的增益与摆幅",
+          "summary": "能画出共源放大器的交流等效电路，求出小信号增益并判断输入输出摆幅受哪些电压余量限制。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 6.5,
+          "minutes": 55,
+          "prereqs": [
+            "体效应与寄生电容"
+          ]
+        },
+        {
+          "chapter": "第3章 单级放大器",
+          "title": "共栅与共漏放大器的特性",
+          "summary": "能比较共栅与共漏电路在输入输出电阻、增益与频带上的差别，按驱动或缓冲需求选择合适的组态。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 4.5,
+          "minutes": 40,
+          "prereqs": [
+            "共源放大器的增益与摆幅"
+          ]
+        },
+        {
+          "chapter": "第3章 单级放大器",
+          "title": "负载类型对增益的影响",
+          "summary": "能比较电阻负载、二极管连接负载与电流源负载对增益和输出摆幅的影响，判断高增益负载的选择依据。",
+          "importance": 2,
+          "difficulty": 1,
+          "weight": 5.5,
+          "minutes": 40,
+          "prereqs": [
+            "共栅与共漏放大器的特性"
+          ]
+        },
+        {
+          "chapter": "第4章 差分放大器",
+          "title": "差分对的差模与共模响应",
+          "summary": "能说明差分对在差模输入下的电流分配与在共模输入下的尾电流变化，写出差模增益与共模增益之比。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 7,
+          "minutes": 70,
+          "prereqs": [
+            "负载类型对增益的影响"
+          ]
+        },
+        {
+          "chapter": "第4章 差分放大器",
+          "title": "差分对的失配与失调电压",
+          "summary": "能说明器件失配引起输入失调电压的原因，判断负载失配与尺寸失配对共模抑制比的影响程度。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5.5,
+          "minutes": 50,
+          "prereqs": [
+            "差分对的差模与共模响应"
+          ]
+        },
+        {
+          "chapter": "第5章 电流镜与偏置电路",
+          "title": "基本电流镜与共源共栅电流镜",
+          "summary": "能写出电流镜的复制关系，说明共源共栅结构提高输出电阻与降低复制误差的原理及电压余量代价。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 6,
+          "minutes": 50,
+          "prereqs": [
+            "差分对的失配与失调电压"
+          ]
+        },
+        {
+          "chapter": "第5章 电流镜与偏置电路",
+          "title": "偏置电流的产生与工艺偏差",
+          "summary": "能说明由电阻与晶体管比例决定偏置电流的方法，判断工艺角与温度变化对偏置点漂移的影响。",
+          "importance": 2,
+          "difficulty": 1,
+          "weight": 5,
+          "minutes": 40,
+          "prereqs": [
+            "基本电流镜与共源共栅电流镜"
+          ]
+        },
+        {
+          "chapter": "第6章 放大器的频率响应",
+          "title": "极点与主极点近似",
+          "summary": "能写出单极点系统的传输函数，用米勒效应估算输入极点位置并判断主极点对电路带宽的限制。",
+          "importance": 2,
+          "difficulty": 3,
+          "weight": 5.5,
+          "minutes": 65,
+          "prereqs": [
+            "偏置电流的产生与工艺偏差"
+          ]
+        },
+        {
+          "chapter": "第6章 放大器的频率响应",
+          "title": "增益带宽积与多极点系统",
+          "summary": "能说明增益与带宽的反比关系，判断多级放大器中非主极点对相位裕度和闭环稳定性的影响。",
+          "importance": 2,
+          "difficulty": 3,
+          "weight": 5,
+          "minutes": 60,
+          "prereqs": [
+            "极点与主极点近似"
+          ]
+        },
+        {
+          "chapter": "第7章 噪声分析",
+          "title": "噪声类型与器件噪声源",
+          "summary": "能区分热噪声、闪烁噪声与散粒噪声的成因，写出电阻与MOS管等效输入噪声的表达式及积分频段。",
+          "importance": 1,
+          "difficulty": 2,
+          "weight": 4.5,
+          "minutes": 50,
+          "prereqs": [
+            "增益带宽积与多极点系统"
+          ]
+        },
+        {
+          "chapter": "第7章 噪声分析",
+          "title": "输入参考噪声与噪声系数",
+          "summary": "能把各器件噪声折算到输入端，说明输入参考噪声随源阻抗变化的原因及降低噪声所采用的电路手段。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 4.5,
+          "minutes": 40,
+          "prereqs": [
+            "噪声类型与器件噪声源"
+          ]
+        },
+        {
+          "chapter": "第8章 反馈结构",
+          "title": "四种负反馈组态与闭环特性",
+          "summary": "能按取样与比较方式区分四种反馈组态，写出闭环增益以及输入输出电阻在反馈前后的变化关系。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5.5,
+          "minutes": 55,
+          "prereqs": [
+            "输入参考噪声与噪声系数"
+          ]
+        },
+        {
+          "chapter": "第9章 运算放大器的设计",
+          "title": "两级运放的结构与输出摆幅",
+          "summary": "能说明两级运放第一级提供增益、第二级提供摆幅的分工，判断各级电流与管子尺寸对主要指标的影响。",
+          "importance": 2,
+          "difficulty": 3,
+          "weight": 5.5,
+          "minutes": 70,
+          "prereqs": [
+            "四种负反馈组态与闭环特性"
+          ]
+        },
+        {
+          "chapter": "第10章 频率补偿与稳定性",
+          "title": "密勒补偿与相位裕度",
+          "summary": "能说明密勒电容补偿产生极点分裂的机理，判断相位裕度不足时闭环系统出现的过冲与振荡现象。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 6,
+          "minutes": 75,
+          "prereqs": [
+            "两级运放的结构与输出摆幅"
+          ]
+        }
+      ]
+    }
+  ]
+}

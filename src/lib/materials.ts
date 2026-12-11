@@ -1,4 +1,4 @@
-// 课程资料解析：PDF / Word / Markdown / TXT，全部在本地完成，不上传
+// 课程资料解析：PDF / Word / PowerPoint / Markdown / TXT，全部在本地完成，不上传
 import type { Chunk, Material } from './types';
 import { chunkText } from './retrieval';
 import { uid } from './util';
@@ -64,6 +64,57 @@ async function parseDocx(buf: ArrayBuffer): Promise<PageText[]> {
   return [{ text: r.value }];
 }
 
+/** 从 PowerPoint XML 里按段落抽文字：同一 <a:p> 内的多个 run 合成一行，避免被拆碎 */
+function slideText(xml: string): string {
+  const doc = new DOMParser().parseFromString(xml, 'application/xml');
+  const paras = doc.getElementsByTagName('a:p');
+  const lines: string[] = [];
+  for (let i = 0; i < paras.length; i++) {
+    const runs = paras[i].getElementsByTagName('a:t');
+    let line = '';
+    for (let j = 0; j < runs.length; j++) line += runs[j].textContent || '';
+    if (line.trim()) lines.push(line.trim());
+  }
+  return lines.join('\n');
+}
+
+async function parsePptx(buf: ArrayBuffer): Promise<PageText[]> {
+  const JSZip = (await import('jszip')).default;
+  let zip: Awaited<ReturnType<typeof JSZip.loadAsync>>;
+  try {
+    zip = await JSZip.loadAsync(buf);
+  } catch {
+    throw new Error('这个 .pptx 打不开：可能已加密或不是有效的 PowerPoint 文件');
+  }
+  const num = (n: string) => Number((n.match(/\d+/) || ['0'])[0]) || 0;
+  const slides = Object.keys(zip.files)
+    .filter((n) => /^ppt\/slides\/slide\d+\.xml$/.test(n))
+    .sort((a, b) => num(a.split('/').pop() || '') - num(b.split('/').pop() || ''));
+  if (!slides.length) throw new Error('这个 .pptx 里没有找到幻灯片');
+  const limit = Math.min(slides.length, 500);
+  const pages: PageText[] = [];
+  for (let i = 0; i < limit; i++) {
+    const name = slides[i];
+    const xml = await zip.file(name)!.async('string');
+    let text = slideText(xml);
+    // 备注页里常写着老师补充的考点，按 rels 精确对应第几页，对不上就不猜
+    try {
+      const k = num(name.split('/').pop() || '');
+      const rels = zip.file(`ppt/slides/_rels/slide${k}.xml.rels`);
+      const rel = rels ? await rels.async('string') : '';
+      const hit = rel.match(/Target="\.\.\/notesSlides\/(notesSlide\d+\.xml)"/);
+      const noteFile = hit ? zip.file('ppt/notesSlides/' + hit[1]) : null;
+      const note = noteFile ? slideText(await noteFile.async('string')) : '';
+      if (note) text += (text ? '\n' : '') + '【备注】' + note;
+    } catch {
+      // 备注读取失败不影响正文
+    }
+    pages.push({ page: i + 1, text });
+    if (i % 10 === 9) await new Promise((r) => setTimeout(r, 0));
+  }
+  return pages;
+}
+
 /** UTF-8 优先，失败回落 GB18030；替换字符过多视为编码不明，报错而不是喂给模型 */
 function decodeText(buf: ArrayBuffer, name: string): string {
   let text = '';
@@ -83,13 +134,13 @@ function decodeText(buf: ArrayBuffer, name: string): string {
   return text;
 }
 
-export const ACCEPT = '.pdf,.docx,.md,.markdown,.txt';
+export const ACCEPT = '.pdf,.docx,.pptx,.md,.markdown,.txt';
 
 export async function parseFile(file: File): Promise<{ material: Material; chunks: Chunk[] }> {
   const name = file.name;
   const ext = name.split('.').pop()?.toLowerCase() || '';
-  if (!['pdf', 'docx', 'md', 'markdown', 'txt'].includes(ext)) {
-    throw new Error(`暂不支持 .${ext || '无扩展名'} 格式（支持 PDF、Word .docx、Markdown、TXT）`);
+  if (!['pdf', 'docx', 'pptx', 'md', 'markdown', 'txt'].includes(ext)) {
+    throw new Error(`暂不支持 .${ext || '无扩展名'} 格式（支持 PDF、Word .docx、PowerPoint .pptx、Markdown、TXT）`);
   }
   if (file.size > MAX_BYTES) throw new Error(`「${name}」超过 60MB，请拆分后再导入`);
   if (file.size === 0) throw new Error(`「${name}」是空文件`);
@@ -97,6 +148,7 @@ export async function parseFile(file: File): Promise<{ material: Material; chunk
   let pages: PageText[];
   if (ext === 'pdf') pages = await parsePdf(buf);
   else if (ext === 'docx') pages = await parseDocx(buf);
+  else if (ext === 'pptx') pages = await parsePptx(buf);
   else pages = [{ text: decodeText(buf, name) }];
 
   const materialId = uid('m_');

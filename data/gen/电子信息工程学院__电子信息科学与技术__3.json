@@ -1,0 +1,692 @@
+{
+  "college": "电子信息工程学院",
+  "major": "电子信息科学与技术",
+  "batch": 3,
+  "courses": [
+    {
+      "name": "现代数字系统设计(EDA)",
+      "points": [
+        {
+          "chapter": "第1章 数字系统设计方法概论",
+          "title": "数字系统自顶向下的设计流程",
+          "summary": "能说明自顶向下设计从行为描述到门级实现的分层过程，指出各层次描述与验证工作的对应关系。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 4.1,
+          "minutes": 20,
+          "prereqs": []
+        },
+        {
+          "chapter": "第1章 数字系统设计方法概论",
+          "title": "FPGA与CPLD的结构差异",
+          "summary": "能比较查找表型与乘积项型器件在结构、延时可预测性和适用规模上的差别，判断选型依据。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 4.1,
+          "minutes": 30,
+          "prereqs": [
+            "数字系统自顶向下的设计流程"
+          ]
+        },
+        {
+          "chapter": "第2章 Verilog HDL基础语法",
+          "title": "Verilog模块的结构与端口定义",
+          "summary": "能写出模块首部、端口方向与位宽声明，说明模块例化时按名与按序连接的差别以及未连接端口的处理方式。",
+          "importance": 2,
+          "difficulty": 1,
+          "weight": 4.6,
+          "minutes": 35,
+          "prereqs": []
+        },
+        {
+          "chapter": "第2章 Verilog HDL基础语法",
+          "title": "线网与寄存器数据类型",
+          "summary": "能区分线网与寄存器类型在赋值方式和保持特性上的差别，正确选择数据类型描述连线与存储元件。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 5.6,
+          "minutes": 45,
+          "prereqs": [
+            "Verilog模块的结构与端口定义"
+          ]
+        },
+        {
+          "chapter": "第2章 Verilog HDL基础语法",
+          "title": "连续赋值语句与运算符",
+          "summary": "能用连续赋值语句描述组合逻辑，熟练使用位运算、逻辑运算、拼接与缩减运算符构造表达式。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 5.6,
+          "minutes": 50,
+          "prereqs": [
+            "线网与寄存器数据类型"
+          ]
+        },
+        {
+          "chapter": "第3章 Verilog HDL行为级建模",
+          "title": "过程块与阻塞非阻塞赋值",
+          "summary": "能说明过程块中阻塞与非阻塞赋值的执行差别，判断同一过程块中混用两种赋值时的仿真结果。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 6.7,
+          "minutes": 70,
+          "prereqs": [
+            "线网与寄存器数据类型"
+          ]
+        },
+        {
+          "chapter": "第3章 Verilog HDL行为级建模",
+          "title": "条件语句与分支语句的综合",
+          "summary": "能写出条件语句与多分支语句，说明条件分支不完整会在综合时生成锁存器的原因以及补全分支的写法。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 6.1,
+          "minutes": 55,
+          "prereqs": [
+            "过程块与阻塞非阻塞赋值"
+          ]
+        },
+        {
+          "chapter": "第3章 Verilog HDL行为级建模",
+          "title": "循环语句与参数化设计",
+          "summary": "能用循环语句与参数定义实现位宽可变的电路，说明循环在执行时被展开为并行硬件的含义。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 4.6,
+          "minutes": 45,
+          "prereqs": [
+            "过程块与阻塞非阻塞赋值"
+          ]
+        },
+        {
+          "chapter": "第3章 Verilog HDL行为级建模",
+          "title": "任务与函数的定义和调用",
+          "summary": "能区分任务与函数在参数、返回值和可综合性上的差别，编写函数实现组合逻辑的重复调用。",
+          "importance": 1,
+          "difficulty": 2,
+          "weight": 4.6,
+          "minutes": 45,
+          "prereqs": [
+            "循环语句与参数化设计"
+          ]
+        },
+        {
+          "chapter": "第4章 组合逻辑电路的Verilog设计",
+          "title": "组合逻辑的always块描述",
+          "summary": "能用敏感列表完整的always块描述译码器、多路选择器等组合电路，判断敏感列表遗漏造成的仿真与综合不一致。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 5.6,
+          "minutes": 50,
+          "prereqs": [
+            "连续赋值语句与运算符"
+          ]
+        },
+        {
+          "chapter": "第5章 时序逻辑电路的Verilog设计",
+          "title": "触发器与寄存器的建模",
+          "summary": "能写出边沿触发的always块描述D触发器与多位寄存器，说明时钟沿与数据更新的时序对应关系。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 6.1,
+          "minutes": 50,
+          "prereqs": [
+            "过程块与阻塞非阻塞赋值"
+          ]
+        },
+        {
+          "chapter": "第5章 时序逻辑电路的Verilog设计",
+          "title": "同步复位与异步复位的写法",
+          "summary": "能区分同步复位与异步复位在敏感列表和复位时刻上的差别，判断复位释放与时钟沿的配合问题。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5.1,
+          "minutes": 45,
+          "prereqs": [
+            "触发器与寄存器的建模"
+          ]
+        },
+        {
+          "chapter": "第5章 时序逻辑电路的Verilog设计",
+          "title": "分频器与计数器的设计实现",
+          "summary": "能用计数器实现任意整数分频与占空比调整，说明偶数分频与奇数分频在实现上的不同处理。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 6.1,
+          "minutes": 55,
+          "prereqs": [
+            "触发器与寄存器的建模"
+          ]
+        },
+        {
+          "chapter": "第5章 时序逻辑电路的Verilog设计",
+          "title": "存储器与FIFO的建模思路",
+          "summary": "能说明用寄存器数组描述存储器的写法，描述FIFO读写指针与空满标志的产生条件并判断其可靠性。",
+          "importance": 1,
+          "difficulty": 2,
+          "weight": 5.1,
+          "minutes": 50,
+          "prereqs": [
+            "触发器与寄存器的建模"
+          ]
+        },
+        {
+          "chapter": "第6章 有限状态机的设计",
+          "title": "有限状态机的三段式描述",
+          "summary": "能按状态寄存器、次态逻辑与输出逻辑三段写出状态机，说明一段式与三段式在可读性和综合结果上的差别。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 7.1,
+          "minutes": 75,
+          "prereqs": [
+            "条件语句与分支语句的综合"
+          ]
+        },
+        {
+          "chapter": "第6章 有限状态机的设计",
+          "title": "状态编码方式与状态转移图",
+          "summary": "能选择二进制、格雷码或独热码编码并说明其对触发器数量与译码逻辑的影响，由状态图写出转移条件。",
+          "importance": 2,
+          "difficulty": 3,
+          "weight": 5.1,
+          "minutes": 55,
+          "prereqs": [
+            "有限状态机的三段式描述"
+          ]
+        },
+        {
+          "chapter": "第7章 FPGA器件与开发流程",
+          "title": "FPGA开发流程与综合实现",
+          "summary": "能说明综合、布局布线、时序分析与下载配置各步骤的作用，判断设计未通过时序分析时应调整的环节。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 3.6,
+          "minutes": 30,
+          "prereqs": [
+            "FPGA与CPLD的结构差异"
+          ]
+        },
+        {
+          "chapter": "第8章 仿真、综合与验证",
+          "title": "测试平台的编写与仿真波形",
+          "summary": "能编写不含端口的测试模块，产生时钟与激励并观察波形，说明仿真通过仍不能保证硬件正确的理由。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 6.1,
+          "minutes": 55,
+          "prereqs": [
+            "Verilog模块的结构与端口定义"
+          ]
+        },
+        {
+          "chapter": "第8章 仿真、综合与验证",
+          "title": "时序约束与亚稳态问题",
+          "summary": "能说明建立时间与保持时间的含义和亚稳态的成因，判断跨时钟域信号采用同步器处理的必要性。",
+          "importance": 2,
+          "difficulty": 3,
+          "weight": 4.1,
+          "minutes": 55,
+          "prereqs": [
+            "FPGA开发流程与综合实现"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "嵌入式Linux应用开发",
+      "points": [
+        {
+          "chapter": "第1章 嵌入式系统与Linux概述",
+          "title": "嵌入式系统的组成与典型架构",
+          "summary": "能说出嵌入式系统由处理器、外围接口、操作系统与应用软件构成的层次，说明交叉开发模式的必要性。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 3.9,
+          "minutes": 25,
+          "prereqs": []
+        },
+        {
+          "chapter": "第2章 Linux开发环境与交叉编译",
+          "title": "交叉编译工具链的组成与使用",
+          "summary": "能说明交叉编译器、连接器与库的组成，用指定前缀的编译器完成目标平台程序的编译与运行验证。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 4.9,
+          "minutes": 45,
+          "prereqs": []
+        },
+        {
+          "chapter": "第3章 文件I/O与系统调用",
+          "title": "文件描述符与文件读写接口",
+          "summary": "能说明文件描述符的分配规则，正确使用打开、读写与关闭系统调用并判断返回值的错误含义。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 5.4,
+          "minutes": 50,
+          "prereqs": []
+        },
+        {
+          "chapter": "第3章 文件I/O与系统调用",
+          "title": "文件定位与目录操作接口",
+          "summary": "能用定位函数实现随机读写，使用目录打开、读取与关闭接口遍历目录项并判断文件类型。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 3.9,
+          "minutes": 30,
+          "prereqs": [
+            "文件描述符与文件读写接口"
+          ]
+        },
+        {
+          "chapter": "第3章 文件I/O与系统调用",
+          "title": "标准I/O库与系统调用的区别",
+          "summary": "能说明带缓冲的标准库函数与直接系统调用在缓冲机制、调用开销与适用场合上的差别，并判断刷新时机。",
+          "importance": 1,
+          "difficulty": 2,
+          "weight": 4.4,
+          "minutes": 45,
+          "prereqs": [
+            "文件描述符与文件读写接口"
+          ]
+        },
+        {
+          "chapter": "第4章 进程与线程编程",
+          "title": "进程的创建与fork的执行流程",
+          "summary": "能说明创建子进程后父子进程的复制关系与返回值差异，判断父子进程各自执行的代码分支与变量独立性。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 5.9,
+          "minutes": 55,
+          "prereqs": [
+            "文件描述符与文件读写接口"
+          ]
+        },
+        {
+          "chapter": "第4章 进程与线程编程",
+          "title": "exec函数族与进程替换",
+          "summary": "能说明进程替换后代码段被覆盖而进程标识不变的特点，写出先创建后替换的典型程序结构。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 5.4,
+          "minutes": 50,
+          "prereqs": [
+            "进程的创建与fork的执行流程"
+          ]
+        },
+        {
+          "chapter": "第4章 进程与线程编程",
+          "title": "进程等待与退出状态处理",
+          "summary": "能用等待函数回收子进程并解析退出状态的高低位含义，说明僵尸进程与孤儿进程的成因及避免方法。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 4.4,
+          "minutes": 45,
+          "prereqs": [
+            "进程的创建与fork的执行流程"
+          ]
+        },
+        {
+          "chapter": "第4章 进程与线程编程",
+          "title": "线程的创建、同步与互斥",
+          "summary": "能创建线程并传递参数，用互斥锁保护共享数据的临界区，说明加锁顺序不当造成死锁的条件与避免办法。",
+          "importance": 2,
+          "difficulty": 3,
+          "weight": 6,
+          "minutes": 70,
+          "prereqs": [
+            "进程的创建与fork的执行流程"
+          ]
+        },
+        {
+          "chapter": "第4章 进程与线程编程",
+          "title": "信号的处理机制与信号屏蔽",
+          "summary": "能注册信号处理函数并说明信号递送与阻塞的时机，判断处理函数中调用不可重入函数的风险。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 4.9,
+          "minutes": 50,
+          "prereqs": [
+            "进程等待与退出状态处理"
+          ]
+        },
+        {
+          "chapter": "第5章 进程间通信",
+          "title": "无名管道与命名管道的使用",
+          "summary": "能写出父子进程通过无名管道单向通信的程序，说明命名管道在无亲缘关系进程间的通信用法。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 5.4,
+          "minutes": 50,
+          "prereqs": [
+            "进程的创建与fork的执行流程"
+          ]
+        },
+        {
+          "chapter": "第5章 进程间通信",
+          "title": "消息队列与共享内存的编程",
+          "summary": "能创建消息队列收发带类型的消息，用共享内存加同步机制实现大数据量交换并说明映射与解除映射步骤。",
+          "importance": 1,
+          "difficulty": 2,
+          "weight": 4.9,
+          "minutes": 50,
+          "prereqs": [
+            "无名管道与命名管道的使用"
+          ]
+        },
+        {
+          "chapter": "第5章 进程间通信",
+          "title": "信号量的PV操作与同步实现",
+          "summary": "能说明信号量用于互斥与同步时的初值设置，用等待与释放操作实现生产者消费者之间的次序控制。",
+          "importance": 2,
+          "difficulty": 3,
+          "weight": 4.9,
+          "minutes": 55,
+          "prereqs": [
+            "消息队列与共享内存的编程"
+          ]
+        },
+        {
+          "chapter": "第6章 网络编程",
+          "title": "TCP套接字编程流程",
+          "summary": "能写出服务端创建、绑定、监听、接受连接与客户端发起连接请求的函数调用顺序，说明三次握手的接口体现。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 6.3,
+          "minutes": 70,
+          "prereqs": [
+            "文件描述符与文件读写接口"
+          ]
+        },
+        {
+          "chapter": "第6章 网络编程",
+          "title": "UDP套接字与字节序转换",
+          "summary": "能说明无连接通信与面向连接通信的接口差别，正确使用字节序转换函数处理网络字节顺序。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 4.9,
+          "minutes": 45,
+          "prereqs": [
+            "TCP套接字编程流程"
+          ]
+        },
+        {
+          "chapter": "第6章 网络编程",
+          "title": "并发服务器的I/O多路复用",
+          "summary": "能用多路复用函数同时监视多个套接字，说明阻塞与非阻塞方式下事件就绪判断与读写处理流程。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 5.9,
+          "minutes": 65,
+          "prereqs": [
+            "TCP套接字编程流程"
+          ]
+        },
+        {
+          "chapter": "第7章 设备驱动与硬件访问",
+          "title": "字符设备驱动的框架与接口",
+          "summary": "能说明设备号申请、文件操作结构体与注册注销的流程，写出打开、读写与释放函数的基本框架。",
+          "importance": 2,
+          "difficulty": 3,
+          "weight": 5.4,
+          "minutes": 60,
+          "prereqs": []
+        },
+        {
+          "chapter": "第7章 设备驱动与硬件访问",
+          "title": "GPIO与中断的驱动访问方法",
+          "summary": "能说明通过寄存器或子系统控制引脚电平的方法，描述中断申请、服务与释放的处理过程。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 4.9,
+          "minutes": 50,
+          "prereqs": [
+            "字符设备驱动的框架与接口"
+          ]
+        },
+        {
+          "chapter": "第8章 系统移植与工程管理",
+          "title": "根文件系统与内核的移植流程",
+          "summary": "能说出引导程序、内核与根文件系统三部分的制作与烧写顺序，说明设备树在硬件描述中的作用。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 3.9,
+          "minutes": 35,
+          "prereqs": []
+        },
+        {
+          "chapter": "第8章 系统移植与工程管理",
+          "title": "Makefile与工程构建管理",
+          "summary": "能写出含变量、模式规则与依赖关系的构建文件，说明增量编译依据的时间戳判断与清理目标的写法。",
+          "importance": 1,
+          "difficulty": 2,
+          "weight": 4.4,
+          "minutes": 45,
+          "prereqs": [
+            "交叉编译工具链的组成与使用"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "数字图像处理",
+      "points": [
+        {
+          "chapter": "第1章 绪论",
+          "title": "图像处理系统的组成与图像类型",
+          "summary": "能说出图像获取、处理与显示各环节的作用，区分二值、灰度与彩色图像的表示方式与数据量估算。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 3.5,
+          "minutes": 20,
+          "prereqs": []
+        },
+        {
+          "chapter": "第2章 数字图像基础",
+          "title": "图像的数字化与采样量化",
+          "summary": "能说明采样与量化对图像空间分辨率和灰度级的影响，判断欠采样造成的混叠与量化不足造成的伪轮廓。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 4.5,
+          "minutes": 40,
+          "prereqs": []
+        },
+        {
+          "chapter": "第2章 数字图像基础",
+          "title": "像素间的邻接与距离度量",
+          "summary": "能判断四邻接、八邻接与混合邻接关系，计算像素间的欧氏距离、城区距离与国际象棋距离。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 4.5,
+          "minutes": 30,
+          "prereqs": [
+            "图像的数字化与采样量化"
+          ]
+        },
+        {
+          "chapter": "第3章 灰度变换与空间滤波",
+          "title": "直方图均衡化的计算步骤",
+          "summary": "能由灰度直方图计算累积分布并完成映射，写出均衡化前后的灰度对应表并说明其增强对比度的原理。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 6.2,
+          "minutes": 65,
+          "prereqs": [
+            "像素间的邻接与距离度量"
+          ]
+        },
+        {
+          "chapter": "第3章 灰度变换与空间滤波",
+          "title": "空间滤波的卷积与相关运算",
+          "summary": "能说明卷积与相关在模板翻转上的差别，按模板逐点计算输出像素值并处理边界延拓问题。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 5.6,
+          "minutes": 50,
+          "prereqs": [
+            "像素间的邻接与距离度量"
+          ]
+        },
+        {
+          "chapter": "第3章 灰度变换与空间滤波",
+          "title": "平滑滤波与中值滤波的去噪效果",
+          "summary": "能说明均值滤波使图像模糊的原因，比较中值滤波对椒盐噪声与高斯噪声的抑制效果并选择窗口尺寸。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 5.6,
+          "minutes": 50,
+          "prereqs": [
+            "空间滤波的卷积与相关运算"
+          ]
+        },
+        {
+          "chapter": "第3章 灰度变换与空间滤波",
+          "title": "锐化滤波与拉普拉斯算子",
+          "summary": "能写出拉普拉斯模板并说明其增强边缘的原理，判断锐化后灰度溢出时的截断或标定处理方法。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5.1,
+          "minutes": 45,
+          "prereqs": [
+            "空间滤波的卷积与相关运算"
+          ]
+        },
+        {
+          "chapter": "第4章 频率域滤波",
+          "title": "二维离散傅里叶变换的性质",
+          "summary": "能说明二维离散傅里叶变换的平移、旋转、卷积与共轭对称性质，判断频谱中心化后低频分量所处的位置。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 6.1,
+          "minutes": 60,
+          "prereqs": [
+            "空间滤波的卷积与相关运算"
+          ]
+        },
+        {
+          "chapter": "第4章 频率域滤波",
+          "title": "频域低通与高通滤波器的设计",
+          "summary": "能写出理想、巴特沃斯与高斯低通滤波器的传递函数，比较三者振铃效应与过渡带陡度的差别。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 6.6,
+          "minutes": 65,
+          "prereqs": [
+            "二维离散傅里叶变换的性质"
+          ]
+        },
+        {
+          "chapter": "第4章 频率域滤波",
+          "title": "同态滤波的适用场景",
+          "summary": "能说明照射分量与反射分量的乘性模型，用对数变换与同态滤波同时压缩动态范围并增强细节。",
+          "importance": 1,
+          "difficulty": 2,
+          "weight": 3.5,
+          "minutes": 35,
+          "prereqs": [
+            "频域低通与高通滤波器的设计"
+          ]
+        },
+        {
+          "chapter": "第5章 图像复原",
+          "title": "图像噪声模型与复原方法",
+          "summary": "能区分高斯噪声与椒盐噪声的统计特性，选择均值滤波或顺序统计滤波完成噪声抑制的复原处理。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5.1,
+          "minutes": 45,
+          "prereqs": []
+        },
+        {
+          "chapter": "第5章 图像复原",
+          "title": "逆滤波与维纳滤波的差别",
+          "summary": "能写出退化模型的频域表达式，说明逆滤波放大噪声的原因以及维纳滤波引入信噪比抑制噪声的思路。",
+          "importance": 2,
+          "difficulty": 3,
+          "weight": 5.6,
+          "minutes": 55,
+          "prereqs": [
+            "图像噪声模型与复原方法"
+          ]
+        },
+        {
+          "chapter": "第6章 彩色图像处理",
+          "title": "彩色空间模型与相互转换",
+          "summary": "能说明RGB与亮度色度分离模型各分量的含义，判断彩色图像增强时对亮度分量单独处理的好处。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 5.1,
+          "minutes": 35,
+          "prereqs": []
+        },
+        {
+          "chapter": "第7章 形态学图像处理",
+          "title": "腐蚀、膨胀与开闭运算",
+          "summary": "能按结构元素写出腐蚀与膨胀的运算规则，说明开运算去小物体、闭运算填小孔的效果及对偶关系。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 6.6,
+          "minutes": 65,
+          "prereqs": []
+        },
+        {
+          "chapter": "第7章 形态学图像处理",
+          "title": "形态学的边界与骨架提取",
+          "summary": "能用原图与腐蚀结果之差提取边界，说明骨架与重建开运算在目标提取中的作用与适用条件。",
+          "importance": 1,
+          "difficulty": 2,
+          "weight": 4.5,
+          "minutes": 45,
+          "prereqs": [
+            "腐蚀、膨胀与开闭运算"
+          ]
+        },
+        {
+          "chapter": "第8章 图像分割",
+          "title": "边缘检测算子与阈值分割",
+          "summary": "能写出梯度算子与二阶算子检测边缘的原理，说明非极大值抑制与双阈值处理对边缘连接的作用。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 6.6,
+          "minutes": 65,
+          "prereqs": [
+            "平滑滤波与中值滤波的去噪效果"
+          ]
+        },
+        {
+          "chapter": "第8章 图像分割",
+          "title": "区域生长与分水岭分割",
+          "summary": "能说明区域生长的种子选取与相似性判据，解释分水岭过分割的成因以及标记图像改进的方法。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5.1,
+          "minutes": 50,
+          "prereqs": [
+            "边缘检测算子与阈值分割"
+          ]
+        },
+        {
+          "chapter": "第9章 特征提取与图像压缩",
+          "title": "图像特征与描述方法",
+          "summary": "能说明区域面积、周长、圆形度与矩特征的定义，判断不同描述子对平移旋转尺度变化的适应性。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5.1,
+          "minutes": 45,
+          "prereqs": []
+        },
+        {
+          "chapter": "第9章 特征提取与图像压缩",
+          "title": "无损与有损压缩编码原理",
+          "summary": "能说明哈夫曼编码与变换编码的基本思想，判断压缩比与保真度之间的权衡以及行程编码的适用图像。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5.1,
+          "minutes": 50,
+          "prereqs": [
+            "图像特征与描述方法"
+          ]
+        }
+      ]
+    }
+  ]
+}

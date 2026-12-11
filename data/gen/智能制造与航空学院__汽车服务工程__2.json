@@ -1,0 +1,845 @@
+{
+  "college": "智能制造与航空学院",
+  "major": "汽车服务工程",
+  "batch": 2,
+  "courses": [
+    {
+      "name": "汽车构造",
+      "points": [
+        {
+          "chapter": "第1章 汽车总体构造",
+          "title": "汽车的四大组成与布置形式",
+          "summary": "能说出动力装置、底盘、车身与电气四大部分的组成，比较前置前驱与前置后驱在总布置上的差别与影响。",
+          "importance": 2,
+          "difficulty": 1,
+          "weight": 4.3,
+          "minutes": 20,
+          "prereqs": []
+        },
+        {
+          "chapter": "第1章 汽车总体构造",
+          "title": "车辆识别代号与主要参数",
+          "summary": "能读懂车辆识别代号各段的含义，说明整车整备质量、轴距与轮距等参数的定义及其对使用性能的影响。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 2.4,
+          "minutes": 23,
+          "prereqs": []
+        },
+        {
+          "chapter": "第2章 发动机总体结构与工作原理",
+          "title": "四冲程发动机的工作循环",
+          "summary": "能说明进气、压缩、做功与排气四个行程中活塞位置、气门状态与能量转换的变化，判断循环是否完整。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 8.3,
+          "minutes": 44,
+          "prereqs": []
+        },
+        {
+          "chapter": "第2章 发动机总体结构与工作原理",
+          "title": "压缩比与发动机性能指标",
+          "summary": "能写出压缩比与升功率的定义，判断压缩比变化对热效率、爆燃倾向与燃油标号要求的影响。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 4.6,
+          "minutes": 48,
+          "prereqs": [
+            "四冲程发动机的工作循环"
+          ]
+        },
+        {
+          "chapter": "第3章 曲柄连杆机构",
+          "title": "曲柄连杆机构的组成与受力",
+          "summary": "能指出活塞组、连杆组与曲轴飞轮组的主要零件，说明气体力与惯性力沿机构的传递路径与作用效果。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5.2,
+          "minutes": 52,
+          "prereqs": [
+            "四冲程发动机的工作循环"
+          ]
+        },
+        {
+          "chapter": "第3章 曲柄连杆机构",
+          "title": "曲轴扭转振动与减振措施",
+          "summary": "能说明扭转振动产生的原因与共振危害，判断减振皮带轮、平衡轴对振动和往复惯性力的抑制作用。",
+          "importance": 1,
+          "difficulty": 3,
+          "weight": 2.1,
+          "minutes": 104,
+          "prereqs": [
+            "曲柄连杆机构的组成与受力"
+          ]
+        },
+        {
+          "chapter": "第4章 配气机构",
+          "title": "配气相位与气门间隙",
+          "summary": "能画出配气相位图，说明进排气门早开晚闭的作用，判断气门间隙过大或过小引起的异响与功率下降。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 7.4,
+          "minutes": 36,
+          "prereqs": [
+            "四冲程发动机的工作循环"
+          ]
+        },
+        {
+          "chapter": "第4章 配气机构",
+          "title": "可变气门正时的工作方式",
+          "summary": "能说明改变凸轮轴相位或气门升程来调节进气量的途径，判断不同转速工况下正时应提前还是推迟。",
+          "importance": 1,
+          "difficulty": 2,
+          "weight": 2.8,
+          "minutes": 40,
+          "prereqs": [
+            "配气相位与气门间隙"
+          ]
+        },
+        {
+          "chapter": "第5章 汽油机燃油供给系统",
+          "title": "电控燃油喷射系统的组成",
+          "summary": "能指认空气供给、燃油供给与电子控制三个子系统的部件，按喷油部位与喷射方式区分系统类型。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 6.9,
+          "minutes": 44,
+          "prereqs": []
+        },
+        {
+          "chapter": "第5章 汽油机燃油供给系统",
+          "title": "燃油供给回路的压力调节",
+          "summary": "能说明电动汽油泵、滤清器与压力调节器在油路中的作用，判断系统油压过高或过低时的常见原因。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5.2,
+          "minutes": 48,
+          "prereqs": [
+            "电控燃油喷射系统的组成"
+          ]
+        },
+        {
+          "chapter": "第6章 柴油机燃油供给系统",
+          "title": "柱塞式喷油泵的分泵工作过程",
+          "summary": "能按柱塞上行、进回油孔开闭的顺序说明泵油、供油与停油过程，判断供油量随柱塞转动的调节方式。",
+          "importance": 2,
+          "difficulty": 3,
+          "weight": 4.3,
+          "minutes": 96,
+          "prereqs": []
+        },
+        {
+          "chapter": "第6章 柴油机燃油供给系统",
+          "title": "共轨系统的压力建立与喷射控制",
+          "summary": "能说明高压泵、共轨管与电控喷油器的作用，判断预喷与主喷的分段喷射对燃烧噪声和排放的影响。",
+          "importance": 2,
+          "difficulty": 3,
+          "weight": 4.9,
+          "minutes": 104,
+          "prereqs": [
+            "柱塞式喷油泵的分泵工作过程"
+          ]
+        },
+        {
+          "chapter": "第7章 冷却与润滑系统",
+          "title": "冷却系统大小循环的路径",
+          "summary": "能画出节温器开启与关闭时冷却液的循环路线，说明水泵、散热器与风扇在散热过程中的配合作用。",
+          "importance": 2,
+          "difficulty": 1,
+          "weight": 5.5,
+          "minutes": 26,
+          "prereqs": [
+            "四冲程发动机的工作循环"
+          ]
+        },
+        {
+          "chapter": "第7章 冷却与润滑系统",
+          "title": "润滑系统的油路走向",
+          "summary": "能按机油泵、滤清器、主油道与各摩擦表面的顺序说明压力润滑油路，判断机油压力过低的可能原因。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 4.6,
+          "minutes": 40,
+          "prereqs": [
+            "冷却系统大小循环的路径"
+          ]
+        },
+        {
+          "chapter": "第8章 传动系",
+          "title": "离合器的结构与工作原理",
+          "summary": "能说明膜片弹簧离合器在接合与分离过程中压紧力的变化，判断打滑、抖动与分离不彻底的成因。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 7.8,
+          "minutes": 44,
+          "prereqs": []
+        },
+        {
+          "chapter": "第8章 传动系",
+          "title": "变速器传动比与同步器",
+          "summary": "能由各挡齿轮齿数计算传动比与输出转速，说明同步器使接合齿圈转速一致的原理与锁环的锁止作用。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 6.5,
+          "minutes": 88,
+          "prereqs": [
+            "离合器的结构与工作原理"
+          ]
+        },
+        {
+          "chapter": "第8章 传动系",
+          "title": "万向传动与驱动桥的组成",
+          "summary": "能说明十字轴万向节的不等速特性及等速条件，指出主减速器、差速器在驱动桥中承担的功能。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 4.9,
+          "minutes": 52,
+          "prereqs": [
+            "变速器传动比与同步器"
+          ]
+        },
+        {
+          "chapter": "第9章 行驶系",
+          "title": "悬架类型与独立悬架特点",
+          "summary": "能区分非独立与独立悬架在导向与左右车轮干涉上的差别，说明减振器与弹性元件在衰减振动中的分工。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 2.8,
+          "minutes": 26,
+          "prereqs": []
+        },
+        {
+          "chapter": "第10章 转向系与制动系",
+          "title": "前轮定位参数的作用",
+          "summary": "能说明主销后倾、主销内倾、车轮外倾与前束四个定位参数的作用，判断定位失准引起的跑偏、吃胎与回正不良。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 6.9,
+          "minutes": 64,
+          "prereqs": [
+            "悬架类型与独立悬架特点"
+          ]
+        },
+        {
+          "chapter": "第10章 转向系与制动系",
+          "title": "盘式与鼓式制动器的工作过程",
+          "summary": "能说明盘式制动的摩擦制动与鼓式领从蹄的增势作用，比较二者在散热、制动效能与维护上的差别。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 2.6,
+          "minutes": 32,
+          "prereqs": [
+            "前轮定位参数的作用"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "汽车理论",
+      "points": [
+        {
+          "chapter": "第1章 汽车的动力性",
+          "title": "驱动力与行驶阻力方程式",
+          "summary": "能写出汽车行驶方程式，说明滚动阻力、空气阻力、坡度阻力与加速阻力的产生原因和计算依据。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 7.4,
+          "minutes": 64,
+          "prereqs": []
+        },
+        {
+          "chapter": "第1章 汽车的动力性",
+          "title": "动力因数与动力特性图",
+          "summary": "能由驱动力与空气阻力求动力因数，用动力特性图比较各挡爬坡能力并判断最高车速与最大爬坡度。",
+          "importance": 2,
+          "difficulty": 3,
+          "weight": 5.6,
+          "minutes": 72,
+          "prereqs": [
+            "驱动力与行驶阻力方程式"
+          ]
+        },
+        {
+          "chapter": "第1章 汽车的动力性",
+          "title": "加速时间与最高车速的求解",
+          "summary": "能用动力因数与旋转质量换算系数建立加速度表达式，通过图解积分求原地起步的加速时间。",
+          "importance": 2,
+          "difficulty": 3,
+          "weight": 6.3,
+          "minutes": 80,
+          "prereqs": [
+            "动力因数与动力特性图"
+          ]
+        },
+        {
+          "chapter": "第2章 汽车的燃油经济性",
+          "title": "等速百公里油耗的计算",
+          "summary": "能由发动机负荷特性曲线与车速求出等速行 Petrol 的百公里燃油消耗量，说明其随车速变化的趋势。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 7.9,
+          "minutes": 48,
+          "prereqs": [
+            "驱动力与行驶阻力方程式"
+          ]
+        },
+        {
+          "chapter": "第2章 汽车的燃油经济性",
+          "title": "循环工况与油耗影响因素",
+          "summary": "能说明循环工况的构成与加权方式，判断车重、传动比与驾驶习惯对实际油耗的影响方向。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5.9,
+          "minutes": 52,
+          "prereqs": [
+            "等速百公里油耗的计算"
+          ]
+        },
+        {
+          "chapter": "第3章 汽车动力装置参数的确定",
+          "title": "发动机功率与传动比的选择",
+          "summary": "能按最高车速与最大爬坡度确定所需功率，说明最小传动比与最大传动比的选择依据与折中。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 4.9,
+          "minutes": 56,
+          "prereqs": [
+            "动力因数与动力特性图"
+          ]
+        },
+        {
+          "chapter": "第3章 汽车动力装置参数的确定",
+          "title": "动力装置参数与燃油经济性的匹配",
+          "summary": "能说明发动机排量与传动系参数匹配对动力性和经济性的折中影响，判断匹配方案是否合理。",
+          "importance": 1,
+          "difficulty": 2,
+          "weight": 2.8,
+          "minutes": 36,
+          "prereqs": [
+            "发动机功率与传动比的选择"
+          ]
+        },
+        {
+          "chapter": "第4章 汽车的制动性",
+          "title": "制动效能与制动距离构成",
+          "summary": "能写出制动距离的组成，说明制动器起作用时间、最大减速度与附着条件对制动距离的影响。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 9.4,
+          "minutes": 40,
+          "prereqs": []
+        },
+        {
+          "chapter": "第4章 汽车的制动性",
+          "title": "滑移率与附着系数的关系",
+          "summary": "能说明滑移率变化时纵向与侧向附着系数的变化规律，判断最佳滑移率区间对制动与转向的意义。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 7.9,
+          "minutes": 80,
+          "prereqs": [
+            "制动效能与制动距离构成"
+          ]
+        },
+        {
+          "chapter": "第4章 汽车的制动性",
+          "title": "制动方向稳定性与跑偏侧滑",
+          "summary": "能区分制动跑偏、后轮侧滑与前轮失去转向能力，判断左右制动力不等与抱死顺序造成的后果。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5.9,
+          "minutes": 48,
+          "prereqs": [
+            "滑移率与附着系数的关系"
+          ]
+        },
+        {
+          "chapter": "第5章 汽车的操纵稳定性",
+          "title": "轮胎侧偏特性与侧偏刚度",
+          "summary": "能说明侧偏角与侧偏力的关系及侧偏刚度的含义，判断其对转向响应和不足转向倾向的影响。",
+          "importance": 2,
+          "difficulty": 3,
+          "weight": 4.9,
+          "minutes": 96,
+          "prereqs": []
+        },
+        {
+          "chapter": "第5章 汽车的操纵稳定性",
+          "title": "稳态转向特性与稳定性因数",
+          "summary": "能由稳定性因数判断中性、不足与过多转向，说明车速变化对横摆角速度增益的影响规律。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 8.4,
+          "minutes": 104,
+          "prereqs": [
+            "轮胎侧偏特性与侧偏刚度"
+          ]
+        },
+        {
+          "chapter": "第5章 汽车的操纵稳定性",
+          "title": "横摆角速度增益与转向灵敏度",
+          "summary": "能写出横摆角速度增益表达式，比较不同车速下的转向灵敏度，说明过多转向时临界车速的成因。",
+          "importance": 2,
+          "difficulty": 3,
+          "weight": 6.3,
+          "minutes": 64,
+          "prereqs": [
+            "稳态转向特性与稳定性因数"
+          ]
+        },
+        {
+          "chapter": "第6章 汽车的行驶平顺性",
+          "title": "路面不平度与空间功率谱",
+          "summary": "能说明路面不平度的统计描述方法，判断路面等级与车速对输入振动频率范围和时间历程的影响。",
+          "importance": 2,
+          "difficulty": 3,
+          "weight": 5.3,
+          "minutes": 72,
+          "prereqs": []
+        },
+        {
+          "chapter": "第6章 汽车的行驶平顺性",
+          "title": "人体对振动的响应与评价",
+          "summary": "能说明人体对各频段振动的敏感差异，判断评价平顺性时采用加权加速度均方根值的原因。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 3,
+          "minutes": 32,
+          "prereqs": [
+            "路面不平度与空间功率谱"
+          ]
+        },
+        {
+          "chapter": "第7章 汽车的通过性",
+          "title": "汽车通过性的几何参数",
+          "summary": "能指出最小离地间隙、接近角、离去角与纵向通过角的定义，判断各参数对通过性的影响。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 2.5,
+          "minutes": 20,
+          "prereqs": []
+        },
+        {
+          "chapter": "第7章 汽车的通过性",
+          "title": "越台阶与越壕沟的能力分析",
+          "summary": "能由车轮半径、附着条件与重心位置分析汽车越过垂直台阶和壕沟的受力，判断通过能力的极限。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5.6,
+          "minutes": 52,
+          "prereqs": [
+            "汽车通过性的几何参数"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "发动机原理",
+      "points": [
+        {
+          "chapter": "第1章 发动机的工作循环与性能指标",
+          "title": "理论循环与实际循环的差别",
+          "summary": "能比较理论循环与实际循环在工质性质、换气损失和燃烧不完全上的差异，判断各项热效率损失的来源。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 4.5,
+          "minutes": 36,
+          "prereqs": []
+        },
+        {
+          "chapter": "第1章 发动机的工作循环与性能指标",
+          "title": "指示指标与有效指标的换算",
+          "summary": "能说明指示功、平均指示压力与有效功率、有效燃油消耗率的定义，以及二者通过机械效率的联系。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 7.7,
+          "minutes": 72,
+          "prereqs": [
+            "理论循环与实际循环的差别"
+          ]
+        },
+        {
+          "chapter": "第1章 发动机的工作循环与性能指标",
+          "title": "机械损失与机械效率",
+          "summary": "能列举机械损失的组成，说明转速与负荷变化对机械效率的影响方向，判断损失的主要来源。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 2.9,
+          "minutes": 26,
+          "prereqs": [
+            "指示指标与有效指标的换算"
+          ]
+        },
+        {
+          "chapter": "第2章 换气过程",
+          "title": "充气效率与残余废气系数",
+          "summary": "能写出充气效率的定义式，判断进气终了压力、温度与配气相位对充气效率和残余废气系数的影响。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 7.2,
+          "minutes": 48,
+          "prereqs": []
+        },
+        {
+          "chapter": "第2章 换气过程",
+          "title": "配气相位对换气过程的影响",
+          "summary": "能说明气门重叠角对扫气与回流的双重作用，判断不同转速下最佳配气相位偏移的方向与原因。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5.4,
+          "minutes": 52,
+          "prereqs": [
+            "充气效率与残余废气系数"
+          ]
+        },
+        {
+          "chapter": "第3章 燃料与燃烧",
+          "title": "汽油与柴油的着火性指标",
+          "summary": "能说明辛烷值与十六烷值分别表征抗爆性与着火性，判断燃料牌号与压缩比、燃烧方式的匹配关系。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 2.2,
+          "minutes": 20,
+          "prereqs": []
+        },
+        {
+          "chapter": "第3章 燃料与燃烧",
+          "title": "可燃混合气的着火与燃烧阶段",
+          "summary": "能说明着火延迟期、急燃期与补燃期的划分依据，判断各阶段持续时间对动力性和排放的影响。",
+          "importance": 1,
+          "difficulty": 2,
+          "weight": 2.6,
+          "minutes": 36,
+          "prereqs": [
+            "汽油与柴油的着火性指标"
+          ]
+        },
+        {
+          "chapter": "第4章 汽油机混合气形成与燃烧",
+          "title": "汽油机燃烧过程的三个阶段",
+          "summary": "能按滞燃期、急燃期和后燃期描述火焰传播过程，说明点火提前角对燃烧相位与压力升高率的影响。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 8.6,
+          "minutes": 40,
+          "prereqs": [
+            "可燃混合气的着火与燃烧阶段"
+          ]
+        },
+        {
+          "chapter": "第4章 汽油机混合气形成与燃烧",
+          "title": "爆燃与表面点火的成因",
+          "summary": "能区分爆燃与表面点火的触发条件与危害，判断调整压缩比、燃烧室温度与点火时刻的正确方向。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 7.2,
+          "minutes": 80,
+          "prereqs": [
+            "汽油机燃烧过程的三个阶段"
+          ]
+        },
+        {
+          "chapter": "第4章 汽油机混合气形成与燃烧",
+          "title": "电控汽油机的混合气形成",
+          "summary": "能说明进气道喷射与缸内直喷在混合气均匀性和蒸发上的差别，判断不同工况对混合气浓度的要求。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5.4,
+          "minutes": 48,
+          "prereqs": [
+            "爆燃与表面点火的成因"
+          ]
+        },
+        {
+          "chapter": "第5章 柴油机混合气形成与燃烧",
+          "title": "柴油机混合气形成的特点",
+          "summary": "能说明柴油机混合气形成时间短、浓度不均的特点，判断喷雾质量与气流运动对燃烧完全程度的影响。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 4.5,
+          "minutes": 52,
+          "prereqs": []
+        },
+        {
+          "chapter": "第5章 柴油机混合气形成与燃烧",
+          "title": "柴油机燃烧过程与放热规律",
+          "summary": "能按着火延迟、速燃、缓燃与后燃四阶段描述放热率曲线，判断压力升高率的控制途径与影响因素。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 7.7,
+          "minutes": 104,
+          "prereqs": [
+            "柴油机混合气形成的特点"
+          ]
+        },
+        {
+          "chapter": "第5章 柴油机混合气形成与燃烧",
+          "title": "喷油规律对燃烧的影响",
+          "summary": "能说明喷油提前角与喷油速率对燃烧相位和燃烧噪声的影响，判断预喷射改善燃烧与排放的机理。",
+          "importance": 2,
+          "difficulty": 3,
+          "weight": 5.8,
+          "minutes": 64,
+          "prereqs": [
+            "柴油机燃烧过程与放热规律"
+          ]
+        },
+        {
+          "chapter": "第6章 发动机特性",
+          "title": "速度特性与负荷特性",
+          "summary": "能说明汽油机与柴油机负荷特性曲线形状差异的原因，判断节气门开度或循环供油量对经济性的影响。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 7.2,
+          "minutes": 40,
+          "prereqs": [
+            "指示指标与有效指标的换算"
+          ]
+        },
+        {
+          "chapter": "第6章 发动机特性",
+          "title": "万有特性曲线的判读",
+          "summary": "能在万有特性图上找出经济区与等油耗线，判断常用工况点是否落在低油耗区域并说明匹配方向。",
+          "importance": 2,
+          "difficulty": 3,
+          "weight": 5.4,
+          "minutes": 80,
+          "prereqs": [
+            "速度特性与负荷特性"
+          ]
+        },
+        {
+          "chapter": "第7章 增压技术",
+          "title": "废气涡轮增压的组成与匹配",
+          "summary": "能说明涡轮与压气机之间的能量传递过程，判断增压后压缩比、点火时刻需要调整的原因。",
+          "importance": 1,
+          "difficulty": 2,
+          "weight": 2.2,
+          "minutes": 48,
+          "prereqs": [
+            "充气效率与残余废气系数"
+          ]
+        },
+        {
+          "chapter": "第8章 排放与噪声控制",
+          "title": "排放污染物的生成机理",
+          "summary": "能说明一氧化碳、碳氢化合物与氮氧化物的生成条件，判断混合气浓度、燃烧温度与负荷的影响。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 7.7,
+          "minutes": 52,
+          "prereqs": [
+            "汽油机燃烧过程的三个阶段"
+          ]
+        },
+        {
+          "chapter": "第8章 排放与噪声控制",
+          "title": "排放控制与后处理技术",
+          "summary": "能说明三元催化器、颗粒捕集器与废气再循环的作用条件，判断各技术在何种工况下最有效。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5.8,
+          "minutes": 56,
+          "prereqs": [
+            "排放污染物的生成机理"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "汽车服务工程",
+      "points": [
+        {
+          "chapter": "第1章 汽车服务工程概论",
+          "title": "汽车服务业的分类与服务体系",
+          "summary": "能按售前、售中与售后划分服务业态，说明汽车服务链各环节的衔接关系与价值分布特点。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 7.8,
+          "minutes": 36,
+          "prereqs": []
+        },
+        {
+          "chapter": "第1章 汽车服务工程概论",
+          "title": "汽车服务企业的业态类型",
+          "summary": "能区分品牌授权店、综合维修厂与连锁快修店在客户群、技术能力与投资规模上的差异与选择依据。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 3,
+          "minutes": 23,
+          "prereqs": [
+            "汽车服务业的分类与服务体系"
+          ]
+        },
+        {
+          "chapter": "第2章 汽车售后服务",
+          "title": "售后服务流程与客户关系管理",
+          "summary": "能按预约、接待、维修、交车与回访梳理服务流程，判断客户档案与回访对留存率和复购的作用。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 10,
+          "minutes": 44,
+          "prereqs": [
+            "汽车服务业的分类与服务体系"
+          ]
+        },
+        {
+          "chapter": "第2章 汽车售后服务",
+          "title": "服务承诺与客户投诉处理",
+          "summary": "能说明保修承诺的范围与边界，判断投诉受理、原因分析与补救措施的处理顺序及沟通要点。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5.6,
+          "minutes": 48,
+          "prereqs": [
+            "售后服务流程与客户关系管理"
+          ]
+        },
+        {
+          "chapter": "第3章 汽车维修服务",
+          "title": "维修工艺组织与工位布置",
+          "summary": "能比较就车修理与总成互换两种组织方式的适用条件，判断工位布置对维修周期和场地利用率的影响。",
+          "importance": 2,
+          "difficulty": 3,
+          "weight": 6.3,
+          "minutes": 96,
+          "prereqs": []
+        },
+        {
+          "chapter": "第3章 汽车维修服务",
+          "title": "维修质量管理与竣工检验",
+          "summary": "能说明过程检验与竣工检验的分工，判断返修率与一次交车合格率所反映的质量管理水平。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5.2,
+          "minutes": 56,
+          "prereqs": [
+            "维修工艺组织与工位布置"
+          ]
+        },
+        {
+          "chapter": "第4章 汽车美容与改装",
+          "title": "汽车美容项目的分类",
+          "summary": "能区分清洗、抛光、封釉与内饰养护的作用与施工顺序，判断不同漆面状况适合的护理工艺。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 3,
+          "minutes": 23,
+          "prereqs": []
+        },
+        {
+          "chapter": "第4章 汽车美容与改装",
+          "title": "汽车改装的技术边界",
+          "summary": "能说明动力、底盘与外观改装对行车安全和年检的影响，判断改装项目的合规性与技术风险。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 6.7,
+          "minutes": 40,
+          "prereqs": [
+            "汽车美容项目的分类"
+          ]
+        },
+        {
+          "chapter": "第5章 汽车配件与用品",
+          "title": "配件库存管理与分类控制",
+          "summary": "能按周转率与占用金额对配件作 ABC 分类，判断安全库存与订货点在高频件和滞销件上的设置思路。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 8.4,
+          "minutes": 80,
+          "prereqs": []
+        },
+        {
+          "chapter": "第5章 汽车配件与用品",
+          "title": "配件真伪鉴别与质量管理",
+          "summary": "能从包装、标识与进货渠道判断配件真伪，说明三包责任与配件追溯记录的基本要求，并指出假冒件的常见破绽。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 6.3,
+          "minutes": 48,
+          "prereqs": [
+            "配件库存管理与分类控制"
+          ]
+        },
+        {
+          "chapter": "第6章 汽车金融服务",
+          "title": "消费信贷与融资租赁的区别",
+          "summary": "能比较汽车消费信贷与融资租赁在所有权归属、首付比例与残值处理上的差别，判断适用客户群。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5.2,
+          "minutes": 52,
+          "prereqs": []
+        },
+        {
+          "chapter": "第7章 汽车保险服务",
+          "title": "保险服务在服务链中的位置",
+          "summary": "能说明投保、定损与维修三者的衔接关系，判断保险公司、维修企业与车主之间的利益格局。",
+          "importance": 1,
+          "difficulty": 2,
+          "weight": 3,
+          "minutes": 56,
+          "prereqs": [
+            "消费信贷与融资租赁的区别"
+          ]
+        },
+        {
+          "chapter": "第8章 二手车服务",
+          "title": "二手车鉴定评估的基本方法",
+          "summary": "能按现行市价法与重置成本法说明评估思路，判断车况、里程与手续完整性对评估值的影响。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 10,
+          "minutes": 64,
+          "prereqs": []
+        },
+        {
+          "chapter": "第8章 二手车服务",
+          "title": "二手车置换与交易流程",
+          "summary": "能按检测、定价、过户与交付梳理置换流程，判断手续不全与权属不清带来的交易风险与防范。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5.6,
+          "minutes": 40,
+          "prereqs": [
+            "二手车鉴定评估的基本方法"
+          ]
+        },
+        {
+          "chapter": "第9章 汽车回收与再制造",
+          "title": "报废汽车回收拆解与再制造",
+          "summary": "能说明报废车回收拆解流程与再制造件的认定要求，判断绿色回收对资源利用和环境保护的意义。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 3.1,
+          "minutes": 32,
+          "prereqs": []
+        },
+        {
+          "chapter": "第10章 汽车服务信息化",
+          "title": "汽车服务信息系统与数字化门店",
+          "summary": "能说明经销商管理系统在接车、配件与结算环节的作用，判断数据打通对服务效率的提升路径。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 7.8,
+          "minutes": 88,
+          "prereqs": [
+            "售后服务流程与客户关系管理"
+          ]
+        },
+        {
+          "chapter": "第10章 汽车服务信息化",
+          "title": "车联网服务与用户运营",
+          "summary": "能说明远程诊断、保养提醒等车联网服务的实现方式，判断其对客户黏性和增值收入的影响。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 3,
+          "minutes": 23,
+          "prereqs": [
+            "汽车服务信息系统与数字化门店"
+          ]
+        }
+      ]
+    }
+  ]
+}

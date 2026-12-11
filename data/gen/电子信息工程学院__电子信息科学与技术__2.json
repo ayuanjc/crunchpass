@@ -1,0 +1,969 @@
+{
+  "college": "电子信息工程学院",
+  "major": "电子信息科学与技术",
+  "batch": 2,
+  "courses": [
+    {
+      "name": "信号与系统",
+      "points": [
+        {
+          "chapter": "第1章 信号与系统的基本概念",
+          "title": "信号的基本运算与波形变换",
+          "summary": "能完成信号的加减、平移、反转与尺度变换，画出变换后的波形并说明运算顺序对结果的影响。",
+          "importance": 2,
+          "difficulty": 1,
+          "weight": 3.6,
+          "minutes": 30,
+          "prereqs": []
+        },
+        {
+          "chapter": "第1章 信号与系统的基本概念",
+          "title": "冲激函数与阶跃函数的性质",
+          "summary": "能写出冲激函数与阶跃函数的定义与抽样性质、导数关系，并计算含有冲激的积分与乘积运算。",
+          "importance": 3,
+          "difficulty": 1,
+          "weight": 5,
+          "minutes": 40,
+          "prereqs": [
+            "信号的基本运算与波形变换"
+          ]
+        },
+        {
+          "chapter": "第1章 信号与系统的基本概念",
+          "title": "线性时不变系统的性质判断",
+          "summary": "会根据定义判断系统是否满足线性、时不变性、因果性与稳定性，并说明各项性质对应的数学条件。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 4.1,
+          "minutes": 40,
+          "prereqs": [
+            "信号的基本运算与波形变换"
+          ]
+        },
+        {
+          "chapter": "第2章 连续时间系统的时域分析",
+          "title": "卷积积分的定义与图解法",
+          "summary": "能按定义写出卷积积分式，用图解法或分段积分法求两个时限信号的卷积结果并确定其起止时刻。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 6.2,
+          "minutes": 65,
+          "prereqs": [
+            "线性时不变系统的性质判断"
+          ]
+        },
+        {
+          "chapter": "第2章 连续时间系统的时域分析",
+          "title": "卷积积分的性质与常用结果",
+          "summary": "会运用交换律、分配律、微积分性质简化卷积运算，记住与冲激函数、阶跃函数卷积的常用结果。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5,
+          "minutes": 50,
+          "prereqs": [
+            "卷积积分的定义与图解法"
+          ]
+        },
+        {
+          "chapter": "第2章 连续时间系统的时域分析",
+          "title": "微分方程的经典解与初始条件",
+          "summary": "能写出微分方程的齐次解与特解形式，由初始条件确定待定系数，说明零输入与零状态分解的思路。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 4.5,
+          "minutes": 50,
+          "prereqs": []
+        },
+        {
+          "chapter": "第2章 连续时间系统的时域分析",
+          "title": "零输入响应与零状态响应",
+          "summary": "会分别求解零输入响应与零状态响应，说明二者在物理意义上的差别以及全响应与二者的叠加关系。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5,
+          "minutes": 50,
+          "prereqs": [
+            "微分方程的经典解与初始条件"
+          ]
+        },
+        {
+          "chapter": "第2章 连续时间系统的时域分析",
+          "title": "冲激响应与阶跃响应的关系",
+          "summary": "能说明冲激响应与阶跃响应互为微积分的关系，并由系统微分方程求出冲激响应的函数形式。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 4.5,
+          "minutes": 45,
+          "prereqs": [
+            "零输入响应与零状态响应"
+          ]
+        },
+        {
+          "chapter": "第2章 连续时间系统的时域分析",
+          "title": "系统函数与系统稳定性判断",
+          "summary": "能由冲激响应的拉氏变换写出系统函数，由极点在s平面的位置判断系统是否稳定与是否因果。",
+          "importance": 2,
+          "difficulty": 3,
+          "weight": 5,
+          "minutes": 60,
+          "prereqs": [
+            "冲激响应与阶跃响应的关系"
+          ]
+        },
+        {
+          "chapter": "第3章 傅里叶级数与周期信号的频谱",
+          "title": "周期信号的傅里叶级数与频谱",
+          "summary": "能写出三角形式与指数形式的傅里叶级数，画出单边幅度谱与相位谱并说明周期信号频谱的离散性。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 4.5,
+          "minutes": 40,
+          "prereqs": [
+            "信号的基本运算与波形变换"
+          ]
+        },
+        {
+          "chapter": "第4章 傅里叶变换与频域分析",
+          "title": "傅里叶变换的定义与常用变换对",
+          "summary": "能写出傅里叶变换与反变换式，记住矩形脉冲、指数信号等常用信号的频谱并判断频谱的收敛性。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 5.5,
+          "minutes": 50,
+          "prereqs": [
+            "周期信号的傅里叶级数与频谱"
+          ]
+        },
+        {
+          "chapter": "第4章 傅里叶变换与频域分析",
+          "title": "傅里叶变换的性质与频谱分析",
+          "summary": "会运用线性、时移、频移、尺度变换与卷积定理求复杂信号的频谱，说明带宽与脉宽的反比关系。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 5.9,
+          "minutes": 65,
+          "prereqs": [
+            "傅里叶变换的定义与常用变换对"
+          ]
+        },
+        {
+          "chapter": "第4章 傅里叶变换与频域分析",
+          "title": "抽样定理与信号的恢复",
+          "summary": "能说明抽样定理成立的条件与频谱混叠的成因，画出抽样前后信号的频谱并判断能否由样点恢复原信号。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 5,
+          "minutes": 50,
+          "prereqs": [
+            "傅里叶变换的性质与频谱分析"
+          ]
+        },
+        {
+          "chapter": "第4章 傅里叶变换与频域分析",
+          "title": "无失真传输与理想滤波器",
+          "summary": "能写出无失真传输对幅频与相频特性的要求，说明理想低通滤波器的冲激响应不可实现的物理原因。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 4.1,
+          "minutes": 35,
+          "prereqs": [
+            "傅里叶变换的性质与频谱分析"
+          ]
+        },
+        {
+          "chapter": "第5章 拉普拉斯变换与s域分析",
+          "title": "拉普拉斯变换的收敛域与性质",
+          "summary": "能写出单边拉氏变换的定义与收敛域形式，运用微分、积分与时移性质求常用信号的象函数并判断收敛域范围。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 4.5,
+          "minutes": 40,
+          "prereqs": []
+        },
+        {
+          "chapter": "第5章 拉普拉斯变换与s域分析",
+          "title": "用s域分析法求解系统响应",
+          "summary": "能把微分方程变换为s域代数方程，由初始条件求出全响应的象函数并作部分分式展开反变换。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 5.9,
+          "minutes": 65,
+          "prereqs": [
+            "拉普拉斯变换的收敛域与性质"
+          ]
+        },
+        {
+          "chapter": "第5章 拉普拉斯变换与s域分析",
+          "title": "系统函数的零极点与频率响应",
+          "summary": "能画出系统函数的零极点图，由极点分布定性画出幅频特性曲线并说明其与滤波特性的关系。",
+          "importance": 2,
+          "difficulty": 3,
+          "weight": 4.5,
+          "minutes": 55,
+          "prereqs": [
+            "用s域分析法求解系统响应"
+          ]
+        },
+        {
+          "chapter": "第6章 离散时间系统的时域分析",
+          "title": "离散系统的差分方程与迭代解",
+          "summary": "能由差分方程用迭代法逐点求出输出序列，说明差分方程阶数与所需初始条件个数的关系。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 4.5,
+          "minutes": 40,
+          "prereqs": []
+        },
+        {
+          "chapter": "第7章 z变换与离散系统的z域分析",
+          "title": "z变换的定义、收敛域与性质",
+          "summary": "能写出z变换定义与收敛域形式，运用移位、尺度变换性质求常用序列的z变换并判断收敛域。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 5,
+          "minutes": 50,
+          "prereqs": [
+            "离散系统的差分方程与迭代解"
+          ]
+        },
+        {
+          "chapter": "第7章 z变换与离散系统的z域分析",
+          "title": "离散系统的系统函数与稳定性",
+          "summary": "能由差分方程写出系统函数，由极点在z平面单位圆内外的分布判断系统的稳定性与因果性并画出零极点图。",
+          "importance": 2,
+          "difficulty": 3,
+          "weight": 4.5,
+          "minutes": 55,
+          "prereqs": [
+            "z变换的定义、收敛域与性质"
+          ]
+        },
+        {
+          "chapter": "第8章 系统的状态变量分析",
+          "title": "状态方程的建立与求解思路",
+          "summary": "能由电路或系统框图列写状态方程与输出方程，说明状态变量选取的原则与状态转移矩阵的含义。",
+          "importance": 1,
+          "difficulty": 3,
+          "weight": 3.2,
+          "minutes": 55,
+          "prereqs": [
+            "用s域分析法求解系统响应"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "数字信号处理",
+      "points": [
+        {
+          "chapter": "第1章 时域离散信号和时域离散系统",
+          "title": "序列的基本运算与周期性判断",
+          "summary": "能完成序列的移位、翻转、相加与相乘，判断由正弦序列抽样得到的序列是否为周期序列并求其周期。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 4,
+          "minutes": 30,
+          "prereqs": []
+        },
+        {
+          "chapter": "第1章 时域离散信号和时域离散系统",
+          "title": "线性移不变系统的因果性与稳定性",
+          "summary": "会根据单位冲激响应的条件判断系统的因果性与稳定性，说明二者与系统函数收敛域的对应关系。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5.5,
+          "minutes": 50,
+          "prereqs": [
+            "序列的基本运算与周期性判断"
+          ]
+        },
+        {
+          "chapter": "第1章 时域离散信号和时域离散系统",
+          "title": "常系数线性差分方程的求解",
+          "summary": "能用递推法逐点求出差分方程的输出序列，说明齐次解与特解的构成以及初始条件个数与方程阶数的关系。",
+          "importance": 1,
+          "difficulty": 2,
+          "weight": 5,
+          "minutes": 45,
+          "prereqs": [
+            "序列的基本运算与周期性判断"
+          ]
+        },
+        {
+          "chapter": "第2章 z变换与离散时间傅里叶变换",
+          "title": "z变换的定义与收敛域",
+          "summary": "能写出双边与单边z变换的定义，确定给定序列的收敛域并判断收敛域与序列因果性的关系。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 5.5,
+          "minutes": 50,
+          "prereqs": []
+        },
+        {
+          "chapter": "第2章 z变换与离散时间傅里叶变换",
+          "title": "逆z变换的部分分式法",
+          "summary": "能把有理系统函数展开为部分分式，按收敛域选择左序列或右序列形式，逐项查出逆z变换的结果。",
+          "importance": 2,
+          "difficulty": 3,
+          "weight": 5.5,
+          "minutes": 55,
+          "prereqs": [
+            "z变换的定义与收敛域"
+          ]
+        },
+        {
+          "chapter": "第2章 z变换与离散时间傅里叶变换",
+          "title": "系统函数的零极点与系统特性",
+          "summary": "能画出零极点图，由极点位置判断系统的稳定性与频率响应的峰值位置，说明零点对幅频特性的作用。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 5,
+          "minutes": 55,
+          "prereqs": [
+            "z变换的定义与收敛域"
+          ]
+        },
+        {
+          "chapter": "第2章 z变换与离散时间傅里叶变换",
+          "title": "离散时间傅里叶变换与频谱特点",
+          "summary": "能写出离散时间傅里叶变换式，说明时域离散导致频谱周期延拓的特点及其与连续频谱的差别。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 4.5,
+          "minutes": 45,
+          "prereqs": [
+            "z变换的定义与收敛域"
+          ]
+        },
+        {
+          "chapter": "第3章 离散傅里叶变换",
+          "title": "DFT的定义与隐含周期性",
+          "summary": "能写出DFT与IDFT的表达式，说明DFT对序列和频谱都隐含周期性的原因以及循环移位的影响。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 5.5,
+          "minutes": 50,
+          "prereqs": [
+            "离散时间傅里叶变换与频谱特点"
+          ]
+        },
+        {
+          "chapter": "第3章 离散傅里叶变换",
+          "title": "圆周卷积与线性卷积的关系",
+          "summary": "能计算两个序列的圆周卷积，说明圆周卷积等于线性卷积的条件以及补零长度对结果的影响。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 7,
+          "minutes": 65,
+          "prereqs": [
+            "DFT的定义与隐含周期性"
+          ]
+        },
+        {
+          "chapter": "第3章 离散傅里叶变换",
+          "title": "频率采样与栅栏效应",
+          "summary": "能说明频域采样定理对采样点数的要求，解释栅栏效应与频谱泄漏的成因以及减轻这两种现象的常用方法。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 3.5,
+          "minutes": 35,
+          "prereqs": [
+            "DFT的定义与隐含周期性"
+          ]
+        },
+        {
+          "chapter": "第4章 快速傅里叶变换",
+          "title": "基2时间抽取FFT的蝶形运算",
+          "summary": "能画出按时间抽取的基2蝶形运算流图，说明倒位序输入、蝶形跨度与旋转因子的变化规律并判断运算级数。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 6.5,
+          "minutes": 65,
+          "prereqs": [
+            "DFT的定义与隐含周期性"
+          ]
+        },
+        {
+          "chapter": "第4章 快速傅里叶变换",
+          "title": "FFT的运算量与原位运算特点",
+          "summary": "能比较直接计算DFT与基2FFT的复数乘法次数，说明原位运算与同址计算的实现优势及其对存储的要求。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 4.5,
+          "minutes": 45,
+          "prereqs": [
+            "基2时间抽取FFT的蝶形运算"
+          ]
+        },
+        {
+          "chapter": "第5章 时域离散系统的网络结构",
+          "title": "直接型与级联型滤波器的结构流图",
+          "summary": "能由系统函数画出直接型、级联型与并联型结构流图，比较各结构在系数变化与运算误差上的差别。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 5,
+          "minutes": 35,
+          "prereqs": []
+        },
+        {
+          "chapter": "第6章 IIR数字滤波器的设计方法",
+          "title": "冲激响应不变法设计IIR滤波器",
+          "summary": "能说明冲激响应不变法的设计步骤与频率混叠的成因，判断该方法适用于哪类滤波器设计。",
+          "importance": 2,
+          "difficulty": 3,
+          "weight": 6,
+          "minutes": 60,
+          "prereqs": [
+            "逆z变换的部分分式法"
+          ]
+        },
+        {
+          "chapter": "第6章 IIR数字滤波器的设计方法",
+          "title": "双线性变换法与频率预畸变",
+          "summary": "能写出双线性变换的映射关系，说明频率非线性压缩的成因并进行预畸变计算以校正截止频率。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 6.5,
+          "minutes": 65,
+          "prereqs": [
+            "冲激响应不变法设计IIR滤波器"
+          ]
+        },
+        {
+          "chapter": "第7章 FIR数字滤波器的设计方法",
+          "title": "线性相位FIR滤波器的条件和特点",
+          "summary": "能判断四类线性相位FIR滤波器的单位冲激响应对称条件及其适用的滤波器类型与零点分布特点。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 6,
+          "minutes": 60,
+          "prereqs": []
+        },
+        {
+          "chapter": "第7章 FIR数字滤波器的设计方法",
+          "title": "窗函数法设计FIR滤波器",
+          "summary": "能由理想滤波器冲激响应加窗得到设计结果，说明窗长与窗型对主瓣宽度和旁瓣电平的影响。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 6.5,
+          "minutes": 70,
+          "prereqs": [
+            "线性相位FIR滤波器的条件和特点"
+          ]
+        },
+        {
+          "chapter": "第7章 FIR数字滤波器的设计方法",
+          "title": "频率采样法设计FIR滤波器",
+          "summary": "能由理想频率响应的采样值经内插公式得到系统函数，说明过渡带采样点对逼近误差的改善。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 4.5,
+          "minutes": 50,
+          "prereqs": [
+            "线性相位FIR滤波器的条件和特点"
+          ]
+        },
+        {
+          "chapter": "第8章 数字信号处理中的有限字长效应",
+          "title": "量化误差与有限字长效应",
+          "summary": "能说明系数量化、运算舍入与输入量化三类误差的来源，判断它们对滤波器输出信噪比与稳定性的影响。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 3.5,
+          "minutes": 25,
+          "prereqs": []
+        }
+      ]
+    },
+    {
+      "name": "C语言程序设计",
+      "points": [
+        {
+          "chapter": "第1章 程序设计与C语言概述",
+          "title": "C程序的编辑编译与执行过程",
+          "summary": "能说明源程序经过预处理、编译、连接生成可执行文件的步骤，指出函数是C程序的基本组成单位。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 2.8,
+          "minutes": 20,
+          "prereqs": []
+        },
+        {
+          "chapter": "第2章 数据类型、运算符与表达式",
+          "title": "基本数据类型与常量表示",
+          "summary": "能写出整型、实型、字符型变量的定义与取值范围，判断整型常量、实型常量与转义字符的合法写法。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 4.2,
+          "minutes": 30,
+          "prereqs": []
+        },
+        {
+          "chapter": "第2章 数据类型、运算符与表达式",
+          "title": "运算符优先级与表达式求值",
+          "summary": "能按优先级和结合性计算混合表达式的值，判断赋值表达式与逗号表达式的求值顺序与结果类型。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5.1,
+          "minutes": 50,
+          "prereqs": [
+            "基本数据类型与常量表示"
+          ]
+        },
+        {
+          "chapter": "第2章 数据类型、运算符与表达式",
+          "title": "强制类型转换与自增自减",
+          "summary": "能说明强制类型转换的截断规则，分析自增自减运算符作前缀或后缀时表达式的取值差异。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 4.6,
+          "minutes": 45,
+          "prereqs": [
+            "运算符优先级与表达式求值"
+          ]
+        },
+        {
+          "chapter": "第3章 顺序结构程序设计",
+          "title": "字符数据的输入输出函数",
+          "summary": "能正确使用格式化输入输出函数与字符输入函数，说明格式控制符与输入数据类型的匹配要求。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 3.7,
+          "minutes": 30,
+          "prereqs": [
+            "基本数据类型与常量表示"
+          ]
+        },
+        {
+          "chapter": "第4章 选择结构程序设计",
+          "title": "if语句与嵌套条件的执行流程",
+          "summary": "能读懂多分支if语句的配对关系与执行流程，按给定输入写出程序输出或补全判断条件。",
+          "importance": 1,
+          "difficulty": 2,
+          "weight": 4.2,
+          "minutes": 35,
+          "prereqs": [
+            "字符数据的输入输出函数"
+          ]
+        },
+        {
+          "chapter": "第4章 选择结构程序设计",
+          "title": "switch语句与break的作用",
+          "summary": "能说明switch语句的匹配与贯穿执行规则，判断省略break时程序的执行路径与输出结果。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 4.2,
+          "minutes": 45,
+          "prereqs": [
+            "if语句与嵌套条件的执行流程"
+          ]
+        },
+        {
+          "chapter": "第5章 循环结构程序设计",
+          "title": "for循环的执行过程与循环嵌套",
+          "summary": "能写出for循环三个表达式的执行次序，分析双重循环的循环次数与循环变量的变化规律。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5.1,
+          "minutes": 50,
+          "prereqs": [
+            "switch语句与break的作用"
+          ]
+        },
+        {
+          "chapter": "第5章 循环结构程序设计",
+          "title": "while与do-while的循环差异",
+          "summary": "能比较while与do-while在判断时机上的差异，判断循环体至少执行一次的条件与循环结束的取值。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 3.2,
+          "minutes": 30,
+          "prereqs": [
+            "for循环的执行过程与循环嵌套"
+          ]
+        },
+        {
+          "chapter": "第5章 循环结构程序设计",
+          "title": "break与continue的跳转区别",
+          "summary": "能说明break跳出整个循环与continue结束本次循环的差别，推演含二者的循环执行次数与输出。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 3.2,
+          "minutes": 30,
+          "prereqs": [
+            "for循环的执行过程与循环嵌套"
+          ]
+        },
+        {
+          "chapter": "第6章 数组",
+          "title": "一维数组的定义与遍历",
+          "summary": "能正确定义一维数组并完成初始化，用循环实现查找、求和与排序等遍历操作，判断下标越界的错误。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 4.6,
+          "minutes": 45,
+          "prereqs": [
+            "for循环的执行过程与循环嵌套"
+          ]
+        },
+        {
+          "chapter": "第6章 数组",
+          "title": "二维数组的存储与行列遍历",
+          "summary": "能说明二维数组按行存放的存储顺序，用双重循环完成矩阵输入输出、转置与按行求和的编程。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 4.6,
+          "minutes": 45,
+          "prereqs": [
+            "一维数组的定义与遍历"
+          ]
+        },
+        {
+          "chapter": "第6章 数组",
+          "title": "字符数组与字符串处理函数",
+          "summary": "能说明字符串以结束符结尾的存储特点，正确使用字符串复制、连接、比较与长度函数并判断越界风险。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 5.1,
+          "minutes": 50,
+          "prereqs": [
+            "一维数组的定义与遍历"
+          ]
+        },
+        {
+          "chapter": "第7章 函数",
+          "title": "函数的定义、调用与参数传递",
+          "summary": "能说明函数首部、返回值类型与形参表的写法，判断实参与形参的值传递过程及函数调用顺序。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 5.1,
+          "minutes": 50,
+          "prereqs": [
+            "一维数组的定义与遍历"
+          ]
+        },
+        {
+          "chapter": "第7章 函数",
+          "title": "数组名作函数参数与地址传递",
+          "summary": "能说明数组名作参数时传递首地址的机制，写出对数组排序或求最大值的函数并解释形参改变为何影响实参。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 5.6,
+          "minutes": 60,
+          "prereqs": [
+            "函数的定义、调用与参数传递"
+          ]
+        },
+        {
+          "chapter": "第7章 函数",
+          "title": "变量的作用域与存储类别",
+          "summary": "能区分局部变量、全局变量与静态局部变量的作用域和生存期，判断静态变量在多次调用中的取值变化。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 4.2,
+          "minutes": 45,
+          "prereqs": [
+            "函数的定义、调用与参数传递"
+          ]
+        },
+        {
+          "chapter": "第8章 指针",
+          "title": "指针变量的定义与间接访问",
+          "summary": "能说明指针存放地址的含义，正确使用取地址与间接访问运算符完成变量读写并判断指针类型匹配问题。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5.6,
+          "minutes": 50,
+          "prereqs": [
+            "变量的作用域与存储类别"
+          ]
+        },
+        {
+          "chapter": "第8章 指针",
+          "title": "指针与数组、字符串的关系",
+          "summary": "能说明数组名与指针的联系与区别，用指针遍历数组与字符串，正确计算指针加减与指针相减的结果。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 5.9,
+          "minutes": 65,
+          "prereqs": [
+            "指针变量的定义与间接访问"
+          ]
+        },
+        {
+          "chapter": "第8章 指针",
+          "title": "指针作函数参数与返回指针",
+          "summary": "能通过指针参数在被调函数中修改调用者的变量，说明返回局部变量地址的错误原因与正确做法。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 5.1,
+          "minutes": 60,
+          "prereqs": [
+            "指针与数组、字符串的关系"
+          ]
+        },
+        {
+          "chapter": "第9章 结构体与共用体",
+          "title": "结构体变量的定义与成员引用",
+          "summary": "能定义结构体类型与变量，用成员运算符与指向运算符访问成员，说明结构体变量整体赋值与内存对齐问题。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 4.6,
+          "minutes": 45,
+          "prereqs": [
+            "指针变量的定义与间接访问"
+          ]
+        },
+        {
+          "chapter": "第9章 结构体与共用体",
+          "title": "结构体数组与链表结点的操作",
+          "summary": "能定义含指针成员的结构体结点，完成链表的建立、遍历、插入与删除，判断指针指向的修改顺序。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 5.1,
+          "minutes": 65,
+          "prereqs": [
+            "结构体变量的定义与成员引用"
+          ]
+        },
+        {
+          "chapter": "第10章 文件",
+          "title": "文件的打开、读写与关闭",
+          "summary": "能说明文件指针的作用与打开方式的含义，编写按字符或数据块读写文件并正确关闭文件的程序。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 4.2,
+          "minutes": 45,
+          "prereqs": [
+            "结构体变量的定义与成员引用"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "单片机原理及应用",
+      "points": [
+        {
+          "chapter": "第1章 单片机概述与应用系统设计",
+          "title": "单片机应用系统的设计步骤",
+          "summary": "能说出单片机应用系统由硬件电路与软件程序组成的整体框架，说明需求分析到调试定型的基本流程。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 3.5,
+          "minutes": 20,
+          "prereqs": []
+        },
+        {
+          "chapter": "第2章 单片机的结构与工作原理",
+          "title": "单片机内部结构与引脚功能",
+          "summary": "能画出单片机内部组成框图，说明累加器、程序计数器、程序状态字的作用以及各引脚的功能分类。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 4.5,
+          "minutes": 30,
+          "prereqs": []
+        },
+        {
+          "chapter": "第2章 单片机的结构与工作原理",
+          "title": "存储器空间的划分与地址分配",
+          "summary": "能说明程序存储器与数据存储器的地址空间划分，区分片内片外存储器的访问方式与选通信号。",
+          "importance": 1,
+          "difficulty": 2,
+          "weight": 5,
+          "minutes": 45,
+          "prereqs": [
+            "单片机内部结构与引脚功能"
+          ]
+        },
+        {
+          "chapter": "第2章 单片机的结构与工作原理",
+          "title": "时钟与时序及机器周期计算",
+          "summary": "能说明时钟周期、机器周期与指令周期的关系，由晶振频率计算机器周期并估算指令的执行时间。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5,
+          "minutes": 45,
+          "prereqs": [
+            "单片机内部结构与引脚功能"
+          ]
+        },
+        {
+          "chapter": "第3章 指令系统与汇编语言程序设计",
+          "title": "指令寻址方式的判断",
+          "summary": "能判断给定指令采用的立即、直接、寄存器、寄存器间接或变址寻址方式，说明各方式的操作数来源。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 5.5,
+          "minutes": 45,
+          "prereqs": []
+        },
+        {
+          "chapter": "第3章 指令系统与汇编语言程序设计",
+          "title": "数据传送与算术运算指令",
+          "summary": "能读写传送、加法、减法与乘法指令的功能，判断指令执行后累加器与标志位的变化结果。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5.5,
+          "minutes": 50,
+          "prereqs": [
+            "指令寻址方式的判断"
+          ]
+        },
+        {
+          "chapter": "第3章 指令系统与汇编语言程序设计",
+          "title": "逻辑运算与移位指令的应用",
+          "summary": "能用与、或、异或及循环移位指令完成位清零、置位与字节拼装，说明移位对标志位的影响。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 4,
+          "minutes": 35,
+          "prereqs": [
+            "数据传送与算术运算指令"
+          ]
+        },
+        {
+          "chapter": "第3章 指令系统与汇编语言程序设计",
+          "title": "控制转移与位操作指令",
+          "summary": "能说明条件转移、无条件转移与位寻址指令的用法，判断给定标志位条件下程序的跳转去向。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 4.5,
+          "minutes": 45,
+          "prereqs": [
+            "指令寻址方式的判断"
+          ]
+        },
+        {
+          "chapter": "第3章 指令系统与汇编语言程序设计",
+          "title": "汇编程序的顺序、分支与循环结构",
+          "summary": "能写出顺序、分支与循环三种基本结构的汇编程序段，说明循环计数器的设置与循环结束的判断。",
+          "importance": 2,
+          "difficulty": 3,
+          "weight": 5.5,
+          "minutes": 55,
+          "prereqs": [
+            "控制转移与位操作指令"
+          ]
+        },
+        {
+          "chapter": "第3章 指令系统与汇编语言程序设计",
+          "title": "子程序调用与堆栈的使用",
+          "summary": "能说明调用与返回指令对堆栈指针和程序计数器的影响，判断子程序嵌套调用时堆栈的变化过程。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5,
+          "minutes": 50,
+          "prereqs": [
+            "汇编程序的顺序、分支与循环结构"
+          ]
+        },
+        {
+          "chapter": "第4章 中断系统",
+          "title": "中断系统的结构与响应过程",
+          "summary": "能说出中断源、中断标志、中断允许与中断优先级寄存器的作用，描述中断请求到响应再到返回的完整过程。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 5.5,
+          "minutes": 50,
+          "prereqs": []
+        },
+        {
+          "chapter": "第4章 中断系统",
+          "title": "中断优先级设定与中断服务程序",
+          "summary": "能设置中断允许与优先级寄存器，编写含现场保护的中断服务程序并说明中断嵌套的触发条件。",
+          "importance": 2,
+          "difficulty": 3,
+          "weight": 6,
+          "minutes": 60,
+          "prereqs": [
+            "中断系统的结构与响应过程"
+          ]
+        },
+        {
+          "chapter": "第5章 定时器/计数器",
+          "title": "定时器的工作方式与初值计算",
+          "summary": "能说明定时器的四种工作方式与计数范围，由定时时间与晶振频率计算计数初值并完成方式寄存器设置。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 6.5,
+          "minutes": 65,
+          "prereqs": [
+            "时钟与时序及机器周期计算"
+          ]
+        },
+        {
+          "chapter": "第5章 定时器/计数器",
+          "title": "定时器的查询与中断应用",
+          "summary": "能用查询方式与中断方式编写定时程序，说明溢出标志的置位与清除方法以及两种方式的适用场合。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 5.5,
+          "minutes": 50,
+          "prereqs": [
+            "定时器的工作方式与初值计算"
+          ]
+        },
+        {
+          "chapter": "第6章 串行通信接口",
+          "title": "串口的工作方式与波特率设置",
+          "summary": "能说明串口四种工作方式的帧格式与波特率产生方法，由晶振频率计算定时器初值并完成串口初始化。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 6.5,
+          "minutes": 65,
+          "prereqs": [
+            "定时器的工作方式与初值计算"
+          ]
+        },
+        {
+          "chapter": "第6章 串行通信接口",
+          "title": "串口通信程序与双机通信",
+          "summary": "能编写发送与接收程序，说明查询方式与中断方式接收数据的流程以及双机通信时的接线与校验处理。",
+          "importance": 2,
+          "difficulty": 3,
+          "weight": 6,
+          "minutes": 60,
+          "prereqs": [
+            "串口的工作方式与波特率设置"
+          ]
+        },
+        {
+          "chapter": "第7章 并行I/O口与系统扩展",
+          "title": "存储器与I/O口的扩展方法",
+          "summary": "能说明总线扩展时地址锁存与片选的实现方式，画出扩展存储器的连接图并确定其地址范围。",
+          "importance": 1,
+          "difficulty": 2,
+          "weight": 5,
+          "minutes": 45,
+          "prereqs": [
+            "存储器空间的划分与地址分配"
+          ]
+        },
+        {
+          "chapter": "第8章 接口技术与应用系统设计",
+          "title": "数码管与键盘接口的动态扫描",
+          "summary": "能说明数码管的段码与位选原理，写出动态扫描显示程序与矩阵键盘的行列扫描识别程序。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 6,
+          "minutes": 55,
+          "prereqs": [
+            "存储器与I/O口的扩展方法"
+          ]
+        },
+        {
+          "chapter": "第8章 接口技术与应用系统设计",
+          "title": "A/D与D/A转换接口的应用",
+          "summary": "能说明逐次逼近型A/D转换器与D/A转换器的工作过程，写出启动转换、读取结果与输出模拟量的接口程序。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5,
+          "minutes": 45,
+          "prereqs": [
+            "数码管与键盘接口的动态扫描"
+          ]
+        }
+      ]
+    }
+  ]
+}

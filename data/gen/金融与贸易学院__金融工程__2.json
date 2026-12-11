@@ -1,0 +1,923 @@
+{
+  "college": "金融与贸易学院",
+  "major": "金融工程",
+  "batch": 2,
+  "courses": [
+    {
+      "name": "会计学",
+      "points": [
+        {
+          "chapter": "第1章 会计基本理论",
+          "title": "会计要素与会计等式",
+          "summary": "能判断每笔交易影响哪些会计要素，用资产等于负债加所有者权益验证记账前后等式的平衡关系。",
+          "importance": 3,
+          "difficulty": 1,
+          "weight": 5.5,
+          "minutes": 25,
+          "prereqs": []
+        },
+        {
+          "chapter": "第1章 会计基本理论",
+          "title": "会计科目与账户结构",
+          "summary": "能按经济内容把会计科目归类，说明账户借方与贷方登记内容的规则，并判断账户余额的方向。",
+          "importance": 2,
+          "difficulty": 1,
+          "weight": 5,
+          "minutes": 30,
+          "prereqs": [
+            "会计要素与会计等式"
+          ]
+        },
+        {
+          "chapter": "第1章 会计基本理论",
+          "title": "借贷记账法的记账规则",
+          "summary": "会按有借必有贷、借贷必相等编制简单分录，判断复合分录中各科目的方向与金额是否正确。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 5.5,
+          "minutes": 60,
+          "prereqs": [
+            "会计科目与账户结构"
+          ]
+        },
+        {
+          "chapter": "第2章 会计循环",
+          "title": "过账与试算平衡表的编制",
+          "summary": "会将分录过入总账并编制试算平衡表，判断借贷不平的原因属于记录错误还是漏记重记等情形。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5,
+          "minutes": 45,
+          "prereqs": [
+            "借贷记账法的记账规则"
+          ]
+        },
+        {
+          "chapter": "第2章 会计循环",
+          "title": "期末调整分录的编制",
+          "summary": "会处理应计、预付、折旧与摊销四类调整事项，判断调整前后利润与资产账面价值出现的差异。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 5.6,
+          "minutes": 85,
+          "prereqs": [
+            "过账与试算平衡表的编制"
+          ]
+        },
+        {
+          "chapter": "第2章 会计循环",
+          "title": "结账与报表的编制顺序",
+          "summary": "能说明结账与编制报表的先后关系，判断收入费用类账户结转后余额为零的原因与对利润的影响。",
+          "importance": 1,
+          "difficulty": 2,
+          "weight": 2.5,
+          "minutes": 60,
+          "prereqs": [
+            "期末调整分录的编制"
+          ]
+        },
+        {
+          "chapter": "第3章 流动资产",
+          "title": "存货计价方法及其影响",
+          "summary": "会用先进先出法与加权平均法计算发出存货成本，判断物价变动时两种方法对利润与存货价值的影响。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 5.6,
+          "minutes": 70,
+          "prereqs": []
+        },
+        {
+          "chapter": "第3章 流动资产",
+          "title": "坏账准备的计提与核销",
+          "summary": "会按余额百分比法计提坏账准备，判断计提、转销与收回已核销账款对应收账款账面价值的影响。",
+          "importance": 2,
+          "difficulty": 3,
+          "weight": 5.5,
+          "minutes": 85,
+          "prereqs": [
+            "存货计价方法及其影响"
+          ]
+        },
+        {
+          "chapter": "第3章 流动资产",
+          "title": "银行存款余额调节表",
+          "summary": "会区分未达账项的四种情形并编制调节表，判断调节后双方余额是否相等，并追溯差异的来源与处理。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5,
+          "minutes": 60,
+          "prereqs": []
+        },
+        {
+          "chapter": "第4章 非流动资产",
+          "title": "固定资产折旧方法",
+          "summary": "会用直线法、工作量法与双倍余额递减法计算折旧，判断各方法下前期费用与资产净值的差异。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 5.6,
+          "minutes": 70,
+          "prereqs": []
+        },
+        {
+          "chapter": "第4章 非流动资产",
+          "title": "固定资产处置的账务处理",
+          "summary": "会通过固定资产清理科目核算出售与报废业务，判断处置净损益的计算过程与最终结转去向。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5,
+          "minutes": 55,
+          "prereqs": [
+            "固定资产折旧方法"
+          ]
+        },
+        {
+          "chapter": "第4章 非流动资产",
+          "title": "无形资产摊销与减值",
+          "summary": "能判断使用寿命有限与不确定的无形资产处理差异，说明摊销年限确定与减值测试的适用规则。",
+          "importance": 1,
+          "difficulty": 2,
+          "weight": 2.5,
+          "minutes": 60,
+          "prereqs": [
+            "固定资产折旧方法"
+          ]
+        },
+        {
+          "chapter": "第5章 负债与所有者权益",
+          "title": "短期借款与应付账款的核算",
+          "summary": "会核算借款取得、计提利息与还本付息，判断应付账款在折扣期内付款时入账金额的选择。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5,
+          "minutes": 45,
+          "prereqs": []
+        },
+        {
+          "chapter": "第5章 负债与所有者权益",
+          "title": "实收资本与资本公积的核算",
+          "summary": "会处理投资者投入资本形成的溢价部分，判断资本公积与留存收益在来源、用途与披露上的区别。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5,
+          "minutes": 55,
+          "prereqs": [
+            "短期借款与应付账款的核算"
+          ]
+        },
+        {
+          "chapter": "第6章 收入费用与利润",
+          "title": "收入确认的五步法",
+          "summary": "会按识别合同、分摊交易价格等五个步骤判断收入确认的时点与金额，处理可变对价的估计。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 5.6,
+          "minutes": 105,
+          "prereqs": []
+        },
+        {
+          "chapter": "第6章 收入费用与利润",
+          "title": "利润总额与净利润的构成",
+          "summary": "能按营业利润、利润总额与净利润逐层计算，判断营业外收支与所得税费用在报表中的列示位置。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5,
+          "minutes": 45,
+          "prereqs": [
+            "收入确认的五步法"
+          ]
+        },
+        {
+          "chapter": "第6章 收入费用与利润",
+          "title": "所得税费用与暂时性差异",
+          "summary": "能区分永久性差异与暂时性差异，判断递延所得税资产与负债的确认条件及其对净利润的影响。",
+          "importance": 2,
+          "difficulty": 3,
+          "weight": 5.5,
+          "minutes": 85,
+          "prereqs": [
+            "利润总额与净利润的构成"
+          ]
+        },
+        {
+          "chapter": "第7章 财务报表",
+          "title": "资产负债表的编制",
+          "summary": "会按流动性排列项目并逐项填列，判断直接填列、计算填列与调整后填列的项目分别归属。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5,
+          "minutes": 60,
+          "prereqs": []
+        },
+        {
+          "chapter": "第7章 财务报表",
+          "title": "利润表的编制与结构",
+          "summary": "会区分本期营业观与损益满计观，判断各损益项目在利润表中的层次划分、列报顺序与披露要求。",
+          "importance": 1,
+          "difficulty": 2,
+          "weight": 2.5,
+          "minutes": 45,
+          "prereqs": [
+            "资产负债表的编制"
+          ]
+        },
+        {
+          "chapter": "第7章 财务报表",
+          "title": "现金流量表的分类与编制",
+          "summary": "能判断经营、投资与筹资活动的现金流量归属，用直接法与间接法把净利润调整为经营现金流。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 5.6,
+          "minutes": 85,
+          "prereqs": [
+            "利润表的编制与结构"
+          ]
+        },
+        {
+          "chapter": "第7章 财务报表",
+          "title": "报表勾稽关系与附注披露",
+          "summary": "能说明附注披露的作用，判断资产负债表、利润表与现金流量表之间勾稽关系的验证思路。",
+          "importance": 1,
+          "difficulty": 2,
+          "weight": 2.5,
+          "minutes": 60,
+          "prereqs": [
+            "现金流量表的分类与编制"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "金融学",
+      "points": [
+        {
+          "chapter": "第1章 货币与货币制度",
+          "title": "货币的职能与形态演变",
+          "summary": "能判断具体交易场景中货币执行的是价值尺度、流通手段还是贮藏手段，说明形态演变的原因。",
+          "importance": 3,
+          "difficulty": 1,
+          "weight": 6.6,
+          "minutes": 25,
+          "prereqs": []
+        },
+        {
+          "chapter": "第1章 货币与货币制度",
+          "title": "货币层次的划分与计量",
+          "summary": "会按流动性强弱划分M0、M1与M2三个层次，判断某项金融资产应计入哪个层次及其政策含义。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5,
+          "minutes": 55,
+          "prereqs": [
+            "货币的职能与形态演变"
+          ]
+        },
+        {
+          "chapter": "第1章 货币与货币制度",
+          "title": "货币制度的构成要素",
+          "summary": "能说明本位币、辅币与发行准备制度的规定，判断金本位与不兑现信用货币制度之间的差别。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 2.5,
+          "minutes": 35,
+          "prereqs": []
+        },
+        {
+          "chapter": "第2章 信用与利率",
+          "title": "信用的基本形式与工具",
+          "summary": "能区分商业信用、银行信用、国家信用与消费信用，判断各种形式的工具、期限与约束条件。",
+          "importance": 2,
+          "difficulty": 1,
+          "weight": 5,
+          "minutes": 25,
+          "prereqs": []
+        },
+        {
+          "chapter": "第2章 信用与利率",
+          "title": "利率的种类与决定理论",
+          "summary": "能区分名义利率与实际利率，用可贷资金理论与流动性偏好理论判断市场利率的变动方向。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 6.6,
+          "minutes": 85,
+          "prereqs": [
+            "信用的基本形式与工具"
+          ]
+        },
+        {
+          "chapter": "第2章 信用与利率",
+          "title": "利率期限结构的三种理论",
+          "summary": "会用预期理论、流动性溢价理论与市场分割理论解释收益率曲线形状，判断远期利率的估计方法。",
+          "importance": 2,
+          "difficulty": 3,
+          "weight": 5.5,
+          "minutes": 105,
+          "prereqs": [
+            "利率的种类与决定理论"
+          ]
+        },
+        {
+          "chapter": "第3章 金融市场",
+          "title": "货币市场工具与交易",
+          "summary": "能判断同业拆借、回购与商业票据的期限与风险特征，说明回购利率作为基准利率的使用逻辑。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 2.5,
+          "minutes": 25,
+          "prereqs": []
+        },
+        {
+          "chapter": "第3章 金融市场",
+          "title": "资本市场工具与发行",
+          "summary": "能区分股票与债券的融资属性，判断公开发行与私募发行在信息披露与投资者范围上的差别。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5,
+          "minutes": 55,
+          "prereqs": [
+            "货币市场工具与交易"
+          ]
+        },
+        {
+          "chapter": "第3章 金融市场",
+          "title": "金融市场的功能与效率",
+          "summary": "能说明定价、资源配置与风险管理三项功能，判断弱式与半强式有效市场的检验思路与结论。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 6.6,
+          "minutes": 60,
+          "prereqs": [
+            "资本市场工具与发行"
+          ]
+        },
+        {
+          "chapter": "第4章 金融机构体系",
+          "title": "商业银行的资产负债业务",
+          "summary": "能归类存款、贷款与证券投资业务，判断表外业务对银行收入结构、资本占用与风险承担的影响。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 6.6,
+          "minutes": 45,
+          "prereqs": []
+        },
+        {
+          "chapter": "第4章 金融机构体系",
+          "title": "中央银行的性质与职能",
+          "summary": "能说明发行的银行、银行的银行与政府的银行三重职能，判断央行独立性的争议焦点所在。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5,
+          "minutes": 55,
+          "prereqs": [
+            "商业银行的资产负债业务"
+          ]
+        },
+        {
+          "chapter": "第4章 金融机构体系",
+          "title": "存款创造与货币乘数",
+          "summary": "会计算简单存款乘数与货币乘数，判断准备金率、现金漏损率变化对货币供给总量的影响。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 6.7,
+          "minutes": 105,
+          "prereqs": [
+            "中央银行的性质与职能"
+          ]
+        },
+        {
+          "chapter": "第5章 货币政策",
+          "title": "货币政策的目标体系",
+          "summary": "能判断物价稳定、充分就业与经济增长目标之间的冲突，说明最终目标与中介目标的衔接关系。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5,
+          "minutes": 45,
+          "prereqs": []
+        },
+        {
+          "chapter": "第5章 货币政策",
+          "title": "一般性货币政策工具",
+          "summary": "会比较存款准备金、再贴现与公开市场操作的效力差别，判断不同工具对基础货币的直接影响。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 6.7,
+          "minutes": 55,
+          "prereqs": [
+            "货币政策的目标体系"
+          ]
+        },
+        {
+          "chapter": "第5章 货币政策",
+          "title": "货币政策的传导机制",
+          "summary": "能说明利率、信贷与资产价格三条传导渠道的链条，判断传导阻塞时政策效果减弱的原因。",
+          "importance": 2,
+          "difficulty": 3,
+          "weight": 5.5,
+          "minutes": 105,
+          "prereqs": [
+            "一般性货币政策工具"
+          ]
+        },
+        {
+          "chapter": "第6章 通货膨胀与金融监管",
+          "title": "通货膨胀的度量与类型",
+          "summary": "会用消费价格指数与GDP平减指数度量通胀，判断需求拉动与成本推动两类通胀的识别依据。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5,
+          "minutes": 45,
+          "prereqs": []
+        },
+        {
+          "chapter": "第6章 通货膨胀与金融监管",
+          "title": "金融监管目标与资本协议",
+          "summary": "能说明资本充足率、杠杆率与流动性指标的约束作用，判断宏观审慎监管框架的着力点与工具组合。",
+          "importance": 1,
+          "difficulty": 2,
+          "weight": 2.5,
+          "minutes": 55,
+          "prereqs": [
+            "通货膨胀的度量与类型"
+          ]
+        },
+        {
+          "chapter": "第7章 国际金融",
+          "title": "汇率的标价与决定",
+          "summary": "能区分直接标价与间接标价，用购买力平价与利率平价判断汇率的中长期走势与短期偏离原因。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 6.7,
+          "minutes": 105,
+          "prereqs": []
+        },
+        {
+          "chapter": "第7章 国际金融",
+          "title": "国际收支平衡表的结构",
+          "summary": "能判断经常账户、资本与金融账户的项目归属，说明储备资产变动与国际收支不平衡的调节方式。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5,
+          "minutes": 45,
+          "prereqs": [
+            "汇率的标价与决定"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "公司金融",
+      "points": [
+        {
+          "chapter": "第1章 公司金融导论",
+          "title": "企业的组织形式与融资特征",
+          "summary": "能比较独资、合伙与公司的责任与税负差异，判断组织形式对融资能力与代理成本的影响。",
+          "importance": 2,
+          "difficulty": 1,
+          "weight": 5,
+          "minutes": 25,
+          "prereqs": []
+        },
+        {
+          "chapter": "第1章 公司金融导论",
+          "title": "股东财富最大化的目标",
+          "summary": "能说明利润最大化目标的缺陷，判断股东财富最大化与利益相关者目标之间的取舍依据与适用前提。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 2.5,
+          "minutes": 30,
+          "prereqs": [
+            "企业的组织形式与融资特征"
+          ]
+        },
+        {
+          "chapter": "第1章 公司金融导论",
+          "title": "代理问题与公司治理机制",
+          "summary": "能识别股东与经理、股东与债权人之间的代理冲突，判断薪酬激励与债务契约的治理作用。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 5.6,
+          "minutes": 60,
+          "prereqs": []
+        },
+        {
+          "chapter": "第2章 财务报表与现金流分析",
+          "title": "现金流量表与自由现金流",
+          "summary": "会由经营现金流扣除资本支出求自由现金流，判断融资活动现金流与投资活动的对应关系。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5,
+          "minutes": 45,
+          "prereqs": [
+            "代理问题与公司治理机制"
+          ]
+        },
+        {
+          "chapter": "第2章 财务报表与现金流分析",
+          "title": "财务比率分析与杜邦分解",
+          "summary": "会计算流动性与盈利能力比率，用杜邦分解判断净资产收益率的驱动来源与可行的改进方向。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 5.6,
+          "minutes": 85,
+          "prereqs": [
+            "现金流量表与自由现金流"
+          ]
+        },
+        {
+          "chapter": "第2章 财务报表与现金流分析",
+          "title": "营运资本与短期财务政策",
+          "summary": "会计算净营运资本与现金转换周期，判断激进型与保守型短期融资策略在风险与收益上的差异。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 2.5,
+          "minutes": 35,
+          "prereqs": [
+            "财务比率分析与杜邦分解"
+          ]
+        },
+        {
+          "chapter": "第3章 货币时间价值",
+          "title": "复利终值与现值的计算",
+          "summary": "会用复利公式换算不同时点的金额，判断计息频率提高对实际年利率与终值结果的影响程度。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5,
+          "minutes": 45,
+          "prereqs": []
+        },
+        {
+          "chapter": "第3章 货币时间价值",
+          "title": "年金现值与终值的计算",
+          "summary": "会计算普通年金与预付年金的现值与终值，判断等额本息与等额本金还款方式对利息总额的影响。",
+          "importance": 2,
+          "difficulty": 3,
+          "weight": 5.5,
+          "minutes": 85,
+          "prereqs": [
+            "复利终值与现值的计算"
+          ]
+        },
+        {
+          "chapter": "第3章 货币时间价值",
+          "title": "永续年金与增长型现金流",
+          "summary": "会用永续年金与戈登增长公式估值，判断增长率接近贴现率时估值结果出现的高敏感性与假设风险。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5,
+          "minutes": 60,
+          "prereqs": [
+            "年金现值与终值的计算"
+          ]
+        },
+        {
+          "chapter": "第4章 资本预算决策",
+          "title": "净现值法的决策规则",
+          "summary": "会估算项目各期现金流并折现求净现值，判断独立项目与互斥项目在取舍标准上的差异与排序规则。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 5.7,
+          "minutes": 70,
+          "prereqs": []
+        },
+        {
+          "chapter": "第4章 资本预算决策",
+          "title": "内部收益率法的缺陷",
+          "summary": "会求内部收益率并判断其与净现值结论冲突的情形，说明多重收益率与规模不可比两类问题。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5,
+          "minutes": 55,
+          "prereqs": [
+            "净现值法的决策规则"
+          ]
+        },
+        {
+          "chapter": "第4章 资本预算决策",
+          "title": "回收期与盈利指数",
+          "summary": "会算静态与动态回收期及盈利指数，判断资本限额条件下项目排序的参考价值与主要局限。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 2.5,
+          "minutes": 35,
+          "prereqs": [
+            "净现值法的决策规则"
+          ]
+        },
+        {
+          "chapter": "第4章 资本预算决策",
+          "title": "增量现金流量的估算",
+          "summary": "能判断沉没成本、机会成本与副效应是否计入，处理营运资本投入与回收的时点并说明其对净现值的影响。",
+          "importance": 2,
+          "difficulty": 3,
+          "weight": 5.5,
+          "minutes": 70,
+          "prereqs": [
+            "净现值法的决策规则"
+          ]
+        },
+        {
+          "chapter": "第5章 风险与收益",
+          "title": "投资组合的分散化效应",
+          "summary": "会计算组合期望收益与标准差，判断相关系数下降对组合风险削减程度的影响与分散化的极限。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5,
+          "minutes": 55,
+          "prereqs": []
+        },
+        {
+          "chapter": "第5章 风险与收益",
+          "title": "资本资产定价模型",
+          "summary": "会用资本资产定价模型求必要收益率，判断贝塔为零、为一与大于一时资产系统性风险的含义。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 5.7,
+          "minutes": 105,
+          "prereqs": [
+            "投资组合的分散化效应"
+          ]
+        },
+        {
+          "chapter": "第5章 风险与收益",
+          "title": "贝塔系数的估计与运用",
+          "summary": "会用历史收益率回归估计贝塔，判断经营杠杆与财务杠杆变化对贝塔系数影响的方向与幅度。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5,
+          "minutes": 45,
+          "prereqs": [
+            "资本资产定价模型"
+          ]
+        },
+        {
+          "chapter": "第6章 资本成本",
+          "title": "债务成本与股权成本",
+          "summary": "会由到期收益率估算税后债务成本，用资本资产定价模型或股利增长模型估算股权成本与权重。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5,
+          "minutes": 55,
+          "prereqs": [
+            "贝塔系数的估计与运用"
+          ]
+        },
+        {
+          "chapter": "第6章 资本成本",
+          "title": "加权平均资本成本的计算",
+          "summary": "会按目标资本结构加权求资本成本，判断项目折现率应与项目风险而非公司整体风险匹配。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 5.7,
+          "minutes": 105,
+          "prereqs": [
+            "债务成本与股权成本"
+          ]
+        },
+        {
+          "chapter": "第7章 资本结构与股利政策",
+          "title": "MM定理与利息税盾",
+          "summary": "能说明无税与有税条件下资本结构对价值的影响，判断利息税盾的抵减作用与其适用前提。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 5.7,
+          "minutes": 70,
+          "prereqs": []
+        },
+        {
+          "chapter": "第7章 资本结构与股利政策",
+          "title": "财务困境成本与权衡理论",
+          "summary": "能判断过度负债引发的直接与间接财务困境成本，说明最优资本结构的权衡取舍逻辑，并解释行业间的杠杆差异。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5,
+          "minutes": 55,
+          "prereqs": [
+            "MM定理与利息税盾"
+          ]
+        },
+        {
+          "chapter": "第7章 资本结构与股利政策",
+          "title": "股利政策的类型与信号",
+          "summary": "能区分剩余股利、固定增长与低正常加额外股利政策，判断股利变动传递的信息含义与市场反应。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 2.5,
+          "minutes": 35,
+          "prereqs": [
+            "财务困境成本与权衡理论"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "金融工程学",
+      "points": [
+        {
+          "chapter": "第1章 金融工程概述",
+          "title": "金融工程的基本工具",
+          "summary": "能区分远期、期货、期权与互换的损益结构，判断不同工具在套期保值与投机中的适用场景。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 2.5,
+          "minutes": 25,
+          "prereqs": []
+        },
+        {
+          "chapter": "第1章 金融工程概述",
+          "title": "无套利定价原理与复制组合",
+          "summary": "能构造复制组合说明无套利价格的唯一性，判断市场出现套利机会时的反向操作路径与收益。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 8.5,
+          "minutes": 55,
+          "prereqs": [
+            "金融工程的基本工具"
+          ]
+        },
+        {
+          "chapter": "第2章 远期与期货",
+          "title": "远期合约的定价与持有成本",
+          "summary": "会用持有成本模型给远期合约定价，判断股息、存储成本与便利收益对远期价格的影响方向。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 8.6,
+          "minutes": 105,
+          "prereqs": [
+            "无套利定价原理与复制组合"
+          ]
+        },
+        {
+          "chapter": "第2章 远期与期货",
+          "title": "期货保证金与逐日盯市",
+          "summary": "会计算初始保证金与维持保证金下的追加金额，判断逐日盯市对交易双方现金流与流动性风险的影响。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 2.5,
+          "minutes": 25,
+          "prereqs": [
+            "远期合约的定价与持有成本"
+          ]
+        },
+        {
+          "chapter": "第2章 远期与期货",
+          "title": "股指期货套期保值比率",
+          "summary": "会用贝塔与合约乘数确定套保所需合约数量，判断基差变化给套保效果带来的偏差与调整方向。",
+          "importance": 2,
+          "difficulty": 3,
+          "weight": 5.5,
+          "minutes": 85,
+          "prereqs": [
+            "期货保证金与逐日盯市"
+          ]
+        },
+        {
+          "chapter": "第3章 互换",
+          "title": "利率互换的现金流结构",
+          "summary": "能画出固定利率换浮动利率的现金流序列，判断互换双方的比较优势与净成本节约的来源。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 8.6,
+          "minutes": 60,
+          "prereqs": []
+        },
+        {
+          "chapter": "第3章 互换",
+          "title": "利率互换的定价与估值",
+          "summary": "会把利率互换分解为债券组合或远期利率协议组合，用贴现法求出互换的当前价值与分解误差。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5,
+          "minutes": 45,
+          "prereqs": [
+            "利率互换的现金流结构"
+          ]
+        },
+        {
+          "chapter": "第3章 互换",
+          "title": "货币互换与交叉货币基差",
+          "summary": "能说明本金交换与利息交换的安排，判断汇率变动对互换双方融资成本与损益的影响路径。",
+          "importance": 1,
+          "difficulty": 2,
+          "weight": 2.5,
+          "minutes": 55,
+          "prereqs": [
+            "利率互换的定价与估值"
+          ]
+        },
+        {
+          "chapter": "第4章 期权基础",
+          "title": "期权的基本类型与损益",
+          "summary": "会画看涨与看跌期权的到期损益图，判断买方与卖方在不同标的资产价格下的盈亏区间与最大损失。",
+          "importance": 3,
+          "difficulty": 1,
+          "weight": 8.6,
+          "minutes": 35,
+          "prereqs": []
+        },
+        {
+          "chapter": "第4章 期权基础",
+          "title": "期权价格的上下界",
+          "summary": "能推出欧式期权价格的上界与下界，判断价格违背边界时存在的套利组合与具体操作步骤。",
+          "importance": 2,
+          "difficulty": 3,
+          "weight": 5.5,
+          "minutes": 70,
+          "prereqs": [
+            "期权的基本类型与损益"
+          ]
+        },
+        {
+          "chapter": "第4章 期权基础",
+          "title": "看涨看跌期权平价关系",
+          "summary": "会用平价公式验证同执行价期权的价格关系，判断平价关系被打破时的复制套利步骤与成本。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5,
+          "minutes": 55,
+          "prereqs": [
+            "期权价格的上下界"
+          ]
+        },
+        {
+          "chapter": "第5章 期权定价",
+          "title": "二叉树期权定价模型",
+          "summary": "会构造单期与多期二叉树并用风险中性概率折现，判断上行下行幅度对期权价值与对冲比的影响。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 8.6,
+          "minutes": 105,
+          "prereqs": []
+        },
+        {
+          "chapter": "第5章 期权定价",
+          "title": "风险中性定价原理",
+          "summary": "能说明风险中性测度下资产预期收益率等于无风险利率，判断现实概率与风险中性概率的差别。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 2.5,
+          "minutes": 25,
+          "prereqs": [
+            "二叉树期权定价模型"
+          ]
+        },
+        {
+          "chapter": "第5章 期权定价",
+          "title": "布莱克-斯科尔斯模型",
+          "summary": "会代入参数计算欧式看涨期权价格，判断标的波动率、期限与利率变化对期权价值的单调影响。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 8.6,
+          "minutes": 85,
+          "prereqs": [
+            "风险中性定价原理"
+          ]
+        },
+        {
+          "chapter": "第5章 期权定价",
+          "title": "希腊字母与风险对冲",
+          "summary": "会计算Delta、Gamma与Vega并判断对冲方向，说明Delta中性组合需要动态调整的原因。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5,
+          "minutes": 60,
+          "prereqs": [
+            "布莱克-斯科尔斯模型"
+          ]
+        },
+        {
+          "chapter": "第6章 组合策略与风险管理",
+          "title": "期权组合策略的构造",
+          "summary": "会用牛市价差、跨式与蝶式组合构造特定损益，判断不同市场预期下的策略选择依据与成本。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5,
+          "minutes": 45,
+          "prereqs": [
+            "希腊字母与风险对冲"
+          ]
+        },
+        {
+          "chapter": "第6章 组合策略与风险管理",
+          "title": "久期与凸性的对冲策略",
+          "summary": "会计算久期缺口并用利率衍生品实施静态对冲，判断凸性不匹配与时间推移造成的对冲残差及动态调整方向。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5,
+          "minutes": 55,
+          "prereqs": []
+        },
+        {
+          "chapter": "第6章 组合策略与风险管理",
+          "title": "在险价值在衍生品风控中的应用",
+          "summary": "会用方差协方差法与历史模拟法估算组合在险价值，判断非线性头寸下估值出现的偏差与修正。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 2.5,
+          "minutes": 35,
+          "prereqs": [
+            "久期与凸性的对冲策略"
+          ]
+        }
+      ]
+    }
+  ]
+}

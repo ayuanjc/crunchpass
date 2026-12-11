@@ -1,0 +1,905 @@
+{
+  "college": "健康学院",
+  "major": "护理学",
+  "batch": 1,
+  "courses": [
+    {
+      "name": "人体解剖学",
+      "points": [
+        {
+          "chapter": "第1章 运动系统",
+          "title": "骨的构造与骨膜的作用",
+          "summary": "能说出骨密质与骨松质在骨干和骺端的分布差别，说明骨膜对骨的营养与骨折后修复所起的作用。",
+          "importance": 3,
+          "difficulty": 1,
+          "weight": 8,
+          "minutes": 30,
+          "prereqs": []
+        },
+        {
+          "chapter": "第1章 运动系统",
+          "title": "关节的基本结构与运动形式",
+          "summary": "能指出关节面、关节囊与关节腔的构成，判断屈伸、内收外展与旋转分别属于哪种关节运动形式。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 4.5,
+          "minutes": 50,
+          "prereqs": [
+            "骨的构造与骨膜的作用"
+          ]
+        },
+        {
+          "chapter": "第1章 运动系统",
+          "title": "骨骼肌的起止与协同作用",
+          "summary": "能说明肌的起点与止点如何决定运动方向，区分原动肌、拮抗肌与固定肌在同一动作中的分工。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 4.5,
+          "minutes": 50,
+          "prereqs": [
+            "关节的基本结构与运动形式"
+          ]
+        },
+        {
+          "chapter": "第1章 运动系统",
+          "title": "膈的孔裂与穿行结构",
+          "summary": "能指出主动脉裂孔、食管裂孔与腔静脉孔的位次，说明各孔穿行结构及其与膈肌收缩的关系。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 2,
+          "minutes": 25,
+          "prereqs": [
+            "骨骼肌的起止与协同作用"
+          ]
+        },
+        {
+          "chapter": "第2章 消化系统",
+          "title": "消化管壁的层次结构",
+          "summary": "能按黏膜、黏膜下层、肌层与外膜描述消化管壁的分层，说明各层结构对蠕动与吸收的意义。",
+          "importance": 2,
+          "difficulty": 1,
+          "weight": 2,
+          "minutes": 30,
+          "prereqs": []
+        },
+        {
+          "chapter": "第2章 消化系统",
+          "title": "胃的分部与胃壁结构",
+          "summary": "能指出贲门部、胃体与幽门部在形态上的界限，说明胃黏膜皱襞与幽门括约肌在排空中的作用。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 7.5,
+          "minutes": 60,
+          "prereqs": [
+            "消化管壁的层次结构"
+          ]
+        },
+        {
+          "chapter": "第2章 消化系统",
+          "title": "肝的分叶与肝门结构",
+          "summary": "能按肝门静脉分支把肝分为两半肝与各叶，说明第一肝门内门静脉、肝动脉与肝管的排列关系。",
+          "importance": 2,
+          "difficulty": 3,
+          "weight": 6,
+          "minutes": 95,
+          "prereqs": [
+            "消化管壁的层次结构"
+          ]
+        },
+        {
+          "chapter": "第3章 呼吸系统",
+          "title": "喉的软骨与喉腔分部",
+          "summary": "能说出甲状软骨、环状软骨与会厌软骨的位置关系，说明声门裂与喉腔三个部分对发声的影响。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 2,
+          "minutes": 25,
+          "prereqs": []
+        },
+        {
+          "chapter": "第3章 呼吸系统",
+          "title": "左右主支气管的形态差异",
+          "summary": "能比较左右主支气管在长度、走行方向与管径上的差异，说明异物易坠入右侧主支气管的原因。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 1.5,
+          "minutes": 20,
+          "prereqs": []
+        },
+        {
+          "chapter": "第3章 呼吸系统",
+          "title": "肺的形态与肺段划分",
+          "summary": "能指出肺尖、肺底与肋面的位置关系，说明肺段在解剖结构上的独立性及其在临床定位中的意义。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5,
+          "minutes": 50,
+          "prereqs": [
+            "左右主支气管的形态差异"
+          ]
+        },
+        {
+          "chapter": "第4章 泌尿系统",
+          "title": "肾的位置与三层被膜",
+          "summary": "能描述肾在腹膜后的位置与三层被膜的名称，说明肾蒂内静脉、动脉与肾盂排列顺序的判断依据。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 2.5,
+          "minutes": 35,
+          "prereqs": []
+        },
+        {
+          "chapter": "第4章 泌尿系统",
+          "title": "膀胱的分部与膀胱三角",
+          "summary": "能指出膀胱尖、膀胱体、膀胱底与膀胱颈的分界，说明膀胱三角缺少黏膜下层对病变判断的意义。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 4.5,
+          "minutes": 45,
+          "prereqs": [
+            "肾的位置与三层被膜"
+          ]
+        },
+        {
+          "chapter": "第5章 生殖系统",
+          "title": "精子排出通路与精索结构",
+          "summary": "能按睾丸、附睾、输精管与射精管的顺序说明精子排出通路，指出精索内主要结构的组成。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 2,
+          "minutes": 30,
+          "prereqs": []
+        },
+        {
+          "chapter": "第5章 生殖系统",
+          "title": "子宫的形态与固定装置",
+          "summary": "能说明子宫的分部与正常前倾前屈位，判断子宫阔韧带、圆韧带与主韧带对位置维持的作用。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5,
+          "minutes": 60,
+          "prereqs": []
+        },
+        {
+          "chapter": "第6章 脉管系统",
+          "title": "心的位置与心腔结构",
+          "summary": "能说明心在纵隔中的位置与四个心腔的分界，指出右心室与左心室壁厚度差异所依据的结构基础。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 7.5,
+          "minutes": 65,
+          "prereqs": []
+        },
+        {
+          "chapter": "第6章 脉管系统",
+          "title": "体循环与肺循环的路径",
+          "summary": "能按顺序复述体循环与肺循环的血管路径，判断左右心室收缩时血液流向与压力差之间的关系。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 8,
+          "minutes": 90,
+          "prereqs": [
+            "心的位置与心腔结构"
+          ]
+        },
+        {
+          "chapter": "第6章 脉管系统",
+          "title": "主动脉的分段与主要分支",
+          "summary": "能按升主动脉、主动脉弓与降主动脉分段说出主要分支，判断各段分支的供血区域与侧支循环。",
+          "importance": 2,
+          "difficulty": 3,
+          "weight": 6,
+          "minutes": 110,
+          "prereqs": [
+            "体循环与肺循环的路径"
+          ]
+        },
+        {
+          "chapter": "第7章 神经系统",
+          "title": "脊髓的位置与内部结构",
+          "summary": "能指出脊髓在椎管内的起止位置与两个膨大部，说明灰质前角、后角与侧角内神经元胞体的分布。",
+          "importance": 2,
+          "difficulty": 3,
+          "weight": 6,
+          "minutes": 85,
+          "prereqs": []
+        },
+        {
+          "chapter": "第7章 神经系统",
+          "title": "脑神经的数目与分布",
+          "summary": "能按序号说出十二对脑神经的名称与出脑部位，判断各对脑神经属于感觉性、运动性还是混合性。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 7.5,
+          "minutes": 100,
+          "prereqs": [
+            "脊髓的位置与内部结构"
+          ]
+        },
+        {
+          "chapter": "第7章 神经系统",
+          "title": "内囊的位置与传导束",
+          "summary": "能说明内囊位于尾状核、丘脑与豆状核之间，判断内囊损伤后对侧偏瘫与偏身感觉障碍的成因。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 8,
+          "minutes": 110,
+          "prereqs": [
+            "脊髓的位置与内部结构"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "生理学",
+      "points": [
+        {
+          "chapter": "第1章 细胞的基本功能",
+          "title": "细胞膜跨膜转运的方式",
+          "summary": "能区分单纯扩散、易化扩散与主动转运的驱动力，判断钠泵转运与通道转运在耗能和饱和上的差别。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 4,
+          "minutes": 50,
+          "prereqs": []
+        },
+        {
+          "chapter": "第1章 细胞的基本功能",
+          "title": "静息电位与动作电位",
+          "summary": "能说明静息电位由钾离子外流形成，判断动作电位去极与复极过程中钠通道和钾通道的开放顺序。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 8,
+          "minutes": 95,
+          "prereqs": [
+            "细胞膜跨膜转运的方式"
+          ]
+        },
+        {
+          "chapter": "第1章 细胞的基本功能",
+          "title": "局部电位与动作电位的区别",
+          "summary": "能比较局部电位与动作电位在幅度、传播与总和特性上的差别，判断等级性反应与全或无反应的界限。",
+          "importance": 2,
+          "difficulty": 3,
+          "weight": 4,
+          "minutes": 85,
+          "prereqs": [
+            "静息电位与动作电位"
+          ]
+        },
+        {
+          "chapter": "第2章 血液",
+          "title": "血浆渗透压的组成与作用",
+          "summary": "能说明晶体渗透压与胶体渗透压的形成物质，判断两者在维持细胞内外与血管内外水分分布中的作用。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 2,
+          "minutes": 30,
+          "prereqs": []
+        },
+        {
+          "chapter": "第2章 血液",
+          "title": "红细胞的生成与破坏",
+          "summary": "能说出红细胞生成所需的原料与成熟因子，说明红细胞在血液中的寿命以及破坏后的主要去路。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 2.5,
+          "minutes": 30,
+          "prereqs": []
+        },
+        {
+          "chapter": "第2章 血液",
+          "title": "血液凝固的基本过程",
+          "summary": "能按凝血酶原激活物形成、凝血酶形成与纤维蛋白形成三阶段说明凝血，判断内源与外源途径的启动条件。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 6.5,
+          "minutes": 85,
+          "prereqs": []
+        },
+        {
+          "chapter": "第3章 血液循环",
+          "title": "心动周期的时相划分",
+          "summary": "能按心房收缩、心室收缩与心室舒张划分心动周期各时相，判断瓣膜开闭与心室内压变化的对应关系。",
+          "importance": 2,
+          "difficulty": 3,
+          "weight": 7,
+          "minutes": 75,
+          "prereqs": []
+        },
+        {
+          "chapter": "第3章 血液循环",
+          "title": "心输出量的调节因素",
+          "summary": "能说明前负荷、后负荷与心肌收缩能力对每搏量的影响，判断心率改变时心输出量的增减方向。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 8,
+          "minutes": 90,
+          "prereqs": [
+            "心动周期的时相划分"
+          ]
+        },
+        {
+          "chapter": "第3章 血液循环",
+          "title": "动脉血压的形成与影响因素",
+          "summary": "能说明循环系统平均充盈压与外周阻力对动脉血压的作用，判断每搏量与心率变化时血压的升降。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 8,
+          "minutes": 100,
+          "prereqs": [
+            "心输出量的调节因素"
+          ]
+        },
+        {
+          "chapter": "第3章 血液循环",
+          "title": "微循环的三条通路",
+          "summary": "能指出直捷通路、迂回通路与动静脉短路的组成，说明各通路在物质交换与血流调节中的分工。",
+          "importance": 2,
+          "difficulty": 1,
+          "weight": 2.5,
+          "minutes": 35,
+          "prereqs": []
+        },
+        {
+          "chapter": "第4章 呼吸",
+          "title": "肺通气的动力与阻力",
+          "summary": "能说明呼吸肌收缩引起胸膜腔内压变化如何驱动肺通气，判断弹性阻力与气道阻力对通气量的影响。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 7.5,
+          "minutes": 65,
+          "prereqs": []
+        },
+        {
+          "chapter": "第4章 呼吸",
+          "title": "肺活量与时间肺活量",
+          "summary": "能说明肺活量与用力呼气量的测量条件，判断限制性与阻塞性通气障碍时各指标的变化方向。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 4.5,
+          "minutes": 50,
+          "prereqs": [
+            "肺通气的动力与阻力"
+          ]
+        },
+        {
+          "chapter": "第4章 呼吸",
+          "title": "气体交换的影响因素",
+          "summary": "能指出分压差、呼吸膜面积与厚度对气体交换的影响，判断通气与血流比值升高或降低时的后果。",
+          "importance": 1,
+          "difficulty": 2,
+          "weight": 4,
+          "minutes": 55,
+          "prereqs": [
+            "肺通气的动力与阻力"
+          ]
+        },
+        {
+          "chapter": "第5章 消化与吸收",
+          "title": "胃液的主要成分与作用",
+          "summary": "能说明盐酸、胃蛋白酶原与内因子的来源与作用，判断壁细胞受损后对铁与维生素吸收的影响。",
+          "importance": 3,
+          "difficulty": 1,
+          "weight": 6.5,
+          "minutes": 35,
+          "prereqs": []
+        },
+        {
+          "chapter": "第5章 消化与吸收",
+          "title": "胰液与胆汁的消化作用",
+          "summary": "能指出胰淀粉酶、胰脂肪酶与胆汁酸的消化对象，判断胰液或胆汁分泌不足时脂肪消化的改变。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 4,
+          "minutes": 50,
+          "prereqs": [
+            "胃液的主要成分与作用"
+          ]
+        },
+        {
+          "chapter": "第6章 尿的生成与排出",
+          "title": "肾小球滤过的影响因素",
+          "summary": "能说明有效滤过压的组成，判断肾血浆流量、滤过膜通透性与囊内压改变时滤过率的变化。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 8,
+          "minutes": 95,
+          "prereqs": []
+        },
+        {
+          "chapter": "第6章 尿的生成与排出",
+          "title": "肾小管重吸收的部位",
+          "summary": "能指出近端小管、髓袢与远端小管重吸收的主要物质，判断各段对水、钠与葡萄糖重吸收的差别。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 4.5,
+          "minutes": 70,
+          "prereqs": [
+            "肾小球滤过的影响因素"
+          ]
+        },
+        {
+          "chapter": "第7章 神经系统的功能",
+          "title": "突触传递与递质释放",
+          "summary": "能说明化学性突触传递的步骤与递质释放的钙依赖特征，判断兴奋性与抑制性突触后电位的极性。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 4.5,
+          "minutes": 60,
+          "prereqs": [
+            "静息电位与动作电位"
+          ]
+        },
+        {
+          "chapter": "第8章 内分泌",
+          "title": "甲状腺激素的生理作用",
+          "summary": "能说明甲状腺激素对代谢率与生长发育的作用，判断甲状腺功能亢进与减退时主要表现的差别。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 2,
+          "minutes": 35,
+          "prereqs": []
+        },
+        {
+          "chapter": "第8章 内分泌",
+          "title": "胰岛素的调节作用",
+          "summary": "能说明胰岛素对糖、脂肪与蛋白质代谢的影响，判断胰岛素分泌不足时血糖与尿糖出现的改变。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 2,
+          "minutes": 30,
+          "prereqs": []
+        }
+      ]
+    },
+    {
+      "name": "病理学和病理生理学",
+      "points": [
+        {
+          "chapter": "第1章 细胞和组织的适应与损伤",
+          "title": "萎缩的类型与形态改变",
+          "summary": "能区分生理性与病理性萎缩的常见类型，判断心肌与脑萎缩时器官体积和实质细胞数目的改变。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 2.5,
+          "minutes": 30,
+          "prereqs": []
+        },
+        {
+          "chapter": "第1章 细胞和组织的适应与损伤",
+          "title": "细胞水肿与脂肪变",
+          "summary": "能说明细胞水肿时钠钾泵功能与细胞内水钠的关系，判断脂肪变在肝细胞内形成的形态表现。",
+          "importance": 2,
+          "difficulty": 1,
+          "weight": 3,
+          "minutes": 35,
+          "prereqs": [
+            "萎缩的类型与形态改变"
+          ]
+        },
+        {
+          "chapter": "第1章 细胞和组织的适应与损伤",
+          "title": "坏死与凋亡的形态区别",
+          "summary": "能比较坏死与凋亡在细胞膜完整性、炎症反应与转归上的差别，判断凝固性与液化性坏死的好发部位。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 7.5,
+          "minutes": 60,
+          "prereqs": [
+            "细胞水肿与脂肪变"
+          ]
+        },
+        {
+          "chapter": "第2章 损伤的修复",
+          "title": "肉芽组织的成分与作用",
+          "summary": "能指出肉芽组织由新生毛细血管与成纤维细胞构成，说明其在创面修复与机化中的双重作用。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 4.5,
+          "minutes": 50,
+          "prereqs": []
+        },
+        {
+          "chapter": "第2章 损伤的修复",
+          "title": "创伤愈合的类型与影响因素",
+          "summary": "能比较一期愈合与二期愈合在创口条件与瘢痕大小上的差别，判断影响骨折愈合的主要局部因素。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 3,
+          "minutes": 35,
+          "prereqs": [
+            "肉芽组织的成分与作用"
+          ]
+        },
+        {
+          "chapter": "第3章 局部血液循环障碍",
+          "title": "淤血的后果与常见部位",
+          "summary": "能说明静脉回流受阻后局部淤血的形态改变，判断肺淤血与肝淤血时出现的特征性细胞与结构。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 3,
+          "minutes": 35,
+          "prereqs": []
+        },
+        {
+          "chapter": "第3章 局部血液循环障碍",
+          "title": "血栓形成的过程与类型",
+          "summary": "能按血小板黏附、血液凝固与血栓机化说明形成过程，判断白色、混合与红色血栓的好发部位。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 7.5,
+          "minutes": 65,
+          "prereqs": []
+        },
+        {
+          "chapter": "第3章 局部血液循环障碍",
+          "title": "栓塞的类型与后果",
+          "summary": "能区分血栓栓塞、脂肪栓塞与气体栓塞的来源，判断下肢深静脉血栓脱落后栓塞的常见部位。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 4.5,
+          "minutes": 50,
+          "prereqs": [
+            "血栓形成的过程与类型"
+          ]
+        },
+        {
+          "chapter": "第4章 炎症",
+          "title": "炎症的基本病理变化",
+          "summary": "能说明变质、渗出与增生三种基本变化的先后关系，判断急性炎症以渗出为主时的局部表现。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 7.5,
+          "minutes": 60,
+          "prereqs": []
+        },
+        {
+          "chapter": "第4章 炎症",
+          "title": "炎细胞的种类与功能",
+          "summary": "能指出中性粒细胞、巨噬细胞与淋巴细胞的主要功能，判断不同炎症类型中浸润细胞的组成差异。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 3,
+          "minutes": 35,
+          "prereqs": [
+            "炎症的基本病理变化"
+          ]
+        },
+        {
+          "chapter": "第4章 炎症",
+          "title": "渗出液与漏出液的鉴别",
+          "summary": "能按蛋白质含量与细胞数目比较渗出液与漏出液，判断炎症性与非炎症性积液在性质上的区别。",
+          "importance": 2,
+          "difficulty": 3,
+          "weight": 5,
+          "minutes": 80,
+          "prereqs": [
+            "炎症的基本病理变化"
+          ]
+        },
+        {
+          "chapter": "第5章 肿瘤",
+          "title": "肿瘤的异型性表现",
+          "summary": "能说明肿瘤组织在细胞形态与排列上的异型性表现，判断分化程度与异型性、恶性程度的关系。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 8,
+          "minutes": 95,
+          "prereqs": []
+        },
+        {
+          "chapter": "第5章 肿瘤",
+          "title": "肿瘤的转移途径与规律",
+          "summary": "能指出淋巴道、血道与种植性转移的路径与常见瘤种，判断癌与肉瘤在早期转移途径上的差别。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 4.5,
+          "minutes": 55,
+          "prereqs": [
+            "肿瘤的异型性表现"
+          ]
+        },
+        {
+          "chapter": "第5章 肿瘤",
+          "title": "癌与肉瘤的鉴别要点",
+          "summary": "能按组织来源、转移途径与镜下结构比较癌与肉瘤，判断给定形态描述所指向的肿瘤类型。",
+          "importance": 2,
+          "difficulty": 3,
+          "weight": 5,
+          "minutes": 85,
+          "prereqs": [
+            "肿瘤的异型性表现"
+          ]
+        },
+        {
+          "chapter": "第6章 水电解质代谢紊乱",
+          "title": "水钠代谢紊乱的类型",
+          "summary": "能区分低渗性、等渗性与高渗性脱水的成因，判断各型脱水时细胞内外液容量与渗透压的改变。",
+          "importance": 2,
+          "difficulty": 1,
+          "weight": 3.5,
+          "minutes": 40,
+          "prereqs": []
+        },
+        {
+          "chapter": "第7章 酸碱平衡紊乱",
+          "title": "代谢性酸中毒的代偿",
+          "summary": "能说明固定酸增多时血液缓冲、肺通气增强与肾排酸保碱的代偿顺序，判断血气指标的改变方向。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 7.5,
+          "minutes": 95,
+          "prereqs": [
+            "水钠代谢紊乱的类型"
+          ]
+        },
+        {
+          "chapter": "第8章 缺氧",
+          "title": "缺氧的类型与血氧指标",
+          "summary": "能按低张性、血液性、循环性与组织性说明缺氧成因，判断各型缺氧时动脉血氧分压与氧含量的变化。",
+          "importance": 2,
+          "difficulty": 3,
+          "weight": 5,
+          "minutes": 85,
+          "prereqs": []
+        },
+        {
+          "chapter": "第9章 休克",
+          "title": "休克的分期与微循环改变",
+          "summary": "能按微循环缺血、淤血与衰竭三期说明休克进展，判断各期血压、尿量与皮肤温度的变化特点。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 8,
+          "minutes": 110,
+          "prereqs": []
+        },
+        {
+          "chapter": "第9章 休克",
+          "title": "弥散性血管内凝血的机制",
+          "summary": "能说明凝血系统激活与微血栓形成如何消耗凝血因子，判断出血倾向与器官功能障碍并存的原因。",
+          "importance": 2,
+          "difficulty": 3,
+          "weight": 5,
+          "minutes": 80,
+          "prereqs": [
+            "血栓形成的过程与类型"
+          ]
+        },
+        {
+          "chapter": "第8章 缺氧",
+          "title": "发热的时相与热代谢",
+          "summary": "能按体温上升、高温持续与体温下降三期说明产热与散热的关系，判断各期皮肤血管与寒战表现。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 2.5,
+          "minutes": 30,
+          "prereqs": []
+        }
+      ]
+    },
+    {
+      "name": "基础护理学",
+      "points": [
+        {
+          "chapter": "第1章 环境与床单位管理",
+          "title": "铺备用床的操作要点",
+          "summary": "能按铺床顺序说明备用床与暂空床在用品摆放上的差别，判断床单位整洁、平整与安全的基本要求。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 2,
+          "minutes": 25,
+          "prereqs": []
+        },
+        {
+          "chapter": "第1章 环境与床单位管理",
+          "title": "病人床单位的安全管理",
+          "summary": "能说出床单位物品摆放与呼叫器放置的具体要求，判断卧床病人发生坠床与管路滑脱的常见隐患。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 2,
+          "minutes": 25,
+          "prereqs": [
+            "铺备用床的操作要点"
+          ]
+        },
+        {
+          "chapter": "第2章 舒适与安全护理",
+          "title": "常用卧位的适用范围",
+          "summary": "能区分去枕仰卧位、半坐卧位与头低足高位，判断休克、昏迷与腹部手术后病人应采取的体位。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 7.5,
+          "minutes": 55,
+          "prereqs": []
+        },
+        {
+          "chapter": "第2章 舒适与安全护理",
+          "title": "压疮的分期与护理",
+          "summary": "能按淤血红润期、炎性浸润期与溃疡期说明压疮进展，判断各期皮肤表现与减压护理的要点。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 7.5,
+          "minutes": 65,
+          "prereqs": [
+            "常用卧位的适用范围"
+          ]
+        },
+        {
+          "chapter": "第2章 舒适与安全护理",
+          "title": "保护具的使用与约束护理",
+          "summary": "能说明约束带固定的部位与松紧度要求，判断使用期间需要观察的末梢循环、皮肤与肢体位置。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 2,
+          "minutes": 25,
+          "prereqs": []
+        },
+        {
+          "chapter": "第3章 生命体征的观察与护理",
+          "title": "体温的测量与异常判断",
+          "summary": "能比较腋温、口温与肛温的测量时间及正常范围，判断稽留热与弛张热在热型曲线上的特点。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 4.5,
+          "minutes": 55,
+          "prereqs": []
+        },
+        {
+          "chapter": "第3章 生命体征的观察与护理",
+          "title": "脉搏与呼吸的测量要点",
+          "summary": "能说明脉搏测量的部位与计数时间，判断脉搏短绌时需由两人同时测量心率与脉率的情形。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 2.5,
+          "minutes": 30,
+          "prereqs": []
+        },
+        {
+          "chapter": "第3章 生命体征的观察与护理",
+          "title": "血压测量的规范操作",
+          "summary": "能按袖带下缘位置、放气速度与复测间隔说明测量条件，判断血压偏高或偏低的常见测量误差。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 8,
+          "minutes": 80,
+          "prereqs": [
+            "脉搏与呼吸的测量要点"
+          ]
+        },
+        {
+          "chapter": "第4章 冷热疗法",
+          "title": "冷疗与热疗的禁忌证",
+          "summary": "能指出冷疗禁用于组织破损与循环障碍的部位，判断热疗在急腹症与软组织损伤早期的禁忌。",
+          "importance": 2,
+          "difficulty": 3,
+          "weight": 4.5,
+          "minutes": 75,
+          "prereqs": []
+        },
+        {
+          "chapter": "第5章 饮食与营养",
+          "title": "医院基本饮食与治疗饮食",
+          "summary": "能区分普食、软食、半流质与流质的适用范围，判断低盐、低脂与糖尿病饮食的配制要点。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 2.5,
+          "minutes": 35,
+          "prereqs": []
+        },
+        {
+          "chapter": "第5章 饮食与营养",
+          "title": "鼻饲法的操作与护理",
+          "summary": "能按插管长度与位置确认说明鼻饲流程，判断喂食前后需冲管、抬高床头与观察反流的原因。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 8,
+          "minutes": 95,
+          "prereqs": [
+            "医院基本饮食与治疗饮食"
+          ]
+        },
+        {
+          "chapter": "第6章 排泄护理",
+          "title": "导尿术的操作步骤",
+          "summary": "能按消毒顺序、插管深度与固定方法说明导尿流程，判断留置导尿时预防感染的关键环节。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 9,
+          "minutes": 100,
+          "prereqs": []
+        },
+        {
+          "chapter": "第6章 排泄护理",
+          "title": "灌肠的种类与操作要点",
+          "summary": "能比较大量不保留灌肠与保留灌肠的液量与体位，判断灌肠时液面高度与插管深度的要求。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 4.5,
+          "minutes": 60,
+          "prereqs": [
+            "导尿术的操作步骤"
+          ]
+        },
+        {
+          "chapter": "第7章 药物治疗与给药",
+          "title": "口服给药的注意事项",
+          "summary": "能说明发药时查对的内容与服药后的观察要点，判断缓释片、肠溶片不可碾碎服用的原因。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 2.5,
+          "minutes": 35,
+          "prereqs": []
+        },
+        {
+          "chapter": "第7章 药物治疗与给药",
+          "title": "注射给药的基本规则",
+          "summary": "能按三查七对说明注射前的核对内容，判断药液抽吸、排气与进针角度在不同注射法中的差别。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 4.5,
+          "minutes": 65,
+          "prereqs": [
+            "口服给药的注意事项"
+          ]
+        },
+        {
+          "chapter": "第7章 药物治疗与给药",
+          "title": "皮内与肌内注射的部位选择",
+          "summary": "能指出前臂掌侧下段与臀大肌十字法的准确定位，判断各注射法进针角度与可注入药液量的限制。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 4.5,
+          "minutes": 60,
+          "prereqs": [
+            "注射给药的基本规则"
+          ]
+        },
+        {
+          "chapter": "第8章 静脉输液与输血",
+          "title": "静脉输液的速度调节",
+          "summary": "能按年龄、病情与药物性质说明滴速调整依据，判断心功能不全与颅内压增高时滴速的限制。",
+          "importance": 2,
+          "difficulty": 3,
+          "weight": 5,
+          "minutes": 75,
+          "prereqs": [
+            "注射给药的基本规则"
+          ]
+        },
+        {
+          "chapter": "第8章 静脉输液与输血",
+          "title": "输液反应的识别与处理",
+          "summary": "能说明发热反应与急性肺水肿的典型表现，判断出现胸闷、气促与泡沫痰时应采取的措施。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 9,
+          "minutes": 95,
+          "prereqs": [
+            "静脉输液的速度调节"
+          ]
+        },
+        {
+          "chapter": "第9章 标本采集",
+          "title": "血标本采集的顺序与要点",
+          "summary": "能说明多管采血时各管的注入顺序，判断凝血标本的采集量与混匀方式对检验结果的影响。",
+          "importance": 2,
+          "difficulty": 3,
+          "weight": 5,
+          "minutes": 80,
+          "prereqs": []
+        },
+        {
+          "chapter": "第10章 危重病人的护理",
+          "title": "危重病人的病情观察",
+          "summary": "能按意识、瞳孔与生命体征说明观察内容，判断瞳孔散大或双侧不等大所提示的病情变化。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5,
+          "minutes": 60,
+          "prereqs": []
+        }
+      ]
+    }
+  ]
+}

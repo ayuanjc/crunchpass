@@ -1,0 +1,437 @@
+{
+  "college": "音乐舞蹈学院",
+  "major": "学前教育",
+  "batch": 3,
+  "courses": [
+    {
+      "name": "儿童艺术教育与活动指导",
+      "points": [
+        {
+          "chapter": "第1章 学前儿童艺术教育概述",
+          "title": "艺术教育的美感启蒙价值",
+          "summary": "能说明艺术教育在感受美与表现美上的启蒙价值，判断把艺术活动办成技能训练班的做法及其偏差。",
+          "importance": 2,
+          "difficulty": 1,
+          "weight": 4.8,
+          "minutes": 26,
+          "prereqs": []
+        },
+        {
+          "chapter": "第1章 学前儿童艺术教育概述",
+          "title": "艺术教育的目标取向",
+          "summary": "能说明感受欣赏与表现创造的双重目标，判断活动目标是否偏重模仿结果而忽略情感体验。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 7.1,
+          "minutes": 46,
+          "prereqs": [
+            "艺术教育的美感启蒙价值"
+          ]
+        },
+        {
+          "chapter": "第1章 学前儿童艺术教育概述",
+          "title": "艺术活动中教师的角色",
+          "summary": "能说明教师在示范、支持与欣赏上的分寸，判断教师的干预是否替代了幼儿自己的表达与选择。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 4.8,
+          "minutes": 52,
+          "prereqs": []
+        },
+        {
+          "chapter": "第2章 学前儿童音乐能力的发展",
+          "title": "幼儿音乐感知的特点",
+          "summary": "能说明幼儿对节奏、旋律与音高的感知特点，判断所选材料在音域、节奏与速度上是否适宜。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 7.1,
+          "minutes": 58,
+          "prereqs": []
+        },
+        {
+          "chapter": "第2章 学前儿童音乐能力的发展",
+          "title": "音乐能力的年龄表现",
+          "summary": "能列举各年龄段在唱歌、律动与辨音上的典型表现，判断活动要求与幼儿实际水平是否超前。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 2.9,
+          "minutes": 30,
+          "prereqs": [
+            "幼儿音乐感知的特点"
+          ]
+        },
+        {
+          "chapter": "第3章 歌唱活动的设计与指导",
+          "title": "歌唱活动的选材要求",
+          "summary": "能按音域、节奏与歌词内容选择歌曲，判断所选歌曲是否适合幼儿的嗓音条件与理解水平。",
+          "importance": 1,
+          "difficulty": 2,
+          "weight": 2.9,
+          "minutes": 62,
+          "prereqs": [
+            "音乐能力的年龄表现"
+          ]
+        },
+        {
+          "chapter": "第3章 歌唱活动的设计与指导",
+          "title": "歌唱中的音准与呼吸指导",
+          "summary": "能说明轻声唱、自然呼吸与起唱配合的指导方法，依据演唱表现判断音准问题的具体成因。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 7.1,
+          "minutes": 76,
+          "prereqs": [
+            "歌唱活动的选材要求"
+          ]
+        },
+        {
+          "chapter": "第3章 歌唱活动的设计与指导",
+          "title": "歌唱活动的组织形式",
+          "summary": "能说明集体、小组与个别演唱的组织方式，判断形式选择是否真正服务于当次学习目标与人数。",
+          "importance": 1,
+          "difficulty": 2,
+          "weight": 2.8,
+          "minutes": 46,
+          "prereqs": []
+        },
+        {
+          "chapter": "第4章 韵律与打击乐活动",
+          "title": "律动与舞蹈动作的创编",
+          "summary": "能依据音乐性质创编简单动作，判断动作编排与节拍、乐句和情绪之间是否协调一致、便于记忆。",
+          "importance": 2,
+          "difficulty": 3,
+          "weight": 4.8,
+          "minutes": 86,
+          "prereqs": [
+            "幼儿音乐感知的特点"
+          ]
+        },
+        {
+          "chapter": "第4章 韵律与打击乐活动",
+          "title": "打击乐活动的组织",
+          "summary": "能说明乐器选择、声部配合与指挥提示的做法，判断演奏中的节奏与音量问题及其调整办法。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 7.1,
+          "minutes": 52,
+          "prereqs": [
+            "律动与舞蹈动作的创编"
+          ]
+        },
+        {
+          "chapter": "第4章 韵律与打击乐活动",
+          "title": "音乐游戏的设计与规则",
+          "summary": "能设计融合听辨与动作的音乐游戏，判断游戏规则是否清晰、有趣且留出幼儿游走的空间。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 4.8,
+          "minutes": 58,
+          "prereqs": []
+        },
+        {
+          "chapter": "第5章 音乐欣赏活动的组织",
+          "title": "音乐欣赏作品的选择",
+          "summary": "能按形象鲜明、篇幅适中的标准选择欣赏作品，判断作品难度与幼儿已有经验、注意力是否匹配。",
+          "importance": 1,
+          "difficulty": 2,
+          "weight": 2.8,
+          "minutes": 62,
+          "prereqs": []
+        },
+        {
+          "chapter": "第5章 音乐欣赏活动的组织",
+          "title": "欣赏活动中的感受表达",
+          "summary": "能引导幼儿用动作、语言与图画表达感受，依据表达判断欣赏是否停留在听而不感的层面。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 7.1,
+          "minutes": 96,
+          "prereqs": [
+            "音乐欣赏作品的选择"
+          ]
+        },
+        {
+          "chapter": "第6章 学前儿童美术能力的发展",
+          "title": "幼儿绘画发展阶段",
+          "summary": "能区分涂鸦期、象征期与图式期的表现特征，判断一幅作品所属的发展阶段并说明判断依据。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 4.8,
+          "minutes": 46,
+          "prereqs": []
+        },
+        {
+          "chapter": "第6章 学前儿童美术能力的发展",
+          "title": "幼儿绘画中的色彩与造型",
+          "summary": "能说明幼儿用色与造型的特点，判断以像不像作为评价标准所造成的误导，以及由此带来的消极影响。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 4.8,
+          "minutes": 52,
+          "prereqs": [
+            "幼儿绘画发展阶段"
+          ]
+        },
+        {
+          "chapter": "第7章 绘画与手工活动的指导",
+          "title": "绘画活动的材料与技法",
+          "summary": "能说明蜡笔、水粉与综合材料的用法，判断材料提供是否限制了幼儿的表现方式与想象空间。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 4.8,
+          "minutes": 58,
+          "prereqs": []
+        },
+        {
+          "chapter": "第7章 绘画与手工活动的指导",
+          "title": "手工活动的类型与指导",
+          "summary": "能区分折纸、泥塑与废旧材料制作的要求，判断技能示范是否过度而挤占了幼儿自己的尝试。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 4.8,
+          "minutes": 62,
+          "prereqs": []
+        },
+        {
+          "chapter": "第7章 绘画与手工活动的指导",
+          "title": "艺术活动中的安全教育",
+          "summary": "能识别剪刀、颜料与细小材料带来的风险，判断工具存放、使用规则与卫生要求是否到位。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 2.8,
+          "minutes": 33,
+          "prereqs": []
+        },
+        {
+          "chapter": "第8章 美术欣赏与艺术整合",
+          "title": "美术欣赏活动的组织",
+          "summary": "能选择适合的名作与民间艺术作品并组织欣赏，判断提问是否指向形式要素与幼儿的情感感受。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 4.8,
+          "minutes": 46,
+          "prereqs": [
+            "幼儿绘画中的色彩与造型"
+          ]
+        },
+        {
+          "chapter": "第8章 美术欣赏与艺术整合",
+          "title": "艺术领域的整合设计",
+          "summary": "能把音乐、美术与戏剧表演整合为一个主题，判断整合是否保住了各领域的核心经验与特征。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 7.1,
+          "minutes": 72,
+          "prereqs": [
+            "美术欣赏活动的组织"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "儿童社会教育与活动指导",
+      "points": [
+        {
+          "chapter": "第1章 学前儿童社会性发展概述",
+          "title": "社会性发展的含义",
+          "summary": "能说明社会性发展包含社会认知、情感与行为三个侧面，判断某一具体表现属于哪一方面。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 3.3,
+          "minutes": 26,
+          "prereqs": []
+        },
+        {
+          "chapter": "第1章 学前儿童社会性发展概述",
+          "title": "社会性发展的影响因素",
+          "summary": "能归纳家庭教养、同伴关系与园所环境的影响，判断具体案例中起主要作用的影响因素与依据。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 8.1,
+          "minutes": 46,
+          "prereqs": [
+            "社会性发展的含义"
+          ]
+        },
+        {
+          "chapter": "第1章 学前儿童社会性发展概述",
+          "title": "社会化与个性化的关系",
+          "summary": "能说明社会化与个性化相互依存的道理，依据教育做法判断是否压制了幼儿的个体差异与选择。",
+          "importance": 2,
+          "difficulty": 3,
+          "weight": 5.4,
+          "minutes": 76,
+          "prereqs": [
+            "社会性发展的影响因素"
+          ]
+        },
+        {
+          "chapter": "第2章 社会教育的目标与内容",
+          "title": "社会教育的目标结构",
+          "summary": "能按自我意识、人际交往与社会适应梳理目标，判断目标结构是否完整且与年龄特点相符。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 8.1,
+          "minutes": 52,
+          "prereqs": []
+        },
+        {
+          "chapter": "第2章 社会教育的目标与内容",
+          "title": "社会教育内容的生活化",
+          "summary": "能说明内容应来自入园、进餐与同伴交往等真实情境，判断所选内容是否脱离幼儿的生活经验。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5.4,
+          "minutes": 58,
+          "prereqs": [
+            "社会教育的目标结构"
+          ]
+        },
+        {
+          "chapter": "第2章 社会教育的目标与内容",
+          "title": "社会领域的渗透途径",
+          "summary": "能说明集体活动、游戏与日常环节的渗透方式，判断渗透是否流于形式而缺少真实体验的机会。",
+          "importance": 1,
+          "difficulty": 2,
+          "weight": 3.3,
+          "minutes": 62,
+          "prereqs": []
+        },
+        {
+          "chapter": "第3章 自我意识与自我调控",
+          "title": "自我认识与自我评价",
+          "summary": "能说明幼儿自我评价依赖成人评价的特点，判断教师评价语言对幼儿自我认识的具体影响。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 8.1,
+          "minutes": 46,
+          "prereqs": [
+            "社会教育的目标结构"
+          ]
+        },
+        {
+          "chapter": "第3章 自我意识与自我调控",
+          "title": "自我控制能力的发展",
+          "summary": "能说明延迟满足与规则遵守的发展过程，依据实验情境与日常表现判断幼儿自我控制水平的差异。",
+          "importance": 2,
+          "difficulty": 3,
+          "weight": 5.4,
+          "minutes": 86,
+          "prereqs": [
+            "自我认识与自我评价"
+          ]
+        },
+        {
+          "chapter": "第3章 自我意识与自我调控",
+          "title": "自信心与主动性的培养",
+          "summary": "能说明成功体验与自主选择对自信心的作用，判断成人包办、催促或否定评价带来的后果。",
+          "importance": 1,
+          "difficulty": 2,
+          "weight": 3.3,
+          "minutes": 52,
+          "prereqs": []
+        },
+        {
+          "chapter": "第4章 情绪情感与社会适应",
+          "title": "情绪理解与共情能力",
+          "summary": "能说明识别他人情绪与共情的表现，判断活动中情绪理解是否只停留在给情绪命名的层面。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5.4,
+          "minutes": 58,
+          "prereqs": []
+        },
+        {
+          "chapter": "第4章 情绪情感与社会适应",
+          "title": "入园适应与社会性退缩",
+          "summary": "能识别退缩、哭闹与攻击等适应问题，判断教师的接纳与陪伴是否有效缓解了幼儿的入园焦虑。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5.4,
+          "minutes": 62,
+          "prereqs": [
+            "情绪理解与共情能力"
+          ]
+        },
+        {
+          "chapter": "第5章 同伴交往与亲社会行为",
+          "title": "同伴关系的类型辨析",
+          "summary": "能区分受欢迎、被忽视与被拒绝的同伴地位，判断观察资料所反映的交往状况与形成原因。",
+          "importance": 1,
+          "difficulty": 2,
+          "weight": 3.2,
+          "minutes": 46,
+          "prereqs": []
+        },
+        {
+          "chapter": "第5章 同伴交往与亲社会行为",
+          "title": "亲社会行为的培养",
+          "summary": "能说明分享、合作与助人行为的发生条件，依据情境设计培养方案并判断方案是否可行有效。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 8.1,
+          "minutes": 96,
+          "prereqs": [
+            "同伴关系的类型辨析"
+          ]
+        },
+        {
+          "chapter": "第5章 同伴交往与亲社会行为",
+          "title": "同伴冲突的解决与协商",
+          "summary": "能说明同伴冲突的常见起因与协商步骤，依据现场判断教师介入是否替代了幼儿的自主解决。",
+          "importance": 2,
+          "difficulty": 3,
+          "weight": 5.4,
+          "minutes": 72,
+          "prereqs": [
+            "同伴关系的类型辨析"
+          ]
+        },
+        {
+          "chapter": "第6章 社会规则与行为规范",
+          "title": "幼儿规则意识的形成",
+          "summary": "能说明规则由外部要求转化为自觉遵守的过程，判断规则制定是否让幼儿参与并理解理由。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5.4,
+          "minutes": 52,
+          "prereqs": []
+        },
+        {
+          "chapter": "第6章 社会规则与行为规范",
+          "title": "社会行为规范的养成",
+          "summary": "能列举礼貌用语、轮流等待与收拾整理等规范要求，判断日常强化是否一致、要求是否合理。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 3.2,
+          "minutes": 30,
+          "prereqs": [
+            "幼儿规则意识的形成"
+          ]
+        },
+        {
+          "chapter": "第7章 社会教育活动的设计与评价",
+          "title": "社会教育活动的设计",
+          "summary": "能围绕社会性目标设计情境体验与角色扮演活动，判断活动环节是否支持真实而非表演式的体验。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 8.1,
+          "minutes": 76,
+          "prereqs": [
+            "亲社会行为的培养"
+          ]
+        },
+        {
+          "chapter": "第7章 社会教育活动的设计与评价",
+          "title": "社会性发展的观察评价",
+          "summary": "能运用轶事记录与情境观察收集证据，判断评价结论是否建立在多次观察与多方信息之上。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5.4,
+          "minutes": 58,
+          "prereqs": []
+        }
+      ]
+    }
+  ]
+}

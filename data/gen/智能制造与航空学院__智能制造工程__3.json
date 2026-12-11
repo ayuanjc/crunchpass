@@ -1,0 +1,603 @@
+{
+  "college": "智能制造与航空学院",
+  "major": "智能制造工程",
+  "batch": 3,
+  "courses": [
+    {
+      "name": "智能物联网技术及应用",
+      "points": [
+        {
+          "chapter": "第1章 物联网体系架构与感知技术",
+          "title": "物联网分层架构与功能划分",
+          "summary": "能说明感知层、网络层与应用层各自承担的职责，判断一个具体应用场景中各层功能应当归属哪一层。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5.8,
+          "minutes": 50,
+          "prereqs": []
+        },
+        {
+          "chapter": "第1章 物联网体系架构与感知技术",
+          "title": "感知节点的构成与资源约束",
+          "summary": "能说明节点在尺寸、功耗与通信能力上的限制，判断电池供电节点的设计需要在哪些指标之间取舍。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 4.2,
+          "minutes": 30,
+          "prereqs": []
+        },
+        {
+          "chapter": "第1章 物联网体系架构与感知技术",
+          "title": "常用传感器的感知量测量",
+          "summary": "能列举温湿度、光照与位移等常用感知量的测量方式，判断传感器输出信号需要经过何种处理环节。",
+          "importance": 2,
+          "difficulty": 1,
+          "weight": 5.6,
+          "minutes": 30,
+          "prereqs": []
+        },
+        {
+          "chapter": "第1章 物联网体系架构与感知技术",
+          "title": "信号的采样与量化编码",
+          "summary": "能说明采样、量化与编码三个环节的先后顺序，判断采样率与量化位数不足造成的信号失真程度。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 7.7,
+          "minutes": 80,
+          "prereqs": [
+            "常用传感器的感知量测量"
+          ]
+        },
+        {
+          "chapter": "第2章 无线通信与组网技术",
+          "title": "短距无线与低功耗广域网",
+          "summary": "能按传输距离与功耗要求选择通信方式，判断某类场景应当选短距无线还是低功耗广域网技术。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5.8,
+          "minutes": 55,
+          "prereqs": []
+        },
+        {
+          "chapter": "第2章 无线通信与组网技术",
+          "title": "星型网状与树型组网拓扑",
+          "summary": "能说明星型、网状与树型网络的组网特点，判断节点数量增多时路径变化对网络可靠性的影响。",
+          "importance": 1,
+          "difficulty": 2,
+          "weight": 4.4,
+          "minutes": 50,
+          "prereqs": [
+            "短距无线与低功耗广域网"
+          ]
+        },
+        {
+          "chapter": "第2章 无线通信与组网技术",
+          "title": "低功耗无线网络的介质访问",
+          "summary": "能说明低功耗无线网络的帧结构与重传机制，判断确认与重传对节点功耗和实时性的具体影响。",
+          "importance": 2,
+          "difficulty": 3,
+          "weight": 6.3,
+          "minutes": 85,
+          "prereqs": []
+        },
+        {
+          "chapter": "第3章 网关与边缘计算",
+          "title": "消息中间件与发布订阅模式",
+          "summary": "能区分发布订阅与请求响应两种交互方式，判断设备规模增大时消息中间件起到的解耦作用。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 7.2,
+          "minutes": 55,
+          "prereqs": []
+        },
+        {
+          "chapter": "第3章 网关与边缘计算",
+          "title": "物联网网关的协议转换功能",
+          "summary": "能说明网关在协议转换与数据汇聚中的作用，判断网关选型需要考虑的接口数量与实时性要求。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 7.7,
+          "minutes": 85,
+          "prereqs": [
+            "短距无线与低功耗广域网"
+          ]
+        },
+        {
+          "chapter": "第3章 网关与边缘计算",
+          "title": "边缘计算与云端的分工",
+          "summary": "能说明本地预处理与云端分析的分工依据，判断带宽与延迟受限时应当把计算任务放在哪一端。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 7.6,
+          "minutes": 85,
+          "prereqs": [
+            "物联网网关的协议转换功能"
+          ]
+        },
+        {
+          "chapter": "第4章 物联网平台与数据管理",
+          "title": "设备数据的存储与组织方式",
+          "summary": "能比较关系数据库、时序数据库与对象存储在数据模型上的差别，判断设备数据的合适存储方式。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5.8,
+          "minutes": 55,
+          "prereqs": [
+            "信号的采样与量化编码"
+          ]
+        },
+        {
+          "chapter": "第4章 物联网平台与数据管理",
+          "title": "设备接入与数据上报流程",
+          "summary": "能说明设备接入平台后完成注册、鉴权与数据上报的完整流程，判断接入失败时的排查顺序。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 7.2,
+          "minutes": 50,
+          "prereqs": [
+            "物联网网关的协议转换功能"
+          ]
+        },
+        {
+          "chapter": "第5章 安全防护与设备接入",
+          "title": "设备身份认证与传输加密",
+          "summary": "能说明设备身份认证与传输加密各自的作用，判断明文传输与弱口令给系统带来的具体风险。",
+          "importance": 2,
+          "difficulty": 1,
+          "weight": 5.6,
+          "minutes": 25,
+          "prereqs": []
+        },
+        {
+          "chapter": "第6章 典型物联网应用系统设计",
+          "title": "温度监测系统的方案设计",
+          "summary": "能按温度监测场景画出感知、传输与应用三层的设备与数据流，判断方案中存在的单点隐患。",
+          "importance": 1,
+          "difficulty": 3,
+          "weight": 4.9,
+          "minutes": 85,
+          "prereqs": [
+            "边缘计算与云端的分工",
+            "设备接入与数据上报流程"
+          ]
+        },
+        {
+          "chapter": "第6章 典型物联网应用系统设计",
+          "title": "规则配置与告警判定",
+          "summary": "能说明物联网平台上规则与告警的配置方式，判断阈值设置不合理造成的漏报与频繁误报现象。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 4.2,
+          "minutes": 30,
+          "prereqs": []
+        },
+        {
+          "chapter": "第7章 部署运维与实践",
+          "title": "边缘节点断网时的本地联动",
+          "summary": "能说明边缘节点承担的数据过滤与本地联动功能，判断断网时本地控制能否继续维持设备运行。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5.8,
+          "minutes": 55,
+          "prereqs": [
+            "边缘计算与云端的分工"
+          ]
+        },
+        {
+          "chapter": "第7章 部署运维与实践",
+          "title": "物联网系统的实施步骤",
+          "summary": "能按需求分析、设备选型与联调划分实施步骤，判断联调阶段发现的问题应当归属哪一层。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 4.2,
+          "minutes": 30,
+          "prereqs": [
+            "设备接入与数据上报流程"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "航空制造技术",
+      "points": [
+        {
+          "chapter": "第1章 航空产品制造概述",
+          "title": "航空产品的结构特点与要求",
+          "summary": "能按零件类别说明航空产品的结构特点与制造要求，判断不同材料对成形工艺选择的约束条件。",
+          "importance": 2,
+          "difficulty": 1,
+          "weight": 5.6,
+          "minutes": 25,
+          "prereqs": []
+        },
+        {
+          "chapter": "第2章 航空结构件切削加工",
+          "title": "难加工材料的切削特性",
+          "summary": "能区分铝合金、钛合金与复合材料的切削加工特性，判断刀具与参数选择时需要规避的问题。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 7.3,
+          "minutes": 55,
+          "prereqs": []
+        },
+        {
+          "chapter": "第2章 航空结构件切削加工",
+          "title": "薄壁件的变形与颤振控制",
+          "summary": "能说明薄壁件加工中变形与颤振的产生原因，判断装夹方式与走刀路径对尺寸精度的具体影响。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 7.7,
+          "minutes": 85,
+          "prereqs": [
+            "难加工材料的切削特性"
+          ]
+        },
+        {
+          "chapter": "第3章 复合材料构件制造",
+          "title": "复合材料构件的铺层设计",
+          "summary": "能说明铺层顺序与纤维方向对层合板性能的影响，判断铺层设计改变后力学性能的变化趋势。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 7.3,
+          "minutes": 55,
+          "prereqs": [
+            "难加工材料的切削特性"
+          ]
+        },
+        {
+          "chapter": "第3章 复合材料构件制造",
+          "title": "复合材料成形工艺的选择",
+          "summary": "能比较模压、热压罐与自动铺放三种成形方式的适用条件，判断构件尺寸与批量对工艺的制约。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 7.7,
+          "minutes": 85,
+          "prereqs": [
+            "复合材料构件的铺层设计"
+          ]
+        },
+        {
+          "chapter": "第3章 复合材料构件制造",
+          "title": "胶接装配的工艺与质量",
+          "summary": "能说明蜂窝、蒙皮与长桁的胶接装配过程，判断表面处理与固化参数对连接强度的影响程度。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5.9,
+          "minutes": 60,
+          "prereqs": []
+        },
+        {
+          "chapter": "第4章 连接与装配技术",
+          "title": "制孔质量与缺陷判定",
+          "summary": "能说明钻孔质量对连接件疲劳寿命的影响，判断毛刺、分层等缺陷的检测方式与判定依据。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5.9,
+          "minutes": 55,
+          "prereqs": [
+            "难加工材料的切削特性"
+          ]
+        },
+        {
+          "chapter": "第4章 连接与装配技术",
+          "title": "铆接与螺接的连接方式选择",
+          "summary": "能说明铆接与螺接在承载能力与拆卸性上的差别，判断不同结构部位应当选用的连接方式。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 4.2,
+          "minutes": 30,
+          "prereqs": []
+        },
+        {
+          "chapter": "第5章 飞机装配与对接",
+          "title": "装配定位基准的选择",
+          "summary": "能说明装配定位基准的选择依据，判断基准传递误差逐步累积对部件对接精度与间隙的影响。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5.8,
+          "minutes": 55,
+          "prereqs": []
+        },
+        {
+          "chapter": "第5章 飞机装配与对接",
+          "title": "部件对接与调姿流程",
+          "summary": "能按装配顺序说明部件对接与调姿的流程，判断装配应力过大导致的变形与间隙超差问题。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 7.7,
+          "minutes": 90,
+          "prereqs": [
+            "装配定位基准的选择"
+          ]
+        },
+        {
+          "chapter": "第5章 飞机装配与对接",
+          "title": "装配方法的适用条件",
+          "summary": "能区分互换装配、修配与调整三种方法的适用条件，判断批量与精度要求对装配方法的限制。",
+          "importance": 1,
+          "difficulty": 3,
+          "weight": 4.9,
+          "minutes": 85,
+          "prereqs": [
+            "装配定位基准的选择"
+          ]
+        },
+        {
+          "chapter": "第6章 检测与质量控制",
+          "title": "大尺寸测量的手段选择",
+          "summary": "能说明三坐标测量与激光跟踪测量的原理差别，判断大尺寸部件检测时应当选用的测量手段。",
+          "importance": 1,
+          "difficulty": 2,
+          "weight": 4.4,
+          "minutes": 55,
+          "prereqs": []
+        },
+        {
+          "chapter": "第6章 检测与质量控制",
+          "title": "无损检测方法的适用性",
+          "summary": "能说明超声波、射线等无损检测方法适用的缺陷类型，判断检测结果不确定时的交叉验证方式。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 4.2,
+          "minutes": 30,
+          "prereqs": []
+        },
+        {
+          "chapter": "第6章 检测与质量控制",
+          "title": "工艺记录与批次追溯",
+          "summary": "能说明航空零件批次追溯与工艺记录的内容，判断质量档案缺失对适航审查造成的具体影响。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5.8,
+          "minutes": 55,
+          "prereqs": []
+        },
+        {
+          "chapter": "第7章 先进航空制造技术",
+          "title": "增材制造在航空件上的应用",
+          "summary": "能对比传统工艺与增材制造在材料利用和周期上的差别，判断哪些构件适合采用增材方式制造。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 4.2,
+          "minutes": 30,
+          "prereqs": []
+        },
+        {
+          "chapter": "第7章 先进航空制造技术",
+          "title": "装配现场的多余物控制",
+          "summary": "能说明装配现场工装、工具与零件的定置管理要求，判断多余物对产品可靠性的实际危害。",
+          "importance": 2,
+          "difficulty": 1,
+          "weight": 5.6,
+          "minutes": 30,
+          "prereqs": []
+        },
+        {
+          "chapter": "第7章 先进航空制造技术",
+          "title": "研制流程的阶段划分",
+          "summary": "能按工艺准备、试制与批产划分研制流程，判断各阶段需要开展的关键验证工作与交付物。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5.8,
+          "minutes": 50,
+          "prereqs": [
+            "装配定位基准的选择"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "控制工程基础",
+      "points": [
+        {
+          "chapter": "第1章 绪论与系统建模",
+          "title": "开环与闭环系统的结构差别",
+          "summary": "能说明开环与闭环系统在结构组成与抗扰能力上的差别，判断给定系统属于哪一类控制方式。",
+          "importance": 2,
+          "difficulty": 1,
+          "weight": 5.1,
+          "minutes": 25,
+          "prereqs": []
+        },
+        {
+          "chapter": "第2章 拉普拉斯变换",
+          "title": "拉普拉斯变换与反变换",
+          "summary": "能写出典型环节的微分方程并作拉氏变换，判断初值不为零时变换结果出现的附加项是什么。",
+          "importance": 2,
+          "difficulty": 1,
+          "weight": 5.1,
+          "minutes": 30,
+          "prereqs": []
+        },
+        {
+          "chapter": "第3章 传递函数与方块图",
+          "title": "传递函数与零极点分布",
+          "summary": "能根据传递函数的零极点分布判断系统的响应形态，说明极点位置变化对稳定性的影响方向与振荡程度。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 6.6,
+          "minutes": 55,
+          "prereqs": [
+            "拉普拉斯变换与反变换"
+          ]
+        },
+        {
+          "chapter": "第3章 传递函数与方块图",
+          "title": "方块图化简与等效变换",
+          "summary": "能按方块图的等效化简规则逐步消去中间变量，判断化简后得到的传递函数与原始结构是否保持等价。",
+          "importance": 1,
+          "difficulty": 2,
+          "weight": 4,
+          "minutes": 50,
+          "prereqs": []
+        },
+        {
+          "chapter": "第3章 传递函数与方块图",
+          "title": "梅森增益公式的应用",
+          "summary": "能说明梅森增益公式中前向通路与回路的取法，判断回路之间的接触关系对总增益计算的影响。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5.3,
+          "minutes": 55,
+          "prereqs": [
+            "方块图化简与等效变换"
+          ]
+        },
+        {
+          "chapter": "第4章 时域响应分析",
+          "title": "二阶系统的动态性能指标",
+          "summary": "能写出典型二阶系统两个特征参数与响应的关系，判断阻尼比变化时超调与振荡的变化趋势。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 6.5,
+          "minutes": 60,
+          "prereqs": [
+            "传递函数与零极点分布"
+          ]
+        },
+        {
+          "chapter": "第4章 时域响应分析",
+          "title": "响应曲线的指标读法",
+          "summary": "能说明超调量、调节时间等指标的定义与读法，判断响应曲线是否满足给定的动态性能要求。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5.3,
+          "minutes": 55,
+          "prereqs": [
+            "二阶系统的动态性能指标"
+          ]
+        },
+        {
+          "chapter": "第4章 时域响应分析",
+          "title": "稳态误差与系统型别",
+          "summary": "能由误差传递函数确定系统的稳态误差，判断输入类型与系统型别对稳态误差数值的影响。",
+          "importance": 1,
+          "difficulty": 2,
+          "weight": 4,
+          "minutes": 55,
+          "prereqs": [
+            "传递函数与零极点分布"
+          ]
+        },
+        {
+          "chapter": "第5章 系统稳定性分析",
+          "title": "闭环特征方程与稳定性",
+          "summary": "能说明闭环特征方程与系统稳定性之间的对应关系，判断参数变化时闭环极点是否进入右半平面。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 7,
+          "minutes": 85,
+          "prereqs": [
+            "传递函数与零极点分布"
+          ]
+        },
+        {
+          "chapter": "第5章 系统稳定性分析",
+          "title": "劳斯判据的构造与判别",
+          "summary": "能说明劳斯表的构造过程与首列符号变化的含义，判断表中出现零元素或零行时的处理方式。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 8,
+          "minutes": 85,
+          "prereqs": [
+            "闭环特征方程与稳定性"
+          ]
+        },
+        {
+          "chapter": "第6章 频域分析与稳定判据",
+          "title": "奈奎斯特判据的包围关系",
+          "summary": "能绘制奈奎斯特图并判断曲线对临界点的包围关系，说明幅相曲线位置对应的稳定性结论。",
+          "importance": 1,
+          "difficulty": 3,
+          "weight": 4.4,
+          "minutes": 95,
+          "prereqs": [
+            "闭环特征方程与稳定性"
+          ]
+        },
+        {
+          "chapter": "第6章 频域分析与稳定判据",
+          "title": "幅值裕度与相位裕度",
+          "summary": "能按幅值裕度与相位裕度的读数判断闭环系统的稳定程度，判断裕度过小带来的振荡风险。",
+          "importance": 2,
+          "difficulty": 3,
+          "weight": 8.5,
+          "minutes": 90,
+          "prereqs": [
+            "闭环特征方程与稳定性"
+          ]
+        },
+        {
+          "chapter": "第6章 频域分析与稳定判据",
+          "title": "伯德图的绘制与判读",
+          "summary": "能说明伯德图由各环节渐近线叠加的画法，判断转折频率处的斜率变化与相位滞后的关系。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 6.5,
+          "minutes": 60,
+          "prereqs": [
+            "闭环特征方程与稳定性"
+          ]
+        },
+        {
+          "chapter": "第7章 校正设计与离散系统",
+          "title": "串联校正的设计思路",
+          "summary": "能根据稳态精度与动态性能指标确定增益与补偿环节，判断串联校正对系统性能的改善方向。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 7,
+          "minutes": 85,
+          "prereqs": [
+            "二阶系统的动态性能指标",
+            "幅值裕度与相位裕度"
+          ]
+        },
+        {
+          "chapter": "第7章 校正设计与离散系统",
+          "title": "比例积分微分环节的作用",
+          "summary": "能说明比例、积分与微分环节各自的作用，判断积分作用增强后稳定性与稳态误差的变化。",
+          "importance": 2,
+          "difficulty": 1,
+          "weight": 5.1,
+          "minutes": 30,
+          "prereqs": []
+        },
+        {
+          "chapter": "第7章 校正设计与离散系统",
+          "title": "超前校正与滞后校正的选择",
+          "summary": "能区分超前校正与滞后校正的适用场合，判断校正装置选型与系统频带要求之间是否匹配。",
+          "importance": 1,
+          "difficulty": 2,
+          "weight": 4,
+          "minutes": 50,
+          "prereqs": [
+            "串联校正的设计思路"
+          ]
+        },
+        {
+          "chapter": "第7章 校正设计与离散系统",
+          "title": "采样系统的稳定条件",
+          "summary": "能说明采样系统与连续系统在稳定性判断依据上的差别，判断采样周期过长引起的信息丢失。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 3.8,
+          "minutes": 30,
+          "prereqs": []
+        },
+        {
+          "chapter": "第7章 校正设计与离散系统",
+          "title": "控制系统设计的整体折中",
+          "summary": "能按建模、分析与校正的顺序组织设计过程，判断各项指标冲突时需要在哪些性能之间折中。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 3.8,
+          "minutes": 25,
+          "prereqs": [
+            "串联校正的设计思路",
+            "比例积分微分环节的作用"
+          ]
+        }
+      ]
+    }
+  ]
+}

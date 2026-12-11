@@ -1,0 +1,711 @@
+{
+  "college": "建筑与城乡规划学院",
+  "major": "城乡规划",
+  "batch": 1,
+  "courses": [
+    {
+      "name": "国土空间规划原理Ⅰ",
+      "points": [
+        {
+          "chapter": "第1章 国土空间与规划制度",
+          "title": "国土空间概念与三级空间尺度",
+          "summary": "能界定国土空间的内涵，说明国家、省、市县三级空间尺度上的规划对象差异，判断各级规划的分工重点。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 2.7,
+          "minutes": 24,
+          "prereqs": []
+        },
+        {
+          "chapter": "第1章 国土空间与规划制度",
+          "title": "国土空间规划的性质与作用",
+          "summary": "能说明国土空间规划作为空间治理工具的基本属性，判断其与经济社会发展规划的分工与衔接，说明规划体系中的定位。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 6.6,
+          "minutes": 48,
+          "prereqs": []
+        },
+        {
+          "chapter": "第1章 国土空间与规划制度",
+          "title": "多规合一改革的背景",
+          "summary": "能说明主体功能区、土地利用、城乡规划并行带来的空间冲突，判断多规合一要解决的核心问题与改革路径。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 2.7,
+          "minutes": 32,
+          "prereqs": []
+        },
+        {
+          "chapter": "第2章 规划体系与层级关系",
+          "title": "五级三类规划体系构成",
+          "summary": "能列出国家、省、市、县、乡镇五级与总规、详规、专项规划三类的对应关系，判断各层级的编制重点与审批主体。",
+          "importance": 3,
+          "difficulty": 1,
+          "weight": 8.2,
+          "minutes": 24,
+          "prereqs": []
+        },
+        {
+          "chapter": "第2章 规划体系与层级关系",
+          "title": "总规与详规的传导关系",
+          "summary": "能说明总体规划的约束性内容如何传导到详细规划，判断传导中哪些指标必须刚性落实，说明传导失效的常见原因。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 9.3,
+          "minutes": 48,
+          "prereqs": [
+            "五级三类规划体系构成"
+          ]
+        },
+        {
+          "chapter": "第2章 规划体系与层级关系",
+          "title": "专项规划与总体规划关系",
+          "summary": "能判断专项规划在空间布局上服从总体规划的要求，说明专项规划纳入一张图的路径与审查环节，判断其效力边界。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 6.6,
+          "minutes": 54,
+          "prereqs": [
+            "五级三类规划体系构成"
+          ]
+        },
+        {
+          "chapter": "第3章 资源环境承载与适宜性评价",
+          "title": "资源环境承载能力评价",
+          "summary": "能说明承载能力评价选取资源、环境、生态、灾害要素的基本逻辑，判断单要素评价结果的集成方式与短板识别。",
+          "importance": 2,
+          "difficulty": 3,
+          "weight": 7.7,
+          "minutes": 66,
+          "prereqs": []
+        },
+        {
+          "chapter": "第3章 资源环境承载与适宜性评价",
+          "title": "开发适宜性评价分级",
+          "summary": "能说明适宜性评价的分级思路，判断城镇建设、农业生产、生态保护三类适宜性的判别依据，说明等级划分的用途。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 9.3,
+          "minutes": 48,
+          "prereqs": [
+            "资源环境承载能力评价"
+          ]
+        },
+        {
+          "chapter": "第3章 资源环境承载与适宜性评价",
+          "title": "双评价支撑三区三线",
+          "summary": "能说明双评价结论如何支撑三区三线划定，判断评价结果向规划决策转换时的取舍原则，说明结论校核的基本要求。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 10.4,
+          "minutes": 90,
+          "prereqs": [
+            "开发适宜性评价分级"
+          ]
+        },
+        {
+          "chapter": "第4章 底线管控与三条控制线",
+          "title": "生态保护红线划定",
+          "summary": "能界定生态保护红线的管控对象，说明红线划定的基本步骤与调入调出的适用情形，判断红线内允许活动的处理。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 6.6,
+          "minutes": 42,
+          "prereqs": []
+        },
+        {
+          "chapter": "第4章 底线管控与三条控制线",
+          "title": "永久基本农田与开发边界",
+          "summary": "能区分永久基本农田与城镇开发边界的管控目标，判断开发边界划定中集约节约用地与弹性预留的要求。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 6.6,
+          "minutes": 48,
+          "prereqs": [
+            "生态保护红线划定"
+          ]
+        },
+        {
+          "chapter": "第4章 底线管控与三条控制线",
+          "title": "三条控制线矛盾协调",
+          "summary": "能说明三条控制线重叠时的协调原则，判断冲突图斑的处理次序与调整程序，说明协调方案的论证与报批要求。",
+          "importance": 2,
+          "difficulty": 3,
+          "weight": 7.6,
+          "minutes": 90,
+          "prereqs": [
+            "永久基本农田与开发边界"
+          ]
+        },
+        {
+          "chapter": "第5章 主体功能区与空间格局",
+          "title": "主体功能区类型划分",
+          "summary": "能区分优化开发、重点开发、限制开发、禁止开发四类区域，说明划分所依据的资源环境禀赋条件与政策导向。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 2.7,
+          "minutes": 24,
+          "prereqs": []
+        },
+        {
+          "chapter": "第5章 主体功能区与空间格局",
+          "title": "空间结构模式识别",
+          "summary": "能识别点轴、网络、圈层等空间结构模式，判断区域城镇体系格局的基本特征与演化趋势，说明结构识别的方法。",
+          "importance": 2,
+          "difficulty": 3,
+          "weight": 7.6,
+          "minutes": 78,
+          "prereqs": []
+        },
+        {
+          "chapter": "第6章 编制程序与公众参与",
+          "title": "规划编制程序与成果",
+          "summary": "能说明现状评估、专题研究、方案编制、征求意见、报批的先后次序，判断各阶段的成果要求与时限安排。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 2.7,
+          "minutes": 32,
+          "prereqs": []
+        },
+        {
+          "chapter": "第6章 编制程序与公众参与",
+          "title": "规划环评与公众参与",
+          "summary": "能说明规划环境影响评价介入的环节，判断公众参与在不同编制阶段的组织形式，说明意见采纳与反馈的处理。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 2.7,
+          "minutes": 24,
+          "prereqs": []
+        }
+      ]
+    },
+    {
+      "name": "国土空间规划原理Ⅱ",
+      "points": [
+        {
+          "chapter": "第1章 用途管制制度",
+          "title": "用途管制的内涵与手段",
+          "summary": "能说明用途管制以空间分区与转用许可为核心手段，判断其与用地审批、产权登记的区别，说明管制事权的划分。",
+          "importance": 3,
+          "difficulty": 1,
+          "weight": 8.3,
+          "minutes": 24,
+          "prereqs": []
+        },
+        {
+          "chapter": "第1章 用途管制制度",
+          "title": "全域全类型用途管制",
+          "summary": "能说明城镇、农业、生态空间各自管制规则的差异，判断乡村地区用途管制的适用情形，说明管制单元的划定方式。",
+          "importance": 1,
+          "difficulty": 2,
+          "weight": 3.3,
+          "minutes": 48,
+          "prereqs": [
+            "用途管制的内涵与手段"
+          ]
+        },
+        {
+          "chapter": "第1章 用途管制制度",
+          "title": "农用地转用与征收报批",
+          "summary": "能说明农用地转用与土地征收的报批次序，判断不同地类与规模所需的审批层级，说明报批材料的组成。",
+          "importance": 2,
+          "difficulty": 3,
+          "weight": 7.8,
+          "minutes": 90,
+          "prereqs": [
+            "用途管制的内涵与手段"
+          ]
+        },
+        {
+          "chapter": "第2章 规划分区与用地分类",
+          "title": "规划分区类型与规则",
+          "summary": "能列出生态保护区、农田保护区、城镇发展区等分区类型，说明各分区的准入与限制要求，判断分区与用地的对应。",
+          "importance": 3,
+          "difficulty": 1,
+          "weight": 8.3,
+          "minutes": 24,
+          "prereqs": []
+        },
+        {
+          "chapter": "第2章 规划分区与用地分类",
+          "title": "国土空间用地分类标准",
+          "summary": "能按用地分类标准区分建设用地、农用地与未利用地，判断地类归并与细分的口径，说明分类在规划图中的表达。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 2.8,
+          "minutes": 28,
+          "prereqs": []
+        },
+        {
+          "chapter": "第2章 规划分区与用地分类",
+          "title": "用地分类与图斑属性",
+          "summary": "能说明用地代码与图斑属性的对应关系，判断图数一致性检查的要点与常见错误，说明属性录入的规范要求。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 2.8,
+          "minutes": 32,
+          "prereqs": [
+            "国土空间用地分类标准"
+          ]
+        },
+        {
+          "chapter": "第3章 规划实施与传导",
+          "title": "指标分解与规划传导",
+          "summary": "能说明上级规划指标向下分解的方法，判断约束性指标与预期性指标在执行上的差异，说明分解结果的校核方式。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 9.4,
+          "minutes": 42,
+          "prereqs": []
+        },
+        {
+          "chapter": "第3章 规划实施与传导",
+          "title": "近期规划与年度计划",
+          "summary": "能说明近期规划项目库的组织方式，判断年度实施计划与用地供应、财政安排的衔接，说明项目优先序的确定。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 6.6,
+          "minutes": 48,
+          "prereqs": [
+            "指标分解与规划传导"
+          ]
+        },
+        {
+          "chapter": "第3章 规划实施与传导",
+          "title": "规划许可办理顺序",
+          "summary": "能说明选址意见书、用地规划许可、工程规划许可的办理顺序，判断乡村建设许可的适用对象与审批层级。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 10.5,
+          "minutes": 90,
+          "prereqs": []
+        },
+        {
+          "chapter": "第4章 监测评估与动态维护",
+          "title": "监测评估指标选取",
+          "summary": "能说明监测指标选取的原则，判断哪些指标属于底线管控类、哪些属于质量提升类，说明指标阈值的设定依据。",
+          "importance": 1,
+          "difficulty": 2,
+          "weight": 3.3,
+          "minutes": 42,
+          "prereqs": []
+        },
+        {
+          "chapter": "第4章 监测评估与动态维护",
+          "title": "体检评估内容与方法",
+          "summary": "能说明年度体检与五年评估的差别，判断评估结论对规划调整与考核的支撑作用，说明评估成果的表达方式。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 6.6,
+          "minutes": 48,
+          "prereqs": [
+            "监测评估指标选取"
+          ]
+        },
+        {
+          "chapter": "第4章 监测评估与动态维护",
+          "title": "规划调整与维护程序",
+          "summary": "能区分修改、调整、维护三类情形的适用条件，判断调整方案的论证与报批要求，说明调整后成果更新的衔接。",
+          "importance": 2,
+          "difficulty": 3,
+          "weight": 7.7,
+          "minutes": 90,
+          "prereqs": [
+            "体检评估内容与方法"
+          ]
+        },
+        {
+          "chapter": "第5章 城市更新与存量规划",
+          "title": "城市更新方式选择",
+          "summary": "能区分拆除重建、整治改善、保护修缮等更新方式，判断不同对象适用方式的选择依据，说明更新单元的组织。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 6.6,
+          "minutes": 42,
+          "prereqs": []
+        },
+        {
+          "chapter": "第5章 城市更新与存量规划",
+          "title": "低效用地再开发规划",
+          "summary": "能说明低效用地再开发中用途转换与容积率奖励的处理，判断利益平衡与公共品补足的思路，说明实施主体的职责。",
+          "importance": 2,
+          "difficulty": 3,
+          "weight": 7.7,
+          "minutes": 78,
+          "prereqs": [
+            "城市更新方式选择"
+          ]
+        },
+        {
+          "chapter": "第6章 法治与技术支撑",
+          "title": "规划法律法规层级",
+          "summary": "能说明国土空间规划相关法律、法规与技术标准的层级关系，判断规划成果法定效力的来源与适用范围。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 2.8,
+          "minutes": 32,
+          "prereqs": []
+        },
+        {
+          "chapter": "第6章 法治与技术支撑",
+          "title": "一张图系统与成果入库",
+          "summary": "能说明国土空间基础信息平台的数据构成，判断规划成果入库、更新与共享的基本要求，说明数据质量的控制环节。",
+          "importance": 2,
+          "difficulty": 1,
+          "weight": 5.5,
+          "minutes": 24,
+          "prereqs": []
+        }
+      ]
+    },
+    {
+      "name": "城乡规划设计Ⅰ",
+      "points": [
+        {
+          "chapter": "第1章 任务解读与基地调查",
+          "title": "设计任务书指标提取",
+          "summary": "能从任务书提取用地面积、容积率、建筑密度等控制要求，判断各项指标的相互关系，说明指标校核的计算方法。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 2.8,
+          "minutes": 24,
+          "prereqs": []
+        },
+        {
+          "chapter": "第1章 任务解读与基地调查",
+          "title": "基地现状调查与条件分析",
+          "summary": "能整理地形、朝向、周边道路与既有建筑等条件，判断限制性因素对布局方案的影响，说明现状图的表达内容。",
+          "importance": 2,
+          "difficulty": 1,
+          "weight": 5.5,
+          "minutes": 28,
+          "prereqs": []
+        },
+        {
+          "chapter": "第1章 任务解读与基地调查",
+          "title": "用地红线与建筑退让",
+          "summary": "能说明退线、退界、间距三类控制要求的差别，判断各类退让距离的确定依据，说明退让与用地效率的权衡。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 2.8,
+          "minutes": 32,
+          "prereqs": []
+        },
+        {
+          "chapter": "第2章 规划结构与用地构成",
+          "title": "居住区三级规划结构",
+          "summary": "能区分居住区、居住小区、居住组团三级结构，判断各级的规模与配套设施配置差异，说明结构划分的适用条件。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 2.8,
+          "minutes": 24,
+          "prereqs": []
+        },
+        {
+          "chapter": "第2章 规划结构与用地构成",
+          "title": "用地构成与用地平衡",
+          "summary": "能列出住宅、道路、公建、绿地四类用地的构成关系，判断用地平衡表的填写口径，说明平衡结果异常的排查方向。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 6.6,
+          "minutes": 48,
+          "prereqs": [
+            "居住区三级规划结构"
+          ]
+        },
+        {
+          "chapter": "第2章 规划结构与用地构成",
+          "title": "容积率与建筑密度换算",
+          "summary": "能说明容积率、建筑密度、平均层数之间的换算关系，判断相同容积率下布局方案的差异，说明指标组合的可行性。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 10.5,
+          "minutes": 90,
+          "prereqs": [
+            "用地构成与用地平衡"
+          ]
+        },
+        {
+          "chapter": "第3章 住宅布局与日照间距",
+          "title": "住宅日照间距计算",
+          "summary": "能按日照标准确定正面间距系数，判断不同朝向、坡度与纬度条件下的间距取值，说明间距不足时的调整措施。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 10.5,
+          "minutes": 66,
+          "prereqs": []
+        },
+        {
+          "chapter": "第3章 住宅布局与日照间距",
+          "title": "住宅群体组合方式",
+          "summary": "能区分行列式、周边式、混合式组合的特点，判断组合方式对通风、日照与景观的影响，说明组合选型的适用条件。",
+          "importance": 1,
+          "difficulty": 2,
+          "weight": 3.3,
+          "minutes": 48,
+          "prereqs": []
+        },
+        {
+          "chapter": "第3章 住宅布局与日照间距",
+          "title": "建筑朝向与日照分析",
+          "summary": "能说明朝向选择的影响因素，判断日照分析图中不满足标准的部位与调整方向，说明分析参数的设置要求。",
+          "importance": 1,
+          "difficulty": 2,
+          "weight": 3.3,
+          "minutes": 54,
+          "prereqs": [
+            "住宅日照间距计算"
+          ]
+        },
+        {
+          "chapter": "第4章 道路交通与停车",
+          "title": "住区道路分级与断面",
+          "summary": "能区分小区路、组团路、宅间路的功能，判断道路断面宽度与两侧用地的匹配关系，说明消防与救护通行的要求。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 6.6,
+          "minutes": 42,
+          "prereqs": []
+        },
+        {
+          "chapter": "第4章 道路交通与停车",
+          "title": "住区停车配建与布局",
+          "summary": "能按配建标准计算停车位数量，判断地面、地下与立体停车布局的利弊，说明出入口组织与流线分离的要点。",
+          "importance": 2,
+          "difficulty": 3,
+          "weight": 7.8,
+          "minutes": 78,
+          "prereqs": [
+            "住区道路分级与断面"
+          ]
+        },
+        {
+          "chapter": "第5章 公共服务设施配置",
+          "title": "公服设施分级配置",
+          "summary": "能说明教育、商业、文化等设施的服务半径与配置层级，判断设施配置的缺项与重复，说明设施组合布局的方式。",
+          "importance": 3,
+          "difficulty": 1,
+          "weight": 8.3,
+          "minutes": 32,
+          "prereqs": []
+        },
+        {
+          "chapter": "第5章 公共服务设施配置",
+          "title": "中小学与幼儿园选址",
+          "summary": "能判断学校用地的位置、规模与服务半径要求，说明接送交通与安全疏散的组织要点，判断学校与住宅的布局关系。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 6.6,
+          "minutes": 42,
+          "prereqs": [
+            "公服设施分级配置"
+          ]
+        },
+        {
+          "chapter": "第6章 绿地景观与空间环境",
+          "title": "住区绿地系统构成",
+          "summary": "能说明公共绿地、宅旁绿地、配套公建绿地的划分，判断绿地率计算的范围与口径，说明绿地布局的服务覆盖。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 6.6,
+          "minutes": 48,
+          "prereqs": []
+        },
+        {
+          "chapter": "第6章 绿地景观与空间环境",
+          "title": "外部空间尺度与围合",
+          "summary": "能判断建筑高度与空间宽度比值对空间感受的影响，说明围合界面与场所感的处理手法，判断空间尺度的适宜性。",
+          "importance": 2,
+          "difficulty": 3,
+          "weight": 7.7,
+          "minutes": 90,
+          "prereqs": []
+        },
+        {
+          "chapter": "第7章 成果表达与制图",
+          "title": "总平面图与指标表",
+          "summary": "能规范绘制总平面并标注尺寸与编号，判断指标表数据与图纸表达的一致性，说明制图线型与图例的使用要求。",
+          "importance": 3,
+          "difficulty": 1,
+          "weight": 8.3,
+          "minutes": 24,
+          "prereqs": []
+        }
+      ]
+    },
+    {
+      "name": "城乡规划设计Ⅱ",
+      "points": [
+        {
+          "chapter": "第1章 街区尺度与形态认知",
+          "title": "街区尺度与路网密度",
+          "summary": "能说明街区边长与路网密度的对应关系，判断小街区密路网模式的适用条件与实施难点，说明支路开放的组织方式。",
+          "importance": 2,
+          "difficulty": 1,
+          "weight": 5.5,
+          "minutes": 24,
+          "prereqs": []
+        },
+        {
+          "chapter": "第1章 街区尺度与形态认知",
+          "title": "城市形态要素识别",
+          "summary": "能识别街道、地块、建筑、界面等形态要素，判断形态特征对空间体验与活力的影响，说明形态分析的基本图纸。",
+          "importance": 2,
+          "difficulty": 1,
+          "weight": 5.5,
+          "minutes": 28,
+          "prereqs": []
+        },
+        {
+          "chapter": "第1章 街区尺度与形态认知",
+          "title": "图底关系与肌理判读",
+          "summary": "能用图底关系图判读建筑与外部空间比例，说明肌理延续与断裂的判断方法，判断更新方案对整体肌理的影响。",
+          "importance": 1,
+          "difficulty": 2,
+          "weight": 3.3,
+          "minutes": 54,
+          "prereqs": [
+            "城市形态要素识别"
+          ]
+        },
+        {
+          "chapter": "第2章 用地布局与功能混合",
+          "title": "功能混合与用地兼容",
+          "summary": "能说明主导功能与兼容功能的配置原则，判断用地混合比例与相互干扰的权衡，说明混合用地的管理要求。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 6.6,
+          "minutes": 42,
+          "prereqs": []
+        },
+        {
+          "chapter": "第2章 用地布局与功能混合",
+          "title": "地块划分与开发强度",
+          "summary": "能说明地块规模与开发强度的匹配关系，判断细分或合并地块的适用情形，说明地块划分对实施的影响。",
+          "importance": 2,
+          "difficulty": 3,
+          "weight": 7.7,
+          "minutes": 78,
+          "prereqs": [
+            "功能混合与用地兼容"
+          ]
+        },
+        {
+          "chapter": "第2章 用地布局与功能混合",
+          "title": "街区级服务设施配置",
+          "summary": "能按服务半径布置街区级公共服务设施，判断设施共享与独立占地的取舍，说明设施与公共空间的结合方式。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 2.8,
+          "minutes": 32,
+          "prereqs": []
+        },
+        {
+          "chapter": "第3章 建筑形体与界面控制",
+          "title": "建筑高度分区与天际线",
+          "summary": "能说明高度分区的划定依据，判断天际线起伏与地标建筑布局的相互关系，说明高度控制与视廊保护的联系。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 9.3,
+          "minutes": 42,
+          "prereqs": []
+        },
+        {
+          "chapter": "第3章 建筑形体与界面控制",
+          "title": "贴线率与街道界面",
+          "summary": "能说明贴线率的计算方法，判断界面连续性与建筑退线、底层功能的关系，说明贴线要求在不同街段的调整。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 9.3,
+          "minutes": 48,
+          "prereqs": []
+        },
+        {
+          "chapter": "第3章 建筑形体与界面控制",
+          "title": "退线与间距控制辨析",
+          "summary": "能区分退线、防火间距、日照间距的控制目的，判断高层建筑群体间距的确定方式，说明间距不足时的补救措施。",
+          "importance": 2,
+          "difficulty": 3,
+          "weight": 7.7,
+          "minutes": 90,
+          "prereqs": [
+            "贴线率与街道界面"
+          ]
+        },
+        {
+          "chapter": "第4章 步行系统与公共空间",
+          "title": "慢行网络与过街设施组织",
+          "summary": "能组织人行道、步行街、连廊构成的慢行网络，判断过街设施位置与间距的合理性，说明慢行与公交站点的衔接。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 9.3,
+          "minutes": 42,
+          "prereqs": []
+        },
+        {
+          "chapter": "第4章 步行系统与公共空间",
+          "title": "公共空间类型与尺度",
+          "summary": "能区分广场、街道、滨水等公共空间类型，判断空间围合度与人体尺度的匹配关系，说明空间界面的处理要求。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 2.8,
+          "minutes": 28,
+          "prereqs": [
+            "慢行网络与过街设施组织"
+          ]
+        },
+        {
+          "chapter": "第4章 步行系统与公共空间",
+          "title": "街道断面与路权分配",
+          "summary": "能说明机动车、非机动车、行人的路权分配方式，判断断面改造的可行性与代价，说明路权调整的实施条件。",
+          "importance": 2,
+          "difficulty": 3,
+          "weight": 7.7,
+          "minutes": 90,
+          "prereqs": []
+        },
+        {
+          "chapter": "第5章 地下空间与竖向设计",
+          "title": "地下空间分层与连通",
+          "summary": "能说明地下商业、停车、市政管线的竖向分层，判断地下连通通道的设置要求，说明地下与地面功能的衔接。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 6.6,
+          "minutes": 42,
+          "prereqs": []
+        },
+        {
+          "chapter": "第5章 地下空间与竖向设计",
+          "title": "场地竖向与土方平衡",
+          "summary": "能根据地形确定场地标高与排水方向，判断竖向设计中的土方平衡与防洪要求，说明台地与坡道的处理方式。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 10.4,
+          "minutes": 78,
+          "prereqs": []
+        },
+        {
+          "chapter": "第6章 成果表达与设计说明",
+          "title": "总平面与三维模型表达",
+          "summary": "能通过总平面、剖面与三维模型表达设计意图，判断各图纸之间的空间对应关系，说明模型精度与表达重点。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 2.8,
+          "minutes": 32,
+          "prereqs": []
+        },
+        {
+          "chapter": "第6章 成果表达与设计说明",
+          "title": "设计说明与指标核算",
+          "summary": "能编写设计说明并核算用地与建筑指标，判断成果文件的完整性与技术经济合理性，说明说明书的章节组织。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 2.7,
+          "minutes": 24,
+          "prereqs": []
+        }
+      ]
+    }
+  ]
+}

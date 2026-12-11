@@ -1,0 +1,923 @@
+{
+  "college": "计算机学院",
+  "major": "网络工程",
+  "batch": 2,
+  "courses": [
+    {
+      "name": "软件定义网络",
+      "points": [
+        {
+          "chapter": "第1章 网络可编程与 SDN 概述",
+          "title": "SDN 与传统网络架构的差异",
+          "summary": "能对照传统分布式控制与集中式控制，说明 SDN 把控制逻辑上移后转发设备职责的变化，并指出两种架构在故障收敛上的差别。",
+          "importance": 2,
+          "difficulty": 1,
+          "weight": 5.3,
+          "minutes": 35,
+          "prereqs": []
+        },
+        {
+          "chapter": "第1章 网络可编程与 SDN 概述",
+          "title": "控制平面与数据平面的分离",
+          "summary": "能指出控制平面负责决策、数据平面负责转发的分工，说明分离后转发设备只需保留流表与动作，并解释分离带来的可编程性。",
+          "importance": 3,
+          "difficulty": 1,
+          "weight": 5.3,
+          "minutes": 35,
+          "prereqs": []
+        },
+        {
+          "chapter": "第2章 SDN 体系结构与接口",
+          "title": "南向接口与北向接口的分工",
+          "summary": "能按接口所处位置区分南向与北向接口，说明南向传递流表与状态、北向暴露网络抽象，并判断给定功能应落在哪一侧。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 6.4,
+          "minutes": 50,
+          "prereqs": [
+            "控制平面与数据平面的分离"
+          ]
+        },
+        {
+          "chapter": "第2章 SDN 体系结构与接口",
+          "title": "SDN 的三层体系结构",
+          "summary": "能画出应用层、控制层与转发层的结构，说明层间接口与东西向接口的作用，并指出各层的典型组件与依赖关系。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5.3,
+          "minutes": 50,
+          "prereqs": [
+            "南向接口与北向接口的分工"
+          ]
+        },
+        {
+          "chapter": "第3章 OpenFlow 协议与流表",
+          "title": "OpenFlow 流表的结构与匹配字段",
+          "summary": "能按匹配域、优先级、计数器、动作集与超时字段拆解流表项，说明匹配域可用的报文字段，并判断报文命中哪一条表项。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 7.3,
+          "minutes": 80,
+          "prereqs": [
+            "南向接口与北向接口的分工"
+          ]
+        },
+        {
+          "chapter": "第3章 OpenFlow 协议与流表",
+          "title": "流表动作的语义与优先级匹配",
+          "summary": "能说明转发、丢弃、修改报文头与送交控制器的动作含义，按优先级选择命中表项，并分析通配匹配与精确匹配的差别。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 6.4,
+          "minutes": 80,
+          "prereqs": [
+            "OpenFlow 流表的结构与匹配字段"
+          ]
+        },
+        {
+          "chapter": "第3章 OpenFlow 协议与流表",
+          "title": "Packet-In 与流表下发时序",
+          "summary": "能画出交换机上送首个报文、控制器计算并下发流表、后续报文直接转发的时序，说明 table-miss 表项与超时删除的作用。",
+          "importance": 2,
+          "difficulty": 3,
+          "weight": 6.4,
+          "minutes": 75,
+          "prereqs": [
+            "流表动作的语义与优先级匹配"
+          ]
+        },
+        {
+          "chapter": "第3章 OpenFlow 协议与流表",
+          "title": "多级流表与流水线处理",
+          "summary": "能说明报文按表号顺序逐级匹配的流水线，区分 goto 与动作集在各级之间的传递方式，并分析多级表带来的匹配开销。",
+          "importance": 2,
+          "difficulty": 3,
+          "weight": 5.9,
+          "minutes": 75,
+          "prereqs": [
+            "Packet-In 与流表下发时序"
+          ]
+        },
+        {
+          "chapter": "第4章 SDN 控制器",
+          "title": "控制器的主要功能与架构",
+          "summary": "能说出控制器维护拓扑、计算路径、下发流表与提供北向接口的职责，比较集中式与集群式实现在扩展性与可靠性上的差别。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5.3,
+          "minutes": 55,
+          "prereqs": []
+        },
+        {
+          "chapter": "第4章 SDN 控制器",
+          "title": "控制器集群与主从角色",
+          "summary": "能说明集群中主控制器与从控制器的角色分配，解释设备在控制器故障时的重新连接与状态同步过程。",
+          "importance": 1,
+          "difficulty": 3,
+          "weight": 4.3,
+          "minutes": 60,
+          "prereqs": [
+            "控制器的主要功能与架构"
+          ]
+        },
+        {
+          "chapter": "第4章 SDN 控制器",
+          "title": "REST 接口的调用与资源访问",
+          "summary": "能按资源路径与请求方法调用控制器北向接口，读取拓扑与流表信息并下发策略，并说明常见返回状态码的含义。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5.3,
+          "minutes": 55,
+          "prereqs": [
+            "控制器的主要功能与架构"
+          ]
+        },
+        {
+          "chapter": "第5章 数据平面与可编程交换",
+          "title": "Open vSwitch 的网桥与端口",
+          "summary": "能用网桥、端口与流表描述虚拟交换机的组成，说明内部端口与隧道端口的作用，并完成基本的网桥与端口配置。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5.3,
+          "minutes": 55,
+          "prereqs": []
+        },
+        {
+          "chapter": "第5章 数据平面与可编程交换",
+          "title": "可编程数据平面的匹配动作模型",
+          "summary": "能说明解析、匹配、动作三段式的处理流程，区分报文头字段与动作的定义方式，并说明添加新协议时需改动的位置。",
+          "importance": 2,
+          "difficulty": 3,
+          "weight": 5.9,
+          "minutes": 75,
+          "prereqs": [
+            "Open vSwitch 的网桥与端口"
+          ]
+        },
+        {
+          "chapter": "第5章 数据平面与可编程交换",
+          "title": "组表类型与多播转发",
+          "summary": "能用组表实现多播与负载分担，说明 all、select 与 indirect 三种组类型的语义，并按组成员配置选择转发出口。",
+          "importance": 2,
+          "difficulty": 3,
+          "weight": 5.3,
+          "minutes": 70,
+          "prereqs": [
+            "流表动作的语义与优先级匹配"
+          ]
+        },
+        {
+          "chapter": "第6章 SDN 应用与流量工程",
+          "title": "基于 SDN 的流量工程",
+          "summary": "能根据链路带宽与流量需求计算路径，用流表把流量分配到多条路径，并说明集中式调度相比分布式路由在利用率上的优势。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 6.4,
+          "minutes": 80,
+          "prereqs": [
+            "控制器的主要功能与架构"
+          ]
+        },
+        {
+          "chapter": "第6章 SDN 应用与流量工程",
+          "title": "网络虚拟化与租户隔离",
+          "summary": "能说明用隧道封装与虚拟网络标识实现多租户隔离的方法，指出 Overlay 网络中边缘设备承担的封装与解封装职责。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 5.3,
+          "minutes": 55,
+          "prereqs": [
+            "SDN 的三层体系结构"
+          ]
+        },
+        {
+          "chapter": "第7章 部署验证与运维",
+          "title": "SDN 网络的连通性验证",
+          "summary": "能设计连通性测试与流表计数相结合的验证步骤，判断丢包发生在匹配、动作还是链路环节，并记录可复现的验证结论。",
+          "importance": 1,
+          "difficulty": 2,
+          "weight": 4.3,
+          "minutes": 50,
+          "prereqs": [
+            "Open vSwitch 的网桥与端口"
+          ]
+        },
+        {
+          "chapter": "第7章 部署验证与运维",
+          "title": "控制器与交换机的连接排障",
+          "summary": "能按管理地址、端口号、证书与角色四项检查控制器与交换机之间的连接，定位握手失败的原因并给出恢复步骤。",
+          "importance": 1,
+          "difficulty": 2,
+          "weight": 4.3,
+          "minutes": 50,
+          "prereqs": [
+            "SDN 网络的连通性验证"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "数据库技术与应用",
+      "points": [
+        {
+          "chapter": "第1章 数据库系统概述",
+          "title": "数据库系统与文件系统的差别",
+          "summary": "能对比数据库与文件系统在数据冗余、共享性、一致性与并发访问上的差别，说明数据库管理系统承担的核心职责。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 3.7,
+          "minutes": 30,
+          "prereqs": []
+        },
+        {
+          "chapter": "第1章 数据库系统概述",
+          "title": "三级模式与两级映像",
+          "summary": "能说明外模式、模式与内模式的三级结构，解释两级映像如何保证逻辑独立性与物理独立性，并判断模式变更的影响范围。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 4.6,
+          "minutes": 50,
+          "prereqs": []
+        },
+        {
+          "chapter": "第2章 关系模型与关系代数",
+          "title": "关系模型的三要素与码",
+          "summary": "能写出关系模式的三要素，区分超码、候选码与主码，判断给定关系中的主属性与非主属性，并说明外码的参照含义。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 5.5,
+          "minutes": 55,
+          "prereqs": [
+            "三级模式与两级映像"
+          ]
+        },
+        {
+          "chapter": "第2章 关系模型与关系代数",
+          "title": "关系代数运算与查询表达",
+          "summary": "能用选择、投影、连接与除法把查询需求写成关系代数式，化简多余运算，并把关系代数式改写为等价的 SQL 语句。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 6.3,
+          "minutes": 80,
+          "prereqs": [
+            "关系模型的三要素与码"
+          ]
+        },
+        {
+          "chapter": "第3章 SQL 数据定义与查询",
+          "title": "SQL 建表与完整性约束",
+          "summary": "能写出建表语句并声明主键、外键、唯一与非空约束，说明约束在插入与删除时的检查时机以及违约的处理方式。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 5.5,
+          "minutes": 60,
+          "prereqs": [
+            "关系模型的三要素与码"
+          ]
+        },
+        {
+          "chapter": "第3章 SQL 数据定义与查询",
+          "title": "单表查询与条件过滤",
+          "summary": "能写出带条件、排序与去重的查询语句，正确处理空值比较与模糊匹配，并解释运算符优先级对结果集的影响。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 5.5,
+          "minutes": 55,
+          "prereqs": [
+            "SQL 建表与完整性约束"
+          ]
+        },
+        {
+          "chapter": "第3章 SQL 数据定义与查询",
+          "title": "分组聚合与分组后筛选",
+          "summary": "能用聚合函数按组统计，区分 WHERE 与 HAVING 的过滤阶段，并判断分组查询中哪些列可以出现在选择列表里。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 6,
+          "minutes": 75,
+          "prereqs": [
+            "单表查询与条件过滤"
+          ]
+        },
+        {
+          "chapter": "第3章 SQL 数据定义与查询",
+          "title": "多表连接与嵌套查询",
+          "summary": "能写出内连接、外连接与自连接查询，把相关子查询改写为连接形式，并分析两种写法在执行结果上的差别。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 6,
+          "minutes": 80,
+          "prereqs": [
+            "分组聚合与分组后筛选"
+          ]
+        },
+        {
+          "chapter": "第3章 SQL 数据定义与查询",
+          "title": "视图的定义与作用",
+          "summary": "能创建视图并用视图简化查询，说明视图在逻辑独立性与权限控制上的作用，以及可更新视图需要满足的条件。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 4.6,
+          "minutes": 50,
+          "prereqs": [
+            "多表连接与嵌套查询"
+          ]
+        },
+        {
+          "chapter": "第4章 数据库设计与范式",
+          "title": "实体联系模型与 E-R 图绘制",
+          "summary": "能从需求中识别实体、属性与联系，按一对一、一对多与多对多画出 E-R 图，并标注联系上的属性与参与约束。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 5.5,
+          "minutes": 60,
+          "prereqs": []
+        },
+        {
+          "chapter": "第4章 数据库设计与范式",
+          "title": "E-R 图向关系模式的转换",
+          "summary": "能把实体与联系转换为关系模式，确定各模式的码，处理多对多联系与多值属性，并说明转换后外码的放置位置。",
+          "importance": 2,
+          "difficulty": 3,
+          "weight": 5,
+          "minutes": 70,
+          "prereqs": [
+            "实体联系模型与 E-R 图绘制"
+          ]
+        },
+        {
+          "chapter": "第4章 数据库设计与范式",
+          "title": "函数依赖与候选码求解",
+          "summary": "能写出给定关系的函数依赖集，求属性闭包与候选码，判断依赖是否被逻辑蕴含，并说明最小依赖集的求法。",
+          "importance": 2,
+          "difficulty": 3,
+          "weight": 5.5,
+          "minutes": 75,
+          "prereqs": [
+            "E-R 图向关系模式的转换"
+          ]
+        },
+        {
+          "chapter": "第4章 数据库设计与范式",
+          "title": "范式判定与模式分解",
+          "summary": "能按第一、第二、第三范式与 BCNF 的条件判定关系所处的范式，指出异常成因，并把模式分解为满足要求的多个模式。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 5.5,
+          "minutes": 80,
+          "prereqs": [
+            "函数依赖与候选码求解"
+          ]
+        },
+        {
+          "chapter": "第5章 事务与并发控制",
+          "title": "事务的 ACID 特性",
+          "summary": "能说明原子性、一致性、隔离性与持久性各自的含义，举例说明事务在故障或并发下被破坏时表现出的具体现象。",
+          "importance": 3,
+          "difficulty": 1,
+          "weight": 4.6,
+          "minutes": 35,
+          "prereqs": []
+        },
+        {
+          "chapter": "第5章 事务与并发控制",
+          "title": "并发调度的可串行化判定",
+          "summary": "能构造事务的优先图并判断并发调度是否冲突可串行化，找出导致不可串行化的冲突操作与相关事务。",
+          "importance": 1,
+          "difficulty": 3,
+          "weight": 4.6,
+          "minutes": 75,
+          "prereqs": [
+            "事务的 ACID 特性"
+          ]
+        },
+        {
+          "chapter": "第5章 事务与并发控制",
+          "title": "封锁协议与死锁处理",
+          "summary": "能说明共享锁与排它锁的相容关系，按两段锁协议判断调度是否合法，并给出死锁的预防、检测与解除办法。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 4.6,
+          "minutes": 60,
+          "prereqs": [
+            "并发调度的可串行化判定"
+          ]
+        },
+        {
+          "chapter": "第6章 数据库编程",
+          "title": "存储过程与触发器",
+          "summary": "能写出带参数与流程控制的存储过程，说明触发器在插入、更新与删除时的触发时机及可能带来的连锁影响。",
+          "importance": 1,
+          "difficulty": 2,
+          "weight": 3.7,
+          "minutes": 55,
+          "prereqs": [
+            "SQL 建表与完整性约束"
+          ]
+        },
+        {
+          "chapter": "第7章 索引与查询优化",
+          "title": "索引结构与查询代价",
+          "summary": "能说明聚簇索引与非聚簇索引在存储上的差别，判断给定查询能否用上索引，并比较全表扫描与索引扫描的代价。",
+          "importance": 2,
+          "difficulty": 3,
+          "weight": 5,
+          "minutes": 70,
+          "prereqs": [
+            "多表连接与嵌套查询"
+          ]
+        },
+        {
+          "chapter": "第8章 安全与备份恢复",
+          "title": "数据库备份与恢复策略",
+          "summary": "能区分完全备份、增量备份与日志备份，按故障类型选择恢复顺序，并说明检查点与事务日志在恢复中的作用。",
+          "importance": 1,
+          "difficulty": 2,
+          "weight": 3.7,
+          "minutes": 50,
+          "prereqs": [
+            "事务的 ACID 特性"
+          ]
+        },
+        {
+          "chapter": "第8章 安全与备份恢复",
+          "title": "权限管理与视图授权",
+          "summary": "能用授权与收回语句控制用户对表与视图的访问，说明角色在权限管理中的作用，并判断越权访问被拒绝的原因。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 4.6,
+          "minutes": 50,
+          "prereqs": [
+            "视图的定义与作用"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "路由与交换技术",
+      "points": [
+        {
+          "chapter": "第1章 交换式局域网基础",
+          "title": "交换机的工作原理与地址表",
+          "summary": "能说明交换机按源地址学习、按目的地址转发的过程，解释未知单播泛洪与地址表老化，并判断帧从哪个端口发出。",
+          "importance": 2,
+          "difficulty": 1,
+          "weight": 4.6,
+          "minutes": 35,
+          "prereqs": []
+        },
+        {
+          "chapter": "第1章 交换式局域网基础",
+          "title": "冲突域与广播域的划分",
+          "summary": "能用集线器、交换机与路由器划分冲突域和广播域，判断给定拓扑中两类域的数量，并说明设备工作层次与域划分的关系。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 4.6,
+          "minutes": 50,
+          "prereqs": [
+            "交换机的工作原理与地址表"
+          ]
+        },
+        {
+          "chapter": "第2章 虚拟局域网 VLAN",
+          "title": "VLAN 的作用与端口类型",
+          "summary": "能说明 VLAN 在广播域隔离与安全分组上的作用，区分 Access 与 Trunk 端口的收发规则，并判断帧在端口上的标记处理。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 5.6,
+          "minutes": 55,
+          "prereqs": [
+            "冲突域与广播域的划分"
+          ]
+        },
+        {
+          "chapter": "第2章 虚拟局域网 VLAN",
+          "title": "跨交换机 VLAN 的干道配置",
+          "summary": "能规划多交换机之间的干道链路与允许 VLAN 列表，说明标记帧在干道上的传递方式，并检查两端配置不一致导致的丢包。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 6.1,
+          "minutes": 80,
+          "prereqs": [
+            "VLAN 的作用与端口类型"
+          ]
+        },
+        {
+          "chapter": "第2章 虚拟局域网 VLAN",
+          "title": "单臂路由与三层交换",
+          "summary": "能比较单臂路由与三层交换机在 VLAN 间通信上的实现方式，画出转发路径，并说明三层接口与虚拟接口的作用。",
+          "importance": 2,
+          "difficulty": 3,
+          "weight": 5.1,
+          "minutes": 70,
+          "prereqs": [
+            "跨交换机 VLAN 的干道配置"
+          ]
+        },
+        {
+          "chapter": "第3章 生成树协议",
+          "title": "STP 的根桥选举与端口状态",
+          "summary": "能按桥优先级与地址选出根桥，确定根端口与指定端口，说明阻塞端口的作用以及端口状态迁移的先后顺序。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 6,
+          "minutes": 80,
+          "prereqs": [
+            "交换机的工作原理与地址表"
+          ]
+        },
+        {
+          "chapter": "第3章 生成树协议",
+          "title": "RSTP 的端口角色与快速收敛",
+          "summary": "能说明 RSTP 新增的替代端口与备份端口角色，解释边缘端口与提议同意机制为何能缩短收敛时间。",
+          "importance": 1,
+          "difficulty": 3,
+          "weight": 4.2,
+          "minutes": 65,
+          "prereqs": [
+            "STP 的根桥选举与端口状态"
+          ]
+        },
+        {
+          "chapter": "第3章 生成树协议",
+          "title": "链路聚合的作用与配置",
+          "summary": "能说明链路聚合把多条物理链路合为一条逻辑链路的效果，检查成员端口速率与双工是否一致，并判断聚合失败的原因。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 4.6,
+          "minutes": 55,
+          "prereqs": [
+            "交换机的工作原理与地址表"
+          ]
+        },
+        {
+          "chapter": "第4章 IP 编址与子网划分",
+          "title": "IP 地址分类与子网掩码",
+          "summary": "能判断地址所属类别与私有地址范围，由掩码写出网络地址与主机地址范围，并说明掩码长度与可用主机数的关系。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 5.6,
+          "minutes": 55,
+          "prereqs": []
+        },
+        {
+          "chapter": "第4章 IP 编址与子网划分",
+          "title": "子网划分与地址块计算",
+          "summary": "能按需求划分等长子网或使用变长掩码，计算每个子网的网络地址、广播地址与可用范围，并检查地址是否冲突。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 6,
+          "minutes": 85,
+          "prereqs": [
+            "IP 地址分类与子网掩码"
+          ]
+        },
+        {
+          "chapter": "第5章 静态路由与动态路由",
+          "title": "静态路由与默认路由配置",
+          "summary": "能按目标网络、掩码与下一跳三要素写出静态路由，说明默认路由的匹配范围与适用位置，并检查双向可达所需的路由。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 4.6,
+          "minutes": 55,
+          "prereqs": [
+            "子网划分与地址块计算"
+          ]
+        },
+        {
+          "chapter": "第5章 静态路由与动态路由",
+          "title": "路由表查找与最长匹配",
+          "summary": "能按目的地址逐条匹配路由表并选择掩码最长的表项，说明等价路由与浮动静态路由在选路优先级上的差别。",
+          "importance": 2,
+          "difficulty": 3,
+          "weight": 5.1,
+          "minutes": 70,
+          "prereqs": [
+            "静态路由与默认路由配置"
+          ]
+        },
+        {
+          "chapter": "第5章 静态路由与动态路由",
+          "title": "RIP 的度量与环路避免",
+          "summary": "能说明 RIP 以跳数作为度量并限制最大跳数的原因，解释水平分割、毒性逆转与触发更新如何抑制路由环路。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 4.6,
+          "minutes": 55,
+          "prereqs": [
+            "路由表查找与最长匹配"
+          ]
+        },
+        {
+          "chapter": "第6章 OSPF 路由协议",
+          "title": "OSPF 邻居建立与区域划分",
+          "summary": "能叙述问候、数据库描述、请求、更新与确认各阶段，说明邻居与邻接的区别以及区域划分对链路状态泛洪范围的限制。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 6,
+          "minutes": 85,
+          "prereqs": [
+            "路由表查找与最长匹配"
+          ]
+        },
+        {
+          "chapter": "第6章 OSPF 路由协议",
+          "title": "OSPF 链路状态数据库与计算",
+          "summary": "能由链路状态通告还原网络拓扑，按开销选路并用最短路径优先算法建立路由表，说明开销取值对选路结果的影响。",
+          "importance": 2,
+          "difficulty": 3,
+          "weight": 5.6,
+          "minutes": 80,
+          "prereqs": [
+            "OSPF 邻居建立与区域划分"
+          ]
+        },
+        {
+          "chapter": "第7章 广域网与地址转换",
+          "title": "NAT 与端口复用的转换过程",
+          "summary": "能按源地址转换与目的地址转换分析报文的地址替换过程，说明端口复用如何让多个内网主机共享一个公网地址。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 4.6,
+          "minutes": 60,
+          "prereqs": []
+        },
+        {
+          "chapter": "第7章 广域网与地址转换",
+          "title": "ACL 的匹配规则与部署位置",
+          "summary": "能按自上而下的顺序判断报文是被允许还是拒绝，说明隐含拒绝的影响，并在给定拓扑中选出合适的部署位置。",
+          "importance": 2,
+          "difficulty": 3,
+          "weight": 5.1,
+          "minutes": 70,
+          "prereqs": [
+            "NAT 与端口复用的转换过程"
+          ]
+        },
+        {
+          "chapter": "第8章 设备配置与排障",
+          "title": "端口镜像与抓包分析",
+          "summary": "能配置源端口与目的端口完成流量镜像，用抓包结果判断丢包位置，并说明镜像方向与链路带宽对分析结果的影响。",
+          "importance": 1,
+          "difficulty": 2,
+          "weight": 3.7,
+          "minutes": 55,
+          "prereqs": []
+        },
+        {
+          "chapter": "第8章 设备配置与排障",
+          "title": "设备配置的保存与恢复",
+          "summary": "能区分运行配置与启动配置，说明保存、备份与回滚的操作顺序，并指出断电前未保存导致的配置丢失现象。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 3.7,
+          "minutes": 35,
+          "prereqs": []
+        },
+        {
+          "chapter": "第8章 设备配置与排障",
+          "title": "网络连通性的分层排障",
+          "summary": "能按物理层到应用层逐层测试，用地址配置、路由表与端口状态三类信息定位故障点，并给出可复现的排障顺序。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 4.6,
+          "minutes": 60,
+          "prereqs": [
+            "设备配置的保存与恢复"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "计算机网络",
+      "points": [
+        {
+          "chapter": "第1章 计算机网络概述",
+          "title": "协议分层与参考模型",
+          "summary": "能说明分层的意义与各层职责，把给定功能归入相应层次，并比较七层参考模型与四层体系结构的对应关系。",
+          "importance": 2,
+          "difficulty": 1,
+          "weight": 4.7,
+          "minutes": 35,
+          "prereqs": []
+        },
+        {
+          "chapter": "第1章 计算机网络概述",
+          "title": "封装解封装与协议数据单元",
+          "summary": "能说明数据从应用层到物理层逐层加头的过程，写出各层协议数据单元的名称，并还原接收端的解封装顺序。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 5.6,
+          "minutes": 55,
+          "prereqs": [
+            "协议分层与参考模型"
+          ]
+        },
+        {
+          "chapter": "第1章 计算机网络概述",
+          "title": "网络性能指标与时延构成",
+          "summary": "能把总时延分解为发送、传播、处理与排队四部分，说明带宽与时延乘积的含义，并判断瓶颈链路所在的位置。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 4.7,
+          "minutes": 55,
+          "prereqs": [
+            "协议分层与参考模型"
+          ]
+        },
+        {
+          "chapter": "第2章 物理层",
+          "title": "传输介质与物理层设备",
+          "summary": "能比较双绞线、光纤与无线介质的适用场景，说明中继器与集线器的作用范围，并判断信号衰减与串扰的影响。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 3.8,
+          "minutes": 35,
+          "prereqs": []
+        },
+        {
+          "chapter": "第2章 物理层",
+          "title": "信道容量与编码调制",
+          "summary": "能区分码元速率与数据率，按奈氏准则与香农公式分析信道极限，说明调制方式改变对可传输速率的影响。",
+          "importance": 2,
+          "difficulty": 3,
+          "weight": 5.2,
+          "minutes": 75,
+          "prereqs": [
+            "传输介质与物理层设备"
+          ]
+        },
+        {
+          "chapter": "第3章 数据链路层",
+          "title": "差错检测与 CRC 校验",
+          "summary": "能按生成多项式做模二除法求校验码，判断接收到的帧是否出错，并说明循环冗余校验只能检错的原因。",
+          "importance": 2,
+          "difficulty": 3,
+          "weight": 5.2,
+          "minutes": 70,
+          "prereqs": []
+        },
+        {
+          "chapter": "第3章 数据链路层",
+          "title": "停止等待与滑动窗口协议",
+          "summary": "能画出停止等待与后退 N 帧协议的时序图，分析信道利用率与窗口大小的关系，并指出选择重传的改进之处。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 6.1,
+          "minutes": 85,
+          "prereqs": [
+            "差错检测与 CRC 校验"
+          ]
+        },
+        {
+          "chapter": "第3章 数据链路层",
+          "title": "以太网帧格式与介质访问控制",
+          "summary": "能写出以太网帧的字段与长度约束，说明载波监听与冲突退避的过程，并判断最小帧长与冲突检测范围的关系。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5.2,
+          "minutes": 60,
+          "prereqs": [
+            "差错检测与 CRC 校验"
+          ]
+        },
+        {
+          "chapter": "第3章 数据链路层",
+          "title": "PPP 与 HDLC 的成帧方式",
+          "summary": "能说明字节填充与零比特填充的作用，比较两种协议在成帧与差错控制上的差别，并还原填充前的原始数据。",
+          "importance": 1,
+          "difficulty": 2,
+          "weight": 4.2,
+          "minutes": 55,
+          "prereqs": []
+        },
+        {
+          "chapter": "第4章 网络层",
+          "title": "IPv4 分组格式与分片",
+          "summary": "能按首部字段读出总长度、标识与片偏移，判断分组是否需要分片，并计算各分片的偏移与标志位取值。",
+          "importance": 2,
+          "difficulty": 3,
+          "weight": 5.6,
+          "minutes": 75,
+          "prereqs": [
+            "以太网帧格式与介质访问控制"
+          ]
+        },
+        {
+          "chapter": "第4章 网络层",
+          "title": "IP 地址与 CIDR 路由聚合",
+          "summary": "能写出地址块并做路由聚合，判断给定地址是否属于某前缀，说明最长前缀匹配在分组转发中的作用。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 6.1,
+          "minutes": 80,
+          "prereqs": [
+            "IPv4 分组格式与分片"
+          ]
+        },
+        {
+          "chapter": "第4章 网络层",
+          "title": "ARP 与 ICMP 的作用",
+          "summary": "能说明地址解析的请求与应答过程及缓存的作用，用 ICMP 报文类型解释常见的连通性测试结果与典型差错。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 4.7,
+          "minutes": 55,
+          "prereqs": [
+            "IP 地址与 CIDR 路由聚合"
+          ]
+        },
+        {
+          "chapter": "第4章 网络层",
+          "title": "距离向量与链路状态算法",
+          "summary": "能比较两类路由算法交换的信息与收敛特点，用距离向量法逐步更新路由表，并说明计数到无穷问题的成因。",
+          "importance": 2,
+          "difficulty": 3,
+          "weight": 5.6,
+          "minutes": 75,
+          "prereqs": [
+            "IP 地址与 CIDR 路由聚合"
+          ]
+        },
+        {
+          "chapter": "第5章 传输层",
+          "title": "TCP 三次握手与四次挥手",
+          "summary": "能画出连接建立与释放的报文交互，说明序号与确认号的变化，并解释释放连接需要四次交互与时等待状态的原因。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 6.1,
+          "minutes": 85,
+          "prereqs": [
+            "IPv4 分组格式与分片"
+          ]
+        },
+        {
+          "chapter": "第5章 传输层",
+          "title": "TCP 流量控制与拥塞控制",
+          "summary": "能说明接收窗口对发送速率的限制，描述慢开始、拥塞避免、快重传与快恢复的触发条件与窗口变化过程。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 5.6,
+          "minutes": 85,
+          "prereqs": [
+            "TCP 三次握手与四次挥手"
+          ]
+        },
+        {
+          "chapter": "第5章 传输层",
+          "title": "UDP 的特点与应用场景",
+          "summary": "能比较用户数据报协议与 TCP 在连接、可靠性与开销上的差别，判断给定应用更适合哪种协议，并说明其首部字段。",
+          "importance": 2,
+          "difficulty": 1,
+          "weight": 4.2,
+          "minutes": 40,
+          "prereqs": [
+            "TCP 流量控制与拥塞控制"
+          ]
+        },
+        {
+          "chapter": "第6章 应用层",
+          "title": "DNS 的解析过程与缓存",
+          "summary": "能叙述递归查询与迭代查询的差别，画出域名解析的报文路径，说明缓存与生存时间对解析结果的影响。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 4.7,
+          "minutes": 55,
+          "prereqs": []
+        },
+        {
+          "chapter": "第6章 应用层",
+          "title": "HTTP 请求响应与连接管理",
+          "summary": "能写出请求行、首部与响应状态码的含义，说明持续连接与流水线的作用，并判断缓存控制首部带来的效果。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 4.7,
+          "minutes": 55,
+          "prereqs": [
+            "DNS 的解析过程与缓存"
+          ]
+        },
+        {
+          "chapter": "第6章 应用层",
+          "title": "DHCP 地址分配的交互流程",
+          "summary": "能叙述发现、提供、请求与确认四步交互，说明租期与续租的作用，并判断客户端未取得地址时的具体表现。",
+          "importance": 1,
+          "difficulty": 2,
+          "weight": 4.2,
+          "minutes": 55,
+          "prereqs": []
+        },
+        {
+          "chapter": "第7章 网络管理与性能",
+          "title": "网络管理模型与 SNMP 操作",
+          "summary": "能说明管理站、代理与管理信息库的分工，区分读取与设置两类操作，并指出轮询方式在大型网络中的开销。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 3.8,
+          "minutes": 35,
+          "prereqs": []
+        }
+      ]
+    }
+  ]
+}

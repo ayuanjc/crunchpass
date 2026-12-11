@@ -1,0 +1,920 @@
+{
+  "college": "金融与贸易学院",
+  "major": "投资学",
+  "batch": 1,
+  "courses": [
+    {
+      "name": "微观经济学",
+      "points": [
+        {
+          "chapter": "第1章 引论",
+          "title": "稀缺性与经济学的定义",
+          "summary": "能说明资源稀缺为何使选择成为必要，用机会成本衡量取舍的代价，并判断沉没成本是否应影响当前决策。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 3.1,
+          "minutes": 25,
+          "prereqs": []
+        },
+        {
+          "chapter": "第1章 引论",
+          "title": "微观经济学的三个基本问题",
+          "summary": "能说清生产什么、如何生产、为谁生产三个问题各自的含义，并判断给定的经济现象属于哪一类基本问题。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 2.9,
+          "minutes": 30,
+          "prereqs": []
+        },
+        {
+          "chapter": "第2章 需求、供给和均衡价格",
+          "title": "需求量的变动与需求的变动",
+          "summary": "能区分价格变动引起的需求量变动与其它因素引起的需求变动，并判断图形上是沿曲线移动还是整条曲线平移。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5.4,
+          "minutes": 55,
+          "prereqs": []
+        },
+        {
+          "chapter": "第2章 需求、供给和均衡价格",
+          "title": "均衡价格的形成与供求定理",
+          "summary": "能用供求曲线说明过剩与短缺如何推动价格回归均衡，并判断供求变动后均衡价格与均衡数量各自的变动方向。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 6.6,
+          "minutes": 60,
+          "prereqs": [
+            "需求量的变动与需求的变动"
+          ]
+        },
+        {
+          "chapter": "第2章 需求、供给和均衡价格",
+          "title": "需求价格弹性与销售收入",
+          "summary": "能用中点公式计算需求价格弹性，并按弹性大于或小于一判断降价促销能否增加销售收入。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 6.2,
+          "minutes": 75,
+          "prereqs": [
+            "需求量的变动与需求的变动"
+          ]
+        },
+        {
+          "chapter": "第2章 需求、供给和均衡价格",
+          "title": "支持价格与限制价格",
+          "summary": "能说明支持价格与限制价格各自的实施目的，并判断二者分别造成过剩还是短缺以及需要搭配的配套措施。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 3.3,
+          "minutes": 30,
+          "prereqs": [
+            "均衡价格的形成与供求定理"
+          ]
+        },
+        {
+          "chapter": "第3章 消费者选择",
+          "title": "边际效用递减与消费者均衡",
+          "summary": "能写出消费者均衡的条件，说明每单位货币的边际效用相等时总效用最大，并计算两种商品的购买数量组合。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 6.6,
+          "minutes": 50,
+          "prereqs": []
+        },
+        {
+          "chapter": "第3章 消费者选择",
+          "title": "无差异曲线与预算约束线",
+          "summary": "能画出无差异曲线并解释其凸向原点与互不相交的原因，用预算线斜率表示价格比，判断哪些消费组合可行。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 4.8,
+          "minutes": 55,
+          "prereqs": [
+            "边际效用递减与消费者均衡"
+          ]
+        },
+        {
+          "chapter": "第3章 消费者选择",
+          "title": "替代效应与收入效应的分解",
+          "summary": "能对正常品、低档品与吉芬品分解价格变动的替代效应和收入效应，并判断总效应方向与需求曲线斜率的关系。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 6.8,
+          "minutes": 75,
+          "prereqs": [
+            "无差异曲线与预算约束线"
+          ]
+        },
+        {
+          "chapter": "第4章 生产理论",
+          "title": "短期生产函数与边际报酬递减",
+          "summary": "能由总产量曲线推出平均产量与边际产量曲线，判断生产三阶段的分界点与理性厂商应选择的投入区间。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5.1,
+          "minutes": 65,
+          "prereqs": []
+        },
+        {
+          "chapter": "第4章 生产理论",
+          "title": "等产量线与边际技术替代率",
+          "summary": "能说明等产量线的基本特征与边际技术替代率递减的原因，并判断两种要素在技术上能否相互替代。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 4.8,
+          "minutes": 45,
+          "prereqs": [
+            "短期生产函数与边际报酬递减"
+          ]
+        },
+        {
+          "chapter": "第4章 生产理论",
+          "title": "生产者均衡与扩展线",
+          "summary": "能在等产量线与等成本线相切处求出要素最优组合，说明扩展线反映产量扩大时要素投入的变动路径。",
+          "importance": 1,
+          "difficulty": 3,
+          "weight": 3.3,
+          "minutes": 110,
+          "prereqs": [
+            "等产量线与边际技术替代率"
+          ]
+        },
+        {
+          "chapter": "第5章 成本理论",
+          "title": "显成本、隐成本与机会成本",
+          "summary": "能区分显成本、隐成本与机会成本，并判断某一项支出在会计利润与经济利润中是否应当扣除。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 3.1,
+          "minutes": 25,
+          "prereqs": []
+        },
+        {
+          "chapter": "第5章 成本理论",
+          "title": "短期成本曲线的相互关系",
+          "summary": "能由平均产量与边际产量的关系推出短期成本曲线，说明边际成本为何必定通过平均成本曲线的最低点。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 6.2,
+          "minutes": 85,
+          "prereqs": [
+            "短期生产函数与边际报酬递减"
+          ]
+        },
+        {
+          "chapter": "第5章 成本理论",
+          "title": "长期平均成本与规模经济",
+          "summary": "能说明长期平均成本曲线是短期成本曲线的包络线，并判断规模经济与规模不经济的成因与表现。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5.4,
+          "minutes": 65,
+          "prereqs": [
+            "短期成本曲线的相互关系"
+          ]
+        },
+        {
+          "chapter": "第6章 完全竞争市场",
+          "title": "完全竞争厂商的短期均衡",
+          "summary": "能按价格与平均成本、平均可变成本的位置关系判断厂商盈利、保本还是亏损，并求出利润最大化的产量。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 6.6,
+          "minutes": 45,
+          "prereqs": []
+        },
+        {
+          "chapter": "第6章 完全竞争市场",
+          "title": "停止营业点与长期均衡",
+          "summary": "能说明价格等于平均可变成本最低点时的停止营业条件，推导长期均衡中价格与边际成本、平均成本的关系。",
+          "importance": 2,
+          "difficulty": 3,
+          "weight": 4.8,
+          "minutes": 75,
+          "prereqs": [
+            "完全竞争厂商的短期均衡"
+          ]
+        },
+        {
+          "chapter": "第7章 不完全竞争市场",
+          "title": "垄断厂商的均衡与价格歧视",
+          "summary": "能按边际收益等于边际成本确定垄断产量与价格，并比较三级价格歧视在不同市场之间定价的差别。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 7,
+          "minutes": 85,
+          "prereqs": []
+        },
+        {
+          "chapter": "第7章 不完全竞争市场",
+          "title": "古诺模型的产量决策",
+          "summary": "能写出双寡头厂商的反应函数并求出古诺均衡产量，比较它与竞争均衡、串谋均衡在产量和价格上的差异。",
+          "importance": 2,
+          "difficulty": 3,
+          "weight": 5.1,
+          "minutes": 95,
+          "prereqs": [
+            "垄断厂商的均衡与价格歧视"
+          ]
+        },
+        {
+          "chapter": "第8章 生产要素价格的决定",
+          "title": "要素供给与劳动供给曲线",
+          "summary": "能说明劳动供给曲线向后弯曲的替代效应与收入效应解释，并判断工资率上升时劳动供给的实际变动方向。",
+          "importance": 1,
+          "difficulty": 2,
+          "weight": 2.9,
+          "minutes": 65,
+          "prereqs": []
+        }
+      ]
+    },
+    {
+      "name": "宏观经济学",
+      "points": [
+        {
+          "chapter": "第1章 国民收入核算",
+          "title": "国内生产总值的核算方法",
+          "summary": "能按支出法与收入法核算国内生产总值，判断哪一笔交易计入当年产出，并说明核算中要避免的重复计算。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 5.6,
+          "minutes": 45,
+          "prereqs": []
+        },
+        {
+          "chapter": "第1章 国民收入核算",
+          "title": "名义GDP与实际GDP的换算",
+          "summary": "能用国内生产总值折算指数把名义值换算为实际值，说明两者差异的来源，并判断物价变动对增长率的影响。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 4.1,
+          "minutes": 50,
+          "prereqs": [
+            "国内生产总值的核算方法"
+          ]
+        },
+        {
+          "chapter": "第1章 国民收入核算",
+          "title": "国民收入核算的恒等关系",
+          "summary": "能写出两部门与三部门经济的储蓄投资恒等式，并判断给定收支数据在核算口径下是否满足恒等关系。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 2.8,
+          "minutes": 35,
+          "prereqs": []
+        },
+        {
+          "chapter": "第2章 简单国民收入决定理论",
+          "title": "消费函数与边际消费倾向",
+          "summary": "能由消费函数读出自主消费与边际消费倾向，说明边际消费倾向小于平均消费倾向的原因与递减规律。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 5.6,
+          "minutes": 60,
+          "prereqs": []
+        },
+        {
+          "chapter": "第2章 简单国民收入决定理论",
+          "title": "投资乘数的推导与计算",
+          "summary": "能推导两部门与三部门乘数，计算投资变动引起的国民收入变动量，并说明乘数发挥作用需要的前提条件。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 5.3,
+          "minutes": 75,
+          "prereqs": [
+            "消费函数与边际消费倾向"
+          ]
+        },
+        {
+          "chapter": "第2章 简单国民收入决定理论",
+          "title": "三部门国民收入的决定",
+          "summary": "能用收入支出法求出均衡国民收入，并判断政府购买、税收与转移支付变动对均衡产出的方向与幅度。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 4.6,
+          "minutes": 45,
+          "prereqs": [
+            "消费函数与边际消费倾向"
+          ]
+        },
+        {
+          "chapter": "第3章 产品市场和货币市场的一般均衡",
+          "title": "IS曲线的推导与移动",
+          "summary": "能由投资储蓄的恒等关系推导IS曲线方程，判断利率、政府购买与税收变动使曲线移动的方向。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 5.6,
+          "minutes": 95,
+          "prereqs": [
+            "三部门国民收入的决定"
+          ]
+        },
+        {
+          "chapter": "第3章 产品市场和货币市场的一般均衡",
+          "title": "LM曲线的三个区域",
+          "summary": "能说明LM曲线凯恩斯区域、中间区域与古典区域各自的斜率特征，并判断财政与货币政策在不同区域的效力。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 5.3,
+          "minutes": 55,
+          "prereqs": []
+        },
+        {
+          "chapter": "第3章 产品市场和货币市场的一般均衡",
+          "title": "IS-LM模型的均衡与失衡",
+          "summary": "能求出产品市场与货币市场同时均衡的利率与收入组合，并判断四个失衡区域中利率与收入的调整方向。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 4.6,
+          "minutes": 60,
+          "prereqs": [
+            "IS曲线的推导与移动",
+            "LM曲线的三个区域"
+          ]
+        },
+        {
+          "chapter": "第4章 宏观经济政策分析",
+          "title": "财政政策的挤出效应",
+          "summary": "能说明政府支出增加抬高利率从而挤出私人投资的作用机制，并判断两条曲线斜率如何影响挤出的程度。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 5.6,
+          "minutes": 85,
+          "prereqs": [
+            "IS-LM模型的均衡与失衡"
+          ]
+        },
+        {
+          "chapter": "第4章 宏观经济政策分析",
+          "title": "货币政策效果的强弱判断",
+          "summary": "能比较两条曲线的陡峭程度对货币政策效果的影响，并说明流动性陷阱下货币政策为何难以刺激产出。",
+          "importance": 2,
+          "difficulty": 3,
+          "weight": 4.1,
+          "minutes": 95,
+          "prereqs": [
+            "LM曲线的三个区域"
+          ]
+        },
+        {
+          "chapter": "第5章 宏观经济政策实践",
+          "title": "财政政策工具与自动稳定器",
+          "summary": "能列举政府购买、税收与转移支付的作用方式，说明累进税与失业救济为何能自动平抑经济波动。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 6,
+          "minutes": 50,
+          "prereqs": []
+        },
+        {
+          "chapter": "第5章 宏观经济政策实践",
+          "title": "货币政策的三大工具",
+          "summary": "能说明法定准备金率、再贴现率与公开市场业务的作用方向，并判断不同工具在调节力度与灵活性上的差别。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 5.6,
+          "minutes": 55,
+          "prereqs": []
+        },
+        {
+          "chapter": "第5章 宏观经济政策实践",
+          "title": "相机抉择与政策时滞",
+          "summary": "能区分内部时滞与外部时滞的构成环节，并判断政策时滞为何会使稳定政策本身成为经济波动的来源。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 2.5,
+          "minutes": 30,
+          "prereqs": []
+        },
+        {
+          "chapter": "第6章 总需求—总供给模型",
+          "title": "总需求曲线的推导与移动",
+          "summary": "能由IS-LM模型推导总需求曲线，说明其向右下方倾斜的原因，并判断政策与预期变动使曲线移动的方向。",
+          "importance": 2,
+          "difficulty": 3,
+          "weight": 4.6,
+          "minutes": 95,
+          "prereqs": [
+            "IS-LM模型的均衡与失衡"
+          ]
+        },
+        {
+          "chapter": "第6章 总需求—总供给模型",
+          "title": "短期与长期总供给曲线",
+          "summary": "能区分短期总供给曲线的三种形态与长期总供给曲线的垂直特征，并判断需求冲击在长短期下的不同后果。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 5.6,
+          "minutes": 45,
+          "prereqs": []
+        },
+        {
+          "chapter": "第7章 失业与通货膨胀",
+          "title": "失业的类型与自然失业率",
+          "summary": "能区分摩擦性、结构性与周期性失业，说明自然失业率的构成，并判断某一具体失业现象属于哪一类。",
+          "importance": 3,
+          "difficulty": 1,
+          "weight": 5.3,
+          "minutes": 25,
+          "prereqs": []
+        },
+        {
+          "chapter": "第7章 失业与通货膨胀",
+          "title": "菲利普斯曲线的短期与长期",
+          "summary": "能说明短期菲利普斯曲线的取舍关系与长期曲线垂直的原因，并判断预期调整后通胀与失业的关系变化。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 5.9,
+          "minutes": 85,
+          "prereqs": [
+            "失业的类型与自然失业率"
+          ]
+        },
+        {
+          "chapter": "第7章 失业与通货膨胀",
+          "title": "通货膨胀的成因与再分配效应",
+          "summary": "能区分需求拉动与成本推动型通胀，并判断未预期通胀对债权人、债务人与固定收入者的不同影响。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 4.4,
+          "minutes": 60,
+          "prereqs": []
+        },
+        {
+          "chapter": "第8章 经济增长与经济周期",
+          "title": "索洛模型的资本积累与稳态",
+          "summary": "能画出资本积累与折旧曲线并求出稳态资本存量，判断储蓄率与人口增长率变动对稳态产出的影响。",
+          "importance": 2,
+          "difficulty": 3,
+          "weight": 4.1,
+          "minutes": 110,
+          "prereqs": []
+        },
+        {
+          "chapter": "第8章 经济增长与经济周期",
+          "title": "经济周期的阶段与特征",
+          "summary": "能说出繁荣、衰退、萧条与复苏四个阶段的交替顺序，并判断就业与物价在周期各阶段的典型表现。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 2.8,
+          "minutes": 25,
+          "prereqs": []
+        }
+      ]
+    },
+    {
+      "name": "会计学",
+      "points": [
+        {
+          "chapter": "第1章 总论",
+          "title": "会计要素与会计等式",
+          "summary": "能识别资产、负债、所有者权益、收入、费用与利润六要素，并判断一笔交易发生后会计恒等式两边的变化。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 6,
+          "minutes": 45,
+          "prereqs": []
+        },
+        {
+          "chapter": "第1章 总论",
+          "title": "会计基本假设与信息质量要求",
+          "summary": "能说出四项基本假设的内容，并判断某一会计处理是否违背可靠性、相关性或谨慎性的质量要求。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 2.7,
+          "minutes": 30,
+          "prereqs": [
+            "会计要素与会计等式"
+          ]
+        },
+        {
+          "chapter": "第1章 总论",
+          "title": "权责发生制与收付实现制",
+          "summary": "能按两种确认基础分别确定本期收入与费用，并判断预收、预付与应计项目在各期之间应如何分配。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 6.5,
+          "minutes": 55,
+          "prereqs": []
+        },
+        {
+          "chapter": "第2章 会计科目与账户",
+          "title": "会计科目的设置与分类",
+          "summary": "能按经济内容把会计科目划分为资产、负债、共同、所有者权益、成本与损益类，并归入正确的要素。",
+          "importance": 2,
+          "difficulty": 1,
+          "weight": 4.7,
+          "minutes": 40,
+          "prereqs": [
+            "会计要素与会计等式"
+          ]
+        },
+        {
+          "chapter": "第2章 会计科目与账户",
+          "title": "账户的结构与发生额关系",
+          "summary": "能写出账户期末余额的计算公式，说明借贷两方各自登记的内容，并判断某一账户的余额方向是否正确。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 2.7,
+          "minutes": 25,
+          "prereqs": []
+        },
+        {
+          "chapter": "第3章 复式记账与借贷记账法",
+          "title": "借贷记账法的记账规则",
+          "summary": "能按有借必有贷、借贷必相等的要求编制简单分录，并判断给定分录的借贷方向与金额是否正确。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 6.4,
+          "minutes": 45,
+          "prereqs": [
+            "账户的结构与发生额关系"
+          ]
+        },
+        {
+          "chapter": "第3章 复式记账与借贷记账法",
+          "title": "试算平衡表的编制与局限",
+          "summary": "能编制发生额与余额试算平衡表，说明平衡只能发现部分错误，并判断哪些错账不会破坏借贷平衡。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 6,
+          "minutes": 50,
+          "prereqs": [
+            "借贷记账法的记账规则"
+          ]
+        },
+        {
+          "chapter": "第4章 企业主要经济业务的核算",
+          "title": "采购与生产业务的核算",
+          "summary": "能编制材料采购、入库与生产领用的分录，计算材料成本差异与完工产品成本，并结转本期制造费用。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 5.7,
+          "minutes": 110,
+          "prereqs": [
+            "借贷记账法的记账规则"
+          ]
+        },
+        {
+          "chapter": "第4章 企业主要经济业务的核算",
+          "title": "销售业务与收入确认",
+          "summary": "能按实现原则确认主营业务收入，处理现金折扣与销售退回，并判断预收货款在何时转为当期收入。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 6.4,
+          "minutes": 60,
+          "prereqs": []
+        },
+        {
+          "chapter": "第4章 企业主要经济业务的核算",
+          "title": "利润形成与分配的核算",
+          "summary": "能结转各项收入与费用计算营业利润和利润总额，计提所得税与盈余公积，并确定期末未分配利润。",
+          "importance": 2,
+          "difficulty": 3,
+          "weight": 4.7,
+          "minutes": 85,
+          "prereqs": [
+            "销售业务与收入确认"
+          ]
+        },
+        {
+          "chapter": "第4章 企业主要经济业务的核算",
+          "title": "固定资产取得与折旧的核算",
+          "summary": "能确定固定资产的入账价值，用年限平均法计提折旧，并判断后续支出应资本化还是计入当期费用。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 4.4,
+          "minutes": 45,
+          "prereqs": []
+        },
+        {
+          "chapter": "第5章 会计凭证与会计账簿",
+          "title": "原始凭证与记账凭证的审核",
+          "summary": "能说出两类凭证各自应审核的要点，并判断记载不真实、不完整或不合法的凭证应当如何处理。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 3,
+          "minutes": 40,
+          "prereqs": []
+        },
+        {
+          "chapter": "第5章 会计凭证与会计账簿",
+          "title": "账簿的登记规则与错账更正",
+          "summary": "能按平行登记要求登记总账与明细账，并用划线更正、红字冲销与补充登记法更正不同类型的错账。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 6,
+          "minutes": 55,
+          "prereqs": [
+            "借贷记账法的记账规则"
+          ]
+        },
+        {
+          "chapter": "第6章 财产清查",
+          "title": "财产清查的方法与结果处理",
+          "summary": "能对实物、现金与往来款项选用适当的清查方法，并判断盘盈盘亏在批准前后应分别记入哪些账户。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 4.4,
+          "minutes": 60,
+          "prereqs": []
+        },
+        {
+          "chapter": "第6章 财产清查",
+          "title": "银行存款余额调节表的编制",
+          "summary": "能按未达账项编制余额调节表，判断调节后余额相等是否意味着账务无误，并说明未达账项的类型。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 6.4,
+          "minutes": 95,
+          "prereqs": [
+            "财产清查的方法与结果处理"
+          ]
+        },
+        {
+          "chapter": "第7章 财务会计报告",
+          "title": "资产负债表的结构与编制",
+          "summary": "能按流动性排列资产负债表项目，根据总账与明细账余额填列，并判断报表是否满足会计恒等式。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 6,
+          "minutes": 45,
+          "prereqs": []
+        },
+        {
+          "chapter": "第7章 财务会计报告",
+          "title": "利润表的编制与利润构成",
+          "summary": "能分步计算营业利润、利润总额与净利润，并说明综合收益总额在报表中如何列示与衔接。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 4.4,
+          "minutes": 50,
+          "prereqs": [
+            "利润形成与分配的核算"
+          ]
+        },
+        {
+          "chapter": "第7章 财务会计报告",
+          "title": "现金流量表的分类与编制",
+          "summary": "能划分经营、投资与筹资活动的现金流量，用直接法填列主要项目，并判断间接法下需要调整的项目。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 6.4,
+          "minutes": 85,
+          "prereqs": []
+        },
+        {
+          "chapter": "第8章 账务处理程序",
+          "title": "记账凭证账务处理程序",
+          "summary": "能说出该程序从审核凭证到编制报表的步骤顺序，并说明它适用于业务量较小单位的理由。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 2.8,
+          "minutes": 35,
+          "prereqs": []
+        },
+        {
+          "chapter": "第8章 账务处理程序",
+          "title": "科目汇总表账务处理程序",
+          "summary": "能编制科目汇总表并据以登记总账，判断汇总表的试算平衡与总账登记之间的关系及其局限。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 4.4,
+          "minutes": 65,
+          "prereqs": [
+            "记账凭证账务处理程序"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "公司金融",
+      "points": [
+        {
+          "chapter": "第1章 公司金融导论",
+          "title": "公司理财目标与代理冲突",
+          "summary": "能比较利润最大化与股东财富最大化的差别，说明股东与债权人、经理之间的代理冲突及可用的约束手段。",
+          "importance": 2,
+          "difficulty": 1,
+          "weight": 4.6,
+          "minutes": 25,
+          "prereqs": []
+        },
+        {
+          "chapter": "第1章 公司金融导论",
+          "title": "企业组织形式与财务决策",
+          "summary": "能比较独资、合伙与公司在责任与筹资上的差异，并说明投资、融资与股利决策各自解决的问题。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 2.6,
+          "minutes": 30,
+          "prereqs": []
+        },
+        {
+          "chapter": "第2章 财务报表分析",
+          "title": "杜邦分析法的因素分解",
+          "summary": "能把净资产收益率分解为销售净利率、总资产周转率与权益乘数，并判断各因素变动对它的影响方向。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 6.1,
+          "minutes": 95,
+          "prereqs": []
+        },
+        {
+          "chapter": "第2章 财务报表分析",
+          "title": "短期偿债能力比率的计算",
+          "summary": "能计算流动比率、速动比率与现金比率，说明存货与预付款对速动比率的影响，并判断短期偿付压力。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 4.6,
+          "minutes": 60,
+          "prereqs": []
+        },
+        {
+          "chapter": "第2章 财务报表分析",
+          "title": "自由现金流量的估算",
+          "summary": "能由经营现金流扣除资本性支出得到企业自由现金流，并判断营运资本增加对当期现金流的抵减作用。",
+          "importance": 2,
+          "difficulty": 3,
+          "weight": 4.3,
+          "minutes": 75,
+          "prereqs": [
+            "短期偿债能力比率的计算"
+          ]
+        },
+        {
+          "chapter": "第3章 货币时间价值",
+          "title": "复利终值与现值的计算",
+          "summary": "能用复利公式在给定利率与期数下求终值或现值，并判断计息次数增加对实际收益的影响。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 6.3,
+          "minutes": 45,
+          "prereqs": []
+        },
+        {
+          "chapter": "第3章 货币时间价值",
+          "title": "普通年金与永续年金的估值",
+          "summary": "能计算普通年金的现值与终值，说明永续年金与增长型永续年金的估值公式并用于债券和股票定价。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 5.9,
+          "minutes": 95,
+          "prereqs": [
+            "复利终值与现值的计算"
+          ]
+        },
+        {
+          "chapter": "第3章 货币时间价值",
+          "title": "名义利率与实际利率的换算",
+          "summary": "能按计息期把名义年利率换算为实际年利率，并比较不同计息频率下贷款或存款的真实成本。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 4.3,
+          "minutes": 55,
+          "prereqs": [
+            "复利终值与现值的计算"
+          ]
+        },
+        {
+          "chapter": "第4章 资本预算与投资决策",
+          "title": "净现值法的决策规则",
+          "summary": "能按给定折现率计算项目净现值并据以取舍，说明净现值为零时项目报酬率与折现率的相等关系。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 6.3,
+          "minutes": 60,
+          "prereqs": [
+            "复利终值与现值的计算"
+          ]
+        },
+        {
+          "chapter": "第4章 资本预算与投资决策",
+          "title": "内部收益率与净现值的冲突",
+          "summary": "能求内部收益率并比较互斥项目下两种方法的排序差异，说明多重内部收益率的产生原因与处理方法。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 5.9,
+          "minutes": 85,
+          "prereqs": [
+            "净现值法的决策规则"
+          ]
+        },
+        {
+          "chapter": "第4章 资本预算与投资决策",
+          "title": "增量现金流量的识别",
+          "summary": "能区分相关成本与沉没成本，把机会成本与副效应计入增量现金流，并判断营运资本投入的回收时点。",
+          "importance": 2,
+          "difficulty": 3,
+          "weight": 4.3,
+          "minutes": 95,
+          "prereqs": [
+            "净现值法的决策规则"
+          ]
+        },
+        {
+          "chapter": "第5章 风险与收益",
+          "title": "期望收益与方差度量风险",
+          "summary": "能由概率分布计算期望收益率、方差与标准差，并用变异系数比较不同规模投资项目的风险高低。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 6.3,
+          "minutes": 50,
+          "prereqs": []
+        },
+        {
+          "chapter": "第5章 风险与收益",
+          "title": "投资组合的风险分散效应",
+          "summary": "能说明协方差与相关系数如何决定组合风险，并判断相关系数为负时分散化能消除哪一部分风险。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 4.6,
+          "minutes": 55,
+          "prereqs": [
+            "期望收益与方差度量风险"
+          ]
+        },
+        {
+          "chapter": "第6章 资本资产定价模型",
+          "title": "资本资产定价模型与贝塔",
+          "summary": "能由贝塔系数与市场风险溢价计算必要收益率，说明只有系统风险获得补偿的原因与贝塔的经济含义。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 5.6,
+          "minutes": 85,
+          "prereqs": [
+            "投资组合的风险分散效应"
+          ]
+        },
+        {
+          "chapter": "第6章 资本资产定价模型",
+          "title": "证券市场线与项目折现率",
+          "summary": "能画出证券市场线并判断资产定价是否偏离，用可比公司的贝塔调整后确定项目的风险调整折现率。",
+          "importance": 2,
+          "difficulty": 3,
+          "weight": 4.9,
+          "minutes": 95,
+          "prereqs": [
+            "资本资产定价模型与贝塔"
+          ]
+        },
+        {
+          "chapter": "第7章 资本成本与资本结构",
+          "title": "加权平均资本成本的计算",
+          "summary": "能按市场价值权重计算债务与股权的加权平均资本成本，并说明为何用税后债务成本作为债务成本。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 5.9,
+          "minutes": 110,
+          "prereqs": [
+            "资本资产定价模型与贝塔"
+          ]
+        },
+        {
+          "chapter": "第7章 资本成本与资本结构",
+          "title": "MM定理与资本结构权衡",
+          "summary": "能说明无税与有税条件下MM定理的结论，结合税盾收益与财务困境成本判断最优资本结构是否存在。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 5.6,
+          "minutes": 75,
+          "prereqs": [
+            "加权平均资本成本的计算"
+          ]
+        },
+        {
+          "chapter": "第7章 资本成本与资本结构",
+          "title": "经营杠杆与财务杠杆",
+          "summary": "能计算经营杠杆度与财务杠杆度，说明固定成本与固定利息支出如何放大销售变动对利润的影响。",
+          "importance": 1,
+          "difficulty": 2,
+          "weight": 3,
+          "minutes": 55,
+          "prereqs": []
+        },
+        {
+          "chapter": "第8章 股利政策",
+          "title": "股利政策的类型与信号效应",
+          "summary": "能比较剩余股利、固定股利与固定支付率政策，并说明股利变动向市场传递的信号与客户效应。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 4.6,
+          "minutes": 60,
+          "prereqs": []
+        },
+        {
+          "chapter": "第9章 营运资本管理",
+          "title": "现金周转期与营运资本策略",
+          "summary": "能计算存货、应收与应付周转天数并得出现金周转期，判断激进型与保守型营运资本策略的取舍。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 4.3,
+          "minutes": 65,
+          "prereqs": []
+        }
+      ]
+    }
+  ]
+}

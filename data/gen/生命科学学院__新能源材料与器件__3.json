@@ -1,0 +1,459 @@
+{
+  "college": "生命科学学院",
+  "major": "新能源材料与器件",
+  "batch": 3,
+  "courses": [
+    {
+      "name": "储能技术及应用",
+      "points": [
+        {
+          "chapter": "第1章 储能技术分类与评价指标",
+          "title": "储能技术的分类与适用场景",
+          "summary": "能按能量形式把储能技术分为机械、电化学、电磁与热储能，判断各类技术在容量与响应速度上的适用场景。",
+          "importance": 2,
+          "difficulty": 1,
+          "weight": 3.5,
+          "minutes": 35,
+          "prereqs": []
+        },
+        {
+          "chapter": "第1章 储能技术分类与评价指标",
+          "title": "储能系统的效率与自放电",
+          "summary": "能区分充放电效率、往返效率与自放电率三个指标，判断长期静置后系统荷电保持能力的高低与影响因素。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5.5,
+          "minutes": 50,
+          "prereqs": [
+            "储能技术的分类与适用场景"
+          ]
+        },
+        {
+          "chapter": "第1章 储能技术分类与评价指标",
+          "title": "平准化成本与寿命周期",
+          "summary": "能按初始投资、循环寿命与运维费用比较储能方案的经济性，判断度电成本对寿命与利用率的敏感性。",
+          "importance": 1,
+          "difficulty": 2,
+          "weight": 3,
+          "minutes": 45,
+          "prereqs": []
+        },
+        {
+          "chapter": "第2章 抽水蓄能与压缩空气储能",
+          "title": "抽水蓄能的能量转换过程",
+          "summary": "能说明抽水蓄能抽水与发电两个过程的能量流向，判断上下库落差、流量与机组效率对出力的影响。",
+          "importance": 2,
+          "difficulty": 1,
+          "weight": 5,
+          "minutes": 35,
+          "prereqs": [
+            "储能技术的分类与适用场景"
+          ]
+        },
+        {
+          "chapter": "第2章 抽水蓄能与压缩空气储能",
+          "title": "压缩空气储能的储气方式",
+          "summary": "能比较补燃式与非补燃式压缩空气储能的流程差别，判断储气室型式对系统效率与厂址选择的约束。",
+          "importance": 1,
+          "difficulty": 2,
+          "weight": 2.5,
+          "minutes": 45,
+          "prereqs": []
+        },
+        {
+          "chapter": "第2章 抽水蓄能与压缩空气储能",
+          "title": "大规模机械储能的调峰作用",
+          "summary": "能说明机械储能在调峰调频中的响应特性，判断启动时间与爬坡速率对电网支撑能力的影响程度。",
+          "importance": 2,
+          "difficulty": 1,
+          "weight": 5,
+          "minutes": 30,
+          "prereqs": [
+            "抽水蓄能的能量转换过程"
+          ]
+        },
+        {
+          "chapter": "第3章 飞轮与超导磁储能",
+          "title": "飞轮储能的转速与储能量",
+          "summary": "能由转动惯量与转速变化算出飞轮储能量，判断材料比强度对最高转速与能量密度的限制作用。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 8.6,
+          "minutes": 85,
+          "prereqs": []
+        },
+        {
+          "chapter": "第3章 飞轮与超导磁储能",
+          "title": "超导磁储能的能量与损耗",
+          "summary": "能说明超导线圈储能的能量表达式，判断低温维持功耗与失超保护对系统效率和安全的影响。",
+          "importance": 2,
+          "difficulty": 3,
+          "weight": 5,
+          "minutes": 75,
+          "prereqs": [
+            "飞轮储能的转速与储能量"
+          ]
+        },
+        {
+          "chapter": "第3章 飞轮与超导磁储能",
+          "title": "功率型储能的响应时间",
+          "summary": "能比较飞轮、超导与超级电容储能的响应时间与持续放电时间，判断电能质量治理场景的选型依据。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 4.5,
+          "minutes": 50,
+          "prereqs": [
+            "超导磁储能的能量与损耗"
+          ]
+        },
+        {
+          "chapter": "第4章 电化学储能系统",
+          "title": "电池储能系统的拓扑结构",
+          "summary": "能说明集中式与组串式储能的拓扑差别，判断并联失配、环流与木桶效应对系统效率的影响。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 7.6,
+          "minutes": 80,
+          "prereqs": []
+        },
+        {
+          "chapter": "第4章 电化学储能系统",
+          "title": "荷电状态与健康状态的估计",
+          "summary": "能说明安时积分与开路电压法的适用条件，判断荷电状态估计误差的主要来源与修正方向。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 8.1,
+          "minutes": 90,
+          "prereqs": [
+            "电池储能系统的拓扑结构"
+          ]
+        },
+        {
+          "chapter": "第4章 电化学储能系统",
+          "title": "储能变流器的工作模式",
+          "summary": "能说明储能变流器在并网与离网模式下的控制目标，判断有功无功调节与并离网切换的响应方式。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5.5,
+          "minutes": 55,
+          "prereqs": [
+            "电池储能系统的拓扑结构"
+          ]
+        },
+        {
+          "chapter": "第4章 电化学储能系统",
+          "title": "电池组的均衡与保护",
+          "summary": "能区分被动均衡与主动均衡的能量路径，判断过充过放保护阈值与均衡策略之间的配合关系。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 7.1,
+          "minutes": 55,
+          "prereqs": [
+            "荷电状态与健康状态的估计"
+          ]
+        },
+        {
+          "chapter": "第5章 储热与相变储热",
+          "title": "显热储热与相变储热",
+          "summary": "能比较显热与潜热储热的储热密度与温度稳定性，判断相变材料过冷与相分离对放热过程的影响。",
+          "importance": 1,
+          "difficulty": 2,
+          "weight": 4.5,
+          "minutes": 50,
+          "prereqs": []
+        },
+        {
+          "chapter": "第5章 储热与相变储热",
+          "title": "储热系统的保温与损失",
+          "summary": "能由散热面积与保温层热阻估算热损失，判断长期储热时温度衰减的主要途径与改善措施。",
+          "importance": 1,
+          "difficulty": 2,
+          "weight": 2.5,
+          "minutes": 45,
+          "prereqs": []
+        },
+        {
+          "chapter": "第6章 氢储能与化学储能",
+          "title": "电解水制氢的能量效率",
+          "summary": "能说明电解水制氢的电压构成与效率损失来源，判断温度、电流密度与隔膜对单位能耗的影响。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 7.6,
+          "minutes": 80,
+          "prereqs": []
+        },
+        {
+          "chapter": "第6章 氢储能与化学储能",
+          "title": "储氢方式与输运成本",
+          "summary": "能比较高压气态、液氢与固态储氢的体积密度与能耗，判断输运距离对储氢方式选择的决定作用。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 3.5,
+          "minutes": 35,
+          "prereqs": [
+            "电解水制氢的能量效率"
+          ]
+        },
+        {
+          "chapter": "第7章 储能系统集成与并网",
+          "title": "储能系统的安全设计",
+          "summary": "能说明电池储能的热管理与消防设计要求，判断热失控蔓延的阻断措施与舱室布置的基本原则。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 6,
+          "minutes": 55,
+          "prereqs": [
+            "电池组的均衡与保护"
+          ]
+        },
+        {
+          "chapter": "第7章 储能系统集成与并网",
+          "title": "并网标准与电能质量",
+          "summary": "能判断储能并网时电压偏差、谐波与功率因数的影响，说明并网检测的主要项目与合格判据。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5,
+          "minutes": 50,
+          "prereqs": [
+            "储能变流器的工作模式"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "电池管理系统",
+      "points": [
+        {
+          "chapter": "第1章 功能与系统架构",
+          "title": "电池管理系统的功能划分",
+          "summary": "能说明采集、估计、均衡与保护四类功能的分工，判断集中式与分布式架构各自适用的整车或储能场合。",
+          "importance": 2,
+          "difficulty": 1,
+          "weight": 5.4,
+          "minutes": 35,
+          "prereqs": []
+        },
+        {
+          "chapter": "第1章 功能与系统架构",
+          "title": "主从式架构与通信拓扑",
+          "summary": "能说明主控与从控的职责划分，判断菊花链与总线拓扑在采样同步、成本与可靠性上的差别。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 4.9,
+          "minutes": 50,
+          "prereqs": [
+            "电池管理系统的功能划分"
+          ]
+        },
+        {
+          "chapter": "第2章 数据采集与信号处理",
+          "title": "单体电压采样的精度要求",
+          "summary": "能判断采样精度与分辨率对荷电状态估计的影响，说明分压电阻、基准源与走线引入的误差来源。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 7.9,
+          "minutes": 60,
+          "prereqs": []
+        },
+        {
+          "chapter": "第2章 数据采集与信号处理",
+          "title": "电流采样与分流器选型",
+          "summary": "能比较分流器与霍尔传感器的量程、温漂与响应速度，判断充放电电流积分误差的累积规律。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 4.4,
+          "minutes": 50,
+          "prereqs": [
+            "单体电压采样的精度要求"
+          ]
+        },
+        {
+          "chapter": "第2章 数据采集与信号处理",
+          "title": "采样同步与共模干扰",
+          "summary": "能说明多通道采样的同步误差与共模干扰来源，判断隔离、滤波与屏蔽措施之间的取舍关系。",
+          "importance": 2,
+          "difficulty": 1,
+          "weight": 4.5,
+          "minutes": 35,
+          "prereqs": [
+            "单体电压采样的精度要求"
+          ]
+        },
+        {
+          "chapter": "第3章 荷电状态估计",
+          "title": "安时积分的初值与累积误差",
+          "summary": "能说明安时积分的初值依赖与累积误差，判断库仑效率修正与周期校准对长期估计精度的作用。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 8.4,
+          "minutes": 85,
+          "prereqs": [
+            "电流采样与分流器选型"
+          ]
+        },
+        {
+          "chapter": "第3章 荷电状态估计",
+          "title": "开路电压法的静置条件",
+          "summary": "能说明开路电压与荷电状态的对应关系，判断静置时间不足、温度与老化造成的估计偏差。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 4.9,
+          "minutes": 55,
+          "prereqs": [
+            "安时积分的初值与累积误差"
+          ]
+        },
+        {
+          "chapter": "第3章 荷电状态估计",
+          "title": "卡尔曼滤波的估计流程",
+          "summary": "能写出状态方程与观测方程并说明卡尔曼增益的作用，判断模型参数失配对收敛速度与精度的影响。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 8.9,
+          "minutes": 90,
+          "prereqs": [
+            "安时积分的初值与累积误差"
+          ]
+        },
+        {
+          "chapter": "第3章 荷电状态估计",
+          "title": "等效电路模型的参数辨识",
+          "summary": "能由脉冲试验数据辨识欧姆内阻与极化参数，判断模型阶数对估计精度与运算量的权衡关系。",
+          "importance": 2,
+          "difficulty": 3,
+          "weight": 4.5,
+          "minutes": 75,
+          "prereqs": [
+            "卡尔曼滤波的估计流程"
+          ]
+        },
+        {
+          "chapter": "第3章 荷电状态估计",
+          "title": "低温与老化对估计的影响",
+          "summary": "能说明低温下内阻增大与可用容量下降对估计的干扰，判断老化后模型参数需要重新标定的原因。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 4.9,
+          "minutes": 55,
+          "prereqs": [
+            "等效电路模型的参数辨识"
+          ]
+        },
+        {
+          "chapter": "第4章 健康状态与寿命预测",
+          "title": "健康状态的定义与标定",
+          "summary": "能由容量衰减与内阻增长定义健康状态，判断标定工况、温度与充放电倍率对结果可比性的影响。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 4.5,
+          "minutes": 50,
+          "prereqs": [
+            "安时积分的初值与累积误差"
+          ]
+        },
+        {
+          "chapter": "第4章 健康状态与寿命预测",
+          "title": "循环寿命的外推方法",
+          "summary": "能由加速老化数据拟合容量衰减趋势，判断外推时工况差异、样本分散与模型选择带来的不确定性。",
+          "importance": 1,
+          "difficulty": 3,
+          "weight": 3.5,
+          "minutes": 70,
+          "prereqs": [
+            "健康状态的定义与标定"
+          ]
+        },
+        {
+          "chapter": "第5章 均衡与热管理",
+          "title": "被动均衡与主动均衡",
+          "summary": "能比较被动均衡的耗散与主动均衡的能量转移路径，判断均衡电流、效率与成本之间的取舍。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 6.4,
+          "minutes": 55,
+          "prereqs": []
+        },
+        {
+          "chapter": "第5章 均衡与热管理",
+          "title": "均衡阈值的设定依据",
+          "summary": "能按单体压差与荷电状态差设定均衡阈值，判断静置、充电与放电工况下判据的差别与滞回设计。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 3,
+          "minutes": 30,
+          "prereqs": [
+            "被动均衡与主动均衡"
+          ]
+        },
+        {
+          "chapter": "第5章 均衡与热管理",
+          "title": "液冷与风冷的散热能力",
+          "summary": "能比较液冷与风冷的换热系数与系统复杂度，判断快充工况下电芯温差控制与均温性的主要难点。",
+          "importance": 2,
+          "difficulty": 1,
+          "weight": 4,
+          "minutes": 35,
+          "prereqs": [
+            "被动均衡与主动均衡"
+          ]
+        },
+        {
+          "chapter": "第5章 均衡与热管理",
+          "title": "热失控预警的特征量",
+          "summary": "能由温升速率、电压骤降与产气判断热失控前兆，说明预警阈值与误报率之间的平衡方法。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 6.4,
+          "minutes": 60,
+          "prereqs": [
+            "液冷与风冷的散热能力"
+          ]
+        },
+        {
+          "chapter": "第6章 故障诊断与安全保护",
+          "title": "绝缘检测与高压安全",
+          "summary": "能说明绝缘电阻检测的原理与判据，判断高压互锁与预充回路在人身与设备安全中的作用。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 4,
+          "minutes": 50,
+          "prereqs": []
+        },
+        {
+          "chapter": "第6章 故障诊断与安全保护",
+          "title": "过充过放与短路保护",
+          "summary": "能设定过压、欠压与过流的保护阈值，判断保护延时、误动作与器件耐受之间的平衡关系。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 4.5,
+          "minutes": 50,
+          "prereqs": [
+            "绝缘检测与高压安全"
+          ]
+        },
+        {
+          "chapter": "第7章 通信与功能安全",
+          "title": "CAN通信的报文与时序",
+          "summary": "能说明报文周期与优先级对实时性的影响，判断总线负载过高造成丢帧与响应超时的风险。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 2.5,
+          "minutes": 30,
+          "prereqs": []
+        },
+        {
+          "chapter": "第7章 通信与功能安全",
+          "title": "功能安全与故障降级",
+          "summary": "能说明安全目标与安全状态的定义，判断故障分级、降级策略与冗余备份设计的基本原则。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 2.5,
+          "minutes": 30,
+          "prereqs": [
+            "CAN通信的报文与时序"
+          ]
+        }
+      ]
+    }
+  ]
+}

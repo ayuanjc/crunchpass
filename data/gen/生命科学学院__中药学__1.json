@@ -1,0 +1,910 @@
+{
+  "college": "生命科学学院",
+  "major": "中药学",
+  "batch": 1,
+  "courses": [
+    {
+      "name": "中医学基础",
+      "points": [
+        {
+          "chapter": "第1章 中医学的哲学基础",
+          "title": "阴阳的对立制约与互根互用",
+          "summary": "能说明阴阳双方既相互对立制约又互为根本的关系，并用其解释人体生理与病理中的寒热动静变化。",
+          "importance": 3,
+          "difficulty": 1,
+          "weight": 6,
+          "minutes": 30,
+          "prereqs": []
+        },
+        {
+          "chapter": "第1章 中医学的哲学基础",
+          "title": "五行生克与相乘相侮",
+          "summary": "能按五行相生相克的顺序推出母子关系，判断相乘与相侮的传变方向及其在脏腑病变中的表现。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5,
+          "minutes": 45,
+          "prereqs": []
+        },
+        {
+          "chapter": "第2章 藏象学说",
+          "title": "五脏的生理功能与特性",
+          "summary": "能逐一说出心肝脾肺肾所主的气血津液活动与开窍所在，并区分五脏藏精气而不泻的共同特性。",
+          "importance": 3,
+          "difficulty": 1,
+          "weight": 6,
+          "minutes": 40,
+          "prereqs": []
+        },
+        {
+          "chapter": "第2章 藏象学说",
+          "title": "六腑的传化与泻而不藏",
+          "summary": "能说明胆胃小肠大肠膀胱三焦各自的传化对象与通路，判断六腑以通为用、泻而不藏的功能特点。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 4,
+          "minutes": 25,
+          "prereqs": [
+            "五脏的生理功能与特性"
+          ]
+        },
+        {
+          "chapter": "第2章 藏象学说",
+          "title": "脏腑之间的表里配合关系",
+          "summary": "能按经脉表里配对说出肺与大肠、脾与胃等脏腑在生理上的协同与病理上的相互影响，判断一脏病变如何累及相合之腑。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 4.5,
+          "minutes": 40,
+          "prereqs": [
+            "五脏的生理功能与特性",
+            "六腑的传化与泻而不藏"
+          ]
+        },
+        {
+          "chapter": "第3章 精气血津液",
+          "title": "气的生成与升降出入",
+          "summary": "能说明气由先天精气、水谷精气与自然界清气合成，判断升降出入失常时出现的气逆气陷气滞。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 6,
+          "minutes": 50,
+          "prereqs": [
+            "五脏的生理功能与特性"
+          ]
+        },
+        {
+          "chapter": "第3章 精气血津液",
+          "title": "血的生成运行与濡养作用",
+          "summary": "能说明血由水谷精微与营气化生、靠心气推动而循行，判断血虚与血瘀在面色、舌象上的不同表现。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 4,
+          "minutes": 30,
+          "prereqs": [
+            "气的生成与升降出入"
+          ]
+        },
+        {
+          "chapter": "第3章 精气血津液",
+          "title": "津液的代谢与输布通路",
+          "summary": "能按脾运化、肺宣降、肾蒸腾的次序复述津液输布过程，判断水肿与津亏分别停在哪一环节。",
+          "importance": 2,
+          "difficulty": 3,
+          "weight": 4.5,
+          "minutes": 60,
+          "prereqs": [
+            "气的生成与升降出入"
+          ]
+        },
+        {
+          "chapter": "第4章 经络学说",
+          "title": "十二经脉的走向与交接规律",
+          "summary": "能按手三阴从胸走手、手三阳从手走头的规律推出交接部位，判断手足阴阳经在头身四肢的分布次序。",
+          "importance": 1,
+          "difficulty": 2,
+          "weight": 5,
+          "minutes": 50,
+          "prereqs": []
+        },
+        {
+          "chapter": "第5章 体质与病因",
+          "title": "六淫的致病特点与鉴别",
+          "summary": "能按风暑湿燥寒火各自的致病性质区分临床表现，判断同一症状由哪一种外邪引起，并说明邪气与季节的关系。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 6,
+          "minutes": 55,
+          "prereqs": []
+        },
+        {
+          "chapter": "第5章 体质与病因",
+          "title": "七情内伤与饮食劳逸致病",
+          "summary": "能说明情志过极伤及对应脏腑的规律，判断饮食失节与劳逸失度造成的虚实变化，并说明情志致病多伤何脏。",
+          "importance": 2,
+          "difficulty": 1,
+          "weight": 4,
+          "minutes": 30,
+          "prereqs": [
+            "六淫的致病特点与鉴别"
+          ]
+        },
+        {
+          "chapter": "第6章 病机",
+          "title": "邪正盛衰与虚实变化",
+          "summary": "能判断疾病过程中邪正力量对比形成的实证虚证与虚实夹杂，说明由实转虚的常见条件与虚实夹杂的辨认次序。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5,
+          "minutes": 45,
+          "prereqs": [
+            "六淫的致病特点与鉴别"
+          ]
+        },
+        {
+          "chapter": "第6章 病机",
+          "title": "阴阳失调的病机类型",
+          "summary": "能区分阴阳偏盛偏衰与互损格拒亡失四类病机的寒热表现，判断病变由哪一侧失衡主导，并说出格拒与亡失的危急表现。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 6,
+          "minutes": 60,
+          "prereqs": [
+            "阴阳的对立制约与互根互用",
+            "邪正盛衰与虚实变化"
+          ]
+        },
+        {
+          "chapter": "第7章 诊法",
+          "title": "望神望色与望舌的要点",
+          "summary": "能按得神失神假神的区别判断病情轻重，从面色荣枯与舌质舌苔变化推断脏腑气血盛衰，说明舌质与舌苔各反映什么。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 6,
+          "minutes": 50,
+          "prereqs": []
+        },
+        {
+          "chapter": "第7章 诊法",
+          "title": "问诊十问的次序与内容",
+          "summary": "能按十问歌的次序询问寒热汗出、头身饮食二便与睡眠，判断主诉对应的病位与病性，并说明现病史的记录次序。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 4,
+          "minutes": 30,
+          "prereqs": [
+            "望神望色与望舌的要点"
+          ]
+        },
+        {
+          "chapter": "第7章 诊法",
+          "title": "脉诊的常见脉象与主病",
+          "summary": "能体会浮沉迟数虚实滑涩等脉象的指下感觉，判断每种脉象对应的大致病性与病位，说明按脉时需比较的部位与力度。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 6.5,
+          "minutes": 65,
+          "prereqs": [
+            "望神望色与望舌的要点"
+          ]
+        },
+        {
+          "chapter": "第8章 辨证",
+          "title": "八纲辨证的提纲作用",
+          "summary": "能用表里寒热虚实阴阳八纲归纳四诊所得，判断证候的总体属性并排出辨证的先后次序，说明八纲之间的组合与转化。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 7,
+          "minutes": 70,
+          "prereqs": [
+            "邪正盛衰与虚实变化"
+          ]
+        },
+        {
+          "chapter": "第8章 辨证",
+          "title": "脏腑辨证的定位步骤",
+          "summary": "能先定病位在何脏何腑再定病性，按主症与兼症的组合判断心脾肝肺肾的常见证候，说明脏腑兼病时如何分清主次。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 6.5,
+          "minutes": 75,
+          "prereqs": [
+            "八纲辨证的提纲作用",
+            "五脏的生理功能与特性"
+          ]
+        },
+        {
+          "chapter": "第9章 防治原则",
+          "title": "标本缓急与正治反治",
+          "summary": "能判断病证中标本的先后，按急则治标缓则治本的原则选择治法，区分正治与反治的适用情形。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 4,
+          "minutes": 40,
+          "prereqs": [
+            "八纲辨证的提纲作用"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "临床中药学",
+      "points": [
+        {
+          "chapter": "第1章 中药的性能与配伍",
+          "title": "四气五味与归经的临床意义",
+          "summary": "能按药物的寒热温凉与辛甘酸苦咸判断其作用趋向，结合归经推定主要作用的脏腑与病位。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 7,
+          "minutes": 50,
+          "prereqs": []
+        },
+        {
+          "chapter": "第1章 中药的性能与配伍",
+          "title": "中药配伍七情与君臣佐使",
+          "summary": "能区分单行相须相使相畏相杀相恶相反七种配伍关系，判断一首方中药物所处的君臣佐使地位。",
+          "importance": 2,
+          "difficulty": 1,
+          "weight": 5.5,
+          "minutes": 35,
+          "prereqs": []
+        },
+        {
+          "chapter": "第1章 中药的性能与配伍",
+          "title": "妊娠禁忌与十八反十九畏",
+          "summary": "能列出十八反十九畏的配伍禁忌组合，判断处方中出现相反相畏药对时的取舍与替代思路。",
+          "importance": 2,
+          "difficulty": 1,
+          "weight": 4,
+          "minutes": 25,
+          "prereqs": [
+            "中药配伍七情与君臣佐使"
+          ]
+        },
+        {
+          "chapter": "第2章 解表药",
+          "title": "麻黄与桂枝的功效异同",
+          "summary": "能比较麻黄与桂枝在发汗解表、宣肺平喘与温通经脉上的侧重，判断风寒表实与表虚的选药。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 7,
+          "minutes": 50,
+          "prereqs": [
+            "四气五味与归经的临床意义"
+          ]
+        },
+        {
+          "chapter": "第2章 解表药",
+          "title": "薄荷桑叶菊花的作用特点",
+          "summary": "能说出辛凉解表药透疹、清肝明目与利咽的各自特长，判断风热表证兼见目赤或咽痛时的取舍。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 4,
+          "minutes": 30,
+          "prereqs": [
+            "四气五味与归经的临床意义"
+          ]
+        },
+        {
+          "chapter": "第3章 清热药",
+          "title": "石膏与知母的清泻清润之别",
+          "summary": "能区分石膏清泻肺胃实热与知母清热润燥的差别，判断高热烦渴与阴虚燥热各自的适用药。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 4,
+          "minutes": 45,
+          "prereqs": [
+            "四气五味与归经的临床意义"
+          ]
+        },
+        {
+          "chapter": "第3章 清热药",
+          "title": "黄连黄芩黄柏的清热分部",
+          "summary": "能按三黄分别偏于中上下的部位特点判断湿热证选药，说明苦寒燥湿与伤阴之间的取舍条件。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 7,
+          "minutes": 60,
+          "prereqs": [
+            "四气五味与归经的临床意义"
+          ]
+        },
+        {
+          "chapter": "第3章 清热药",
+          "title": "金银花与连翘的解毒透表",
+          "summary": "能说明清热解毒药在疮疡与温病初起中的用法，判断其与解表药配伍后作用方向的变化，说明解毒与透表如何兼顾。",
+          "importance": 2,
+          "difficulty": 1,
+          "weight": 4,
+          "minutes": 30,
+          "prereqs": [
+            "四气五味与归经的临床意义"
+          ]
+        },
+        {
+          "chapter": "第4章 泻下与祛湿药",
+          "title": "大黄的泻下攻积与活血作用",
+          "summary": "能说明大黄攻下与活血的双向作用及炮制对其影响，判断实热积滞与瘀血证的使用分寸，并说明生用与制用的差别。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 6.5,
+          "minutes": 60,
+          "prereqs": [
+            "中药配伍七情与君臣佐使"
+          ]
+        },
+        {
+          "chapter": "第4章 泻下与祛湿药",
+          "title": "茯苓与泽泻的利水渗湿特点",
+          "summary": "能区分茯苓健脾安神与泽泻泄热的差别，判断水湿内停兼见脾虚或湿热时的选药思路，说明淡渗利湿易伤阴的原因。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 4,
+          "minutes": 30,
+          "prereqs": [
+            "四气五味与归经的临床意义"
+          ]
+        },
+        {
+          "chapter": "第4章 泻下与祛湿药",
+          "title": "茵陈与金钱草的利湿退黄",
+          "summary": "能说明利湿退黄药在湿热黄疸中的配伍要点，判断阳黄与阴黄分别该温还是该清，说明利湿与清热在方中的主次。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 4.5,
+          "minutes": 40,
+          "prereqs": [
+            "茯苓与泽泻的利水渗湿特点"
+          ]
+        },
+        {
+          "chapter": "第5章 温里药与理气药",
+          "title": "附子与干姜的温里回阳配伍",
+          "summary": "能说明附子回阳救逆与干姜温中散寒的分工，判断亡阳证与中焦虚寒证各自的配伍方向，说明附子先煎与配甘草的用意。",
+          "importance": 2,
+          "difficulty": 3,
+          "weight": 6,
+          "minutes": 60,
+          "prereqs": [
+            "四气五味与归经的临床意义"
+          ]
+        },
+        {
+          "chapter": "第5章 温里药与理气药",
+          "title": "陈皮与枳实的理气化痰差异",
+          "summary": "能区分陈皮理气健脾燥湿与枳实破气消积的强弱，判断气滞轻证与痞满实证的用药层次，说明气滞与气逆的用药区别。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 3,
+          "minutes": 20,
+          "prereqs": [
+            "四气五味与归经的临床意义"
+          ]
+        },
+        {
+          "chapter": "第6章 活血化瘀药",
+          "title": "川芎与丹参的活血止痛应用",
+          "summary": "能说明川芎行气活血上行头目与丹参活血凉血安神的区别，判断头痛与胸痹的选药依据，说明活血药上行与下行的趋向。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5,
+          "minutes": 45,
+          "prereqs": [
+            "中药配伍七情与君臣佐使"
+          ]
+        },
+        {
+          "chapter": "第6章 活血化瘀药",
+          "title": "桃仁与红花的破血通经作用",
+          "summary": "能说明破血药在经闭与跌打瘀肿中的用法，判断孕妇与有出血倾向者的使用限制，说明破血药与养血药的分寸差别。",
+          "importance": 2,
+          "difficulty": 3,
+          "weight": 4.5,
+          "minutes": 60,
+          "prereqs": [
+            "川芎与丹参的活血止痛应用"
+          ]
+        },
+        {
+          "chapter": "第7章 化痰止咳平喘药",
+          "title": "半夏与桔梗的化痰止咳",
+          "summary": "能区分半夏燥湿化痰降逆止呕与桔梗宣肺利咽载药上行的作用，判断痰湿与风热咳嗽的选药。",
+          "importance": 2,
+          "difficulty": 1,
+          "weight": 4,
+          "minutes": 25,
+          "prereqs": [
+            "四气五味与归经的临床意义",
+            "薄荷桑叶菊花的作用特点"
+          ]
+        },
+        {
+          "chapter": "第7章 化痰止咳平喘药",
+          "title": "杏仁与苏子的降气平喘",
+          "summary": "能说明止咳平喘药降肺气与润肠通便的连带作用，判断喘咳兼便秘时该如何兼顾，说明降气与润肠在选药上的先后。",
+          "importance": 1,
+          "difficulty": 2,
+          "weight": 3,
+          "minutes": 35,
+          "prereqs": [
+            "半夏与桔梗的化痰止咳"
+          ]
+        },
+        {
+          "chapter": "第8章 补虚药",
+          "title": "人参与黄芪的补气强弱比较",
+          "summary": "能比较人参大补元气与黄芪补气升阳固表的侧重，判断气虚下陷与元气虚脱的选用次序，说明补气与升陷在选药上的先后。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 8,
+          "minutes": 65,
+          "prereqs": [
+            "四气五味与归经的临床意义"
+          ]
+        },
+        {
+          "chapter": "第8章 补虚药",
+          "title": "当归与熟地的补血调经",
+          "summary": "能说明补血药在血虚月经不调中的配伍规律，判断补血与活血同用时的先后与轻重取舍，说明补血方为何常配行气药。",
+          "importance": 2,
+          "difficulty": 3,
+          "weight": 6,
+          "minutes": 60,
+          "prereqs": [
+            "川芎与丹参的活血止痛应用"
+          ]
+        },
+        {
+          "chapter": "第9章 用药禁忌与剂量",
+          "title": "甘草的调和诸药与使用禁忌",
+          "summary": "能说明甘草调和药性与缓急止痛的用法，判断其与甘遂海藻同用及湿盛胀满时的不宜，说明调和与助湿满中的两面。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 3,
+          "minutes": 20,
+          "prereqs": [
+            "中药配伍七情与君臣佐使"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "方剂学",
+      "points": [
+        {
+          "chapter": "第1章 方剂的组成与变化",
+          "title": "君臣佐使的组方原则",
+          "summary": "能在一首方中辨认君药主病、臣药辅助、佐药制约反佐与使药引经调和的分工，判断加减后的变化。",
+          "importance": 3,
+          "difficulty": 1,
+          "weight": 5.5,
+          "minutes": 35,
+          "prereqs": []
+        },
+        {
+          "chapter": "第1章 方剂的组成与变化",
+          "title": "方剂的剂型与服法选择",
+          "summary": "能按病情缓急与病位上下选择汤散丸膏等剂型，说明服药时间与药液温凉对药效的影响，以及急症与慢病在剂型上的取舍。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 3,
+          "minutes": 20,
+          "prereqs": []
+        },
+        {
+          "chapter": "第2章 解表剂",
+          "title": "麻黄汤与桂枝汤的证治鉴别",
+          "summary": "能比较两方发汗力量与配伍差异，判断风寒表实无汗与表虚有汗该选用其中哪一首方，说明两方在汗法轻重上的层次。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 6.5,
+          "minutes": 55,
+          "prereqs": [
+            "君臣佐使的组方原则"
+          ]
+        },
+        {
+          "chapter": "第2章 解表剂",
+          "title": "银翘散与桑菊饮的轻重之分",
+          "summary": "能按卫分证轻重判断两方选用，说明辛凉透表与辛凉轻剂在配伍上的差别与加减方向，以及两方主症与配伍的分工。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5,
+          "minutes": 45,
+          "prereqs": [
+            "君臣佐使的组方原则",
+            "方剂的剂型与服法选择"
+          ]
+        },
+        {
+          "chapter": "第3章 泻下剂与和解剂",
+          "title": "大承气汤的峻下与痞满燥实",
+          "summary": "能按痞满燥实四证俱全判断大承气汤的使用指征，说明三承气汤泻下力量的递降关系与攻下护阴的兼顾。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5.5,
+          "minutes": 50,
+          "prereqs": [
+            "君臣佐使的组方原则"
+          ]
+        },
+        {
+          "chapter": "第3章 泻下剂与和解剂",
+          "title": "小柴胡汤的和解少阳配伍",
+          "summary": "能说明柴胡与黄芩一散一清构成和解的机理，判断往来寒热胸胁苦满时是否可用本方，说明和解剂不宜汗吐下的道理。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 5.5,
+          "minutes": 55,
+          "prereqs": [
+            "君臣佐使的组方原则"
+          ]
+        },
+        {
+          "chapter": "第3章 泻下剂与和解剂",
+          "title": "四逆散的疏肝理脾用途",
+          "summary": "能说明四逆散透邪解郁与疏肝理脾的双重作用，判断阳郁厥逆与肝脾不和的使用区别，说明疏肝与柔肝的配伍差别。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 4,
+          "minutes": 30,
+          "prereqs": [
+            "小柴胡汤的和解少阳配伍"
+          ]
+        },
+        {
+          "chapter": "第4章 清热剂",
+          "title": "白虎汤的清热生津指征",
+          "summary": "能按大热大汗大渴脉洪大四症判断阳明气分热盛，说明石膏配知母清中有润的用意，以及热盛伤津时加人参的道理。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 6,
+          "minutes": 50,
+          "prereqs": [
+            "君臣佐使的组方原则"
+          ]
+        },
+        {
+          "chapter": "第4章 清热剂",
+          "title": "黄连解毒汤的苦寒直折",
+          "summary": "能说明三焦火毒与苦寒直折的对应关系，判断热毒炽盛而阴液未伤时可用与需慎用的界限。",
+          "importance": 1,
+          "difficulty": 2,
+          "weight": 5,
+          "minutes": 45,
+          "prereqs": [
+            "白虎汤的清热生津指征"
+          ]
+        },
+        {
+          "chapter": "第4章 清热剂",
+          "title": "龙胆泻肝汤的清肝胆湿热",
+          "summary": "能说明清肝胆实火与利下焦湿热的配伍结构，判断胁痛口苦与带下阴痒是否同属一个病机。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5,
+          "minutes": 45,
+          "prereqs": [
+            "黄连解毒汤的苦寒直折"
+          ]
+        },
+        {
+          "chapter": "第5章 温里剂与补益剂",
+          "title": "理中丸的温中健脾配伍",
+          "summary": "能说明干姜温中与参术健脾的分工，判断中焦虚寒见吐泻腹痛时该温补还是该消导，说明虚寒与实寒的辨别要点。",
+          "importance": 3,
+          "difficulty": 1,
+          "weight": 5.5,
+          "minutes": 35,
+          "prereqs": [
+            "君臣佐使的组方原则"
+          ]
+        },
+        {
+          "chapter": "第5章 温里剂与补益剂",
+          "title": "四物汤的补血调血结构",
+          "summary": "能说明熟地补血与川芎行血构成的动静配伍，判断血虚兼瘀时该如何调整四味药的轻重，说明补血方中配行血之品的用意。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 5.5,
+          "minutes": 50,
+          "prereqs": [
+            "君臣佐使的组方原则"
+          ]
+        },
+        {
+          "chapter": "第5章 温里剂与补益剂",
+          "title": "六味地黄丸的三补三泻",
+          "summary": "能说明三味补药与三味泻药的对应关系，判断肾阴虚见腰膝酸软虚火上炎时的组方依据，说明补泻兼施对长期服用的意义。",
+          "importance": 2,
+          "difficulty": 3,
+          "weight": 5.5,
+          "minutes": 65,
+          "prereqs": [
+            "理中丸的温中健脾配伍",
+            "四物汤的补血调血结构"
+          ]
+        },
+        {
+          "chapter": "第6章 理气剂与理血剂",
+          "title": "越鞠丸的行气解六郁",
+          "summary": "能说明香附为主统治气郁而兼顾血痰火湿食五郁的思路，判断六郁之中以何郁为先的取舍。",
+          "importance": 2,
+          "difficulty": 3,
+          "weight": 5,
+          "minutes": 60,
+          "prereqs": [
+            "君臣佐使的组方原则"
+          ]
+        },
+        {
+          "chapter": "第6章 理气剂与理血剂",
+          "title": "血府逐瘀汤的活血行气",
+          "summary": "能说明桃红四物配柴胡枳壳的活血兼行气结构，判断胸中血瘀见痛有定处时的使用依据，说明血瘀与气滞同治的必要性。",
+          "importance": 2,
+          "difficulty": 3,
+          "weight": 6,
+          "minutes": 60,
+          "prereqs": [
+            "四物汤的补血调血结构"
+          ]
+        },
+        {
+          "chapter": "第6章 理气剂与理血剂",
+          "title": "补阳还五汤的益气活血",
+          "summary": "能说明重用黄芪补气以推动血行的配伍逻辑，判断气虚血瘀半身不遂时补气与活血的轻重次序。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 6.5,
+          "minutes": 70,
+          "prereqs": [
+            "血府逐瘀汤的活血行气",
+            "四物汤的补血调血结构"
+          ]
+        },
+        {
+          "chapter": "第7章 祛湿剂与祛痰剂",
+          "title": "二陈汤的燥湿化痰结构",
+          "summary": "能说明半夏陈皮相配燥湿化痰、茯苓渗湿以绝生痰之源的关系，判断湿痰咳嗽的加减方向。",
+          "importance": 1,
+          "difficulty": 2,
+          "weight": 5,
+          "minutes": 45,
+          "prereqs": [
+            "君臣佐使的组方原则"
+          ]
+        },
+        {
+          "chapter": "第7章 祛湿剂与祛痰剂",
+          "title": "五苓散的化气利水配伍",
+          "summary": "能说明桂枝化气与猪苓泽泻渗湿的协同，判断水湿内停见小便不利水肿时的选用与禁忌，说明水蓄与津伤并存时的处理。",
+          "importance": 1,
+          "difficulty": 2,
+          "weight": 4.5,
+          "minutes": 45,
+          "prereqs": [
+            "君臣佐使的组方原则"
+          ]
+        },
+        {
+          "chapter": "第8章 治风剂与安神剂",
+          "title": "逍遥散的疏肝健脾养血",
+          "summary": "能说明柴胡疏肝、归芍养血与术苓健脾的三路配伍，判断肝郁脾虚见胁胀食少时的适用范围。",
+          "importance": 2,
+          "difficulty": 3,
+          "weight": 5.5,
+          "minutes": 60,
+          "prereqs": [
+            "小柴胡汤的和解少阳配伍",
+            "四物汤的补血调血结构"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "药用植物学",
+      "points": [
+        {
+          "chapter": "第1章 植物细胞与组织",
+          "title": "植物细胞的细胞壁与后含物",
+          "summary": "能在显微视野中辨认细胞壁的层次与淀粉粒、草酸钙结晶等后含物，判断其所属的药材特征。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 8,
+          "minutes": 50,
+          "prereqs": []
+        },
+        {
+          "chapter": "第1章 植物细胞与组织",
+          "title": "分生组织与成熟组织的类型",
+          "summary": "能按细胞分裂能力与形态区分分生组织与各类成熟组织，判断维管束中木质部与韧皮部的位置。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 4.5,
+          "minutes": 30,
+          "prereqs": [
+            "植物细胞的细胞壁与后含物"
+          ]
+        },
+        {
+          "chapter": "第2章 植物器官的形态",
+          "title": "根与茎的初生构造区别",
+          "summary": "能从维管束排列、髓部有无与内皮层特征判断一段器官是根还是茎，说明单双子叶的构造差异。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 8,
+          "minutes": 70,
+          "prereqs": [
+            "分生组织与成熟组织的类型"
+          ]
+        },
+        {
+          "chapter": "第2章 植物器官的形态",
+          "title": "叶的形态与叶序类型",
+          "summary": "能按叶形叶缘叶脉与叶序描述一张叶片，判断复叶与单叶的区别以及互生对生轮生的排列。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 4,
+          "minutes": 30,
+          "prereqs": []
+        },
+        {
+          "chapter": "第3章 花与果实的形态",
+          "title": "花的组成与花程式解读",
+          "summary": "能拆解花萼花冠雄蕊雌蕊四部分并写出花程式，判断子房位置与胎座类型对分类的意义，说明花程式各符号代表的花部。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 7,
+          "minutes": 50,
+          "prereqs": []
+        },
+        {
+          "chapter": "第2章 植物器官的形态",
+          "title": "植物标本的采集与压制",
+          "summary": "能按根茎叶花果实齐全的要求采集标本并压制整形，判断标本干燥不霉变所需的换纸时机。",
+          "importance": 2,
+          "difficulty": 1,
+          "weight": 5,
+          "minutes": 35,
+          "prereqs": [
+            "叶的形态与叶序类型",
+            "花的组成与花程式解读"
+          ]
+        },
+        {
+          "chapter": "第3章 花与果实的形态",
+          "title": "花序类型与果实分类",
+          "summary": "能区分无限花序与有限花序的各类型，判断真果与假果、干果与肉果分别由花的哪一部分发育。",
+          "importance": 2,
+          "difficulty": 3,
+          "weight": 4.5,
+          "minutes": 55,
+          "prereqs": [
+            "花的组成与花程式解读"
+          ]
+        },
+        {
+          "chapter": "第4章 植物分类基础",
+          "title": "植物分类等级与命名规则",
+          "summary": "能按界门纲目科属种的等级排列类群，说明双名法的书写规范与模式标本在分类中的作用。",
+          "importance": 2,
+          "difficulty": 1,
+          "weight": 4,
+          "minutes": 30,
+          "prereqs": []
+        },
+        {
+          "chapter": "第4章 植物分类基础",
+          "title": "植物检索表的编制与使用",
+          "summary": "能按性状的对立特征编写等距检索表，并依据检索表逐步排除把未知植物鉴定到科属，说明检索表要求性状互斥的道理。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 8.5,
+          "minutes": 75,
+          "prereqs": [
+            "植物分类等级与命名规则",
+            "叶的形态与叶序类型"
+          ]
+        },
+        {
+          "chapter": "第5章 藻类菌类与地衣",
+          "title": "藻类菌类与地衣的鉴别",
+          "summary": "能按营养体构造与繁殖方式区分藻类、真菌与地衣，判断地衣中藻菌共生关系带来的形态特点。",
+          "importance": 1,
+          "difficulty": 2,
+          "weight": 3.5,
+          "minutes": 35,
+          "prereqs": [
+            "植物分类等级与命名规则"
+          ]
+        },
+        {
+          "chapter": "第6章 苔藓蕨类与裸子植物",
+          "title": "苔藓与蕨类的生活史",
+          "summary": "能比较苔藓与蕨类孢子体与配子体的发达程度，判断二者在世代交替中谁是主要营养体，说明二者对水分依赖不同的原因。",
+          "importance": 2,
+          "difficulty": 3,
+          "weight": 5.5,
+          "minutes": 65,
+          "prereqs": [
+            "藻类菌类与地衣的鉴别"
+          ]
+        },
+        {
+          "chapter": "第6章 苔藓蕨类与裸子植物",
+          "title": "裸子植物的球花与种子特点",
+          "summary": "能说明裸子植物胚珠裸露与球果结构，判断其与被子植物在传粉方式和种子保护上的差别。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5.5,
+          "minutes": 45,
+          "prereqs": [
+            "苔藓与蕨类的生活史"
+          ]
+        },
+        {
+          "chapter": "第7章 被子植物常见科",
+          "title": "蓼科与毛茛科的鉴别要点",
+          "summary": "能按托叶鞘、瘦果与花瓣离生等特征区分两科，判断一份药用植物属于蓼科还是毛茛科，说明花序与果实的稳定性。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 6.5,
+          "minutes": 50,
+          "prereqs": [
+            "植物检索表的编制与使用"
+          ]
+        },
+        {
+          "chapter": "第7章 被子植物常见科",
+          "title": "伞形科的复伞形花序特征",
+          "summary": "能按复伞形花序、双悬果与鞘状叶柄识别伞形科，判断果实分果棱槽在鉴定中的用处与油管的意义。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 6.5,
+          "minutes": 50,
+          "prereqs": [
+            "植物检索表的编制与使用"
+          ]
+        },
+        {
+          "chapter": "第7章 被子植物常见科",
+          "title": "唇形科与菊科的识别特征",
+          "summary": "能按四棱茎、轮伞花序与唇形花冠识别唇形科，按头状花序与总苞识别菊科并区分管状花。",
+          "importance": 2,
+          "difficulty": 3,
+          "weight": 6.5,
+          "minutes": 55,
+          "prereqs": [
+            "植物检索表的编制与使用"
+          ]
+        },
+        {
+          "chapter": "第7章 被子植物常见科",
+          "title": "五加科与芸香科药材识别",
+          "summary": "能按复叶类型、伞形花序与果实形态识别两科，判断常见药用部位在根皮与果皮之间的差异。",
+          "importance": 1,
+          "difficulty": 2,
+          "weight": 3.5,
+          "minutes": 40,
+          "prereqs": [
+            "植物检索表的编制与使用"
+          ]
+        },
+        {
+          "chapter": "第8章 药用植物的野外识别",
+          "title": "野外识别植物的观察顺序",
+          "summary": "能按生境、习性、叶、花、果的顺序系统观察并记录，判断哪些性状最稳定可用于定科定属。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 9,
+          "minutes": 80,
+          "prereqs": [
+            "植物检索表的编制与使用",
+            "植物标本的采集与压制"
+          ]
+        }
+      ]
+    }
+  ]
+}

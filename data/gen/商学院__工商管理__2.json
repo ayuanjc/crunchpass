@@ -1,0 +1,793 @@
+{
+  "college": "商学院",
+  "major": "工商管理",
+  "batch": 2,
+  "courses": [
+    {
+      "name": "组织行为学",
+      "points": [
+        {
+          "chapter": "第1章 组织行为学导论",
+          "title": "组织行为学的三个分析层次",
+          "summary": "能区分个体、群体与组织三个分析层次各自关注的变量，并说明同一现象在这三个层次上解释路径的差异。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 4,
+          "minutes": 30,
+          "prereqs": []
+        },
+        {
+          "chapter": "第2章 个体差异与知觉",
+          "title": "知觉偏差的主要类型",
+          "summary": "能辨认首因效应、近因效应、晕轮效应、对比效应与刻板印象，并判断具体评价场景中出现了哪一种偏差。",
+          "importance": 2,
+          "difficulty": 1,
+          "weight": 4,
+          "minutes": 30,
+          "prereqs": []
+        },
+        {
+          "chapter": "第2章 个体差异与知觉",
+          "title": "人格特质与工作行为的匹配",
+          "summary": "能说明大五人格各维度与工作绩效、协作方式的关联，并据此判断某岗位更适合何种特质倾向的任职者。",
+          "importance": 1,
+          "difficulty": 2,
+          "weight": 5,
+          "minutes": 45,
+          "prereqs": []
+        },
+        {
+          "chapter": "第2章 个体差异与知觉",
+          "title": "归因理论的基本判断规则",
+          "summary": "能按一致性、一贯性与区别性三项信息判断行为归因于内部还是外部，并指出归因偏差对绩效评价的影响。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5,
+          "minutes": 45,
+          "prereqs": [
+            "知觉偏差的主要类型"
+          ]
+        },
+        {
+          "chapter": "第3章 价值观与态度",
+          "title": "工作满意度的测量与影响",
+          "summary": "能说明工作满意度的主要测量方式，并分析满意度与缺勤、离职、绩效之间关系的强弱与方向。",
+          "importance": 1,
+          "difficulty": 2,
+          "weight": 4,
+          "minutes": 40,
+          "prereqs": []
+        },
+        {
+          "chapter": "第4章 动机与激励理论",
+          "title": "内容型激励理论的共同点",
+          "summary": "能比较需要层次理论、双因素理论与成就需要理论的分类思路，指出它们都试图回答何种需要驱动行为。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5,
+          "minutes": 45,
+          "prereqs": []
+        },
+        {
+          "chapter": "第4章 动机与激励理论",
+          "title": "期望理论的三项关键联系",
+          "summary": "能写出努力与绩效、绩效与结果、结果与吸引力三条联系，并说明任一环节为零时期望值为何整体失效。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 7.6,
+          "minutes": 80,
+          "prereqs": []
+        },
+        {
+          "chapter": "第4章 动机与激励理论",
+          "title": "公平理论中的投入产出比较",
+          "summary": "能比较自己与他人、自己与过去的投入产出比，判断公平、报酬不足与报酬过高三种状态并预测行为反应。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 5.9,
+          "minutes": 50,
+          "prereqs": [
+            "期望理论的三项关键联系"
+          ]
+        },
+        {
+          "chapter": "第4章 动机与激励理论",
+          "title": "目标设置理论的激励条件",
+          "summary": "能说明目标的具体性、难度与反馈如何影响绩效，并解释为什么参与设定目标能提高目标承诺水平。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5,
+          "minutes": 45,
+          "prereqs": []
+        },
+        {
+          "chapter": "第5章 群体行为与群体决策",
+          "title": "群体发展的阶段模型",
+          "summary": "能按形成、震荡、规范、执行与解散五个阶段描述群体演变，并判断某群体当前处于哪一阶段及其主要矛盾。",
+          "importance": 2,
+          "difficulty": 1,
+          "weight": 4,
+          "minutes": 30,
+          "prereqs": []
+        },
+        {
+          "chapter": "第5章 群体行为与群体决策",
+          "title": "群体规范与从众行为",
+          "summary": "能说明规范如何形成并约束成员行为，解释从众的群体压力机制以及参照群体对个体判断的扭曲作用。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5,
+          "minutes": 45,
+          "prereqs": [
+            "群体发展的阶段模型"
+          ]
+        },
+        {
+          "chapter": "第5章 群体行为与群体决策",
+          "title": "群体决策的极化与群体思维",
+          "summary": "能说明群体讨论为何导致决策向冒险或保守偏移，识别群体思维的症状并提出设置反对意见角色的改进办法。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 5.9,
+          "minutes": 50,
+          "prereqs": []
+        },
+        {
+          "chapter": "第6章 团队建设",
+          "title": "团队角色构成与高效团队特征",
+          "summary": "能说明团队与工作群体的区别，列举高效团队在目标、技能互补、信任与责任分担方面的特征并诊断团队缺陷。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 6.9,
+          "minutes": 75,
+          "prereqs": [
+            "群体决策的极化与群体思维"
+          ]
+        },
+        {
+          "chapter": "第7章 沟通与人际关系",
+          "title": "沟通渠道与沟通网络类型",
+          "summary": "能区分正式与非正式沟通渠道，比较链式、轮式与全通道网络在效率与满意度上的差别并选择适用情形。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 4,
+          "minutes": 30,
+          "prereqs": []
+        },
+        {
+          "chapter": "第7章 沟通与人际关系",
+          "title": "冲突的类型与处理策略",
+          "summary": "能区分任务冲突、关系冲突与过程冲突，比较回避、迁就、竞争、妥协与协作五种策略的适用条件与后果。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 6.9,
+          "minutes": 70,
+          "prereqs": []
+        },
+        {
+          "chapter": "第8章 领导与权力",
+          "title": "领导权力的五种来源",
+          "summary": "能区分法定权、奖赏权、强制权、专家权与参照权，判断某管理情境中权力基础的变化及其对服从的影响。",
+          "importance": 3,
+          "difficulty": 1,
+          "weight": 5,
+          "minutes": 30,
+          "prereqs": []
+        },
+        {
+          "chapter": "第8章 领导与权力",
+          "title": "变革型领导与交易型领导",
+          "summary": "能对比两种领导在愿景激励、智力激发、个性化关怀与 权变奖励上的差别，并分析各自适用的组织情境。",
+          "importance": 2,
+          "difficulty": 3,
+          "weight": 5,
+          "minutes": 70,
+          "prereqs": [
+            "领导权力的五种来源"
+          ]
+        },
+        {
+          "chapter": "第9章 组织文化与变革",
+          "title": "组织文化的层次与维持机制",
+          "summary": "能按物质层、制度层与精神层梳理文化表现，说明选拔、社会化、榜样与奖惩如何维持现有文化。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5.9,
+          "minutes": 50,
+          "prereqs": []
+        },
+        {
+          "chapter": "第9章 组织文化与变革",
+          "title": "组织变革的力场分析与实施",
+          "summary": "能用力场分析识别推动力与制约力，设计解冻、变革、再冻结三阶段的实施步骤并评估变革阻力。",
+          "importance": 1,
+          "difficulty": 3,
+          "weight": 5.9,
+          "minutes": 70,
+          "prereqs": [
+            "组织文化的层次与维持机制"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "战略管理",
+      "points": [
+        {
+          "chapter": "第1章 战略管理导论",
+          "title": "战略管理的层次与过程",
+          "summary": "能区分公司层、业务层与职能层战略的决策范围，按环境分析、战略制定、实施与评价描述完整管理过程。",
+          "importance": 2,
+          "difficulty": 1,
+          "weight": 4.1,
+          "minutes": 30,
+          "prereqs": []
+        },
+        {
+          "chapter": "第1章 战略管理导论",
+          "title": "使命愿景与战略目标的区别",
+          "summary": "能说明使命回答组织为何存在、愿景描述未来图景、目标给出可衡量结果，并判断某表述属于哪一层次。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 3.1,
+          "minutes": 25,
+          "prereqs": []
+        },
+        {
+          "chapter": "第2章 外部环境分析",
+          "title": "宏观环境的 PEST 分析框架",
+          "summary": "能从政治、经济、社会与技术四类因素梳理外部环境影响，并筛选出对行业盈利具有实质作用的关键变量。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5.2,
+          "minutes": 45,
+          "prereqs": []
+        },
+        {
+          "chapter": "第2章 外部环境分析",
+          "title": "五力模型的分析逻辑",
+          "summary": "能逐一分析现有竞争者、潜在进入者、替代品、供方与买方议价能力，判断行业结构对平均盈利水平的压迫。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 8,
+          "minutes": 85,
+          "prereqs": []
+        },
+        {
+          "chapter": "第2章 外部环境分析",
+          "title": "战略集团的划分与作用",
+          "summary": "能按战略维度把同行业企业划分为若干集团，说明集团间移动壁垒如何影响竞争强度与企业定位选择。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 4.1,
+          "minutes": 35,
+          "prereqs": []
+        },
+        {
+          "chapter": "第3章 内部资源与能力分析",
+          "title": "资源能力与核心竞争力的判别",
+          "summary": "能用有价值、稀缺、难以模仿与不可替代四项标准检验资源，判断某项能力能否构成可持续竞争优势。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 8.2,
+          "minutes": 85,
+          "prereqs": []
+        },
+        {
+          "chapter": "第3章 内部资源与能力分析",
+          "title": "价值链活动的划分与联系",
+          "summary": "能区分基本活动与支持活动，指出各项活动之间的联系如何产生差异化或成本优势，并定位可外包环节。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5.2,
+          "minutes": 50,
+          "prereqs": [
+            "资源能力与核心竞争力的判别"
+          ]
+        },
+        {
+          "chapter": "第3章 内部资源与能力分析",
+          "title": "SWOT 矩阵的组合策略",
+          "summary": "能交叉匹配内部条件与外部机会威胁，形成增长型、扭转型、多元化与防御性四类策略并说明选择依据。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 7.2,
+          "minutes": 75,
+          "prereqs": [
+            "五力模型的分析逻辑"
+          ]
+        },
+        {
+          "chapter": "第4章 业务层战略",
+          "title": "成本领先战略的实施条件",
+          "summary": "能说明规模经济、经验曲线与严格成本控制如何支撑成本领先，并指出降价空间被模仿者侵蚀的风险。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 6.2,
+          "minutes": 50,
+          "prereqs": []
+        },
+        {
+          "chapter": "第4章 业务层战略",
+          "title": "差异化战略的风险来源",
+          "summary": "能分析差异化溢价过高、买方需求趋同与模仿学习三类风险，并判断何种条件下差异化难以维持。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 6.2,
+          "minutes": 50,
+          "prereqs": [
+            "成本领先战略的实施条件"
+          ]
+        },
+        {
+          "chapter": "第4章 业务层战略",
+          "title": "集中化战略的适用情形",
+          "summary": "能说明聚焦细分市场在服务特定需求上的优势，判断细分市场容量、成长性与被覆盖风险是否支持该战略。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 3.1,
+          "minutes": 25,
+          "prereqs": []
+        },
+        {
+          "chapter": "第5章 公司层战略",
+          "title": "纵向一体化与外包的取舍",
+          "summary": "能比较一体化在交易成本、专用资产与协调效率上的收益，与灵活性下降、退出壁垒上升的代价并作出取舍。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5.2,
+          "minutes": 45,
+          "prereqs": []
+        },
+        {
+          "chapter": "第5章 公司层战略",
+          "title": "多元化战略的类型与动因",
+          "summary": "能区分相关与不相关多元化，用范围经济、协同效应与风险分散解释动因，并指出多元化折价的形成原因。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 6.2,
+          "minutes": 50,
+          "prereqs": [
+            "纵向一体化与外包的取舍"
+          ]
+        },
+        {
+          "chapter": "第5章 公司层战略",
+          "title": "并购与战略联盟的比较",
+          "summary": "能对比并购在控制力与整合速度上的优势与联盟在灵活性与成本上的优势，判断何种目标适合哪种方式。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5.2,
+          "minutes": 45,
+          "prereqs": []
+        },
+        {
+          "chapter": "第6章 国际化战略",
+          "title": "国际化动因与进入方式选择",
+          "summary": "能说明市场寻求、效率寻求与资源寻求三类动因，比较出口、许可、合资与独资在控制与风险上的权衡。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 6.2,
+          "minutes": 50,
+          "prereqs": []
+        },
+        {
+          "chapter": "第6章 国际化战略",
+          "title": "全球化与本土化的战略压力",
+          "summary": "能分析成本压力与本地响应压力如何共同决定全球标准化、多国本土化、国际与跨国四种战略的选择。",
+          "importance": 2,
+          "difficulty": 3,
+          "weight": 5.2,
+          "minutes": 70,
+          "prereqs": [
+            "国际化动因与进入方式选择"
+          ]
+        },
+        {
+          "chapter": "第7章 战略实施与控制",
+          "title": "组织结构与战略的匹配",
+          "summary": "能说明职能制、事业部制与矩阵制分别适配何种战略类型，判断结构滞后于战略时出现的协调失灵。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5.2,
+          "minutes": 50,
+          "prereqs": []
+        },
+        {
+          "chapter": "第7章 战略实施与控制",
+          "title": "战略控制与业绩评价体系",
+          "summary": "能设计财务指标与非财务指标结合的评价体系，说明战略地图与平衡计分卡四个维度之间的因果链条。",
+          "importance": 2,
+          "difficulty": 3,
+          "weight": 6.2,
+          "minutes": 70,
+          "prereqs": [
+            "组织结构与战略的匹配"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "公司治理",
+      "points": [
+        {
+          "chapter": "第1章 公司治理导论",
+          "title": "公司治理问题的产生根源",
+          "summary": "能说明所有权与经营权分离、信息不对称与契约不完全如何共同引出治理问题，并区分治理与管理。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 6.7,
+          "minutes": 45,
+          "prereqs": []
+        },
+        {
+          "chapter": "第1章 公司治理导论",
+          "title": "委托代理关系与代理成本",
+          "summary": "能识别委托人与代理人的目标冲突，分解监督成本、担保成本与剩余损失，并说明激励机制如何降低代理成本。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 8.7,
+          "minutes": 80,
+          "prereqs": []
+        },
+        {
+          "chapter": "第2章 股权结构与股东权利",
+          "title": "股东会职权与表决机制",
+          "summary": "能说明股东会法定职权范围，比较普通决议与特别决议的适用事项，并解释累积投票制对小股东的保护作用。",
+          "importance": 2,
+          "difficulty": 1,
+          "weight": 4.4,
+          "minutes": 30,
+          "prereqs": []
+        },
+        {
+          "chapter": "第2章 股权结构与股东权利",
+          "title": "控股股东与中小股东冲突",
+          "summary": "能识别关联交易、资金占用与担保等侵占路径，说明表决权回避与独立董事事前认可等制衡安排的作用。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 6.7,
+          "minutes": 50,
+          "prereqs": [
+            "股东会职权与表决机制"
+          ]
+        },
+        {
+          "chapter": "第2章 股权结构与股东权利",
+          "title": "股权结构与治理效率的关系",
+          "summary": "能比较分散持股与集中持股在监督动力、控制权稳定性与侵占风险上的差异，判断何种结构更利于价值创造。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5.6,
+          "minutes": 45,
+          "prereqs": []
+        },
+        {
+          "chapter": "第3章 董事会与监事会",
+          "title": "董事会的职能与结构设计",
+          "summary": "能说明董事会的战略决策、监督与资源提供职能，解释下设专门委员会与董事长总经理分任的制度用意。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 6.7,
+          "minutes": 50,
+          "prereqs": []
+        },
+        {
+          "chapter": "第3章 董事会与监事会",
+          "title": "独立董事的职责与独立性",
+          "summary": "能说明独立董事在关联交易、提名与审计中的特别职权，分析影响其独立性的选任、薪酬与信息条件。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 7.8,
+          "minutes": 70,
+          "prereqs": [
+            "董事会的职能与结构设计"
+          ]
+        },
+        {
+          "chapter": "第3章 董事会与监事会",
+          "title": "监事会的监督职能与局限",
+          "summary": "能说明监事会对财务与董事高管行为的监督权限，指出信息获取不足与缺乏独立提名权导致的监督弱化。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 3.3,
+          "minutes": 25,
+          "prereqs": []
+        },
+        {
+          "chapter": "第4章 高管激励与约束",
+          "title": "高管薪酬契约的设计要素",
+          "summary": "能说明固定薪酬、短期奖金与长期激励的组合逻辑，分析业绩基准选择与薪酬追索条款的约束作用。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5.6,
+          "minutes": 45,
+          "prereqs": []
+        },
+        {
+          "chapter": "第4章 高管激励与约束",
+          "title": "股权激励的主要形式",
+          "summary": "能比较股票期权、限制性股票与股票增值权的收益结构与激励强度，说明行权条件设置对盈余管理的影响。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 7.8,
+          "minutes": 70,
+          "prereqs": [
+            "高管薪酬契约的设计要素"
+          ]
+        },
+        {
+          "chapter": "第5章 信息披露与透明度",
+          "title": "信息披露的内容与质量要求",
+          "summary": "能说明定期报告与临时报告的内容范围，按真实、准确、完整、及时、公平五项要求评价披露质量。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 6.7,
+          "minutes": 50,
+          "prereqs": []
+        },
+        {
+          "chapter": "第5章 信息披露与透明度",
+          "title": "内部控制的五要素框架",
+          "summary": "能按控制环境、风险评估、控制活动、信息与沟通、内部监督五要素梳理企业内控，并识别常见控制缺陷。",
+          "importance": 2,
+          "difficulty": 3,
+          "weight": 6.7,
+          "minutes": 70,
+          "prereqs": [
+            "信息披露的内容与质量要求"
+          ]
+        },
+        {
+          "chapter": "第6章 利益相关者与社会责任",
+          "title": "利益相关者共同治理的主张",
+          "summary": "能列举股东、债权人、员工与社区等利益相关者的诉求，说明共同治理与股东至上主张的分歧焦点。",
+          "importance": 2,
+          "difficulty": 1,
+          "weight": 4.4,
+          "minutes": 30,
+          "prereqs": []
+        },
+        {
+          "chapter": "第6章 利益相关者与社会责任",
+          "title": "企业社会责任与治理融合",
+          "summary": "能说明社会责任在战略、合规与披露三个层面如何嵌入治理，判断漂绿行为与实质履责的区别。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 3.3,
+          "minutes": 25,
+          "prereqs": []
+        },
+        {
+          "chapter": "第7章 治理评价与治理模式",
+          "title": "治理评价指标体系构建",
+          "summary": "能按股权结构、董事会运作、激励约束与信息披露四个维度设计评价指标，并说明权重确定的基本思路。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5.6,
+          "minutes": 50,
+          "prereqs": []
+        },
+        {
+          "chapter": "第7章 治理评价与治理模式",
+          "title": "外部治理机制的作用路径",
+          "summary": "能说明控制权市场、经理人市场、产品竞争与债权人约束如何替代内部监督，并分析各机制的失效条件。",
+          "importance": 2,
+          "difficulty": 3,
+          "weight": 5.6,
+          "minutes": 70,
+          "prereqs": [
+            "治理评价指标体系构建"
+          ]
+        },
+        {
+          "chapter": "第7章 治理评价与治理模式",
+          "title": "家族治理与内部人控制",
+          "summary": "能说明家族企业的所有权与经营权重叠特征，分析亲缘信任对代理成本的降低与对专业化的限制。",
+          "importance": 1,
+          "difficulty": 2,
+          "weight": 4.4,
+          "minutes": 45,
+          "prereqs": []
+        }
+      ]
+    },
+    {
+      "name": "运营管理",
+      "points": [
+        {
+          "chapter": "第1章 运营管理导论",
+          "title": "运营系统的投入转换产出模型",
+          "summary": "能画出投入、转换、产出与反馈构成运营系统，并说明制造与服务在转换过程可感知性上的差别。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 4,
+          "minutes": 30,
+          "prereqs": []
+        },
+        {
+          "chapter": "第1章 运营管理导论",
+          "title": "运营战略与竞争优先权",
+          "summary": "能说明成本、质量、交付速度、可靠性与柔性五类优先权之间的取舍关系，并判断企业竞争定位的一致性。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5.1,
+          "minutes": 45,
+          "prereqs": []
+        },
+        {
+          "chapter": "第2章 产品设计与流程选择",
+          "title": "产品设计与工艺选择的匹配",
+          "summary": "能说明产品设计阶段对材料、结构与可制造性的约束，判断设计变更对工艺路线与成本的影响。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5.1,
+          "minutes": 45,
+          "prereqs": []
+        },
+        {
+          "chapter": "第2章 产品设计与流程选择",
+          "title": "流程类型与产品生命周期的对应",
+          "summary": "能按单件小批、批量、大量与连续流程划分生产类型，并说明产品生命周期各阶段宜匹配的流程形态。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 6.1,
+          "minutes": 50,
+          "prereqs": [
+            "产品设计与工艺选择的匹配"
+          ]
+        },
+        {
+          "chapter": "第2章 产品设计与流程选择",
+          "title": "节拍与生产线平衡的计算",
+          "summary": "能由计划产量与有效工作时间算出节拍，按工序先后关系分配工位，计算平衡率并识别瓶颈工位。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 7.6,
+          "minutes": 85,
+          "prereqs": [
+            "流程类型与产品生命周期的对应"
+          ]
+        },
+        {
+          "chapter": "第3章 选址与设施布局",
+          "title": "选址的影响因素与评价方法",
+          "summary": "能按因素评分法与重心法比较候选地址，说明运输成本、劳动力可得性与集聚效应在决策中的权重。",
+          "importance": 1,
+          "difficulty": 2,
+          "weight": 5.1,
+          "minutes": 45,
+          "prereqs": []
+        },
+        {
+          "chapter": "第3章 选址与设施布局",
+          "title": "工艺专业化与对象专业化布局",
+          "summary": "能比较两种布局在物流路径、在制品库存与柔性上的差异，并针对产品品种与批量选择布局形式。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 6.1,
+          "minutes": 50,
+          "prereqs": []
+        },
+        {
+          "chapter": "第4章 需求预测与产能规划",
+          "title": "定量预测方法的适用条件",
+          "summary": "能区分移动平均、指数平滑与回归预测的假设，判断趋势、季节与随机波动并存时宜采用哪种方法。",
+          "importance": 1,
+          "difficulty": 2,
+          "weight": 5.1,
+          "minutes": 45,
+          "prereqs": []
+        },
+        {
+          "chapter": "第4章 需求预测与产能规划",
+          "title": "产能规划与能力利用率",
+          "summary": "能计算设计能力、有效能力与实际产出之间的关系，用利用率与效率指标判断产能瓶颈所在环节。",
+          "importance": 2,
+          "difficulty": 3,
+          "weight": 5.1,
+          "minutes": 70,
+          "prereqs": [
+            "定量预测方法的适用条件"
+          ]
+        },
+        {
+          "chapter": "第5章 库存管理",
+          "title": "经济订货批量模型的假设",
+          "summary": "能写出订货成本与持有成本的权衡关系并求经济批量，指出需求稳定、瞬时到货等假设放松后的偏差。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 8.1,
+          "minutes": 80,
+          "prereqs": []
+        },
+        {
+          "chapter": "第5章 库存管理",
+          "title": "安全库存与服务水平的关系",
+          "summary": "能说明需求波动与提前期不确定性如何决定安全库存，解释服务水平提高时库存成本加速上升的原因。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 7.1,
+          "minutes": 75,
+          "prereqs": [
+            "经济订货批量模型的假设"
+          ]
+        },
+        {
+          "chapter": "第5章 库存管理",
+          "title": "定期与定量订货系统的比较",
+          "summary": "能比较两种系统的触发方式、检查频率与库存暴露，判断需求稳定或分散时各自适用的场合。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5.1,
+          "minutes": 45,
+          "prereqs": []
+        },
+        {
+          "chapter": "第6章 生产计划与排程",
+          "title": "综合生产计划的制订思路",
+          "summary": "能说明追逐策略、平准策略与混合策略在库存、加班与外包之间的取舍，并说明计划冻结期的意义。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 3,
+          "minutes": 25,
+          "prereqs": []
+        },
+        {
+          "chapter": "第6章 生产计划与排程",
+          "title": "物料需求计划的逻辑结构",
+          "summary": "能由主生产计划、物料清单与库存记录推出净需求与订单释放，说明提前期与批量规则对计划的影响。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 7.1,
+          "minutes": 75,
+          "prereqs": [
+            "综合生产计划的制订思路"
+          ]
+        },
+        {
+          "chapter": "第7章 质量管理",
+          "title": "质量成本与质量管理的演进",
+          "summary": "能区分预防成本、鉴定成本、内部与外部损失成本，说明质量管理从检验到全面质量管理的演进逻辑。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 3,
+          "minutes": 25,
+          "prereqs": []
+        },
+        {
+          "chapter": "第7章 质量管理",
+          "title": "控制图的判异准则",
+          "summary": "能区分计量值与计数值控制图的选择依据，依据点出界与连续链状排列等准则判断过程是否失控。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 7.1,
+          "minutes": 70,
+          "prereqs": []
+        },
+        {
+          "chapter": "第8章 精益生产与供应链",
+          "title": "精益生产中的七种浪费",
+          "summary": "能列出过量生产、等待、搬运、加工、库存、动作与不良品七类浪费，并指出过量生产为何被视为首要浪费。",
+          "importance": 3,
+          "difficulty": 1,
+          "weight": 5.1,
+          "minutes": 30,
+          "prereqs": []
+        },
+        {
+          "chapter": "第8章 精益生产与供应链",
+          "title": "看板拉动与准时化的运行条件",
+          "summary": "能说明看板如何传递补货信号并限制在制品，指出均衡生产、快速换模与稳定供应对拉动系统的前提作用。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5.1,
+          "minutes": 45,
+          "prereqs": [
+            "精益生产中的七种浪费"
+          ]
+        }
+      ]
+    }
+  ]
+}

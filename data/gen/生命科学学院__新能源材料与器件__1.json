@@ -1,0 +1,898 @@
+{
+  "college": "生命科学学院",
+  "major": "新能源材料与器件",
+  "batch": 1,
+  "courses": [
+    {
+      "name": "材料科学基础",
+      "points": [
+        {
+          "chapter": "第1章 原子结构与结合键",
+          "title": "原子核外电子排布与周期律",
+          "summary": "能写出常见元素的核外电子排布式，并据此判断元素在周期表中的位置、原子半径变化与金属性强弱。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 3.5,
+          "minutes": 25,
+          "prereqs": []
+        },
+        {
+          "chapter": "第1章 原子结构与结合键",
+          "title": "键合类型对材料性能的影响",
+          "summary": "能由离子键、共价键、金属键和分子间力的差别，判断材料的熔点、硬度、导电性与延展性高低。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5,
+          "minutes": 50,
+          "prereqs": [
+            "原子核外电子排布与周期律"
+          ]
+        },
+        {
+          "chapter": "第2章 晶体结构",
+          "title": "空间点阵与晶胞的构成",
+          "summary": "能区分空间点阵与晶体结构，说明晶胞参数与结点含义，并按对称性把晶体归入七个晶系。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 3.5,
+          "minutes": 32,
+          "prereqs": []
+        },
+        {
+          "chapter": "第2章 晶体结构",
+          "title": "面心立方与体心立方晶胞",
+          "summary": "能算出面心立方与体心立方晶胞的原子数、配位数和致密度，并指出八面体与四面体间隙位置。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5,
+          "minutes": 50,
+          "prereqs": [
+            "空间点阵与晶胞的构成"
+          ]
+        },
+        {
+          "chapter": "第2章 晶体结构",
+          "title": "晶面指数与晶向指数的标定",
+          "summary": "能对给定晶面和晶向写出三指数，由指数判断晶面间距与原子面密度，并由指数反推晶面位置。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 8,
+          "minutes": 85,
+          "prereqs": [
+            "空间点阵与晶胞的构成"
+          ]
+        },
+        {
+          "chapter": "第2章 晶体结构",
+          "title": "密排六方结构与堆垛次序",
+          "summary": "能说明密排六方与面心立方在堆垛次序上的差别，判断同一种堆垛方式对应哪种晶体结构及其滑移系数量。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 2.5,
+          "minutes": 28,
+          "prereqs": [
+            "面心立方与体心立方晶胞"
+          ]
+        },
+        {
+          "chapter": "第2章 晶体结构",
+          "title": "固溶体的类型与固溶度",
+          "summary": "能区分置换与间隙固溶体，用原子尺寸、电负性和晶体结构判断固溶度大小与固溶强化来源。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 4.5,
+          "minutes": 50,
+          "prereqs": [
+            "面心立方与体心立方晶胞"
+          ]
+        },
+        {
+          "chapter": "第3章 晶体缺陷",
+          "title": "点缺陷类型与平衡浓度",
+          "summary": "能区分空位、间隙原子与置换原子，说明温度升高时平衡空位浓度增大、晶体密度为何下降。",
+          "importance": 2,
+          "difficulty": 1,
+          "weight": 4.5,
+          "minutes": 30,
+          "prereqs": [
+            "固溶体的类型与固溶度"
+          ]
+        },
+        {
+          "chapter": "第3章 晶体缺陷",
+          "title": "刃型位错与螺型位错",
+          "summary": "能用原子排列示意图判断刃型与螺型位错，说明位错滑移方向与晶体塑性变形的对应关系。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 4,
+          "minutes": 55,
+          "prereqs": [
+            "点缺陷类型与平衡浓度"
+          ]
+        },
+        {
+          "chapter": "第3章 晶体缺陷",
+          "title": "柏氏矢量的确定与守恒",
+          "summary": "能用闭合回路法确定柏氏矢量，据此判断位错反应能否进行、位错组态是否稳定以及可否开动。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 8,
+          "minutes": 85,
+          "prereqs": [
+            "刃型位错与螺型位错"
+          ]
+        },
+        {
+          "chapter": "第3章 晶体缺陷",
+          "title": "晶界与小角度晶界模型",
+          "summary": "能区分小角度与大角度晶界，用位错模型解释晶界能随取向差增大而先升高后趋于平缓的规律。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 2.5,
+          "minutes": 30,
+          "prereqs": [
+            "刃型位错与螺型位错"
+          ]
+        },
+        {
+          "chapter": "第4章 固体中的扩散",
+          "title": "菲克第一定律与扩散通量",
+          "summary": "能用菲克第一定律计算稳态扩散通量，判断浓度梯度方向、扩散通量方向与原子净流方向。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 8,
+          "minutes": 80,
+          "prereqs": [
+            "点缺陷类型与平衡浓度"
+          ]
+        },
+        {
+          "chapter": "第4章 固体中的扩散",
+          "title": "扩散系数与温度的定量关系",
+          "summary": "能用阿伦尼乌斯式比较不同温度、不同机制下的扩散系数，说明扩散激活能的物理意义与影响因素。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 7,
+          "minutes": 85,
+          "prereqs": [
+            "菲克第一定律与扩散通量"
+          ]
+        },
+        {
+          "chapter": "第4章 固体中的扩散",
+          "title": "柯肯达尔效应与互扩散",
+          "summary": "能由标记面的移动解释两种原子扩散速率不等的现象，判断空位流方向与孔洞优先形成的位置。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 2,
+          "minutes": 32,
+          "prereqs": [
+            "扩散系数与温度的定量关系"
+          ]
+        },
+        {
+          "chapter": "第5章 材料的变形与断裂",
+          "title": "滑移系与临界分切应力",
+          "summary": "能用施密特定律算出给定取向晶体的分切应力，判断哪一组滑移系先开动及取向因子的影响。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 7,
+          "minutes": 80,
+          "prereqs": [
+            "柏氏矢量的确定与守恒"
+          ]
+        },
+        {
+          "chapter": "第5章 材料的变形与断裂",
+          "title": "冷变形金属的回复与再结晶",
+          "summary": "能描述退火各阶段组织与性能的变化，判断变形量、杂质与温度对再结晶晶粒尺寸的影响。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 4,
+          "minutes": 60,
+          "prereqs": [
+            "滑移系与临界分切应力"
+          ]
+        },
+        {
+          "chapter": "第5章 材料的变形与断裂",
+          "title": "韧性与脆性断裂的判断",
+          "summary": "能由断口形貌与冲击吸收功随温度变化的曲线判断断裂类型，说明成分与组织对韧脆转变的影响。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 3.5,
+          "minutes": 50,
+          "prereqs": [
+            "冷变形金属的回复与再结晶"
+          ]
+        },
+        {
+          "chapter": "第6章 相图与相变",
+          "title": "匀晶与共晶相图的分析",
+          "summary": "能用杠杆定律算出两相区中各相的相对量与成分，判断合金冷却时的结晶区间与室温组织组成。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 7,
+          "minutes": 90,
+          "prereqs": [
+            "固溶体的类型与固溶度"
+          ]
+        },
+        {
+          "chapter": "第6章 相图与相变",
+          "title": "铁碳相图的组织组成",
+          "summary": "能标出铁碳相图的关键点与特征线，判断不同碳量合金室温下的组织组成物、各相相对量与性能特点。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 7,
+          "minutes": 85,
+          "prereqs": [
+            "匀晶与共晶相图的分析"
+          ]
+        },
+        {
+          "chapter": "第6章 相图与相变",
+          "title": "相变驱动力与形核方式",
+          "summary": "能判断过冷度对形核率、长大速率与晶粒尺寸的影响，区分均匀形核与非均匀形核的形核功差别。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 3.5,
+          "minutes": 65,
+          "prereqs": [
+            "匀晶与共晶相图的分析"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "物理化学",
+      "points": [
+        {
+          "chapter": "第1章 气体的性质",
+          "title": "理想气体状态方程的应用",
+          "summary": "能在混合气体中应用理想气体状态方程求分压、摩尔分数与密度，判断偏离理想行为的条件。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 3.5,
+          "minutes": 28,
+          "prereqs": []
+        },
+        {
+          "chapter": "第1章 气体的性质",
+          "title": "真实气体与压缩因子",
+          "summary": "能用压缩因子判断真实气体偏离理想气体的方向与程度，说明范德华方程各项的修正含义。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 3,
+          "minutes": 28,
+          "prereqs": [
+            "理想气体状态方程的应用"
+          ]
+        },
+        {
+          "chapter": "第2章 热力学第一定律",
+          "title": "热力学第一定律与功热计算",
+          "summary": "能对理想气体各可逆过程计算功、热、内能变化与焓变，判断过程是否可逆与各量符号正负。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 9.5,
+          "minutes": 80,
+          "prereqs": []
+        },
+        {
+          "chapter": "第2章 热力学第一定律",
+          "title": "焓与定压、定容热容的关系",
+          "summary": "能说明焓的物理意义与定压热容、定容热容的关系，判断何时可用焓变代替等压过程的热。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 3.5,
+          "minutes": 30,
+          "prereqs": []
+        },
+        {
+          "chapter": "第2章 热力学第一定律",
+          "title": "盖斯定律与反应焓的求算",
+          "summary": "能由生成焓与燃烧焓数据设计热化学循环求反应焓，判断反应放热与吸热的方向与程度大小。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5.5,
+          "minutes": 60,
+          "prereqs": [
+            "热力学第一定律与功热计算",
+            "焓与定压、定容热容的关系"
+          ]
+        },
+        {
+          "chapter": "第3章 热力学第二定律",
+          "title": "熵变与克劳修斯不等式",
+          "summary": "能计算理想气体、相变与混合过程的熵变，用克劳修斯不等式判断过程的可逆性与自发方向。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 8,
+          "minutes": 85,
+          "prereqs": [
+            "热力学第一定律与功热计算"
+          ]
+        },
+        {
+          "chapter": "第3章 热力学第二定律",
+          "title": "吉布斯自由能判据",
+          "summary": "能由吉布斯自由能变化判断等温等压过程的自发方向与平衡条件，说明该判据的适用前提与局限。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 7.5,
+          "minutes": 80,
+          "prereqs": [
+            "熵变与克劳修斯不等式"
+          ]
+        },
+        {
+          "chapter": "第3章 热力学第二定律",
+          "title": "热力学基本方程与麦克斯韦关系",
+          "summary": "能写出四个热力学基本方程，用麦克斯韦关系把难测的偏导数换成可测的压力、体积、温度偏导数。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5,
+          "minutes": 60,
+          "prereqs": [
+            "吉布斯自由能判据"
+          ]
+        },
+        {
+          "chapter": "第4章 化学平衡",
+          "title": "标准平衡常数与反应方向",
+          "summary": "能由标准吉布斯自由能算平衡常数，用反应商与平衡常数的比较判断反应进行的方向与限度。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 6,
+          "minutes": 55,
+          "prereqs": [
+            "吉布斯自由能判据"
+          ]
+        },
+        {
+          "chapter": "第4章 化学平衡",
+          "title": "温度对平衡常数的影响",
+          "summary": "能用范特霍夫方程判断升温对吸热与放热反应平衡移动的方向，并说明压力与惰性气体的影响。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 4.5,
+          "minutes": 58,
+          "prereqs": [
+            "标准平衡常数与反应方向"
+          ]
+        },
+        {
+          "chapter": "第5章 相平衡",
+          "title": "相律与单组分相图",
+          "summary": "能用相律算出体系的自由度，在水的相图上判断指定温度与压力下存在的相以及相变的方向。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 2.5,
+          "minutes": 30,
+          "prereqs": []
+        },
+        {
+          "chapter": "第5章 相平衡",
+          "title": "二组分理想溶液的蒸气压",
+          "summary": "能用拉乌尔定律与道尔顿分压定律算气相组成，判断气液平衡时两相的相对量与沸点高低。",
+          "importance": 2,
+          "difficulty": 3,
+          "weight": 5,
+          "minutes": 70,
+          "prereqs": [
+            "相律与单组分相图"
+          ]
+        },
+        {
+          "chapter": "第6章 电化学",
+          "title": "电导率与摩尔电导率",
+          "summary": "能由电导率换算摩尔电导率，判断浓度与温度对强电解质和弱电解质导电能力与电离度的影响。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 2.5,
+          "minutes": 28,
+          "prereqs": []
+        },
+        {
+          "chapter": "第6章 电化学",
+          "title": "可逆电池与电动势的测量",
+          "summary": "能写出电池图式与两极反应，说明对消法测量电动势的原理，并判断所测电池是否满足可逆条件。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5.5,
+          "minutes": 60,
+          "prereqs": [
+            "电导率与摩尔电导率"
+          ]
+        },
+        {
+          "chapter": "第6章 电化学",
+          "title": "能斯特方程与电极电势",
+          "summary": "能用能斯特方程算出不同浓度与压力下的电极电势和电池电动势，判断氧化还原反应的方向。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 8,
+          "minutes": 75,
+          "prereqs": [
+            "可逆电池与电动势的测量"
+          ]
+        },
+        {
+          "chapter": "第7章 化学动力学",
+          "title": "反应速率与速率方程",
+          "summary": "能由实验数据确定反应级数与速率常数，说明速率方程中各浓度项指数的实验含义与测定方法。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5,
+          "minutes": 55,
+          "prereqs": []
+        },
+        {
+          "chapter": "第7章 化学动力学",
+          "title": "一级反应的动力学特征",
+          "summary": "能由一级反应的积分式算半衰期与指定时刻的转化率，判断浓度随时间呈指数衰减的规律。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 4.5,
+          "minutes": 50,
+          "prereqs": [
+            "反应速率与速率方程"
+          ]
+        },
+        {
+          "chapter": "第7章 化学动力学",
+          "title": "阿伦尼乌斯方程与活化能",
+          "summary": "能用阿伦尼乌斯方程由两个温度下的速率常数求活化能，判断温度对反应速率的敏感程度。",
+          "importance": 2,
+          "difficulty": 3,
+          "weight": 5,
+          "minutes": 70,
+          "prereqs": [
+            "一级反应的动力学特征"
+          ]
+        },
+        {
+          "chapter": "第8章 表面现象与胶体",
+          "title": "表面张力与附加压力",
+          "summary": "能用拉普拉斯公式判断弯曲液面附加压力的方向与大小，说明毛细管上升与蒸汽过饱和现象。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 4.5,
+          "minutes": 30,
+          "prereqs": []
+        },
+        {
+          "chapter": "第8章 表面现象与胶体",
+          "title": "胶体的稳定与聚沉",
+          "summary": "能说明胶粒带电与溶剂化层对稳定性的作用，判断电解质聚沉能力随离子价数变化的规律。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 1.5,
+          "minutes": 25,
+          "prereqs": [
+            "表面张力与附加压力"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "电化学原理",
+      "points": [
+        {
+          "chapter": "第1章 电解质溶液",
+          "title": "离子迁移数与电导的测量",
+          "summary": "能由电导率与浓度的关系求离子迁移数与极限摩尔电导率，判断阳离子与阴离子对导电的贡献大小。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5,
+          "minutes": 55,
+          "prereqs": []
+        },
+        {
+          "chapter": "第1章 电解质溶液",
+          "title": "离子氛与德拜-休克尔理论",
+          "summary": "能说明离子氛模型的假设与极限公式的适用条件，判断浓度升高时电解质活度系数先降后升的原因。",
+          "importance": 1,
+          "difficulty": 2,
+          "weight": 3.5,
+          "minutes": 65,
+          "prereqs": [
+            "离子迁移数与电导的测量"
+          ]
+        },
+        {
+          "chapter": "第1章 电解质溶液",
+          "title": "电导率与浓度的关系",
+          "summary": "能画出电导率与摩尔电导率随浓度变化的曲线，说明强弱电解质曲线形状不同的原因与拐点含义。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 3,
+          "minutes": 30,
+          "prereqs": [
+            "离子迁移数与电导的测量"
+          ]
+        },
+        {
+          "chapter": "第2章 电化学热力学",
+          "title": "电池电动势与吉布斯自由能",
+          "summary": "能由电池电动势算出反应的吉布斯自由能变化与平衡常数，判断电池反应的自发方向并说明可逆条件。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 9,
+          "minutes": 65,
+          "prereqs": []
+        },
+        {
+          "chapter": "第2章 电化学热力学",
+          "title": "电极电势与标准氢电极",
+          "summary": "能写出电极反应并查用标准电极电势，判断两电极组成电池时的正负极、电动势大小与反应方向。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 7,
+          "minutes": 60,
+          "prereqs": [
+            "电池电动势与吉布斯自由能"
+          ]
+        },
+        {
+          "chapter": "第2章 电化学热力学",
+          "title": "液接电势与盐桥的作用",
+          "summary": "能说明液接电势产生的原因与危害，判断盐桥在消除液接电势、降低电池内阻方面的作用。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 4.5,
+          "minutes": 30,
+          "prereqs": [
+            "电池电动势与吉布斯自由能"
+          ]
+        },
+        {
+          "chapter": "第2章 电化学热力学",
+          "title": "分解电压与电化学窗口",
+          "summary": "能由分解电压与理论分解电压的差值判断超电势的大小，说明电化学窗口对电解液选择的约束。",
+          "importance": 1,
+          "difficulty": 3,
+          "weight": 3,
+          "minutes": 70,
+          "prereqs": [
+            "电极电势与标准氢电极"
+          ]
+        },
+        {
+          "chapter": "第3章 电极过程动力学",
+          "title": "巴特勒-伏尔默方程",
+          "summary": "能写出巴特勒-伏尔默方程并说明交换电流密度与传递系数的含义，判断电极极化的强弱。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 9,
+          "minutes": 95,
+          "prereqs": []
+        },
+        {
+          "chapter": "第3章 电极过程动力学",
+          "title": "交换电流密度与电极活性",
+          "summary": "能由交换电流密度比较不同电极的催化活性，判断电极反应可逆程度与极化大小之间的对应关系。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 7,
+          "minutes": 60,
+          "prereqs": [
+            "巴特勒-伏尔默方程"
+          ]
+        },
+        {
+          "chapter": "第3章 电极过程动力学",
+          "title": "塔菲尔关系与极化曲线",
+          "summary": "能由极化曲线的高过电位线性段求塔菲尔斜率，判断反应的控制步骤与电极过程的阻力来源。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 8,
+          "minutes": 80,
+          "prereqs": [
+            "交换电流密度与电极活性"
+          ]
+        },
+        {
+          "chapter": "第3章 电极过程动力学",
+          "title": "浓差极化与极限电流",
+          "summary": "能由浓差极化曲线读出极限电流密度，说明搅拌强度、本体浓度与扩散层厚度对极限电流的影响。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 6.5,
+          "minutes": 60,
+          "prereqs": [
+            "塔菲尔关系与极化曲线"
+          ]
+        },
+        {
+          "chapter": "第4章 质量传递与扩散",
+          "title": "扩散层模型与传质系数",
+          "summary": "能用能斯特扩散层模型估算传质极限电流，判断电极反应受传质控制还是受电荷转移控制。",
+          "importance": 2,
+          "difficulty": 3,
+          "weight": 5.5,
+          "minutes": 72,
+          "prereqs": [
+            "浓差极化与极限电流"
+          ]
+        },
+        {
+          "chapter": "第5章 氢与氧的电催化",
+          "title": "氢析出反应的机理",
+          "summary": "能说明氢析出反应的伏尔默-塔菲尔机理与复合机理，判断不同金属电极上析氢难易的差别。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5,
+          "minutes": 60,
+          "prereqs": []
+        },
+        {
+          "chapter": "第5章 氢与氧的电催化",
+          "title": "氧还原反应路径与催化",
+          "summary": "能比较氧还原的四电子与两电子反应路径，判断催化剂、电解液与电位对产物选择性的影响。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 2,
+          "minutes": 35,
+          "prereqs": [
+            "氢析出反应的机理"
+          ]
+        },
+        {
+          "chapter": "第6章 金属腐蚀与防护",
+          "title": "腐蚀电池与电偶腐蚀",
+          "summary": "能判断两种金属接触时腐蚀电池的阴阳极与电流方向，说明电偶腐蚀与自腐蚀的驱动原因。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 7.5,
+          "minutes": 50,
+          "prereqs": []
+        },
+        {
+          "chapter": "第6章 金属腐蚀与防护",
+          "title": "极化图与腐蚀电位的判断",
+          "summary": "能用伊文思极化图判断腐蚀电位与腐蚀电流的位置，说明阴阳极面积比对局部腐蚀速率的影响。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 7.5,
+          "minutes": 75,
+          "prereqs": [
+            "腐蚀电池与电偶腐蚀"
+          ]
+        },
+        {
+          "chapter": "第6章 金属腐蚀与防护",
+          "title": "阴极保护与阳极保护",
+          "summary": "能根据体系的腐蚀电位判断阴极保护与阳极保护的适用条件，说明两者在工程应用上的差别与风险。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 1.5,
+          "minutes": 35,
+          "prereqs": [
+            "极化图与腐蚀电位的判断"
+          ]
+        },
+        {
+          "chapter": "第6章 金属腐蚀与防护",
+          "title": "钝化与阳极极化曲线",
+          "summary": "能由阳极极化曲线判断活化-钝化转变与点蚀电位，说明氯离子破坏钝化膜并诱发点蚀的机理。",
+          "importance": 2,
+          "difficulty": 3,
+          "weight": 5.5,
+          "minutes": 72,
+          "prereqs": [
+            "极化图与腐蚀电位的判断"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "材料合成与制备",
+      "points": [
+        {
+          "chapter": "第1章 固相反应与烧结",
+          "title": "固相反应的动力学控制",
+          "summary": "能由反应物颗粒尺寸、温度与时间判断固相反应的进度，说明扩散控制与界面控制的差别。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5.5,
+          "minutes": 55,
+          "prereqs": []
+        },
+        {
+          "chapter": "第1章 固相反应与烧结",
+          "title": "烧结致密化与晶粒长大",
+          "summary": "能描述烧结初期、中期与后期的组织变化，判断温度与保温时间对致密度和晶粒尺寸的影响。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 9,
+          "minutes": 60,
+          "prereqs": [
+            "固相反应的动力学控制"
+          ]
+        },
+        {
+          "chapter": "第1章 固相反应与烧结",
+          "title": "烧结温度制度的制定",
+          "summary": "能按升温速率、保温温度与保温时间制定烧结制度，判断过烧与欠烧在组织与性能上的表现。",
+          "importance": 2,
+          "difficulty": 1,
+          "weight": 4.5,
+          "minutes": 35,
+          "prereqs": [
+            "烧结致密化与晶粒长大"
+          ]
+        },
+        {
+          "chapter": "第2章 溶胶-凝胶法",
+          "title": "溶胶的水解与缩聚反应",
+          "summary": "能说明金属醇盐的水解与缩聚反应顺序，判断pH与加水量对溶胶结构与凝胶时间的影响。",
+          "importance": 2,
+          "difficulty": 3,
+          "weight": 6,
+          "minutes": 70,
+          "prereqs": []
+        },
+        {
+          "chapter": "第2章 溶胶-凝胶法",
+          "title": "溶胶-凝胶法的工艺参数",
+          "summary": "能判断前驱体浓度、pH、水解比与干燥方式对凝胶均匀性、产物粒径与团聚程度的影响。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 6.5,
+          "minutes": 55,
+          "prereqs": [
+            "溶胶的水解与缩聚反应"
+          ]
+        },
+        {
+          "chapter": "第2章 溶胶-凝胶法",
+          "title": "凝胶干燥与煅烧开裂",
+          "summary": "能说明凝胶干燥收缩与毛细管力导致开裂的原因，判断干燥速率、厚度与开裂倾向的匹配关系。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 3.5,
+          "minutes": 30,
+          "prereqs": [
+            "溶胶-凝胶法的工艺参数"
+          ]
+        },
+        {
+          "chapter": "第3章 水热与溶剂热合成",
+          "title": "水热合成的温度与压力选择",
+          "summary": "能按目标物相选择水热温度、填充度与矿化剂，并判断升温速率对晶粒尺寸与产物形貌的影响。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 9,
+          "minutes": 80,
+          "prereqs": []
+        },
+        {
+          "chapter": "第3章 水热与溶剂热合成",
+          "title": "水热产物的形貌调控",
+          "summary": "能说明pH、模板剂与反应时间对水热产物形貌的调控作用，判断一维与二维生长的条件。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5,
+          "minutes": 60,
+          "prereqs": [
+            "水热合成的温度与压力选择"
+          ]
+        },
+        {
+          "chapter": "第4章 气相沉积",
+          "title": "化学气相沉积的反应路径",
+          "summary": "能写出化学气相沉积的输运、吸附、表面反应与脱附步骤，判断温度对沉积速率的控制方式。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 8.5,
+          "minutes": 85,
+          "prereqs": []
+        },
+        {
+          "chapter": "第4章 气相沉积",
+          "title": "物理气相沉积的成膜过程",
+          "summary": "能说明溅射与蒸发在成膜过程中的差别，判断入射粒子能量对薄膜致密度、附着力与应力的影响。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5.5,
+          "minutes": 60,
+          "prereqs": [
+            "化学气相沉积的反应路径"
+          ]
+        },
+        {
+          "chapter": "第4章 气相沉积",
+          "title": "薄膜厚度与均匀性控制",
+          "summary": "能由沉积时间与速率估算膜厚，判断基片位置、工作气压与基片转速对膜厚均匀性影响的程度。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 3.5,
+          "minutes": 35,
+          "prereqs": [
+            "物理气相沉积的成膜过程"
+          ]
+        },
+        {
+          "chapter": "第5章 熔炼与凝固",
+          "title": "定向凝固与单晶制备",
+          "summary": "能说明定向凝固时成分过冷与固液界面形貌的关系，判断单晶生长所需的温度梯度与抽拉速率条件。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 6.5,
+          "minutes": 85,
+          "prereqs": []
+        },
+        {
+          "chapter": "第5章 熔炼与凝固",
+          "title": "快速凝固与亚稳相的形成",
+          "summary": "能说明快速凝固获得非晶与亚稳相的条件，判断冷却速率对晶粒细化与固溶度扩展的影响。",
+          "importance": 1,
+          "difficulty": 3,
+          "weight": 3.5,
+          "minutes": 75,
+          "prereqs": [
+            "定向凝固与单晶制备"
+          ]
+        },
+        {
+          "chapter": "第6章 粉体与成型",
+          "title": "粉体的粒度与比表面积",
+          "summary": "能用比表面积与等效粒径互相换算，判断粉体团聚与粒度分布宽度对烧结活性影响的程度。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 4.5,
+          "minutes": 45,
+          "prereqs": []
+        },
+        {
+          "chapter": "第6章 粉体与成型",
+          "title": "球磨与雾化制粉的比较",
+          "summary": "能比较球磨与雾化制粉在粒度、形貌与纯度上的差别，判断两种方法各自适用的粉体需求场景。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 2.5,
+          "minutes": 30,
+          "prereqs": [
+            "粉体的粒度与比表面积"
+          ]
+        },
+        {
+          "chapter": "第6章 粉体与成型",
+          "title": "干压与流延成型的缺陷",
+          "summary": "能判断干压成型中层裂与密度梯度的成因，说明粘结剂用量与加压方式对坯体缺陷的影响。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 4.5,
+          "minutes": 45,
+          "prereqs": [
+            "粉体的粒度与比表面积"
+          ]
+        },
+        {
+          "chapter": "第7章 纳米材料制备",
+          "title": "纳米粉体的团聚控制",
+          "summary": "能说明纳米粉体软团聚与硬团聚的成因差别，判断表面改性、洗涤与分散工艺的取舍依据。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 6.5,
+          "minutes": 55,
+          "prereqs": []
+        },
+        {
+          "chapter": "第7章 纳米材料制备",
+          "title": "模板法与自组装制备",
+          "summary": "能说明模板法与自组装在构筑有序结构上的差别，判断模板去除后结构坍塌的防范措施与取舍。",
+          "importance": 2,
+          "difficulty": 3,
+          "weight": 5.5,
+          "minutes": 72,
+          "prereqs": [
+            "纳米粉体的团聚控制"
+          ]
+        }
+      ]
+    }
+  ]
+}

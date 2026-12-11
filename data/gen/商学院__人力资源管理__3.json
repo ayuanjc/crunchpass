@@ -1,0 +1,475 @@
+{
+  "college": "商学院",
+  "major": "人力资源管理",
+  "batch": 3,
+  "courses": [
+    {
+      "name": "薪酬与福利管理",
+      "points": [
+        {
+          "chapter": "第1章 薪酬与薪酬管理",
+          "title": "薪酬的构成与功能",
+          "summary": "能说明基本工资、奖金、津贴与福利各自承担的功能差别，判断一项报酬属于哪类及其激励作用。",
+          "importance": 3,
+          "difficulty": 1,
+          "weight": 6.3,
+          "minutes": 35,
+          "prereqs": []
+        },
+        {
+          "chapter": "第1章 薪酬与薪酬管理",
+          "title": "薪酬管理的目标与原则",
+          "summary": "能说明内部公平、外部竞争与激励有效等目标之间的矛盾关系，判断薪酬政策取舍的依据。",
+          "importance": 3,
+          "difficulty": 1,
+          "weight": 6.3,
+          "minutes": 35,
+          "prereqs": [
+            "薪酬的构成与功能"
+          ]
+        },
+        {
+          "chapter": "第1章 薪酬与薪酬管理",
+          "title": "薪酬管理在人力资源中的作用",
+          "summary": "能说明薪酬水平与结构对吸引、保留和激励员工的影响路径，判断薪酬问题引发的流失与消极行为。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 4.7,
+          "minutes": 55,
+          "prereqs": [
+            "薪酬管理的目标与原则"
+          ]
+        },
+        {
+          "chapter": "第2章 薪酬战略与政策",
+          "title": "薪酬战略与经营战略的匹配",
+          "summary": "能说明成本领先与差异化取向对薪酬水平与结构的不同要求，判断二者错配时的执行后果。",
+          "importance": 2,
+          "difficulty": 3,
+          "weight": 4.7,
+          "minutes": 85,
+          "prereqs": []
+        },
+        {
+          "chapter": "第2章 薪酬战略与政策",
+          "title": "薪酬水平的定位策略",
+          "summary": "能区分领先、跟随与滞后三类策略在人工成本与招聘难度上的差别，判断各自适用的条件。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 4.7,
+          "minutes": 55,
+          "prereqs": [
+            "薪酬战略与经营战略的匹配"
+          ]
+        },
+        {
+          "chapter": "第2章 薪酬战略与政策",
+          "title": "薪酬政策的透明度取舍",
+          "summary": "能说明薪酬保密与公开两种做法在内部公平感和员工议价能力上的影响，判断不同组织的适用选择。",
+          "importance": 1,
+          "difficulty": 2,
+          "weight": 3.2,
+          "minutes": 45,
+          "prereqs": [
+            "薪酬水平的定位策略"
+          ]
+        },
+        {
+          "chapter": "第3章 职位评价与内部公平",
+          "title": "职位评价的基本程序",
+          "summary": "能按信息收集、因素确定、评价打分与结果排序组织职位评价，判断程序缺漏带来的后果。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 6.3,
+          "minutes": 65,
+          "prereqs": []
+        },
+        {
+          "chapter": "第3章 职位评价与内部公平",
+          "title": "排序法与分类法的特点",
+          "summary": "能说明整体比较排序与按等级归类的两种做法差异，判断它们在岗位数量与复杂程度上的局限。",
+          "importance": 1,
+          "difficulty": 2,
+          "weight": 3.2,
+          "minutes": 45,
+          "prereqs": [
+            "职位评价的基本程序"
+          ]
+        },
+        {
+          "chapter": "第3章 职位评价与内部公平",
+          "title": "要素计点法的因素与权重",
+          "summary": "能按责任、技能、努力与工作条件等因素分档赋分并加权求和，判断不同岗位的评分结果是否可比。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 7,
+          "minutes": 100,
+          "prereqs": [
+            "职位评价的基本程序"
+          ]
+        },
+        {
+          "chapter": "第3章 职位评价与内部公平",
+          "title": "职位评价结果的等级划分",
+          "summary": "能依据点数分布确定职级数量与薪酬带宽，判断级差设置过密或过疏带来的晋升受阻与压薪问题。",
+          "importance": 2,
+          "difficulty": 3,
+          "weight": 5.2,
+          "minutes": 85,
+          "prereqs": [
+            "要素计点法的因素与权重"
+          ]
+        },
+        {
+          "chapter": "第4章 薪酬市场调查与外部竞争",
+          "title": "薪酬市场调查的数据来源",
+          "summary": "能判断市场调查样本的可比性、职位匹配程度与数据时效，说明直接套用外部数据的风险。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 4.7,
+          "minutes": 55,
+          "prereqs": []
+        },
+        {
+          "chapter": "第4章 薪酬市场调查与外部竞争",
+          "title": "薪酬曲线的拟合与运用",
+          "summary": "能将职位等级与市场薪酬水平对应成曲线，判断某岗位薪酬在市场上的相对位置与偏离程度。",
+          "importance": 2,
+          "difficulty": 3,
+          "weight": 5.2,
+          "minutes": 85,
+          "prereqs": [
+            "薪酬市场调查的数据来源"
+          ]
+        },
+        {
+          "chapter": "第5章 薪酬结构与薪酬构成",
+          "title": "薪酬结构中的带宽与重叠",
+          "summary": "能说明薪酬区间带宽与相邻等级重叠的作用，判断结构设计对晋升激励与成本控制的影响。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 7,
+          "minutes": 100,
+          "prereqs": [
+            "职位评价结果的等级划分"
+          ]
+        },
+        {
+          "chapter": "第5章 薪酬结构与薪酬构成",
+          "title": "薪酬构成的固浮比例",
+          "summary": "能说明固定部分与浮动部分的比例对风险分担和激励强度的影响，判断岗位性质与比例的匹配。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 4.7,
+          "minutes": 55,
+          "prereqs": [
+            "薪酬结构中的带宽与重叠"
+          ]
+        },
+        {
+          "chapter": "第5章 薪酬结构与薪酬构成",
+          "title": "调薪的类型与规则",
+          "summary": "能区分普遍调薪、绩效调薪与晋升调薪的依据差别，判断调薪规则不清造成的内部不公平。",
+          "importance": 2,
+          "difficulty": 1,
+          "weight": 4.7,
+          "minutes": 30,
+          "prereqs": [
+            "薪酬构成的固浮比例"
+          ]
+        },
+        {
+          "chapter": "第6章 绩效与能力付酬",
+          "title": "绩效工资的计发方式",
+          "summary": "能说明按绩效结果确定浮动报酬的计发逻辑，判断考核指标失真或口径混乱导致的激励扭曲。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 6.3,
+          "minutes": 65,
+          "prereqs": [
+            "薪酬构成的固浮比例"
+          ]
+        },
+        {
+          "chapter": "第6章 绩效与能力付酬",
+          "title": "能力薪酬的实施条件",
+          "summary": "能说明以任职能力等级确定薪酬所需的能力评价基础，判断缺乏统一认证标准时的执行困难。",
+          "importance": 1,
+          "difficulty": 2,
+          "weight": 3.2,
+          "minutes": 45,
+          "prereqs": [
+            "绩效工资的计发方式"
+          ]
+        },
+        {
+          "chapter": "第7章 福利与员工服务",
+          "title": "法定福利与企业福利的区别",
+          "summary": "能区分依法必须提供的福利项目与由企业自主设计的福利项目，判断一项安排是否具备制度依据。",
+          "importance": 2,
+          "difficulty": 1,
+          "weight": 4.7,
+          "minutes": 30,
+          "prereqs": []
+        },
+        {
+          "chapter": "第7章 福利与员工服务",
+          "title": "福利项目的弹性设计",
+          "summary": "能说明弹性福利在满足差异偏好与控制成本上的作用，判断实施中的选择范围与管理难点。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 4.7,
+          "minutes": 55,
+          "prereqs": [
+            "法定福利与企业福利的区别"
+          ]
+        },
+        {
+          "chapter": "第7章 福利与员工服务",
+          "title": "福利沟通与感知价值",
+          "summary": "能说明福利信息传递不足导致员工感知偏低的现象，判断提高员工感知价值的有效沟通做法。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 3.2,
+          "minutes": 25,
+          "prereqs": [
+            "福利项目的弹性设计"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "员工关系管理",
+      "points": [
+        {
+          "chapter": "第1章 员工关系管理概述",
+          "title": "员工关系的含义与主体",
+          "summary": "能说明员工关系涉及管理者、员工与组织之间的互动，判断具体问题属于合作还是冲突范畴。",
+          "importance": 2,
+          "difficulty": 1,
+          "weight": 4.6,
+          "minutes": 30,
+          "prereqs": []
+        },
+        {
+          "chapter": "第1章 员工关系管理概述",
+          "title": "员工关系管理的目标",
+          "summary": "能说明在合规基础上实现合作与效率的双重目标，判断管理措施偏重管控时带来的对立风险。",
+          "importance": 1,
+          "difficulty": 2,
+          "weight": 3,
+          "minutes": 45,
+          "prereqs": [
+            "员工关系的含义与主体"
+          ]
+        },
+        {
+          "chapter": "第2章 劳动关系与劳动合同",
+          "title": "劳动合同的订立要求",
+          "summary": "能说明劳动合同订立应具备的条款与形式要求，判断约定不明或条款缺失带来的履行争议。",
+          "importance": 3,
+          "difficulty": 1,
+          "weight": 6.1,
+          "minutes": 35,
+          "prereqs": []
+        },
+        {
+          "chapter": "第2章 劳动关系与劳动合同",
+          "title": "劳动合同的变更与解除",
+          "summary": "能区分协商变更、过失性解除与非过失性解除各自的条件，判断解除程序与事实依据是否完备。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 6.7,
+          "minutes": 100,
+          "prereqs": [
+            "劳动合同的订立要求"
+          ]
+        },
+        {
+          "chapter": "第2章 劳动关系与劳动合同",
+          "title": "工时与休息休假的制度安排",
+          "summary": "能说明标准工时、综合计算工时与不定时工时的适用岗位，判断排班安排是否具备制度依据。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 4.6,
+          "minutes": 55,
+          "prereqs": [
+            "劳动合同的订立要求"
+          ]
+        },
+        {
+          "chapter": "第2章 劳动关系与劳动合同",
+          "title": "劳动保护与职业安全义务",
+          "summary": "能说明用人单位在安全培训、防护配备与事故处理上的法定义务，判断管理漏洞的责任归属。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 4.6,
+          "minutes": 55,
+          "prereqs": [
+            "工时与休息休假的制度安排"
+          ]
+        },
+        {
+          "chapter": "第3章 员工沟通与民主参与",
+          "title": "员工沟通渠道的设置",
+          "summary": "能比较会议、内部媒体与意见箱等渠道在覆盖范围与反馈速度上的差别，判断渠道失效原因。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 3,
+          "minutes": 25,
+          "prereqs": []
+        },
+        {
+          "chapter": "第3章 员工沟通与民主参与",
+          "title": "员工参与决策的形式",
+          "summary": "能说明职工代表会议、恳谈会与提案制度的作用，判断参与流于形式的具体表现与改进方向。",
+          "importance": 2,
+          "difficulty": 1,
+          "weight": 4.6,
+          "minutes": 30,
+          "prereqs": [
+            "员工沟通渠道的设置"
+          ]
+        },
+        {
+          "chapter": "第3章 员工沟通与民主参与",
+          "title": "员工满意度调查的实施",
+          "summary": "能说明调查设计、匿名保护与结果反馈三方面的要点，判断只调查不反馈造成的信任下降。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 4.5,
+          "minutes": 55,
+          "prereqs": [
+            "员工沟通渠道的设置"
+          ]
+        },
+        {
+          "chapter": "第4章 纪律管理与员工申诉",
+          "title": "纪律管理的基本原则",
+          "summary": "能说明规章制度公示、事先教育与处罚相当的要求，判断处罚决定缺乏依据时的争议风险。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 6.1,
+          "minutes": 65,
+          "prereqs": []
+        },
+        {
+          "chapter": "第4章 纪律管理与员工申诉",
+          "title": "违纪行为的处理程序",
+          "summary": "能按调查取证、告知申辩、作出决定与书面送达的顺序处理违纪，判断程序瑕疵带来的后果。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 6.7,
+          "minutes": 100,
+          "prereqs": [
+            "纪律管理的基本原则"
+          ]
+        },
+        {
+          "chapter": "第4章 纪律管理与员工申诉",
+          "title": "员工申诉的受理机制",
+          "summary": "能说明申诉受理、调查核实与书面答复各环节的时限安排，判断申诉渠道不畅导致的矛盾升级。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 4.5,
+          "minutes": 55,
+          "prereqs": [
+            "违纪行为的处理程序"
+          ]
+        },
+        {
+          "chapter": "第5章 劳动争议处理",
+          "title": "劳动争议的协商与调解",
+          "summary": "能说明协商与调解各自的适用情形与自愿原则，判断调解协议在履行保障上的不足与风险。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 4.5,
+          "minutes": 55,
+          "prereqs": [
+            "违纪行为的处理程序"
+          ]
+        },
+        {
+          "chapter": "第5章 劳动争议处理",
+          "title": "劳动争议仲裁的申请要点",
+          "summary": "能判断仲裁申请在时效、管辖与材料上的要求，说明请求事项表述不清对处理结果的影响。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 6.7,
+          "minutes": 100,
+          "prereqs": [
+            "劳动争议的协商与调解"
+          ]
+        },
+        {
+          "chapter": "第5章 劳动争议处理",
+          "title": "举证责任的分配规则",
+          "summary": "能说明用人单位对管理决定所依据事实承担的举证要求，判断证据链不完整时的败诉风险。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 6.7,
+          "minutes": 100,
+          "prereqs": [
+            "劳动争议仲裁的申请要点"
+          ]
+        },
+        {
+          "chapter": "第6章 员工离职与人员流动管理",
+          "title": "离职类型与办理流程",
+          "summary": "能区分主动辞职、协商解除与合同终止在办理上的差异，判断工作交接与工资结算的遗漏。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 6.1,
+          "minutes": 65,
+          "prereqs": []
+        },
+        {
+          "chapter": "第6章 员工离职与人员流动管理",
+          "title": "离职面谈的信息价值",
+          "summary": "能说明离职面谈在发现管理问题上的作用与常见的信息失真原因，判断这些信息的使用方式。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 3,
+          "minutes": 25,
+          "prereqs": [
+            "离职类型与办理流程"
+          ]
+        },
+        {
+          "chapter": "第6章 员工离职与人员流动管理",
+          "title": "员工流失率的分析",
+          "summary": "能按部门、岗位与司龄分组分析员工流失情况并判断集中流失的成因，避免只看总量指标。",
+          "importance": 2,
+          "difficulty": 3,
+          "weight": 5,
+          "minutes": 85,
+          "prereqs": [
+            "离职类型与办理流程"
+          ]
+        },
+        {
+          "chapter": "第7章 员工关怀与工作生活平衡",
+          "title": "员工援助计划的运作",
+          "summary": "能说明心理与生活支持服务的转介流程与保密要求，判断实施中出现的信任不足与覆盖不全问题。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 4.5,
+          "minutes": 55,
+          "prereqs": []
+        },
+        {
+          "chapter": "第7章 员工关怀与工作生活平衡",
+          "title": "工作压力与职业倦怠的识别",
+          "summary": "能从情绪耗竭、疏离与效能下降三方面识别职业倦怠，判断组织层面可以采取的缓解措施。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 4.5,
+          "minutes": 55,
+          "prereqs": [
+            "员工援助计划的运作"
+          ]
+        }
+      ]
+    }
+  ]
+}

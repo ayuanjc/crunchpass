@@ -1,0 +1,853 @@
+{
+  "college": "计算机学院",
+  "major": "工业软件",
+  "batch": 3,
+  "courses": [
+    {
+      "name": "计算机图形学",
+      "points": [
+        {
+          "chapter": "第1章 图形系统与图形学概述",
+          "title": "图形系统的硬件与软件组成",
+          "summary": "能说明图形处理器、显示设备与图形软件库的分工，判断图形显示与图像显示在数据表示上的区别。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 2.2,
+          "minutes": 25,
+          "prereqs": []
+        },
+        {
+          "chapter": "第1章 图形系统与图形学概述",
+          "title": "图形流水线与坐标系变换",
+          "summary": "能说明建模、变换、光栅化与显示各阶段的任务，指出模型坐标到屏幕坐标的变换顺序与作用。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 4.4,
+          "minutes": 52,
+          "prereqs": [
+            "图形系统的硬件与软件组成"
+          ]
+        },
+        {
+          "chapter": "第2章 二维基本图元生成",
+          "title": "直线生成的数值微分算法",
+          "summary": "能按数值微分法逐点计算直线的像素坐标，说明取整方式与增量误差对直线质量的影响与改进办法。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 6.6,
+          "minutes": 95,
+          "prereqs": [
+            "图形流水线与坐标系变换"
+          ]
+        },
+        {
+          "chapter": "第2章 二维基本图元生成",
+          "title": "Bresenham直线生成算法",
+          "summary": "能构造整数误差判别式选择下一像素，说明该算法只用整数运算即可生成直线的原理与步骤。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 6.5,
+          "minutes": 95,
+          "prereqs": [
+            "直线生成的数值微分算法"
+          ]
+        },
+        {
+          "chapter": "第2章 二维基本图元生成",
+          "title": "圆的扫描转换与中点判别",
+          "summary": "能利用八分圆对称性简化圆的生成，按中点判别式选择像素并更新判别量的初值与增量公式。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 6.5,
+          "minutes": 95,
+          "prereqs": [
+            "直线生成的数值微分算法"
+          ]
+        },
+        {
+          "chapter": "第2章 二维基本图元生成",
+          "title": "多边形扫描线填充算法",
+          "summary": "能说明扫描线填充中有效边表与活性边表的组织方式，判断边界像素与填充规则的取舍依据。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 6.5,
+          "minutes": 95,
+          "prereqs": [
+            "Bresenham直线生成算法"
+          ]
+        },
+        {
+          "chapter": "第3章 二维图形变换与裁剪",
+          "title": "二维几何变换与齐次坐标",
+          "summary": "能写出平移、旋转、缩放与对称的变换矩阵，用齐次坐标合成多次变换并判断变换顺序的影响。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 5.8,
+          "minutes": 59,
+          "prereqs": [
+            "图形流水线与坐标系变换"
+          ]
+        },
+        {
+          "chapter": "第3章 二维图形变换与裁剪",
+          "title": "二维线段的编码裁剪算法",
+          "summary": "能用编码裁剪法判断线段与窗口的位置关系，求出裁剪后的端点并说明四位编码各位的含义。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 6.6,
+          "minutes": 95,
+          "prereqs": [
+            "二维几何变换与齐次坐标"
+          ]
+        },
+        {
+          "chapter": "第4章 三维几何变换与投影",
+          "title": "三维几何变换矩阵构造",
+          "summary": "能构造绕坐标轴旋转、平移与缩放的三维变换矩阵，说明变换顺序不同导致结果不同的原因。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 6.6,
+          "minutes": 95,
+          "prereqs": [
+            "二维几何变换与齐次坐标"
+          ]
+        },
+        {
+          "chapter": "第4章 三维几何变换与投影",
+          "title": "平行投影与透视投影",
+          "summary": "能区分平行投影与透视投影，由视点与投影面的位置判断透视效果的强弱与灭点的位置变化。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 4.4,
+          "minutes": 52,
+          "prereqs": [
+            "三维几何变换矩阵构造"
+          ]
+        },
+        {
+          "chapter": "第5章 曲线与曲面",
+          "title": "贝塞尔曲线的性质与计算",
+          "summary": "能写出贝塞尔曲线的定义式与端点性质，说明控制点移动对曲线形状的影响与凸包性质的作用。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 6.6,
+          "minutes": 95,
+          "prereqs": [
+            "图形系统的硬件与软件组成"
+          ]
+        },
+        {
+          "chapter": "第5章 曲线与曲面",
+          "title": "B样条曲线的局部修改",
+          "summary": "能说明B样条曲线相对贝塞尔曲线可局部修改的优点，判断均匀与准均匀B样条的端点特性。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 6.6,
+          "minutes": 95,
+          "prereqs": [
+            "贝塞尔曲线的性质与计算"
+          ]
+        },
+        {
+          "chapter": "第6章 三维实体造型",
+          "title": "实体造型的边界表示与CSG",
+          "summary": "能区分边界表示与构造实体几何的存储方式，判断布尔运算在两种表示下的实现差别与适用场合。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 4.4,
+          "minutes": 52,
+          "prereqs": [
+            "图形系统的硬件与软件组成"
+          ]
+        },
+        {
+          "chapter": "第6章 三维实体造型",
+          "title": "消隐算法与深度缓冲",
+          "summary": "能说明背面剔除与深度缓冲的工作原理，判断画家算法在多边形相互遮挡时失效的具体情形。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 5.8,
+          "minutes": 59,
+          "prereqs": [
+            "平行投影与透视投影"
+          ]
+        },
+        {
+          "chapter": "第7章 真实感图形绘制",
+          "title": "光照模型的反射项计算",
+          "summary": "能写出环境光、漫反射与镜面反射的贡献项，说明法向量与光源方向对表面亮度分布的影响。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 6.6,
+          "minutes": 95,
+          "prereqs": [
+            "实体造型的边界表示与CSG"
+          ]
+        },
+        {
+          "chapter": "第7章 真实感图形绘制",
+          "title": "明暗处理与纹理映射",
+          "summary": "能比较平面、Gouraud与Phong三种明暗处理的差别，说明纹理坐标到像素颜色的映射过程。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 6.6,
+          "minutes": 95,
+          "prereqs": [
+            "光照模型的反射项计算"
+          ]
+        },
+        {
+          "chapter": "第8章 图形交互与可视化",
+          "title": "图形交互与对象拾取",
+          "summary": "能说明定位、选择与拖动的实现方式，判断拾取时如何把屏幕坐标转换为图形对象的标识。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 4.4,
+          "minutes": 52,
+          "prereqs": [
+            "图形系统的硬件与软件组成"
+          ]
+        },
+        {
+          "chapter": "第8章 图形交互与可视化",
+          "title": "科学计算可视化的流程",
+          "summary": "能说明数据预处理、映射与绘制的步骤，针对标量场与矢量场选择合适的可视化表达方式。",
+          "importance": 1,
+          "difficulty": 2,
+          "weight": 2.9,
+          "minutes": 45,
+          "prereqs": [
+            "图形系统的硬件与软件组成"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "工业软件导论",
+      "points": [
+        {
+          "chapter": "第1章 工业软件的概念与分类",
+          "title": "工业软件的定义与边界",
+          "summary": "能说明工业软件与通用软件在对象、知识与验证要求上的差别，判断某款软件是否属于工业软件。",
+          "importance": 2,
+          "difficulty": 1,
+          "weight": 4.5,
+          "minutes": 30,
+          "prereqs": []
+        },
+        {
+          "chapter": "第1章 工业软件的概念与分类",
+          "title": "工业软件的分类体系",
+          "summary": "能按研发设计、生产管控、经营管理与运维服务分类，把具体软件归入相应类别并说明依据。",
+          "importance": 3,
+          "difficulty": 1,
+          "weight": 6.4,
+          "minutes": 35,
+          "prereqs": [
+            "工业软件的定义与边界"
+          ]
+        },
+        {
+          "chapter": "第2章 工业软件的发展与产业格局",
+          "title": "工业软件的发展阶段特征",
+          "summary": "能说明工业软件由专用程序走向平台化、云化的演进特征，判断各阶段的技术标志与驱动因素。",
+          "importance": 1,
+          "difficulty": 2,
+          "weight": 4,
+          "minutes": 45,
+          "prereqs": []
+        },
+        {
+          "chapter": "第2章 工业软件的发展与产业格局",
+          "title": "工业软件产业生态与壁垒",
+          "summary": "能说明工业知识与软件产品相互支撑的关系，判断生态壁垒与用户迁移成本的形成原因与影响。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5.9,
+          "minutes": 52,
+          "prereqs": [
+            "工业软件的分类体系"
+          ]
+        },
+        {
+          "chapter": "第3章 产品研发类软件",
+          "title": "CAD系统的组成与核心能力",
+          "summary": "能说明几何建模、工程绘图与数据管理三个子系统的分工，判断CAD系统的核心能力与边界。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 7.9,
+          "minutes": 59,
+          "prereqs": [
+            "工业软件的分类体系"
+          ]
+        },
+        {
+          "chapter": "第3章 产品研发类软件",
+          "title": "CAE分析的前处理与求解",
+          "summary": "能说明前处理、求解与后处理各自的任务，判断网格质量与边界条件对计算结果可信度的影响。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 8.9,
+          "minutes": 95,
+          "prereqs": [
+            "CAD系统的组成与核心能力"
+          ]
+        },
+        {
+          "chapter": "第3章 产品研发类软件",
+          "title": "CAM与数控编程的转换过程",
+          "summary": "能说明由三维模型到刀具路径再到数控代码的转换过程，判断后置处理在其中的作用与配置要求。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5.9,
+          "minutes": 52,
+          "prereqs": [
+            "CAD系统的组成与核心能力"
+          ]
+        },
+        {
+          "chapter": "第4章 生产管理类软件",
+          "title": "ERP的计划与业务一体化",
+          "summary": "能说明企业资源计划在计划与财务业务一体化中的作用，比较其与车间执行系统的管理层次。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5.9,
+          "minutes": 52,
+          "prereqs": [
+            "工业软件的分类体系"
+          ]
+        },
+        {
+          "chapter": "第4章 生产管理类软件",
+          "title": "MES的车间执行功能层次",
+          "summary": "能说明制造执行系统在计划下达、过程跟踪与数据采集上的功能，判断其与上层计划的衔接方式。",
+          "importance": 2,
+          "difficulty": 1,
+          "weight": 4.5,
+          "minutes": 30,
+          "prereqs": [
+            "ERP的计划与业务一体化"
+          ]
+        },
+        {
+          "chapter": "第5章 产品数据管理与协同",
+          "title": "PDM的图文档与版本管理",
+          "summary": "能说明产品数据管理对图文档、版本与流程的组织方式，判断其与产品全生命周期管理的范围差别。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 7.9,
+          "minutes": 59,
+          "prereqs": [
+            "工业软件的分类体系"
+          ]
+        },
+        {
+          "chapter": "第5章 产品数据管理与协同",
+          "title": "PLM的范围与协同机制",
+          "summary": "能说明产品全生命周期管理在需求、设计、制造与服务各阶段的数据贯通方式与协同价值。",
+          "importance": 2,
+          "difficulty": 1,
+          "weight": 4.5,
+          "minutes": 30,
+          "prereqs": [
+            "PDM的图文档与版本管理"
+          ]
+        },
+        {
+          "chapter": "第6章 体系架构与系统集成",
+          "title": "工业软件体系架构选型",
+          "summary": "能区分单体、分层与微服务架构在扩展与部署上的差别，判断工业场景对实时性与可靠性的约束。",
+          "importance": 2,
+          "difficulty": 3,
+          "weight": 6.9,
+          "minutes": 85,
+          "prereqs": [
+            "工业软件的分类体系"
+          ]
+        },
+        {
+          "chapter": "第6章 体系架构与系统集成",
+          "title": "系统集成的接口方式",
+          "summary": "能说明文件交换、数据库共享与接口服务三种集成方式的适用场合，判断各自的耦合风险。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5.9,
+          "minutes": 52,
+          "prereqs": [
+            "工业软件体系架构选型"
+          ]
+        },
+        {
+          "chapter": "第7章 标准与数据交换",
+          "title": "中性文件与模型数据交换",
+          "summary": "能说明中性文件在异构系统间传递几何与装配信息的作用，判断交换过程中信息丢失的原因。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 7.9,
+          "minutes": 59,
+          "prereqs": [
+            "CAD系统的组成与核心能力"
+          ]
+        },
+        {
+          "chapter": "第7章 标准与数据交换",
+          "title": "工业软件标准体系",
+          "summary": "能说明术语、数据、接口与安全几类标准的分工，判断采用标准对系统互操作性与数据复用的意义。",
+          "importance": 1,
+          "difficulty": 2,
+          "weight": 4,
+          "minutes": 45,
+          "prereqs": [
+            "中性文件与模型数据交换"
+          ]
+        },
+        {
+          "chapter": "第8章 工程化与质量保证",
+          "title": "工业软件的验证与确认",
+          "summary": "能区分验证与确认的目标，针对数值仿真软件设计算例比对与精度评估的验证方案并判断其充分性。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 9,
+          "minutes": 95,
+          "prereqs": [
+            "工业软件标准体系"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Java面向对象程序设计",
+      "points": [
+        {
+          "chapter": "第1章 Java语言概述与开发环境",
+          "title": "Java程序结构与运行机制",
+          "summary": "能说明源文件、字节码与虚拟机执行之间的关系，写出含主方法的类并解释跨平台运行的原理。",
+          "importance": 2,
+          "difficulty": 1,
+          "weight": 3.3,
+          "minutes": 30,
+          "prereqs": []
+        },
+        {
+          "chapter": "第1章 Java语言概述与开发环境",
+          "title": "Java开发工具与编译运行",
+          "summary": "能说明开发工具、编译命令与运行命令的配合，判断环境变量配置错误时出现的典型现象。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 2.2,
+          "minutes": 25,
+          "prereqs": []
+        },
+        {
+          "chapter": "第2章 基本语法与流程控制",
+          "title": "基本数据类型与类型转换",
+          "summary": "能区分八种基本数据类型的取值范围，判断自动类型提升与强制转换的结果以及可能出现的精度损失。",
+          "importance": 2,
+          "difficulty": 1,
+          "weight": 3.3,
+          "minutes": 30,
+          "prereqs": []
+        },
+        {
+          "chapter": "第2章 基本语法与流程控制",
+          "title": "运算符与流程控制语句",
+          "summary": "能按优先级计算表达式，用分支与循环语句实现累加、计数与嵌套判断，并判断循环次数。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 6,
+          "minutes": 59,
+          "prereqs": [
+            "基本数据类型与类型转换"
+          ]
+        },
+        {
+          "chapter": "第3章 类与对象",
+          "title": "类的定义与对象的创建",
+          "summary": "能定义属性与方法，用构造方法创建对象，说明对象引用与对象实体在内存中的区别与生命周期。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 5.9,
+          "minutes": 59,
+          "prereqs": [
+            "基本数据类型与类型转换"
+          ]
+        },
+        {
+          "chapter": "第3章 类与对象",
+          "title": "方法的重载与参数传递",
+          "summary": "能写出重载方法并判断调用哪一个，说明基本类型与引用类型作参数时传递内容与影响的差别。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 5.9,
+          "minutes": 59,
+          "prereqs": [
+            "类的定义与对象的创建"
+          ]
+        },
+        {
+          "chapter": "第3章 类与对象",
+          "title": "封装与访问控制修饰符",
+          "summary": "能用访问修饰符控制成员可见性，写出取值与赋值方法，判断外部类与子类能否访问某个成员。",
+          "importance": 2,
+          "difficulty": 1,
+          "weight": 3.3,
+          "minutes": 30,
+          "prereqs": [
+            "类的定义与对象的创建"
+          ]
+        },
+        {
+          "chapter": "第3章 类与对象",
+          "title": "static与final修饰符",
+          "summary": "能说明静态成员属于类而不属于对象，判断静态方法与实例方法的调用限制与常量初始化时机。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 4.4,
+          "minutes": 52,
+          "prereqs": [
+            "类的定义与对象的创建"
+          ]
+        },
+        {
+          "chapter": "第4章 继承与多态",
+          "title": "继承与方法重写规则",
+          "summary": "能写出子类继承父类的结构，判断方法重写需满足的签名、返回类型与访问权限要求及调用效果。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 5.9,
+          "minutes": 59,
+          "prereqs": [
+            "封装与访问控制修饰符"
+          ]
+        },
+        {
+          "chapter": "第4章 继承与多态",
+          "title": "多态与动态绑定机制",
+          "summary": "能通过父类引用调用重写方法，判断运行时实际执行的方法以及向上转型后不能访问的成员。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 6.6,
+          "minutes": 95,
+          "prereqs": [
+            "继承与方法重写规则"
+          ]
+        },
+        {
+          "chapter": "第4章 继承与多态",
+          "title": "super关键字与构造顺序",
+          "summary": "能说明子类构造方法调用父类构造的顺序，判断静态块、初始化块与构造方法的执行次序。",
+          "importance": 2,
+          "difficulty": 3,
+          "weight": 5.2,
+          "minutes": 85,
+          "prereqs": [
+            "继承与方法重写规则"
+          ]
+        },
+        {
+          "chapter": "第5章 抽象类与接口",
+          "title": "抽象类与抽象方法设计",
+          "summary": "能设计抽象类与抽象方法，判断子类必须实现哪些方法以及抽象类不能实例化的原因与替代做法。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 5.9,
+          "minutes": 59,
+          "prereqs": [
+            "多态与动态绑定机制"
+          ]
+        },
+        {
+          "chapter": "第5章 抽象类与接口",
+          "title": "接口的定义与多实现",
+          "summary": "能定义接口并用类实现多个接口，说明接口常量、默认方法与静态方法的调用规则与设计用途。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 5.9,
+          "minutes": 59,
+          "prereqs": [
+            "抽象类与抽象方法设计"
+          ]
+        },
+        {
+          "chapter": "第5章 抽象类与接口",
+          "title": "内部类与匿名内部类",
+          "summary": "能写出成员内部类与匿名内部类，判断内部类访问外部类成员时的语法要求与作用域限制。",
+          "importance": 1,
+          "difficulty": 3,
+          "weight": 3.7,
+          "minutes": 75,
+          "prereqs": [
+            "类的定义与对象的创建"
+          ]
+        },
+        {
+          "chapter": "第6章 异常处理",
+          "title": "异常体系与捕获处理",
+          "summary": "能区分受检异常与运行时异常，写出try-catch-finally结构并判断finally块的执行时机。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 5.9,
+          "minutes": 59,
+          "prereqs": [
+            "super关键字与构造顺序"
+          ]
+        },
+        {
+          "chapter": "第6章 异常处理",
+          "title": "异常抛出与自定义异常",
+          "summary": "能用throws声明与throw抛出异常，定义自定义异常类并说明异常沿调用链传递的过程。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 4.4,
+          "minutes": 52,
+          "prereqs": [
+            "异常体系与捕获处理"
+          ]
+        },
+        {
+          "chapter": "第7章 集合框架与泛型",
+          "title": "集合框架与List、Map",
+          "summary": "能按有序、去重与键值映射的需求选择集合类，写出遍历与增删操作并判断并发修改异常。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 5.9,
+          "minutes": 59,
+          "prereqs": [
+            "封装与访问控制修饰符"
+          ]
+        },
+        {
+          "chapter": "第7章 集合框架与泛型",
+          "title": "泛型定义与类型擦除",
+          "summary": "能定义泛型类与泛型方法，使用通配符限制类型范围，说明类型擦除带来的运行时限制与应对方式。",
+          "importance": 2,
+          "difficulty": 3,
+          "weight": 5.2,
+          "minutes": 85,
+          "prereqs": [
+            "集合框架与List、Map"
+          ]
+        },
+        {
+          "chapter": "第8章 输入输出与多线程",
+          "title": "输入输出流的读写操作",
+          "summary": "能用字节流与字符流读写文件，处理缓冲与关闭资源，判断乱码与流未关闭引起的常见故障。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 4.4,
+          "minutes": 52,
+          "prereqs": [
+            "封装与访问控制修饰符"
+          ]
+        },
+        {
+          "chapter": "第8章 输入输出与多线程",
+          "title": "多线程创建与同步",
+          "summary": "能创建线程并启动，说明同步代码块与同步方法解决共享数据竞争的方式、代价与适用场合。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 6.7,
+          "minutes": 95,
+          "prereqs": [
+            "输入输出流的读写操作"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Java Web开发技术",
+      "points": [
+        {
+          "chapter": "第1章 Web基础与HTTP协议",
+          "title": "B/S结构与HTTP请求响应",
+          "summary": "能说明浏览器与服务器一次请求响应的过程，判断常见请求方法、状态码与首部字段的含义。",
+          "importance": 3,
+          "difficulty": 1,
+          "weight": 6.3,
+          "minutes": 35,
+          "prereqs": []
+        },
+        {
+          "chapter": "第1章 Web基础与HTTP协议",
+          "title": "Web应用目录与部署描述",
+          "summary": "能说明Web应用的目录结构与部署描述文件的作用，判断静态资源与动态资源的访问路径。",
+          "importance": 1,
+          "difficulty": 2,
+          "weight": 3.8,
+          "minutes": 45,
+          "prereqs": [
+            "B/S结构与HTTP请求响应"
+          ]
+        },
+        {
+          "chapter": "第2章 Servlet核心技术",
+          "title": "Servlet生命周期与线程安全",
+          "summary": "能说明初始化、服务与销毁方法的调用时机，判断容器创建实例的次数以及由此带来的线程安全问题。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 8.7,
+          "minutes": 95,
+          "prereqs": [
+            "Web应用目录与部署描述"
+          ]
+        },
+        {
+          "chapter": "第2章 Servlet核心技术",
+          "title": "请求参数读取与响应输出",
+          "summary": "能读取请求参数与首部，设置响应类型与编码，写出重定向与转发的代码并说明两者差别。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5.8,
+          "minutes": 52,
+          "prereqs": [
+            "Servlet生命周期与线程安全"
+          ]
+        },
+        {
+          "chapter": "第2章 Servlet核心技术",
+          "title": "ServletContext共享数据",
+          "summary": "能通过上下文对象共享应用级数据，说明初始化参数与上下文参数的读取方式与生命周期。",
+          "importance": 2,
+          "difficulty": 1,
+          "weight": 4.3,
+          "minutes": 30,
+          "prereqs": [
+            "Servlet生命周期与线程安全"
+          ]
+        },
+        {
+          "chapter": "第3章 JSP与表达式语言",
+          "title": "JSP页面元素与翻译过程",
+          "summary": "能说明JSP被翻译为Servlet的过程，区分指令、脚本片段与表达式的用途与执行时机。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5.8,
+          "minutes": 52,
+          "prereqs": [
+            "请求参数读取与响应输出"
+          ]
+        },
+        {
+          "chapter": "第3章 JSP与表达式语言",
+          "title": "EL表达式与JSTL标签",
+          "summary": "能用EL访问作用域中的属性，写出条件与循环标签，判断空值与类型转换后的输出结果。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 7.6,
+          "minutes": 59,
+          "prereqs": [
+            "JSP页面元素与翻译过程"
+          ]
+        },
+        {
+          "chapter": "第4章 会话跟踪技术",
+          "title": "Cookie与Session会话跟踪",
+          "summary": "能说明Cookie与Session两种会话跟踪方式，写出Cookie的创建与读取并判断Session失效条件。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 8.6,
+          "minutes": 95,
+          "prereqs": [
+            "EL表达式与JSTL标签"
+          ]
+        },
+        {
+          "chapter": "第4章 会话跟踪技术",
+          "title": "会话超时与登录状态校验",
+          "summary": "能说明会话标识泄露的风险，设置会话超时与主动失效，判断登录状态校验应放在请求处理的哪一步。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5.8,
+          "minutes": 52,
+          "prereqs": [
+            "Cookie与Session会话跟踪"
+          ]
+        },
+        {
+          "chapter": "第5章 过滤器与监听器",
+          "title": "过滤器链与请求拦截",
+          "summary": "能编写过滤器并在部署描述中配置过滤链，判断过滤顺序与放行条件对请求处理结果的影响。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 7.7,
+          "minutes": 59,
+          "prereqs": [
+            "请求参数读取与响应输出"
+          ]
+        },
+        {
+          "chapter": "第5章 过滤器与监听器",
+          "title": "监听器与应用状态管理",
+          "summary": "能用监听器统计在线人数与初始化资源，说明各类监听器监听的对象、触发事件与执行时机。",
+          "importance": 1,
+          "difficulty": 2,
+          "weight": 3.8,
+          "minutes": 45,
+          "prereqs": [
+            "ServletContext共享数据"
+          ]
+        },
+        {
+          "chapter": "第6章 JDBC与数据库访问",
+          "title": "JDBC连接与语句执行",
+          "summary": "能加载驱动、获取连接并执行查询与更新，判断资源关闭顺序与事务提交方式对结果的影响。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5.8,
+          "minutes": 52,
+          "prereqs": [
+            "B/S结构与HTTP请求响应"
+          ]
+        },
+        {
+          "chapter": "第6章 JDBC与数据库访问",
+          "title": "预编译语句与事务控制",
+          "summary": "能用预编译语句传参防止注入，设置事务边界并回滚，判断连接池复用连接时的注意事项。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 8.6,
+          "minutes": 95,
+          "prereqs": [
+            "JDBC连接与语句执行"
+          ]
+        },
+        {
+          "chapter": "第7章 MVC模式与分层架构",
+          "title": "MVC模式与三层架构划分",
+          "summary": "能划分表示层、业务层与数据访问层的职责，把请求处理与页面展示解耦并说明调用方向。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5.8,
+          "minutes": 52,
+          "prereqs": [
+            "请求参数读取与响应输出"
+          ]
+        },
+        {
+          "chapter": "第7章 MVC模式与分层架构",
+          "title": "分层接口与数据传输对象",
+          "summary": "能为业务层定义接口并注入实现，判断各层之间的依赖方向与数据传输对象在层间传递的作用。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5.8,
+          "minutes": 52,
+          "prereqs": [
+            "MVC模式与三层架构划分"
+          ]
+        },
+        {
+          "chapter": "第8章 常用框架与项目部署",
+          "title": "控制反转与依赖注入",
+          "summary": "能说明控制反转与依赖注入的作用，描述项目打包发布到服务器并启动访问的完整过程与要点。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5.8,
+          "minutes": 52,
+          "prereqs": [
+            "分层接口与数据传输对象"
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,763 @@
+{
+  "college": "外国语学院",
+  "major": "日语",
+  "batch": 2,
+  "courses": [
+    {
+      "name": "日语阅读",
+      "points": [
+        {
+          "chapter": "第1章 词汇与读音推断",
+          "title": "汉字读音与熟语意义推断",
+          "summary": "能根据构词与上下文判断汉字词的读音，推断熟语的整体意义，区分音读与训读的使用场合。",
+          "importance": 3,
+          "difficulty": 1,
+          "weight": 5.5,
+          "minutes": 25,
+          "prereqs": []
+        },
+        {
+          "chapter": "第1章 词汇与读音推断",
+          "title": "由上下文推测生词词义",
+          "summary": "能利用定义句、举例句和反义对照推测生词的含义，再用同义替换检查这一推测是否站得住脚。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5.5,
+          "minutes": 45,
+          "prereqs": [
+            "汉字读音与熟语意义推断"
+          ]
+        },
+        {
+          "chapter": "第1章 词汇与读音推断",
+          "title": "片假名外来语的语义还原",
+          "summary": "能把片假名表记还原成原语词形，判断缩略与转义后的实际含义，并排除同形异义带来的干扰。",
+          "importance": 2,
+          "difficulty": 1,
+          "weight": 4.5,
+          "minutes": 30,
+          "prereqs": []
+        },
+        {
+          "chapter": "第2章 指示词与省略",
+          "title": "指示词的指代对象判定",
+          "summary": "能确定「これ」「それ」「あれ」所指代的前文内容，判断指代范围是一个词、一个短语还是一整句。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 6,
+          "minutes": 40,
+          "prereqs": []
+        },
+        {
+          "chapter": "第2章 指示词与省略",
+          "title": "省略主语的补充还原",
+          "summary": "能依据谓语的人称限制与上下文补出省略的主语，说明日语中主语常被省略而不影响理解的原因。",
+          "importance": 1,
+          "difficulty": 2,
+          "weight": 5.5,
+          "minutes": 40,
+          "prereqs": [
+            "指示词的指代对象判定"
+          ]
+        },
+        {
+          "chapter": "第3章 长句结构分析",
+          "title": "修饰从句的层次切分",
+          "summary": "能找出长定语中从句的边界，判断哪一部分修饰哪个名词，把嵌套的修饰关系逐层拆开来看。",
+          "importance": 2,
+          "difficulty": 3,
+          "weight": 6.5,
+          "minutes": 70,
+          "prereqs": []
+        },
+        {
+          "chapter": "第3章 长句结构分析",
+          "title": "长句主干与枝叶的分离",
+          "summary": "能剥离插入句与修饰成分，提取主谓宾骨架，再用这个骨架概括整句的意思而不丢失关键信息。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 6.5,
+          "minutes": 75,
+          "prereqs": [
+            "修饰从句的层次切分"
+          ]
+        },
+        {
+          "chapter": "第3章 长句结构分析",
+          "title": "提示助词的强调范围",
+          "summary": "能判断「は」「も」「こそ」「さえ」的提示范围与强调重点，说明替换助词后句意发生的变化。",
+          "importance": 2,
+          "difficulty": 3,
+          "weight": 5,
+          "minutes": 60,
+          "prereqs": [
+            "长句主干与枝叶的分离"
+          ]
+        },
+        {
+          "chapter": "第4章 段落与篇章结构",
+          "title": "段落主题句的定位方法",
+          "summary": "能在一段中找出概括全段的句子，判断它位于段首、段中还是段末，并据它概括段落大意。",
+          "importance": 3,
+          "difficulty": 1,
+          "weight": 7,
+          "minutes": 30,
+          "prereqs": []
+        },
+        {
+          "chapter": "第4章 段落与篇章结构",
+          "title": "段落间逻辑关系判定",
+          "summary": "能依据接续词与内容判断相邻段落是并列、递进还是转折，并画出整篇文章的论证走向与主旨。",
+          "importance": 2,
+          "difficulty": 1,
+          "weight": 6,
+          "minutes": 30,
+          "prereqs": [
+            "段落主题句的定位方法"
+          ]
+        },
+        {
+          "chapter": "第4章 段落与篇章结构",
+          "title": "文章整体结构的把握",
+          "summary": "能给文章分段并概括各段功能，说明开头提出什么问题、中间如何展开、结尾又落在何处。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5,
+          "minutes": 50,
+          "prereqs": [
+            "段落间逻辑关系判定"
+          ]
+        },
+        {
+          "chapter": "第5章 说明文与论说文",
+          "title": "说明文的定义与举例识别",
+          "summary": "能区分说明文中的定义句、分类句和举例句，判断举例为哪一条说明服务，并概括说明对象。",
+          "importance": 2,
+          "difficulty": 1,
+          "weight": 5,
+          "minutes": 30,
+          "prereqs": []
+        },
+        {
+          "chapter": "第5章 说明文与论说文",
+          "title": "论说文的论点与结论提取",
+          "summary": "能找出作者的核心主张与最终结论，区分事实陈述与价值判断，判断结论是否由前文推出。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 8,
+          "minutes": 75,
+          "prereqs": [
+            "说明文的定义与举例识别"
+          ]
+        },
+        {
+          "chapter": "第5章 说明文与论说文",
+          "title": "逆接与让步表达识别",
+          "summary": "能识别「しかし」「とはいえ」「ものの」等逆接与让步表达，判断作者真正的立场落在哪一侧。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5.5,
+          "minutes": 45,
+          "prereqs": [
+            "段落间逻辑关系判定"
+          ]
+        },
+        {
+          "chapter": "第6章 随笔与文学文本",
+          "title": "随笔中的情感评价表达",
+          "summary": "能从形容词、比喻和句末语气中读出作者的情感与评价，区分客观叙述与主观感受的界限。",
+          "importance": 1,
+          "difficulty": 2,
+          "weight": 5,
+          "minutes": 45,
+          "prereqs": []
+        },
+        {
+          "chapter": "第6章 随笔与文学文本",
+          "title": "文学文本的比喻与象征",
+          "summary": "能指出比喻中喻体与本体的对应关系，说明反复出现的意象在全文中的象征作用与情感指向。",
+          "importance": 1,
+          "difficulty": 2,
+          "weight": 5,
+          "minutes": 50,
+          "prereqs": [
+            "随笔中的情感评价表达"
+          ]
+        },
+        {
+          "chapter": "第7章 图表与实用文读解",
+          "title": "图表数据的日文表述读解",
+          "summary": "能读懂图表标题、单位与注释，把「～に達する」「～を上回る」等表述还原成具体的数据关系。",
+          "importance": 1,
+          "difficulty": 3,
+          "weight": 4.5,
+          "minutes": 60,
+          "prereqs": []
+        },
+        {
+          "chapter": "第7章 图表与实用文读解",
+          "title": "广告与实用文的信息定位",
+          "summary": "能在广告、通知、说明书中快速定位条件、期限和联系方式，判断哪些内容属于限制性条款。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 4,
+          "minutes": 30,
+          "prereqs": []
+        }
+      ]
+    },
+    {
+      "name": "日语基础写作",
+      "points": [
+        {
+          "chapter": "第1章 书写规范与标点",
+          "title": "原稿纸书写规范与段落缩进",
+          "summary": "能在原稿纸上正确安排标题、署名与段落起行，掌握每段首行缩进一格和标点占格的规则。",
+          "importance": 2,
+          "difficulty": 1,
+          "weight": 6.5,
+          "minutes": 25,
+          "prereqs": []
+        },
+        {
+          "chapter": "第1章 书写规范与标点",
+          "title": "标点符号与断句的用法",
+          "summary": "能正确使用句号、逗号、引号与括号，判断长句该在哪里断开，避免一逗到底和标点连用。",
+          "importance": 2,
+          "difficulty": 1,
+          "weight": 5,
+          "minutes": 25,
+          "prereqs": [
+            "原稿纸书写规范与段落缩进"
+          ]
+        },
+        {
+          "chapter": "第1章 书写规范与标点",
+          "title": "文体统一与混用判断",
+          "summary": "能判断一段文字中だ・である体与です・ます体混用的地方，统一全文文体并调整句末表达。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 6,
+          "minutes": 45,
+          "prereqs": []
+        },
+        {
+          "chapter": "第2章 句子层面的写作",
+          "title": "主谓一致与句子成分完整",
+          "summary": "能检查句子是否缺主语或谓语，判断主语与谓语在数与意义上是否呼应，补全残缺的成分。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 6.5,
+          "minutes": 45,
+          "prereqs": []
+        },
+        {
+          "chapter": "第2章 句子层面的写作",
+          "title": "修饰语位置与语序安排",
+          "summary": "能按日语修饰语在被修饰词之前的规则安排语序，调整多重修饰的先后使句意不产生歧义。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 6,
+          "minutes": 45,
+          "prereqs": []
+        },
+        {
+          "chapter": "第2章 句子层面的写作",
+          "title": "避免主语重复与指代混乱",
+          "summary": "能找出重复出现的主语并省略，判断代词的指代对象是否明确，改写含混不清的指代关系。",
+          "importance": 1,
+          "difficulty": 3,
+          "weight": 5.5,
+          "minutes": 65,
+          "prereqs": [
+            "修饰语位置与语序安排"
+          ]
+        },
+        {
+          "chapter": "第2章 句子层面的写作",
+          "title": "接续词的正确使用",
+          "summary": "能按前后句的逻辑关系选用接续词，删去多余的接续，避免因果与逆接接续词互相误用的情况。",
+          "importance": 2,
+          "difficulty": 1,
+          "weight": 6,
+          "minutes": 30,
+          "prereqs": []
+        },
+        {
+          "chapter": "第3章 段落写作",
+          "title": "主题句与支撑句的组织",
+          "summary": "能为一段文字写出概括性的主题句，再补上举例、说明或数据作为支撑句，使段落中心明确。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 6.5,
+          "minutes": 70,
+          "prereqs": []
+        },
+        {
+          "chapter": "第3章 段落写作",
+          "title": "段落之间的衔接手段",
+          "summary": "能用接续词、指示词和关键词重复来衔接相邻段落，检查段与段之间是否出现逻辑上的跳跃。",
+          "importance": 1,
+          "difficulty": 2,
+          "weight": 6,
+          "minutes": 45,
+          "prereqs": [
+            "主题句与支撑句的组织"
+          ]
+        },
+        {
+          "chapter": "第3章 段落写作",
+          "title": "列举与分类的展开方式",
+          "summary": "能用「第一に」「また」「一方」等标记组织并列与分类，使列举的项目层次清楚、彼此不重叠。",
+          "importance": 1,
+          "difficulty": 2,
+          "weight": 5.5,
+          "minutes": 50,
+          "prereqs": [
+            "段落之间的衔接手段"
+          ]
+        },
+        {
+          "chapter": "第4章 各类文体写作",
+          "title": "记叙文的时态与视点统一",
+          "summary": "能判断记叙文中时态是否前后一致，统一叙述视点，避免在第一人称与第三人称之间跳换。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 6,
+          "minutes": 45,
+          "prereqs": []
+        },
+        {
+          "chapter": "第4章 各类文体写作",
+          "title": "说明文的定义与举例写法",
+          "summary": "能写出「～とは～である」的定义句，再用具体例子展开，控制举例数量使说明不喧宾夺主。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 6,
+          "minutes": 45,
+          "prereqs": [
+            "列举与分类的展开方式"
+          ]
+        },
+        {
+          "chapter": "第4章 各类文体写作",
+          "title": "意见文的立场与理由展开",
+          "summary": "能在开头明确立场，用两到三条理由支撑，每条理由后接具体依据，结尾再重申自己的主张。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 8,
+          "minutes": 75,
+          "prereqs": []
+        },
+        {
+          "chapter": "第5章 书信与实用文",
+          "title": "书信格式与季节问候语",
+          "summary": "能按头语、季节问候、安否问候、正文、结语、署名的顺序写信，选用与时节相符的问候语。",
+          "importance": 3,
+          "difficulty": 1,
+          "weight": 8,
+          "minutes": 30,
+          "prereqs": [
+            "文体统一与混用判断"
+          ]
+        },
+        {
+          "chapter": "第5章 书信与实用文",
+          "title": "邮件与便条的礼貌表达",
+          "summary": "能写出主题明确、称呼得体的邮件，掌握开头自报姓名、结尾致谢以及附件说明的固定说法。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 6,
+          "minutes": 35,
+          "prereqs": [
+            "书信格式与季节问候语"
+          ]
+        },
+        {
+          "chapter": "第6章 修改与润色",
+          "title": "推敲中的删冗与改写",
+          "summary": "能删去重复和空泛的表达，把长句拆短，用同义改写替换生硬说法，同时保持原意完全不变。",
+          "importance": 1,
+          "difficulty": 3,
+          "weight": 6.5,
+          "minutes": 65,
+          "prereqs": []
+        }
+      ]
+    },
+    {
+      "name": "AI辅助日语笔译",
+      "points": [
+        {
+          "chapter": "第1章 翻译基础与等效原则",
+          "title": "直译与意译的取舍判断",
+          "summary": "能判断句子该保留原结构直译还是重组后意译，说明取舍依据是信息准确还是译文读来自然。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 6,
+          "minutes": 45,
+          "prereqs": []
+        },
+        {
+          "chapter": "第1章 翻译基础与等效原则",
+          "title": "中日句法结构差异对照",
+          "summary": "能对照日语SOV与汉语SVO的语序差异，说明修饰语位置和主题句在翻译时需要怎样调整。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 6,
+          "minutes": 50,
+          "prereqs": []
+        },
+        {
+          "chapter": "第1章 翻译基础与等效原则",
+          "title": "翻译单位与切分策略",
+          "summary": "能按词组、分句和段落三个层次划分翻译单位，判断过长的单位应在哪里切分才不割裂原意。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 5.5,
+          "minutes": 30,
+          "prereqs": []
+        },
+        {
+          "chapter": "第2章 词汇层面的转换",
+          "title": "日中同形异义词的辨析",
+          "summary": "能识别日中同形但含义不同的汉字词，按上下文确定其真实所指，避免照搬字形造成误译。",
+          "importance": 3,
+          "difficulty": 1,
+          "weight": 6.5,
+          "minutes": 35,
+          "prereqs": [
+            "直译与意译的取舍判断"
+          ]
+        },
+        {
+          "chapter": "第2章 词汇层面的转换",
+          "title": "文化负载词的翻译策略",
+          "summary": "能为具有文化专指的词选择音译、意译或加注，说明每种处理方式对读者理解与阅读节奏的影响。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 6,
+          "minutes": 50,
+          "prereqs": [
+            "日中同形异义词的辨析"
+          ]
+        },
+        {
+          "chapter": "第2章 词汇层面的转换",
+          "title": "外来语与专有名词处理",
+          "summary": "能判断外来语该回译成原词还是保留片假名，并统一人名、机构名与产品名在同一篇译文中的译法。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 5.5,
+          "minutes": 25,
+          "prereqs": []
+        },
+        {
+          "chapter": "第3章 句法层面的转换",
+          "title": "被动句与使役句的转换",
+          "summary": "能判断日语被动句是直接被动还是受害被动，译成汉语时改用主动句或「被」字句，使施受关系清楚。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 6,
+          "minutes": 70,
+          "prereqs": [
+            "中日句法结构差异对照"
+          ]
+        },
+        {
+          "chapter": "第3章 句法层面的转换",
+          "title": "长定语的拆分与重组",
+          "summary": "能把层层嵌套的定语从句拆成若干短句，重新安排修饰关系，使译文符合汉语的表达习惯。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 6.5,
+          "minutes": 65,
+          "prereqs": [
+            "中日句法结构差异对照"
+          ]
+        },
+        {
+          "chapter": "第3章 句法层面的转换",
+          "title": "无主句与省略成分补足",
+          "summary": "能依据谓语和上下文判断省略的主语或宾语，在译文中补出必要成分而不添加原文没有的信息。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 6,
+          "minutes": 45,
+          "prereqs": [
+            "中日句法结构差异对照"
+          ]
+        },
+        {
+          "chapter": "第4章 语篇与文体转换",
+          "title": "敬语与语域的对应转换",
+          "summary": "能判断原文敬语体现的人物关系，用汉语的称谓、语气词和句末形式重建相应的礼貌层级。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 6,
+          "minutes": 50,
+          "prereqs": [
+            "直译与意译的取舍判断"
+          ]
+        },
+        {
+          "chapter": "第4章 语篇与文体转换",
+          "title": "语篇衔接手段的调整",
+          "summary": "能替换原文依靠助词和接续实现的衔接，改用汉语的代词、连接词和语序来保持篇章连贯。",
+          "importance": 1,
+          "difficulty": 2,
+          "weight": 5.5,
+          "minutes": 45,
+          "prereqs": []
+        },
+        {
+          "chapter": "第4章 语篇与文体转换",
+          "title": "文体风格的一致性保持",
+          "summary": "能判断原文属于说明、评论还是文学文体，使全篇译文的用词密度和句长与原文风格相称。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 5.5,
+          "minutes": 30,
+          "prereqs": []
+        },
+        {
+          "chapter": "第5章 AI翻译与提示设计",
+          "title": "机器翻译提示词的要素设计",
+          "summary": "能写出包含语域、术语、格式和禁忌项的提示词，说明各项约束如何影响机器译文的输出。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 8,
+          "minutes": 60,
+          "prereqs": [
+            "翻译单位与切分策略"
+          ]
+        },
+        {
+          "chapter": "第5章 AI翻译与提示设计",
+          "title": "术语表与平行文本构建",
+          "summary": "能整理领域术语的双语对照表，检索同类文本作为平行语料，用它们统一译名和表达习惯。",
+          "importance": 2,
+          "difficulty": 1,
+          "weight": 6,
+          "minutes": 35,
+          "prereqs": []
+        },
+        {
+          "chapter": "第6章 译后编辑与质量评估",
+          "title": "译后编辑的错误类型识别",
+          "summary": "能分辨机器译文的漏译、术语错配、语序生硬和语气偏差四类问题，按严重程度安排修改顺序。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 8,
+          "minutes": 70,
+          "prereqs": [
+            "机器翻译提示词的要素设计"
+          ]
+        },
+        {
+          "chapter": "第6章 译后编辑与质量评估",
+          "title": "译文评估与回译验证",
+          "summary": "能用回译比对、要点核对和术语一致性检查评估译文，说明哪种偏差属于可以接受的改写。",
+          "importance": 1,
+          "difficulty": 3,
+          "weight": 7,
+          "minutes": 60,
+          "prereqs": [
+            "译后编辑的错误类型识别"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "AI辅助日语口译",
+      "points": [
+        {
+          "chapter": "第1章 口译流程与听辨",
+          "title": "口译的听辨与信息切分",
+          "summary": "能在连续语流中切出意义完整的片段，抓住每段的中心词，为随后的语言转换留出处理时间。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 6,
+          "minutes": 45,
+          "prereqs": []
+        },
+        {
+          "chapter": "第1章 口译流程与听辨",
+          "title": "意义组块与理解单位",
+          "summary": "能按语义而非语法切分话语，把长句归并成若干意义组块，说明组块大小对记忆负荷的影响。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 6,
+          "minutes": 45,
+          "prereqs": [
+            "口译的听辨与信息切分"
+          ]
+        },
+        {
+          "chapter": "第1章 口译流程与听辨",
+          "title": "中日互译的方向差异",
+          "summary": "能说明日译中与中译日在听辨负担、语序调整和表达自由度上的差别，按方向调整处理策略。",
+          "importance": 2,
+          "difficulty": 1,
+          "weight": 5.5,
+          "minutes": 30,
+          "prereqs": []
+        },
+        {
+          "chapter": "第2章 短时记忆与笔记法",
+          "title": "口译笔记的符号体系设计",
+          "summary": "能设计箭头、缩写与竖排结构来表示主谓和逻辑关系，使笔记在几分钟后仍然可以准确读回。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 8,
+          "minutes": 70,
+          "prereqs": [
+            "意义组块与理解单位"
+          ]
+        },
+        {
+          "chapter": "第2章 短时记忆与笔记法",
+          "title": "短时记忆的分段保持",
+          "summary": "能把听到的内容分成若干段暂存，用复述和关键词回放维持记忆，减少长段发言中的信息丢失。",
+          "importance": 2,
+          "difficulty": 1,
+          "weight": 6,
+          "minutes": 35,
+          "prereqs": [
+            "口译的听辨与信息切分"
+          ]
+        },
+        {
+          "chapter": "第2章 短时记忆与笔记法",
+          "title": "数字与专有名词的即时处理",
+          "summary": "能在听到数字和专有名词时立即记下并核对单位，判断是否需要向发言人确认之后再译出。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 6.5,
+          "minutes": 50,
+          "prereqs": []
+        },
+        {
+          "chapter": "第3章 视译与逐句口译",
+          "title": "视译的断句与语序调整",
+          "summary": "能在看稿的同时按意群断句，边读边调整语序，使译出的话语符合目标语的表达顺序与停顿习惯。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 6,
+          "minutes": 65,
+          "prereqs": [
+            "中日互译的方向差异"
+          ]
+        },
+        {
+          "chapter": "第3章 视译与逐句口译",
+          "title": "逐句口译的等值转换",
+          "summary": "能在每句结束时给出信息等值的译句，保持原句的语气与强调点，不添加解释性的内容与评价。",
+          "importance": 1,
+          "difficulty": 2,
+          "weight": 6,
+          "minutes": 45,
+          "prereqs": [
+            "意义组块与理解单位"
+          ]
+        },
+        {
+          "chapter": "第3章 视译与逐句口译",
+          "title": "顺译与倒译的适用场合",
+          "summary": "能判断句子该按原序顺译还是等句末再倒译，说明句长与谓语位置对这两种选择的影响程度。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 6,
+          "minutes": 35,
+          "prereqs": [
+            "视译的断句与语序调整"
+          ]
+        },
+        {
+          "chapter": "第4章 交替传译",
+          "title": "交替传译的开场与衔接",
+          "summary": "能在发言人停顿后接上话头，用过渡语标明段落转换，使听众清楚当前讲到了哪一部分内容。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 6,
+          "minutes": 50,
+          "prereqs": [
+            "逐句口译的等值转换"
+          ]
+        },
+        {
+          "chapter": "第4章 交替传译",
+          "title": "长段发言的信息压缩",
+          "summary": "能在长段发言中舍去重复与修饰，保留主干信息与逻辑标记，用简短句概括整段发言的内容。",
+          "importance": 2,
+          "difficulty": 3,
+          "weight": 8,
+          "minutes": 70,
+          "prereqs": [
+            "交替传译的开场与衔接"
+          ]
+        },
+        {
+          "chapter": "第4章 交替传译",
+          "title": "冗余与重复内容的处理",
+          "summary": "能识别口语中的口头禅与重复表述，在译文中合并或省略，同时保留发言人的强调意图与语气。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 5.5,
+          "minutes": 30,
+          "prereqs": [
+            "交替传译的开场与衔接"
+          ]
+        },
+        {
+          "chapter": "第5章 AI语音工具辅助",
+          "title": "语音识别转写的辅助使用",
+          "summary": "能用语音转写工具生成文字稿，判断识别错误集中在专名还是数字，据此决定人工核对的重点。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 6,
+          "minutes": 45,
+          "prereqs": [
+            "口译笔记的符号体系设计"
+          ]
+        },
+        {
+          "chapter": "第5章 AI语音工具辅助",
+          "title": "AI术语库与实时检索配合",
+          "summary": "能在译前建立术语库并用它提示译名，判断检索结果的可信度，避免照搬与语境不匹配的释义。",
+          "importance": 1,
+          "difficulty": 2,
+          "weight": 6,
+          "minutes": 45,
+          "prereqs": [
+            "语音识别转写的辅助使用"
+          ]
+        },
+        {
+          "chapter": "第6章 应变与质量自评",
+          "title": "漏译与误译的补救策略",
+          "summary": "能在发现漏译时用补充句补回信息，误译时用改口说法更正，说明补救时应当避免的做法。",
+          "importance": 1,
+          "difficulty": 3,
+          "weight": 6.5,
+          "minutes": 65,
+          "prereqs": [
+            "逐句口译的等值转换"
+          ]
+        },
+        {
+          "chapter": "第6章 应变与质量自评",
+          "title": "口译质量的多维自评",
+          "summary": "能从信息完整、表达流畅、术语准确和应变速度四方面给自己的口译打分并记录需要改进的环节。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 6,
+          "minutes": 30,
+          "prereqs": [
+            "漏译与误译的补救策略"
+          ]
+        }
+      ]
+    }
+  ]
+}

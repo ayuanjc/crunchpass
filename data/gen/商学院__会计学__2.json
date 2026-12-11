@@ -1,0 +1,991 @@
+{
+  "college": "商学院",
+  "major": "会计学",
+  "batch": 2,
+  "courses": [
+    {
+      "name": "税法",
+      "points": [
+        {
+          "chapter": "第1章 税法总论",
+          "title": "税收法律关系与税法要素",
+          "summary": "能说明税收法律关系的三个构成要素，并指出纳税人、征税对象和税率在具体税种中如何体现。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 3.3,
+          "minutes": 30,
+          "prereqs": []
+        },
+        {
+          "chapter": "第2章 增值税",
+          "title": "增值税纳税人与征税范围",
+          "summary": "能判断一项销售行为属于销售货物、提供服务还是视同销售，并区分一般纳税人与小规模纳税人的认定。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 4.7,
+          "minutes": 50,
+          "prereqs": [
+            "税收法律关系与税法要素"
+          ]
+        },
+        {
+          "chapter": "第2章 增值税",
+          "title": "销项税额的计算与价税分离",
+          "summary": "能把含税销售额换算为不含税销售额，按适用税率计算销项税额，并处理折扣销售与以旧换新的计税依据。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 6.2,
+          "minutes": 75,
+          "prereqs": [
+            "增值税纳税人与征税范围"
+          ]
+        },
+        {
+          "chapter": "第2章 增值税",
+          "title": "进项税额的抵扣与转出",
+          "summary": "能判断取得的扣税凭证是否准予抵扣，说明用于集体福利、非正常损失等情形下进项税额转出的处理。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 6.2,
+          "minutes": 50,
+          "prereqs": [
+            "销项税额的计算与价税分离"
+          ]
+        },
+        {
+          "chapter": "第2章 增值税",
+          "title": "增值税应纳税额的计算",
+          "summary": "能按当期销项税额减当期进项税额计算应纳税额，并处理留抵税额结转和简易计税方法下的应纳税额。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 5.7,
+          "minutes": 75,
+          "prereqs": [
+            "销项税额的计算与价税分离",
+            "进项税额的抵扣与转出"
+          ]
+        },
+        {
+          "chapter": "第3章 消费税",
+          "title": "消费税的征税范围与环节",
+          "summary": "能判断应税消费品在生产、委托加工、进口和零售环节的纳税义务发生时间与相应纳税人。",
+          "importance": 2,
+          "difficulty": 1,
+          "weight": 4.7,
+          "minutes": 30,
+          "prereqs": []
+        },
+        {
+          "chapter": "第3章 消费税",
+          "title": "从价从量复合计税",
+          "summary": "能按从价定率、从量定额和复合计税三种方式计算消费税应纳税额，并处理自产自用消费品的计税依据。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 5.7,
+          "minutes": 75,
+          "prereqs": [
+            "消费税的征税范围与环节"
+          ]
+        },
+        {
+          "chapter": "第3章 消费税",
+          "title": "已纳消费税的扣除",
+          "summary": "能判断外购或委托加工收回的应税消费品连续生产时是否准予扣除已纳税款，并按当期领用数量计算。",
+          "importance": 1,
+          "difficulty": 2,
+          "weight": 3.3,
+          "minutes": 50,
+          "prereqs": [
+            "消费税的征税范围与环节"
+          ]
+        },
+        {
+          "chapter": "第4章 企业所得税",
+          "title": "企业所得税的纳税人与税率",
+          "summary": "能区分居民企业与非居民企业的纳税义务范围，判断所得来源地并选用基本税率或符合条件的优惠税率。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 4.7,
+          "minutes": 50,
+          "prereqs": []
+        },
+        {
+          "chapter": "第4章 企业所得税",
+          "title": "收入总额与不征税收入",
+          "summary": "能区分应税收入、不征税收入和免税收入，判断财政拨款、政府性基金等价外收入的税务处理。",
+          "importance": 2,
+          "difficulty": 1,
+          "weight": 4.3,
+          "minutes": 30,
+          "prereqs": [
+            "企业所得税的纳税人与税率"
+          ]
+        },
+        {
+          "chapter": "第4章 企业所得税",
+          "title": "税前扣除项目的标准",
+          "summary": "能按税法规定的限额标准判断职工福利费、广告费和业务招待费的扣除金额，并处理超标部分的结转。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 6.2,
+          "minutes": 50,
+          "prereqs": [
+            "收入总额与不征税收入"
+          ]
+        },
+        {
+          "chapter": "第4章 企业所得税",
+          "title": "应纳税所得额的调整",
+          "summary": "能在会计利润基础上逐项调增调减纳税调整项目，计算应纳税所得额和当期应纳所得税额。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 6.2,
+          "minutes": 75,
+          "prereqs": [
+            "税前扣除项目的标准",
+            "收入总额与不征税收入"
+          ]
+        },
+        {
+          "chapter": "第4章 企业所得税",
+          "title": "税收优惠与亏损弥补",
+          "summary": "能判断企业适用的减免税优惠类型，说明亏损弥补的结转年限和境外所得税收抵免的计算思路。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 3.3,
+          "minutes": 30,
+          "prereqs": [
+            "应纳税所得额的调整"
+          ]
+        },
+        {
+          "chapter": "第5章 个人所得税",
+          "title": "个人所得税的纳税人判定",
+          "summary": "能按住所和居住时间判断居民个人与非居民个人，说明两者在境内所得征税范围上的差别。",
+          "importance": 2,
+          "difficulty": 1,
+          "weight": 4.7,
+          "minutes": 30,
+          "prereqs": []
+        },
+        {
+          "chapter": "第5章 个人所得税",
+          "title": "综合所得的范围与预扣",
+          "summary": "能归集工资薪金、劳务报酬、稿酬和特许权使用费四项综合所得，按累计预扣法计算应预扣税额。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 6.2,
+          "minutes": 50,
+          "prereqs": [
+            "个人所得税的纳税人判定"
+          ]
+        },
+        {
+          "chapter": "第5章 个人所得税",
+          "title": "专项附加扣除的适用",
+          "summary": "能判断子女教育、继续教育、大病医疗、住房贷款利息等专项附加扣除的适用条件与扣除主体。",
+          "importance": 2,
+          "difficulty": 1,
+          "weight": 4.3,
+          "minutes": 30,
+          "prereqs": [
+            "综合所得的范围与预扣"
+          ]
+        },
+        {
+          "chapter": "第5章 个人所得税",
+          "title": "经营所得与分类所得计税",
+          "summary": "能按经营所得计算应纳税额，并分别处理财产租赁、财产转让、利息股息红利和偶然所得的分类计税。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 4.7,
+          "minutes": 50,
+          "prereqs": [
+            "综合所得的范围与预扣"
+          ]
+        },
+        {
+          "chapter": "第6章 财产与行为税",
+          "title": "房产税的计算与申报",
+          "summary": "能按从价与从租两种计税方法计算房产税，判断自用房产、出租房产和减免税房产的计税依据。",
+          "importance": 1,
+          "difficulty": 2,
+          "weight": 3.8,
+          "minutes": 50,
+          "prereqs": []
+        },
+        {
+          "chapter": "第6章 财产与行为税",
+          "title": "印花税的税目与计税依据",
+          "summary": "能按合同、产权转移书据和营业账簿确定印花税税目与计税依据，说明计税金额不确定时的处理。",
+          "importance": 1,
+          "difficulty": 2,
+          "weight": 3.8,
+          "minutes": 50,
+          "prereqs": []
+        },
+        {
+          "chapter": "第6章 财产与行为税",
+          "title": "土地增值税的扣除项目",
+          "summary": "能归集取得土地使用权支付的金额、开发成本和开发费用等扣除项目，计算增值额与适用税率。",
+          "importance": 2,
+          "difficulty": 3,
+          "weight": 4.7,
+          "minutes": 75,
+          "prereqs": [
+            "房产税的计算与申报"
+          ]
+        },
+        {
+          "chapter": "第7章 税收征收管理",
+          "title": "税款征收与税务检查",
+          "summary": "能说明税款征收方式与税收保全、强制执行措施的适用条件，判断税务机关在检查中的职权范围。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 3.3,
+          "minutes": 30,
+          "prereqs": []
+        }
+      ]
+    },
+    {
+      "name": "管理会计",
+      "points": [
+        {
+          "chapter": "第1章 管理会计基础",
+          "title": "管理会计与财务会计的区别",
+          "summary": "能比较两者在服务对象、工作程序和报告时间上的差别，判断某项具体工作应归属于哪一类会计。",
+          "importance": 2,
+          "difficulty": 1,
+          "weight": 4.7,
+          "minutes": 30,
+          "prereqs": []
+        },
+        {
+          "chapter": "第1章 管理会计基础",
+          "title": "管理会计的职能与信息特征",
+          "summary": "能说明预测、决策、规划、控制和评价五项职能，并指出管理会计信息在及时性与相关性上的要求。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 3.3,
+          "minutes": 30,
+          "prereqs": [
+            "管理会计与财务会计的区别"
+          ]
+        },
+        {
+          "chapter": "第2章 成本性态与变动成本法",
+          "title": "成本性态的划分方法",
+          "summary": "能把成本划分为固定成本、变动成本和混合成本，判断约束性固定成本与酌量性固定成本的区别。",
+          "importance": 2,
+          "difficulty": 1,
+          "weight": 4.7,
+          "minutes": 30,
+          "prereqs": []
+        },
+        {
+          "chapter": "第2章 成本性态与变动成本法",
+          "title": "混合成本分解的高低点法",
+          "summary": "能用高低点法、散布图法和回归分析法分解混合成本，确定单位变动成本和固定成本总额。",
+          "importance": 2,
+          "difficulty": 3,
+          "weight": 4.7,
+          "minutes": 75,
+          "prereqs": [
+            "成本性态的划分方法"
+          ]
+        },
+        {
+          "chapter": "第2章 成本性态与变动成本法",
+          "title": "变动成本法与完全成本法",
+          "summary": "能分别按变动成本法和完全成本法计算产品成本与期间费用，说明两者在存货计价上的差别。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 4.7,
+          "minutes": 50,
+          "prereqs": [
+            "成本性态的划分方法"
+          ]
+        },
+        {
+          "chapter": "第2章 成本性态与变动成本法",
+          "title": "两种成本法利润差额的规律",
+          "summary": "能推导变动成本法与完全成本法的利润差额，用期初与期末存货吸收的固定制造费用解释差额方向。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 5.7,
+          "minutes": 75,
+          "prereqs": [
+            "变动成本法与完全成本法"
+          ]
+        },
+        {
+          "chapter": "第3章 本量利分析",
+          "title": "边际贡献与变动成本率",
+          "summary": "能计算边际贡献、边际贡献率和变动成本率，说明边际贡献与利润、固定成本之间的数量关系。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 6.2,
+          "minutes": 50,
+          "prereqs": []
+        },
+        {
+          "chapter": "第3章 本量利分析",
+          "title": "保本点与保利点的计算",
+          "summary": "能按本量利关系计算保本销售量与保本销售额，并推算实现目标利润所需的销售量和销售额。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 5.7,
+          "minutes": 75,
+          "prereqs": [
+            "边际贡献与变动成本率"
+          ]
+        },
+        {
+          "chapter": "第3章 本量利分析",
+          "title": "多品种本量利分析",
+          "summary": "能按加权平均边际贡献率法计算多品种条件下的综合保本销售额，并分解各产品的保本销售额。",
+          "importance": 2,
+          "difficulty": 3,
+          "weight": 4.7,
+          "minutes": 75,
+          "prereqs": [
+            "保本点与保利点的计算"
+          ]
+        },
+        {
+          "chapter": "第3章 本量利分析",
+          "title": "敏感性分析的应用",
+          "summary": "能分析单价、单位变动成本、销量和固定成本变动对利润的影响程度，判断各因素的敏感系数。",
+          "importance": 1,
+          "difficulty": 2,
+          "weight": 3.8,
+          "minutes": 50,
+          "prereqs": [
+            "保本点与保利点的计算"
+          ]
+        },
+        {
+          "chapter": "第4章 经营预测与短期决策",
+          "title": "销售预测的定性定量方法",
+          "summary": "能比较判断分析法、趋势预测法和因果预测法的适用条件，用简单平均法或指数平滑法测算销售量。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 3.3,
+          "minutes": 30,
+          "prereqs": []
+        },
+        {
+          "chapter": "第4章 经营预测与短期决策",
+          "title": "亏损产品是否停产的决策",
+          "summary": "能按边际贡献与专属成本判断亏损产品应否停产，说明停产后闲置生产能力的机会成本影响。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 5.7,
+          "minutes": 75,
+          "prereqs": [
+            "边际贡献与变动成本率"
+          ]
+        },
+        {
+          "chapter": "第4章 经营预测与短期决策",
+          "title": "特殊订单接受与否的决策",
+          "summary": "能在剩余生产能力条件下比较特殊订价的增量收入与增量成本，判断是否接受低价追加订货。",
+          "importance": 2,
+          "difficulty": 3,
+          "weight": 4.7,
+          "minutes": 75,
+          "prereqs": [
+            "边际贡献与变动成本率"
+          ]
+        },
+        {
+          "chapter": "第4章 经营预测与短期决策",
+          "title": "自制与外购的决策",
+          "summary": "能比较自制单位变动成本与外购单价，考虑可避免固定成本和机会成本后作出零部件取得决策。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 4.7,
+          "minutes": 50,
+          "prereqs": [
+            "边际贡献与变动成本率"
+          ]
+        },
+        {
+          "chapter": "第5章 长期投资决策",
+          "title": "货币时间价值在投资决策中的运用",
+          "summary": "能把各年现金流量折现到同一时点，说明复利现值系数和年金现值系数在项目评价中的具体用法。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 4.7,
+          "minutes": 50,
+          "prereqs": []
+        },
+        {
+          "chapter": "第5章 长期投资决策",
+          "title": "现金流量估算与净现值",
+          "summary": "能估算投资项目的营业现金流量并考虑折旧抵税，用净现值指标判断项目是否具备财务可行性。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 6.1,
+          "minutes": 50,
+          "prereqs": [
+            "货币时间价值在投资决策中的运用"
+          ]
+        },
+        {
+          "chapter": "第6章 全面预算",
+          "title": "全面预算体系的构成",
+          "summary": "能说明业务预算、专门决策预算和财务预算之间的衔接关系，指出预算编制的起点与终点。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 3.8,
+          "minutes": 30,
+          "prereqs": []
+        },
+        {
+          "chapter": "第6章 全面预算",
+          "title": "弹性预算与零基预算",
+          "summary": "能按业务量水平编制弹性预算，说明零基预算与增量预算在编制起点和适用条件上的差别。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 3.8,
+          "minutes": 30,
+          "prereqs": [
+            "全面预算体系的构成"
+          ]
+        },
+        {
+          "chapter": "第6章 全面预算",
+          "title": "现金预算的编制步骤",
+          "summary": "能汇总销售预算、生产预算和费用预算的数据编制现金预算，判断各季度现金余缺与筹资需求。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 6.1,
+          "minutes": 75,
+          "prereqs": [
+            "弹性预算与零基预算"
+          ]
+        },
+        {
+          "chapter": "第7章 责任会计与业绩评价",
+          "title": "责任中心的类型与考核指标",
+          "summary": "能区分成本中心、利润中心和投资中心，用投资报酬率和剩余收益评价投资中心的经营业绩。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 4.7,
+          "minutes": 50,
+          "prereqs": []
+        },
+        {
+          "chapter": "第7章 责任会计与业绩评价",
+          "title": "内部转移价格的制定",
+          "summary": "能比较市场价格、协商价格和成本加成价格作为内部转移价格的适用条件，判断部门间的利益冲突。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 4.2,
+          "minutes": 50,
+          "prereqs": [
+            "责任中心的类型与考核指标"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "成本会计",
+      "points": [
+        {
+          "chapter": "第1章 成本会计的对象与职能",
+          "title": "成本会计的对象与职能",
+          "summary": "能说明成本会计反映与监督的职能，区分财务成本与管理成本在核算目的和口径上的差别。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 3.3,
+          "minutes": 30,
+          "prereqs": []
+        },
+        {
+          "chapter": "第1章 成本会计的对象与职能",
+          "title": "成本核算的原则与账户设置",
+          "summary": "能说明实际成本计价和权责发生制在成本核算中的运用，设置生产成本与制造费用等基本账户。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 3.3,
+          "minutes": 30,
+          "prereqs": [
+            "成本会计的对象与职能"
+          ]
+        },
+        {
+          "chapter": "第2章 成本核算的一般程序",
+          "title": "成本核算的一般程序",
+          "summary": "能按确定成本计算对象、归集分配各项费用、计算完工产品成本的顺序描述成本核算的一般流程。",
+          "importance": 2,
+          "difficulty": 1,
+          "weight": 4.8,
+          "minutes": 30,
+          "prereqs": [
+            "成本核算的原则与账户设置"
+          ]
+        },
+        {
+          "chapter": "第2章 成本核算的一般程序",
+          "title": "产品成本项目的划分",
+          "summary": "能把生产费用划分为直接材料、直接人工和制造费用三个成本项目，并说明期间费用不计入产品成本。",
+          "importance": 2,
+          "difficulty": 1,
+          "weight": 4.3,
+          "minutes": 30,
+          "prereqs": [
+            "成本核算的一般程序"
+          ]
+        },
+        {
+          "chapter": "第3章 要素费用的归集与分配",
+          "title": "材料费用的分配方法",
+          "summary": "能按定额消耗量比例或产品重量比例分配共同耗用的材料费用，并处理材料成本差异的调整。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 5.7,
+          "minutes": 50,
+          "prereqs": []
+        },
+        {
+          "chapter": "第3章 要素费用的归集与分配",
+          "title": "外购动力与折旧费用的分配",
+          "summary": "能按仪表记录或机器工时分配外购动力费，说明折旧费用按使用部门归集时计入的账户去向。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 4.3,
+          "minutes": 50,
+          "prereqs": [
+            "材料费用的分配方法"
+          ]
+        },
+        {
+          "chapter": "第3章 要素费用的归集与分配",
+          "title": "职工薪酬费用的归集分配",
+          "summary": "能按生产工时比例分配生产工人的工资及职工福利费，并把车间管理人员的薪酬计入制造费用账户。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 4.8,
+          "minutes": 50,
+          "prereqs": [
+            "外购动力与折旧费用的分配"
+          ]
+        },
+        {
+          "chapter": "第4章 辅助生产费用与制造费用",
+          "title": "辅助生产费用的直接分配法",
+          "summary": "能用直接分配法把辅助生产费用分配给辅助生产以外的受益单位，说明该方法隐含的假设条件。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 4.8,
+          "minutes": 50,
+          "prereqs": []
+        },
+        {
+          "chapter": "第4章 辅助生产费用与制造费用",
+          "title": "交互分配法与计划成本分配法",
+          "summary": "能按交互分配法先在辅助车间之间分配再对外分配，并用计划成本分配法计算辅助生产成本差异。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 5.7,
+          "minutes": 75,
+          "prereqs": [
+            "辅助生产费用的直接分配法"
+          ]
+        },
+        {
+          "chapter": "第4章 辅助生产费用与制造费用",
+          "title": "制造费用的归集与分配",
+          "summary": "能按生产工时、机器工时或计划分配率分配制造费用，处理季节性生产企业分配率差异的调整。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 6.6,
+          "minutes": 75,
+          "prereqs": [
+            "交互分配法与计划成本分配法"
+          ]
+        },
+        {
+          "chapter": "第4章 辅助生产费用与制造费用",
+          "title": "废品损失与停工损失的核算",
+          "summary": "能区分可修复与不可修复废品，归集废品净损失并计入合格品成本，说明停工损失的归集口径。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 4.8,
+          "minutes": 50,
+          "prereqs": [
+            "制造费用的归集与分配"
+          ]
+        },
+        {
+          "chapter": "第5章 完工产品与在产品的费用分配",
+          "title": "在产品数量的核算",
+          "summary": "能确定在产品的盘存方法，并判断在产品数量与账面结存数量不一致时应如何查明原因并调整账务。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 3.3,
+          "minutes": 30,
+          "prereqs": []
+        },
+        {
+          "chapter": "第5章 完工产品与在产品的费用分配",
+          "title": "约当产量比例法的应用",
+          "summary": "能按完工程度或投料程度折算在产品约当产量，计算费用分配率并分配完工产品与在产品成本。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 6.2,
+          "minutes": 75,
+          "prereqs": [
+            "在产品数量的核算"
+          ]
+        },
+        {
+          "chapter": "第5章 完工产品与在产品的费用分配",
+          "title": "定额比例法与定额成本法",
+          "summary": "能在材料定额消耗量或定额成本资料齐全时，按定额比例分配实际费用并计算月末在产品成本。",
+          "importance": 2,
+          "difficulty": 3,
+          "weight": 4.8,
+          "minutes": 75,
+          "prereqs": [
+            "约当产量比例法的应用"
+          ]
+        },
+        {
+          "chapter": "第5章 完工产品与在产品的费用分配",
+          "title": "完工产品成本结转",
+          "summary": "能编制结转完工入库产品成本的会计分录，核对产品成本计算单与库存商品明细账的一致性。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 4.3,
+          "minutes": 50,
+          "prereqs": [
+            "约当产量比例法的应用"
+          ]
+        },
+        {
+          "chapter": "第6章 产品成本计算方法",
+          "title": "品种法的特点与适用",
+          "summary": "能说明品种法以产品品种为成本计算对象、按月定期计算成本的特点，判断其适用的生产类型。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 3.8,
+          "minutes": 30,
+          "prereqs": [
+            "成本核算的一般程序"
+          ]
+        },
+        {
+          "chapter": "第6章 产品成本计算方法",
+          "title": "分批法与分步法的比较",
+          "summary": "能比较分批法按定单归集费用与分步法按加工步骤归集费用的差别，判断各自的适用条件。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 5.7,
+          "minutes": 50,
+          "prereqs": [
+            "品种法的特点与适用"
+          ]
+        },
+        {
+          "chapter": "第6章 产品成本计算方法",
+          "title": "逐步结转分步法的成本还原",
+          "summary": "能按综合结转分步法计算半成品成本并进行成本还原，把产成品成本分解为原始的各项成本项目。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 5.7,
+          "minutes": 75,
+          "prereqs": [
+            "分批法与分步法的比较"
+          ]
+        },
+        {
+          "chapter": "第6章 产品成本计算方法",
+          "title": "平行结转分步法的计算",
+          "summary": "能按平行结转分步法计算各步骤应计入产成品成本的份额，并说明与逐步结转分步法的差别。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 5.7,
+          "minutes": 75,
+          "prereqs": [
+            "分批法与分步法的比较"
+          ]
+        },
+        {
+          "chapter": "第7章 成本报表与成本分析",
+          "title": "主要成本报表的编制",
+          "summary": "能按成本项目编制产品生产成本表和主要产品单位成本表，并说明各项数据的取得来源与勾稽关系。",
+          "importance": 1,
+          "difficulty": 2,
+          "weight": 3.3,
+          "minutes": 50,
+          "prereqs": []
+        },
+        {
+          "chapter": "第7章 成本报表与成本分析",
+          "title": "可比产品成本降低分析",
+          "summary": "能计算可比产品成本降低额和降低率，并分析产量、品种结构和单位成本变动对降低额的影响。",
+          "importance": 2,
+          "difficulty": 3,
+          "weight": 4.8,
+          "minutes": 75,
+          "prereqs": [
+            "主要成本报表的编制"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "审计学",
+      "points": [
+        {
+          "chapter": "第1章 审计总论",
+          "title": "审计的产生与鉴证职能",
+          "summary": "能说明审计独立于会计记录的本质特征，区分审计、审阅与其他鉴证业务在保证程度上的差别。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 3.3,
+          "minutes": 30,
+          "prereqs": []
+        },
+        {
+          "chapter": "第1章 审计总论",
+          "title": "政府审计与注册会计师审计",
+          "summary": "能比较政府审计、内部审计和注册会计师审计在授权来源、审计对象和报告使用人上的区别。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 3.3,
+          "minutes": 30,
+          "prereqs": [
+            "审计的产生与鉴证职能"
+          ]
+        },
+        {
+          "chapter": "第2章 审计准则与职业道德",
+          "title": "注册会计师职业道德要求",
+          "summary": "能说明诚信、客观公正、专业胜任能力和保密等基本原则，判断具体情形是否损害职业形象。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 4.3,
+          "minutes": 30,
+          "prereqs": []
+        },
+        {
+          "chapter": "第2章 审计准则与职业道德",
+          "title": "审计准则体系与独立性",
+          "summary": "能区分一般原则、具体准则和实务公告的层次，判断经济利益、自我评价等情形对独立性的影响。",
+          "importance": 2,
+          "difficulty": 1,
+          "weight": 4.8,
+          "minutes": 30,
+          "prereqs": [
+            "注册会计师职业道德要求"
+          ]
+        },
+        {
+          "chapter": "第3章 审计目标与审计程序",
+          "title": "管理层认定与审计目标",
+          "summary": "能把存在、完整性、权利和义务、计价与分摊等认定转化为具体审计目标，确定需获取的证据方向。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 5.7,
+          "minutes": 50,
+          "prereqs": [
+            "审计准则体系与独立性"
+          ]
+        },
+        {
+          "chapter": "第3章 审计目标与审计程序",
+          "title": "审计程序的类型与运用",
+          "summary": "能区分检查、观察、询问、函证、重新计算和分析程序，说明各类程序在风险评估与实质性程序中的用途。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 3.8,
+          "minutes": 30,
+          "prereqs": [
+            "管理层认定与审计目标"
+          ]
+        },
+        {
+          "chapter": "第4章 审计证据与工作底稿",
+          "title": "审计证据的充分性与适当性",
+          "summary": "能从相关性和可靠性两方面评价审计证据的适当性，判断证据数量是否足以支持所形成的审计结论。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 6.6,
+          "minutes": 50,
+          "prereqs": [
+            "审计程序的类型与运用"
+          ]
+        },
+        {
+          "chapter": "第4章 审计证据与工作底稿",
+          "title": "函证与监盘的运用",
+          "summary": "能判断银行存款、应收账款应予函证的情形，说明存货监盘时对第三方保管存货的替代审计程序。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 5.7,
+          "minutes": 75,
+          "prereqs": [
+            "审计证据的充分性与适当性"
+          ]
+        },
+        {
+          "chapter": "第4章 审计证据与工作底稿",
+          "title": "审计抽样中的抽样风险",
+          "summary": "能区分信赖过度风险与信赖不足风险、误拒风险与误受风险，说明抽样风险对审计效率与效果的影响。",
+          "importance": 2,
+          "difficulty": 3,
+          "weight": 4.8,
+          "minutes": 75,
+          "prereqs": [
+            "审计证据的充分性与适当性"
+          ]
+        },
+        {
+          "chapter": "第4章 审计证据与工作底稿",
+          "title": "审计工作底稿的归档",
+          "summary": "能说明审计工作底稿的要素构成与归档保存要求，判断归档后确需变动底稿时应履行的记录程序。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 3.3,
+          "minutes": 30,
+          "prereqs": []
+        },
+        {
+          "chapter": "第5章 重要性与审计风险",
+          "title": "重要性的确定与运用",
+          "summary": "能选择适当的基准确定财务报表整体重要性，并说明实际执行的重要性和明显微小错报临界值的用途。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 6.2,
+          "minutes": 50,
+          "prereqs": []
+        },
+        {
+          "chapter": "第5章 重要性与审计风险",
+          "title": "审计风险模型的构成",
+          "summary": "能说明审计风险由重大错报风险和检查风险构成，推导可接受的检查风险并解释其与证据数量的关系。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 5.7,
+          "minutes": 50,
+          "prereqs": [
+            "重要性的确定与运用"
+          ]
+        },
+        {
+          "chapter": "第6章 风险评估与风险应对",
+          "title": "了解被审计单位及其环境",
+          "summary": "能从行业状况、经营战略和内部控制等方面了解被审计单位，识别可能存在的重大错报风险。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 4.8,
+          "minutes": 50,
+          "prereqs": [
+            "审计风险模型的构成"
+          ]
+        },
+        {
+          "chapter": "第6章 风险评估与风险应对",
+          "title": "重大错报风险的评估",
+          "summary": "能把识别的风险与各类交易、账户余额的具体认定相联系，并判断该风险是否属于特别风险。",
+          "importance": 2,
+          "difficulty": 3,
+          "weight": 4.8,
+          "minutes": 75,
+          "prereqs": [
+            "了解被审计单位及其环境"
+          ]
+        },
+        {
+          "chapter": "第6章 风险评估与风险应对",
+          "title": "控制测试与实质性程序",
+          "summary": "能判断是否信赖内部控制而实施控制测试，说明实质性程序在各种情形下均须实施的原因与范围。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 5.7,
+          "minutes": 75,
+          "prereqs": [
+            "重大错报风险的评估"
+          ]
+        },
+        {
+          "chapter": "第7章 业务循环的审计",
+          "title": "销售与收款循环的审计",
+          "summary": "能对营业收入执行实质性分析程序和截止测试，判断虚构销售与跨期确认收入的舞弊迹象。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 4.8,
+          "minutes": 50,
+          "prereqs": [
+            "了解被审计单位及其环境"
+          ]
+        },
+        {
+          "chapter": "第7章 业务循环的审计",
+          "title": "采购与付款循环的审计",
+          "summary": "能对应付账款实施函证并查找未入账负债，判断漏记采购业务导致的应付账款完整性错报风险。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 4.3,
+          "minutes": 50,
+          "prereqs": [
+            "销售与收款循环的审计"
+          ]
+        },
+        {
+          "chapter": "第7章 业务循环的审计",
+          "title": "存货监盘的特殊情况处理",
+          "summary": "能在存货存放地点分散或由第三方保管时设计替代审计程序，判断盘点结果差异的处理方式。",
+          "importance": 1,
+          "difficulty": 3,
+          "weight": 3.8,
+          "minutes": 75,
+          "prereqs": [
+            "销售与收款循环的审计"
+          ]
+        },
+        {
+          "chapter": "第7章 业务循环的审计",
+          "title": "货币资金审计的关键程序",
+          "summary": "能核对银行存款日记账与银行对账单，说明函证银行存款、检查定期存款等关键程序的考虑。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 4.8,
+          "minutes": 50,
+          "prereqs": [
+            "采购与付款循环的审计"
+          ]
+        },
+        {
+          "chapter": "第8章 审计报告",
+          "title": "审计意见类型的判断",
+          "summary": "能区分无保留意见、保留意见、否定意见和无法表示意见的适用条件，判断事项影响是否重大而广泛。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 6.2,
+          "minutes": 75,
+          "prereqs": [
+            "控制测试与实质性程序"
+          ]
+        },
+        {
+          "chapter": "第8章 审计报告",
+          "title": "关键审计事项的沟通",
+          "summary": "能判断哪些事项应作为关键审计事项在审计报告中沟通，并说明与治理层沟通和记录的要求。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 3.3,
+          "minutes": 30,
+          "prereqs": [
+            "审计意见类型的判断"
+          ]
+        }
+      ]
+    }
+  ]
+}

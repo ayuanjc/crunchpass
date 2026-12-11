@@ -1,0 +1,807 @@
+{
+  "college": "智能制造与航空学院",
+  "major": "汽车服务工程",
+  "batch": 3,
+  "courses": [
+    {
+      "name": "汽车服务企业管理",
+      "points": [
+        {
+          "chapter": "第1章 企业管理概论",
+          "title": "企业组织形式与治理结构",
+          "summary": "能区分个人独资、合伙与有限责任公司在责任承担上的差别，说明服务企业的部门设置与权责划分依据。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 2.3,
+          "minutes": 20,
+          "prereqs": []
+        },
+        {
+          "chapter": "第1章 企业管理概论",
+          "title": "管理职能在服务企业中的体现",
+          "summary": "能按计划、组织、领导与控制四项职能说明门店日常管理的具体落点，判断某项工作属于哪一职能。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 2.6,
+          "minutes": 23,
+          "prereqs": [
+            "企业组织形式与治理结构"
+          ]
+        },
+        {
+          "chapter": "第2章 战略与经营决策",
+          "title": "服务企业选址的影响因素",
+          "summary": "能从车流、商圈、租金与竞争密度评价选址方案，判断选址对客源结构与运营成本的影响。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 8.8,
+          "minutes": 44,
+          "prereqs": []
+        },
+        {
+          "chapter": "第2章 战略与经营决策",
+          "title": "经营决策的盈亏平衡分析",
+          "summary": "能由固定成本、单台收入与变动成本求盈亏平衡业务量，判断降价与扩产分别对利润的影响方向。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 7.4,
+          "minutes": 88,
+          "prereqs": [
+            "服务企业选址的影响因素"
+          ]
+        },
+        {
+          "chapter": "第2章 战略与经营决策",
+          "title": "服务项目的投资回收分析",
+          "summary": "能估算设备投资的年净收益与投资回收期，判断在资金约束下应优先实施哪一个服务项目。",
+          "importance": 2,
+          "difficulty": 3,
+          "weight": 5.6,
+          "minutes": 96,
+          "prereqs": [
+            "经营决策的盈亏平衡分析"
+          ]
+        },
+        {
+          "chapter": "第3章 组织设计与人力资源管理",
+          "title": "岗位设计与人员配置",
+          "summary": "能按业务流程划分岗位职责与任职要求，判断人员数量、技能结构与工位产能是否相互匹配。",
+          "importance": 2,
+          "difficulty": 1,
+          "weight": 4.6,
+          "minutes": 20,
+          "prereqs": [
+            "企业组织形式与治理结构"
+          ]
+        },
+        {
+          "chapter": "第3章 组织设计与人力资源管理",
+          "title": "员工培训与绩效考核",
+          "summary": "能设计分层培训内容与考核指标，判断计件、提成与工时考核各自适用的岗位与激励效果。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5.2,
+          "minutes": 36,
+          "prereqs": [
+            "岗位设计与人员配置"
+          ]
+        },
+        {
+          "chapter": "第4章 营销管理",
+          "title": "服务产品定价方法",
+          "summary": "能比较成本加成、竞争导向与价值定价的适用场合，判断工时单价与套餐定价的组合策略。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 8.8,
+          "minutes": 40,
+          "prereqs": [
+            "经营决策的盈亏平衡分析"
+          ]
+        },
+        {
+          "chapter": "第4章 营销管理",
+          "title": "客户满意度与忠诚度管理",
+          "summary": "能说明满意度调查的维度设计，判断满意度、重复购买与推荐意愿三者之间的关系与提升路径。",
+          "importance": 2,
+          "difficulty": 1,
+          "weight": 4.9,
+          "minutes": 29,
+          "prereqs": [
+            "服务产品定价方法"
+          ]
+        },
+        {
+          "chapter": "第5章 服务质量管理",
+          "title": "服务质量差距模型",
+          "summary": "能指出期望与感知之间五类差距的来源，判断门店在沟通、标准执行与员工授权上的改进重点。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 8.4,
+          "minutes": 48,
+          "prereqs": []
+        },
+        {
+          "chapter": "第5章 服务质量管理",
+          "title": "服务蓝图与关键时刻管理",
+          "summary": "能画出服务蓝图的接触线与前台后台分界，找出影响客户评价的关键时刻并设计相应的补救措施。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 6.9,
+          "minutes": 96,
+          "prereqs": [
+            "服务质量差距模型"
+          ]
+        },
+        {
+          "chapter": "第5章 服务质量管理",
+          "title": "投诉处理与服务补救",
+          "summary": "能按倾听、道歉、解决与回访组织补救流程，判断补救及时性与授权额度对客户留存的作用。",
+          "importance": 2,
+          "difficulty": 1,
+          "weight": 5.2,
+          "minutes": 23,
+          "prereqs": [
+            "服务蓝图与关键时刻管理"
+          ]
+        },
+        {
+          "chapter": "第6章 财务管理与成本控制",
+          "title": "服务成本构成与控制",
+          "summary": "能拆分材料费、工时费与管理费用，判断降低单台成本的可行路径及其对服务质量带来的风险。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 8.8,
+          "minutes": 64,
+          "prereqs": [
+            "服务产品定价方法"
+          ]
+        },
+        {
+          "chapter": "第6章 财务管理与成本控制",
+          "title": "单车维修成本与毛利核算",
+          "summary": "能按工时费、材料加价与折扣计算单台毛利，判断让利幅度与台次增长对整体盈利的影响。",
+          "importance": 2,
+          "difficulty": 3,
+          "weight": 4.9,
+          "minutes": 72,
+          "prereqs": [
+            "服务成本构成与控制"
+          ]
+        },
+        {
+          "chapter": "第7章 设备与安全管理",
+          "title": "设备维护保养制度",
+          "summary": "能说明日常点检、定期保养与故障维修的分工，判断检测设备失准给维修判断和经营带来的风险。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 2.8,
+          "minutes": 32,
+          "prereqs": []
+        },
+        {
+          "chapter": "第7章 设备与安全管理",
+          "title": "安全生产责任制与危险作业",
+          "summary": "能说明危化品存放、举升机与动火作业的管理要求，判断作业票、防护用品与监护措施的落实要点。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 4.6,
+          "minutes": 48,
+          "prereqs": [
+            "设备维护保养制度"
+          ]
+        },
+        {
+          "chapter": "第8章 信息化与绩效评价",
+          "title": "关键绩效指标体系的构建",
+          "summary": "能围绕产值、台次、返修率与客户留存设置指标，判断指标之间的冲突与权重取舍的合理性。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5.2,
+          "minutes": 52,
+          "prereqs": []
+        },
+        {
+          "chapter": "第8章 信息化与绩效评价",
+          "title": "门店经营数据分析与改进",
+          "summary": "能读懂月度报表中的台次结构与毛利构成，判断异常波动的成因并提出可执行的改进措施。",
+          "importance": 1,
+          "difficulty": 2,
+          "weight": 3,
+          "minutes": 56,
+          "prereqs": [
+            "关键绩效指标体系的构建"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "汽车服务系统规划",
+      "points": [
+        {
+          "chapter": "第1章 系统规划的基本理论",
+          "title": "系统的要素结构与规划目标",
+          "summary": "能把服务系统分解为输入、转换与输出要素，说明规划目标与土地、资金、人力等约束之间的权衡。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 2.3,
+          "minutes": 20,
+          "prereqs": []
+        },
+        {
+          "chapter": "第1章 系统规划的基本理论",
+          "title": "规划的类型与工作程序",
+          "summary": "能区分战略层、战术层与作业层规划的范围，说明调研、预测、方案设计与评价的工作先后顺序。",
+          "importance": 2,
+          "difficulty": 1,
+          "weight": 5.3,
+          "minutes": 23,
+          "prereqs": [
+            "系统的要素结构与规划目标"
+          ]
+        },
+        {
+          "chapter": "第2章 汽车服务需求预测",
+          "title": "时间序列预测方法",
+          "summary": "能用移动平均与指数平滑推算需求量，判断平滑系数取值对预测灵敏度和稳定性的不同影响。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 8.8,
+          "minutes": 80,
+          "prereqs": []
+        },
+        {
+          "chapter": "第2章 汽车服务需求预测",
+          "title": "回归预测与需求弹性",
+          "summary": "能建立一元回归的需求预测式，用弹性系数判断价格或汽车保有量变化对服务需求量的影响。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 4.9,
+          "minutes": 48,
+          "prereqs": [
+            "时间序列预测方法"
+          ]
+        },
+        {
+          "chapter": "第2章 汽车服务需求预测",
+          "title": "市场保有量与服务需求换算",
+          "summary": "能由汽车保有量、年均行驶里程与进厂频次推算维修台次，判断各参数取值对预测结果的影响。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 8.4,
+          "minutes": 52,
+          "prereqs": [
+            "回归预测与需求弹性"
+          ]
+        },
+        {
+          "chapter": "第3章 服务网络布局规划",
+          "title": "服务网络的层级结构",
+          "summary": "能说明中心店、卫星店与服务点的层级分工，判断层级设置对响应速度、投资与运营成本的影响。",
+          "importance": 2,
+          "difficulty": 1,
+          "weight": 4.6,
+          "minutes": 20,
+          "prereqs": [
+            "市场保有量与服务需求换算"
+          ]
+        },
+        {
+          "chapter": "第3章 服务网络布局规划",
+          "title": "服务半径与覆盖分析",
+          "summary": "能按服务半径划定覆盖范围，用重叠区与空白区判断网络布局是否合理，并给出加密或撤并的调整方向。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5.3,
+          "minutes": 36,
+          "prereqs": [
+            "服务网络的层级结构"
+          ]
+        },
+        {
+          "chapter": "第4章 服务设施选址",
+          "title": "重心法与因素评分法选址",
+          "summary": "能用重心法求配送中心坐标，用加权因素评分比较候选点，判断两种方法各自适用的决策阶段。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 8.8,
+          "minutes": 72,
+          "prereqs": [
+            "服务半径与覆盖分析"
+          ]
+        },
+        {
+          "chapter": "第4章 服务设施选址",
+          "title": "选址的多目标权衡",
+          "summary": "能在成本、可达性与竞争压力之间比较候选方案，判断单目标最优解为何常需按实际条件修正。",
+          "importance": 2,
+          "difficulty": 3,
+          "weight": 4.9,
+          "minutes": 80,
+          "prereqs": [
+            "重心法与因素评分法选址"
+          ]
+        },
+        {
+          "chapter": "第5章 服务能力与排队分析",
+          "title": "排队模型的基本参数",
+          "summary": "能说明到达率、服务率与服务强度的含义，判断系统稳定条件以及平均排队长度随强度的变化。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 8.4,
+          "minutes": 88,
+          "prereqs": []
+        },
+        {
+          "chapter": "第5章 服务能力与排队分析",
+          "title": "服务台数量与等待时间",
+          "summary": "能比较单台与多台服务的等待时间差异，判断增开台位带来的成本增量与满意度提升的平衡点。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 4.6,
+          "minutes": 52,
+          "prereqs": [
+            "排队模型的基本参数"
+          ]
+        },
+        {
+          "chapter": "第6章 服务流程与设施布置",
+          "title": "服务流程分析与流程再造",
+          "summary": "能画出流程现状图找出等待与返工环节，判断合并、并行与外包等改进措施的适用性与风险。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5.3,
+          "minutes": 56,
+          "prereqs": []
+        },
+        {
+          "chapter": "第6章 服务流程与设施布置",
+          "title": "设施布置的相互关系图法",
+          "summary": "能按作业单位之间的物流强度与人员往来绘制关系图，判断布置方案对搬运距离与作业效率的影响。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5.9,
+          "minutes": 36,
+          "prereqs": [
+            "服务流程分析与流程再造"
+          ]
+        },
+        {
+          "chapter": "第7章 配件配送与物流规划",
+          "title": "配件配送路径优化",
+          "summary": "能对多点配送构造节约里程方案，判断装载率、路径长度与配送时效三者之间的取舍关系。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 7.4,
+          "minutes": 72,
+          "prereqs": [
+            "重心法与因素评分法选址"
+          ]
+        },
+        {
+          "chapter": "第7章 配件配送与物流规划",
+          "title": "库存与配送的协同",
+          "summary": "能说明安全库存水平与配送频次的相互影响，判断提高配送频率对库存资金占用和服务水平的作用。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5.6,
+          "minutes": 44,
+          "prereqs": [
+            "配件配送路径优化"
+          ]
+        },
+        {
+          "chapter": "第8章 规划方案评价",
+          "title": "技术经济评价与方案比选",
+          "summary": "能计算投资回收期与净现值，用综合评分法比较方案，判断敏感因素变化对评优结论的影响。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 6.9,
+          "minutes": 88,
+          "prereqs": []
+        },
+        {
+          "chapter": "第8章 规划方案评价",
+          "title": "规划方案的风险与实施保障",
+          "summary": "能识别需求波动与政策变化带来的风险，判断分期建设、预留用地与滚动调整的实施策略。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 2.6,
+          "minutes": 23,
+          "prereqs": [
+            "技术经济评价与方案比选"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "汽车营销",
+      "points": [
+        {
+          "chapter": "第1章 汽车市场与营销环境",
+          "title": "营销环境的机会与威胁分析",
+          "summary": "能从政策、经济与技术维度列出机会与威胁，判断环境变化对车型结构与销售节奏的影响。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 4.8,
+          "minutes": 36,
+          "prereqs": []
+        },
+        {
+          "chapter": "第1章 汽车市场与营销环境",
+          "title": "汽车市场竞争格局分析",
+          "summary": "能按品牌梯队与细分市场描述竞争格局，判断竞争者价格调整与新品投放时应采取的对策方向。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 2.8,
+          "minutes": 23,
+          "prereqs": [
+            "营销环境的机会与威胁分析"
+          ]
+        },
+        {
+          "chapter": "第2章 汽车消费者购买行为",
+          "title": "消费者购买决策过程",
+          "summary": "能按确认需求、搜集信息、评价方案与购后行为描述决策阶段，判断各阶段的关键信息触点。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 9.3,
+          "minutes": 44,
+          "prereqs": []
+        },
+        {
+          "chapter": "第2章 汽车消费者购买行为",
+          "title": "影响购买行为的因素",
+          "summary": "能区分文化、社会、个人与心理因素的作用，判断家庭意见与销售顾问话术影响决策的方式。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 7.8,
+          "minutes": 48,
+          "prereqs": [
+            "消费者购买决策过程"
+          ]
+        },
+        {
+          "chapter": "第3章 市场细分与目标市场",
+          "title": "市场细分的标准与有效性",
+          "summary": "能按价格、用途与人群细分市场，用可衡量、可进入与有规模三条标准判断细分是否有效。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5.8,
+          "minutes": 52,
+          "prereqs": []
+        },
+        {
+          "chapter": "第3章 市场细分与目标市场",
+          "title": "目标市场选择与定位",
+          "summary": "能比较无差异、差异与集中三种营销策略，说明定位语句的构成与差异化卖点的选择依据和表达方式。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 7.2,
+          "minutes": 104,
+          "prereqs": [
+            "市场细分的标准与有效性"
+          ]
+        },
+        {
+          "chapter": "第4章 汽车产品策略",
+          "title": "产品生命周期与新品投放",
+          "summary": "能判断车型处于导入、成长、成熟还是衰退阶段，说明各阶段销量与利润的变化特征并提出对应策略。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5.5,
+          "minutes": 36,
+          "prereqs": [
+            "目标市场选择与定位"
+          ]
+        },
+        {
+          "chapter": "第4章 汽车产品策略",
+          "title": "品牌与产品组合策略",
+          "summary": "能说明品牌向上与产品线延伸的风险，判断组合宽度与深度的调整对经销商库存和终端价格的影响。",
+          "importance": 1,
+          "difficulty": 2,
+          "weight": 3.1,
+          "minutes": 40,
+          "prereqs": [
+            "产品生命周期与新品投放"
+          ]
+        },
+        {
+          "chapter": "第5章 汽车价格策略",
+          "title": "定价方法与价格调整策略",
+          "summary": "能比较渗透定价与撇脂定价的适用情形，判断降价、加配与金融贴息三种手段的实质差别。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 7.8,
+          "minutes": 44,
+          "prereqs": [
+            "目标市场选择与定位"
+          ]
+        },
+        {
+          "chapter": "第5章 汽车价格策略",
+          "title": "价格战与价值定价",
+          "summary": "能分析价格战对单车毛利的侵蚀，说明以残值、服务与保值承诺支撑价值定价的可行路径。",
+          "importance": 2,
+          "difficulty": 3,
+          "weight": 5.8,
+          "minutes": 88,
+          "prereqs": [
+            "定价方法与价格调整策略"
+          ]
+        },
+        {
+          "chapter": "第6章 汽车分销渠道",
+          "title": "授权经销与直营渠道比较",
+          "summary": "能比较授权经销、城市展厅与直营模式在库存、价格与服务上的差别，判断各自的适用条件。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 7.2,
+          "minutes": 52,
+          "prereqs": []
+        },
+        {
+          "chapter": "第6章 汽车分销渠道",
+          "title": "渠道冲突与渠道管理",
+          "summary": "能识别线上线下、跨区销售引起的渠道冲突，判断区域保护与价格统一的管控手段是否可行。",
+          "importance": 2,
+          "difficulty": 3,
+          "weight": 5.5,
+          "minutes": 104,
+          "prereqs": [
+            "授权经销与直营渠道比较"
+          ]
+        },
+        {
+          "chapter": "第7章 汽车促销与数字营销",
+          "title": "广告与公关的传播组合",
+          "summary": "能按认知、兴趣与转化目标分配广告与公关资源，判断传播组合与预算规模之间的匹配度。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 3.1,
+          "minutes": 26,
+          "prereqs": [
+            "营销环境的机会与威胁分析"
+          ]
+        },
+        {
+          "chapter": "第7章 汽车促销与数字营销",
+          "title": "短视频与私域运营",
+          "summary": "能设计短视频内容与线索承接路径，判断私域社群在复购、转介绍与售后回厂上的运营要点。",
+          "importance": 2,
+          "difficulty": 3,
+          "weight": 5.2,
+          "minutes": 72,
+          "prereqs": [
+            "广告与公关的传播组合"
+          ]
+        },
+        {
+          "chapter": "第8章 展厅销售流程与客户管理",
+          "title": "展厅接待与需求分析",
+          "summary": "能按迎宾、需求探询与产品介绍组织接待，用开放式提问判断客户的真实用途与预算边界。",
+          "importance": 3,
+          "difficulty": 1,
+          "weight": 8.8,
+          "minutes": 32,
+          "prereqs": [
+            "消费者购买决策过程"
+          ]
+        },
+        {
+          "chapter": "第8章 展厅销售流程与客户管理",
+          "title": "试乘试驾与异议处理",
+          "summary": "能设计试驾路线突出产品卖点，按认同、澄清与证据的步骤处理价格异议与竞品对比异议。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 4.8,
+          "minutes": 48,
+          "prereqs": [
+            "展厅接待与需求分析"
+          ]
+        },
+        {
+          "chapter": "第8章 展厅销售流程与客户管理",
+          "title": "成交缔结与交付回访",
+          "summary": "能识别成交信号并推进签约，判断交付仪式与交车回访对满意度、转介绍率和售后回厂的影响。",
+          "importance": 2,
+          "difficulty": 1,
+          "weight": 5.5,
+          "minutes": 23,
+          "prereqs": [
+            "试乘试驾与异议处理"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "汽车保险与理赔",
+      "points": [
+        {
+          "chapter": "第1章 风险与保险基本原理",
+          "title": "可保风险的成立条件",
+          "summary": "能判断某类风险是否满足偶然、可测与可控等条件，说明道德风险与逆选择对承保决策的影响。",
+          "importance": 2,
+          "difficulty": 1,
+          "weight": 5,
+          "minutes": 20,
+          "prereqs": []
+        },
+        {
+          "chapter": "第1章 风险与保险基本原理",
+          "title": "保险利益与近因原则",
+          "summary": "能判断投保人对保险标的是否具有保险利益，用近因原则确定多因事故中各方的赔付责任。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 8.6,
+          "minutes": 72,
+          "prereqs": [
+            "可保风险的成立条件"
+          ]
+        },
+        {
+          "chapter": "第2章 汽车保险产品体系",
+          "title": "车险主险与附加险的搭配",
+          "summary": "能说明车损险、第三者责任险与车上人员险的保障范围，判断附加险在不同用车场景下的必要性。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 9.7,
+          "minutes": 44,
+          "prereqs": []
+        },
+        {
+          "chapter": "第2章 汽车保险产品体系",
+          "title": "保额与费率的影响因素",
+          "summary": "能说明车价、使用性质与历史赔付对保费的影响方向，判断保额不足与超额投保各自带来的后果。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 2.7,
+          "minutes": 29,
+          "prereqs": [
+            "车险主险与附加险的搭配"
+          ]
+        },
+        {
+          "chapter": "第3章 交强险与商业车险条款",
+          "title": "交强险的赔偿限额结构",
+          "summary": "能说明交强险分项限额的构成与无责赔付规则，判断事故中交强险先行赔付的顺序与适用条件。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 9.1,
+          "minutes": 52,
+          "prereqs": [
+            "保额与费率的影响因素"
+          ]
+        },
+        {
+          "chapter": "第3章 交强险与商业车险条款",
+          "title": "商业车险的责任免除条款",
+          "summary": "能列举无证驾驶、酒驾与故意行为等免责情形，判断免赔率与绝对免赔额在赔款计算中的适用。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 7.5,
+          "minutes": 104,
+          "prereqs": [
+            "交强险的赔偿限额结构"
+          ]
+        },
+        {
+          "chapter": "第4章 承保实务",
+          "title": "投保单填写与核保要点",
+          "summary": "能核对车辆信息与使用性质，判断核保中对高风险车型、营运用途与历史赔付记录的加费处理。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5.7,
+          "minutes": 36,
+          "prereqs": []
+        },
+        {
+          "chapter": "第4章 承保实务",
+          "title": "批改处理与续保跟进",
+          "summary": "能说明过户、加装与用途变更的批改要求，判断续保提前跟进对防范脱保风险与维持费率优惠的作用。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 3.2,
+          "minutes": 26,
+          "prereqs": [
+            "投保单填写与核保要点"
+          ]
+        },
+        {
+          "chapter": "第5章 理赔查勘与定损",
+          "title": "现场查勘的取证要点",
+          "summary": "能按拍照、笔录与痕迹比对收集证据，判断碰撞形态与当事人陈述矛盾时应重点核查的方向。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 8.1,
+          "minutes": 44,
+          "prereqs": []
+        },
+        {
+          "chapter": "第5章 理赔查勘与定损",
+          "title": "定损流程与工时材料核定",
+          "summary": "能按拆检、报价与复核组织定损，判断换件与修复的取舍以及工时定额对赔付金额的影响。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 6.1,
+          "minutes": 48,
+          "prereqs": [
+            "现场查勘的取证要点"
+          ]
+        },
+        {
+          "chapter": "第6章 事故车辆损失评估",
+          "title": "事故车损失评估方法",
+          "summary": "能说明修复费用法与市场比较法的适用条件，判断结构性损伤与隐性损伤对评估结论的影响。",
+          "importance": 2,
+          "difficulty": 3,
+          "weight": 5,
+          "minutes": 96,
+          "prereqs": [
+            "定损流程与工时材料核定"
+          ]
+        },
+        {
+          "chapter": "第6章 事故车辆损失评估",
+          "title": "全损与推定全损的判定",
+          "summary": "能按修复费用与车辆实际价值的比例判断全损，说明残值处理方式与赔付金额的计算关系。",
+          "importance": 2,
+          "difficulty": 3,
+          "weight": 5.7,
+          "minutes": 104,
+          "prereqs": [
+            "事故车损失评估方法"
+          ]
+        },
+        {
+          "chapter": "第7章 责任认定与人伤赔偿",
+          "title": "事故责任认定与赔付顺序",
+          "summary": "能读懂责任认定书中的责任比例，判断交强险、商业险与责任人自付三者之间的赔付顺序。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 9.6,
+          "minutes": 36,
+          "prereqs": [
+            "交强险的赔偿限额结构"
+          ]
+        },
+        {
+          "chapter": "第7章 责任认定与人伤赔偿",
+          "title": "人伤赔偿项目的构成",
+          "summary": "能列举医疗费、误工费与残疾赔偿金等项目，说明各项计算所依据的证明材料与核定要求。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5.4,
+          "minutes": 40,
+          "prereqs": [
+            "事故责任认定与赔付顺序"
+          ]
+        },
+        {
+          "chapter": "第8章 保险欺诈防范与理赔管理",
+          "title": "保险欺诈的常见手法与识别",
+          "summary": "能识别故意制造事故、夸大损失与顶包等手法，判断查勘中时间、地点与痕迹异常线索的价值。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 6.1,
+          "minutes": 44,
+          "prereqs": [
+            "现场查勘的取证要点"
+          ]
+        },
+        {
+          "chapter": "第8章 保险欺诈防范与理赔管理",
+          "title": "理赔指标与服务质量监控",
+          "summary": "能说明结案周期、估损偏差与投诉率的监控意义，判断指标异常背后反映的流程与人员问题。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 2.5,
+          "minutes": 20,
+          "prereqs": [
+            "保险欺诈的常见手法与识别"
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,202 @@
+{
+  "college": "智能制造与航空学院",
+  "major": "无人驾驶航空器系统工程",
+  "batch": 5,
+  "courses": [
+    {
+      "name": "无人机传感器与检测技术",
+      "points": [
+        {
+          "chapter": "第1章 检测技术基础与传感器特性",
+          "title": "传感器系统的组成与分类",
+          "summary": "能说明敏感元件、转换元件与调理电路的组成关系，按被测参量对无人机常用传感器分类。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 4,
+          "minutes": 30,
+          "prereqs": []
+        },
+        {
+          "chapter": "第1章 检测技术基础与传感器特性",
+          "title": "静态特性与主要指标",
+          "summary": "能读懂灵敏度、线性度、迟滞与重复性指标，判断传感器在量程内的实际可用精度与选型余地。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 6.5,
+          "minutes": 60,
+          "prereqs": []
+        },
+        {
+          "chapter": "第1章 检测技术基础与传感器特性",
+          "title": "动态特性与频率响应",
+          "summary": "能写出一阶与二阶传感器的传递函数，判断带宽与响应时间对动态测量结果的限制，并说明带宽不足引起的测量失真。",
+          "importance": 2,
+          "difficulty": 3,
+          "weight": 5,
+          "minutes": 70,
+          "prereqs": [
+            "静态特性与主要指标"
+          ]
+        },
+        {
+          "chapter": "第2章 位置与姿态传感器",
+          "title": "电位器与霍尔位置检测",
+          "summary": "能说明电位器与霍尔元件的输出关系，判断磨损、温漂与磁场干扰对位置反馈精度的影响。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 3,
+          "minutes": 45,
+          "prereqs": []
+        },
+        {
+          "chapter": "第2章 位置与姿态传感器",
+          "title": "编码器与转速测量",
+          "summary": "能由编码器线数与倍频方式计算角分辨率，用脉冲计数与测周法测量转速并比较两种方法的误差。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 5,
+          "minutes": 55,
+          "prereqs": []
+        },
+        {
+          "chapter": "第2章 位置与姿态传感器",
+          "title": "磁强计与磁航向测量",
+          "summary": "能由三轴磁强计输出解算磁航向，判断倾角补偿与磁干扰对航向精度的作用与修正方法，并给出椭球拟合校准的实际流程。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 5.8,
+          "minutes": 60,
+          "prereqs": []
+        },
+        {
+          "chapter": "第3章 惯性器件与振动测量",
+          "title": "陀螺仪的工作原理",
+          "summary": "能说明陀螺测量角速度的机理，比较机械、光纤与微机械陀螺在零偏稳定性和量程上的差异。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 6.6,
+          "minutes": 80,
+          "prereqs": []
+        },
+        {
+          "chapter": "第3章 惯性器件与振动测量",
+          "title": "加速度计与比力测量",
+          "summary": "能说明加速度计测量比力而非运动加速度的原因，判断振动与安装误差对输出结果的影响。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 6,
+          "minutes": 60,
+          "prereqs": [
+            "陀螺仪的工作原理"
+          ]
+        },
+        {
+          "chapter": "第3章 惯性器件与振动测量",
+          "title": "惯性测量单元的数据读取",
+          "summary": "能按寄存器时序读取六轴数据，完成量程与采样率配置并判断自检标志与数据是否有效，并说明多传感器采样同步的重要性。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 6,
+          "minutes": 60,
+          "prereqs": [
+            "加速度计与比力测量"
+          ]
+        },
+        {
+          "chapter": "第3章 惯性器件与振动测量",
+          "title": "振动测量与频谱分析",
+          "summary": "能把时域振动信号做频谱分析，找出旋翼通过频率并判断共振与结构疲劳的风险，并据此提出减振与避频的具体措施。",
+          "importance": 2,
+          "difficulty": 3,
+          "weight": 5,
+          "minutes": 70,
+          "prereqs": []
+        },
+        {
+          "chapter": "第4章 大气数据与高度测量",
+          "title": "气压高度与空速测量",
+          "summary": "能由静压与总压计算气压高度与空速，判断温度、气流扰动与安装位置带来的测量偏差，并说明动静压孔的安装位置要求。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 6.7,
+          "minutes": 60,
+          "prereqs": []
+        },
+        {
+          "chapter": "第4章 大气数据与高度测量",
+          "title": "气压传感器的温度补偿",
+          "summary": "能说明气压传感器温漂的来源，用查表或多项式拟合做补偿并判断补偿后的残余误差是否可用。",
+          "importance": 2,
+          "difficulty": 1,
+          "weight": 5,
+          "minutes": 55,
+          "prereqs": [
+            "气压高度与空速测量"
+          ]
+        },
+        {
+          "chapter": "第5章 视觉与光电传感器",
+          "title": "超声波与激光测距",
+          "summary": "能比较超声波与激光测距的量程与精度差别，判断反射面性质、光照与遮挡对测距结果的影响。",
+          "importance": 1,
+          "difficulty": 2,
+          "weight": 5,
+          "minutes": 50,
+          "prereqs": []
+        },
+        {
+          "chapter": "第5章 视觉与光电传感器",
+          "title": "视觉传感器的成像与标定",
+          "summary": "能说明相机内参与外参的含义，用标定板求取畸变系数并判断标定误差对目标定位的影响。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 6,
+          "minutes": 65,
+          "prereqs": []
+        },
+        {
+          "chapter": "第5章 视觉与光电传感器",
+          "title": "光电载荷与红外探测",
+          "summary": "能说明可见光与红外成像的差异，判断目标对比度与大气衰减对探测距离和识别效果的限制。",
+          "importance": 1,
+          "difficulty": 2,
+          "weight": 5,
+          "minutes": 55,
+          "prereqs": []
+        },
+        {
+          "chapter": "第6章 信号调理与数据采集",
+          "title": "信号调理与滤波电路",
+          "summary": "能设计放大、滤波与电平转换电路，判断共模干扰、接地方式与布线对微弱信号的影响，并说明滤波截止频率的选取依据。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 6.7,
+          "minutes": 60,
+          "prereqs": []
+        },
+        {
+          "chapter": "第6章 信号调理与数据采集",
+          "title": "数据采集与量化误差",
+          "summary": "能按采样定理确定采样率，计算量化误差与有效位数并判断采集系统是否满足测量精度要求。",
+          "importance": 2,
+          "difficulty": 3,
+          "weight": 6,
+          "minutes": 70,
+          "prereqs": [
+            "信号调理与滤波电路"
+          ]
+        },
+        {
+          "chapter": "第7章 传感器标定与误差处理",
+          "title": "传感器标定与误差合成",
+          "summary": "能设计多点标定方案，分离系统误差与随机误差并按误差传递公式合成总不确定度，并判断合成后的不确定度是否满足指标。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 6.7,
+          "minutes": 80,
+          "prereqs": []
+        }
+      ]
+    }
+  ]
+}

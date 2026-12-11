@@ -1,0 +1,867 @@
+{
+  "college": "电子信息工程学院",
+  "major": "自动化",
+  "batch": 2,
+  "courses": [
+    {
+      "name": "自动控制原理A",
+      "points": [
+        {
+          "chapter": "第1章 自动控制的基本概念",
+          "title": "开环与闭环控制的结构差异",
+          "summary": "能画出给定值、被控量、扰动与偏差之间的方框图，说明闭环抑制扰动与降低参数敏感的机理。",
+          "importance": 2,
+          "difficulty": 1,
+          "weight": 3.6,
+          "minutes": 35,
+          "prereqs": []
+        },
+        {
+          "chapter": "第1章 自动控制的基本概念",
+          "title": "对控制系统性能的基本要求",
+          "summary": "能按稳、准、快三方面描述系统性能，判断给定指标属于稳定性、稳态精度还是动态响应速度。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 3.2,
+          "minutes": 30,
+          "prereqs": [
+            "开环与闭环控制的结构差异"
+          ]
+        },
+        {
+          "chapter": "第2章 控制系统的数学模型",
+          "title": "结构图的等效变换与化简",
+          "summary": "能对串联、并联、反馈连接及比较点移动做等效变换，把多环结构图化简为单一闭环传递函数。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5.7,
+          "minutes": 60,
+          "prereqs": []
+        },
+        {
+          "chapter": "第2章 控制系统的数学模型",
+          "title": "梅逊公式求闭环传递函数",
+          "summary": "能在信号流图上确定前向通路、单独回路与两两不接触回路，用梅逊公式写出闭环传递函数。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 6.1,
+          "minutes": 70,
+          "prereqs": [
+            "结构图的等效变换与化简"
+          ]
+        },
+        {
+          "chapter": "第3章 线性系统的时域分析",
+          "title": "一阶系统的动态性能指标",
+          "summary": "能由一阶系统的时间常数确定调节时间与上升时间，判断响应是单调上升还是在起始段有延迟。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 4.5,
+          "minutes": 45,
+          "prereqs": [
+            "结构图的等效变换与化简"
+          ]
+        },
+        {
+          "chapter": "第3章 线性系统的时域分析",
+          "title": "二阶系统的阶跃响应",
+          "summary": "能由阻尼比与自然频率判断响应类型，计算超调量、峰值时间与调节时间，说明阻尼比变化的影响。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 6.4,
+          "minutes": 80,
+          "prereqs": [
+            "一阶系统的动态性能指标"
+          ]
+        },
+        {
+          "chapter": "第3章 线性系统的时域分析",
+          "title": "系统稳定性的代数判据",
+          "summary": "能列写特征方程并用劳斯判据判断稳定性，处理首列出现零元素与某行全为零的特殊情况。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 6.1,
+          "minutes": 70,
+          "prereqs": []
+        },
+        {
+          "chapter": "第3章 线性系统的时域分析",
+          "title": "稳态误差与系统型别",
+          "summary": "能判断系统的型别与开环增益，按输入形式查表求出稳态误差，说明误差与型别、增益的对应关系。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 5.7,
+          "minutes": 60,
+          "prereqs": [
+            "系统稳定性的代数判据"
+          ]
+        },
+        {
+          "chapter": "第4章 根轨迹法",
+          "title": "根轨迹的幅值与相角条件",
+          "summary": "能写出根轨迹的相角条件与幅值条件，说明为何相角条件决定轨迹形状而幅值条件确定增益取值。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5.3,
+          "minutes": 60,
+          "prereqs": [
+            "二阶系统的阶跃响应"
+          ]
+        },
+        {
+          "chapter": "第4章 根轨迹法",
+          "title": "根轨迹绘制的基本规则",
+          "summary": "能按起点、终点、渐近线、分离点与出射角等规则画出大致根轨迹，判断分支走向与虚轴交点位置。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 6.4,
+          "minutes": 80,
+          "prereqs": [
+            "根轨迹的幅值与相角条件"
+          ]
+        },
+        {
+          "chapter": "第4章 根轨迹法",
+          "title": "附加开环零极点的影响",
+          "summary": "能说明增加开环零点或极点后根轨迹左移或右移的趋势，据此判断对系统稳定性与快速性的作用。",
+          "importance": 1,
+          "difficulty": 2,
+          "weight": 4.5,
+          "minutes": 55,
+          "prereqs": [
+            "根轨迹绘制的基本规则"
+          ]
+        },
+        {
+          "chapter": "第5章 频域分析法",
+          "title": "频率特性的定义与图示",
+          "summary": "能由传递函数写出幅频与相频表达式，说明奈奎斯特图与伯德图的对应关系及常用环节的图形特征。",
+          "importance": 2,
+          "difficulty": 1,
+          "weight": 4.5,
+          "minutes": 40,
+          "prereqs": [
+            "结构图的等效变换与化简"
+          ]
+        },
+        {
+          "chapter": "第5章 频域分析法",
+          "title": "奈奎斯特稳定判据应用",
+          "summary": "能确定开环右半平面极点数，按包围临界点的圈数判断闭环稳定性，说明正负穿越与半次穿越的含义。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 6.8,
+          "minutes": 85,
+          "prereqs": [
+            "频率特性的定义与图示"
+          ]
+        },
+        {
+          "chapter": "第5章 频域分析法",
+          "title": "稳定裕度与相对稳定性",
+          "summary": "能从伯德图读出幅值裕度与相角裕度，判断闭环系统的相对稳定性并说明两者与瞬态指标的关系。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 4.9,
+          "minutes": 55,
+          "prereqs": [
+            "奈奎斯特稳定判据应用"
+          ]
+        },
+        {
+          "chapter": "第6章 控制系统的校正",
+          "title": "校正装置与校正方式选择",
+          "summary": "能区分串联、反馈与复合校正的接入位置，按性能缺项判断应选超前、滞后还是滞后超前校正。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 4.5,
+          "minutes": 50,
+          "prereqs": [
+            "稳定裕度与相对稳定性"
+          ]
+        },
+        {
+          "chapter": "第6章 控制系统的校正",
+          "title": "超前校正的设计步骤",
+          "summary": "能按相角裕度要求确定最大超前角与分度系数，计算校正装置参数并验算校正后的性能指标。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 6.1,
+          "minutes": 75,
+          "prereqs": [
+            "校正装置与校正方式选择"
+          ]
+        },
+        {
+          "chapter": "第7章 非线性系统分析",
+          "title": "典型非线性特性与描述函数",
+          "summary": "能说出饱和、死区、间隙、继电特性的图形特征，写出理想继电特性描述函数的幅值与相位。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 3.6,
+          "minutes": 35,
+          "prereqs": []
+        },
+        {
+          "chapter": "第7章 非线性系统分析",
+          "title": "非线性系统的自振分析",
+          "summary": "能用描述函数法把非线性环节等效为线性环节，按交点判断自振是否存在，并读出振荡的振幅与频率。",
+          "importance": 1,
+          "difficulty": 3,
+          "weight": 3.6,
+          "minutes": 55,
+          "prereqs": [
+            "典型非线性特性与描述函数"
+          ]
+        },
+        {
+          "chapter": "第8章 采样控制系统分析",
+          "title": "采样系统的脉冲传递函数",
+          "summary": "能按采样开关位置写出开环与闭环脉冲传递函数，说明零阶保持器在传递函数中的表达式与作用。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 4.9,
+          "minutes": 65,
+          "prereqs": []
+        },
+        {
+          "chapter": "第8章 采样控制系统分析",
+          "title": "采样系统的稳定性判据",
+          "summary": "能对z域特征方程做双线性变换后用劳斯判据，或用朱里判据判断采样系统的稳定性与参数范围。",
+          "importance": 1,
+          "difficulty": 3,
+          "weight": 3.6,
+          "minutes": 60,
+          "prereqs": [
+            "采样系统的脉冲传递函数"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "电机拖动技术",
+      "points": [
+        {
+          "chapter": "第1章 电机中的电磁基本关系",
+          "title": "安培力与电磁感应定律应用",
+          "summary": "能用左手与右手定则判断载流导体的受力方向与感应电动势方向，写出电动势与电磁转矩的表达式。",
+          "importance": 2,
+          "difficulty": 1,
+          "weight": 4.7,
+          "minutes": 35,
+          "prereqs": []
+        },
+        {
+          "chapter": "第1章 电机中的电磁基本关系",
+          "title": "铁磁材料的磁化与损耗",
+          "summary": "能说明磁滞回线与基本磁化曲线的差别，判断磁滞损耗与涡流损耗随频率和磁密的变化趋势。",
+          "importance": 2,
+          "difficulty": 1,
+          "weight": 3.8,
+          "minutes": 30,
+          "prereqs": []
+        },
+        {
+          "chapter": "第2章 直流电机的工作原理",
+          "title": "直流电机的结构和工作原理",
+          "summary": "能说出换向器与电刷的作用，说明同一台电机作为电动机与发电机时能量流向和电流方向的区别。",
+          "importance": 2,
+          "difficulty": 1,
+          "weight": 4.7,
+          "minutes": 35,
+          "prereqs": []
+        },
+        {
+          "chapter": "第2章 直流电机的工作原理",
+          "title": "电枢反应与换向问题",
+          "summary": "能说明电枢反应对气隙磁场的影响，判断交轴电枢反应使物理中性线偏移的方向及对换向的危害。",
+          "importance": 1,
+          "difficulty": 2,
+          "weight": 3.8,
+          "minutes": 40,
+          "prereqs": [
+            "直流电机的结构和工作原理"
+          ]
+        },
+        {
+          "chapter": "第2章 直流电机的工作原理",
+          "title": "直流电机的电动势与转矩",
+          "summary": "能写出电动势常数与转矩常数的关系式，说明两者数值相等的原因，并用它计算额定状态的电磁转矩。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 6.6,
+          "minutes": 55,
+          "prereqs": [
+            "直流电机的结构和工作原理"
+          ]
+        },
+        {
+          "chapter": "第3章 直流电动机的电力拖动",
+          "title": "他励电动机的机械特性",
+          "summary": "能写出转速与电磁转矩的关系式，画出固有机械特性并说明电枢电阻与磁通变化对曲线斜率的影响。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 7,
+          "minutes": 70,
+          "prereqs": [
+            "直流电机的电动势与转矩"
+          ]
+        },
+        {
+          "chapter": "第3章 直流电动机的电力拖动",
+          "title": "直流电动机的起动方法",
+          "summary": "能说明直接起动电流过大的原因，按最大电流限制计算应串入的起动电阻级数与各级切换顺序。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 6.1,
+          "minutes": 55,
+          "prereqs": [
+            "他励电动机的机械特性"
+          ]
+        },
+        {
+          "chapter": "第3章 直流电动机的电力拖动",
+          "title": "直流电动机的调速方式",
+          "summary": "能比较调压、串阻与弱磁三种调速方式的调速范围与平滑性，判断负载类型改变时转速如何变化。",
+          "importance": 2,
+          "difficulty": 3,
+          "weight": 5.6,
+          "minutes": 60,
+          "prereqs": [
+            "他励电动机的机械特性"
+          ]
+        },
+        {
+          "chapter": "第3章 直流电动机的电力拖动",
+          "title": "直流电动机的制动运行",
+          "summary": "能分析能耗制动、反接制动与回馈制动的接线与能量流向，判断制动瞬间的电枢电流与转矩方向。",
+          "importance": 1,
+          "difficulty": 2,
+          "weight": 5.2,
+          "minutes": 50,
+          "prereqs": [
+            "直流电动机的调速方式"
+          ]
+        },
+        {
+          "chapter": "第4章 变压器的运行分析",
+          "title": "变压器的工作原理与额定值",
+          "summary": "能说出变比与一二次侧电压、电流的关系，由额定容量和额定电压算出额定电流与阻抗基准值。",
+          "importance": 2,
+          "difficulty": 1,
+          "weight": 4.7,
+          "minutes": 35,
+          "prereqs": []
+        },
+        {
+          "chapter": "第4章 变压器的运行分析",
+          "title": "变压器的等效电路与参数",
+          "summary": "能画出折算后的T形等效电路，用空载与短路试验数据求励磁参数和短路参数，说明折算的意义。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 6.6,
+          "minutes": 70,
+          "prereqs": [
+            "变压器的工作原理与额定值"
+          ]
+        },
+        {
+          "chapter": "第4章 变压器的运行分析",
+          "title": "变压器的运行特性",
+          "summary": "能画出外特性曲线，说明负载性质与功率因数对电压调整率的影响，判断效率最高时的负载系数。",
+          "importance": 1,
+          "difficulty": 2,
+          "weight": 4.7,
+          "minutes": 45,
+          "prereqs": [
+            "变压器的等效电路与参数"
+          ]
+        },
+        {
+          "chapter": "第5章 三相异步电动机原理",
+          "title": "旋转磁场的产生与转差率",
+          "summary": "能说明三相绕组通入对称电流产生旋转磁场的条件，由极对数与频率算出同步转速与转差率。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 6.6,
+          "minutes": 55,
+          "prereqs": []
+        },
+        {
+          "chapter": "第5章 三相异步电动机原理",
+          "title": "异步电动机的等效电路",
+          "summary": "能把转子电路折算到定子侧，说明等效电路中附加电阻的物理含义，并据此分析功率的传递过程。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 7,
+          "minutes": 75,
+          "prereqs": [
+            "旋转磁场的产生与转差率"
+          ]
+        },
+        {
+          "chapter": "第5章 三相异步电动机原理",
+          "title": "异步电动机的功率与转矩",
+          "summary": "能写出电磁功率、机械功率与转子铜耗的关系，由最大转矩公式判断过载能力与临界转差率大小。",
+          "importance": 2,
+          "difficulty": 3,
+          "weight": 5.6,
+          "minutes": 60,
+          "prereqs": [
+            "异步电动机的等效电路"
+          ]
+        },
+        {
+          "chapter": "第6章 三相异步电动机的电力拖动",
+          "title": "异步电动机的机械特性",
+          "summary": "能画出固有机械特性并标出起动转矩、最大转矩与额定工作点，说明降压与转子串阻对曲线的影响。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 7,
+          "minutes": 70,
+          "prereqs": [
+            "异步电动机的功率与转矩"
+          ]
+        },
+        {
+          "chapter": "第6章 三相异步电动机的电力拖动",
+          "title": "异步电动机的起动与调速",
+          "summary": "能比较直接起动、星三角起动、自耦降压与软起动的适用条件，说明变极、变频与转子串阻调速的特点。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5.6,
+          "minutes": 55,
+          "prereqs": [
+            "异步电动机的机械特性"
+          ]
+        },
+        {
+          "chapter": "第6章 三相异步电动机的电力拖动",
+          "title": "异步电动机的制动运行",
+          "summary": "能分析反接、能耗与回馈制动下转差率的取值范围，判断位能负载下电动机处于何种运行状态。",
+          "importance": 1,
+          "difficulty": 2,
+          "weight": 4.7,
+          "minutes": 45,
+          "prereqs": [
+            "异步电动机的起动与调速"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "电力电子技术",
+      "points": [
+        {
+          "chapter": "第1章 电力电子器件",
+          "title": "晶闸管的导通与关断条件",
+          "summary": "能说出晶闸管导通所需的正向阳极电压与门极触发条件，说明导通后门极失去控制的原因及关断方式。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 6.8,
+          "minutes": 55,
+          "prereqs": []
+        },
+        {
+          "chapter": "第1章 电力电子器件",
+          "title": "晶闸管的伏安特性与参数",
+          "summary": "能读懂正向导通、正向阻断与反向阻断三段特性，按额定电压与通态平均电流选择器件并留出裕量。",
+          "importance": 2,
+          "difficulty": 1,
+          "weight": 4.9,
+          "minutes": 35,
+          "prereqs": [
+            "晶闸管的导通与关断条件"
+          ]
+        },
+        {
+          "chapter": "第1章 电力电子器件",
+          "title": "全控型器件与驱动要求",
+          "summary": "能比较GTO、GTR、MOSFET与IGBT在驱动功率、开关速度和容量上的差别，判断应选何种器件。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5.3,
+          "minutes": 45,
+          "prereqs": []
+        },
+        {
+          "chapter": "第2章 整流电路",
+          "title": "单相半波可控整流电路",
+          "summary": "能画出不同控制角下的输出电压波形，写出平均值表达式，说明电阻负载与阻感负载时波形的差别。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 6.3,
+          "minutes": 55,
+          "prereqs": [
+            "晶闸管的导通与关断条件"
+          ]
+        },
+        {
+          "chapter": "第2章 整流电路",
+          "title": "单相桥式全控整流电路",
+          "summary": "能按触发脉冲分配说明四只晶闸管的导通顺序，计算输出电压平均值并判断失控与逆变发生的条件。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 7.3,
+          "minutes": 70,
+          "prereqs": [
+            "单相半波可控整流电路"
+          ]
+        },
+        {
+          "chapter": "第2章 整流电路",
+          "title": "三相半波与三相桥式整流",
+          "summary": "能确定自然换相点与移相范围，写出三相桥式电路输出电压平均值表达式，说明共阴共阳组的配合。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 7.7,
+          "minutes": 80,
+          "prereqs": [
+            "单相桥式全控整流电路"
+          ]
+        },
+        {
+          "chapter": "第2章 整流电路",
+          "title": "整流电路的谐波与功率因数",
+          "summary": "能说明整流电路从电网取用非正弦电流的后果，判断基波因数与功率因数随控制角变化的趋势。",
+          "importance": 2,
+          "difficulty": 3,
+          "weight": 5.8,
+          "minutes": 60,
+          "prereqs": [
+            "三相半波与三相桥式整流"
+          ]
+        },
+        {
+          "chapter": "第3章 逆变电路",
+          "title": "有源逆变与逆变失败",
+          "summary": "能说出实现有源逆变的条件，说明逆变角过小导致逆变失败的原因以及最小逆变角由哪几部分组成。",
+          "importance": 2,
+          "difficulty": 3,
+          "weight": 5.8,
+          "minutes": 60,
+          "prereqs": [
+            "三相半波与三相桥式整流"
+          ]
+        },
+        {
+          "chapter": "第3章 逆变电路",
+          "title": "电压型逆变电路的工作过程",
+          "summary": "能说明电压型逆变器各开关管的导通时序，画出一周期内负载电压波形并判断输出相电压的台阶数。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 6.8,
+          "minutes": 70,
+          "prereqs": []
+        },
+        {
+          "chapter": "第3章 逆变电路",
+          "title": "电流型逆变电路的特点",
+          "summary": "能比较电流型与电压型逆变器在储能元件、输出波形和换流方式上的差别，判断各自适用的负载。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 4.4,
+          "minutes": 40,
+          "prereqs": [
+            "电压型逆变电路的工作过程"
+          ]
+        },
+        {
+          "chapter": "第4章 直流直流变换电路",
+          "title": "降压与升压斩波电路",
+          "summary": "能按开关管通断两阶段列写电感的伏秒平衡关系，导出输出电压与占空比的关系并判断电流是否连续。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 7.3,
+          "minutes": 70,
+          "prereqs": []
+        },
+        {
+          "chapter": "第4章 直流直流变换电路",
+          "title": "升降压斩波与桥式变换",
+          "summary": "能分析升降压电路输出电压极性与占空比的关系，说明桥式可逆斩波实现能量双向流动的方式。",
+          "importance": 1,
+          "difficulty": 3,
+          "weight": 4.9,
+          "minutes": 55,
+          "prereqs": [
+            "降压与升压斩波电路"
+          ]
+        },
+        {
+          "chapter": "第5章 交流交流变换电路",
+          "title": "交流调压与相控方式",
+          "summary": "能说明晶闸管交流调压的通断控制与相控方式，判断电阻负载与感性负载下输出电压有效值的变化。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5.3,
+          "minutes": 50,
+          "prereqs": [
+            "晶闸管的导通与关断条件"
+          ]
+        },
+        {
+          "chapter": "第5章 交流交流变换电路",
+          "title": "交交变频的基本原理",
+          "summary": "能说明交交变频由两组反并联整流器交替工作的原理，判断输出频率上限受电网频率限制的原因。",
+          "importance": 1,
+          "difficulty": 2,
+          "weight": 4.4,
+          "minutes": 60,
+          "prereqs": [
+            "交流调压与相控方式"
+          ]
+        },
+        {
+          "chapter": "第6章 PWM控制技术",
+          "title": "PWM控制的基本原理",
+          "summary": "能说明冲量等效原理，按载波与调制波比较得到脉冲序列，判断调制度变化时输出脉冲宽度的变化。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 6.8,
+          "minutes": 60,
+          "prereqs": []
+        },
+        {
+          "chapter": "第6章 PWM控制技术",
+          "title": "PWM逆变电路的调制方式",
+          "summary": "能比较单极性与双极性调制、同步与异步调制的优缺点，说明载波比选择对谐波分布的影响。",
+          "importance": 2,
+          "difficulty": 3,
+          "weight": 5.8,
+          "minutes": 60,
+          "prereqs": [
+            "PWM控制的基本原理"
+          ]
+        },
+        {
+          "chapter": "第7章 电力电子装置与软开关",
+          "title": "软开关与缓冲电路的作用",
+          "summary": "能说明硬开关过程中电压电流重叠造成的损耗，判断零电压与零电流开关分别需要何种谐振条件。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 4.4,
+          "minutes": 40,
+          "prereqs": [
+            "全控型器件与驱动要求"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "电气控制与可编程控制器应用技术",
+      "points": [
+        {
+          "chapter": "第1章 常用低压电器",
+          "title": "接触器与继电器的区别",
+          "summary": "能比较接触器与继电器在触点容量、驱动方式和用途上的差别，按被控对象的电流等级选出合适电器。",
+          "importance": 2,
+          "difficulty": 1,
+          "weight": 4.8,
+          "minutes": 30,
+          "prereqs": []
+        },
+        {
+          "chapter": "第1章 常用低压电器",
+          "title": "低压电器的图形与文字符号",
+          "summary": "能按国家标准画出刀开关、熔断器、热继电器、按钮的图形符号并标注文字符号，读懂电气原理图。",
+          "importance": 2,
+          "difficulty": 1,
+          "weight": 4.3,
+          "minutes": 30,
+          "prereqs": []
+        },
+        {
+          "chapter": "第1章 常用低压电器",
+          "title": "熔断器与热继电器的保护",
+          "summary": "能按电动机额定电流选择熔体额定电流与热元件整定值，说明短路保护与过载保护不能互相替代的原因。",
+          "importance": 1,
+          "difficulty": 2,
+          "weight": 4.8,
+          "minutes": 40,
+          "prereqs": [
+            "接触器与继电器的区别"
+          ]
+        },
+        {
+          "chapter": "第2章 电气控制线路的基本环节",
+          "title": "点动与自锁控制线路",
+          "summary": "能画出点动与连续运转的控制线路，说明自锁触点与停止按钮的接线位置以及失压保护如何实现。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 6.2,
+          "minutes": 50,
+          "prereqs": [
+            "低压电器的图形与文字符号"
+          ]
+        },
+        {
+          "chapter": "第2章 电气控制线路的基本环节",
+          "title": "正反转与互锁控制",
+          "summary": "能画出双重互锁的正反转线路，判断触点互锁与按钮互锁各自防止何种误操作以及可能出现的短路路径。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 6.6,
+          "minutes": 55,
+          "prereqs": [
+            "点动与自锁控制线路"
+          ]
+        },
+        {
+          "chapter": "第2章 电气控制线路的基本环节",
+          "title": "顺序起动与多地控制",
+          "summary": "能按工艺要求设计两台电动机顺序起动与停止的线路，说明多地控制中起动按钮并联、停止按钮串联的原因。",
+          "importance": 2,
+          "difficulty": 1,
+          "weight": 4.8,
+          "minutes": 40,
+          "prereqs": [
+            "正反转与互锁控制"
+          ]
+        },
+        {
+          "chapter": "第2章 电气控制线路的基本环节",
+          "title": "行程控制与自动往返",
+          "summary": "能利用行程开关实现工作台自动往返，判断限位保护触点接常开还是常闭以及越程后线路的动作。",
+          "importance": 2,
+          "difficulty": 3,
+          "weight": 5.3,
+          "minutes": 55,
+          "prereqs": [
+            "正反转与互锁控制"
+          ]
+        },
+        {
+          "chapter": "第3章 典型生产机械的电气控制",
+          "title": "车床电气控制线路分析",
+          "summary": "能按主电路与控制电路分区读图，说明主轴电动机、冷却泵与快速移动电动机的起动条件与保护环节。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 5.3,
+          "minutes": 40,
+          "prereqs": [
+            "正反转与互锁控制"
+          ]
+        },
+        {
+          "chapter": "第3章 典型生产机械的电气控制",
+          "title": "电气原理图的设计方法",
+          "summary": "能按主电路、控制电路、保护与信号电路的分块顺序设计线路，检查触点竞争与线圈电压等级是否合理。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 6.2,
+          "minutes": 60,
+          "prereqs": [
+            "车床电气控制线路分析"
+          ]
+        },
+        {
+          "chapter": "第4章 可编程控制器的结构与工作原理",
+          "title": "PLC的循环扫描工作方式",
+          "summary": "能说明输入采样、程序执行、输出刷新三个阶段，解释输入输出滞后现象以及扫描周期对响应速度的影响。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 6.7,
+          "minutes": 50,
+          "prereqs": []
+        },
+        {
+          "chapter": "第4章 可编程控制器的结构与工作原理",
+          "title": "PLC的输入输出模块与接线",
+          "summary": "能区分源型与漏型输入接线，说明继电器输出与晶体管输出的负载能力差别，判断选型是否合适。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 4.8,
+          "minutes": 45,
+          "prereqs": [
+            "PLC的循环扫描工作方式"
+          ]
+        },
+        {
+          "chapter": "第5章 PLC的基本指令与程序设计",
+          "title": "梯形图的编程规则",
+          "summary": "能把电气原理图改画为梯形图，说明触点串并联与线圈位置的规定，避免双线圈输出与触点画错位置。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 6.2,
+          "minutes": 50,
+          "prereqs": [
+            "PLC的循环扫描工作方式"
+          ]
+        },
+        {
+          "chapter": "第5章 PLC的基本指令与程序设计",
+          "title": "定时器与计数器的使用",
+          "summary": "能按分辨率选择定时器编号并设定时间常数，说明计数器的复位条件，用两者配合实现延时与计数控制。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 6.7,
+          "minutes": 60,
+          "prereqs": [
+            "梯形图的编程规则"
+          ]
+        },
+        {
+          "chapter": "第5章 PLC的基本指令与程序设计",
+          "title": "边沿指令与移位寄存器",
+          "summary": "能用上升沿指令避免按钮长按造成重复触发，用移位寄存器实现顺序动作与单按钮起停控制功能。",
+          "importance": 2,
+          "difficulty": 3,
+          "weight": 5.3,
+          "minutes": 55,
+          "prereqs": [
+            "定时器与计数器的使用"
+          ]
+        },
+        {
+          "chapter": "第5章 PLC的基本指令与程序设计",
+          "title": "顺序控制与状态转移编程",
+          "summary": "能按工艺流程划分步与转换条件，用步进指令或置位复位法编写状态转移程序并处理步间互锁。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 6.7,
+          "minutes": 65,
+          "prereqs": [
+            "定时器与计数器的使用"
+          ]
+        },
+        {
+          "chapter": "第6章 PLC控制系统的设计与调试",
+          "title": "模拟量模块与数据标定",
+          "summary": "能按模拟量范围与数字量位数换算工程值，说明标定公式中各量的含义并处理超限报警的输出。",
+          "importance": 2,
+          "difficulty": 3,
+          "weight": 5.7,
+          "minutes": 55,
+          "prereqs": [
+            "PLC的输入输出模块与接线"
+          ]
+        },
+        {
+          "chapter": "第6章 PLC控制系统的设计与调试",
+          "title": "程序调试与故障诊断",
+          "summary": "能用强制、监控与单步运行定位故障，按输入输出状态表判断问题出在外部接线还是程序逻辑。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 5.3,
+          "minutes": 40,
+          "prereqs": [
+            "梯形图的编程规则"
+          ]
+        },
+        {
+          "chapter": "第7章 PLC的通信与工程应用",
+          "title": "PLC通信与网络组态",
+          "summary": "能说出串口与以太网通信在速率和距离上的差别，说明主从站地址、波特率与数据帧格式的配置项。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 4.3,
+          "minutes": 35,
+          "prereqs": [
+            "PLC的输入输出模块与接线"
+          ]
+        }
+      ]
+    }
+  ]
+}
