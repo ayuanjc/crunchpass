@@ -13,6 +13,7 @@ export interface PackResult {
   materials: Material[];
   chunks: Chunk[];
   questions: Question[];
+  points?: KnowledgePoint[]; // 课程包自带的精标考点图谱（有则跳过 AI 梳理）
 }
 
 // 兼容常见课堂平台的题型编号：1 单选 / 2 多选 / 3 投票(跳过) / 4 填空 / 5 主观 / 6 判断
@@ -22,6 +23,7 @@ interface RawPack {
   format?: string;
   course?: { name?: string; description?: string; examDate?: string; progress?: string };
   materials?: { name?: string; pages?: { page?: number; text?: string }[]; text?: string }[];
+  points?: { chapter?: string; title?: string; summary?: string; importance?: number; difficulty?: number; weight?: number; minutes?: number; prereqs?: string[] }[];
   questions?: { type?: string | number; problemType?: number; stem?: string; options?: (string | { key?: string; value?: string; text?: string })[]; answer?: string | string[]; explanation?: string; source?: string }[];
 }
 
@@ -55,7 +57,30 @@ export function parsePack(text: string): PackResult {
     if (nq) questions.push({ ...nq, source: q.source || '校本真题' });
   }
 
+  let points: KnowledgePoint[] | undefined;
+  if (j.points?.length) {
+    const raw = j.points.filter((p) => p.title);
+    const ids = raw.map(() => uid('p_'));
+    const byTitle = new Map(raw.map((p, i) => [String(p.title), ids[i]]));
+    const sum = raw.reduce((s, p) => s + (Number(p.weight) || 0), 0);
+    const l = (x: unknown): 1 | 2 | 3 => ([1, 2, 3].includes(Number(x)) ? (Number(x) as 1 | 2 | 3) : 2);
+    points = raw.map((p, i) => ({
+      id: ids[i],
+      chapter: String(p.chapter || '未分章'),
+      title: String(p.title),
+      summary: String(p.summary || ''),
+      importance: l(p.importance),
+      difficulty: l(p.difficulty),
+      weight: sum ? Math.round(((Number(p.weight) || 0) / sum) * 1000) / 10 : Math.round(1000 / raw.length) / 10,
+      cost: Number(p.minutes) > 0 ? Math.round(Number(p.minutes)) : undefined,
+      prereqs: (p.prereqs || []).map((t) => byTitle.get(String(t))).filter((x): x is string => !!x),
+      mastery: null,
+      attempts: 0,
+    }));
+  }
+
   return {
+    points,
     name,
     description: String(j.course?.description || ''),
     examDate: /^\d{4}-\d{2}-\d{2}$/.test(j.course?.examDate || '') ? j.course!.examDate : undefined,

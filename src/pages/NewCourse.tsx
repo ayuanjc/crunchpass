@@ -52,7 +52,7 @@ export default function NewCourse() {
       }
       setStep(files.length ? 'AI 正在阅读资料、梳理考点（约 30～60 秒）…' : 'AI 正在按常见教学大纲梳理考点…');
       const fullDesc = [desc.trim(), pack?.progressNote ? '课程进度：' + pack.progressNote : ''].filter(Boolean).join('\n');
-      const points = await genOutline(getSettings(), { name: name.trim(), description: fullDesc }, chunks);
+      const points = pack?.points?.length ? pack.points : await genOutline(getSettings(), { name: name.trim(), description: fullDesc }, chunks);
       const course: Course = {
         id,
         name: name.trim(),
@@ -97,7 +97,7 @@ export default function NewCourse() {
         </div>
         {pack && (
           <div className="ok">
-            已读取课程包「{pack.name}」：{pack.materials.length} 份课件（{pack.chunks.length} 个片段）、{pack.questions.length} 道校本真题{pack.progressNote ? `，进度：${pack.progressNote}` : ''}。真题会用来锚定 AI 的出题风格。
+            已读取课程包「{pack.name}」：{pack.points?.length ? `${pack.points.length} 个精标考点、` : ''}{pack.materials.length} 份课件（{pack.chunks.length} 个片段）、{pack.questions.length} 道校本真题{pack.progressNote ? `，进度：${pack.progressNote}` : ''}。真题会用来锚定 AI 的出题风格。
           </div>
         )}
       </section>

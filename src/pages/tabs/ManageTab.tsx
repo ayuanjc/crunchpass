@@ -5,6 +5,7 @@ import { genOutline } from '../../lib/ai';
 import { ACCEPT, parseFile } from '../../lib/materials';
 import { deleteCourse, exportCourse, getSettings, setChunks as persistChunks, updateCourse } from '../../lib/store';
 import { errMsg } from '../../lib/util';
+import { pointsFromCsv, pointsToCsv } from '../../lib/pointsCsv';
 
 export default function ManageTab({ course, chunks, setChunks }: TabProps) {
   const [busy, setBusy] = useState('');
@@ -90,6 +91,43 @@ export default function ManageTab({ course, chunks, setChunks }: TabProps) {
           <button className="btn" onClick={reOutline} disabled={!!busy}>重新梳理考点</button>
           <button className="btn" onClick={() => exportCourse(course)}>导出课程备份</button>
           <button className="btn danger" onClick={async () => { if (confirm(`删除课程「${course.name}」及其全部数据？此操作无法撤销。`)) { await deleteCourse(course.id); navigate('/'); } }}>删除课程</button>
+        </div>
+        <hr />
+        <b>考点表（人工校对用）</b>
+        <p className="muted small">导出成 CSV，用 Excel 校对章节、占分、学习分钟和前置依赖后再导回来。导回时同名考点的掌握度会保留；复习计划需要重新生成。</p>
+        <div className="row wrap">
+          <button
+            className="btn"
+            onClick={() => {
+              const a = document.createElement('a');
+              a.href = URL.createObjectURL(new Blob([pointsToCsv(course.points)], { type: 'text/csv;charset=utf-8' }));
+              a.download = `${course.name}-考点表.csv`;
+              a.click();
+            }}
+          >
+            导出考点表
+          </button>
+          <label className="btn">
+            导入校对后的考点表
+            <input
+              type="file"
+              accept=".csv,.txt"
+              hidden
+              onChange={async (e) => {
+                const f = e.target.files?.[0];
+                if (!f) return;
+                setErr('');
+                try {
+                  const points = pointsFromCsv(await f.text(), course.points);
+                  if (!confirm(`读到 ${points.length} 个考点，替换当前的 ${course.points.length} 个？`)) return;
+                  await updateCourse(course.id, (c) => ({ ...c, points, plan: undefined }));
+                } catch (er) {
+                  setErr('考点表导入失败：' + errMsg(er));
+                }
+                e.target.value = '';
+              }}
+            />
+          </label>
         </div>
         <p className="muted small">课程备份是一个 .json 文件，可以在另一台电脑或网页版里「导入课程备份」，也可以发给同学共享考点和题目。</p>
       </section>
