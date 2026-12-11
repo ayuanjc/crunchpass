@@ -112,6 +112,19 @@ for (const txt of [...vs, fallback, l1, l2, l3, l4]) {
   }
 }
 chk('图解可渲染', badRender.length === 0, badRender.length ? badRender.join(' | ') : blocks + ' 个图解块都能出图');
+// 讲义的图不能全组共用：36 个考点各生成一次，取「## 图解」后第一张图，要求两两不同
+{
+  const seen = new Map<string, string>();
+  const dup: string[] = [];
+  for (const row of OUTLINE) {
+    const txt = lessonFor(String(row[0]), String(row[1]), String(row[2]));
+    const mm = txt.match(/## 图解\n```diagram\n([\s\S]*?)\n```/);
+    const key = mm ? mm[1] : '(无图解)';
+    if (seen.has(key)) dup.push(`${row[1]} 与 ${seen.get(key)} 相同`);
+    else seen.set(key, String(row[1]));
+  }
+  chk('讲义图解随考点变', dup.length === 0, dup.length ? dup.slice(0, 2).join(' | ') : `${seen.size} 个考点各有各的图`);
+}
 
 // 演示判分：按参考答案的要点重合度
 {

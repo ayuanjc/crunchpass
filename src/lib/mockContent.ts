@@ -246,9 +246,32 @@ const TPL: Record<LessonGroup, (title: string) => string> = {
   basic: L_BASIC,
 };
 
+// 考点专属的「解题主线」图：节点文字直接来自这个考点的摘要，所以每个考点各不相同。
+// 组模板里那张图讲的是这一类题的整体结构，两张图并存——先看自己的主线，再看同类结构。
+// 每一类题的通用解法步骤：拼在考点摘要后面，让图有多步而不是一个标题加一句话
+const GROUP_STEPS: Record<LessonGroup, string[]> = {
+  basic: ['写出基本语句执行了几次', '只保留最高阶项', '用 O 记号写结论'],
+  linear: ['先定结构：顺序存储还是链式存储', '写出插入或删除时的指针/下标变化', '检查空表、表头、表尾这些边界'],
+  tree: ['先画一棵三五个结点的小样例', '按定义推一步，在样例上验证', '把结论推广到 n 的一般情况'],
+  search: ['写出查找或排序的判定过程', '数清比较次数', '代入公式算 ASL 或复杂度'],
+};
+
+function ownDiagram(chapter: string, title: string, summary: string): string {
+  const body = summary || `掌握「${title}」的定义、做法与适用条件`;
+  const steps = [body, ...GROUP_STEPS[groupOfChapter(chapter)]];
+  const cut = (s: string) => (s.length > 24 ? s.slice(0, 24) + '…' : s);
+  const nodes = [{ id: 'q', label: cut(title), shape: 'round' }, ...steps.map((p, i) => ({ id: 's' + i, label: cut(p) }))];
+  const edges = steps.map((_, i) => ({ from: i === 0 ? 'q' : 's' + (i - 1), to: 's' + i }));
+  return ['```diagram', JSON.stringify({ type: 'flow', title: title + '：解题主线', direction: 'TD', nodes, edges }), '```'].join('\n');
+}
+
 // chapter 形如「第5章 树和二叉树」，title 是考点名；两者都由 mock.ts 从提示词里正则提取
-export function lessonFor(chapter: string, title: string): string {
-  return TPL[groupOfChapter(chapter)](title);
+// summary 用来生成专属图；缺省时退回只有组模板图的老行为
+export function lessonFor(chapter: string, title: string, summary = ''): string {
+  const body = TPL[groupOfChapter(chapter)](title);
+  const own = ownDiagram(chapter, title, summary);
+  if (!own) return body;
+  return body.replace('## 图解\n', '## 图解\n' + own + '\n\n**这一类题的整体结构**\n');
 }
 // ── 图解素材：按用户输入的主题关键词匹配，匹配不到时给出说明卡 ──
 const V_DIJKSTRA = [

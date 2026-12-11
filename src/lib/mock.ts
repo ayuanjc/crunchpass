@@ -206,7 +206,11 @@ export function mockRespond(task: string, messages: ChatMessage[]): string {
     case 'lesson': {
       // 讲义按章节分组：同一套里线性结构/树与图/查找排序/算法基础的例子完全不同
       const m = user.match(/考点：([^/]*)\/\s*(.+)/);
-      return lessonFor((m?.[1] || '').trim(), (m?.[2] || '本考点').trim());
+      const chapter = (m?.[1] || '').trim();
+      const title = (m?.[2] || '本考点').trim();
+      // 带上这个考点的摘要，讲义里会据此生成一张专属主线图
+      const row = OUTLINE.find((r) => r[1] === title);
+      return lessonFor(chapter, title, row ? String(row[2]) : '');
     }
     case 'grade': {
       // 演示评分：提示词里每题都带「参考答案」和「学生作答」，按要点重合度给分（不调用模型）
