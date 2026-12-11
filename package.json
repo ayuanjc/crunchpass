@@ -22,7 +22,8 @@
     "catalog": "node scripts/extract-catalog.mjs",
     "briefs": "node scripts/make-briefs.mjs",
     "merge": "node scripts/merge-syllabus.mjs",
-    "merge:check": "node scripts/merge-syllabus.mjs --check"
+    "merge:check": "node scripts/merge-syllabus.mjs --check",
+    "report": "node scripts/syllabus-report.mjs"
   },
   "build": {
     "appId": "online.ayuanjc.crunchpass",

@@ -14,6 +14,8 @@ export interface PackResult {
   chunks: Chunk[];
   questions: Question[];
   points?: KnowledgePoint[]; // 课程包自带的精标考点图谱（有则跳过 AI 梳理）
+  /** 超过上限被丢弃的数量：整包不失败，但必须告诉用户丢了什么 */
+  truncated?: { pages: number; chunks: number };
 }
 
 // 兼容常见课堂平台的题型编号：1 单选 / 2 多选 / 3 投票(跳过) / 4 填空 / 5 主观 / 6 判断
@@ -24,6 +26,8 @@ const MAX_MATERIALS = 200;
 const MAX_PAGES = 2000;
 const MAX_QUESTIONS = 5000;
 const MAX_POINTS = 1000;
+// 生成的检索块上限：6000 块约等于 20 份讲义，再多只会把浏览器内存压垮
+const MAX_CHUNKS = 6000;
 
 interface RawPack {
   format?: string;
@@ -33,7 +37,7 @@ interface RawPack {
   questions?: { type?: string | number; problemType?: number; stem?: string; options?: (string | { key?: string; value?: string; text?: string })[]; answer?: string | string[]; explanation?: string; source?: string }[];
 }
 
-export function parsePack(text: string): PackResult {
+export async function parsePack(text: string): Promise<PackResult> {
   if (text.length > PACK_MAX_CHARS) throw new Error('课程包超过 40MB，请拆分后再导入');
   let j: RawPack;
   try {
@@ -51,10 +55,15 @@ export function parsePack(text: string): PackResult {
 
   const materials: Material[] = [];
   const chunks: Chunk[] = [];
+  let built = 0;
+  let dropped = 0;
+  let pageDropped = 0;
   for (const m of j.materials || []) {
     const id = uid('m_');
     const mname = String(m.name || '课件');
-    const pages = m.pages?.length ? m.pages.slice(0, MAX_PAGES) : [{ text: m.text || '' }];
+    const total = m.pages?.length || 0;
+    if (total > MAX_PAGES) pageDropped += total - MAX_PAGES;
+    const pages = total ? m.pages!.slice(0, MAX_PAGES) : [{ text: m.text || '' }];
     let chars = 0;
     let idx = 0;
     for (const p of pages) {
@@ -62,7 +71,12 @@ export function parsePack(text: string): PackResult {
       chars += t.length;
       const page = typeof p.page === 'number' && Number.isFinite(p.page) ? p.page : undefined;
       // index 在每份资料内从 0 开始，与 materials.ts 保持一致
-      for (const piece of chunkText(t)) chunks.push({ id: uid('c_'), materialId: id, materialName: mname, index: idx++, page, text: piece });
+      for (const piece of chunkText(t)) {
+        if (chunks.length >= MAX_CHUNKS) { dropped += 1; continue; }
+        chunks.push({ id: uid('c_'), materialId: id, materialName: mname, index: idx++, page, text: piece });
+        // 每 200 块让出一次主线程，否则几千块会把界面卡成「未响应」
+        if (++built % 200 === 0) await new Promise((r) => setTimeout(r, 0));
+      }
     }
     if (chars) materials.push({ id, name: mname, size: chars * 3, chars, addedAt: Date.now() });
   }
@@ -124,6 +138,7 @@ export function parsePack(text: string): PackResult {
     materials,
     chunks,
     questions,
+    truncated: dropped || pageDropped ? { pages: pageDropped, chunks: dropped } : undefined,
   };
 }
 

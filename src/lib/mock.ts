@@ -1,5 +1,9 @@
 // 演示模式：不调用任何接口，返回内置的「数据结构」示例内容，便于路演展示和离线体验
 import type { ChatMessage } from './llm';
+import { lessonFor, visualFor } from './mockContent';
+
+// 演示模式是否把最后一题标成「答案存疑」：路演用 false，想演示自校验功能时改 true
+const DEMO_FLAG_ONE = false;
 
 export const OUTLINE: [string, string, string, number, number, number, number[]][] = [
   ['第1章 绪论', '时间复杂度分析', '会用大 O 记号分析循环与递归的时间复杂度', 3, 2, 6, []],
@@ -192,61 +196,6 @@ function questions(user: string) {
   return JSON.stringify({ questions: out });
 }
 
-const LESSON = (title: string) => `## 一句话抓住它
-**${title}** 是考试的高频考点：先弄懂"为什么"，再练会"怎么算"，最后记住"哪里容易错"。
-
-## 核心内容
-| 要点 | 说明 |
-|---|---|
-| 定义 | 演示模式下的示例讲义，接入真实模型后会依据你的课程资料生成 |
-| 关键公式 | 例如二叉树性质 $n_0 = n_2 + 1$ |
-| 复杂度 | 典型操作的时间复杂度 $O(n\\log n)$ |
-
-## 图解
-\`\`\`diagram
-{"type":"flow","title":"计算题的通用解题流程","direction":"TD","nodes":[{"id":"a","label":"读题：找已知条件"},{"id":"b","label":"属于哪类题型？","shape":"diamond"},{"id":"c","label":"回到定义逐条比对"},{"id":"d","label":"按算法步骤画表格"},{"id":"e","label":"写出每步中间结果"},{"id":"f","label":"检查易错点"},{"id":"g","label":"写答案并验算","shape":"round"}],"edges":[{"from":"a","to":"b"},{"from":"b","to":"c","label":"概念判断"},{"from":"b","to":"d","label":"计算模拟"},{"from":"d","to":"e"},{"from":"c","to":"f"},{"from":"e","to":"f"},{"from":"f","to":"g"}]}
-\`\`\`
-
-## 典型例题
-**例** 一棵二叉树有 10 个度为 2 的结点，求叶子结点数。
-
-**解**：由 $n_0 = n_2 + 1$，得 $n_0 = 11$。
-
-## 易错点
-- 把"结点数"和"边数"弄混：$n$ 个结点的树有 $n-1$ 条边。
-- 模拟算法时跳步，导致中间状态出错。
-
-## 考前速记
-1. 先定义、后公式、再例题。
-2. 计算题一定画表格逐步模拟。
-3. 选择题用排除法，先排除绝对化表述。`;
-
-const VISUAL = `## 主图：一个带权有向图
-\`\`\`diagram
-{"type":"graph","title":"从 A 出发求最短路径","directed":true,"nodes":[{"id":"A","label":"A 起点"},{"id":"B","label":"B"},{"id":"C","label":"C"},{"id":"D","label":"D"},{"id":"E","label":"E 终点"}],"edges":[{"from":"A","to":"B","label":"4"},{"from":"A","to":"C","label":"1"},{"from":"C","to":"B","label":"2"},{"from":"B","to":"D","label":"5"},{"from":"C","to":"D","label":"8"},{"from":"D","to":"E","label":"3"}]}
-\`\`\`
-
-**要点**
-1. Dijkstra 每轮从「未确定」的顶点里选出距离最小的，把它标为「已确定」。
-2. 用新确定的顶点去「松弛」邻居：若 dist[u] + w < dist[v]，就更新 dist[v]。
-3. 本图中 A→C→B 的距离 3 比直接 A→B 的 4 更短，这就是松弛的作用。
-4. 不能处理负权边。
-
-## 辅助图：算法步骤
-\`\`\`diagram
-{"type":"steps","steps":[{"title":"初始化","detail":"dist[起点]=0，其余为 ∞"},{"title":"选点","detail":"未确定顶点中 dist 最小的 u"},{"title":"标记","detail":"把 u 加入已确定集合"},{"title":"松弛","detail":"更新 u 的所有邻接点"},{"title":"重复","detail":"直到所有顶点都已确定"}]}
-\`\`\`
-
-## 曲线：为什么 O(n²) 在大图上吃不消
-\`\`\`diagram
-{"type":"chart","title":"不同复杂度的增长","xLabel":"顶点数 n","yLabel":"运算次数","x":[2,4,8,16,32],"series":[{"name":"n log n","values":[2,8,24,64,160]},{"name":"n²","values":[4,16,64,256,1024]}]}
-\`\`\`
-
-## 对比：Dijkstra 与 Floyd
-\`\`\`diagram
-{"type":"compare","columns":["Dijkstra","Floyd"],"rows":[{"label":"解决问题","cells":["单源最短路径","任意两点最短路径"]},{"label":"时间复杂度","cells":["O(n²)","O(n³)"]},{"label":"负权边","cells":["不支持","支持（无负环）"]}]}
-\`\`\``;
-
 export function mockRespond(task: string, messages: ChatMessage[]): string {
   const user = messages.filter((m) => m.role === 'user').pop()?.content || '';
   switch (task) {
@@ -255,27 +204,43 @@ export function mockRespond(task: string, messages: ChatMessage[]): string {
     case 'questions':
       return questions(user);
     case 'lesson': {
-      const t = user.match(/考点：[^/]*\/\s*(.+)/)?.[1]?.trim() || '本考点';
-      return LESSON(t);
+      // 讲义按章节分组：同一套里线性结构/树与图/查找排序/算法基础的例子完全不同
+      const m = user.match(/考点：([^/]*)\/\s*(.+)/);
+      return lessonFor((m?.[1] || '').trim(), (m?.[2] || '本考点').trim());
     }
     case 'grade': {
-      const n = (user.match(/^#\d+/gm) || []).length;
-      // 演示评分：按每段作答的长度给 0.3–0.9 的确定性分布，避免所有题一律 0.6 看不出差别
+      // 演示评分只看作答自身（拿不到参考答案，做不了内容比对）：结构 0.30 / 术语 0.25 / 计算痕迹 0.25 / 篇幅 0.20
+      const TERMS = ['定义', '性质', '复杂度', '时间', '空间', '结点', '指针', '队列', '栈', '哈希', '散列', '冲突', '排序', '遍历', '递归', '权值', '路径', 'ASL', 'O(n', 'log', '公式', '定理', '算法', '步骤'];
       const blocks = user.split(/^#\d+/m).slice(1);
       return JSON.stringify({
-        results: Array.from({ length: n }, (_, i) => {
-          const len = (blocks[i] || '').trim().length;
-          const score = len === 0 ? 0 : Math.min(0.9, 0.3 + ((len % 7) * 0.1));
-          return { i, score: Math.round(score * 10) / 10, feedback: len === 0 ? '这道题没有作答。' : '要点基本正确，但步骤不够完整（演示模式评分）。' };
+        results: blocks.map((raw, i) => {
+          const txt = raw.trim();
+          if (!txt) return { i, score: 0, feedback: '这道题没有作答。' };
+          const steps = (txt.match(/(^|\n)\s*(\d+[.、)]|第[一二三四五六七八九十]+步|[①②③④⑤])/g) || []).length;
+          const hit = TERMS.filter((w) => txt.includes(w)).length;
+          const calc = /[=＝]|\d+\s*[+\-*/×÷]\s*\d+|O\(/.test(txt);
+          const score = Math.round(Math.min(0.95,
+            Math.min(1, steps / 3) * 0.30 + Math.min(1, hit / 6) * 0.25 + (calc ? 0.25 : 0) + Math.min(1, txt.length / 60) * 0.20,
+          ) * 100) / 100;
+          const miss: string[] = [];
+          if (steps === 0) miss.push('分步编号');
+          if (hit < 3) miss.push('考点术语');
+          if (!calc) miss.push('计算过程');
+          if (txt.length < 60) miss.push('展开说明');
+          return {
+            i,
+            score,
+            feedback: (miss.length ? '已答出要点，但缺少：' + miss.join('、') : '结构完整、术语到位，给到满分档') + '（演示评分：按作答结构给分，不做内容比对）',
+          };
         }),
       });
     }
     case 'visual':
-      return VISUAL;
+      return visualFor(user);
     case 'verify': {
+      // 演示模式不做真实自校验：默认全部通过。想看「答案存疑」红标就把 DEMO_FLAG_ONE 改成 true
       const n = (user.match(/^#\d+/gm) || []).length;
-      // 演示：把最后一题标成「存疑」，展示答案自校验功能
-      return JSON.stringify({ answers: n ? [{ i: n - 1, answer: '?' }] : [] });
+      return JSON.stringify({ answers: DEMO_FLAG_ONE && n ? [{ i: n - 1, answer: '?' }] : [] });
     }
     case 'fixdiagram':
       return '{"type":"steps","steps":[{"title":"图已修复（演示）"}]}';

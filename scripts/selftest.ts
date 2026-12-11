@@ -1,6 +1,7 @@
 // 探针：验证 BKT 后验数值与 36 个考点是否都能从内置题库出题（不落 genericQ）
 import { OUTLINE, mockRespond } from '../src/lib/mock';
 import { bktPosterior } from '../src/lib/engine';
+import { groupOfChapter, lessonFor, visualFor } from '../src/lib/mockContent';
 
 const near = (a: number, b: number, eps = 0.02) => Math.abs(a - b) <= eps;
 const rows: string[] = [];
@@ -56,6 +57,44 @@ chk('真实卷面无占位题', fakeQ === 0, '请求 ' + asked + ' 道，真题 
 let badPre: string[] = [];
 OUTLINE.forEach(([c, t, , , , , pre], i) => pre.forEach((x) => { if (x < 0 || x >= OUTLINE.length || x === i) badPre.push(`${i}:${t}→${x}`); }));
 chk('前置索引合法', badPre.length === 0, badPre.join(', ') || '全部合法且不自指');
+
+// 5) 演示讲义按章节分组：四套必须互不相同，且六小节齐全
+const groups = ['第1章 绪论', '第3章 栈和队列', '第5章 树和二叉树', '第7章 查找'].map(groupOfChapter);
+chk('讲义分组', groups.join('/') === 'basic/linear/tree/search', groups.join('/'));
+const l1 = lessonFor('第1章 绪论', '时间复杂度');
+const l2 = lessonFor('第3章 栈和队列', '循环队列');
+const l3 = lessonFor('第5章 树和二叉树', '二叉树的遍历');
+const l4 = lessonFor('第7章 查找', '散列表');
+const uniqLesson = new Set([l1, l2, l3, l4]);
+chk('四套讲义互不相同', uniqLesson.size === 4, '不同讲义 ' + uniqLesson.size + ' 套');
+const secs = ['一句话抓住它', '核心内容', '图解', '典型例题', '易错点', '考前速记'];
+const badSec = [l1, l2, l3, l4].filter((x) => !secs.every((s) => x.includes(s))).length;
+chk('讲义六小节齐全', badSec === 0, badSec ? badSec + ' 套缺小节' : '四套都含 ' + secs.length + ' 个小节');
+chk('讲义带入考点名', l2.includes('循环队列') && l3.includes('二叉树的遍历'), l2.includes('循环队列') ? '标题已替换' : '标题未替换');
+
+// 6) 图解按主题分流，且每个 diagram 块都是合法 JSON
+const vs = [
+  visualFor('Dijkstra 最短路径怎么算'),
+  visualFor('散列表冲突怎么处理'),
+  visualFor('快速排序的划分过程'),
+  visualFor('栈和队列有什么区别'),
+  visualFor('二叉树先序遍历'),
+  visualFor('时间复杂度怎么算'),
+];
+chk('图解主题分流', new Set(vs).size === 6, '六个主题 → ' + new Set(vs).size + ' 种输出');
+const fallback = visualFor('完全无关的话题');
+chk('图解兜底卡', fallback.includes('演示模式只内置了这几个图解主题'), fallback.length + ' 字的兜底说明');
+const badJson: string[] = [];
+let blocks = 0;
+for (const txt of [...vs, fallback, l1, l2, l3, l4]) {
+  const re = /```diagram\n([\s\S]*?)\n```/g;
+  let m: RegExpExecArray | null;
+  while ((m = re.exec(txt))) {
+    blocks += 1;
+    try { JSON.parse(m[1]); } catch { badJson.push(m[1].slice(0, 40)); }
+  }
+}
+chk('图解 JSON 可解析', badJson.length === 0, badJson.length ? badJson.join(' | ') : blocks + ' 个图解块全部合法');
 
 console.log(rows.join('\n'));
 console.log(`\n结果：${fail === 0 ? '全部通过' : fail + ' 项失败'}`);

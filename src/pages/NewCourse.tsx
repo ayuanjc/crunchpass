@@ -88,8 +88,13 @@ export default function NewCourse() {
   const loadPack = async (f?: File) => {
     if (!f) return;
     setErr('');
+    // 40MB 是字符上限，中文 3 字节/字，文件本身超过 20MB 时 JSON.parse 会先吃掉几百 MB 内存
+    if (f.size > 20 * 1024 * 1024) return setErr('课程包文件超过 20MB，请拆分后再导入');
     try {
-      const p = parsePack(await f.text());
+      const p = await parsePack(await f.text());
+      if (p.truncated) {
+        setErr('已导入，但课程包偏大：丢掉 ' + p.truncated.chunks + ' 个文本块' + (p.truncated.pages ? '、' + p.truncated.pages + ' 页' : '') + '。要完整内容请拆成多个课程包。');
+      }
       setPack(p);
       setName(p.name);
       if (p.description) setDesc(p.description);
