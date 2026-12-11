@@ -1,0 +1,180 @@
+// 演示模式：不调用任何接口，返回内置的「数据结构」示例内容，便于路演展示和离线体验
+import type { ChatMessage } from './llm';
+
+export const OUTLINE: [string, string, string, number, number, number, number[]][] = [
+  ['第1章 绪论', '时间复杂度分析', '会用大 O 记号分析循环与递归的时间复杂度', 3, 2, 6, []],
+  ['第2章 线性表', '顺序表与链表的比较', '掌握两种存储结构的插入删除代价与适用场景', 3, 1, 5, [0]],
+  ['第2章 线性表', '单链表的插入与删除', '能写出带头结点单链表的插入、删除步骤', 3, 2, 8, [1]],
+  ['第3章 栈和队列', '栈的应用：表达式求值', '会用栈完成中缀转后缀并求值', 2, 2, 5, []],
+  ['第3章 栈和队列', '循环队列', '掌握队空、队满判断与元素个数公式', 3, 2, 5, [1]],
+  ['第5章 树和二叉树', '二叉树的性质', '掌握结点数、叶子数、深度之间的关系式', 3, 2, 7, []],
+  ['第5章 树和二叉树', '二叉树的遍历', '会由两种遍历序列还原二叉树', 3, 3, 9, [5]],
+  ['第5章 树和二叉树', '哈夫曼树与哈夫曼编码', '会构造哈夫曼树并计算带权路径长度 WPL', 3, 2, 8, [5]],
+  ['第6章 图', '图的存储结构', '掌握邻接矩阵与邻接表的空间复杂度和适用场景', 2, 1, 4, []],
+  ['第6章 图', '图的遍历 DFS 与 BFS', '能写出给定图的深度/广度优先序列', 3, 2, 7, [8]],
+  ['第6章 图', '最小生成树', '会用 Prim 与 Kruskal 算法求最小生成树', 3, 3, 7, [8]],
+  ['第6章 图', '最短路径 Dijkstra', '会手工模拟 Dijkstra 算法求单源最短路径', 3, 3, 8, [8]],
+  ['第7章 查找', '二分查找', '掌握二分查找过程与判定树的平均查找长度', 2, 2, 4, []],
+  ['第7章 查找', '散列表与冲突处理', '会用线性探测法构造散列表并计算 ASL', 3, 3, 3, []],
+  ['第8章 排序', '快速排序', '掌握一趟划分过程与时间复杂度', 3, 2, 6, [0]],
+  ['第8章 排序', '排序算法稳定性比较', '记住各类排序的稳定性和复杂度', 2, 1, 2, [14]],
+];
+
+// 零基础学会每个考点的估计分钟数（演示数据）
+export const MINUTES: Record<string, number> = {
+  时间复杂度分析: 40, 顺序表与链表的比较: 25, 单链表的插入与删除: 45, '栈的应用：表达式求值': 50, 循环队列: 35,
+  二叉树的性质: 35, 二叉树的遍历: 70, 哈夫曼树与哈夫曼编码: 50, 图的存储结构: 30, '图的遍历 DFS 与 BFS': 55,
+  最小生成树: 70, '最短路径 Dijkstra': 80, 二分查找: 40, 散列表与冲突处理: 90, 快速排序: 50, 排序算法稳定性比较: 30,
+};
+
+type Bank = { type: string; stem: string; options?: string[]; answer: string; explanation: string }[];
+const BANK: Record<string, Bank> = {
+  时间复杂度分析: [
+    { type: 'single', stem: '下面程序段的时间复杂度是：for(i=1;i<n;i*=2) for(j=0;j<n;j++) x++;', options: ['O(n)', 'O(n log n)', 'O(n²)', 'O(log n)'], answer: 'B', explanation: '外层循环 i 每次翻倍，执行约 log₂n 次；内层每次执行 n 次，合计 O(n log n)。' },
+  ],
+  顺序表与链表的比较: [
+    { type: 'judge', stem: '在顺序表中按序号访问第 i 个元素的时间复杂度为 O(1)。', answer: '对', explanation: '顺序表支持随机存取，地址可直接计算：LOC(aᵢ)=LOC(a₁)+(i-1)×L。' },
+  ],
+  单链表的插入与删除: [
+    { type: 'single', stem: '在单链表中指针 p 所指结点之后插入结点 s，正确的语句序列是：', options: ['p->next=s; s->next=p->next;', 's->next=p->next; p->next=s;', 's->next=p; p->next=s;', 'p->next=s->next; s->next=p;'], answer: 'B', explanation: '必须先让 s 接上 p 的后继，再修改 p->next，顺序反了会丢失后继结点。' },
+  ],
+  循环队列: [
+    { type: 'fill', stem: '循环队列的容量为 MaxSize，队头指针 front、队尾指针 rear，则队列中元素个数为 ____。', answer: '(rear-front+MaxSize)%MaxSize', explanation: '加 MaxSize 再取模是为了处理 rear 绕回到 front 前面的情况。' },
+  ],
+  二叉树的性质: [
+    { type: 'single', stem: '一棵二叉树有 10 个度为 2 的结点，5 个度为 1 的结点，则叶子结点个数为：', options: ['9', '10', '11', '12'], answer: 'C', explanation: '二叉树性质 n₀ = n₂ + 1 = 10 + 1 = 11，与度为 1 的结点数无关。' },
+  ],
+  二叉树的遍历: [
+    { type: 'short', stem: '已知某二叉树的先序序列为 ABDECF，中序序列为 DBEAFC，请画出该二叉树并写出后序序列。', answer: '根为 A；左子树中序 DBE、先序 BDE，根 B，左 D 右 E；右子树中序 FC、先序 CF，根 C，左孩子 F。后序序列：DEBFCA。', explanation: '先序第一个是根，再在中序中定位根，划分左右子树，递归处理。' },
+  ],
+  哈夫曼树与哈夫曼编码: [
+    { type: 'fill', stem: '权值为 {2, 3, 4, 7} 的四个叶子结点构造哈夫曼树，其带权路径长度 WPL = ____。', answer: '30', explanation: '先合并 2+3=5，再合并 4+5=9，最后 7+9=16。深度：7 为 1，4 为 2，2 和 3 为 3。WPL = 7×1 + 4×2 + 2×3 + 3×3 = 30。' },
+  ],
+  '图的遍历 DFS 与 BFS': [
+    { type: 'multi', stem: '关于图的遍历，下列说法正确的有：', options: ['BFS 借助队列实现', 'DFS 可以用递归实现', '同一个图的 DFS 序列唯一', '用邻接矩阵存储时 BFS 的时间复杂度为 O(n²)'], answer: 'ABD', explanation: '遍历序列与邻接点的访问顺序有关，一般不唯一；邻接矩阵需扫描整行，总复杂度 O(n²)。' },
+  ],
+  快速排序: [
+    { type: 'single', stem: '快速排序在下列哪种情况下最不利于发挥其长处？', options: ['数据量大', '数据已基本有序', '数据随机分布', '数据分布均匀'], answer: 'B', explanation: '以首元素为枢轴时，基本有序会导致每次划分极不均衡，退化为 O(n²)。' },
+  ],
+  排序算法稳定性比较: [
+    { type: 'multi', stem: '下列排序算法中，稳定的有：', options: ['直接插入排序', '快速排序', '归并排序', '堆排序'], answer: 'AC', explanation: '口诀：「快些选堆」（快速、希尔、选择、堆）不稳定，其余常见排序稳定。' },
+  ],
+};
+function genericQ(title: string, type: string, k: number) {
+  if (type === 'judge') return { type, stem: `「${title}」是本课程的重点内容，考试中常结合具体例子考查。`, answer: '对', explanation: '演示模式下的示例题。接入真实模型后会根据资料生成具体题目。' };
+  if (type === 'fill') return { type, stem: `关于「${title}」，填写其核心结论：____。`, answer: '（见讲义「核心内容」）', explanation: '演示模式下的示例题。' };
+  if (type === 'short') return { type, stem: `请简述「${title}」的核心思想，并举一个例子说明。`, answer: `${title}的定义、关键步骤及一个具体例子。`, explanation: '答出定义、步骤、例子三个要点即可。' };
+  return {
+    type: type === 'multi' ? 'multi' : 'single',
+    stem: `关于「${title}」，下列说法最准确的是（示例题 ${k + 1}）：`,
+    options: [`${title}只在理论中出现，考试不考`, `掌握${title}的关键是理解原理并会手工模拟`, `${title}与其他章节没有联系`, `${title}只需要死记结论`],
+    answer: 'B',
+    explanation: '演示模式下的示例题。接入真实模型后会根据你的资料出题。',
+  };
+}
+
+function questions(user: string) {
+  const out: object[] = [];
+  const re = /pointId=([^｜]+)｜[^｜]*｜([^（\n]+)（[^\n]*?：(\d+) 题，题型从 \[([^\]]+)\]/g;
+  let m: RegExpExecArray | null;
+  while ((m = re.exec(user))) {
+    const [, pointId, title, n, typesStr] = m;
+    const types = typesStr.split(',');
+    const bank = (BANK[title.trim()] || []).filter((q) => types.includes(q.type));
+    for (let i = 0; i < Number(n); i++) {
+      const q = bank[i] || genericQ(title.trim(), types[i % types.length], i);
+      out.push({ pointId, ...q });
+    }
+  }
+  return JSON.stringify({ questions: out });
+}
+
+const LESSON = (title: string) => `## 一句话抓住它
+**${title}** 是考试的高频考点：先弄懂"为什么"，再练会"怎么算"，最后记住"哪里容易错"。
+
+## 核心内容
+| 要点 | 说明 |
+|---|---|
+| 定义 | 演示模式下的示例讲义，接入真实模型后会依据你的课程资料生成 |
+| 关键公式 | 例如二叉树性质 $n_0 = n_2 + 1$ |
+| 复杂度 | 典型操作的时间复杂度 $O(n\\log n)$ |
+
+## 图解
+\`\`\`diagram
+{"type":"flow","title":"计算题的通用解题流程","direction":"TD","nodes":[{"id":"a","label":"读题：找已知条件"},{"id":"b","label":"属于哪类题型？","shape":"diamond"},{"id":"c","label":"回到定义逐条比对"},{"id":"d","label":"按算法步骤画表格"},{"id":"e","label":"写出每步中间结果"},{"id":"f","label":"检查易错点"},{"id":"g","label":"写答案并验算","shape":"round"}],"edges":[{"from":"a","to":"b"},{"from":"b","to":"c","label":"概念判断"},{"from":"b","to":"d","label":"计算模拟"},{"from":"d","to":"e"},{"from":"c","to":"f"},{"from":"e","to":"f"},{"from":"f","to":"g"}]}
+\`\`\`
+
+## 典型例题
+**例** 一棵二叉树有 10 个度为 2 的结点，求叶子结点数。
+
+**解**：由 $n_0 = n_2 + 1$，得 $n_0 = 11$。
+
+## 易错点
+- 把"结点数"和"边数"弄混：$n$ 个结点的树有 $n-1$ 条边。
+- 模拟算法时跳步，导致中间状态出错。
+
+## 考前速记
+1. 先定义、后公式、再例题。
+2. 计算题一定画表格逐步模拟。
+3. 选择题用排除法，先排除绝对化表述。`;
+
+const VISUAL = `## 主图：一个带权有向图
+\`\`\`diagram
+{"type":"graph","title":"从 A 出发求最短路径","directed":true,"nodes":[{"id":"A","label":"A 起点"},{"id":"B","label":"B"},{"id":"C","label":"C"},{"id":"D","label":"D"},{"id":"E","label":"E 终点"}],"edges":[{"from":"A","to":"B","label":"4"},{"from":"A","to":"C","label":"1"},{"from":"C","to":"B","label":"2"},{"from":"B","to":"D","label":"5"},{"from":"C","to":"D","label":"8"},{"from":"D","to":"E","label":"3"}]}
+\`\`\`
+
+**要点**
+1. Dijkstra 每轮从「未确定」的顶点里选出距离最小的，把它标为「已确定」。
+2. 用新确定的顶点去「松弛」邻居：若 dist[u] + w < dist[v]，就更新 dist[v]。
+3. 本图中 A→C→B 的距离 3 比直接 A→B 的 4 更短，这就是松弛的作用。
+4. 不能处理负权边。
+
+## 辅助图：算法步骤
+\`\`\`diagram
+{"type":"steps","steps":[{"title":"初始化","detail":"dist[起点]=0，其余为 ∞"},{"title":"选点","detail":"未确定顶点中 dist 最小的 u"},{"title":"标记","detail":"把 u 加入已确定集合"},{"title":"松弛","detail":"更新 u 的所有邻接点"},{"title":"重复","detail":"直到所有顶点都已确定"}]}
+\`\`\`
+
+## 曲线：为什么 O(n²) 在大图上吃不消
+\`\`\`diagram
+{"type":"chart","title":"不同复杂度的增长","xLabel":"顶点数 n","yLabel":"运算次数","x":[2,4,8,16,32],"series":[{"name":"n log n","values":[2,8,24,64,160]},{"name":"n²","values":[4,16,64,256,1024]}]}
+\`\`\`
+
+## 对比：Dijkstra 与 Floyd
+\`\`\`diagram
+{"type":"compare","columns":["Dijkstra","Floyd"],"rows":[{"label":"解决问题","cells":["单源最短路径","任意两点最短路径"]},{"label":"时间复杂度","cells":["O(n²)","O(n³)"]},{"label":"负权边","cells":["不支持","支持（无负环）"]}]}
+\`\`\``;
+
+export function mockRespond(task: string, messages: ChatMessage[]): string {
+  const user = messages.filter((m) => m.role === 'user').pop()?.content || '';
+  switch (task) {
+    case 'outline':
+      return JSON.stringify({ points: OUTLINE.map(([chapter, title, summary, importance, difficulty, weight, prereqs]) => ({ chapter, title, summary, importance, difficulty, weight, prereqs, minutes: MINUTES[title] })) });
+    case 'questions':
+      return questions(user);
+    case 'lesson': {
+      const t = user.match(/考点：[^/]*\/\s*(.+)/)?.[1]?.trim() || '本考点';
+      return LESSON(t);
+    }
+    case 'grade': {
+      const n = (user.match(/^#\d+/gm) || []).length;
+      return JSON.stringify({ results: Array.from({ length: n }, (_, i) => ({ i, score: 0.6, feedback: '要点基本正确，但步骤不够完整（演示模式评分）。' })) });
+    }
+    case 'visual':
+      return VISUAL;
+    case 'verify': {
+      const n = (user.match(/^#\d+/gm) || []).length;
+      // 演示：把最后一题标成「存疑」，展示答案自校验功能
+      return JSON.stringify({ answers: n ? [{ i: n - 1, answer: '?' }] : [] });
+    }
+    case 'fixdiagram':
+      return '{"type":"steps","steps":[{"title":"图已修复（演示）"}]}';
+    case 'fixmermaid':
+      return 'flowchart TD\n  A["图表已修复（演示）"] --> B["继续学习"]';
+    case 'comment':
+      return '- 整体掌握：**中等**，基础题掌握较好，计算模拟类题目失分较多。\n- 优先补：**二叉树的遍历**、**最短路径 Dijkstra**、**散列表**。\n- 接下来两天：每天先做错题本，再各学 1 个薄弱考点，最后用 20 分钟限时自测。';
+    case 'ask':
+      return '这是演示模式的回答。接入真实模型后，我会根据你上传的课程资料回答，并用 [1] [2] 标出出处。\n\n比如问"哈夫曼树怎么构造"，会得到这样的图解：\n\n```diagram\n{"type":"flow","nodes":[{"id":"a","label":"权值看成单结点树"},{"id":"b","label":"选两棵最小的合并"},{"id":"c","label":"新根权值为两者之和"},{"id":"d","label":"只剩一棵树？","shape":"diamond"},{"id":"e","label":"得到哈夫曼树","shape":"round"}],"edges":[{"from":"a","to":"b"},{"from":"b","to":"c"},{"from":"c","to":"d"},{"from":"d","to":"b","label":"否"},{"from":"d","to":"e","label":"是"}]}\n```';
+    default:
+      return '{}';
+  }
+}

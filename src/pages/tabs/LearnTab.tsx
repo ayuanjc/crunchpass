@@ -1,0 +1,154 @@
+import { useEffect, useRef, useState } from 'react';
+import type { TabProps } from '../Course';
+import type { AnswerRecord, Question } from '../../lib/types';
+import { genLesson, genQuestions } from '../../lib/ai';
+import { addWrong, applyResults, chapterStats, nextToLearn } from '../../lib/engine';
+import { getSettings, updateCourse } from '../../lib/store';
+import { errMsg, masteryLabel } from '../../lib/util';
+import Markdown from '../../components/Markdown';
+import QuizSession from '../../components/QuizSession';
+
+export default function LearnTab({ course, chunks, arg, go }: TabProps) {
+  const fallback = nextToLearn(course.points, course.plan) || course.points[0];
+  const point = course.points.find((p) => p.id === arg) || fallback;
+  const lesson = point ? course.lessons[point.id] : undefined;
+  const [busy, setBusy] = useState('');
+  const [err, setErr] = useState('');
+  const [checks, setChecks] = useState<Question[] | null>(null);
+  const [outcome, setOutcome] = useState<{ score: number; passed: boolean } | null>(null);
+  const autoTried = useRef<string>('');
+
+  const makeLesson = async () => {
+    if (!point) return;
+    setBusy('AI 正在为你写这个考点的突击讲义…');
+    setErr('');
+    try {
+      const content = await genLesson(getSettings(), course, point, chunks);
+      await updateCourse(course.id, (c) => ({
+        ...c,
+        lessons: { ...c.lessons, [point.id]: { pointId: point.id, content, checks: [], createdAt: Date.now() } },
+        points: c.points.map((p) => (p.id === point.id ? { ...p, lastStudied: Date.now() } : p)),
+      }));
+    } catch (e) {
+      setErr(errMsg(e));
+    } finally {
+      setBusy('');
+    }
+  };
+
+  // 切换考点时：重置状态；没有讲义就自动生成（"自动带你学"）
+  useEffect(() => {
+    setChecks(null);
+    setOutcome(null);
+    setErr('');
+    if (point && !course.lessons[point.id] && autoTried.current !== point.id) {
+      autoTried.current = point.id;
+      void makeLesson();
+    }
+    // eslint-disable-next-line react-hooks/exhaustive-deps
+  }, [point?.id]);
+
+  const startCheck = async () => {
+    if (!point) return;
+    setBusy('正在出检查题…');
+    setErr('');
+    try {
+      const qs = await genQuestions(getSettings(), [{ point, count: 3, types: ['single', 'judge', 'fill'], level: 'exam' }], chunks, '学完讲义后的过关检查，覆盖讲义中的核心内容和易错点', course.styleBank);
+      setChecks(qs);
+    } catch (e) {
+      setErr(errMsg(e));
+    } finally {
+      setBusy('');
+    }
+  };
+
+  const finish = async (records: AnswerRecord[]) => {
+    const qs = checks!;
+    const score = records.reduce((s, r) => s + r.gained, 0) / records.length;
+    const passed = score >= 0.67;
+    await updateCourse(course.id, (c) => {
+      let next = { ...c, points: applyResults(c.points, qs, records, 1) };
+      next = addWrong(next, qs, records, '学习检查');
+      const l = next.lessons[point!.id];
+      if (l) next.lessons = { ...next.lessons, [point!.id]: { ...l, checks: qs, passed: l.passed || passed } };
+      return next;
+    });
+    setChecks(null);
+    setOutcome({ score: Math.round(score * 100), passed });
+  };
+
+  if (!point) return <div className="empty">还没有考点。</div>;
+
+  const goNext = () => {
+    const others = course.points.filter((p) => p.id !== point.id);
+    const n = nextToLearn(others);
+    if (n) go('learn', n.id);
+  };
+
+  return (
+    <div className="learn">
+      <aside className="side">
+        {chapterStats(course.points).map((ch) => (
+          <div key={ch.chapter}>
+            <div className="side-ch">{ch.chapter}</div>
+            {ch.points.map((p) => {
+              const l = course.lessons[p.id];
+              const ml = masteryLabel(p.mastery);
+              return (
+                <button key={p.id} className={'side-item ' + (p.id === point.id ? 'on' : '')} onClick={() => go('learn', p.id)}>
+                  <span className={'dot ' + ml.cls} />
+                  <span className="grow">{p.title}</span>
+                  {l?.passed && <span className="ok-mark">✓</span>}
+                </button>
+              );
+            })}
+          </div>
+        ))}
+      </aside>
+
+      <section className="card lesson">
+        <div className="lesson-head">
+          <div>
+            <div className="muted small">{point.chapter}</div>
+            <h2>{point.title}</h2>
+            <div className="muted">{point.summary}</div>
+          </div>
+          <div className="row">
+            <span className={'pill ' + masteryLabel(point.mastery).cls}>
+              掌握度 {point.mastery === null ? '未测' : Math.round(point.mastery * 100) + '%'}
+            </span>
+          </div>
+        </div>
+
+        {err && <div className="alert">{err} <button className="link" onClick={makeLesson}>重试</button></div>}
+        {busy && <div className="working"><span className="spinner" />{busy}</div>}
+
+        {!busy && checks && <QuizSession questions={checks} points={course.points} onDone={finish} doneLabel="完成检查" />}
+
+        {!busy && !checks && outcome && (
+          <div className={outcome.passed ? 'ok big' : 'alert big'}>
+            {outcome.passed ? `过关！检查题得分 ${outcome.score}。` : `得分 ${outcome.score}，还不太稳。建议回看讲义的「易错点」，或者换个讲法再学一遍。`}
+            <div className="row">
+              <button className="btn primary" onClick={goNext}>下一个考点 →</button>
+              {!outcome.passed && <button className="btn" onClick={makeLesson}>换个讲法再讲一遍</button>}
+              <button className="btn ghost" onClick={startCheck}>再做一组</button>
+            </div>
+          </div>
+        )}
+
+        {!busy && !checks && lesson && (
+          <>
+            <Markdown text={lesson.content} />
+            <div className="lesson-actions">
+              <button className="btn primary lg" onClick={startCheck}>学完了，做 3 道过关题</button>
+              <button className="btn" onClick={() => go('visual', point.title)}>换一种图解</button>
+              <button className="btn ghost" onClick={makeLesson}>重新讲解</button>
+              <button className="btn ghost" onClick={goNext}>跳过</button>
+            </div>
+          </>
+        )}
+        {!busy && !lesson && !err && <button className="btn primary" onClick={makeLesson}>生成讲义</button>}
+      </section>
+    </div>
+  );
+}

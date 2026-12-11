@@ -1,0 +1,98 @@
+import { useState } from 'react';
+import type { TabProps } from '../Course';
+import { navigate } from '../../App';
+import { genOutline } from '../../lib/ai';
+import { ACCEPT, parseFile } from '../../lib/materials';
+import { deleteCourse, exportCourse, getSettings, setChunks as persistChunks, updateCourse } from '../../lib/store';
+import { errMsg } from '../../lib/util';
+
+export default function ManageTab({ course, chunks, setChunks }: TabProps) {
+  const [busy, setBusy] = useState('');
+  const [err, setErr] = useState('');
+  const [name, setName] = useState(course.name);
+  const [desc, setDesc] = useState(course.description);
+
+  const addFiles = async (files: File[]) => {
+    setErr('');
+    let all = [...chunks];
+    const mats = [...course.materials];
+    try {
+      for (const f of files) {
+        setBusy('正在读取 ' + f.name);
+        const r = await parseFile(f);
+        mats.push(r.material);
+        all = all.concat(r.chunks);
+      }
+      await persistChunks(course.id, all);
+      setChunks(all);
+      await updateCourse(course.id, (c) => ({ ...c, materials: mats }));
+    } catch (e) {
+      setErr(errMsg(e));
+    } finally {
+      setBusy('');
+    }
+  };
+
+  const removeMaterial = async (id: string) => {
+    const all = chunks.filter((c) => c.materialId !== id);
+    await persistChunks(course.id, all);
+    setChunks(all);
+    await updateCourse(course.id, (c) => ({ ...c, materials: c.materials.filter((m) => m.id !== id) }));
+  };
+
+  const reOutline = async () => {
+    if (!confirm('重新梳理会替换现有考点清单，已有的掌握度、讲义和计划都会清空（错题本保留）。继续吗？')) return;
+    setBusy('AI 正在重新梳理考点…');
+    setErr('');
+    try {
+      const points = await genOutline(getSettings(), { name: course.name, description: course.description }, chunks);
+      await updateCourse(course.id, (c) => ({ ...c, points, lessons: {}, plan: undefined, diagnosed: false }));
+    } catch (e) {
+      setErr(errMsg(e));
+    } finally {
+      setBusy('');
+    }
+  };
+
+  return (
+    <div className="cols">
+      <section className="card">
+        <h2>课程资料</h2>
+        {!course.materials.length && <p className="muted">还没有上传资料。上传课件、提纲或往年题后，讲解和出题会以资料为准，并标注出处。</p>}
+        <ul className="files">
+          {course.materials.map((m) => (
+            <li key={m.id}>
+              {m.name} <span className="muted small">{(m.chars / 1000).toFixed(1)} 千字</span>
+              <button className="link danger" onClick={() => removeMaterial(m.id)}>移除</button>
+            </li>
+          ))}
+        </ul>
+        <label className="btn">
+          ＋ 添加资料
+          <input type="file" multiple accept={ACCEPT} hidden onChange={(e) => addFiles(Array.from(e.target.files || []))} />
+        </label>
+        <p className="muted small">共 {chunks.length} 个检索片段。添加资料后，如果想让考点清单也按新资料调整，点下面的「重新梳理考点」。</p>
+        {busy && <div className="working"><span className="spinner" />{busy}</div>}
+        {err && <div className="alert">{err}</div>}
+      </section>
+
+      <section className="card">
+        <h2>课程信息</h2>
+        <label>课程名称</label>
+        <input value={name} onChange={(e) => setName(e.target.value)} />
+        <label>考试范围 / 重点说明</label>
+        <textarea rows={4} value={desc} onChange={(e) => setDesc(e.target.value)} />
+        <div className="row end">
+          <button className="btn primary" onClick={() => updateCourse(course.id, (c) => ({ ...c, name: name.trim() || c.name, description: desc }))}>保存</button>
+        </div>
+        <hr />
+        <div className="row wrap">
+          <button className="btn" onClick={reOutline} disabled={!!busy}>重新梳理考点</button>
+          <button className="btn" onClick={() => exportCourse(course)}>导出课程备份</button>
+          <button className="btn danger" onClick={async () => { if (confirm(`删除课程「${course.name}」及其全部数据？此操作无法撤销。`)) { await deleteCourse(course.id); navigate('/'); } }}>删除课程</button>
+        </div>
+        <p className="muted small">课程备份是一个 .json 文件，可以在另一台电脑或网页版里「导入课程备份」，也可以发给同学共享考点和题目。</p>
+      </section>
+    </div>
+  );
+}

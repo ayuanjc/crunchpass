@@ -1,0 +1,195 @@
+// Markdown 渲染：支持 LaTeX 公式（KaTeX）与 Mermaid 图（渲染失败可一键让 AI 修复）
+import { useEffect, useMemo, useRef, useState } from 'react';
+import { createRoot } from 'react-dom/client';
+import { Marked } from 'marked';
+import markedKatex from 'marked-katex-extension';
+import DOMPurify from 'dompurify';
+import 'katex/dist/katex.min.css';
+import { fixDiagram, fixMermaid } from '../lib/ai';
+import { CHART_COLORS, TEMPLATE_NAME, compareHtml, parseSpec, toMermaid } from '../lib/diagram';
+import { getSettings } from '../lib/store';
+import { errMsg } from '../lib/util';
+
+const md = new Marked();
+md.use(markedKatex({ throwOnError: false, nonStandard: true }));
+
+let mermaidReady: Promise<typeof import('mermaid').default> | null = null;
+function getMermaid() {
+  if (!mermaidReady) {
+    mermaidReady = import('mermaid').then((m) => {
+      m.default.initialize({
+        startOnLoad: false,
+        securityLevel: 'strict',
+        theme: 'base',
+        themeVariables: {
+          fontFamily: '"PingFang SC","Microsoft YaHei",sans-serif',
+          primaryColor: '#e8eef7',
+          primaryBorderColor: '#1f3a5f',
+          primaryTextColor: '#14243a',
+          lineColor: '#5a6b82',
+          secondaryColor: '#fdf1d8',
+          tertiaryColor: '#f6f7f9',
+          fontSize: '14px',
+        },
+        flowchart: { htmlLabels: true, curve: 'basis' },
+      });
+      return m.default;
+    });
+  }
+  return mermaidReady;
+}
+
+let seq = 0;
+
+function DiagramBlock({ json: initial }: { json: string }) {
+  const [json, setJson] = useState(initial);
+  const [fixing, setFixing] = useState(false);
+  const [fixErr, setFixErr] = useState('');
+  let spec, err = '';
+  try {
+    spec = parseSpec(json);
+  } catch (e) {
+    err = errMsg(e);
+  }
+  const fix = async () => {
+    setFixing(true);
+    setFixErr('');
+    try {
+      setJson(await fixDiagram(getSettings(), json, err));
+    } catch (e) {
+      setFixErr(errMsg(e));
+    } finally {
+      setFixing(false);
+    }
+  };
+  if (!spec)
+    return (
+      <div className="mmd-err">
+        <div>图解参数有误：{err}</div>
+        <button className="btn sm" onClick={fix} disabled={fixing}>{fixing ? '修复中…' : '让 AI 修复这张图'}</button>
+        {fixErr && <div className="small">{fixErr}</div>}
+      </div>
+    );
+  const badge = <span className="tpl-badge">受控模板 {TEMPLATE_NAME[spec.type]} · 确定性渲染</span>;
+  const title = spec.title ? <div className="mmd-title">{spec.title}</div> : null;
+  if (spec.type === 'compare')
+    return (
+      <figure className="mmd">
+        {badge}
+        {title}
+        <div dangerouslySetInnerHTML={{ __html: compareHtml(spec) }} />
+      </figure>
+    );
+  const legend =
+    spec.type === 'chart' ? (
+      <div className="legend">
+        {(spec.series || []).slice(0, 6).map((s, i) => (
+          <span key={i}><i style={{ background: CHART_COLORS[i] }} />{s.name}</span>
+        ))}
+      </div>
+    ) : null;
+  return <MermaidBlock code={toMermaid(spec) || ''} title={spec.type === 'chart' ? undefined : spec.title} badge={badge} legend={legend} />;
+}
+
+function MermaidBlock({ code: initial, title, badge, legend }: { code: string; title?: string; badge?: React.ReactNode; legend?: React.ReactNode }) {
+  const [code, setCode] = useState(initial);
+  const [svg, setSvg] = useState('');
+  const [err, setErr] = useState('');
+  const [fixing, setFixing] = useState(false);
+  const [showCode, setShowCode] = useState(false);
+
+  useEffect(() => {
+    let alive = true;
+    (async () => {
+      try {
+        const mm = await getMermaid();
+        const { svg } = await mm.render('mmd-' + ++seq, code);
+        if (alive) {
+          setSvg(svg);
+          setErr('');
+        }
+      } catch (e) {
+        if (alive) setErr(errMsg(e));
+        document.querySelectorAll('[id^="dmmd-"]').forEach((n) => n.remove());
+      }
+    })();
+    return () => {
+      alive = false;
+    };
+  }, [code]);
+
+  const fix = async () => {
+    setFixing(true);
+    try {
+      setCode(await fixMermaid(getSettings(), code, err));
+    } catch (e) {
+      setErr(errMsg(e));
+    } finally {
+      setFixing(false);
+    }
+  };
+
+  const download = () => {
+    const blob = new Blob([svg], { type: 'image/svg+xml' });
+    const a = document.createElement('a');
+    a.href = URL.createObjectURL(blob);
+    a.download = '图解.svg';
+    a.click();
+  };
+
+  if (err)
+    return (
+      <div className="mmd-err">
+        <div>这张图没能画出来。</div>
+        <div className="row">
+          <button className="btn sm" onClick={fix} disabled={fixing}>{fixing ? '修复中…' : '让 AI 修复这张图'}</button>
+          <button className="btn sm ghost" onClick={() => setShowCode(!showCode)}>{showCode ? '收起代码' : '查看代码'}</button>
+        </div>
+        {showCode && <pre>{code}</pre>}
+      </div>
+    );
+  if (!svg) return <div className="mmd-loading">正在绘图…</div>;
+  return (
+    <figure className="mmd">
+      {badge}
+      {title && <div className="mmd-title">{title}</div>}
+      <div className="mmd-svg" dangerouslySetInnerHTML={{ __html: svg }} />
+      {legend}
+      <figcaption>
+        <button className="link" onClick={download}>下载图片</button>
+      </figcaption>
+    </figure>
+  );
+}
+
+export default function Markdown({ text, className = '' }: { text: string; className?: string }) {
+  const ref = useRef<HTMLDivElement>(null);
+  const { html, diagrams } = useMemo(() => {
+    const diagrams: { kind: 'mermaid' | 'diagram'; code: string }[] = [];
+    const src = text.replace(/```(mermaid|diagram)\s*\n([\s\S]*?)```/g, (_, kind: 'mermaid' | 'diagram', c: string) => {
+      diagrams.push({ kind, code: c.trim() });
+      return `\n\n<div data-mmd="${diagrams.length - 1}"></div>\n\n`;
+    });
+    const raw = md.parse(src, { async: false }) as string;
+    const html = DOMPurify.sanitize(raw, { ADD_ATTR: ['data-mmd'], ADD_TAGS: ['semantics', 'annotation'] });
+    return { html, diagrams };
+  }, [text]);
+
+  useEffect(() => {
+    const el = ref.current;
+    if (!el) return;
+    const roots: ReturnType<typeof createRoot>[] = [];
+    el.querySelectorAll<HTMLElement>('[data-mmd]').forEach((node) => {
+      const i = Number(node.dataset.mmd);
+      const r = createRoot(node);
+      const d = diagrams[i];
+      r.render(d.kind === 'diagram' ? <DiagramBlock json={d.code} /> : <MermaidBlock code={d.code} />);
+      roots.push(r);
+    });
+    return () => {
+      setTimeout(() => roots.forEach((r) => r.unmount()));
+    };
+  }, [html, diagrams]);
+
+  return <div ref={ref} className={'md ' + className} dangerouslySetInnerHTML={{ __html: html }} />;
+}

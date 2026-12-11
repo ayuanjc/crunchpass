@@ -1,0 +1,195 @@
+// 受控图解模板：模型只输出 JSON 参数，这里负责转换成合法的 Mermaid 代码（或表格），保证能渲染。
+// 支持 8 种模板：flow 流程图 / steps 步骤 / tree 层级 / graph 图结构 / state 状态机 / sequence 时序 / timeline 时间线 / compare 对比表
+
+export interface DNode { id?: string; label: string; shape?: 'box' | 'round' | 'diamond' | 'circle' }
+export interface DEdge { from: string; to: string; label?: string }
+export interface TreeNode { label: string; children?: TreeNode[] }
+
+export type DiagramSpec =
+  | { type: 'flow'; title?: string; direction?: 'TD' | 'LR'; nodes: DNode[]; edges: DEdge[] }
+  | { type: 'steps'; title?: string; steps: { title: string; detail?: string }[] }
+  | { type: 'tree'; title?: string; root: TreeNode }
+  | { type: 'graph'; title?: string; directed?: boolean; nodes: DNode[]; edges: DEdge[] }
+  | { type: 'state'; title?: string; states: DNode[]; transitions: DEdge[]; start?: string; end?: string[] }
+  | { type: 'sequence'; title?: string; actors: string[]; messages: { from: string; to: string; label: string; reply?: boolean }[] }
+  | { type: 'timeline'; title?: string; events: { time: string; label: string }[] }
+  | { type: 'compare'; title?: string; columns: string[]; rows: { label: string; cells: string[] }[] }
+  | { type: 'chart'; title?: string; xLabel?: string; yLabel?: string; x: (string | number)[]; series: { name: string; values: number[] }[] };
+
+// 模板编号与名称（界面上显示「受控模板 · 确定性渲染」徽章）
+export const TEMPLATE_NAME: Record<string, string> = {
+  steps: 'T01 分步演进',
+  graph: 'T02 树/图结构',
+  compare: 'T03 对比矩阵',
+  state: 'T04 状态机',
+  chart: 'T05 曲线/复杂度',
+  tree: 'T06 层级拆解',
+  timeline: 'T07 时间轴',
+  flow: 'T08 流程/决策',
+  sequence: 'T09 交互时序',
+};
+export const CHART_COLORS = ['#1f3a5f', '#e0a020', '#2f9e6e', '#d9534f', '#7a5bc7', '#4c8fd6'];
+
+export const DIAGRAM_RULES = `图解一律用 \`\`\`diagram 代码块，里面只放一个 JSON 对象（不要写 Mermaid 或 SVG），从下列模板中选一种：
+- 流程/算法：{"type":"flow","direction":"TD","nodes":[{"id":"a","label":"开始"},{"id":"b","label":"条件?","shape":"diamond"}],"edges":[{"from":"a","to":"b","label":"可选"}]}
+- 解题步骤：{"type":"steps","steps":[{"title":"第一步","detail":"做什么"}]}
+- 概念层级：{"type":"tree","root":{"label":"总概念","children":[{"label":"子概念","children":[]}]}}
+- 图/树/链表等结构：{"type":"graph","directed":true,"nodes":[{"id":"A","label":"A"}],"edges":[{"from":"A","to":"B","label":"4"}]}
+- 状态转换：{"type":"state","states":[{"id":"ready","label":"就绪"}],"transitions":[{"from":"ready","to":"run","label":"调度"}],"start":"ready","end":["exit"]}
+- 交互顺序：{"type":"sequence","actors":["客户端","服务器"],"messages":[{"from":"客户端","to":"服务器","label":"SYN"}]}
+- 先后顺序：{"type":"timeline","events":[{"time":"1945","label":"事件"}]}
+- 对比辨析：{"type":"compare","columns":["顺序表","链表"],"rows":[{"label":"随机访问","cells":["O(1)","O(n)"]}]}
+- 函数曲线/增长对比：{"type":"chart","xLabel":"n","yLabel":"运算次数","x":[1,2,4,8,16],"series":[{"name":"n","values":[1,2,4,8,16]},{"name":"n²","values":[1,4,16,64,256]}]}（数值必须自己算准确，最多 5 条曲线）
+要求：每个 label 不超过 16 个字；节点不超过 14 个；id 只用英文字母数字；可选 "title" 字段写图标题。`;
+
+// ---------- 工具 ----------
+const safeId = (s: string, i: number) => {
+  const x = String(s ?? '').replace(/[^A-Za-z0-9_]/g, '');
+  return x && /^[A-Za-z]/.test(x) ? x : `n${i}_${x}`;
+};
+/** Mermaid 标签转义：去掉会破坏语法的字符，双引号改实体 */
+const lab = (s: unknown) =>
+  String(s ?? '')
+    .replace(/[\r\n]+/g, ' ')
+    .replace(/"/g, '#quot;')
+    .replace(/[`;]/g, ' ')
+    .replace(/[<>]/g, (c) => (c === '<' ? '‹' : '›'))
+    .trim()
+    .slice(0, 60) || ' ';
+const plain = (s: unknown) => lab(s).replace(/#quot;/g, '').replace(/[()[\]{}:]/g, ' ').replace(/\s+/g, ' ').trim() || ' ';
+
+function shape(id: string, n: DNode) {
+  const l = lab(n.label);
+  switch (n.shape) {
+    case 'diamond': return `${id}{"${l}"}`;
+    case 'round': return `${id}("${l}")`;
+    case 'circle': return `${id}(("${l}"))`;
+    default: return `${id}["${l}"]`;
+  }
+}
+
+function idMap(nodes: DNode[]) {
+  const m = new Map<string, string>();
+  nodes.forEach((n, i) => {
+    const key = String(n.id ?? n.label);
+    m.set(key, safeId(key, i));
+    m.set(String(n.label), m.get(key)!);
+  });
+  return m;
+}
+
+function edgesWithImplicit(nodes: DNode[], edges: DEdge[]) {
+  // 边里引用了不存在的节点：自动补上
+  const all = [...nodes];
+  const known = new Set(nodes.flatMap((n) => [String(n.id ?? n.label), String(n.label)]));
+  for (const e of edges) for (const k of [e.from, e.to]) if (k != null && !known.has(String(k))) {
+    all.push({ id: String(k), label: String(k) });
+    known.add(String(k));
+  }
+  return all;
+}
+
+// ---------- 转换 ----------
+export function toMermaid(spec: DiagramSpec): string | null {
+  switch (spec.type) {
+    case 'flow':
+    case 'graph': {
+      const nodes = edgesWithImplicit(spec.nodes || [], spec.edges || []);
+      const m = idMap(nodes);
+      const dir = spec.type === 'flow' ? (spec.direction === 'LR' ? 'LR' : 'TD') : 'LR';
+      const arrow = spec.type === 'graph' && spec.directed === false ? '---' : '-->';
+      const lines = [`flowchart ${dir}`];
+      nodes.forEach((n) => lines.push('  ' + shape(m.get(String(n.id ?? n.label))!, spec.type === 'graph' ? { ...n, shape: n.shape || 'circle' } : n)));
+      for (const e of spec.edges || []) {
+        const a = m.get(String(e.from)), b = m.get(String(e.to));
+        if (!a || !b) continue;
+        lines.push(e.label ? `  ${a} ${arrow}|"${lab(e.label)}"| ${b}` : `  ${a} ${arrow} ${b}`);
+      }
+      return lines.join('\n');
+    }
+    case 'steps': {
+      const lines = ['flowchart TD'];
+      (spec.steps || []).forEach((s, i) => {
+        const text = lab(`${i + 1}. ${s.title}`) + (s.detail ? '<br/>' + lab(s.detail) : '');
+        lines.push(`  s${i}["${text}"]`);
+        if (i) lines.push(`  s${i - 1} --> s${i}`);
+      });
+      return lines.join('\n');
+    }
+    case 'tree': {
+      const lines = ['mindmap', `  root((${plain(spec.root?.label)}))`];
+      const walk = (n: TreeNode, depth: number) => {
+        for (const c of n.children || []) {
+          lines.push('  '.repeat(depth + 1) + plain(c.label));
+          if (depth < 6) walk(c, depth + 1);
+        }
+      };
+      if (spec.root) walk(spec.root, 1);
+      return lines.join('\n');
+    }
+    case 'state': {
+      const states = edgesWithImplicit(spec.states || [], spec.transitions || []);
+      const m = idMap(states);
+      const lines = ['stateDiagram-v2'];
+      states.forEach((s) => lines.push(`  state "${plain(s.label)}" as ${m.get(String(s.id ?? s.label))}`));
+      if (spec.start && m.get(spec.start)) lines.push(`  [*] --> ${m.get(spec.start)}`);
+      for (const t of spec.transitions || []) {
+        const a = m.get(String(t.from)), b = m.get(String(t.to));
+        if (a && b) lines.push(`  ${a} --> ${b}${t.label ? ' : ' + plain(t.label) : ''}`);
+      }
+      for (const e of spec.end || []) if (m.get(e)) lines.push(`  ${m.get(e)} --> [*]`);
+      return lines.join('\n');
+    }
+    case 'sequence': {
+      const ids = new Map<string, string>();
+      const lines = ['sequenceDiagram'];
+      const actors = Array.from(new Set([...(spec.actors || []), ...(spec.messages || []).flatMap((x) => [x.from, x.to])]));
+      actors.forEach((a, i) => {
+        ids.set(a, `P${i}`);
+        lines.push(`  participant P${i} as ${plain(a)}`);
+      });
+      for (const msg of spec.messages || []) lines.push(`  ${ids.get(msg.from)}${msg.reply ? '-->>' : '->>'}${ids.get(msg.to)}: ${plain(msg.label)}`);
+      return lines.join('\n');
+    }
+    case 'chart': {
+      const xs = (spec.x || []).slice(0, 30);
+      const series = (spec.series || []).slice(0, 6).map((s) => (s.values || []).slice(0, xs.length).map((v) => (isFinite(Number(v)) ? Number(v) : 0)));
+      if (!xs.length || !series.length) return null;
+      const all = series.flat();
+      const lines = [
+        `%%{init: {"themeVariables": {"xyChart": {"plotColorPalette": "${CHART_COLORS.slice(0, series.length).join(',')}"}}}}%%`,
+        'xychart-beta',
+      ];
+      if (spec.title) lines.push(`  title "${plain(spec.title)}"`);
+      lines.push(`  x-axis "${plain(spec.xLabel || '')}" [${xs.map((x) => `"${plain(x)}"`).join(', ')}]`);
+      lines.push(`  y-axis "${plain(spec.yLabel || '')}" ${Math.min(0, ...all)} --> ${Math.max(...all) * 1.05 || 1}`);
+      for (const s of series) lines.push(`  line [${s.join(', ')}]`);
+      return lines.join('\n');
+    }
+    case 'timeline': {
+      const lines = ['timeline'];
+      if (spec.title) lines.push(`  title ${plain(spec.title)}`);
+      for (const e of spec.events || []) lines.push(`  ${plain(e.time)} : ${plain(e.label)}`);
+      return lines.join('\n');
+    }
+    default:
+      return null;
+  }
+}
+
+export function compareHtml(spec: Extract<DiagramSpec, { type: 'compare' }>): string {
+  const esc = (s: unknown) => String(s ?? '').replace(/[&<>"]/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' })[c]!);
+  const head = `<tr><th></th>${(spec.columns || []).map((c) => `<th>${esc(c)}</th>`).join('')}</tr>`;
+  const body = (spec.rows || []).map((r) => `<tr><th>${esc(r.label)}</th>${(r.cells || []).map((c) => `<td>${esc(c)}</td>`).join('')}</tr>`).join('');
+  return `<table class="compare">${head}${body}</table>`;
+}
+
+const TYPES = ['flow', 'steps', 'tree', 'graph', 'state', 'sequence', 'timeline', 'compare', 'chart'];
+export function parseSpec(text: string): DiagramSpec {
+  let t = text.trim().replace(/^```\w*\s*/, '').replace(/```$/, '');
+  const s = t.indexOf('{'), e = t.lastIndexOf('}');
+  if (s >= 0 && e > s) t = t.slice(s, e + 1);
+  const j = JSON.parse(t.replace(/,\s*([}\]])/g, '$1'));
+  if (!j || !TYPES.includes(j.type)) throw new Error('不认识的图类型：' + (j?.type ?? '空'));
+  return j as DiagramSpec;
+}

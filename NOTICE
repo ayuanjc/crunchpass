@@ -1,0 +1,11 @@
+知舍 AI（CrunchPass）考前突击复习助手
+Copyright 2026 ayuanjc 及项目团队
+
+本项目以 Apache License 2.0 发布，见 LICENSE。
+
+致谢与说明：
+- 产品形态（知识库问答、引导学习、出题测验、可视化讲解等学习模式）参考了
+  香港大学数据智能实验室（HKUDS）的开源项目 DeepTutor（https://github.com/HKUDS/DeepTutor，Apache-2.0）。
+  本项目为独立实现，未复制或修改 DeepTutor 的源代码。
+- 第三方依赖（React、Vite、Mermaid、KaTeX、pdf.js、mammoth、marked、DOMPurify、Electron 等）
+  各自遵循其开源许可证，见 node_modules 中对应的 LICENSE 文件。
