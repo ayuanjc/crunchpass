@@ -1,0 +1,875 @@
+{
+  "college": "音乐舞蹈学院",
+  "major": "学前教育",
+  "batch": 1,
+  "courses": [
+    {
+      "name": "学前教育原理",
+      "points": [
+        {
+          "chapter": "第1章 学前教育学概述",
+          "title": "学前教育学的学科性质",
+          "summary": "能说明学前教育学以学前教育现象与规律为研究对象，区分其理论性与应用性，并指出它与相邻学科的分工边界。",
+          "importance": 2,
+          "difficulty": 1,
+          "weight": 4.8,
+          "minutes": 26,
+          "prereqs": []
+        },
+        {
+          "chapter": "第1章 学前教育学概述",
+          "title": "学前教育的基本概念辨析",
+          "summary": "能区分学前教育、早期教育与幼儿教育的所指范围，判断具体表述属于哪一概念，并说明保教结合的基本含义。",
+          "importance": 3,
+          "difficulty": 1,
+          "weight": 7.1,
+          "minutes": 30,
+          "prereqs": [
+            "学前教育学的学科性质"
+          ]
+        },
+        {
+          "chapter": "第2章 学前教育的基本理论",
+          "title": "学前教育的价值与功能",
+          "summary": "能从个体发展与社会进步两个维度说明学前教育的价值，判断材料所述功能属于哪一维度，并指出其实现条件。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 4.8,
+          "minutes": 46,
+          "prereqs": [
+            "学前教育的基本概念辨析"
+          ]
+        },
+        {
+          "chapter": "第2章 学前教育的基本理论",
+          "title": "儿童发展观与教育观",
+          "summary": "能比较不同儿童发展观对教育实践的取向差异，依据教师的具体行为判断其背后所持的儿童观与教育观。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 4.8,
+          "minutes": 52,
+          "prereqs": []
+        },
+        {
+          "chapter": "第2章 学前教育的基本理论",
+          "title": "成熟势力说与行为主义取向",
+          "summary": "能概述成熟势力说与行为主义取向的主要主张，比较二者在遗传与环境作用上的分歧，并推导各自的教育做法。",
+          "importance": 1,
+          "difficulty": 3,
+          "weight": 2.9,
+          "minutes": 76,
+          "prereqs": [
+            "儿童发展观与教育观"
+          ]
+        },
+        {
+          "chapter": "第3章 学前教育的目标与任务",
+          "title": "学前教育目标的层次结构",
+          "summary": "能说明教育目的、培养目标、课程目标与活动目标之间的递进关系，判断给定目标表述属于哪一层次。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 7.1,
+          "minutes": 58,
+          "prereqs": []
+        },
+        {
+          "chapter": "第3章 学前教育的目标与任务",
+          "title": "保教目标的分解与落实",
+          "summary": "能把保教目标分解为可观察的活动要求，判断活动设计是否偏离目标，并指出目标表述空泛或不可检验之处。",
+          "importance": 1,
+          "difficulty": 3,
+          "weight": 2.9,
+          "minutes": 86,
+          "prereqs": [
+            "学前教育目标的层次结构"
+          ]
+        },
+        {
+          "chapter": "第4章 学前教育的基本原则",
+          "title": "保教结合原则的实施",
+          "summary": "能说明保教结合原则的依据，在生活与游戏环节判断保育与教育是否被割裂，并提出兼顾两者的改进做法。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 7.1,
+          "minutes": 62,
+          "prereqs": [
+            "学前教育的基本概念辨析"
+          ]
+        },
+        {
+          "chapter": "第4章 学前教育的基本原则",
+          "title": "以游戏为基本活动的原则",
+          "summary": "能解释游戏成为幼儿基本活动的理由，依据一日活动安排判断该原则是否真正落实，并识别其中的形式化做法。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 4.8,
+          "minutes": 46,
+          "prereqs": []
+        },
+        {
+          "chapter": "第4章 学前教育的基本原则",
+          "title": "面向全体与因人施教",
+          "summary": "能说明面向全体与因人施教的统一关系，依据幼儿发展差异判断分层指导是否得当，指出被忽视的幼儿群体。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 4.8,
+          "minutes": 52,
+          "prereqs": []
+        },
+        {
+          "chapter": "第5章 幼儿园的全面发展教育",
+          "title": "幼儿园体育的实施要点",
+          "summary": "能说明幼儿园体育以增强体质、发展基本动作为主要任务，判断早操与户外活动的时长安排和运动量是否适宜。",
+          "importance": 2,
+          "difficulty": 1,
+          "weight": 4.8,
+          "minutes": 33,
+          "prereqs": []
+        },
+        {
+          "chapter": "第5章 幼儿园的全面发展教育",
+          "title": "幼儿园智育的范围与误区",
+          "summary": "能界定幼儿园智育的范围，识别提前教授小学内容、以识字量衡量智育水平等做法，并说明其对幼儿的危害。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 7.1,
+          "minutes": 58,
+          "prereqs": [
+            "学前教育目标的层次结构"
+          ]
+        },
+        {
+          "chapter": "第5章 幼儿园的全面发展教育",
+          "title": "幼儿园德育与美育的渗透",
+          "summary": "能列举德育与美育在生活、游戏与环境中渗透的常见方式，判断相应活动是否流于说教或单纯的技能训练。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 2.8,
+          "minutes": 28,
+          "prereqs": []
+        },
+        {
+          "chapter": "第6章 幼儿园教师与幼儿",
+          "title": "幼儿教师的角色与素养",
+          "summary": "能列举幼儿教师在活动中承担的支持者、合作者与引导者角色，并从专业知识与能力角度判断其素养短板。",
+          "importance": 2,
+          "difficulty": 1,
+          "weight": 4.8,
+          "minutes": 26,
+          "prereqs": []
+        },
+        {
+          "chapter": "第6章 幼儿园教师与幼儿",
+          "title": "师幼互动的类型与质量",
+          "summary": "能区分平行、倾斜与平等式互动，依据互动片段判断师幼互动质量，并推导提升回应性与情感支持的调整策略。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 7.1,
+          "minutes": 96,
+          "prereqs": [
+            "幼儿教师的角色与素养"
+          ]
+        },
+        {
+          "chapter": "第6章 幼儿园教师与幼儿",
+          "title": "幼儿园班级管理的策略",
+          "summary": "能说明常规建立、空间安排与过渡环节管理的常用策略，判断班级秩序问题的成因，并提出可操作的调整办法。",
+          "importance": 1,
+          "difficulty": 2,
+          "weight": 2.8,
+          "minutes": 62,
+          "prereqs": []
+        },
+        {
+          "chapter": "第7章 幼儿园与家庭、社区、小学",
+          "title": "家园合作的方式与边界",
+          "summary": "能列举家长会、家访与开放日等合作方式，判断家园沟通中责任越界、信息单向传递等偏差，并说明改进方向。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 4.8,
+          "minutes": 46,
+          "prereqs": []
+        },
+        {
+          "chapter": "第7章 幼儿园与家庭、社区、小学",
+          "title": "幼小衔接的准备与误区",
+          "summary": "能说明幼小衔接在身心准备、生活习惯与学习品质上的具体内容，识别把衔接等同于提前学拼音算术的误区。",
+          "importance": 2,
+          "difficulty": 1,
+          "weight": 4.8,
+          "minutes": 30,
+          "prereqs": [
+            "幼儿园智育的范围与误区"
+          ]
+        },
+        {
+          "chapter": "第8章 学前教育政策与法规",
+          "title": "办园规范与人员配备要求",
+          "summary": "能从办园资格、班额规模与保教人员配备角度判断办园行为是否规范，并指出常见的违规情形与整改要点。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 2.8,
+          "minutes": 33,
+          "prereqs": []
+        },
+        {
+          "chapter": "第8章 学前教育政策与法规",
+          "title": "学前教育小学化倾向治理",
+          "summary": "能归纳小学化倾向在课程、教学方式与评价上的表现，依据保教规范判断其性质，并推导园所层面的治理路径。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 7.1,
+          "minutes": 72,
+          "prereqs": [
+            "幼小衔接的准备与误区"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "学前儿童发展",
+      "points": [
+        {
+          "chapter": "第1章 学前儿童发展概述",
+          "title": "学前儿童发展的研究内容",
+          "summary": "能说明学前儿童发展研究身心变化的具体范围与阶段划分，判断某一现象属于发展的哪一方面。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 2.8,
+          "minutes": 26,
+          "prereqs": []
+        },
+        {
+          "chapter": "第1章 学前儿童发展概述",
+          "title": "发展的关键期与敏感期",
+          "summary": "能区分关键期与敏感期的含义，依据实例判断某类经验缺失造成的后果，并说明其对早期教育的启示。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 7,
+          "minutes": 46,
+          "prereqs": [
+            "学前儿童发展的研究内容"
+          ]
+        },
+        {
+          "chapter": "第1章 学前儿童发展概述",
+          "title": "发展研究的主要方法",
+          "summary": "能比较观察法、实验法与个案法的适用条件，针对具体研究问题选择合适方法并指出其局限。",
+          "importance": 2,
+          "difficulty": 1,
+          "weight": 4.7,
+          "minutes": 30,
+          "prereqs": []
+        },
+        {
+          "chapter": "第2章 学前儿童发展的基本理论",
+          "title": "成熟与学习的作用",
+          "summary": "能说明成熟与学习在发展中的相互作用，依据双生子爬梯类研究推导环境与成熟各自的作用边界。",
+          "importance": 2,
+          "difficulty": 3,
+          "weight": 4.7,
+          "minutes": 76,
+          "prereqs": [
+            "发展研究的主要方法"
+          ]
+        },
+        {
+          "chapter": "第2章 学前儿童发展的基本理论",
+          "title": "皮亚杰认知发展阶段",
+          "summary": "能概述感知运动阶段与前运算阶段的主要特征，判断幼儿表现属于哪一阶段，并解释自我中心与守恒缺失。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 7,
+          "minutes": 52,
+          "prereqs": [
+            "成熟与学习的作用"
+          ]
+        },
+        {
+          "chapter": "第2章 学前儿童发展的基本理论",
+          "title": "维果茨基最近发展区",
+          "summary": "能说明最近发展区的含义与教学启示，依据幼儿独立水平与获得帮助后的水平判断其发展空间。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 7,
+          "minutes": 86,
+          "prereqs": [
+            "皮亚杰认知发展阶段"
+          ]
+        },
+        {
+          "chapter": "第2章 学前儿童发展的基本理论",
+          "title": "依恋理论的基本观点",
+          "summary": "能概述依恋形成的阶段与类型，依据陌生情境中的表现判断依恋类型，并说明早期依恋对发展的影响。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 4.7,
+          "minutes": 58,
+          "prereqs": []
+        },
+        {
+          "chapter": "第3章 学前儿童的生理发展",
+          "title": "学前儿童生长发育的规律",
+          "summary": "能说出生长发育的顺序性、阶段性与个体差异，判断某一年龄的身高体重增长是否符合一般规律。",
+          "importance": 2,
+          "difficulty": 1,
+          "weight": 4.7,
+          "minutes": 33,
+          "prereqs": []
+        },
+        {
+          "chapter": "第3章 学前儿童的生理发展",
+          "title": "神经系统与动作发展",
+          "summary": "能说明大脑发育与动作发展的先后顺序，判断幼儿大肌肉与小肌肉动作的表现是否与该年龄相符。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 2.8,
+          "minutes": 28,
+          "prereqs": []
+        },
+        {
+          "chapter": "第4章 学前儿童认知的发展",
+          "title": "感知觉的发展特点",
+          "summary": "能说明幼儿视听觉与形状知觉发展的特点，判断知觉恒常性与空间方位辨别中的常见错误。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 4.7,
+          "minutes": 62,
+          "prereqs": []
+        },
+        {
+          "chapter": "第4章 学前儿童认知的发展",
+          "title": "注意的发展与培养",
+          "summary": "能区分无意注意与有意注意，依据活动情境判断幼儿注意力分散的原因，并提出延长专注时间的做法。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 4.7,
+          "minutes": 46,
+          "prereqs": []
+        },
+        {
+          "chapter": "第4章 学前儿童认知的发展",
+          "title": "记忆发展的主要特点",
+          "summary": "能说明幼儿记忆以无意记忆为主、形象记忆占优势的特点，判断识记与再现中的典型表现并解释遗忘现象。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 7,
+          "minutes": 52,
+          "prereqs": []
+        },
+        {
+          "chapter": "第4章 学前儿童认知的发展",
+          "title": "思维的发展与特点",
+          "summary": "能比较直觉行动思维、具体形象思维与抽象逻辑思维的差别，依据幼儿解决问题的过程判断其思维水平。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 7,
+          "minutes": 96,
+          "prereqs": [
+            "感知觉的发展特点"
+          ]
+        },
+        {
+          "chapter": "第4章 学前儿童认知的发展",
+          "title": "想象的发展与表现",
+          "summary": "能说明幼儿想象以无意想象为主、易与现实混淆的特点，判断绘画与游戏中想象表现所达到的发展水平。",
+          "importance": 1,
+          "difficulty": 2,
+          "weight": 2.8,
+          "minutes": 58,
+          "prereqs": []
+        },
+        {
+          "chapter": "第5章 学前儿童语言的发展",
+          "title": "学前儿童语言发展的阶段",
+          "summary": "能描述前语言期到单词句、双词句与完整句的发展顺序，判断幼儿语句所处阶段及常见语法错误。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 4.7,
+          "minutes": 62,
+          "prereqs": []
+        },
+        {
+          "chapter": "第6章 学前儿童情绪与社会性发展",
+          "title": "情绪的发展与调节",
+          "summary": "能说明幼儿情绪由生理性向社会化发展的趋势，判断情绪调节能力的表现，并提出安抚与引导的做法。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 4.7,
+          "minutes": 46,
+          "prereqs": []
+        },
+        {
+          "chapter": "第6章 学前儿童情绪与社会性发展",
+          "title": "同伴交往与游戏水平",
+          "summary": "能区分独自、平行、联合与合作游戏，依据观察记录判断同伴交往水平，并推导支持交往的介入方式。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 7,
+          "minutes": 72,
+          "prereqs": [
+            "情绪的发展与调节"
+          ]
+        },
+        {
+          "chapter": "第7章 学前儿童个性的发展",
+          "title": "气质的类型与教育适应",
+          "summary": "能说出气质类型的划分与典型表现，判断幼儿的行为风格属于哪一类，并说明教养方式应作的相应调整。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 2.8,
+          "minutes": 26,
+          "prereqs": []
+        },
+        {
+          "chapter": "第7章 学前儿童个性的发展",
+          "title": "学前儿童自我意识的发展",
+          "summary": "能说明自我认识、自我评价与自我控制的发展顺序，判断幼儿的自我评价是否仍依赖成人的评价。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 4.6,
+          "minutes": 52,
+          "prereqs": []
+        },
+        {
+          "chapter": "第8章 学前儿童发展的差异与影响因素",
+          "title": "发展差异与因材施教",
+          "summary": "能归纳影响发展的生物与家庭因素，依据个体差异判断教育安置是否适宜，并推导分层支持的具体措施。",
+          "importance": 2,
+          "difficulty": 3,
+          "weight": 4.6,
+          "minutes": 76,
+          "prereqs": [
+            "气质的类型与教育适应"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "学前卫生学",
+      "points": [
+        {
+          "chapter": "第1章 学前儿童健康与卫生概述",
+          "title": "健康概念的完整含义",
+          "summary": "能说明健康包括生理、心理与社会适应三个方面，判断某一表述是否把健康窄化为不生病。",
+          "importance": 2,
+          "difficulty": 1,
+          "weight": 5.3,
+          "minutes": 26,
+          "prereqs": []
+        },
+        {
+          "chapter": "第1章 学前儿童健康与卫生概述",
+          "title": "学前卫生学的研究内容",
+          "summary": "能列举学前卫生学在生长发育、营养、疾病预防与心理卫生方面的内容，判断具体问题归属哪一领域。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 3.2,
+          "minutes": 30,
+          "prereqs": []
+        },
+        {
+          "chapter": "第1章 学前儿童健康与卫生概述",
+          "title": "幼儿园卫生保健制度",
+          "summary": "能说明晨检、消毒与健康观察等制度的具体要求，判断园所日常保健工作中存在的疏漏环节。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5.3,
+          "minutes": 46,
+          "prereqs": [
+            "学前卫生学的研究内容"
+          ]
+        },
+        {
+          "chapter": "第2章 学前儿童的生长发育",
+          "title": "生长发育的年龄阶段划分",
+          "summary": "能说出学前各年龄阶段的划分依据，判断不同阶段在生长速度、身体形态与生理机能上的差别。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 3.2,
+          "minutes": 33,
+          "prereqs": []
+        },
+        {
+          "chapter": "第2章 学前儿童的生长发育",
+          "title": "生长发育的测量与评价",
+          "summary": "能说明身高体重的测量方法与生长曲线的评价方法，依据测量数据判断生长偏离的类型、程度与原因。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5.3,
+          "minutes": 52,
+          "prereqs": [
+            "生长发育的年龄阶段划分"
+          ]
+        },
+        {
+          "chapter": "第2章 学前儿童的生长发育",
+          "title": "影响生长发育的因素",
+          "summary": "能归纳营养、疾病、睡眠与锻炼对生长发育的影响，判断某一因素在个体差异中所起的作用。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5.3,
+          "minutes": 58,
+          "prereqs": []
+        },
+        {
+          "chapter": "第3章 学前儿童的营养与膳食",
+          "title": "六大营养素的功能",
+          "summary": "能说明蛋白质、脂类、碳水化合物、维生素、无机盐与水的作用，判断膳食中某类营养素缺乏的表现。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5.3,
+          "minutes": 62,
+          "prereqs": []
+        },
+        {
+          "chapter": "第3章 学前儿童的营养与膳食",
+          "title": "学前儿童的膳食搭配",
+          "summary": "能依据平衡膳食要求搭配一日食谱，判断食谱在能量、蛋白质与蔬菜供给上的失衡并说明调整方案。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 7.9,
+          "minutes": 76,
+          "prereqs": [
+            "六大营养素的功能"
+          ]
+        },
+        {
+          "chapter": "第3章 学前儿童的营养与膳食",
+          "title": "良好进食习惯的培养",
+          "summary": "能说明进餐定时定量、自主进食与不挑食的培养要点，判断进餐环节中成人的不当做法及其不良影响。",
+          "importance": 1,
+          "difficulty": 2,
+          "weight": 3.2,
+          "minutes": 46,
+          "prereqs": []
+        },
+        {
+          "chapter": "第4章 学前儿童常见疾病与传染病预防",
+          "title": "传染病流行的三个环节",
+          "summary": "能说明传染源、传播途径与易感人群的关系，判断某次园内传播中可以被切断的关键环节。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5.3,
+          "minutes": 52,
+          "prereqs": [
+            "健康概念的完整含义"
+          ]
+        },
+        {
+          "chapter": "第4章 学前儿童常见疾病与传染病预防",
+          "title": "常见传染病的识别与隔离",
+          "summary": "能比较手足口病、水痘与流行性感冒的主要表现，依据症状与病程判断隔离观察的重点与复课条件。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 7.9,
+          "minutes": 86,
+          "prereqs": [
+            "传染病流行的三个环节"
+          ]
+        },
+        {
+          "chapter": "第4章 学前儿童常见疾病与传染病预防",
+          "title": "常见疾病的预防与护理",
+          "summary": "能说明佝偻病、龋齿与贫血的成因与预防要点，判断日常护理中需要强化的具体措施与家园配合。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5.3,
+          "minutes": 58,
+          "prereqs": []
+        },
+        {
+          "chapter": "第5章 幼儿园的安全与急救",
+          "title": "幼儿园常见意外伤害预防",
+          "summary": "能识别跌落、烫伤与异物吸入的高发情境，判断活动场地与设备中的隐患并提出防护要求。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 7.9,
+          "minutes": 62,
+          "prereqs": []
+        },
+        {
+          "chapter": "第5章 幼儿园的安全与急救",
+          "title": "现场急救的基本操作",
+          "summary": "能按步骤说明出血包扎、骨折固定与异物梗阻的处理，依据伤情判断处置顺序与送医时机。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 7.9,
+          "minutes": 96,
+          "prereqs": [
+            "幼儿园常见意外伤害预防"
+          ]
+        },
+        {
+          "chapter": "第6章 幼儿园的环境卫生与一日生活",
+          "title": "幼儿园环境卫生要求",
+          "summary": "能说明采光、通风、噪声与室内温湿度的卫生要求，判断活动室与睡眠室的环境是否达到基本标准。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 3.2,
+          "minutes": 28,
+          "prereqs": []
+        },
+        {
+          "chapter": "第6章 幼儿园的环境卫生与一日生活",
+          "title": "一日生活制度的卫生学依据",
+          "summary": "能依据幼儿疲劳规律说明作息安排的理由，判断一日生活制度在活动与休息交替上的不合理处。",
+          "importance": 2,
+          "difficulty": 3,
+          "weight": 5.3,
+          "minutes": 72,
+          "prereqs": [
+            "幼儿园环境卫生要求"
+          ]
+        },
+        {
+          "chapter": "第7章 学前儿童的心理卫生",
+          "title": "学前儿童心理卫生的维护",
+          "summary": "能说明心理卫生在情绪安全与关系支持上的要求，判断入园焦虑与退缩行为的主要成因及应对方向。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5.3,
+          "minutes": 46,
+          "prereqs": []
+        },
+        {
+          "chapter": "第7章 学前儿童的心理卫生",
+          "title": "常见心理行为问题的识别",
+          "summary": "能描述口吃、遗尿与攻击行为的常见表现，判断其是否属于发展中的暂时现象并说明应对原则。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 7.9,
+          "minutes": 52,
+          "prereqs": [
+            "学前儿童心理卫生的维护"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "幼儿园课程与教学",
+      "points": [
+        {
+          "chapter": "第1章 幼儿园课程概述",
+          "title": "幼儿园课程的含义与特点",
+          "summary": "能说明幼儿园课程以活动与经验为基本形态，判断某一活动安排是否属于课程的组成部分及其依据。",
+          "importance": 2,
+          "difficulty": 1,
+          "weight": 4.5,
+          "minutes": 26,
+          "prereqs": []
+        },
+        {
+          "chapter": "第1章 幼儿园课程概述",
+          "title": "课程与教学的关系",
+          "summary": "能说明课程与教学在目标、内容与实施上的联系，判断实践中把两者割裂开来的具体表现。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 4.5,
+          "minutes": 46,
+          "prereqs": [
+            "幼儿园课程的含义与特点"
+          ]
+        },
+        {
+          "chapter": "第1章 幼儿园课程概述",
+          "title": "显性课程与隐性课程",
+          "summary": "能区分显性课程与隐性课程，从环境布置、常规要求与师幼关系判断隐性课程对幼儿的实际影响。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 2.7,
+          "minutes": 30,
+          "prereqs": []
+        },
+        {
+          "chapter": "第2章 幼儿园课程的理论基础",
+          "title": "行为主义与建构主义取向",
+          "summary": "能比较行为主义与建构主义在知识获得上的分歧，依据活动设计推导其背后所持的课程取向。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 6.7,
+          "minutes": 76,
+          "prereqs": [
+            "课程与教学的关系"
+          ]
+        },
+        {
+          "chapter": "第2章 幼儿园课程的理论基础",
+          "title": "瑞吉欧与方案教学特点",
+          "summary": "能概述方案教学以幼儿兴趣生成主题并持续探究的做法，判断主题活动是否具备项目式学习的特征。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 4.5,
+          "minutes": 52,
+          "prereqs": []
+        },
+        {
+          "chapter": "第3章 幼儿园课程的目标与内容",
+          "title": "课程目标的取向与表述",
+          "summary": "能区分行为目标、生成性目标与表现性目标，判断目标表述是否具体可观察、可检验且难度适宜。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 6.7,
+          "minutes": 58,
+          "prereqs": [
+            "显性课程与隐性课程"
+          ]
+        },
+        {
+          "chapter": "第3章 幼儿园课程的目标与内容",
+          "title": "课程内容的选择依据",
+          "summary": "能说明内容选择应兼顾幼儿经验、学科逻辑与社会要求，判断所选内容是否适宜、可行且贴近生活。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 4.5,
+          "minutes": 62,
+          "prereqs": []
+        },
+        {
+          "chapter": "第4章 幼儿园课程的组织与实施",
+          "title": "一日活动的组织原则",
+          "summary": "能说明稳定性与灵活性结合、集体与自由活动交替的组织要求，判断作息安排中的失衡现象。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 6.7,
+          "minutes": 46,
+          "prereqs": []
+        },
+        {
+          "chapter": "第4章 幼儿园课程的组织与实施",
+          "title": "集体教学与小组活动",
+          "summary": "能比较集体教学与小组活动的适用条件与组织要求，依据活动目标判断应当选用的组织形式。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 4.4,
+          "minutes": 52,
+          "prereqs": []
+        },
+        {
+          "chapter": "第4章 幼儿园课程的组织与实施",
+          "title": "班级学习环境的创设",
+          "summary": "能说明区域设置、材料投放与空间分隔的具体要求，判断环境创设是否支持幼儿的自主选择与探索。",
+          "importance": 1,
+          "difficulty": 2,
+          "weight": 2.7,
+          "minutes": 58,
+          "prereqs": []
+        },
+        {
+          "chapter": "第5章 幼儿园教学活动的设计",
+          "title": "教学活动目标的撰写",
+          "summary": "能按行为主体、行为动词、条件与标准撰写活动目标，判断目标陈述中主语混乱与标准缺失的问题。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 6.7,
+          "minutes": 62,
+          "prereqs": [
+            "课程目标的取向与表述"
+          ]
+        },
+        {
+          "chapter": "第5章 幼儿园教学活动的设计",
+          "title": "教学环节的设计与衔接",
+          "summary": "能设计导入、展开与结束环节，依据活动流程判断环节衔接是否自然、时间分配是否合理。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 6.7,
+          "minutes": 86,
+          "prereqs": [
+            "教学活动目标的撰写"
+          ]
+        },
+        {
+          "chapter": "第5章 幼儿园教学活动的设计",
+          "title": "提问与回应的技巧",
+          "summary": "能区分封闭式与开放式提问，依据师幼对话判断提问的层次，并提出促进思考的追问方式。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 4.4,
+          "minutes": 46,
+          "prereqs": []
+        },
+        {
+          "chapter": "第5章 幼儿园教学活动的设计",
+          "title": "教学活动的组织与调控",
+          "summary": "能说明活动节奏、规则与突发情况的调控方法，依据活动现场判断教师介入的时机是否恰当。",
+          "importance": 2,
+          "difficulty": 3,
+          "weight": 4.4,
+          "minutes": 96,
+          "prereqs": [
+            "教学环节的设计与衔接"
+          ]
+        },
+        {
+          "chapter": "第6章 幼儿园课程与游戏",
+          "title": "游戏与课程的关系",
+          "summary": "能说明游戏既是课程内容也是实施途径，判断课程安排是否把游戏仅当作奖励或过渡环节。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 6.7,
+          "minutes": 52,
+          "prereqs": [
+            "一日活动的组织原则"
+          ]
+        },
+        {
+          "chapter": "第6章 幼儿园课程与游戏",
+          "title": "游戏化教学的边界",
+          "summary": "能区分游戏化教学与自由游戏，判断把教学目标强行嵌入游戏所造成的偏差及其对游戏体验的影响。",
+          "importance": 1,
+          "difficulty": 2,
+          "weight": 2.7,
+          "minutes": 58,
+          "prereqs": []
+        },
+        {
+          "chapter": "第7章 幼儿园课程评价",
+          "title": "课程评价的功能与类型",
+          "summary": "能说明诊断性、形成性与总结性评价的用途与实施时机，依据评价情境选择合适的评价类型。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 4.4,
+          "minutes": 62,
+          "prereqs": []
+        },
+        {
+          "chapter": "第7章 幼儿园课程评价",
+          "title": "幼儿发展评价的方法",
+          "summary": "能运用观察记录、作品分析与成长档案收集证据，依据材料判断幼儿发展水平并说明信度问题。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 6.7,
+          "minutes": 72,
+          "prereqs": [
+            "课程评价的功能与类型"
+          ]
+        },
+        {
+          "chapter": "第8章 园本课程与主题活动",
+          "title": "主题活动的设计与展开",
+          "summary": "能围绕主题梳理核心经验并编排活动序列，判断主题网络在逻辑衔接与幼儿经验上的断裂之处。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 6.7,
+          "minutes": 76,
+          "prereqs": [
+            "课程内容的选择依据"
+          ]
+        },
+        {
+          "chapter": "第8章 园本课程与主题活动",
+          "title": "园本课程开发的步骤",
+          "summary": "能说明需求分析、方案编制与试行的开发步骤，判断园本课程是否脱离本园的资源条件与师资水平。",
+          "importance": 1,
+          "difficulty": 2,
+          "weight": 2.7,
+          "minutes": 46,
+          "prereqs": [
+            "课程评价的功能与类型"
+          ]
+        }
+      ]
+    }
+  ]
+}

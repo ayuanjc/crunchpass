@@ -1,0 +1,438 @@
+{
+  "college": "计算机学院",
+  "major": "智能科学与技术",
+  "batch": 4,
+  "courses": [
+    {
+      "name": "计算机视觉",
+      "points": [
+        {
+          "chapter": "第1章 视觉与图像基础",
+          "title": "数字图像的表示与颜色空间",
+          "summary": "能说明像素、通道与位深的含义，判断RGB、灰度与HSV之间转换的用途差别与取值范围。",
+          "importance": 3,
+          "difficulty": 1,
+          "weight": 6.7,
+          "minutes": 30,
+          "prereqs": []
+        },
+        {
+          "chapter": "第2章 图像增强与滤波",
+          "title": "直方图与灰度变换",
+          "summary": "能由直方图判断图像的整体亮度分布，说明直方图均衡化提高对比度的依据，并判断其适用范围与局限。",
+          "importance": 2,
+          "difficulty": 1,
+          "weight": 5.4,
+          "minutes": 35,
+          "prereqs": [
+            "数字图像的表示与颜色空间"
+          ]
+        },
+        {
+          "chapter": "第2章 图像增强与滤波",
+          "title": "空间滤波与卷积核",
+          "summary": "能按卷积核权重写出邻域加权计算，判断均值滤波与高斯滤波在平滑效果和边缘保留上的差别。",
+          "importance": 3,
+          "difficulty": 1,
+          "weight": 6.7,
+          "minutes": 35,
+          "prereqs": [
+            "数字图像的表示与颜色空间"
+          ]
+        },
+        {
+          "chapter": "第3章 边缘与特征检测",
+          "title": "边缘检测与梯度算子",
+          "summary": "能说明梯度幅值与方向的计算方式，判断Sobel算子与拉普拉斯算子在检测边缘时的特点。",
+          "importance": 2,
+          "difficulty": 3,
+          "weight": 5.4,
+          "minutes": 60,
+          "prereqs": [
+            "空间滤波与卷积核"
+          ]
+        },
+        {
+          "chapter": "第3章 边缘与特征检测",
+          "title": "Canny边缘检测的步骤",
+          "summary": "能按高斯平滑、求梯度、非极大值抑制与双阈值连接的顺序写出流程，判断阈值对边缘完整性的影响。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 6.7,
+          "minutes": 65,
+          "prereqs": [
+            "边缘检测与梯度算子"
+          ]
+        },
+        {
+          "chapter": "第3章 边缘与特征检测",
+          "title": "角点检测与Harris响应",
+          "summary": "能说明角点在多方向移动时灰度变化明显的原因，判断响应值大小与角点、边缘、平坦区域的对应关系。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5.4,
+          "minutes": 55,
+          "prereqs": [
+            "边缘检测与梯度算子"
+          ]
+        },
+        {
+          "chapter": "第3章 边缘与特征检测",
+          "title": "SIFT特征的尺度不变性",
+          "summary": "能说明尺度空间与关键点定位的作用，判断描述子对旋转、尺度变化与亮度变化的具体适应方式。",
+          "importance": 1,
+          "difficulty": 3,
+          "weight": 4.1,
+          "minutes": 60,
+          "prereqs": [
+            "角点检测与Harris响应"
+          ]
+        },
+        {
+          "chapter": "第4章 图像分割",
+          "title": "阈值分割与Otsu方法",
+          "summary": "能说明全局阈值与自适应阈值的适用条件，判断类间方差最大时阈值选取的依据与实现步骤。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5.4,
+          "minutes": 55,
+          "prereqs": [
+            "直方图与灰度变换"
+          ]
+        },
+        {
+          "chapter": "第4章 图像分割",
+          "title": "区域生长与聚类分割",
+          "summary": "能说明区域生长的种子选取与相似性判据，判断生长准则不当造成过分割与欠分割的具体原因。",
+          "importance": 1,
+          "difficulty": 2,
+          "weight": 4.1,
+          "minutes": 50,
+          "prereqs": [
+            "阈值分割与Otsu方法"
+          ]
+        },
+        {
+          "chapter": "第5章 立体视觉与几何",
+          "title": "相机模型与坐标系变换",
+          "summary": "能写出世界、相机、图像与像素坐标系之间的变换链，判断内参与外参各自描述的是哪些量。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 6.7,
+          "minutes": 70,
+          "prereqs": []
+        },
+        {
+          "chapter": "第5章 立体视觉与几何",
+          "title": "相机标定与畸变校正",
+          "summary": "能说明棋盘格标定求解内参与外参的过程，判断径向畸变与切向畸变在成像结果上的不同表现与校正方式。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5.4,
+          "minutes": 50,
+          "prereqs": [
+            "相机模型与坐标系变换"
+          ]
+        },
+        {
+          "chapter": "第5章 立体视觉与几何",
+          "title": "双目视觉与视差测距",
+          "summary": "能按基线、焦距与视差写出深度关系，判断视差增大时深度估计的变化方向，并说明精度随距离下降的原因。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 6.8,
+          "minutes": 65,
+          "prereqs": [
+            "相机模型与坐标系变换"
+          ]
+        },
+        {
+          "chapter": "第8章 视频与三维视觉",
+          "title": "光流法与运动估计",
+          "summary": "能说明亮度恒定假设下光流方程的来源，判断孔径问题导致的运动歧义及其在真实场景中的典型表现。",
+          "importance": 1,
+          "difficulty": 3,
+          "weight": 4.1,
+          "minutes": 60,
+          "prereqs": [
+            "双目视觉与视差测距"
+          ]
+        },
+        {
+          "chapter": "第7章 图像分类网络",
+          "title": "卷积网络与图像分类",
+          "summary": "能说明卷积、池化与全连接层在分类网络中的分工，判断网络加深对特征抽象层次的影响。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5.4,
+          "minutes": 55,
+          "prereqs": [
+            "空间滤波与卷积核"
+          ]
+        },
+        {
+          "chapter": "第6章 目标检测",
+          "title": "目标检测的候选框与回归",
+          "summary": "能说明两阶段与单阶段检测在候选区域生成上的差别，判断边框回归与置信度输出各自代表的含义。",
+          "importance": 2,
+          "difficulty": 3,
+          "weight": 5.4,
+          "minutes": 70,
+          "prereqs": [
+            "卷积网络与图像分类"
+          ]
+        },
+        {
+          "chapter": "第6章 目标检测",
+          "title": "交并比与非极大值抑制",
+          "summary": "能计算预测框与真实框的交并比，按阈值去除重叠框并判断保留框的先后顺序与最终输出结果。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 6.8,
+          "minutes": 50,
+          "prereqs": [
+            "目标检测的候选框与回归"
+          ]
+        },
+        {
+          "chapter": "第7章 图像分类网络",
+          "title": "语义分割与全卷积网络",
+          "summary": "能说明逐像素分类与上采样恢复分辨率的过程，判断跳跃连接在保留空间细节方面所起的作用。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5.4,
+          "minutes": 55,
+          "prereqs": [
+            "卷积网络与图像分类"
+          ]
+        },
+        {
+          "chapter": "第8章 视频与三维视觉",
+          "title": "视觉任务的评价指标",
+          "summary": "能按任务选择准确率、平均精度均值与交并比等指标，判断指标数值所反映的检测或分割质量。",
+          "importance": 1,
+          "difficulty": 2,
+          "weight": 4.1,
+          "minutes": 45,
+          "prereqs": [
+            "交并比与非极大值抑制"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "智能机器人",
+      "points": [
+        {
+          "chapter": "第1章 机器人概论",
+          "title": "机器人的组成与自由度",
+          "summary": "能说明机械本体、驱动、感知与控制系统的分工，判断关节数与位形空间维度之间的对应关系。",
+          "importance": 2,
+          "difficulty": 1,
+          "weight": 5.6,
+          "minutes": 30,
+          "prereqs": []
+        },
+        {
+          "chapter": "第2章 机器人运动学",
+          "title": "关节类型与坐标系约定",
+          "summary": "能区分转动关节与移动关节的运动形式，按右手规则确定各连杆坐标系中坐标轴的方向与原点位置。",
+          "importance": 2,
+          "difficulty": 1,
+          "weight": 5.6,
+          "minutes": 35,
+          "prereqs": []
+        },
+        {
+          "chapter": "第2章 机器人运动学",
+          "title": "齐次变换与位姿描述",
+          "summary": "能写出平移与旋转的齐次变换矩阵，用矩阵相乘合成复合位姿，并判断多个变换相乘的先后次序。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 7,
+          "minutes": 70,
+          "prereqs": [
+            "关节类型与坐标系约定"
+          ]
+        },
+        {
+          "chapter": "第2章 机器人运动学",
+          "title": "正运动学与D-H参数",
+          "summary": "能按连杆参数建立相邻连杆之间的变换矩阵，连乘得到末端位姿，并判断各参数对应的几何含义。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5.5,
+          "minutes": 50,
+          "prereqs": [
+            "齐次变换与位姿描述"
+          ]
+        },
+        {
+          "chapter": "第2章 机器人运动学",
+          "title": "逆运动学的解与多解",
+          "summary": "能说明逆解存在的条件与多解的来源，判断工作空间边界处雅可比矩阵行列式趋于零的含义。",
+          "importance": 2,
+          "difficulty": 3,
+          "weight": 5.5,
+          "minutes": 70,
+          "prereqs": [
+            "正运动学与D-H参数"
+          ]
+        },
+        {
+          "chapter": "第2章 机器人运动学",
+          "title": "雅可比矩阵与速度关系",
+          "summary": "能说明关节速度到末端速度的线性映射关系，判断奇异位形下机构失去某一个运动方向的具体含义。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5.5,
+          "minutes": 55,
+          "prereqs": [
+            "逆运动学的解与多解"
+          ]
+        },
+        {
+          "chapter": "第3章 机器人动力学",
+          "title": "拉格朗日动力学方程",
+          "summary": "能写出动能、势能与拉格朗日函数之间的关系，判断关节力矩中惯性项与重力项各自的来源。",
+          "importance": 1,
+          "difficulty": 2,
+          "weight": 4.2,
+          "minutes": 55,
+          "prereqs": [
+            "雅可比矩阵与速度关系"
+          ]
+        },
+        {
+          "chapter": "第4章 机器人感知与传感器",
+          "title": "机器人常用内部传感器",
+          "summary": "能说明编码器测量关节角、陀螺仪测量角速度的原理，判断累积误差与温漂产生的具体原因。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 4.2,
+          "minutes": 30,
+          "prereqs": []
+        },
+        {
+          "chapter": "第4章 机器人感知与传感器",
+          "title": "测距与视觉外部传感器",
+          "summary": "能比较超声、激光与视觉测距在精度和视角范围上的差别，判断点云数据的组织形式与典型用途。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5.5,
+          "minutes": 50,
+          "prereqs": [
+            "机器人常用内部传感器"
+          ]
+        },
+        {
+          "chapter": "第4章 机器人感知与传感器",
+          "title": "里程计与航迹推算",
+          "summary": "能按轮式运动模型由两侧轮速推算位姿变化，判断车轮打滑与量化误差造成定位漂移的原因。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5.5,
+          "minutes": 55,
+          "prereqs": [
+            "机器人常用内部传感器"
+          ]
+        },
+        {
+          "chapter": "第5章 定位与建图",
+          "title": "贝叶斯滤波与概率定位",
+          "summary": "能说明贝叶斯滤波中预测与更新两步的递推形式，判断观测似然如何修正位姿的置信分布与不确定度。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 7,
+          "minutes": 70,
+          "prereqs": [
+            "里程计与航迹推算"
+          ]
+        },
+        {
+          "chapter": "第5章 定位与建图",
+          "title": "栅格地图与占据概率",
+          "summary": "能说明栅格单元占据概率的更新方式，判断一帧激光观测对空闲区域与占据区域判定结果的影响。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5.5,
+          "minutes": 50,
+          "prereqs": [
+            "测距与视觉外部传感器"
+          ]
+        },
+        {
+          "chapter": "第5章 定位与建图",
+          "title": "建图与定位的联合估计",
+          "summary": "能说明同时定位与建图中位姿和地图相互依赖的关系，判断闭环检测修正累积漂移的作用。",
+          "importance": 1,
+          "difficulty": 3,
+          "weight": 4.2,
+          "minutes": 65,
+          "prereqs": [
+            "贝叶斯滤波与概率定位",
+            "栅格地图与占据概率"
+          ]
+        },
+        {
+          "chapter": "第6章 路径规划",
+          "title": "A*算法与启发函数",
+          "summary": "能按已付出代价与启发估计选择待扩展栅格，判断启发函数满足何种条件时所得路径保持最优。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 7,
+          "minutes": 65,
+          "prereqs": [
+            "栅格地图与占据概率"
+          ]
+        },
+        {
+          "chapter": "第6章 路径规划",
+          "title": "人工势场与局部避障",
+          "summary": "能写出目标引力与障碍斥力的合成方向，判断目标附近斥力过大与局部极小值导致停滞的成因。",
+          "importance": 1,
+          "difficulty": 2,
+          "weight": 4.2,
+          "minutes": 50,
+          "prereqs": [
+            "A*算法与启发函数"
+          ]
+        },
+        {
+          "chapter": "第6章 路径规划",
+          "title": "关节空间轨迹规划与插值",
+          "summary": "能说明关节空间与笛卡尔空间规划的区别，判断多项式插值满足位置与速度连续所需的条件。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5.5,
+          "minutes": 55,
+          "prereqs": [
+            "A*算法与启发函数"
+          ]
+        },
+        {
+          "chapter": "第7章 机器人控制",
+          "title": "PID控制与参数整定",
+          "summary": "能说明比例、积分与微分项对响应的影响，判断超调量偏大与稳态误差残留时的参数调整方向。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 7,
+          "minutes": 55,
+          "prereqs": []
+        },
+        {
+          "chapter": "第8章 智能机器人系统",
+          "title": "机器人系统的集成与应用",
+          "summary": "能说明感知、决策与执行闭环在典型场景中的组织方式，判断某一模块失效对整体行为的影响。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5.5,
+          "minutes": 45,
+          "prereqs": [
+            "PID控制与参数整定"
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,861 @@
+{
+  "college": "外国语学院",
+  "major": "商务英语",
+  "batch": 1,
+  "courses": [
+    {
+      "name": "国际贸易理论与实务",
+      "points": [
+        {
+          "chapter": "第1章 国际贸易导论",
+          "title": "国际贸易的基本概念与分类",
+          "summary": "能说出国际贸易与对外贸易的联系与区别，按交易标的和清偿方式划分贸易类别，并判断一笔具体业务属于哪一类。",
+          "importance": 2,
+          "difficulty": 1,
+          "weight": 5.0,
+          "minutes": 28,
+          "prereqs": []
+        },
+        {
+          "chapter": "第1章 国际贸易导论",
+          "title": "对外贸易依存度的含义与计算",
+          "summary": "能写出对外贸易依存度的计算式，说明进出口额与国内生产总值的口径对应，并据此比较不同国家的开放程度。",
+          "importance": 2,
+          "difficulty": 3,
+          "weight": 5.9,
+          "minutes": 72,
+          "prereqs": [
+            "国际贸易的基本概念与分类"
+          ]
+        },
+        {
+          "chapter": "第2章 国际分工与世界市场",
+          "title": "国际分工的形成与发展阶段",
+          "summary": "能按时间顺序说明国际分工的几次重大转变，指出每次转变背后的技术与运输条件，判断分工格局变化的成因。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 3.4,
+          "minutes": 33,
+          "prereqs": []
+        },
+        {
+          "chapter": "第2章 国际分工与世界市场",
+          "title": "当代世界市场的主要特征",
+          "summary": "能概括当代世界市场的主体结构、商品结构与区域格局特征，并举例说明跨国公司在其中的组织作用。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 2.8,
+          "minutes": 25,
+          "prereqs": [
+            "国际贸易的基本概念与分类"
+          ]
+        },
+        {
+          "chapter": "第3章 古典国际贸易理论",
+          "title": "绝对优势理论的假设与结论",
+          "summary": "能复述绝对优势理论的假设条件，用两国两产品的例子判断分工方向，并说明该理论在现实中的适用局限。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 8.8,
+          "minutes": 54,
+          "prereqs": []
+        },
+        {
+          "chapter": "第3章 古典国际贸易理论",
+          "title": "比较优势理论的推理过程",
+          "summary": "能按机会成本方法推导比较优势的判定条件，确定两国各自的专业化产品，并说明贸易所得从何而来。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 8.6,
+          "minutes": 80,
+          "prereqs": [
+            "绝对优势理论的假设与结论"
+          ]
+        },
+        {
+          "chapter": "第3章 古典国际贸易理论",
+          "title": "要素禀赋理论的结论与推论",
+          "summary": "能说明要素禀赋理论的假设与基本结论，判断某国在劳动密集型或资本密集型产品上的优势来源。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5.9,
+          "minutes": 46,
+          "prereqs": [
+            "绝对优势理论的假设与结论"
+          ]
+        },
+        {
+          "chapter": "第4章 当代国际贸易理论",
+          "title": "规模经济与产业内贸易",
+          "summary": "能解释规模经济和产品差异化如何形成产业内贸易，并区分产业间贸易与产业内贸易在统计上的表现。",
+          "importance": 2,
+          "difficulty": 3,
+          "weight": 6.3,
+          "minutes": 72,
+          "prereqs": [
+            "比较优势理论的推理过程"
+          ]
+        },
+        {
+          "chapter": "第4章 当代国际贸易理论",
+          "title": "产品生命周期理论的阶段划分",
+          "summary": "能按产品生命周期的四个阶段说明生产地与出口地的转移顺序，并判断某类产品大致处于哪一阶段。",
+          "importance": 1,
+          "difficulty": 2,
+          "weight": 3.2,
+          "minutes": 53,
+          "prereqs": []
+        },
+        {
+          "chapter": "第4章 当代国际贸易理论",
+          "title": "国家竞争优势的钻石模型",
+          "summary": "能画出钻石模型的四个基本要素与两个辅助要素，用该框架分析一国某一产业国际竞争力的来源。",
+          "importance": 2,
+          "difficulty": 3,
+          "weight": 6.1,
+          "minutes": 66,
+          "prereqs": [
+            "要素禀赋理论的结论与推论"
+          ]
+        },
+        {
+          "chapter": "第5章 贸易政策与关税措施",
+          "title": "关税的种类与征收方法",
+          "summary": "能按征税对象、计征方法和差别待遇区分关税种类，判断给定税则条款属于哪一种关税以及如何计征。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 8.2,
+          "minutes": 54,
+          "prereqs": [
+            "国际贸易的基本概念与分类"
+          ]
+        },
+        {
+          "chapter": "第5章 贸易政策与关税措施",
+          "title": "关税的经济效应分析",
+          "summary": "能分析小国与大国征收关税后的价格、生产、消费与福利效应，比较两者净福利变化的方向与幅度差异。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 9.0,
+          "minutes": 80,
+          "prereqs": [
+            "关税的种类与征收方法"
+          ]
+        },
+        {
+          "chapter": "第6章 非关税壁垒与出口管理",
+          "title": "非关税壁垒的主要形式",
+          "summary": "能列举配额、许可证、技术性壁垒等非关税措施，说明各类措施限制进口的作用机制与隐蔽性来源。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 6.3,
+          "minutes": 46,
+          "prereqs": [
+            "关税的种类与征收方法"
+          ]
+        },
+        {
+          "chapter": "第6章 非关税壁垒与出口管理",
+          "title": "出口鼓励与出口管制措施",
+          "summary": "能区分出口补贴、出口信贷与出口管制的作用对象，判断某项政策属于鼓励出口还是限制出口。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 2.8,
+          "minutes": 29,
+          "prereqs": []
+        },
+        {
+          "chapter": "第7章 国际贸易术语与惯例",
+          "title": "常用贸易术语的责任费用划分",
+          "summary": "能比较常用贸易术语在风险转移点、费用负担与保险安排上的差别，并为具体交易条件选定合适术语。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 8.8,
+          "minutes": 59,
+          "prereqs": [
+            "国际贸易的基本概念与分类"
+          ]
+        },
+        {
+          "chapter": "第8章 国际货物买卖合同",
+          "title": "国际货物买卖合同的主要条款",
+          "summary": "能列出合同的主要条款，说明品质、装运、保险与争议解决条款在履约和索赔中的作用与写法。",
+          "importance": 1,
+          "difficulty": 2,
+          "weight": 3.0,
+          "minutes": 43,
+          "prereqs": [
+            "常用贸易术语的责任费用划分"
+          ]
+        },
+        {
+          "chapter": "第9章 贸易救济与区域经济一体化",
+          "title": "反倾销与反补贴的构成要件",
+          "summary": "能说明反倾销的三项构成要件与调查程序，判断给定情形是否满足倾销、损害与因果关系的认定条件。",
+          "importance": 2,
+          "difficulty": 3,
+          "weight": 5.9,
+          "minutes": 72,
+          "prereqs": [
+            "关税的种类与征收方法"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "跨境电商英语",
+      "points": [
+        {
+          "chapter": "第1章 跨境电商行业认知",
+          "title": "跨境电商的主要模式与平台类型",
+          "summary": "能区分B2B、B2C与C2C等模式，说出主流平台的定位差异，并判断某类商品适合进入哪一类平台。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 2.5,
+          "minutes": 25,
+          "prereqs": []
+        },
+        {
+          "chapter": "第1章 跨境电商行业认知",
+          "title": "跨境电商与传统外贸的区别",
+          "summary": "能用英文表述跨境电商在交易链条、订单规模与结算方式上与传统外贸的差别，并举例说明短单化的影响。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5.5,
+          "minutes": 51,
+          "prereqs": [
+            "跨境电商的主要模式与平台类型"
+          ]
+        },
+        {
+          "chapter": "第2章 平台入驻与店铺设置",
+          "title": "账号注册资料的英文填写",
+          "summary": "能读懂注册页面的字段要求，用规范的英文填写企业信息、收款账户与税务资料，避免因信息不一致被驳回。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 3.3,
+          "minutes": 33,
+          "prereqs": [
+            "跨境电商的主要模式与平台类型"
+          ]
+        },
+        {
+          "chapter": "第2章 平台入驻与店铺设置",
+          "title": "店铺政策与卖家行为规范",
+          "summary": "能读懂平台的绩效指标与违规条款，判断哪些操作会触发警告或下架，并说明申诉时需要提交的说明材料。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 2.7,
+          "minutes": 25,
+          "prereqs": [
+            "账号注册资料的英文填写"
+          ]
+        },
+        {
+          "chapter": "第3章 商品发布与详情页",
+          "title": "产品标题的关键词组合规则",
+          "summary": "能按核心词加属性词加场景词的顺序组合英文标题，控制字符长度，并判断标题是否堆砌无关关键词。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 8.5,
+          "minutes": 74,
+          "prereqs": [
+            "跨境电商的主要模式与平台类型"
+          ]
+        },
+        {
+          "chapter": "第3章 商品发布与详情页",
+          "title": "五点描述与卖点英文表达",
+          "summary": "能把产品卖点改写成五点描述，使用动作动词与利益导向句式，并判断描述是否出现绝对化或违规承诺。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 7.7,
+          "minutes": 59,
+          "prereqs": [
+            "产品标题的关键词组合规则"
+          ]
+        },
+        {
+          "chapter": "第3章 商品发布与详情页",
+          "title": "产品图片与详情页的信息组织",
+          "summary": "能说出主图、场景图与尺寸图的排列逻辑，用英文图注说明使用场景，并判断详情页信息的完整度。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 2.9,
+          "minutes": 25,
+          "prereqs": [
+            "产品标题的关键词组合规则"
+          ]
+        },
+        {
+          "chapter": "第4章 站内营销与推广",
+          "title": "站内广告类型与投放位置",
+          "summary": "能区分商品推广、品牌推广与展示推广的展示位置和计费方式，为新品或清库存选择合适广告类型。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5.9,
+          "minutes": 51,
+          "prereqs": [
+            "产品标题的关键词组合规则"
+          ]
+        },
+        {
+          "chapter": "第4章 站内营销与推广",
+          "title": "促销活动报名与优惠设置",
+          "summary": "能读懂平台活动的报名条件与折扣规则，用英文填写活动信息，并核算折后价是否仍有利润空间。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 2.7,
+          "minutes": 33,
+          "prereqs": [
+            "站内广告类型与投放位置"
+          ]
+        },
+        {
+          "chapter": "第5章 客户沟通与询盘回复",
+          "title": "买家询盘的英文回复结构",
+          "summary": "能按致谢、确认需求、给出方案、引导下单的结构回复询盘，语气礼貌简洁，并在二十四小时内完成首轮回复。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 8.3,
+          "minutes": 68,
+          "prereqs": [
+            "产品标题的关键词组合规则"
+          ]
+        },
+        {
+          "chapter": "第5章 客户沟通与询盘回复",
+          "title": "常见客服场景的应答句式",
+          "summary": "能针对尺码咨询、发货时间、关税疑问等场景调用固定句式，说明责任边界，同时避免作出超出政策的承诺。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 7.7,
+          "minutes": 54,
+          "prereqs": [
+            "买家询盘的英文回复结构"
+          ]
+        },
+        {
+          "chapter": "第6章 订单处理与跨境物流",
+          "title": "订单处理流程与发货时效",
+          "summary": "能按付款、备货、打单、发货的顺序说明订单处理节点，用英文向买家解释各节点的时间与异常处理方式。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5.5,
+          "minutes": 56,
+          "prereqs": [
+            "常见客服场景的应答句式"
+          ]
+        },
+        {
+          "chapter": "第6章 订单处理与跨境物流",
+          "title": "跨境物流方式与时效比较",
+          "summary": "能比较邮政小包、专线、商业快递与海外仓在时效、价格与可追踪性上的差别，为不同重量段商品选渠道。",
+          "importance": 2,
+          "difficulty": 3,
+          "weight": 5.9,
+          "minutes": 66,
+          "prereqs": [
+            "订单处理流程与发货时效"
+          ]
+        },
+        {
+          "chapter": "第6章 订单处理与跨境物流",
+          "title": "物流异常与妥投纠纷处理",
+          "summary": "能识别清关延误、丢件与地址错误的英文通知，按平台要求提交物流凭证，并判断责任归属与赔付方式。",
+          "importance": 2,
+          "difficulty": 3,
+          "weight": 5.7,
+          "minutes": 72,
+          "prereqs": [
+            "跨境物流方式与时效比较"
+          ]
+        },
+        {
+          "chapter": "第7章 售后评价与纠纷",
+          "title": "退换货政策的英文表述",
+          "summary": "能用英文写清退换货的适用条件、运费承担与处理时限，并判断买家诉求是否落在政策覆盖范围内。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5.7,
+          "minutes": 56,
+          "prereqs": [
+            "订单处理流程与发货时效"
+          ]
+        },
+        {
+          "chapter": "第7章 售后评价与纠纷",
+          "title": "差评与纠纷的沟通策略",
+          "summary": "能按先共情再说明后补偿的顺序回复差评，识别恶意评价与合理投诉，并选择开case或直接退款的处置方式。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 8.1,
+          "minutes": 68,
+          "prereqs": [
+            "退换货政策的英文表述"
+          ]
+        },
+        {
+          "chapter": "第8章 跨境支付与合规",
+          "title": "跨境收款方式与费用结构",
+          "summary": "能比较平台放款、第三方收款与信用卡通道的到账周期和费率，测算不同收款方式对利润的实际影响。",
+          "importance": 2,
+          "difficulty": 3,
+          "weight": 5.5,
+          "minutes": 72,
+          "prereqs": [
+            "订单处理流程与发货时效"
+          ]
+        },
+        {
+          "chapter": "第8章 跨境支付与合规",
+          "title": "知识产权与平台合规风险",
+          "summary": "能识别商标、专利与版权侵权的常见情形，读懂平台的侵权通知，并说明下架后申诉需要准备的授权文件。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5.9,
+          "minutes": 56,
+          "prereqs": [
+            "店铺政策与卖家行为规范"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "商务翻译",
+      "points": [
+        {
+          "chapter": "第1章 商务翻译概论",
+          "title": "商务翻译的文体特征与功能",
+          "summary": "能说出商务文本信息性强、程式化程度高的特征，判断某段材料属于合同、函电还是宣传文体并选定译法。",
+          "importance": 2,
+          "difficulty": 1,
+          "weight": 4.2,
+          "minutes": 28,
+          "prereqs": []
+        },
+        {
+          "chapter": "第1章 商务翻译概论",
+          "title": "商务翻译的标准与译者素养",
+          "summary": "能说明准确、通顺、得体三者的优先次序，指出译者在术语核查与背景知识准备上的具体动作。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 2.5,
+          "minutes": 29,
+          "prereqs": []
+        },
+        {
+          "chapter": "第2章 商务词汇与术语翻译",
+          "title": "商务术语的对应与选词",
+          "summary": "能区分有固定对应词的术语与需按语境选词的一般词汇，判断译文用词是否符合行业惯例。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 7.6,
+          "minutes": 59,
+          "prereqs": [
+            "商务翻译的文体特征与功能"
+          ]
+        },
+        {
+          "chapter": "第2章 商务词汇与术语翻译",
+          "title": "缩略语与专有名词的处理",
+          "summary": "能识别常见贸易与金融缩略语的完整形式，判断专有名词采用音译、意译还是保留原文的处理方式。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 2.4,
+          "minutes": 25,
+          "prereqs": [
+            "商务术语的对应与选词"
+          ]
+        },
+        {
+          "chapter": "第2章 商务词汇与术语翻译",
+          "title": "词性转换与搭配调整",
+          "summary": "能在英汉互译中完成名词与动词、形容词与副词的转换，调整搭配使其符合译入语表达习惯。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 7.4,
+          "minutes": 54,
+          "prereqs": [
+            "商务术语的对应与选词"
+          ]
+        },
+        {
+          "chapter": "第3章 句式转换与语序调整",
+          "title": "长句拆分与语序重组",
+          "summary": "能切分含多层修饰的英文长句，按汉语时间与逻辑顺序重组译文，并保留原句的条件与让步关系。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 7.2,
+          "minutes": 80,
+          "prereqs": [
+            "词性转换与搭配调整"
+          ]
+        },
+        {
+          "chapter": "第3章 句式转换与语序调整",
+          "title": "被动语态的转换与选用",
+          "summary": "能判断英文被动句在汉语中保留被动、转为主动或补出泛称主语的适用条件，并说明转换理由。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 4.9,
+          "minutes": 46,
+          "prereqs": [
+            "词性转换与搭配调整"
+          ]
+        },
+        {
+          "chapter": "第3章 句式转换与语序调整",
+          "title": "定语从句的汉译处理",
+          "summary": "能根据定语从句与先行者的语义关系，选择前置、后置或分译处理，避免译文出现冗长的定语堆叠。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 7.5,
+          "minutes": 74,
+          "prereqs": [
+            "长句拆分与语序重组"
+          ]
+        },
+        {
+          "chapter": "第4章 商务信函与函电翻译",
+          "title": "商务信函的语气与格式转换",
+          "summary": "能保留英文函件的礼貌层级与固定套语，转换为汉语公函格式，并保持称谓与结束语的得体。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 4.7,
+          "minutes": 36,
+          "prereqs": [
+            "商务翻译的标准与译者素养"
+          ]
+        },
+        {
+          "chapter": "第4章 商务信函与函电翻译",
+          "title": "询盘与还盘函件的翻译",
+          "summary": "能准确传达询盘中的规格、数量与价格条件，判断还盘函中让步与保留的措辞强度是否被译出。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 7.4,
+          "minutes": 68,
+          "prereqs": [
+            "商务信函的语气与格式转换"
+          ]
+        },
+        {
+          "chapter": "第5章 合同与法律文本翻译",
+          "title": "合同条款的条件句翻译",
+          "summary": "能识别合同中的条件、除外与但书结构，用汉语条件句准确再现权利义务的边界，不遗漏限定成分。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 7.2,
+          "minutes": 74,
+          "prereqs": [
+            "询盘与还盘函件的翻译"
+          ]
+        },
+        {
+          "chapter": "第5章 合同与法律文本翻译",
+          "title": "法律文本中情态动词的译法",
+          "summary": "能区分shall、may、must在合同中的规范含义，分别译为应当、可以、必须，避免义务强度被削弱。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 4.9,
+          "minutes": 56,
+          "prereqs": [
+            "合同条款的条件句翻译"
+          ]
+        },
+        {
+          "chapter": "第6章 广告与宣传文本翻译",
+          "title": "广告口号的意译与再创作",
+          "summary": "能判断口号中双关、押韵与节奏的可译性，在保留诉求点的前提下改写，避免字面直译造成语义失落。",
+          "importance": 2,
+          "difficulty": 3,
+          "weight": 7.5,
+          "minutes": 68,
+          "prereqs": [
+            "词性转换与搭配调整"
+          ]
+        },
+        {
+          "chapter": "第6章 广告与宣传文本翻译",
+          "title": "企业简介的英汉互译策略",
+          "summary": "能按译入语读者的阅读习惯调整企业简介的信息顺序，压缩套话、突出资质与业绩，保持宣传语气一致。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 4.7,
+          "minutes": 51,
+          "prereqs": [
+            "广告口号的意译与再创作"
+          ]
+        },
+        {
+          "chapter": "第7章 商标与品牌名称翻译",
+          "title": "商标名称的音译与意译",
+          "summary": "能比较音译、意译与音意结合三种处理的效果，判断某商标译名是否易读、易记且不产生负面联想。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 2.7,
+          "minutes": 33,
+          "prereqs": [
+            "企业简介的英汉互译策略"
+          ]
+        },
+        {
+          "chapter": "第8章 数字与图表翻译",
+          "title": "数量单位与货币表达的转换",
+          "summary": "能处理计量单位换算、货币符号与金额大写，判断译文中的数量表达是否与原文一致且符合单据规范。",
+          "importance": 1,
+          "difficulty": 2,
+          "weight": 4.5,
+          "minutes": 46,
+          "prereqs": [
+            "商务术语的对应与选词"
+          ]
+        },
+        {
+          "chapter": "第8章 数字与图表翻译",
+          "title": "倍数与百分比的中英差异",
+          "summary": "能辨析英汉倍数表达的差异，正确转换增加几倍、翻番与达到几成等说法，避免出现倍数误译。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 7.5,
+          "minutes": 74,
+          "prereqs": [
+            "数量单位与货币表达的转换"
+          ]
+        },
+        {
+          "chapter": "第9章 译稿审校与质量评价",
+          "title": "译后编辑与质量评价标准",
+          "summary": "能按准确性、术语一致性、流畅度三项指标检查译稿，标记机器译文的典型错误并提出修改方案。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5.2,
+          "minutes": 56,
+          "prereqs": [
+            "长句拆分与语序重组"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "跨文化交际",
+      "points": [
+        {
+          "chapter": "第1章 文化与交际",
+          "title": "文化的定义与层次",
+          "summary": "能说出文化在器物、制度与观念三个层面的表现，判断某一行为规范属于哪一层次并说明其习得方式。",
+          "importance": 2,
+          "difficulty": 1,
+          "weight": 4.2,
+          "minutes": 28,
+          "prereqs": []
+        },
+        {
+          "chapter": "第1章 文化与交际",
+          "title": "交际的构成要素与模式",
+          "summary": "能列出编码、解码、渠道、反馈与语境等交际要素，用交际模式解释一次跨文化误解究竟产生在哪个环节。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 4.9,
+          "minutes": 32,
+          "prereqs": [
+            "文化的定义与层次"
+          ]
+        },
+        {
+          "chapter": "第1章 文化与交际",
+          "title": "文化休克的表现与阶段",
+          "summary": "能说出文化休克在情绪与行为上的典型表现，按蜜月、沮丧、调整、适应四阶段判断个体所处状态。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5.3,
+          "minutes": 56,
+          "prereqs": [
+            "交际的构成要素与模式"
+          ]
+        },
+        {
+          "chapter": "第2章 文化维度理论",
+          "title": "霍夫斯泰德文化维度框架",
+          "summary": "能说出权力距离、个体主义、不确定性规避等维度的含义，用维度分值比较两国商务沟通的偏好差异。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 7.1,
+          "minutes": 49,
+          "prereqs": [
+            "文化的定义与层次"
+          ]
+        },
+        {
+          "chapter": "第2章 文化维度理论",
+          "title": "个体主义与集体主义的差异",
+          "summary": "能区分两类文化在自我认同、决策方式与责任归属上的差别，判断某次谈判中对方的决策链条长度。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 7.4,
+          "minutes": 54,
+          "prereqs": [
+            "霍夫斯泰德文化维度框架"
+          ]
+        },
+        {
+          "chapter": "第2章 文化维度理论",
+          "title": "高语境与低语境文化",
+          "summary": "能按信息传递对语境的依赖程度区分两类文化，判断一段商务对话中言外之意应如何解读。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 6.9,
+          "minutes": 59,
+          "prereqs": [
+            "霍夫斯泰德文化维度框架"
+          ]
+        },
+        {
+          "chapter": "第3章 语言与文化",
+          "title": "语言相对性与词汇空缺",
+          "summary": "能举例说明某文化特有概念在另一语言中缺乏对应词的现象，并提出解释性翻译或借词的处理办法。",
+          "importance": 2,
+          "difficulty": 3,
+          "weight": 4.9,
+          "minutes": 66,
+          "prereqs": [
+            "文化休克的表现与阶段"
+          ]
+        },
+        {
+          "chapter": "第3章 语言与文化",
+          "title": "称谓与敬语的文化差异",
+          "summary": "能比较英汉在称谓、头衔与敬语使用上的规则差异，判断跨文化场合中称呼失误可能造成的失礼。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 4.9,
+          "minutes": 32,
+          "prereqs": [
+            "语言相对性与词汇空缺"
+          ]
+        },
+        {
+          "chapter": "第3章 语言与文化",
+          "title": "委婉语与禁忌语的使用",
+          "summary": "能识别话题禁忌与委婉表达，判断哪些提问在对方文化中属于冒犯，并给出替代表达方式。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 4.4,
+          "minutes": 36,
+          "prereqs": [
+            "语言相对性与词汇空缺"
+          ]
+        },
+        {
+          "chapter": "第4章 非语言交际",
+          "title": "体态语的跨文化差异",
+          "summary": "能说明眼神、手势、身体距离在不同文化中的含义差异，判断同一动作可能被误读的原因。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5.1,
+          "minutes": 46,
+          "prereqs": [
+            "交际的构成要素与模式"
+          ]
+        },
+        {
+          "chapter": "第4章 非语言交际",
+          "title": "时间与空间观念的文化差异",
+          "summary": "能区分单时制与多时制文化在守时和排程上的差别，判断约会迟到或临时改期在对方眼中的严重程度。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 4.6,
+          "minutes": 51,
+          "prereqs": [
+            "体态语的跨文化差异"
+          ]
+        },
+        {
+          "chapter": "第4章 非语言交际",
+          "title": "商务礼仪中的非语言细节",
+          "summary": "能说出名片交换、握手力度与座次安排中的文化规则，判断某次接待安排是否触犯对方习俗。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 2.5,
+          "minutes": 33,
+          "prereqs": [
+            "时间与空间观念的文化差异"
+          ]
+        },
+        {
+          "chapter": "第5章 价值观与思维方式",
+          "title": "面子观念与礼貌策略",
+          "summary": "能区分积极面子与消极面子，说明不同文化在直接拒绝与间接暗示上的偏好，判断某句回应是否构成失礼。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 7.8,
+          "minutes": 68,
+          "prereqs": [
+            "高语境与低语境文化"
+          ]
+        },
+        {
+          "chapter": "第5章 价值观与思维方式",
+          "title": "归因方式的文化差异",
+          "summary": "能说明个体归因与情境归因的差别，判断对同一失误的归因倾向如何影响跨文化团队的信任建立。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 4.7,
+          "minutes": 51,
+          "prereqs": [
+            "霍夫斯泰德文化维度框架"
+          ]
+        },
+        {
+          "chapter": "第6章 跨文化冲突与适应",
+          "title": "跨文化冲突的成因与化解",
+          "summary": "能区分利益冲突、认知冲突与情感冲突，针对具体情境设计先降温再澄清后协商的处理步骤。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 7.8,
+          "minutes": 80,
+          "prereqs": [
+            "面子观念与礼貌策略"
+          ]
+        },
+        {
+          "chapter": "第6章 跨文化冲突与适应",
+          "title": "文化适应与跨文化能力",
+          "summary": "能说出文化适应的常见策略，按知识、动机、技能三方面评估一个人的跨文化沟通能力水平。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 4.6,
+          "minutes": 46,
+          "prereqs": [
+            "文化休克的表现与阶段"
+          ]
+        },
+        {
+          "chapter": "第7章 商务情境中的跨文化沟通",
+          "title": "跨文化商务谈判中的沟通策略",
+          "summary": "能根据对方文化的决策方式与表达风格调整谈判节奏、让步顺序与书面确认方式，并说明调整依据。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 7.6,
+          "minutes": 74,
+          "prereqs": [
+            "个体主义与集体主义的差异"
+          ]
+        },
+        {
+          "chapter": "第7章 商务情境中的跨文化沟通",
+          "title": "跨文化团队管理中的沟通",
+          "summary": "能识别多文化团队在会议发言、反馈方式与决策共识上的摩擦点，提出可执行的沟通规则与会议安排。",
+          "importance": 2,
+          "difficulty": 3,
+          "weight": 5.3,
+          "minutes": 78,
+          "prereqs": [
+            "委婉语与禁忌语的使用"
+          ]
+        }
+      ]
+    }
+  ]
+}

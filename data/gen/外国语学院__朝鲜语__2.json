@@ -1,0 +1,640 @@
+{
+  "college": "外国语学院",
+  "major": "朝鲜语",
+  "batch": 2,
+  "courses": [
+    {
+      "name": "跨境电商韩国语",
+      "points": [
+        {
+          "chapter": "第1章 跨境电商平台与流程",
+          "title": "跨境电商的交易流程环节",
+          "summary": "能按选品、上架、下单、支付、发货与售后排出完整流程，指出各环节涉及的单据与时限责任。",
+          "importance": 2,
+          "difficulty": 1,
+          "weight": 5.1,
+          "minutes": 30,
+          "prereqs": []
+        },
+        {
+          "chapter": "第2章 商品标题与关键词",
+          "title": "平台商品标题的结构",
+          "summary": "能拆解标题中的品牌、品类、属性与用途四类信息，按平台规则重排词序，避免堆砌无关热词。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5.7,
+          "minutes": 45,
+          "prereqs": [
+            "跨境电商的交易流程环节"
+          ]
+        },
+        {
+          "chapter": "第2章 商品标题与关键词",
+          "title": "搜索关键词的选取与布局",
+          "summary": "能按买家搜索习惯选出核心词与长尾词，说明关键词在标题、属性栏与详情页中的分布位置。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 6.9,
+          "minutes": 50,
+          "prereqs": [
+            "平台商品标题的结构"
+          ]
+        },
+        {
+          "chapter": "第3章 商品详情页文案",
+          "title": "商品卖点句的韩语表达",
+          "summary": "能把中文卖点改写为韩语短句，控制修饰语长度，突出使用场景与效果，避免夸大功效的表述。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 6.1,
+          "minutes": 50,
+          "prereqs": [
+            "搜索关键词的选取与布局"
+          ]
+        },
+        {
+          "chapter": "第3章 商品详情页文案",
+          "title": "规格参数表的翻译",
+          "summary": "能把尺码、材质与容量等参数转写成韩语惯用标记，统一单位与表述，处理中韩尺码的对应差异。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5.7,
+          "minutes": 45,
+          "prereqs": []
+        },
+        {
+          "chapter": "第3章 商品详情页文案",
+          "title": "详情页的版块组织",
+          "summary": "能按卖点、细节、使用说明与售后四段组织详情页，安排图文顺序，判断信息是否重复或缺漏。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5.5,
+          "minutes": 45,
+          "prereqs": [
+            "规格参数表的翻译"
+          ]
+        },
+        {
+          "chapter": "第4章 客服咨询与议价",
+          "title": "售前咨询的常见问句",
+          "summary": "能听懂库存、材质、发货时间与优惠的提问，按问题类型给出简短明确的答复并追加引导。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 4.4,
+          "minutes": 30,
+          "prereqs": []
+        },
+        {
+          "chapter": "第4章 客服咨询与议价",
+          "title": "议价与优惠的应答策略",
+          "summary": "能在不损伤利润的前提下回应降价要求，用满减、赠品与包邮替代直接降价，并说明使用条件。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5.4,
+          "minutes": 45,
+          "prereqs": [
+            "售前咨询的常见问句"
+          ]
+        },
+        {
+          "chapter": "第5章 订单、支付与物流",
+          "title": "下单确认与支付提醒",
+          "summary": "能核对订单的商品、数量与收货信息，用礼貌用语提醒付款期限，说明支付失败时的处理方式。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 4.2,
+          "minutes": 30,
+          "prereqs": [
+            "跨境电商的交易流程环节"
+          ]
+        },
+        {
+          "chapter": "第5章 订单、支付与物流",
+          "title": "物流时效与追踪说明",
+          "summary": "能说明发货周期、承运方式与追踪单号的查询入口，按地区差异告知预计到达时间并留出余量。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5.5,
+          "minutes": 45,
+          "prereqs": [
+            "下单确认与支付提醒"
+          ]
+        },
+        {
+          "chapter": "第5章 订单、支付与物流",
+          "title": "清关与关税的告知用语",
+          "summary": "能向买家说明清关所需资料、关税承担方与可能产生的附加费用，避免作出包税之类的绝对承诺。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 6.8,
+          "minutes": 65,
+          "prereqs": [
+            "物流时效与追踪说明"
+          ]
+        },
+        {
+          "chapter": "第6章 退换货与差评处理",
+          "title": "退换货政策的表述",
+          "summary": "能写清退货条件、期限与运费承担，区分质量问题与个人原因的差别，并说明不予受理的情形。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5.5,
+          "minutes": 45,
+          "prereqs": [
+            "清关与关税的告知用语"
+          ]
+        },
+        {
+          "chapter": "第6章 退换货与差评处理",
+          "title": "差评回复的补救话术",
+          "summary": "能按事实、致歉、方案与跟进四步回复差评，避免与买家争辩，把处理结果留在公开回复中。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 6.6,
+          "minutes": 70,
+          "prereqs": [
+            "退换货政策的表述"
+          ]
+        },
+        {
+          "chapter": "第7章 营销推广与直播话术",
+          "title": "促销活动的文案设计",
+          "summary": "能为限时折扣、满减与组合套装分别设计文案，写清活动时间与门槛，避免价格表述引起歧义。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5.4,
+          "minutes": 45,
+          "prereqs": []
+        },
+        {
+          "chapter": "第7章 营销推广与直播话术",
+          "title": "直播带货的话术结构",
+          "summary": "能按开场暖场、产品演示、异议回应与促单四段组织直播话术，控制节奏并给出明确的购买指引。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 6.5,
+          "minutes": 85,
+          "prereqs": [
+            "促销活动的文案设计"
+          ]
+        },
+        {
+          "chapter": "第8章 合规与消费者权益",
+          "title": "韩国消费者权益法规要点",
+          "summary": "能说明冷却期退货、标示广告与个人信息处理的基本要求，判断哪些商品不适用无理由退货。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5.4,
+          "minutes": 50,
+          "prereqs": []
+        },
+        {
+          "chapter": "第8章 合规与消费者权益",
+          "title": "广告用语的合规红线",
+          "summary": "能识别绝对化、疗效化与比较性表述的风险，把夸张说法改写为可举证的客观描述。能划出可写与不可写的界限。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5.2,
+          "minutes": 45,
+          "prereqs": [
+            "韩国消费者权益法规要点"
+          ]
+        },
+        {
+          "chapter": "第8章 合规与消费者权益",
+          "title": "跨文化沟通的礼貌策略",
+          "summary": "能按韩国买家的称呼习惯与敬语阶选择措辞，用缓冲表达拒绝，减少直接否定带来的摩擦。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 4.1,
+          "minutes": 30,
+          "prereqs": []
+        }
+      ]
+    },
+    {
+      "name": "朝鲜半岛概况",
+      "points": [
+        {
+          "chapter": "第1章 自然地理与行政区划",
+          "title": "半岛的地形与气候特征",
+          "summary": "能说明半岛山地与平原的分布、三面环海的海岸特点，以及季风影响下的四季降水差异。能比较半岛南北两侧的气候差别。",
+          "importance": 2,
+          "difficulty": 1,
+          "weight": 5.3,
+          "minutes": 30,
+          "prereqs": []
+        },
+        {
+          "chapter": "第1章 自然地理与行政区划",
+          "title": "行政区划与主要城市",
+          "summary": "能说出韩国与朝鲜一级行政区的划分方式，指出主要城市的功能定位与所处的道或直辖市。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 4.2,
+          "minutes": 25,
+          "prereqs": []
+        },
+        {
+          "chapter": "第2章 人口与社会结构",
+          "title": "人口分布与城市化",
+          "summary": "能解释人口向首都圈集中的成因与后果，说明低生育率与老龄化对劳动力结构的影响。能指出首都圈房价与通勤的关联。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5.6,
+          "minutes": 50,
+          "prereqs": [
+            "行政区划与主要城市"
+          ]
+        },
+        {
+          "chapter": "第3章 历史沿革与近现代变迁",
+          "title": "朝鲜王朝的建立与制度",
+          "summary": "能说明朝鲜王朝的建立过程、中央官制与科举取士的关系，指出士林与勋旧势力的消长。能说明两班官僚的选拔与晋升路径。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5.6,
+          "minutes": 50,
+          "prereqs": []
+        },
+        {
+          "chapter": "第3章 历史沿革与近现代变迁",
+          "title": "近代开港与殖民时期",
+          "summary": "能按开港、甲午改革与殖民统治的顺序梳理重大节点，说明殖民政策对土地与产业的影响。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 7.1,
+          "minutes": 75,
+          "prereqs": [
+            "朝鲜王朝的建立与制度"
+          ]
+        },
+        {
+          "chapter": "第3章 历史沿革与近现代变迁",
+          "title": "光复与南北分治的形成",
+          "summary": "能说明光复后占领分区、南北各自建政与停战协定签订的过程，指出分裂格局的制度根源。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 7.3,
+          "minutes": 70,
+          "prereqs": [
+            "近代开港与殖民时期"
+          ]
+        },
+        {
+          "chapter": "第4章 政治制度与外交关系",
+          "title": "韩国总统制与国会",
+          "summary": "能说明总统的产生方式与任期、国会的一院制结构，以及总统与国会相互制约的主要手段。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5.3,
+          "minutes": 45,
+          "prereqs": [
+            "光复与南北分治的形成"
+          ]
+        },
+        {
+          "chapter": "第4章 政治制度与外交关系",
+          "title": "朝鲜的政治体制特征",
+          "summary": "能说明朝鲜劳动党的执政地位、最高人民会议的形式职能与权力集中的组织原则。能指出其与韩国制度的关键差异。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5.3,
+          "minutes": 45,
+          "prereqs": [
+            "光复与南北分治的形成"
+          ]
+        },
+        {
+          "chapter": "第5章 经济结构与产业特征",
+          "title": "韩国财阀经济结构",
+          "summary": "能解释财阀的交叉持股与家族控制方式，说明其在出口导向工业化中的作用与争议。能说明其治理结构存在的问题。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 6.7,
+          "minutes": 70,
+          "prereqs": [
+            "韩国总统制与国会"
+          ]
+        },
+        {
+          "chapter": "第5章 经济结构与产业特征",
+          "title": "朝鲜的计划经济特征",
+          "summary": "能说明朝鲜的计划体制、配给制度与先军经济取向，指出其对外贸易与外部援助的依赖。能说明经济特区政策的变化。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5.3,
+          "minutes": 50,
+          "prereqs": [
+            "朝鲜的政治体制特征"
+          ]
+        },
+        {
+          "chapter": "第6章 教育、宗教与民俗",
+          "title": "韩国的教育体系与升学",
+          "summary": "能说明学制阶段、高考与大学录取的基本流程，指出课外补习盛行背后的结构性原因。能说明职业教育与普通教育的分流。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5.1,
+          "minutes": 45,
+          "prereqs": []
+        },
+        {
+          "chapter": "第6章 教育、宗教与民俗",
+          "title": "宗教分布与民俗节日",
+          "summary": "能说出韩国主要宗教的分布特点，说明春节、秋夕等节日的祭祖习俗与时令食俗。能说明岁时风俗与家族制度的关系。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 4.2,
+          "minutes": 25,
+          "prereqs": []
+        },
+        {
+          "chapter": "第7章 语言文字与文化特征",
+          "title": "韩文的创制与文字政策",
+          "summary": "能说明训民正音的创制背景与原理，指出韩文专用与汉字混用政策的变化及其影响。能说明表音文字对识字率的影响。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5.3,
+          "minutes": 45,
+          "prereqs": []
+        },
+        {
+          "chapter": "第7章 语言文字与文化特征",
+          "title": "韩流文化的传播路径",
+          "summary": "能按影视、音乐与网络平台三条路径说明韩流的扩散机制，指出政府文化政策的作用。能说明粉丝社群在传播中的作用。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5.1,
+          "minutes": 45,
+          "prereqs": [
+            "韩文的创制与文字政策"
+          ]
+        },
+        {
+          "chapter": "第8章 南北关系与区域热点",
+          "title": "南北对话的历史节点",
+          "summary": "能列出南北之间具有代表性的对话与协议，说明各次接触的背景、成果与执行情况。能说明各阶段对话受阻的主要原因。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 6.6,
+          "minutes": 70,
+          "prereqs": [
+            "光复与南北分治的形成"
+          ]
+        },
+        {
+          "chapter": "第8章 南北关系与区域热点",
+          "title": "半岛无核化议题的由来",
+          "summary": "能说明相关谈判的主要参与方与分歧焦点，区分各方提出的阶段方案，指出问题的症结所在。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 6.7,
+          "minutes": 75,
+          "prereqs": [
+            "南北对话的历史节点"
+          ]
+        },
+        {
+          "chapter": "第8章 南北关系与区域热点",
+          "title": "中韩关系的发展脉络",
+          "summary": "能按建交、经贸升温与摩擦出现的顺序说明中韩关系的变化，指出影响关系的结构因素。能说明人文交流在其中的作用。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5.3,
+          "minutes": 50,
+          "prereqs": [
+            "光复与南北分治的形成"
+          ]
+        },
+        {
+          "chapter": "第8章 南北关系与区域热点",
+          "title": "半岛问题的研究资料类型",
+          "summary": "能区分官方文件、统计年鉴与媒体报道的资料性质，判断其立场与可信度，说明交叉印证的方法。",
+          "importance": 1,
+          "difficulty": 2,
+          "weight": 4.0,
+          "minutes": 35,
+          "prereqs": []
+        }
+      ]
+    },
+    {
+      "name": "韩国文学作品选读",
+      "points": [
+        {
+          "chapter": "第1章 韩国文学的分期与文体",
+          "title": "韩国文学的分期与代表文体",
+          "summary": "能按上古、高丽、朝鲜、近代与现代划分文学史阶段，指出各期主导文体与留存形态。能说明各期文献的保存状况。",
+          "importance": 2,
+          "difficulty": 1,
+          "weight": 5.1,
+          "minutes": 30,
+          "prereqs": []
+        },
+        {
+          "chapter": "第2章 乡歌与时调",
+          "title": "乡歌的形态与功能",
+          "summary": "能说明乡歌的十句体结构与咒术、赞佛功能，把作品放回创作场合解释其修辞选择。能说明其与佛教仪式的结合方式。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5.2,
+          "minutes": 45,
+          "prereqs": [
+            "韩国文学的分期与代表文体"
+          ]
+        },
+        {
+          "chapter": "第2章 乡歌与时调",
+          "title": "时调三段式的结构与节奏",
+          "summary": "能划分时调的初章、中章与终章，指出各章的节奏与转折功能，说明其与汉诗在格律上的差别。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 5.8,
+          "minutes": 50,
+          "prereqs": [
+            "乡歌的形态与功能"
+          ]
+        },
+        {
+          "chapter": "第3章 古典小说的叙事传统",
+          "title": "盘瑟俚与说唱文学",
+          "summary": "能说明盘瑟俚的表演构成、唱调与说白的配合，指出其在市井阶层中流行的社会条件。能说明其脚本整理与传承方式。",
+          "importance": 1,
+          "difficulty": 2,
+          "weight": 4.5,
+          "minutes": 35,
+          "prereqs": []
+        },
+        {
+          "chapter": "第3章 古典小说的叙事传统",
+          "title": "古典小说的劝善主题",
+          "summary": "能归纳古典小说常见的因果报应与劝善结构，说明其与儒家伦理、读者期待之间的关系。能说明结局安排背后的伦理预设。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5.2,
+          "minutes": 45,
+          "prereqs": [
+            "盘瑟俚与说唱文学"
+          ]
+        },
+        {
+          "chapter": "第4章 近代文学的转型",
+          "title": "新小说的启蒙意识",
+          "summary": "能说明新小说在题材、叙述者与语言上的变化，指出其承担启蒙宣传功能的写作特征。能说明其与旧小说在结构上的断裂。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5.2,
+          "minutes": 45,
+          "prereqs": [
+            "古典小说的劝善主题"
+          ]
+        },
+        {
+          "chapter": "第4章 近代文学的转型",
+          "title": "近代诗歌的自由体转向",
+          "summary": "能说明近代诗在格律、分行与口语化上的变化，指出其与民族意识觉醒之间的关联。能说明其与翻译诗歌的互动关系。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5.2,
+          "minutes": 45,
+          "prereqs": [
+            "时调三段式的结构与节奏"
+          ]
+        },
+        {
+          "chapter": "第5章 现代诗歌的意象",
+          "title": "现代诗的意象与节奏",
+          "summary": "能提取诗中的核心意象，说明其反复与变奏形成的节奏，并归纳意象之间构成的意义张力。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 6.5,
+          "minutes": 60,
+          "prereqs": [
+            "近代诗歌的自由体转向"
+          ]
+        },
+        {
+          "chapter": "第6章 现代小说的主题",
+          "title": "现代小说的叙述视角",
+          "summary": "能判断作品采用第一人称、全知或限知视角，说明视角选择对信息控制与同情感的影响。能说明视角转换所在段落的用意。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 6.8,
+          "minutes": 65,
+          "prereqs": [
+            "新小说的启蒙意识"
+          ]
+        },
+        {
+          "chapter": "第6章 现代小说的主题",
+          "title": "作品中的人物关系图",
+          "summary": "能画出主要人物之间的亲缘与利益关系，标出冲突的起点，据此解释情节推进的动力。能说明次要人物承担的衬托作用。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5.4,
+          "minutes": 50,
+          "prereqs": [
+            "现代小说的叙述视角"
+          ]
+        },
+        {
+          "chapter": "第6章 现代小说的主题",
+          "title": "殖民经验题材的解读",
+          "summary": "能结合作品中的语言、身份与空间描写，说明殖民经验如何转化为叙事冲突与人物困境。能说明作品对同化政策的回应方式。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 6.7,
+          "minutes": 70,
+          "prereqs": [
+            "现代小说的叙述视角"
+          ]
+        },
+        {
+          "chapter": "第6章 现代小说的主题",
+          "title": "分裂与战争题材的解读",
+          "summary": "能说明战争与分裂经验在作品中的呈现方式，区分亲历者的记忆与后代的想象重构。能说明创伤记忆的叙述策略。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 6.5,
+          "minutes": 65,
+          "prereqs": [
+            "殖民经验题材的解读"
+          ]
+        },
+        {
+          "chapter": "第6章 现代小说的主题",
+          "title": "工业化与城市化的书写",
+          "summary": "能指出作品中城乡迁移、劳动与消费的描写，说明其反映的社会结构与价值冲突。能说明人物在迁移中的身份变化。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5.2,
+          "minutes": 45,
+          "prereqs": [
+            "分裂与战争题材的解读"
+          ]
+        },
+        {
+          "chapter": "第7章 作品细读与人物分析",
+          "title": "女性作家的叙事声音",
+          "summary": "能辨识女性作者在题材选择与叙述语气上的特点，说明其如何回应父权秩序与家庭角色。能说明其在文学史中的位置。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5.2,
+          "minutes": 45,
+          "prereqs": [
+            "作品中的人物关系图"
+          ]
+        },
+        {
+          "chapter": "第7章 作品细读与人物分析",
+          "title": "方言与口语的文体效果",
+          "summary": "能指出方言词与口语短句在人物塑造与地域氛围上的作用，判断其与标准语形成的语体反差。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5.0,
+          "minutes": 45,
+          "prereqs": [
+            "作品中的人物关系图"
+          ]
+        },
+        {
+          "chapter": "第7章 作品细读与人物分析",
+          "title": "象征与反讽的识别",
+          "summary": "能找出反复出现的物象并说明其象征义，识别叙述者表面褒扬与实际贬抑之间的反讽。能说明其在文学史中的位置。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 6.3,
+          "minutes": 60,
+          "prereqs": [
+            "现代诗的意象与节奏"
+          ]
+        },
+        {
+          "chapter": "第8章 文学批评与比较阅读",
+          "title": "作品主题的比较阅读",
+          "summary": "能选取题材相近的两篇作品，从人物处境与结局安排比较主题差异，说明差异产生的成因。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 6.1,
+          "minutes": 60,
+          "prereqs": [
+            "象征与反讽的识别"
+          ]
+        },
+        {
+          "chapter": "第8章 文学批评与比较阅读",
+          "title": "文学评论的写作框架",
+          "summary": "能按引论、文本分析、理论支撑与结论组织评论，做到论点有据、引文规范、不作空泛评价。",
+          "importance": 1,
+          "difficulty": 2,
+          "weight": 4.1,
+          "minutes": 35,
+          "prereqs": [
+            "作品主题的比较阅读"
+          ]
+        }
+      ]
+    }
+  ]
+}

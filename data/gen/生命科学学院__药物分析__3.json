@@ -1,0 +1,461 @@
+{
+  "college": "生命科学学院",
+  "major": "药物分析",
+  "batch": 3,
+  "courses": [
+    {
+      "name": "药事管理与法规",
+      "points": [
+        {
+          "chapter": "第1章 药事管理与法规概述",
+          "title": "药事管理与法规的研究范围",
+          "summary": "能说明药事管理覆盖的研制、生产、经营与使用环节，判断法律、行政法规与部门规章的效力先后与适用顺序。",
+          "importance": 2,
+          "difficulty": 1,
+          "weight": 4.2,
+          "minutes": 25,
+          "prereqs": []
+        },
+        {
+          "chapter": "第1章 药事管理与法规概述",
+          "title": "药品的定义与质量特性",
+          "summary": "能按法定定义判断某物质是否按药品管理，说明安全性、有效性、均一性与稳定性四项特性各自所指的具体含义。",
+          "importance": 3,
+          "difficulty": 1,
+          "weight": 5.8,
+          "minutes": 30,
+          "prereqs": [
+            "药事管理与法规的研究范围"
+          ]
+        },
+        {
+          "chapter": "第1章 药事管理与法规概述",
+          "title": "执业药师制度与职责",
+          "summary": "能说明执业药师的注册、继续教育与执业范围要求，判断药品经营与使用环节必须由执业药师承担的工作内容。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 2.5,
+          "minutes": 35,
+          "prereqs": [
+            "药品的定义与质量特性"
+          ]
+        },
+        {
+          "chapter": "第2章 药品监督管理体制与法定标准",
+          "title": "药品监督管理机构的职责分工",
+          "summary": "能区分药品监督管理部门与卫生健康、市场监管部门的职责边界，判断某项具体事务应当由哪一级机构受理。",
+          "importance": 2,
+          "difficulty": 1,
+          "weight": 4.2,
+          "minutes": 25,
+          "prereqs": []
+        },
+        {
+          "chapter": "第2章 药品监督管理体制与法定标准",
+          "title": "国家药品标准的组成与效力",
+          "summary": "能说出药典、局颁标准与注册标准的适用范围，判断标准之间出现差异时应优先执行的文本及其理由。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 6.5,
+          "minutes": 45,
+          "prereqs": [
+            "药品监督管理机构的职责分工"
+          ]
+        },
+        {
+          "chapter": "第2章 药品监督管理体制与法定标准",
+          "title": "药品质量公告与抽验制度",
+          "summary": "能说明监督抽验与评价抽验的目的差别，判断抽验不合格结果对生产企业与经营使用单位的不同处理方式。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 2.5,
+          "minutes": 30,
+          "prereqs": [
+            "国家药品标准的组成与效力"
+          ]
+        },
+        {
+          "chapter": "第3章 药品注册管理",
+          "title": "药物临床试验的分期与目的",
+          "summary": "能说明Ⅰ至Ⅳ期试验各自回答的安全性与有效性问题的差别，判断某试验方案属于哪一期及其对申报资料的作用。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 6.7,
+          "minutes": 55,
+          "prereqs": []
+        },
+        {
+          "chapter": "第3章 药品注册管理",
+          "title": "药品注册的分类与申报路径",
+          "summary": "能按中药、化学药与生物制品区分注册分类，判断创新药、改良型新药与仿制药在申报资料要求上的差异所在。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 6.7,
+          "minutes": 65,
+          "prereqs": [
+            "药物临床试验的分期与目的"
+          ]
+        },
+        {
+          "chapter": "第3章 药品注册管理",
+          "title": "药品上市许可持有人制度",
+          "summary": "能说明持有人对全生命周期质量负责的范围，判断委托生产与委托检验情形下责任主体与义务的归属方式。",
+          "importance": 2,
+          "difficulty": 3,
+          "weight": 5.8,
+          "minutes": 75,
+          "prereqs": [
+            "药品注册的分类与申报路径"
+          ]
+        },
+        {
+          "chapter": "第4章 药品生产管理",
+          "title": "药品生产质量管理的基本要求",
+          "summary": "能说明机构人员、厂房设施与文件管理的基本规定，判断生产记录与批记录应当保存的期限及其规定依据。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 6.7,
+          "minutes": 45,
+          "prereqs": []
+        },
+        {
+          "chapter": "第4章 药品生产管理",
+          "title": "GMP中的验证与偏差处理",
+          "summary": "能按验证生命周期判断厂房、工艺与清洁验证的先后关系，说明偏差调查与纠正预防措施的完整处置流程。",
+          "importance": 2,
+          "difficulty": 3,
+          "weight": 5.8,
+          "minutes": 90,
+          "prereqs": [
+            "药品生产质量管理的基本要求"
+          ]
+        },
+        {
+          "chapter": "第4章 药品生产管理",
+          "title": "药品批号与有效期管理",
+          "summary": "能说明批号的编制规则与有效期的标示方式，判断超过有效期或未标明批号的药品在流通环节的处置要求。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 2.5,
+          "minutes": 35,
+          "prereqs": [
+            "药品生产质量管理的基本要求"
+          ]
+        },
+        {
+          "chapter": "第5章 药品经营管理",
+          "title": "药品经营质量管理规范要点",
+          "summary": "能说明采购、验收、储存与销售各环节的记录要求，判断冷链药品在运输温控失效后应当采取的处理原则。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5,
+          "minutes": 55,
+          "prereqs": []
+        },
+        {
+          "chapter": "第5章 药品经营管理",
+          "title": "处方药与非处方药分类管理",
+          "summary": "能按安全性区分甲类与乙类非处方药，判断某药品在零售药店销售时是否需要凭处方并实行专柜摆放的要求。",
+          "importance": 2,
+          "difficulty": 1,
+          "weight": 4.2,
+          "minutes": 25,
+          "prereqs": [
+            "药品经营质量管理规范要点"
+          ]
+        },
+        {
+          "chapter": "第6章 医疗机构药事管理",
+          "title": "医疗机构药事管理组织与职责",
+          "summary": "能说明药事管理与药物治疗学委员会的职责范围，判断处方审核、调剂与静脉用药集中调配三者的分工要求。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5,
+          "minutes": 65,
+          "prereqs": []
+        },
+        {
+          "chapter": "第6章 医疗机构药事管理",
+          "title": "处方管理办法与调剂规范",
+          "summary": "能按处方权限与限量规定审核处方，判断不规范处方与用药不适宜处方各自应当采取的退回与处理步骤。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 6.7,
+          "minutes": 45,
+          "prereqs": [
+            "医疗机构药事管理组织与职责"
+          ]
+        },
+        {
+          "chapter": "第7章 药品不良反应与药物警戒",
+          "title": "药品不良反应的报告与监测",
+          "summary": "能区分新的、严重的与罕见的不良反应类型，判断个例报告与群体事件的报告时限和逐级上报的路径要求。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5,
+          "minutes": 55,
+          "prereqs": []
+        },
+        {
+          "chapter": "第7章 药品不良反应与药物警戒",
+          "title": "药物警戒与风险管理计划",
+          "summary": "能说明药物警戒覆盖上市后全生命周期的意义，判断某风险信号需要采取的风险最小化措施与再评价方式。",
+          "importance": 1,
+          "difficulty": 3,
+          "weight": 4.2,
+          "minutes": 75,
+          "prereqs": [
+            "药品不良反应的报告与监测"
+          ]
+        },
+        {
+          "chapter": "第8章 特殊管理药品",
+          "title": "麻醉药品与精神药品的管理",
+          "summary": "能按管制目录判断药品所属类别，说明专库储存、双人双锁与专用处方的管理要求及记录保存的年限规定。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 6.7,
+          "minutes": 65,
+          "prereqs": []
+        },
+        {
+          "chapter": "第9章 中药管理与药品知识产权",
+          "title": "中药品种保护与知识产权",
+          "summary": "能说明中药品种保护与专利保护在对象和期限上的区别，判断某中药品种可以同时适用的保护途径与申报顺序。",
+          "importance": 1,
+          "difficulty": 2,
+          "weight": 3.3,
+          "minutes": 45,
+          "prereqs": []
+        }
+      ]
+    },
+    {
+      "name": "天然药物化学",
+      "points": [
+        {
+          "chapter": "第1章 绪论",
+          "title": "天然药物化学的研究对象与任务",
+          "summary": "能说明本学科研究有效成分结构、性质与活性关系的基本任务，判断天然药物、中药与植物药三个概念在使用范围上的差别。",
+          "importance": 2,
+          "difficulty": 1,
+          "weight": 4.1,
+          "minutes": 25,
+          "prereqs": []
+        },
+        {
+          "chapter": "第1章 绪论",
+          "title": "有效成分与无效成分的区分",
+          "summary": "能按是否具有明确生物活性判断成分归属，说明同一成分在不同复方中地位发生变化的依据与相应的判断方法。",
+          "importance": 3,
+          "difficulty": 1,
+          "weight": 5.8,
+          "minutes": 30,
+          "prereqs": [
+            "天然药物化学的研究对象与任务"
+          ]
+        },
+        {
+          "chapter": "第2章 天然药物化学成分的提取分离方法",
+          "title": "溶剂提取法与极性选择",
+          "summary": "能按相似相溶原则选择提取溶剂，判断浸渍、回流与连续回流提取各自适用的成分类型及对应的操作步骤。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 6.6,
+          "minutes": 45,
+          "prereqs": [
+            "有效成分与无效成分的区分"
+          ]
+        },
+        {
+          "chapter": "第2章 天然药物化学成分的提取分离方法",
+          "title": "水蒸气蒸馏与升华法",
+          "summary": "能说明挥发油随水蒸气一同馏出的条件，判断某成分能否用蒸馏或升华法分离并说明作出该判断的依据。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 2.5,
+          "minutes": 35,
+          "prereqs": [
+            "溶剂提取法与极性选择"
+          ]
+        },
+        {
+          "chapter": "第2章 天然药物化学成分的提取分离方法",
+          "title": "色谱法在分离中的应用",
+          "summary": "能按吸附、分配与凝胶过滤区分色谱类型，判断柱色谱洗脱剂极性调整的方向以及分离效果的观察与判定方法。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5,
+          "minutes": 55,
+          "prereqs": [
+            "溶剂提取法与极性选择"
+          ]
+        },
+        {
+          "chapter": "第3章 糖和苷",
+          "title": "糖和苷的结构与分类",
+          "summary": "能按苷元与糖基的连接原子归类苷类，判断氧苷、硫苷与碳苷在酸水解难易上的差别及其结构原因。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5,
+          "minutes": 65,
+          "prereqs": []
+        },
+        {
+          "chapter": "第3章 糖和苷",
+          "title": "苷的酸水解与酶解",
+          "summary": "能说明酸水解与酶解在断裂位置上的差异，判断欲保留部分糖基时应选择的温和水解条件与具体操作顺序。",
+          "importance": 1,
+          "difficulty": 2,
+          "weight": 3.3,
+          "minutes": 45,
+          "prereqs": [
+            "糖和苷的结构与分类"
+          ]
+        },
+        {
+          "chapter": "第3章 糖和苷",
+          "title": "苷类成分的检识与 Molish 反应",
+          "summary": "能说明Molish反应显现紫环的原理与适用范围，判断糖与苷类提取液的检出顺序以及假阳性结果的排除方式。",
+          "importance": 2,
+          "difficulty": 1,
+          "weight": 4.1,
+          "minutes": 25,
+          "prereqs": [
+            "糖和苷的结构与分类"
+          ]
+        },
+        {
+          "chapter": "第4章 醌类化合物",
+          "title": "醌类化合物的结构与酸性",
+          "summary": "能按羟基所处位置判断蒽醌类成分的酸性强弱顺序，说明利用酸性差异进行pH梯度萃取的完整分离步骤。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 6.6,
+          "minutes": 55,
+          "prereqs": []
+        },
+        {
+          "chapter": "第4章 醌类化合物",
+          "title": "醌类的显色反应与检识",
+          "summary": "能说明Bornträger反应的颜色变化与适用结构，判断提取液中游离蒽醌与结合蒽醌的检出顺序与结果解释。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5,
+          "minutes": 65,
+          "prereqs": [
+            "醌类化合物的结构与酸性"
+          ]
+        },
+        {
+          "chapter": "第5章 苯丙素类",
+          "title": "苯丙素类的结构类型",
+          "summary": "能区分简单苯丙素、香豆素与木脂素三类结构，判断香豆素内酯环在碱液中开环、酸化后闭环的性质用途。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 2.5,
+          "minutes": 30,
+          "prereqs": []
+        },
+        {
+          "chapter": "第6章 黄酮类化合物",
+          "title": "黄酮类的结构与分类",
+          "summary": "能按三碳链氧化程度与B环连接位置划分黄酮类型，判断某化合物属于黄酮、黄酮醇还是异黄酮的结构依据。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 6.6,
+          "minutes": 45,
+          "prereqs": []
+        },
+        {
+          "chapter": "第6章 黄酮类化合物",
+          "title": "黄酮的显色反应与聚酰胺色谱",
+          "summary": "能说明铝盐与锆盐显色所反映的取代情况，判断聚酰胺吸附强弱与酚羟基数目、位置之间关系的分离规律。",
+          "importance": 2,
+          "difficulty": 3,
+          "weight": 5.8,
+          "minutes": 75,
+          "prereqs": [
+            "黄酮类的结构与分类"
+          ]
+        },
+        {
+          "chapter": "第7章 萜类和挥发油",
+          "title": "萜类的分类与生源异戊二烯",
+          "summary": "能按异戊二烯单位数目划分单萜至三萜，判断某结构属于哪一类并说明其符合的生源途径与结构特征。",
+          "importance": 2,
+          "difficulty": 1,
+          "weight": 4.1,
+          "minutes": 35,
+          "prereqs": []
+        },
+        {
+          "chapter": "第7章 萜类和挥发油",
+          "title": "挥发油的组成与提取",
+          "summary": "能说明挥发油中萜类与芳香族成分的组成特点，判断水蒸气蒸馏与压榨法各自适用的原料状态与操作要点。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5,
+          "minutes": 55,
+          "prereqs": [
+            "萜类的分类与生源异戊二烯"
+          ]
+        },
+        {
+          "chapter": "第8章 三萜及其苷",
+          "title": "三萜及其苷的结构特征",
+          "summary": "能说明三萜皂苷的苷元骨架与糖链连接方式，判断皂苷在水与有机溶剂中的溶解行为及溶血现象的成因。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5,
+          "minutes": 65,
+          "prereqs": []
+        },
+        {
+          "chapter": "第8章 三萜及其苷",
+          "title": "皂苷的泡沫与溶血试验",
+          "summary": "能按泡沫试验与溶血试验判断皂苷的存在，说明两项试验的观察指标与结果解释中需要排除的干扰因素。",
+          "importance": 1,
+          "difficulty": 3,
+          "weight": 4.1,
+          "minutes": 90,
+          "prereqs": [
+            "三萜及其苷的结构特征"
+          ]
+        },
+        {
+          "chapter": "第9章 甾体及其苷",
+          "title": "甾体皂苷与强心苷的结构",
+          "summary": "能区分甾体皂苷与强心苷在骨架与内酯环上的差异，判断强心苷糖链数目与类型对活性和毒性强弱的影响。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5,
+          "minutes": 45,
+          "prereqs": []
+        },
+        {
+          "chapter": "第10章 生物碱",
+          "title": "生物碱的定义与分类",
+          "summary": "能按氮原子存在形式判断某成分是否属于生物碱，说明按生源途径与骨架类型分类的常用类别及其判别特征。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 6.6,
+          "minutes": 55,
+          "prereqs": []
+        },
+        {
+          "chapter": "第10章 生物碱",
+          "title": "生物碱的碱性与提取分离",
+          "summary": "能判断不同氮原子环境的碱性强弱顺序，说明酸水提取、碱化后有机溶剂萃取的完整操作步骤与注意点。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 7.3,
+          "minutes": 75,
+          "prereqs": [
+            "生物碱的定义与分类"
+          ]
+        }
+      ]
+    }
+  ]
+}

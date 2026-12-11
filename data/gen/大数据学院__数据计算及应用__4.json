@@ -1,0 +1,861 @@
+{
+  "college": "大数据学院",
+  "major": "数据计算及应用",
+  "batch": 4,
+  "courses": [
+    {
+      "name": "数据库概论",
+      "points": [
+        {
+          "chapter": "第1章 数据库系统概述",
+          "title": "数据模型与三级模式结构",
+          "summary": "说明外模式、模式与内模式的对应关系，指出两级映像带来的逻辑与物理独立性，并能写出完整步骤。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 5.3,
+          "minutes": 36,
+          "prereqs": []
+        },
+        {
+          "chapter": "第1章 数据库系统概述",
+          "title": "数据库管理系统的主要功能",
+          "summary": "列出DBMS的存储管理与事务管理职责，说明其与文件系统的本质差别，并能写出完整步骤。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 4.2,
+          "minutes": 32,
+          "prereqs": [
+            "数据模型与三级模式结构"
+          ]
+        },
+        {
+          "chapter": "第2章 关系模型与关系代数",
+          "title": "关系模型的键与完整性约束",
+          "summary": "为给定表确定候选键与主键，写出实体完整性与参照完整性的检查条件，并能写出完整步骤，并说明判断依据。",
+          "importance": 2,
+          "difficulty": 1,
+          "weight": 5.8,
+          "minutes": 38,
+          "prereqs": []
+        },
+        {
+          "chapter": "第2章 关系模型与关系代数",
+          "title": "关系代数查询表达",
+          "summary": "用选择、投影、连接与除法写出查询表达式，说明运算顺序对结果的影响，并能写出完整步骤。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 6.2,
+          "minutes": 70,
+          "prereqs": []
+        },
+        {
+          "chapter": "第3章 SQL语言",
+          "title": "SQL单表查询与聚合分组",
+          "summary": "写出带条件筛选、分组与聚集函数的查询，说明having与where的作用范围差别，并能写出完整步骤。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 6.3,
+          "minutes": 50,
+          "prereqs": [
+            "关系代数查询表达"
+          ]
+        },
+        {
+          "chapter": "第3章 SQL语言",
+          "title": "多表连接与子查询",
+          "summary": "用内连接、外连接与嵌套子查询完成多表检索，判断何时必须用外连接，并能写出完整步骤，并说明判断依据。",
+          "importance": 2,
+          "difficulty": 3,
+          "weight": 5.8,
+          "minutes": 68,
+          "prereqs": []
+        },
+        {
+          "chapter": "第3章 SQL语言",
+          "title": "数据更新与视图定义",
+          "summary": "写出插入更新删除语句，定义视图并说明其可更新性与安全作用，并能写出完整步骤，并说明判断依据。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 5.3,
+          "minutes": 36,
+          "prereqs": []
+        },
+        {
+          "chapter": "第4章 数据库设计与ER模型",
+          "title": "ER图设计与实体联系转换",
+          "summary": "从需求画出ER图并转换为关系模式，处理一对多与多对多联系的键选择，并能写出完整步骤。",
+          "importance": 3,
+          "difficulty": 1,
+          "weight": 6.3,
+          "minutes": 40,
+          "prereqs": [
+            "数据更新与视图定义"
+          ]
+        },
+        {
+          "chapter": "第4章 数据库设计与ER模型",
+          "title": "弱实体与泛化关系的处理",
+          "summary": "识别弱实体并说明其主键构成，把泛化层次转换为关系模式并保留约束，并能写出完整步骤，并说明判断依据。",
+          "importance": 1,
+          "difficulty": 2,
+          "weight": 4.7,
+          "minutes": 44,
+          "prereqs": [
+            "ER图设计与实体联系转换",
+            "多表连接与子查询"
+          ]
+        },
+        {
+          "chapter": "第5章 关系规范化理论",
+          "title": "函数依赖与候选键求解",
+          "summary": "由函数依赖集求属性闭包，判定候选键并给出推导过程，并能写出完整步骤，并说明判断依据。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 6.3,
+          "minutes": 70,
+          "prereqs": []
+        },
+        {
+          "chapter": "第5章 关系规范化理论",
+          "title": "范式判定与模式分解",
+          "summary": "判断模式属于第几范式，分解到3NF或BCNF并验证无损连接与依赖保持，并能写出完整步骤。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 6.3,
+          "minutes": 70,
+          "prereqs": [
+            "函数依赖与候选键求解"
+          ]
+        },
+        {
+          "chapter": "第6章 索引与查询优化",
+          "title": "B+树索引的结构与维护",
+          "summary": "画出B+树的插入分裂与删除合并过程，说明范围查询为何适合用B+树，并能写出完整步骤。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5.8,
+          "minutes": 48,
+          "prereqs": []
+        },
+        {
+          "chapter": "第6章 索引与查询优化",
+          "title": "查询执行计划与优化策略",
+          "summary": "阅读执行计划判断瓶颈，通过改写查询或增加索引降低扫描代价，并能写出完整步骤，并说明判断依据。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5.3,
+          "minutes": 46,
+          "prereqs": []
+        },
+        {
+          "chapter": "第7章 事务与并发控制",
+          "title": "事务的ACID特性与状态",
+          "summary": "说明四个特性各自的保障机制，画出事务状态转换并指出回滚发生的位置，并能写出完整步骤。",
+          "importance": 2,
+          "difficulty": 1,
+          "weight": 5.8,
+          "minutes": 38,
+          "prereqs": [
+            "查询执行计划与优化策略",
+            "范式判定与模式分解"
+          ]
+        },
+        {
+          "chapter": "第7章 事务与并发控制",
+          "title": "并发调度的可串行化判定",
+          "summary": "构造优先图判断调度可串行化，指出冲突操作并给出等价串行顺序，并能写出完整步骤，并说明判断依据。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5.8,
+          "minutes": 48,
+          "prereqs": []
+        },
+        {
+          "chapter": "第7章 事务与并发控制",
+          "title": "封锁协议与两段锁",
+          "summary": "用两段锁协议分析调度，判断是否产生死锁并说明预防与检测手段，并能写出完整步骤，并说明判断依据。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5.3,
+          "minutes": 46,
+          "prereqs": []
+        },
+        {
+          "chapter": "第8章 数据库安全与恢复",
+          "title": "故障类型与日志恢复技术",
+          "summary": "根据日志作undo与redo恢复，说明检查点技术如何缩短恢复时间，并能写出完整步骤。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5.3,
+          "minutes": 46,
+          "prereqs": [
+            "封锁协议与两段锁"
+          ]
+        },
+        {
+          "chapter": "第8章 数据库安全与恢复",
+          "title": "数据库权限管理与安全控制",
+          "summary": "用grant与revoke管理权限，说明视图机制与审计在安全中的作用，并能写出完整步骤。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 4.2,
+          "minutes": 32,
+          "prereqs": []
+        }
+      ]
+    },
+    {
+      "name": "Java面向对象程序设计",
+      "points": [
+        {
+          "chapter": "第1章 Java语言基础",
+          "title": "基本数据类型与自动类型转换",
+          "summary": "判断表达式中的类型提升结果，说明强制转换可能造成的数据丢失，并能写出完整步骤，并说明判断依据。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 4.9,
+          "minutes": 35,
+          "prereqs": []
+        },
+        {
+          "chapter": "第1章 Java语言基础",
+          "title": "引用类型与字符串不可变性",
+          "summary": "比较String与StringBuilder的拼接行为，说明不可变对象在比较时的注意点。",
+          "importance": 2,
+          "difficulty": 1,
+          "weight": 5.5,
+          "minutes": 37,
+          "prereqs": [
+            "基本数据类型与自动类型转换"
+          ]
+        },
+        {
+          "chapter": "第1章 Java语言基础",
+          "title": "运算符与位运算应用",
+          "summary": "计算位运算与逻辑短路表达式的结果，说明短路求值对副作用的避免，并能写出完整步骤，并说明判断依据。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 4.9,
+          "minutes": 35,
+          "prereqs": []
+        },
+        {
+          "chapter": "第2章 流程控制与数组",
+          "title": "分支与循环结构的控制",
+          "summary": "用switch与循环实现多条件处理，说明break与标号跳转的执行路径，并能写出完整步骤。",
+          "importance": 2,
+          "difficulty": 1,
+          "weight": 5.5,
+          "minutes": 37,
+          "prereqs": []
+        },
+        {
+          "chapter": "第2章 流程控制与数组",
+          "title": "数组定义与遍历处理",
+          "summary": "声明并初始化一维二维数组，写出遍历求和与查找最大值的完整代码，并能写出完整步骤，并说明判断依据。",
+          "importance": 2,
+          "difficulty": 1,
+          "weight": 5.5,
+          "minutes": 37,
+          "prereqs": [
+            "分支与循环结构的控制"
+          ]
+        },
+        {
+          "chapter": "第2章 流程控制与数组",
+          "title": "方法定义与参数传递机制",
+          "summary": "判断基本类型与引用类型实参在方法调用后的变化，说明值传递的含义，并能写出完整步骤，并说明判断依据。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 6,
+          "minutes": 69,
+          "prereqs": []
+        },
+        {
+          "chapter": "第3章 类与对象",
+          "title": "类的成员与构造方法",
+          "summary": "定义类与重载构造方法，说明this调用构造器的限制与初始化顺序，并能写出完整步骤，并说明判断依据。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 6,
+          "minutes": 49,
+          "prereqs": []
+        },
+        {
+          "chapter": "第3章 类与对象",
+          "title": "封装与访问控制修饰符",
+          "summary": "用private与getter封装属性，说明四个访问级别在同包与跨包下的可见性，并能写出完整步骤。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 4.9,
+          "minutes": 35,
+          "prereqs": [
+            "类的成员与构造方法"
+          ]
+        },
+        {
+          "chapter": "第3章 类与对象",
+          "title": "静态成员与类加载过程",
+          "summary": "判断静态变量与静态代码块的初始化时机，说明静态方法不能访问实例成员的原因，并能写出完整步骤。",
+          "importance": 2,
+          "difficulty": 3,
+          "weight": 5.5,
+          "minutes": 67,
+          "prereqs": [
+            "封装与访问控制修饰符",
+            "方法定义与参数传递机制"
+          ]
+        },
+        {
+          "chapter": "第4章 继承与多态",
+          "title": "继承与方法重写规则",
+          "summary": "设计父子类并重写方法，说明重写对访问权限与返回类型的要求，并能写出完整步骤，并说明判断依据。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 6,
+          "minutes": 49,
+          "prereqs": []
+        },
+        {
+          "chapter": "第4章 继承与多态",
+          "title": "多态与动态绑定机制",
+          "summary": "用父类引用调用重写方法，说明运行时绑定依据与向下转型的检查方式，并能写出完整步骤，并说明判断依据。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 6.5,
+          "minutes": 71,
+          "prereqs": [
+            "继承与方法重写规则"
+          ]
+        },
+        {
+          "chapter": "第4章 继承与多态",
+          "title": "抽象类与模板方法设计",
+          "summary": "用抽象类定义骨架方法，说明抽象类与具体子类的职责划分，并能写出完整步骤，并说明判断依据。",
+          "importance": 1,
+          "difficulty": 2,
+          "weight": 4.9,
+          "minutes": 45,
+          "prereqs": []
+        },
+        {
+          "chapter": "第5章 接口与内部类",
+          "title": "接口定义与多实现",
+          "summary": "定义接口并让类实现多个接口，说明默认方法与常量在接口中的约定，并能写出完整步骤，并说明判断依据。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 6,
+          "minutes": 49,
+          "prereqs": []
+        },
+        {
+          "chapter": "第5章 接口与内部类",
+          "title": "内部类与匿名类使用",
+          "summary": "用匿名内部类实现回调，说明内部类访问外部局部变量需为final的原因，并能写出完整步骤。",
+          "importance": 1,
+          "difficulty": 2,
+          "weight": 4.9,
+          "minutes": 45,
+          "prereqs": [
+            "接口定义与多实现",
+            "多态与动态绑定机制"
+          ]
+        },
+        {
+          "chapter": "第6章 异常处理与集合框架",
+          "title": "异常分类与捕获语句结构",
+          "summary": "区分受检与非受检异常，写出finally执行顺序并说明资源关闭的正确写法，并能写出完整步骤。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 6,
+          "minutes": 49,
+          "prereqs": []
+        },
+        {
+          "chapter": "第6章 异常处理与集合框架",
+          "title": "集合框架的选型与遍历",
+          "summary": "比较List、Set与Map的实现差异，按查找与插入需求选择容器并遍历，并能写出完整步骤。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 6,
+          "minutes": 69,
+          "prereqs": []
+        },
+        {
+          "chapter": "第7章 输入输出与多线程",
+          "title": "文件读写与序列化",
+          "summary": "用字节流与字符流读写文件，说明缓冲流提升性能的原因与编码设置，并能写出完整步骤，并说明判断依据。",
+          "importance": 2,
+          "difficulty": 1,
+          "weight": 5.5,
+          "minutes": 37,
+          "prereqs": [
+            "集合框架的选型与遍历"
+          ]
+        },
+        {
+          "chapter": "第7章 输入输出与多线程",
+          "title": "线程创建与同步控制",
+          "summary": "用继承与实现接口两种方式创建线程，用synchronized解决共享变量竞争，并能写出完整步骤。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5.5,
+          "minutes": 47,
+          "prereqs": []
+        }
+      ]
+    },
+    {
+      "name": "机器学习",
+      "points": [
+        {
+          "chapter": "第1章 机器学习概述",
+          "title": "监督学习任务的形式化",
+          "summary": "把问题表述为输入到输出的映射，确定假设空间与损失函数的选择依据，并能写出完整步骤，并说明判断依据。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 4.6,
+          "minutes": 33,
+          "prereqs": []
+        },
+        {
+          "chapter": "第1章 机器学习概述",
+          "title": "过拟合与欠拟合的诊断",
+          "summary": "由训练与验证误差曲线判断拟合状态，提出增加数据或正则化的改进方向，并能写出完整步骤。",
+          "importance": 2,
+          "difficulty": 1,
+          "weight": 5.1,
+          "minutes": 35,
+          "prereqs": [
+            "监督学习任务的形式化"
+          ]
+        },
+        {
+          "chapter": "第2章 线性模型",
+          "title": "线性回归与最小二乘解",
+          "summary": "写出损失函数并对参数求导，得到闭式解或梯度更新式并解释几何意义，并能写出完整步骤，并说明判断依据。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 5.5,
+          "minutes": 47,
+          "prereqs": []
+        },
+        {
+          "chapter": "第2章 线性模型",
+          "title": "逻辑回归与交叉熵损失",
+          "summary": "由sigmoid输出推导交叉熵损失，说明为何不用平方损失做分类，并能写出完整步骤，并说明判断依据。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 5.5,
+          "minutes": 67,
+          "prereqs": []
+        },
+        {
+          "chapter": "第2章 线性模型",
+          "title": "正则化与偏差方差权衡",
+          "summary": "比较L1与L2正则的几何效果，说明正则强度对偏差与方差的影响，并能写出完整步骤，并说明判断依据。",
+          "importance": 2,
+          "difficulty": 3,
+          "weight": 5.1,
+          "minutes": 65,
+          "prereqs": [
+            "逻辑回归与交叉熵损失"
+          ]
+        },
+        {
+          "chapter": "第3章 决策树",
+          "title": "信息增益与决策树划分",
+          "summary": "计算各特征的信息增益选择划分属性，说明增益率对多值特征的修正，并能写出完整步骤，并说明判断依据。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 5.6,
+          "minutes": 67,
+          "prereqs": []
+        },
+        {
+          "chapter": "第3章 决策树",
+          "title": "剪枝策略与连续值处理",
+          "summary": "用预剪枝与后剪枝控制树规模，说明连续属性划分点的选取方法，并能写出完整步骤，并说明判断依据。",
+          "importance": 1,
+          "difficulty": 2,
+          "weight": 4.2,
+          "minutes": 42,
+          "prereqs": []
+        },
+        {
+          "chapter": "第4章 神经网络基础",
+          "title": "感知机与前向传播计算",
+          "summary": "按层计算加权和与激活输出，说明非线性激活函数对表达能力的作用，并能写出完整步骤，并说明判断依据。",
+          "importance": 2,
+          "difficulty": 1,
+          "weight": 5.1,
+          "minutes": 35,
+          "prereqs": [
+            "剪枝策略与连续值处理"
+          ]
+        },
+        {
+          "chapter": "第4章 神经网络基础",
+          "title": "反向传播与参数更新",
+          "summary": "由链式法则逐层求梯度，写出权重更新式并说明学习率的影响，并能写出完整步骤，并说明判断依据。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 5.6,
+          "minutes": 67,
+          "prereqs": [
+            "感知机与前向传播计算",
+            "信息增益与决策树划分"
+          ]
+        },
+        {
+          "chapter": "第5章 支持向量机",
+          "title": "最大间隔与对偶问题",
+          "summary": "写出硬间隔SVM的优化目标，说明支持向量决定分类面的原因，并能写出完整步骤，并说明判断依据。",
+          "importance": 2,
+          "difficulty": 3,
+          "weight": 5.1,
+          "minutes": 65,
+          "prereqs": []
+        },
+        {
+          "chapter": "第5章 支持向量机",
+          "title": "核函数选择与软间隔分类",
+          "summary": "选择核函数把线性不可分问题映射到高维，说明松弛变量与惩罚参数的作用，并能写出完整步骤。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 4.6,
+          "minutes": 43,
+          "prereqs": [
+            "最大间隔与对偶问题"
+          ]
+        },
+        {
+          "chapter": "第6章 贝叶斯与概率模型",
+          "title": "朴素贝叶斯分类与拉普拉斯平滑",
+          "summary": "由条件独立假设估计后验概率，说明零概率问题与平滑的必要性，并能写出完整步骤，并说明判断依据。",
+          "importance": 2,
+          "difficulty": 1,
+          "weight": 5.1,
+          "minutes": 35,
+          "prereqs": []
+        },
+        {
+          "chapter": "第7章 集成学习",
+          "title": "装袋与提升集成框架的对比",
+          "summary": "比较两种集成范式的偏差方差特性，说明随机森林与提升树的组合方式，并能写出完整步骤，并说明判断依据。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 5.6,
+          "minutes": 67,
+          "prereqs": []
+        },
+        {
+          "chapter": "第7章 集成学习",
+          "title": "梯度提升树的加法模型",
+          "summary": "写出每轮拟合残差的思路，说明学习率与树数量对泛化的影响，并能写出完整步骤，并说明判断依据。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 4.6,
+          "minutes": 43,
+          "prereqs": [
+            "装袋与提升集成框架的对比",
+            "核函数选择与软间隔分类"
+          ]
+        },
+        {
+          "chapter": "第8章 聚类与降维",
+          "title": "K均值与层次聚类",
+          "summary": "执行K均值迭代并判断收敛，说明初值与K的选择对聚类结果的影响，并能写出完整步骤，并说明判断依据。",
+          "importance": 2,
+          "difficulty": 1,
+          "weight": 5.1,
+          "minutes": 35,
+          "prereqs": []
+        },
+        {
+          "chapter": "第8章 聚类与降维",
+          "title": "主成分分析与降维解释",
+          "summary": "由协方差矩阵求主成分，按贡献率选择维度并解释降维后的信息损失，并能写出完整步骤，并说明判断依据。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 4.6,
+          "minutes": 33,
+          "prereqs": []
+        },
+        {
+          "chapter": "第9章 模型评估与调优",
+          "title": "交叉验证与评估指标选择",
+          "summary": "设计K折交叉验证流程，按类别不平衡情况选择准确率之外的指标，并能写出完整步骤，并说明判断依据。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5.6,
+          "minutes": 47,
+          "prereqs": [
+            "主成分分析与降维解释"
+          ]
+        },
+        {
+          "chapter": "第9章 模型评估与调优",
+          "title": "ROC曲线与AUC含义",
+          "summary": "由预测得分绘制ROC曲线，解释AUC与阈值无关的排序含义，并能写出完整步骤，并说明判断依据。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 4.6,
+          "minutes": 43,
+          "prereqs": []
+        },
+        {
+          "chapter": "第9章 模型评估与调优",
+          "title": "超参数搜索与网格调优",
+          "summary": "设计网格或随机搜索流程，说明验证集使用不当导致的信息泄漏，并能写出完整步骤，并说明判断依据。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 4.2,
+          "minutes": 32,
+          "prereqs": [
+            "ROC曲线与AUC含义",
+            "主成分分析与降维解释"
+          ]
+        },
+        {
+          "chapter": "第9章 模型评估与调优",
+          "title": "类别不平衡与样本权重",
+          "summary": "识别不平衡带来的偏向，选择重采样或代价敏感方案并评估其代价，并能写出完整步骤，并说明判断依据。",
+          "importance": 1,
+          "difficulty": 2,
+          "weight": 4.6,
+          "minutes": 43,
+          "prereqs": [
+            "超参数搜索与网格调优"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "深度学习",
+      "points": [
+        {
+          "chapter": "第1章 深度学习概述",
+          "title": "深度模型的表示学习思想",
+          "summary": "说明多层非线性组合为何能表达复杂函数，指出通用近似定理的适用边界，并能写出完整步骤。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 4.7,
+          "minutes": 34,
+          "prereqs": []
+        },
+        {
+          "chapter": "第1章 深度学习概述",
+          "title": "张量形状与计算图构建",
+          "summary": "根据输入确定各层张量形状，画出前向计算图并标出可学习参数，并能写出完整步骤，并说明判断依据。",
+          "importance": 2,
+          "difficulty": 1,
+          "weight": 5.2,
+          "minutes": 36,
+          "prereqs": [
+            "深度模型的表示学习思想"
+          ]
+        },
+        {
+          "chapter": "第2章 前馈网络与反向传播",
+          "title": "全连接层的前向计算",
+          "summary": "完成一层线性变换与激活的数值计算，说明偏置项对决策边界平移的作用，并能写出完整步骤。",
+          "importance": 2,
+          "difficulty": 1,
+          "weight": 5.2,
+          "minutes": 36,
+          "prereqs": []
+        },
+        {
+          "chapter": "第2章 前馈网络与反向传播",
+          "title": "反向传播的梯度推导",
+          "summary": "对两层网络逐层推导梯度，说明梯度消失与激活函数选择的关系，并能写出完整步骤，并说明判断依据。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 6,
+          "minutes": 69,
+          "prereqs": []
+        },
+        {
+          "chapter": "第2章 前馈网络与反向传播",
+          "title": "损失函数与输出层匹配",
+          "summary": "按任务类型选择交叉熵或均方误差，说明softmax与交叉熵配合的数值优势，并能写出完整步骤。",
+          "importance": 2,
+          "difficulty": 1,
+          "weight": 5.2,
+          "minutes": 36,
+          "prereqs": [
+            "反向传播的梯度推导"
+          ]
+        },
+        {
+          "chapter": "第3章 优化算法",
+          "title": "随机梯度下降与小批量",
+          "summary": "按小批量计算梯度更新参数，说明批量大小对收敛稳定性与内存的影响，并能写出完整步骤，并说明判断依据。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 5.5,
+          "minutes": 47,
+          "prereqs": []
+        },
+        {
+          "chapter": "第3章 优化算法",
+          "title": "动量与自适应学习率方法",
+          "summary": "写出动量与Adam的更新式，说明二阶矩估计对稀疏梯度的改善，并能写出完整步骤，并说明判断依据。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 5.2,
+          "minutes": 66,
+          "prereqs": []
+        },
+        {
+          "chapter": "第3章 优化算法",
+          "title": "学习率调度与收敛判断",
+          "summary": "设计预热与衰减策略，由损失曲线判断学习率过大或过小的表现，并能写出完整步骤，并说明判断依据。",
+          "importance": 1,
+          "difficulty": 2,
+          "weight": 4.2,
+          "minutes": 42,
+          "prereqs": [
+            "动量与自适应学习率方法"
+          ]
+        },
+        {
+          "chapter": "第4章 正则化与训练技巧",
+          "title": "权重初始化与批归一化",
+          "summary": "比较不同初始化方法的方差控制，说明批归一化对训练稳定性的作用，并能写出完整步骤，并说明判断依据。",
+          "importance": 2,
+          "difficulty": 3,
+          "weight": 5.2,
+          "minutes": 66,
+          "prereqs": [
+            "学习率调度与收敛判断",
+            "随机梯度下降与小批量"
+          ]
+        },
+        {
+          "chapter": "第4章 正则化与训练技巧",
+          "title": "Dropout与正则化手段",
+          "summary": "说明训练与推理阶段Dropout的差异，解释其等价于模型集成的观点，并能写出完整步骤。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 4.7,
+          "minutes": 34,
+          "prereqs": []
+        },
+        {
+          "chapter": "第4章 正则化与训练技巧",
+          "title": "梯度裁剪与数值稳定",
+          "summary": "对梯度范数作裁剪，说明混合精度训练中损失缩放的用途，并能写出完整步骤，并说明判断依据。",
+          "importance": 1,
+          "difficulty": 2,
+          "weight": 3.8,
+          "minutes": 40,
+          "prereqs": [
+            "Dropout与正则化手段"
+          ]
+        },
+        {
+          "chapter": "第5章 卷积神经网络",
+          "title": "卷积运算与输出尺寸计算",
+          "summary": "由卷积核、步长与填充推算输出尺寸，写出特征图某位置的计算过程，并能写出完整步骤，并说明判断依据。",
+          "importance": 3,
+          "difficulty": 1,
+          "weight": 5.6,
+          "minutes": 37,
+          "prereqs": []
+        },
+        {
+          "chapter": "第5章 卷积神经网络",
+          "title": "池化与感受野分析",
+          "summary": "计算多层卷积后的感受野，说明池化对平移不变性与分辨率的影响，并能写出完整步骤，并说明判断依据。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 4.7,
+          "minutes": 44,
+          "prereqs": []
+        },
+        {
+          "chapter": "第5章 卷积神经网络",
+          "title": "经典卷积网络的结构设计",
+          "summary": "分析残差连接解决退化问题的机制，说明通道数与下采样位置的取舍，并能写出完整步骤，并说明判断依据。",
+          "importance": 2,
+          "difficulty": 3,
+          "weight": 5.2,
+          "minutes": 66,
+          "prereqs": [
+            "池化与感受野分析",
+            "梯度裁剪与数值稳定"
+          ]
+        },
+        {
+          "chapter": "第6章 循环神经网络",
+          "title": "循环网络的状态传递",
+          "summary": "写出RNN的时间步递推式，说明长序列训练中梯度爆炸的成因，并能写出完整步骤，并说明判断依据。",
+          "importance": 2,
+          "difficulty": 3,
+          "weight": 5.2,
+          "minutes": 66,
+          "prereqs": []
+        },
+        {
+          "chapter": "第6章 循环神经网络",
+          "title": "LSTM门控机制的作用",
+          "summary": "说明遗忘门、输入门与输出门各自控制的量，解释其缓解梯度消失的原理，并能写出完整步骤。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 4.7,
+          "minutes": 44,
+          "prereqs": []
+        },
+        {
+          "chapter": "第7章 注意力与Transformer",
+          "title": "注意力机制与权重计算",
+          "summary": "由查询与键计算注意力权重，说明缩放因子对softmax梯度的影响，并能写出完整步骤。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 5.6,
+          "minutes": 67,
+          "prereqs": [
+            "LSTM门控机制的作用"
+          ]
+        },
+        {
+          "chapter": "第7章 注意力与Transformer",
+          "title": "Transformer的编码结构",
+          "summary": "说明多头注意力与位置编码的分工，画出编码器一层的模块连接，并能写出完整步骤，并说明判断依据。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5.2,
+          "minutes": 46,
+          "prereqs": []
+        },
+        {
+          "chapter": "第8章 生成模型",
+          "title": "自编码器与生成模型对比",
+          "summary": "比较自编码器与生成对抗网络的训练目标，说明判别器与生成器的博弈过程，并能写出完整步骤。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 4.7,
+          "minutes": 44,
+          "prereqs": [
+            "Transformer的编码结构",
+            "LSTM门控机制的作用"
+          ]
+        },
+        {
+          "chapter": "第8章 生成模型",
+          "title": "迁移学习与微调策略",
+          "summary": "选择冻结层与微调层，说明学习率设置与数据规模对微调效果的影响，并能写出完整步骤，并说明判断依据。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 4.2,
+          "minutes": 32,
+          "prereqs": [
+            "自编码器与生成模型对比"
+          ]
+        }
+      ]
+    }
+  ]
+}

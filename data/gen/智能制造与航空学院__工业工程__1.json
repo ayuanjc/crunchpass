@@ -1,0 +1,907 @@
+{
+  "college": "智能制造与航空学院",
+  "major": "工业工程",
+  "batch": 1,
+  "courses": [
+    {
+      "name": "系统工程学",
+      "points": [
+        {
+          "chapter": "第1章 系统与系统工程",
+          "title": "系统的定义与基本属性",
+          "summary": "能说明系统由要素、结构与环境三部分构成，并依据整体性、目的性与相关性判断给定对象是否属于系统。",
+          "importance": 2,
+          "difficulty": 1,
+          "weight": 4.3,
+          "minutes": 25,
+          "prereqs": []
+        },
+        {
+          "chapter": "第1章 系统与系统工程",
+          "title": "系统工程与传统工程方法的区别",
+          "summary": "能对比两者在思维方式、处理对象与评价标准上的差别，说明系统工程为何强调全生命周期与综合最优。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 3.9,
+          "minutes": 50,
+          "prereqs": []
+        },
+        {
+          "chapter": "第1章 系统与系统工程",
+          "title": "系统整体性与涌现性原理",
+          "summary": "能解释整体功能大于部分之和的机理，判断子系统局部最优与整体最优冲突时应依据什么取舍。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 4.8,
+          "minutes": 55,
+          "prereqs": [
+            "系统的定义与基本属性"
+          ]
+        },
+        {
+          "chapter": "第2章 系统工程方法论",
+          "title": "霍尔三维结构的三个维度",
+          "summary": "能说出时间维、逻辑维与知识维各自的内涵，并把一项工程活动定位到三维结构的具体格点上。",
+          "importance": 3,
+          "difficulty": 1,
+          "weight": 5.2,
+          "minutes": 25,
+          "prereqs": []
+        },
+        {
+          "chapter": "第2章 系统工程方法论",
+          "title": "切克兰德软系统方法论阶段",
+          "summary": "能按CATWOE要素比较软硬方法论的适用场合，判断社会性、半结构化问题应走哪一条处理路径。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 3.5,
+          "minutes": 30,
+          "prereqs": []
+        },
+        {
+          "chapter": "第2章 系统工程方法论",
+          "title": "系统分析流程的五个环节",
+          "summary": "能按问题界定、目标确定、方案生成、建模与评价的顺序组织分析工作，并说明每个环节的输出。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 4.8,
+          "minutes": 55,
+          "prereqs": []
+        },
+        {
+          "chapter": "第3章 系统模型与建模",
+          "title": "结构模型解析法的邻接矩阵",
+          "summary": "能依据要素之间的直接影响关系写出邻接矩阵，并由矩阵运算求出可达矩阵，判断要素间是否可达。",
+          "importance": 2,
+          "difficulty": 3,
+          "weight": 5.2,
+          "minutes": 70,
+          "prereqs": []
+        },
+        {
+          "chapter": "第3章 系统模型与建模",
+          "title": "可达矩阵的层级划分",
+          "summary": "能按可达集与先行集求交集的方法逐层抽取要素，排出解释结构模型的层级顺序并检查有无遗漏。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 5.5,
+          "minutes": 80,
+          "prereqs": [
+            "结构模型解析法的邻接矩阵"
+          ]
+        },
+        {
+          "chapter": "第3章 系统模型与建模",
+          "title": "解释结构模型的有向图绘制",
+          "summary": "能把层级划分结果转换为有向递阶结构图，检查跨层次的直接关系是否与最初的专家判断一致。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 4.3,
+          "minutes": 55,
+          "prereqs": [
+            "可达矩阵的层级划分"
+          ]
+        },
+        {
+          "chapter": "第4章 系统评价",
+          "title": "评价指标体系的构建原则",
+          "summary": "能按系统性、可比性与可测性筛选指标，判断指标之间是否存在重复计量或相互矛盾的取值方向。",
+          "importance": 2,
+          "difficulty": 1,
+          "weight": 3.9,
+          "minutes": 25,
+          "prereqs": []
+        },
+        {
+          "chapter": "第4章 系统评价",
+          "title": "加权评分法的综合分值计算",
+          "summary": "能对各项指标作无量纲化处理并加权求和，说明权重归一化处理对方案排序结果的影响程度。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 4.8,
+          "minutes": 50,
+          "prereqs": []
+        },
+        {
+          "chapter": "第4章 系统评价",
+          "title": "层次分析法判断矩阵的构造",
+          "summary": "能按1-9标度写出两两比较判断矩阵，检查互反性与阶数是否满足后续一致性检验的前提条件。",
+          "importance": 2,
+          "difficulty": 3,
+          "weight": 5.2,
+          "minutes": 90,
+          "prereqs": []
+        },
+        {
+          "chapter": "第4章 系统评价",
+          "title": "层次分析法权重与一致性检验",
+          "summary": "能用方根法求出特征向量的近似值，并根据一致性比率判断该判断矩阵是否可以接受使用。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 5.6,
+          "minutes": 70,
+          "prereqs": [
+            "层次分析法判断矩阵的构造"
+          ]
+        },
+        {
+          "chapter": "第4章 系统评价",
+          "title": "模糊综合评价的隶属度矩阵",
+          "summary": "能确定评价因素集与评语集并构造隶属度矩阵，按最大隶属度原则给出被评对象的综合等级。",
+          "importance": 1,
+          "difficulty": 3,
+          "weight": 4.8,
+          "minutes": 80,
+          "prereqs": [
+            "加权评分法的综合分值计算"
+          ]
+        },
+        {
+          "chapter": "第5章 系统预测",
+          "title": "时间序列的移动平均预测",
+          "summary": "能按给定期数计算一次移动平均值，判断期数选择对平滑效果与滞后偏差的影响方向，并据此选定期数。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 4.3,
+          "minutes": 55,
+          "prereqs": []
+        },
+        {
+          "chapter": "第5章 系统预测",
+          "title": "指数平滑法的平滑系数选择",
+          "summary": "能写出一次指数平滑的递推式，说明平滑系数取值大小对响应速度与预测稳定性的作用，并据此设定系数。",
+          "importance": 1,
+          "difficulty": 2,
+          "weight": 4.3,
+          "minutes": 45,
+          "prereqs": []
+        },
+        {
+          "chapter": "第5章 系统预测",
+          "title": "一元回归预测的参数估计",
+          "summary": "能用最小二乘法估计回归系数，判断相关系数所反映的拟合优劣以及该模型预测的适用范围。",
+          "importance": 1,
+          "difficulty": 3,
+          "weight": 4.3,
+          "minutes": 80,
+          "prereqs": [
+            "指数平滑法的平滑系数选择"
+          ]
+        },
+        {
+          "chapter": "第6章 系统决策",
+          "title": "不确定型决策的四种准则",
+          "summary": "能按乐观、悲观、折中与后悔值准则对同一损益矩阵排序，并解释四种准则结论差异的来源。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 4.8,
+          "minutes": 55,
+          "prereqs": []
+        },
+        {
+          "chapter": "第6章 系统决策",
+          "title": "风险型决策的期望值准则",
+          "summary": "能由状态概率与损益值计算各方案的期望损益，判断是否需要进一步对概率做灵敏度分析。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 4.3,
+          "minutes": 45,
+          "prereqs": []
+        },
+        {
+          "chapter": "第6章 系统决策",
+          "title": "决策树的多阶段反推",
+          "summary": "能从叶节点向前推算机会点与决策点的期望值，标出最优策略路径与在比选中被淘汰的方案。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 5.2,
+          "minutes": 80,
+          "prereqs": [
+            "风险型决策的期望值准则"
+          ]
+        },
+        {
+          "chapter": "第7章 系统仿真",
+          "title": "系统动力学的因果回路图",
+          "summary": "能识别正反馈与负反馈回路并画出因果链，说明延迟环节对系统行为趋势的影响，据此找出杠杆点。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 3.5,
+          "minutes": 35,
+          "prereqs": []
+        },
+        {
+          "chapter": "第7章 系统仿真",
+          "title": "蒙特卡洛仿真的抽样流程",
+          "summary": "能说明随机数产生、分布抽样与统计输出的步骤，判断仿真次数与结果精度之间的关系并给出区间。",
+          "importance": 1,
+          "difficulty": 3,
+          "weight": 3.5,
+          "minutes": 70,
+          "prereqs": []
+        }
+      ]
+    },
+    {
+      "name": "工业工程概论",
+      "points": [
+        {
+          "chapter": "第1章 工业工程的产生与发展",
+          "title": "泰勒科学管理的核心主张",
+          "summary": "能说明工作定额、标准化与差别计件工资制的作用，判断其对现代工业工程方法的影响及其历史局限。",
+          "importance": 2,
+          "difficulty": 1,
+          "weight": 4.3,
+          "minutes": 25,
+          "prereqs": []
+        },
+        {
+          "chapter": "第1章 工业工程的产生与发展",
+          "title": "工业工程的定义与五大意识",
+          "summary": "能按定义说清工业工程以人、物料、设备与信息为对象，判断成本意识和效率意识在案例中的体现。",
+          "importance": 3,
+          "difficulty": 1,
+          "weight": 5.2,
+          "minutes": 30,
+          "prereqs": []
+        },
+        {
+          "chapter": "第2章 工业工程的知识体系",
+          "title": "工业工程的知识模块构成",
+          "summary": "能列出方法研究、作业测定、设施规划与生产计划等模块，判断具体问题应归入哪一个模块。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 4.7,
+          "minutes": 35,
+          "prereqs": []
+        },
+        {
+          "chapter": "第2章 工业工程的知识体系",
+          "title": "生产率的三种计算口径",
+          "summary": "能区分静态生产率与动态生产率，用投入产出比判断某项改善措施是否真正提高了效率并提出方向。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5.2,
+          "minutes": 45,
+          "prereqs": []
+        },
+        {
+          "chapter": "第3章 生产系统与生产类型",
+          "title": "生产类型的划分依据",
+          "summary": "能按产品品种数、产量与工艺稳定程度判断生产属于大量、成批还是单件小批，并选择组织形式。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 4.3,
+          "minutes": 30,
+          "prereqs": []
+        },
+        {
+          "chapter": "第3章 生产系统与生产类型",
+          "title": "工艺专业化与对象专业化",
+          "summary": "能比较两种布置原则在物流路线、柔性与管理复杂度上的差别，说明产品换型时两者的不同表现。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 4.7,
+          "minutes": 55,
+          "prereqs": []
+        },
+        {
+          "chapter": "第3章 生产系统与生产类型",
+          "title": "生产系统的输入输出转换",
+          "summary": "能画出生产系统的转换过程模型，识别其中的缓冲、反馈环节与来自外部环境的干扰因素。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 3.8,
+          "minutes": 25,
+          "prereqs": []
+        },
+        {
+          "chapter": "第4章 方法研究",
+          "title": "方法研究的三层次结构",
+          "summary": "能说明程序分析、操作分析与动作分析各自的对象粒度，判断给定改善任务应使用哪一层次。",
+          "importance": 3,
+          "difficulty": 1,
+          "weight": 4.7,
+          "minutes": 30,
+          "prereqs": []
+        },
+        {
+          "chapter": "第4章 方法研究",
+          "title": "5W1H提问技术与ECRS原则",
+          "summary": "能针对现有工序逐项提问，并按取消、合并、重排、简化的顺序提出可落地的改善方案并估算收益。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 5.8,
+          "minutes": 55,
+          "prereqs": [
+            "方法研究的三层次结构"
+          ]
+        },
+        {
+          "chapter": "第4章 方法研究",
+          "title": "工艺程序图与流程程序图符号",
+          "summary": "能按加工、检验、搬运、储存与等待五种符号绘图，统计各类活动次数与搬运距离并找出可取消环节。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5.2,
+          "minutes": 45,
+          "prereqs": []
+        },
+        {
+          "chapter": "第4章 方法研究",
+          "title": "人机作业分析图的时间利用",
+          "summary": "能画出人机联合循环图，计算干涉时间与作业者空闲比例，判断人与设备的负荷是否匹配。",
+          "importance": 2,
+          "difficulty": 3,
+          "weight": 5.2,
+          "minutes": 80,
+          "prereqs": []
+        },
+        {
+          "chapter": "第5章 作业测定",
+          "title": "标准时间的构成与宽放",
+          "summary": "能区分正常时间与宽放时间，说明宽放率加入的位置对标准时间的影响，并据此核算工序定额。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 5.7,
+          "minutes": 55,
+          "prereqs": []
+        },
+        {
+          "chapter": "第5章 作业测定",
+          "title": "秒表时间研究的实施步骤",
+          "summary": "能按划分单元、观测记录、评定、宽放与计算的流程完成一次测时，并判断异常读数如何处理。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 4.7,
+          "minutes": 45,
+          "prereqs": [
+            "标准时间的构成与宽放"
+          ]
+        },
+        {
+          "chapter": "第5章 作业测定",
+          "title": "工作抽样的原理与观测次数",
+          "summary": "能说明抽样估计中置信水平与绝对精度的关系，判断现有观测次数是否足以代表整体状态。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 5.2,
+          "minutes": 80,
+          "prereqs": []
+        },
+        {
+          "chapter": "第5章 作业测定",
+          "title": "预定动作时间标准的用途",
+          "summary": "能说明MOD法把作业分解为基本动作时间单元的思路，判断其相对秒表测时法的适用场合。",
+          "importance": 1,
+          "difficulty": 3,
+          "weight": 3.8,
+          "minutes": 90,
+          "prereqs": []
+        },
+        {
+          "chapter": "第6章 设施规划与物流分析",
+          "title": "设施选址的加权因素法",
+          "summary": "能对候选厂址按各因素打分并加权汇总，判断权重变化对选址结论的敏感性并给出推荐顺序。",
+          "importance": 2,
+          "difficulty": 3,
+          "weight": 4.7,
+          "minutes": 70,
+          "prereqs": []
+        },
+        {
+          "chapter": "第6章 设施规划与物流分析",
+          "title": "系统布置设计的物流相关图",
+          "summary": "能由物流量等级与关系密切程度画出相关图，据此排出作业单位相对位置并调整不合理的物流路线。",
+          "importance": 2,
+          "difficulty": 3,
+          "weight": 5.2,
+          "minutes": 80,
+          "prereqs": []
+        },
+        {
+          "chapter": "第7章 生产计划与控制",
+          "title": "装配线平衡的节拍与平滑",
+          "summary": "能按节拍把工序分配到各工作站，计算平衡率与平滑指数，指出瓶颈工位并提出合并工序的调整方案。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 5.7,
+          "minutes": 90,
+          "prereqs": []
+        },
+        {
+          "chapter": "第7章 生产计划与控制",
+          "title": "生产计划的期量标准",
+          "summary": "能说明批量、生产间隔期与生产提前期之间的关系，判断期量标准是否与需求节拍匹配并排出作业计划。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 4.3,
+          "minutes": 45,
+          "prereqs": []
+        },
+        {
+          "chapter": "第8章 质量与可靠性",
+          "title": "质量成本的四类构成",
+          "summary": "能区分预防、鉴定、内部损失与外部损失成本，判断质量改善投入应偏向哪一类并分析成本结构。",
+          "importance": 2,
+          "difficulty": 1,
+          "weight": 4.3,
+          "minutes": 30,
+          "prereqs": []
+        },
+        {
+          "chapter": "第9章 现代工业工程",
+          "title": "精益生产与工业工程的关系",
+          "summary": "能说明精益思想对方法研究与作业测定的继承关系，判断企业推行精益改善的切入点与方法衔接点。",
+          "importance": 1,
+          "difficulty": 2,
+          "weight": 3.3,
+          "minutes": 55,
+          "prereqs": []
+        }
+      ]
+    },
+    {
+      "name": "智能制造基础",
+      "points": [
+        {
+          "chapter": "第1章 智能制造概述",
+          "title": "智能制造的内涵与三代演进",
+          "summary": "能说明数字化、网络化与智能化三个阶段的特征差别，判断一家企业当前所处的发展阶段。",
+          "importance": 2,
+          "difficulty": 1,
+          "weight": 4.5,
+          "minutes": 25,
+          "prereqs": []
+        },
+        {
+          "chapter": "第1章 智能制造概述",
+          "title": "智能制造系统的参考架构",
+          "summary": "能按设备层、控制层、执行层、管理层与决策层划分功能，判断某项功能归属的层级及各层接口关系。",
+          "importance": 3,
+          "difficulty": 1,
+          "weight": 5,
+          "minutes": 30,
+          "prereqs": []
+        },
+        {
+          "chapter": "第2章 数字化制造与产品数据管理",
+          "title": "产品全生命周期管理的范围",
+          "summary": "能说明PLM对需求、设计、工艺、制造与服务数据的统一管理，判断数据孤岛的形成原因。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 4.5,
+          "minutes": 35,
+          "prereqs": []
+        },
+        {
+          "chapter": "第2章 数字化制造与产品数据管理",
+          "title": "CAD/CAPP/CAM的集成关系",
+          "summary": "能说明设计模型如何经工艺规划转换为加工代码，判断集成断点通常出现在哪个环节，并说明工艺环节作用。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5,
+          "minutes": 45,
+          "prereqs": []
+        },
+        {
+          "chapter": "第2章 数字化制造与产品数据管理",
+          "title": "BOM视图与产品数据模型",
+          "summary": "能区分设计BOM、制造BOM与采购BOM的用途差别，判断BOM转换过程中容易出现的一致性风险。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 4.5,
+          "minutes": 30,
+          "prereqs": []
+        },
+        {
+          "chapter": "第3章 工业互联网与信息物理系统",
+          "title": "工业互联网的三层架构",
+          "summary": "能说明边缘层、平台层与应用层之间的数据流向，判断某类应用应部署在哪一层并说明边缘任务。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 5.5,
+          "minutes": 55,
+          "prereqs": []
+        },
+        {
+          "chapter": "第3章 工业互联网与信息物理系统",
+          "title": "信息物理系统的虚实映射",
+          "summary": "能说明CPS的感知、决策与执行闭环，判断物理实体与信息模型保持同步的关键环节与延迟风险。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 5,
+          "minutes": 45,
+          "prereqs": []
+        },
+        {
+          "chapter": "第3章 工业互联网与信息物理系统",
+          "title": "OPC UA地址空间的信息模型",
+          "summary": "能说明节点、对象与类型之间的引用关系，判断设备数据建模是否具备语义互操作能力及统一建模价值。",
+          "importance": 1,
+          "difficulty": 3,
+          "weight": 4,
+          "minutes": 80,
+          "prereqs": []
+        },
+        {
+          "chapter": "第4章 智能制造装备与产线",
+          "title": "柔性制造系统的组成",
+          "summary": "能说明加工、物流与信息三个子系统的分工，判断换型时间对系统柔性水平的制约及提升途径。",
+          "importance": 2,
+          "difficulty": 1,
+          "weight": 5,
+          "minutes": 35,
+          "prereqs": []
+        },
+        {
+          "chapter": "第4章 智能制造装备与产线",
+          "title": "数控机床与机器人的集成",
+          "summary": "能说明上下料与在线检测的接口方式和节拍匹配要求，判断产线瓶颈位置并提出节拍调整办法。",
+          "importance": 2,
+          "difficulty": 3,
+          "weight": 5,
+          "minutes": 70,
+          "prereqs": []
+        },
+        {
+          "chapter": "第4章 智能制造装备与产线",
+          "title": "AGV与立体仓库的配送逻辑",
+          "summary": "能说明任务触发、路径分配与库存回写的流程，判断配送能力是否匹配产线节拍及缺料处理流程。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 4,
+          "minutes": 30,
+          "prereqs": []
+        },
+        {
+          "chapter": "第5章 制造执行系统",
+          "title": "MES的功能模块与定位",
+          "summary": "能说明MES在计划层与控制层之间承上启下的作用，判断其与ERP系统之间的职责边界。",
+          "importance": 3,
+          "difficulty": 1,
+          "weight": 5.5,
+          "minutes": 35,
+          "prereqs": []
+        },
+        {
+          "chapter": "第5章 制造执行系统",
+          "title": "工单下达与工序排程",
+          "summary": "能按优先级与设备能力分配工单到工序，判断紧急插单对交期与在制品数量的影响及反馈路径。",
+          "importance": 2,
+          "difficulty": 1,
+          "weight": 5,
+          "minutes": 25,
+          "prereqs": []
+        },
+        {
+          "chapter": "第5章 制造执行系统",
+          "title": "设备数据采集与OEE计算",
+          "summary": "能按时间开动率、性能开动率与合格品率计算设备综合效率，定位损失来源并提出改善方向。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 5.5,
+          "minutes": 80,
+          "prereqs": []
+        },
+        {
+          "chapter": "第6章 数字孪生与虚拟调试",
+          "title": "数字孪生的建模要素",
+          "summary": "能说明几何、物理、行为与规则四类模型的构成，判断孪生体与实体之间所需的同步精度。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5,
+          "minutes": 55,
+          "prereqs": []
+        },
+        {
+          "chapter": "第6章 数字孪生与虚拟调试",
+          "title": "虚拟调试的实施流程",
+          "summary": "能按机电模型搭建、信号映射与逻辑联调的步骤开展调试，判断虚实一致性应在何处验证。",
+          "importance": 2,
+          "difficulty": 3,
+          "weight": 5.5,
+          "minutes": 70,
+          "prereqs": []
+        },
+        {
+          "chapter": "第7章 工业大数据与人工智能",
+          "title": "工业数据的特征与处理流程",
+          "summary": "能说明采集、清洗、特征提取与建模的流程，判断数据质量问题对模型结论的影响与特征工程作用。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5,
+          "minutes": 50,
+          "prereqs": []
+        },
+        {
+          "chapter": "第7章 工业大数据与人工智能",
+          "title": "机器视觉缺陷检测的流程",
+          "summary": "能说明成像、预处理、特征提取与分类判定各环节，判断漏检率与误检率之间的权衡方式。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 4.5,
+          "minutes": 55,
+          "prereqs": []
+        },
+        {
+          "chapter": "第7章 工业大数据与人工智能",
+          "title": "预测性维护的建模思路",
+          "summary": "能说明基于状态数据构造退化特征与设定报警阈值的方法，判断维护时机决策的依据与误报代价。",
+          "importance": 1,
+          "difficulty": 3,
+          "weight": 4,
+          "minutes": 70,
+          "prereqs": []
+        },
+        {
+          "chapter": "第8章 智能制造标准与实施",
+          "title": "智能制造能力成熟度模型",
+          "summary": "能按成熟度等级判断企业在人员、技术、资源与制造四个能力域上的差距与提升顺序及结果用法。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 3.5,
+          "minutes": 30,
+          "prereqs": []
+        },
+        {
+          "chapter": "第8章 智能制造标准与实施",
+          "title": "智能工厂实施的阶段划分",
+          "summary": "能按诊断、规划、试点与推广的顺序组织实施，判断试点产线选择时需要考虑的因素与交付成果。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 4.5,
+          "minutes": 55,
+          "prereqs": []
+        }
+      ]
+    },
+    {
+      "name": "UG三维建模基础",
+      "points": [
+        {
+          "chapter": "第1章 软件界面与基本操作",
+          "title": "工作界面与文件管理操作",
+          "summary": "能说明部件文件的打开、保存与另存关系，判断建模前单位与图层设置的先后顺序及图纸关联方式。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 3.6,
+          "minutes": 25,
+          "prereqs": []
+        },
+        {
+          "chapter": "第1章 软件界面与基本操作",
+          "title": "坐标系与视图定向操作",
+          "summary": "能区分绝对坐标系与工作坐标系，判断视图定向与旋转操作对后续草图平面的影响及重定位场景。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 3.6,
+          "minutes": 30,
+          "prereqs": []
+        },
+        {
+          "chapter": "第1章 软件界面与基本操作",
+          "title": "基准平面与基准轴的创建",
+          "summary": "能按偏置、成角与过曲线等方式建立基准特征，判断其作为草图平面时的稳定条件与更新规则。",
+          "importance": 2,
+          "difficulty": 1,
+          "weight": 4.5,
+          "minutes": 35,
+          "prereqs": []
+        },
+        {
+          "chapter": "第2章 草图绘制与约束",
+          "title": "草图几何约束的应用",
+          "summary": "能添加平行、相切与共线等几何约束，判断过约束与欠约束对草图求解结果的影响及排查顺序。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 5,
+          "minutes": 45,
+          "prereqs": []
+        },
+        {
+          "chapter": "第2章 草图绘制与约束",
+          "title": "草图尺寸约束与完全约束判定",
+          "summary": "能读懂草图状态提示，通过自由度分析判断草图是否完全约束并可以安全拉伸成体，识别欠约束征兆。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 5,
+          "minutes": 50,
+          "prereqs": [
+            "草图几何约束的应用"
+          ]
+        },
+        {
+          "chapter": "第2章 草图绘制与约束",
+          "title": "草图轮廓的修剪与延伸",
+          "summary": "能使用快速修剪与延伸处理开放轮廓，判断轮廓闭合性对拉伸成体的影响及约束丢失的处理办法。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 4.1,
+          "minutes": 35,
+          "prereqs": []
+        },
+        {
+          "chapter": "第3章 实体建模基础特征",
+          "title": "拉伸特征的参数设置",
+          "summary": "能设定方向、限制方式、布尔方式与拔模角，判断拉伸失败时的轮廓与方向原因及布尔方式选择。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 5.4,
+          "minutes": 45,
+          "prereqs": []
+        },
+        {
+          "chapter": "第3章 实体建模基础特征",
+          "title": "回转特征的轴与角度",
+          "summary": "能选择回转轴与截面并设定角度范围，判断截面与轴相交时导致成体失败的原因及轴的位置要求。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5,
+          "minutes": 50,
+          "prereqs": []
+        },
+        {
+          "chapter": "第3章 实体建模基础特征",
+          "title": "布尔运算的三种类型",
+          "summary": "能区分求和、求差与求交的结果差异，判断目标体与工具体选择顺序对结果的影响及失败排查思路。",
+          "importance": 2,
+          "difficulty": 1,
+          "weight": 4.5,
+          "minutes": 35,
+          "prereqs": []
+        },
+        {
+          "chapter": "第3章 实体建模基础特征",
+          "title": "扫掠与沿引导线扫掠",
+          "summary": "能说明截面沿引导线运动所需的约束条件，判断截面与引导线不连续时的失败原因及连续性要求。",
+          "importance": 1,
+          "difficulty": 2,
+          "weight": 4.1,
+          "minutes": 45,
+          "prereqs": []
+        },
+        {
+          "chapter": "第4章 细节特征与阵列",
+          "title": "孔与螺纹特征的定位",
+          "summary": "能设置孔的直径、深度与定位尺寸，判断螺纹采用符号表达与详细显示时的差别及制图表达方式。",
+          "importance": 2,
+          "difficulty": 1,
+          "weight": 4.5,
+          "minutes": 30,
+          "prereqs": []
+        },
+        {
+          "chapter": "第4章 细节特征与阵列",
+          "title": "边倒圆与倒斜角的顺序",
+          "summary": "能判断倒圆与倒角同时存在时的先后顺序，说明其对相邻面与后续特征的影响及半径选择的影响。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 4.1,
+          "minutes": 55,
+          "prereqs": []
+        },
+        {
+          "chapter": "第4章 细节特征与阵列",
+          "title": "抽壳与拔模的操作要点",
+          "summary": "能设定抽壳厚度与去除面，判断拔模方向设置错误导致的壁厚不均匀问题及抽壳前的圆角处理。",
+          "importance": 2,
+          "difficulty": 3,
+          "weight": 4.5,
+          "minutes": 70,
+          "prereqs": []
+        },
+        {
+          "chapter": "第4章 细节特征与阵列",
+          "title": "阵列特征的实例与节距",
+          "summary": "能按线性与圆形阵列设置节距与实例数，判断阵列失败与原始特征的关联并考虑改用面阵列。",
+          "importance": 2,
+          "difficulty": 3,
+          "weight": 5,
+          "minutes": 80,
+          "prereqs": []
+        },
+        {
+          "chapter": "第5章 曲面建模",
+          "title": "直纹面与通过曲线组曲面",
+          "summary": "能选择截面曲线生成曲面，判断各截面曲线方向不一致时导致的曲面扭曲变形及截面数量影响。",
+          "importance": 1,
+          "difficulty": 2,
+          "weight": 4.5,
+          "minutes": 55,
+          "prereqs": []
+        },
+        {
+          "chapter": "第5章 曲面建模",
+          "title": "曲面缝合与片体加厚",
+          "summary": "能缝合多个片体并检查接缝，判断加厚失败时与最小曲率半径有关的原因及加厚前的缝隙检查方法。",
+          "importance": 2,
+          "difficulty": 3,
+          "weight": 4.5,
+          "minutes": 70,
+          "prereqs": []
+        },
+        {
+          "chapter": "第6章 装配建模",
+          "title": "装配约束的配对类型",
+          "summary": "能使用接触、对齐与同心等约束定位组件，判断过约束与自由度不足时的表现及约束状态含义。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 5.4,
+          "minutes": 50,
+          "prereqs": []
+        },
+        {
+          "chapter": "第6章 装配建模",
+          "title": "装配爆炸图的生成",
+          "summary": "能按装配层级拆分爆炸视图，判断爆炸距离与组件遮挡、装配先后顺序之间的关系及导出用法。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 3.2,
+          "minutes": 35,
+          "prereqs": []
+        },
+        {
+          "chapter": "第7章 工程图与制图",
+          "title": "工程图视图的投影与剖视",
+          "summary": "能建立基本视图与全剖视图，判断投影方向与剖切位置的选择依据以及局部剖与半剖的适用场合。",
+          "importance": 1,
+          "difficulty": 2,
+          "weight": 4.5,
+          "minutes": 45,
+          "prereqs": []
+        },
+        {
+          "chapter": "第7章 工程图与制图",
+          "title": "工程图的尺寸与公差标注",
+          "summary": "能标注定形尺寸与定位尺寸，判断重复标注与封闭尺寸链通常出现在什么位置并做尺寸链校核。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 5,
+          "minutes": 50,
+          "prereqs": []
+        },
+        {
+          "chapter": "第8章 数控加工基础",
+          "title": "平面铣与型腔铣的走刀方式",
+          "summary": "能选择切削模式与步距参数，判断余量分配方式对粗加工与精加工刀轨的影响及切削参数选取依据。",
+          "importance": 2,
+          "difficulty": 3,
+          "weight": 5,
+          "minutes": 90,
+          "prereqs": []
+        },
+        {
+          "chapter": "第8章 数控加工基础",
+          "title": "刀轨生成与后处理输出",
+          "summary": "能设置切削参数并生成刀轨，判断过切与撞刀报警的常见来源、检查顺序与后处理器的验证方法。",
+          "importance": 2,
+          "difficulty": 3,
+          "weight": 5,
+          "minutes": 70,
+          "prereqs": []
+        }
+      ]
+    }
+  ]
+}

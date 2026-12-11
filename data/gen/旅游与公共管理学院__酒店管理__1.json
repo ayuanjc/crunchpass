@@ -1,0 +1,979 @@
+{
+  "college": "旅游与公共管理学院",
+  "major": "酒店管理",
+  "batch": 1,
+  "courses": [
+    {
+      "name": "酒店管理概论",
+      "points": [
+        {
+          "chapter": "第1章 酒店与酒店业概述",
+          "title": "酒店的定义与基本功能",
+          "summary": "能说明酒店必备的接待设施与基本服务功能，并据此判断某一住宿业态是否可归入酒店范畴。",
+          "importance": 2,
+          "difficulty": 1,
+          "weight": 4,
+          "minutes": 25,
+          "prereqs": []
+        },
+        {
+          "chapter": "第1章 酒店与酒店业概述",
+          "title": "酒店产品的基本特征",
+          "summary": "能从无形性、不可储存性、生产与消费同时性分析酒店产品，说明这些特征对经营安排的影响。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 4.5,
+          "minutes": 40,
+          "prereqs": [
+            "酒店的定义与基本功能"
+          ]
+        },
+        {
+          "chapter": "第1章 酒店与酒店业概述",
+          "title": "酒店等级评定与业态分类",
+          "summary": "能区分星级评定与业态分类的依据，判断商务、度假、经济型等类型酒店在客源与产品上的差别。",
+          "importance": 2,
+          "difficulty": 1,
+          "weight": 4,
+          "minutes": 30,
+          "prereqs": [
+            "酒店的定义与基本功能"
+          ]
+        },
+        {
+          "chapter": "第2章 酒店管理基础理论",
+          "title": "管理四大职能在酒店中的体现",
+          "summary": "能结合前厅、客房、餐饮的具体场景，说明计划、组织、领导、控制四项管理职能的落地表现。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 6.1,
+          "minutes": 55,
+          "prereqs": []
+        },
+        {
+          "chapter": "第2章 酒店管理基础理论",
+          "title": "酒店管理的系统观与基本原理",
+          "summary": "能把酒店看作开放系统，说明投入、转换、产出与环境反馈的关系，判断管理失衡的具体表现。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 4.5,
+          "minutes": 45,
+          "prereqs": [
+            "管理四大职能在酒店中的体现"
+          ]
+        },
+        {
+          "chapter": "第3章 酒店组织与管理制度",
+          "title": "酒店组织结构的主要类型",
+          "summary": "能画出直线制、职能制与事业部制结构图，比较其在酒店规模与业务复杂度上的适用差别。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 4.5,
+          "minutes": 50,
+          "prereqs": [
+            "管理四大职能在酒店中的体现"
+          ]
+        },
+        {
+          "chapter": "第3章 酒店组织与管理制度",
+          "title": "岗位职责与工作说明书编制",
+          "summary": "能根据岗位任务写出职责、权限与任职条件，判断一份工作说明书的条目是否完整且可执行。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 4.5,
+          "minutes": 45,
+          "prereqs": [
+            "酒店组织结构的主要类型"
+          ]
+        },
+        {
+          "chapter": "第3章 酒店组织与管理制度",
+          "title": "酒店制度与标准化管理",
+          "summary": "能说明制度、流程与标准三者的关系，并判断某项服务规定到底属于制度约束还是操作标准。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 2.6,
+          "minutes": 25,
+          "prereqs": [
+            "酒店组织结构的主要类型"
+          ]
+        },
+        {
+          "chapter": "第4章 酒店服务质量管理",
+          "title": "服务质量五差距模型",
+          "summary": "能识别管理者认知、标准设定、服务传递、对外沟通与顾客感知五个差距，并指出各差距的成因。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 6.5,
+          "minutes": 80,
+          "prereqs": []
+        },
+        {
+          "chapter": "第4章 酒店服务质量管理",
+          "title": "SERVQUAL 五维度评价与计分",
+          "summary": "能用有形性、可靠性、响应性、保证性、移情性设计问卷，按感知减期望的方式计分并解读结果。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 6.6,
+          "minutes": 70,
+          "prereqs": [
+            "服务质量五差距模型"
+          ]
+        },
+        {
+          "chapter": "第4章 酒店服务质量管理",
+          "title": "宾客投诉处理流程",
+          "summary": "能按倾听、致歉、核实、处理、回访的顺序处置投诉，判断各环节的操作禁忌与升级条件。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 6.1,
+          "minutes": 50,
+          "prereqs": [
+            "服务质量五差距模型"
+          ]
+        },
+        {
+          "chapter": "第4章 酒店服务质量管理",
+          "title": "服务补救与满意度回访",
+          "summary": "能针对服务失误选择即时补救与补偿方式，设计回访话术，并据客人反馈判断补救是否奏效。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 4.5,
+          "minutes": 40,
+          "prereqs": [
+            "宾客投诉处理流程"
+          ]
+        },
+        {
+          "chapter": "第5章 酒店营销与品牌管理",
+          "title": "市场细分与目标市场选择",
+          "summary": "能按地理、人口与行为变量细分客源，用可衡量、可进入、有规模的标准评价并选定目标市场。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 6.1,
+          "minutes": 50,
+          "prereqs": [
+            "酒店产品的基本特征"
+          ]
+        },
+        {
+          "chapter": "第5章 酒店营销与品牌管理",
+          "title": "酒店品牌定位与形象塑造",
+          "summary": "能说明品牌定位的差异化依据，判断酒店在名称、标识与宣传语上是否传达了统一而清晰的定位。",
+          "importance": 1,
+          "difficulty": 2,
+          "weight": 3.1,
+          "minutes": 40,
+          "prereqs": [
+            "市场细分与目标市场选择"
+          ]
+        },
+        {
+          "chapter": "第6章 酒店人力资源与督导",
+          "title": "酒店员工招聘与培训体系",
+          "summary": "能说明招聘、入职培训、在岗培训与交叉培训的衔接关系，判断培训体系缺环造成的后果。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 4.5,
+          "minutes": 45,
+          "prereqs": [
+            "岗位职责与工作说明书编制"
+          ]
+        },
+        {
+          "chapter": "第6章 酒店人力资源与督导",
+          "title": "督导者的现场管理职责",
+          "summary": "能说明领班在班前会、现场巡视、任务分派与即时纠偏中的职责，判断督导行为是否到位。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 4.5,
+          "minutes": 40,
+          "prereqs": [
+            "酒店组织结构的主要类型"
+          ]
+        },
+        {
+          "chapter": "第7章 酒店设备与安全管理",
+          "title": "酒店安全管理与应急预案",
+          "summary": "能列举消防、治安、食品卫生与设备四类风险的防控要点，说明应急预案的启动条件与演练要求。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 6.6,
+          "minutes": 60,
+          "prereqs": []
+        },
+        {
+          "chapter": "第7章 酒店设备与安全管理",
+          "title": "设施设备维护与能耗控制",
+          "summary": "能区分日常保养、定期保养与报修的责任分工，说明水电气能耗计量与节能改造的基本做法。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 2.6,
+          "minutes": 30,
+          "prereqs": []
+        },
+        {
+          "chapter": "第8章 酒店集团与连锁经营",
+          "title": "酒店集团化经营与特许经营",
+          "summary": "能比较直营、管理合同、特许经营与联盟四种扩张方式的权责划分与风险，判断各自适用条件。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 6.6,
+          "minutes": 65,
+          "prereqs": [
+            "酒店管理的系统观与基本原理"
+          ]
+        },
+        {
+          "chapter": "第8章 酒店集团与连锁经营",
+          "title": "智慧酒店与数字化转型",
+          "summary": "能说明自助入住、智能客房与数据中台在酒店的应用场景，判断数字化改造落地所需的前提。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 2.6,
+          "minutes": 20,
+          "prereqs": [
+            "设施设备维护与能耗控制"
+          ]
+        },
+        {
+          "chapter": "第8章 酒店集团与连锁经营",
+          "title": "酒店连锁扩张的风险控制",
+          "summary": "能从选址、品牌一致性、人才储备与资金链四方面识别扩张风险，提出可执行的预防与控制措施。",
+          "importance": 2,
+          "difficulty": 3,
+          "weight": 5,
+          "minutes": 70,
+          "prereqs": [
+            "酒店集团化经营与特许经营"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "前厅接待服务",
+      "points": [
+        {
+          "chapter": "第1章 前厅部职能与岗位设置",
+          "title": "前厅部在酒店中的地位与作用",
+          "summary": "能说明前厅作为信息枢纽、销售窗口与形象代表的地位，判断前厅运转不畅对其他部门的影响。",
+          "importance": 2,
+          "difficulty": 1,
+          "weight": 4,
+          "minutes": 30,
+          "prereqs": []
+        },
+        {
+          "chapter": "第1章 前厅部职能与岗位设置",
+          "title": "前厅岗位分工与工作流程",
+          "summary": "能列出接待、预订、礼宾、总机与收银各岗位的职责边界，画出交接班与信息传递的流程。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 4.5,
+          "minutes": 45,
+          "prereqs": [
+            "前厅部在酒店中的地位与作用"
+          ]
+        },
+        {
+          "chapter": "第2章 客房预订服务",
+          "title": "预订的渠道与受理流程",
+          "summary": "能区分电话、网络、协议与上门四类预订渠道，按受理、确认、建档的步骤完成一次预订登记。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 6.2,
+          "minutes": 50,
+          "prereqs": []
+        },
+        {
+          "chapter": "第2章 客房预订服务",
+          "title": "超额预订的判断与控制",
+          "summary": "能根据预留房量、预计取消与失约情况判断超订比例是否合理，说明超订失控对口碑的影响。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 6.7,
+          "minutes": 80,
+          "prereqs": [
+            "预订的渠道与受理流程"
+          ]
+        },
+        {
+          "chapter": "第2章 客房预订服务",
+          "title": "预订变更、取消与失约处理",
+          "summary": "能按变更、取消、失约三种情形分别执行确认、收费与释放房量的操作，判断责任归属与凭证要求。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 4.5,
+          "minutes": 45,
+          "prereqs": [
+            "预订的渠道与受理流程"
+          ]
+        },
+        {
+          "chapter": "第3章 入住登记服务",
+          "title": "入住登记的操作步骤与证件核验",
+          "summary": "能按问候、核验、登记、收取押金、发卡的顺序办理入住，判断证件与登记信息是否一致有效。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 6.2,
+          "minutes": 55,
+          "prereqs": []
+        },
+        {
+          "chapter": "第3章 入住登记服务",
+          "title": "客房分配原则与排房技巧",
+          "summary": "能依据房态、客人类别与特殊需求排房，说明相邻房、连通房与低楼层房在分配中的取舍。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 6.2,
+          "minutes": 45,
+          "prereqs": [
+            "入住登记的操作步骤与证件核验"
+          ]
+        },
+        {
+          "chapter": "第3章 入住登记服务",
+          "title": "VIP 与团队客人接待程序",
+          "summary": "能区分 VIP 与团队客人的接待准备事项，说明预分房、欢迎礼仪与集中登记环节的组织要点。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 4.5,
+          "minutes": 45,
+          "prereqs": [
+            "客房分配原则与排房技巧"
+          ]
+        },
+        {
+          "chapter": "第4章 礼宾与行李服务",
+          "title": "行李寄存与提取手续",
+          "summary": "能执行行李寄存的登记、挂牌、存放与凭据核对的完整手续，判断交接环节中的责任风险。",
+          "importance": 2,
+          "difficulty": 1,
+          "weight": 4,
+          "minutes": 30,
+          "prereqs": []
+        },
+        {
+          "chapter": "第4章 礼宾与行李服务",
+          "title": "门童迎送与委托代办服务",
+          "summary": "能按迎送、开车门、指引与代叫车的规范动作服务客人，说明委托代办事项的受理边界与收费口径。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 2.7,
+          "minutes": 25,
+          "prereqs": []
+        },
+        {
+          "chapter": "第5章 问询与总机服务",
+          "title": "问询服务的应答规范",
+          "summary": "能说明店内设施、周边交通与旅游信息的应答口径，判断无法答复时的转接、回访与记录做法。",
+          "importance": 2,
+          "difficulty": 1,
+          "weight": 4,
+          "minutes": 30,
+          "prereqs": [
+            "前厅岗位分工与工作流程"
+          ]
+        },
+        {
+          "chapter": "第5章 问询与总机服务",
+          "title": "电话总机转接与留言处理",
+          "summary": "能按接听、报岗、转接、留言与记录的规范处理来电，判断紧急呼叫与骚扰电话的处置方式。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 4.5,
+          "minutes": 40,
+          "prereqs": [
+            "前厅岗位分工与工作流程"
+          ]
+        },
+        {
+          "chapter": "第6章 收银与离店结账",
+          "title": "入住押金与信用控制",
+          "summary": "能根据房价、住期与消费权限确定押金数额，说明挂账审批、催收提醒与信用额度调整的做法。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 6.7,
+          "minutes": 85,
+          "prereqs": [
+            "入住登记的操作步骤与证件核验"
+          ]
+        },
+        {
+          "chapter": "第6章 收银与离店结账",
+          "title": "离店结账与账单核对",
+          "summary": "能核对房费、餐费与代办费用明细，按现金、刷卡、挂账分别完成结账并开具相应凭证与发票。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 6.2,
+          "minutes": 50,
+          "prereqs": [
+            "入住押金与信用控制"
+          ]
+        },
+        {
+          "chapter": "第6章 收银与离店结账",
+          "title": "外币兑换与挂账处理",
+          "summary": "能说明可兑换币种、汇率牌价与兑换水单的填写要求，判断客人挂账申请的审批流程与限额。",
+          "importance": 1,
+          "difficulty": 2,
+          "weight": 3.2,
+          "minutes": 35,
+          "prereqs": [
+            "离店结账与账单核对"
+          ]
+        },
+        {
+          "chapter": "第7章 投诉与突发事件处理",
+          "title": "前厅常见投诉的处置话术",
+          "summary": "能针对等待过久、房型不符与噪音干扰等投诉给出处置步骤与话术，判断何时上报大堂副理。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 6.2,
+          "minutes": 50,
+          "prereqs": [
+            "前厅部在酒店中的地位与作用"
+          ]
+        },
+        {
+          "chapter": "第7章 投诉与突发事件处理",
+          "title": "客人遗失物品与走单处理",
+          "summary": "能按登记、保管、认领与移交的流程处理遗留物品，说明客人走单时的追索与内部报备做法。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 4.5,
+          "minutes": 45,
+          "prereqs": [
+            "行李寄存与提取手续"
+          ]
+        },
+        {
+          "chapter": "第8章 前厅信息管理与报表",
+          "title": "客房营业日报表的填制",
+          "summary": "能根据房态与账务数据填写出租间数、出租率与平均房价等栏目，判断报表各栏目的勾稽关系。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 6.7,
+          "minutes": 90,
+          "prereqs": [
+            "离店结账与账单核对"
+          ]
+        },
+        {
+          "chapter": "第8章 前厅信息管理与报表",
+          "title": "客史档案的建立与使用",
+          "summary": "能说明客史档案的采集项目、更新时机与使用权限，判断哪些偏好信息可用于个性化服务。",
+          "importance": 2,
+          "difficulty": 1,
+          "weight": 4,
+          "minutes": 30,
+          "prereqs": [
+            "问询服务的应答规范"
+          ]
+        },
+        {
+          "chapter": "第8章 前厅信息管理与报表",
+          "title": "前厅交接班与信息沟通",
+          "summary": "能按班次整理待办事项、房态变化与客人特殊要求，判断交接不清可能引发的服务差错与投诉。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 4.5,
+          "minutes": 40,
+          "prereqs": [
+            "前厅岗位分工与工作流程"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "客房管理实务",
+      "points": [
+        {
+          "chapter": "第1章 客房部组织与岗位职责",
+          "title": "客房部岗位设置与工作定额",
+          "summary": "能说明楼层服务员、公共区域保洁员与布草管理员的职责，按房间数测算各岗位每日工作定额。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 4.4,
+          "minutes": 45,
+          "prereqs": []
+        },
+        {
+          "chapter": "第1章 客房部组织与岗位职责",
+          "title": "客房服务员一日工作流程",
+          "summary": "能按班前准备、领取钥匙、清扫房间与填写报表的顺序说明一日流程，判断流程中的常见断点。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 2.6,
+          "minutes": 25,
+          "prereqs": [
+            "客房部岗位设置与工作定额"
+          ]
+        },
+        {
+          "chapter": "第2章 客房清洁整理",
+          "title": "走客房清洁的先后顺序",
+          "summary": "能说明进房、通风、撤床、除尘、吸尘与自查的顺序及理由，判断倒序操作带来的返工与漏项。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 6,
+          "minutes": 50,
+          "prereqs": [
+            "客房服务员一日工作流程"
+          ]
+        },
+        {
+          "chapter": "第2章 客房清洁整理",
+          "title": "做床的标准步骤与要领",
+          "summary": "能按铺床单、套被套、铺床罩与摆枕的顺序完成做床，说明四角包紧、中线对齐与枕口朝向的要领。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 6,
+          "minutes": 45,
+          "prereqs": [
+            "走客房清洁的先后顺序"
+          ]
+        },
+        {
+          "chapter": "第2章 客房清洁整理",
+          "title": "卫生间清洁与消毒要点",
+          "summary": "能按由上到下、由洁到污的顺序清洁面盆、浴缸与恭桶，说明消毒剂配比与作用时间的要求。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 6,
+          "minutes": 45,
+          "prereqs": [
+            "走客房清洁的先后顺序"
+          ]
+        },
+        {
+          "chapter": "第2章 客房清洁整理",
+          "title": "住客房与空房的整理差别",
+          "summary": "能比较住客房、空房与维修房在进房许可、整理深度与物品补充上的差别，判断操作是否越界。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 4.4,
+          "minutes": 45,
+          "prereqs": [
+            "走客房清洁的先后顺序"
+          ]
+        },
+        {
+          "chapter": "第3章 客房卫生质量控制",
+          "title": "客房卫生的检查项目与评分",
+          "summary": "能按卧室、卫生间与物品摆放分区列出检查项目，用评分表判断房间是否达到可出租标准。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 7,
+          "minutes": 70,
+          "prereqs": [
+            "做床的标准步骤与要领",
+            "卫生间清洁与消毒要点"
+          ]
+        },
+        {
+          "chapter": "第3章 客房卫生质量控制",
+          "title": "客房消毒与虫害防治",
+          "summary": "能说明杯具、遥控器与布草的消毒方式与频次，判断虫害迹象并说明报治与封房处理的做法。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 4.4,
+          "minutes": 45,
+          "prereqs": [
+            "卫生间清洁与消毒要点"
+          ]
+        },
+        {
+          "chapter": "第4章 公共区域清洁保养",
+          "title": "公共区域清洁的分区与频次",
+          "summary": "能按大堂、走廊、电梯与洗手间划分清洁区域与作业频次，判断高峰时段的巡回保洁安排。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 4.4,
+          "minutes": 40,
+          "prereqs": []
+        },
+        {
+          "chapter": "第4章 公共区域清洁保养",
+          "title": "地面与地毯的清洁保养方法",
+          "summary": "能区分石材、木地板与地毯适用的清洁工艺，说明污渍处理与定期保养方法的差异及选择依据。",
+          "importance": 2,
+          "difficulty": 3,
+          "weight": 4.9,
+          "minutes": 60,
+          "prereqs": [
+            "公共区域清洁的分区与频次"
+          ]
+        },
+        {
+          "chapter": "第5章 布草与客用品管理",
+          "title": "布草的收发与盘点流程",
+          "summary": "能按送洗、验收、入库、发放与盘点环节管理布草，判断布草损耗与短缺时的核算与追责方式。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 6,
+          "minutes": 50,
+          "prereqs": []
+        },
+        {
+          "chapter": "第5章 布草与客用品管理",
+          "title": "客用品的配备标准与补充",
+          "summary": "能说明客房客用品的配备种类与数量标准，判断日常补充、撤换与报损的时机和记录要求。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 2.6,
+          "minutes": 25,
+          "prereqs": [
+            "布草的收发与盘点流程"
+          ]
+        },
+        {
+          "chapter": "第6章 客房设备维护",
+          "title": "客房设备报修与保养责任",
+          "summary": "能区分工程部与客房部在设备维修中的责任边界，按报修单填写故障现象、位置与处理时限。",
+          "importance": 2,
+          "difficulty": 1,
+          "weight": 3.9,
+          "minutes": 30,
+          "prereqs": []
+        },
+        {
+          "chapter": "第6章 客房设备维护",
+          "title": "客房常见故障的应急处理",
+          "summary": "能处理停水停电、空调失灵与门锁故障等突发情况，说明临时安置客人、安抚解释与上报的做法。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 4.4,
+          "minutes": 45,
+          "prereqs": [
+            "客房设备报修与保养责任"
+          ]
+        },
+        {
+          "chapter": "第7章 客房安全与消防",
+          "title": "客房钥匙与房卡管理",
+          "summary": "能说明万能钥匙的领用、登记与归还要求，判断房卡失效、遗失与补办时的处理流程与责任。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 6,
+          "minutes": 50,
+          "prereqs": []
+        },
+        {
+          "chapter": "第7章 客房安全与消防",
+          "title": "客房火灾预防与疏散处置",
+          "summary": "能指出客房区域的火灾隐患点，说明报警、断电、引导疏散与清点人数的处置先后顺序与分工。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 6.5,
+          "minutes": 70,
+          "prereqs": [
+            "客房钥匙与房卡管理"
+          ]
+        },
+        {
+          "chapter": "第7章 客房安全与消防",
+          "title": "客房失窃与客人伤病应急",
+          "summary": "能按保护现场、上报与协助调查的步骤处理失窃，说明客人突发伤病时的急救与送医衔接。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 4.4,
+          "minutes": 50,
+          "prereqs": [
+            "客房火灾预防与疏散处置"
+          ]
+        },
+        {
+          "chapter": "第8章 客房服务与对客沟通",
+          "title": "洗衣服务与擦鞋服务的受理",
+          "summary": "能说明洗衣单填写、衣物检查与送回时间约定，判断污渍、破损与赔偿争议的受理口径与流程。",
+          "importance": 2,
+          "difficulty": 1,
+          "weight": 3.9,
+          "minutes": 30,
+          "prereqs": []
+        },
+        {
+          "chapter": "第8章 客房服务与对客沟通",
+          "title": "客房服务中的对客沟通礼仪",
+          "summary": "能说明敲门进房、避让问候与离房告退的礼貌规范，判断客人隐私与打扰界限的把握方式。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 2.6,
+          "minutes": 25,
+          "prereqs": []
+        },
+        {
+          "chapter": "第9章 客房成本与绩效管理",
+          "title": "客房清洁用品消耗控制",
+          "summary": "能按用量标准领用清洁剂与低值易耗品，说明盘点、以旧换新与异常消耗的追查做法和记录要求。",
+          "importance": 1,
+          "difficulty": 2,
+          "weight": 3.1,
+          "minutes": 35,
+          "prereqs": [
+            "客用品的配备标准与补充"
+          ]
+        },
+        {
+          "chapter": "第9章 客房成本与绩效管理",
+          "title": "客房服务员工作量与绩效核算",
+          "summary": "能按清洁间数与房型难度折算工作量，说明质量扣分、返工记录与绩效挂钩的核算办法与争议处理。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 6.5,
+          "minutes": 70,
+          "prereqs": [
+            "客房部岗位设置与工作定额"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "餐饮服务与管理",
+      "points": [
+        {
+          "chapter": "第1章 餐饮业概述与餐厅类型",
+          "title": "餐厅类型与经营业态划分",
+          "summary": "能按服务方式与客源把餐厅分为零点、宴会、自助与主题餐厅等类型，判断其经营重点差异。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 2.6,
+          "minutes": 25,
+          "prereqs": []
+        },
+        {
+          "chapter": "第1章 餐饮业概述与餐厅类型",
+          "title": "餐饮部岗位与班次安排",
+          "summary": "能说明餐厅经理、领班、服务员与传菜员的职责分工，按营业时段与客流预测安排班次与人力配备。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 4.4,
+          "minutes": 45,
+          "prereqs": []
+        },
+        {
+          "chapter": "第2章 餐饮服务基本技能",
+          "title": "托盘端托的操作要领",
+          "summary": "能按装盘、起托、行走与落托的步骤完成端托，说明重物居中、汤汁不洒与手腕平稳的稳定要领。",
+          "importance": 3,
+          "difficulty": 1,
+          "weight": 5.5,
+          "minutes": 30,
+          "prereqs": []
+        },
+        {
+          "chapter": "第2章 餐饮服务基本技能",
+          "title": "餐巾折花的常见技法",
+          "summary": "能完成扇形、皇冠与蜡烛等常见折花造型，说明折花的卫生要求与在宴会台面中的摆放用法。",
+          "importance": 1,
+          "difficulty": 2,
+          "weight": 3.1,
+          "minutes": 40,
+          "prereqs": [
+            "托盘端托的操作要领"
+          ]
+        },
+        {
+          "chapter": "第2章 餐饮服务基本技能",
+          "title": "摆台的标准与顺序",
+          "summary": "能按铺台布、摆餐具、摆酒具与设席次的顺序完成中餐或西餐摆台，判断餐位间距是否规范。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 6,
+          "minutes": 50,
+          "prereqs": [
+            "托盘端托的操作要领",
+            "餐巾折花的常见技法"
+          ]
+        },
+        {
+          "chapter": "第2章 餐饮服务基本技能",
+          "title": "斟酒与上菜的服务规范",
+          "summary": "能说明斟酒姿势、酒量控制与上菜报菜名的规范，判断上菜位置、撤盘时机与客人右侧服务的做法。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 6,
+          "minutes": 45,
+          "prereqs": [
+            "摆台的标准与顺序"
+          ]
+        },
+        {
+          "chapter": "第3章 中餐服务",
+          "title": "中餐零点服务的流程",
+          "summary": "能按迎宾、点菜、下单、上菜、结账与送客的流程服务零点客人，判断各环节的衔接要点。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 6,
+          "minutes": 50,
+          "prereqs": [
+            "斟酒与上菜的服务规范"
+          ]
+        },
+        {
+          "chapter": "第3章 中餐服务",
+          "title": "中餐上菜顺序与分餐服务",
+          "summary": "能说明冷盘、热菜、汤、主食与水果的上菜顺序，判断分餐与公筷服务的具体操作要求与上菜方位。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 4.4,
+          "minutes": 45,
+          "prereqs": [
+            "中餐零点服务的流程"
+          ]
+        },
+        {
+          "chapter": "第4章 西餐服务",
+          "title": "西餐餐具的识别与摆放",
+          "summary": "能识别刀、叉、勺与杯的用途并按菜品道次摆放，判断餐具使用顺序是否与菜单设计一致。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 4.4,
+          "minutes": 40,
+          "prereqs": [
+            "摆台的标准与顺序"
+          ]
+        },
+        {
+          "chapter": "第4章 西餐服务",
+          "title": "西餐正餐的上菜顺序",
+          "summary": "能按开胃菜、汤、主菜、甜点与咖啡的顺序上菜，说明撤盘、换餐具与配酒的基本规则和时机。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 6,
+          "minutes": 45,
+          "prereqs": [
+            "西餐餐具的识别与摆放"
+          ]
+        },
+        {
+          "chapter": "第5章 宴会与会议服务",
+          "title": "宴会的预订洽谈与菜单确定",
+          "summary": "能记录宴会时间、人数、标准与特殊要求，结合成本与客人偏好确定菜单并确认定金收取。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 6,
+          "minutes": 50,
+          "prereqs": [
+            "中餐零点服务的流程"
+          ]
+        },
+        {
+          "chapter": "第5章 宴会与会议服务",
+          "title": "宴会台型设计与场地布置",
+          "summary": "能根据桌数与场地条件画出圆桌、长台与剧院式布局，判断主桌位置与通道宽度是否合理。",
+          "importance": 1,
+          "difficulty": 3,
+          "weight": 3.6,
+          "minutes": 55,
+          "prereqs": [
+            "宴会的预订洽谈与菜单确定"
+          ]
+        },
+        {
+          "chapter": "第5章 宴会与会议服务",
+          "title": "会议与自助餐的服务组织",
+          "summary": "能说明会议茶歇、自助餐补菜与撤盘的岗位分工和时间节点，判断高峰时段的补位与叫号安排。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 4.4,
+          "minutes": 45,
+          "prereqs": [
+            "宴会的预订洽谈与菜单确定"
+          ]
+        },
+        {
+          "chapter": "第6章 酒水与酒吧服务",
+          "title": "葡萄酒的分类与侍酒温度",
+          "summary": "能按颜色、含糖量与是否带气泡对葡萄酒分类，说明红白葡萄酒的侍酒温度与醒酒、滗酒要求。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 2.6,
+          "minutes": 25,
+          "prereqs": []
+        },
+        {
+          "chapter": "第6章 酒水与酒吧服务",
+          "title": "鸡尾酒的调制方法与吧台管理",
+          "summary": "能说明摇和、搅和与直接注入三种调制法的适用场合，判断吧台备料与酒水盘点的管理要求。",
+          "importance": 2,
+          "difficulty": 3,
+          "weight": 4.9,
+          "minutes": 55,
+          "prereqs": [
+            "葡萄酒的分类与侍酒温度"
+          ]
+        },
+        {
+          "chapter": "第7章 菜单设计与成本核算",
+          "title": "菜单的结构与菜品编排",
+          "summary": "能说明菜单的类别、顺序与文字表述要求，判断菜品编排是否符合毛利结构与厨房出菜能力。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 4.4,
+          "minutes": 45,
+          "prereqs": []
+        },
+        {
+          "chapter": "第7章 菜单设计与成本核算",
+          "title": "餐饮成本核算与毛利率计算",
+          "summary": "能按原料成本与售价的关系核算毛利率，判断成本率异常时从采购、切配与销售三方面的查因方向。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 6.7,
+          "minutes": 80,
+          "prereqs": [
+            "菜单的结构与菜品编排"
+          ]
+        },
+        {
+          "chapter": "第8章 厨房生产管理",
+          "title": "厨房布局与生产流程",
+          "summary": "能说明验收、粗加工、切配、烹制与出菜的功能分区，判断人流动线、物流走向与交叉污染风险。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 4.4,
+          "minutes": 45,
+          "prereqs": []
+        },
+        {
+          "chapter": "第8章 厨房生产管理",
+          "title": "食品原料验收与储存管理",
+          "summary": "能按感官与单据验收原料，说明冷藏、冷冻与干货分区储存的温度条件与先进先出的要求。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 2.6,
+          "minutes": 30,
+          "prereqs": [
+            "厨房布局与生产流程"
+          ]
+        },
+        {
+          "chapter": "第9章 餐饮质量与现场督导",
+          "title": "餐饮服务质量的现场督导",
+          "summary": "能在开餐前后检查仪容、台面与备餐情况，判断服务节奏失衡时的补位、催菜与现场纠偏做法。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 6,
+          "minutes": 50,
+          "prereqs": [
+            "餐厅类型与经营业态划分"
+          ]
+        },
+        {
+          "chapter": "第9章 餐饮质量与现场督导",
+          "title": "餐厅顾客投诉与突发事件处理",
+          "summary": "能针对上菜慢、菜品异物与客人醉酒等情况给出处置步骤，判断上报、免单与报警的权限边界。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 6,
+          "minutes": 50,
+          "prereqs": [
+            "餐饮服务质量的现场督导"
+          ]
+        }
+      ]
+    }
+  ]
+}

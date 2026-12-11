@@ -1,0 +1,751 @@
+{
+  "college": "体育科学学院",
+  "major": "体育教育",
+  "batch": 3,
+  "courses": [
+    {
+      "name": "运动康养概论",
+      "points": [
+        {
+          "chapter": "第1章 运动康养的内涵与学科基础",
+          "title": "运动康养的内涵与学科基础",
+          "summary": "能说明运动康养以运动为手段促进健康与功能恢复的内涵，判断其与康复医学、体育保健的联系与区别。",
+          "importance": 2,
+          "difficulty": 1,
+          "weight": 4.4,
+          "minutes": 30,
+          "prereqs": []
+        },
+        {
+          "chapter": "第1章 运动康养的内涵与学科基础",
+          "title": "健康体适能的构成要素",
+          "summary": "能说明心肺耐力、肌力、柔韧与体成分等体适能要素的含义，判断个体体适能的薄弱环节，提出改善方向。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 7.1,
+          "minutes": 45,
+          "prereqs": []
+        },
+        {
+          "chapter": "第2章 身体功能与风险评估",
+          "title": "身体功能评估的基本方法",
+          "summary": "能说明姿态观察、关节活动度与肌力测试的要点，判断评估结果的异常表现，指出评估中的安全要求。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 7.1,
+          "minutes": 50,
+          "prereqs": []
+        },
+        {
+          "chapter": "第2章 身体功能与风险评估",
+          "title": "运动风险评估与禁忌筛查",
+          "summary": "能说明心血管与骨关节风险的筛查要点，判断运动禁忌的具体情形，提出转介与调整运动方案的原则。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 7.1,
+          "minutes": 50,
+          "prereqs": [
+            "健康体适能的构成要素"
+          ]
+        },
+        {
+          "chapter": "第3章 运动处方的制定",
+          "title": "运动处方的要素与制定流程",
+          "summary": "能说明运动方式、强度、时间与频率的确定依据，判断处方要素是否匹配训练目标，按流程完成处方编制。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 7.8,
+          "minutes": 65,
+          "prereqs": []
+        },
+        {
+          "chapter": "第3章 运动处方的制定",
+          "title": "运动强度的监控方法",
+          "summary": "能说明心率、主观疲劳感与谈话测试等强度监控手段，判断运动强度是否适宜，提出负荷调整建议。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 7.1,
+          "minutes": 50,
+          "prereqs": [
+            "运动风险评估与禁忌筛查"
+          ]
+        },
+        {
+          "chapter": "第3章 运动处方的制定",
+          "title": "运动处方的进度安排",
+          "summary": "能说明适应期、提高期与维持期的负荷变化，判断进度推进是否过快，提出预防过度疲劳的安排。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 8,
+          "minutes": 60,
+          "prereqs": [
+            "运动风险评估与禁忌筛查"
+          ]
+        },
+        {
+          "chapter": "第4章 慢性病与特殊人群",
+          "title": "慢性病运动的实施要点",
+          "summary": "能说明高血压、糖尿病与肥胖人群运动的基本原则，判断运动中的风险信号，提出监测与调整措施。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 7.1,
+          "minutes": 55,
+          "prereqs": [
+            "运动风险评估与禁忌筛查"
+          ]
+        },
+        {
+          "chapter": "第4章 慢性病与特殊人群",
+          "title": "老年人与儿童康养运动",
+          "summary": "能说明老年人与儿童在平衡、力量与柔韧训练上的侧重，判断运动安排是否安全适宜，指出保护要点。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5.3,
+          "minutes": 45,
+          "prereqs": []
+        },
+        {
+          "chapter": "第4章 慢性病与特殊人群",
+          "title": "骨关节与脊柱问题的运动干预",
+          "summary": "能说明颈肩腰腿痛的运动干预思路，判断动作选择与负荷是否合理，提出核心稳定与姿势再教育措施。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 8,
+          "minutes": 60,
+          "prereqs": []
+        },
+        {
+          "chapter": "第5章 传统养生功法",
+          "title": "传统养生功法的特点与作用",
+          "summary": "能说明导引、五禽戏与八段锦的动作特点，判断其调身、调息与调心的作用，指出练习的基本要求。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5.3,
+          "minutes": 45,
+          "prereqs": []
+        },
+        {
+          "chapter": "第5章 传统养生功法",
+          "title": "太极拳的健身价值与要点",
+          "summary": "能说明太极拳对平衡与柔韧的影响，判断动作规格与呼吸配合是否到位，指出常见错误与纠正方法。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5.3,
+          "minutes": 45,
+          "prereqs": [
+            "传统养生功法的特点与作用"
+          ]
+        },
+        {
+          "chapter": "第6章 康养服务与效果评价",
+          "title": "康养服务的组织与流程",
+          "summary": "能说明康养服务的接待、评估、实施与随访环节，判断服务流程的完整性，指出记录与安全管理要点。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5.3,
+          "minutes": 45,
+          "prereqs": []
+        },
+        {
+          "chapter": "第6章 康养服务与效果评价",
+          "title": "康养效果的评价指标",
+          "summary": "能说明体适能、功能能力与主观感受等评价维度，判断指标选择是否与干预目标对应，解释结果局限。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5.3,
+          "minutes": 45,
+          "prereqs": []
+        },
+        {
+          "chapter": "第6章 康养服务与效果评价",
+          "title": "运动康养中的损伤预防",
+          "summary": "能说明热身、动作控制与器械使用中的风险点，判断预防措施是否落实，提出针对性的保护安排。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 7.1,
+          "minutes": 50,
+          "prereqs": [
+            "骨关节与脊柱问题的运动干预"
+          ]
+        },
+        {
+          "chapter": "第6章 康养服务与效果评价",
+          "title": "康养运动与营养的配合",
+          "summary": "能说明蛋白质与能量摄入对功能恢复的意义，判断膳食安排与运动量是否匹配，指出常见配合误区。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 2.7,
+          "minutes": 25,
+          "prereqs": []
+        }
+      ]
+    },
+    {
+      "name": "运动技能学习与控制",
+      "points": [
+        {
+          "chapter": "第1章 运动技能的概念与分类",
+          "title": "运动技能的概念与分类",
+          "summary": "能说明运动技能以动作准确性为目标的特点，按闭合与开放、分立与连续等标准对技能进行分类。",
+          "importance": 3,
+          "difficulty": 1,
+          "weight": 5.6,
+          "minutes": 30,
+          "prereqs": []
+        },
+        {
+          "chapter": "第1章 运动技能的概念与分类",
+          "title": "运动技能与体能的关系",
+          "summary": "能辨析技能与体能在动作完成中的作用，判断某一动作表现不佳更依赖技术改进还是体能提高。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 4.8,
+          "minutes": 40,
+          "prereqs": []
+        },
+        {
+          "chapter": "第2章 运动技能的测量与评价",
+          "title": "运动技能的测量与评价方法",
+          "summary": "能说明结果测量与过程测量的差别，判断反应时、错误率与动作质量等指标的适用场合，解释评价局限。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 6.3,
+          "minutes": 45,
+          "prereqs": []
+        },
+        {
+          "chapter": "第3章 信息加工与动作准备",
+          "title": "信息加工的三个阶段",
+          "summary": "能说明刺激识别、反应选择与动作编程的加工过程，判断反应时延长发生在哪一阶段，解释注意的影响。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 7.2,
+          "minutes": 60,
+          "prereqs": []
+        },
+        {
+          "chapter": "第3章 信息加工与动作准备",
+          "title": "预期机制与动作准备",
+          "summary": "能说明空间预期与时间预期的差别，判断运动员预判所依据的线索，说明准备姿势对反应速度的影响。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 4.8,
+          "minutes": 45,
+          "prereqs": []
+        },
+        {
+          "chapter": "第4章 感觉系统与动作控制",
+          "title": "视觉与本体感觉的作用",
+          "summary": "能说明视觉在动作定向与校正中的作用，判断本体感觉反馈对动作精度的影响，解释遮蔽视觉后的表现。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 4.8,
+          "minutes": 45,
+          "prereqs": []
+        },
+        {
+          "chapter": "第4章 感觉系统与动作控制",
+          "title": "闭环与开环控制模式",
+          "summary": "能说明闭环控制依赖反馈、开环控制依赖动作程序的特点，判断具体技能属于哪类控制方式及其练习要求。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 7.1,
+          "minutes": 60,
+          "prereqs": [
+            "视觉与本体感觉的作用"
+          ]
+        },
+        {
+          "chapter": "第5章 动作协调与控制理论",
+          "title": "动作协调的约束条件",
+          "summary": "能说明个体、任务与环境三类约束对动作形成的影响，判断动作变异的原因，提出简化任务的措施。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 7.1,
+          "minutes": 60,
+          "prereqs": []
+        },
+        {
+          "chapter": "第5章 动作协调与控制理论",
+          "title": "动力系统理论与动作形成",
+          "summary": "能说明动作协调是系统自组织的结果，判断练习中动作模式转变的条件，解释自由度控制方式的变化。",
+          "importance": 1,
+          "difficulty": 3,
+          "weight": 4,
+          "minutes": 55,
+          "prereqs": []
+        },
+        {
+          "chapter": "第6章 技能形成阶段",
+          "title": "技能形成的阶段与特征",
+          "summary": "能区分认知、联结与自动化阶段的注意分配与错误特征，判断学习者所处阶段，提出相应的指导方式。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 6.3,
+          "minutes": 50,
+          "prereqs": []
+        },
+        {
+          "chapter": "第6章 技能形成阶段",
+          "title": "练习曲线与高原现象",
+          "summary": "能说明练习曲线的几种形态，判断成绩停滞是否属于高原现象，提出突破停滞的具体练习调整。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 4.8,
+          "minutes": 45,
+          "prereqs": [
+            "动力系统理论与动作形成"
+          ]
+        },
+        {
+          "chapter": "第7章 练习的组织与反馈",
+          "title": "集中练习与分散练习",
+          "summary": "能说明集中与分散练习在时间安排上的差别，判断不同任务与学习者宜采用的方式，说明其适用条件。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 4.8,
+          "minutes": 45,
+          "prereqs": []
+        },
+        {
+          "chapter": "第7章 练习的组织与反馈",
+          "title": "整体练习与分解练习",
+          "summary": "能判断技能的可分解程度，选择整体法或分解法，说明分解后重新组合时需要注意的衔接问题。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 6.3,
+          "minutes": 50,
+          "prereqs": []
+        },
+        {
+          "chapter": "第7章 练习的组织与反馈",
+          "title": "反馈的类型与给予时机",
+          "summary": "能区分固有反馈与增补反馈，判断反馈频率、延迟与带宽对学习的影响，设计合理的反馈方案。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 7.1,
+          "minutes": 60,
+          "prereqs": []
+        },
+        {
+          "chapter": "第8章 迁移与个体差异",
+          "title": "技能迁移的类型与条件",
+          "summary": "能区分正迁移、负迁移与零迁移，判断两项技能之间迁移发生的条件，提出促进正迁移的练习安排。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 7.1,
+          "minutes": 55,
+          "prereqs": []
+        },
+        {
+          "chapter": "第8章 迁移与个体差异",
+          "title": "练习中的个体差异与指导",
+          "summary": "能说明能力、经验与学习风格差异对练习的影响，判断统一要求是否适宜，提出分层指导的做法。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 4.8,
+          "minutes": 45,
+          "prereqs": []
+        },
+        {
+          "chapter": "第8章 迁移与个体差异",
+          "title": "动作错误的诊断与纠正",
+          "summary": "能按观察、比较与归因的步骤诊断动作错误，判断错误属于感知、程序还是执行环节，提出纠正手段。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 7.1,
+          "minutes": 65,
+          "prereqs": []
+        }
+      ]
+    },
+    {
+      "name": "田径",
+      "points": [
+        {
+          "chapter": "第1章 田径运动概述与场地",
+          "title": "田径运动的项目分类与特点",
+          "summary": "能按走、跑、跳、投分类田径项目，判断各项对体能的要求，说明田径运动在健身与竞技中的价值。",
+          "importance": 2,
+          "difficulty": 1,
+          "weight": 3.5,
+          "minutes": 30,
+          "prereqs": []
+        },
+        {
+          "chapter": "第1章 田径运动概述与场地",
+          "title": "田径场地与器材的基本规格",
+          "summary": "能说明跑道分道、起跑线与投掷区的设置要求，判断场地器材是否符合教学与竞赛的基本规范。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 4.3,
+          "minutes": 45,
+          "prereqs": []
+        },
+        {
+          "chapter": "第2章 短跑",
+          "title": "短跑起跑与加速跑技术",
+          "summary": "能说明蹲踞式起跑的动作顺序与重心变化，判断起跑与加速阶段的技术错误，提出具体纠正方法。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 5.7,
+          "minutes": 50,
+          "prereqs": []
+        },
+        {
+          "chapter": "第2章 短跑",
+          "title": "短跑途中跑与冲刺技术",
+          "summary": "能说明途中跑支撑与摆动阶段的用力顺序，判断摆臂与着地方式的问题，说明冲刺撞线的技术要求。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 6.1,
+          "minutes": 55,
+          "prereqs": [
+            "短跑起跑与加速跑技术"
+          ]
+        },
+        {
+          "chapter": "第2章 短跑",
+          "title": "接力跑的传接棒技术",
+          "summary": "能说明上挑式与下压式传接棒的优缺点，判断接力区内的传接时机，指出掉棒与越区的常见原因。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 5.7,
+          "minutes": 50,
+          "prereqs": []
+        },
+        {
+          "chapter": "第3章 中长跑",
+          "title": "中长跑的途中跑与呼吸节奏",
+          "summary": "能说明中长跑的步频步幅配合与呼吸节奏，判断体力分配是否合理，指出极点与第二次呼吸的应对。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 5.7,
+          "minutes": 50,
+          "prereqs": []
+        },
+        {
+          "chapter": "第3章 中长跑",
+          "title": "中长跑战术与体力分配",
+          "summary": "能说明领先跑、跟随跑与冲刺跑的战术特点，判断不同赛制下的体力分配方案，分析战术失误。",
+          "importance": 2,
+          "difficulty": 3,
+          "weight": 5,
+          "minutes": 55,
+          "prereqs": []
+        },
+        {
+          "chapter": "第4章 跨栏跑",
+          "title": "跨栏跑的过栏技术",
+          "summary": "能说明起跨攻栏、腾空过栏与下栏着地的动作要领，判断摆动腿与起跨腿的配合问题，提出改进手段。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 6.4,
+          "minutes": 65,
+          "prereqs": []
+        },
+        {
+          "chapter": "第4章 跨栏跑",
+          "title": "跨栏跑的栏间节奏",
+          "summary": "能说明栏间三步的步长与节奏要求，判断节奏紊乱的表现与原因，提出稳定栏间跑的练习方法。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 6.4,
+          "minutes": 60,
+          "prereqs": [
+            "跨栏跑的过栏技术"
+          ]
+        },
+        {
+          "chapter": "第5章 跳高",
+          "title": "背越式跳高的助跑与起跳",
+          "summary": "能说明弧线助跑与起跳腿蹬伸的配合，判断助跑节奏与起跳点的问题，提出针对性的纠正与强化练习。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 6.4,
+          "minutes": 65,
+          "prereqs": []
+        },
+        {
+          "chapter": "第5章 跳高",
+          "title": "背越式跳高的过杆与落地",
+          "summary": "能说明过杆时的身体背弓与收腿动作，判断碰杆与横杆滚落的常见原因，说明落地缓冲的安全要求。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 5.7,
+          "minutes": 55,
+          "prereqs": [
+            "背越式跳高的助跑与起跳"
+          ]
+        },
+        {
+          "chapter": "第6章 跳远",
+          "title": "跳远助跑与起跳的衔接",
+          "summary": "能说明助跑速度与起跳踏板的衔接要求，判断助跑准确性不足的原因，提出丈量与调整的具体方法。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 6.4,
+          "minutes": 65,
+          "prereqs": []
+        },
+        {
+          "chapter": "第6章 跳远",
+          "title": "跳远的腾空与落地技术",
+          "summary": "能说明蹲踞式与挺身式腾空的动作差别，判断落地时收腹伸腿的问题，提出减少距离损失的方法。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 5.7,
+          "minutes": 55,
+          "prereqs": [
+            "跳远助跑与起跳的衔接"
+          ]
+        },
+        {
+          "chapter": "第7章 投掷项目",
+          "title": "推铅球的最后用力技术",
+          "summary": "能说明滑步与最后用力的衔接顺序，判断髋部发力与出手角度的问题，指出常见的犯规动作。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 6.4,
+          "minutes": 60,
+          "prereqs": []
+        },
+        {
+          "chapter": "第7章 投掷项目",
+          "title": "投掷项目的安全与组织",
+          "summary": "能说明投掷区的安全管理要求，判断教学组织中的风险点，提出分组投掷与器材检查的具体做法。",
+          "importance": 2,
+          "difficulty": 1,
+          "weight": 3.5,
+          "minutes": 30,
+          "prereqs": []
+        },
+        {
+          "chapter": "第8章 竞走与竞赛规则",
+          "title": "竞走的动作技术与判罚",
+          "summary": "能说明竞走支撑与摆动的技术要求，判断双脚离地与屈膝犯规的表现，说明裁判判罚的主要依据。",
+          "importance": 2,
+          "difficulty": 3,
+          "weight": 5,
+          "minutes": 55,
+          "prereqs": []
+        },
+        {
+          "chapter": "第8章 竞走与竞赛规则",
+          "title": "田径竞赛规则与裁判方法",
+          "summary": "能说明径赛分道与起跑犯规的处理，判断田赛试跳试掷的有效性，完成成绩丈量与名次判定。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 5.7,
+          "minutes": 50,
+          "prereqs": []
+        },
+        {
+          "chapter": "第8章 竞走与竞赛规则",
+          "title": "田径教学中的错误动作纠正",
+          "summary": "能说明观察与比较的诊断步骤，判断技术错误的环节归属，提出分解练习与辅助手段的纠正方案。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 6.4,
+          "minutes": 65,
+          "prereqs": []
+        }
+      ]
+    },
+    {
+      "name": "体操",
+      "points": [
+        {
+          "chapter": "第1章 体操概述与术语",
+          "title": "体操的内容分类与特点",
+          "summary": "能按基本体操、竞技体操与技巧分类，判断各类动作的健身价值，说明体操在体育教学中的作用。",
+          "importance": 2,
+          "difficulty": 1,
+          "weight": 3.8,
+          "minutes": 30,
+          "prereqs": []
+        },
+        {
+          "chapter": "第1章 体操概述与术语",
+          "title": "体操动作术语与图解识读",
+          "summary": "能说明方向、姿势与器械术语的含义，依据图解判断动作的做法与顺序，指出术语表述的错误。",
+          "importance": 2,
+          "difficulty": 1,
+          "weight": 3.8,
+          "minutes": 30,
+          "prereqs": []
+        },
+        {
+          "chapter": "第2章 队列队形",
+          "title": "队列队形的口令与动作",
+          "summary": "能说明常用口令的呼法与预令动令的区分，判断队列变换的执行顺序，指出指挥中的常见错误。",
+          "importance": 2,
+          "difficulty": 1,
+          "weight": 3.8,
+          "minutes": 30,
+          "prereqs": []
+        },
+        {
+          "chapter": "第2章 队列队形",
+          "title": "队列队形的变换与指挥",
+          "summary": "能说明分队、合队与并队的变换方法，判断队形调动的路线是否合理，提出指挥位置的调整建议。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 4.5,
+          "minutes": 40,
+          "prereqs": [
+            "队列队形的口令与动作"
+          ]
+        },
+        {
+          "chapter": "第3章 徒手体操",
+          "title": "徒手体操的编操原则",
+          "summary": "能说明部位交替、负荷渐进与对称性等编操要求，判断一套徒手操的结构是否完整，指出编排缺陷。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 6,
+          "minutes": 45,
+          "prereqs": []
+        },
+        {
+          "chapter": "第3章 徒手体操",
+          "title": "徒手体操的动作规格",
+          "summary": "能说明上肢、下肢与躯干动作的规格要求，判断动作幅度与身体姿态的偏差，提出纠正的提示语。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 4.5,
+          "minutes": 40,
+          "prereqs": []
+        },
+        {
+          "chapter": "第4章 技巧动作",
+          "title": "前滚翻与后滚翻技术",
+          "summary": "能说明滚动时团身与颈部保护的要领，判断滚动不圆滑的原因，提出辅助练习与保护帮助方法。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 6,
+          "minutes": 50,
+          "prereqs": []
+        },
+        {
+          "chapter": "第4章 技巧动作",
+          "title": "肩肘倒立与头手倒立",
+          "summary": "能说明支撑面与重心控制的要求，判断倒立时身体是否垂直，说明保护帮助的位置与手法。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 6.6,
+          "minutes": 55,
+          "prereqs": [
+            "前滚翻与后滚翻技术"
+          ]
+        },
+        {
+          "chapter": "第4章 技巧动作",
+          "title": "侧手翻与手倒立技术",
+          "summary": "能说明侧手翻的分腿与推手顺序，判断动作方向偏离的原因，提出分解练习与保护帮助方式。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 6.8,
+          "minutes": 60,
+          "prereqs": []
+        },
+        {
+          "chapter": "第5章 单杠",
+          "title": "单杠悬垂与摆动技术",
+          "summary": "能说明悬垂姿势与摆动的发力时机，判断摆动幅度不足的原因，提出核心收紧与节奏练习。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 6,
+          "minutes": 50,
+          "prereqs": []
+        },
+        {
+          "chapter": "第5章 单杠",
+          "title": "单杠上法与下法技术",
+          "summary": "能说明翻上、支撑回环与下法的动作过程，判断摆腿与拉引配合的问题，说明保护帮助要点。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 6.8,
+          "minutes": 60,
+          "prereqs": [
+            "单杠悬垂与摆动技术"
+          ]
+        },
+        {
+          "chapter": "第6章 双杠",
+          "title": "双杠支撑与摆动动作",
+          "summary": "能说明双杠支撑时肩角与身体姿态的要求，判断摆动中掉肩与屈臂的原因，提出支撑力量练习方法。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 6,
+          "minutes": 50,
+          "prereqs": []
+        },
+        {
+          "chapter": "第6章 双杠",
+          "title": "双杠上法与下法动作",
+          "summary": "能说明挂臂与支撑上法的用力顺序，判断下法腾空高度不足的原因，提出针对性的辅助练习。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 6.8,
+          "minutes": 60,
+          "prereqs": [
+            "双杠支撑与摆动动作"
+          ]
+        },
+        {
+          "chapter": "第7章 支撑跳跃",
+          "title": "支撑跳跃的助跑与踏跳",
+          "summary": "能说明助跑速度与踏跳板位置的要求，判断踏跳无力的原因，提出助跑丈量与起跳练习的方法。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 6,
+          "minutes": 50,
+          "prereqs": []
+        },
+        {
+          "chapter": "第7章 支撑跳跃",
+          "title": "支撑跳跃的推手与落地",
+          "summary": "能说明第一腾空后推手的要求，判断推手迟缓与落地不稳的原因，说明落地缓冲的保护方法。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 6.8,
+          "minutes": 60,
+          "prereqs": [
+            "支撑跳跃的助跑与踏跳"
+          ]
+        },
+        {
+          "chapter": "第8章 保护帮助与教学组织",
+          "title": "保护与帮助的方法运用",
+          "summary": "能区分保护与帮助的差别，判断不同动作所需的站位与手法，说明脱保的时机与安全注意事项。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 6,
+          "minutes": 50,
+          "prereqs": []
+        },
+        {
+          "chapter": "第8章 保护帮助与教学组织",
+          "title": "体操教学的组织与安全",
+          "summary": "能说明分组练习与轮换的组织方式，判断场地器材与垫上保护的安全隐患，提出具体防范措施。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 4.5,
+          "minutes": 45,
+          "prereqs": []
+        },
+        {
+          "chapter": "第8章 保护帮助与教学组织",
+          "title": "体操组合动作的创编",
+          "summary": "能说明组合动作的结构与连接要求，判断动作衔接是否顺畅，按难度与方向变化完成套路创编。",
+          "importance": 2,
+          "difficulty": 3,
+          "weight": 5.3,
+          "minutes": 55,
+          "prereqs": []
+        }
+      ]
+    }
+  ]
+}

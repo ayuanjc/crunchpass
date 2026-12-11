@@ -1,0 +1,883 @@
+{
+  "college": "旅游与公共管理学院",
+  "major": "劳动与社会保障",
+  "batch": 3,
+  "courses": [
+    {
+      "name": "社会研究方法",
+      "points": [
+        {
+          "chapter": "第1章 研究基础与范式",
+          "title": "社会研究的方法体系",
+          "summary": "能区分方法论、研究方式与具体技术三个层次，判断定量与定性研究的差别，说明方法选择与问题性质的对应。",
+          "importance": 3,
+          "difficulty": 1,
+          "weight": 6.9,
+          "minutes": 25,
+          "prereqs": []
+        },
+        {
+          "chapter": "第1章 研究基础与范式",
+          "title": "研究范式与理论取向",
+          "summary": "能说明实证主义与人文主义范式的分歧，判断不同范式对资料与结论的要求，说明研究立场对选题的影响。",
+          "importance": 1,
+          "difficulty": 2,
+          "weight": 2.6,
+          "minutes": 50,
+          "prereqs": [
+            "社会研究的方法体系"
+          ]
+        },
+        {
+          "chapter": "第2章 选题与文献",
+          "title": "研究问题的提出与界定",
+          "summary": "能说明选题的可行性标准，判断研究问题是否可检验，说明问题表述中概念界定与范围限定的具体要求。",
+          "importance": 3,
+          "difficulty": 1,
+          "weight": 6.9,
+          "minutes": 35,
+          "prereqs": [
+            "社会研究的方法体系"
+          ]
+        },
+        {
+          "chapter": "第2章 选题与文献",
+          "title": "文献回顾与文献综述",
+          "summary": "能说明文献综述的功能与结构，判断文献检索的范围与方法，说明批判性阅读与述评写作的基本要点。",
+          "importance": 2,
+          "difficulty": 1,
+          "weight": 4.3,
+          "minutes": 40,
+          "prereqs": [
+            "研究问题的提出与界定"
+          ]
+        },
+        {
+          "chapter": "第2章 选题与文献",
+          "title": "研究假设与概念操作化",
+          "summary": "能说明概念操作化的过程，判断变量关系假设的表述规范，说明抽象概念与具体指标之间的对应关系。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 6.9,
+          "minutes": 120,
+          "prereqs": [
+            "研究问题的提出与界定"
+          ]
+        },
+        {
+          "chapter": "第3章 研究设计",
+          "title": "探索性描述性与解释性研究",
+          "summary": "能比较三类研究的目的与设计差异，判断研究问题的类型归属，说明不同设计在时间维度上的安排方式。",
+          "importance": 2,
+          "difficulty": 1,
+          "weight": 4.3,
+          "minutes": 30,
+          "prereqs": [
+            "社会研究的方法体系"
+          ]
+        },
+        {
+          "chapter": "第3章 研究设计",
+          "title": "因果解释与相关关系",
+          "summary": "能说明因果推断的三个条件，判断虚假相关与因果倒置的识别方法，说明实验设计在因果证明中的核心作用。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 6.9,
+          "minutes": 75,
+          "prereqs": [
+            "探索性描述性与解释性研究"
+          ]
+        },
+        {
+          "chapter": "第3章 研究设计",
+          "title": "研究设计中的效度问题",
+          "summary": "能区分内部效度与外部效度，判断威胁效度的常见因素，说明提高研究效度与可重复性的设计安排。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 4.3,
+          "minutes": 70,
+          "prereqs": [
+            "探索性描述性与解释性研究"
+          ]
+        },
+        {
+          "chapter": "第4章 抽样",
+          "title": "概率抽样的主要类型",
+          "summary": "能说明简单随机、分层与整群抽样的操作步骤，判断抽样误差的来源，说明不同抽样方式的适用条件。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 6.9,
+          "minutes": 40,
+          "prereqs": [
+            "社会研究的方法体系"
+          ]
+        },
+        {
+          "chapter": "第4章 抽样",
+          "title": "非概率抽样的主要类型",
+          "summary": "能说明偶遇、判断与滚雪球抽样的用途，判断其推广限制，说明非概率样本在探索性研究中的价值。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 2.6,
+          "minutes": 30,
+          "prereqs": [
+            "概率抽样的主要类型"
+          ]
+        },
+        {
+          "chapter": "第4章 抽样",
+          "title": "样本容量与抽样误差",
+          "summary": "能说明样本规模的影响因素，判断抽样框缺陷带来的偏差，说明抽样设计与事后加权的基本思路。",
+          "importance": 2,
+          "difficulty": 3,
+          "weight": 4.3,
+          "minutes": 60,
+          "prereqs": [
+            "概率抽样的主要类型"
+          ]
+        },
+        {
+          "chapter": "第5章 测量与量表",
+          "title": "测量的信度与效度",
+          "summary": "能区分信度与效度，判断内部一致性、重测与复本信度的检验方法，说明内容效度与结构效度的检验途径。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 6.9,
+          "minutes": 75,
+          "prereqs": [
+            "社会研究的方法体系"
+          ]
+        },
+        {
+          "chapter": "第5章 测量与量表",
+          "title": "量表与指数的编制",
+          "summary": "能说明李克特量表的编制步骤，判断项目区分度与反向题的处理方式，说明量表得分解释的限度。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 4.3,
+          "minutes": 40,
+          "prereqs": [
+            "测量的信度与效度"
+          ]
+        },
+        {
+          "chapter": "第6章 问卷与访谈",
+          "title": "问卷设计的原则与技巧",
+          "summary": "能说明问题措辞与顺序安排的要求，判断诱导性提问与双重问题的错误，说明问卷试调查与修订的作用。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 6.9,
+          "minutes": 50,
+          "prereqs": [
+            "量表与指数的编制"
+          ]
+        },
+        {
+          "chapter": "第6章 问卷与访谈",
+          "title": "访谈法的实施与记录",
+          "summary": "能说明结构式与无结构访谈的差别，判断追问与倾听的技巧，说明访谈记录整理与转录的规范要求。",
+          "importance": 2,
+          "difficulty": 1,
+          "weight": 4.3,
+          "minutes": 35,
+          "prereqs": [
+            "量表与指数的编制"
+          ]
+        },
+        {
+          "chapter": "第7章 实验与观察",
+          "title": "实验研究的基本逻辑",
+          "summary": "能说明实验组与对照组的设置，判断随机分配对内部效度的作用，说明实验法在社会科学研究中的适用边界。",
+          "importance": 1,
+          "difficulty": 2,
+          "weight": 2.6,
+          "minutes": 70,
+          "prereqs": [
+            "探索性描述性与解释性研究"
+          ]
+        },
+        {
+          "chapter": "第7章 实验与观察",
+          "title": "实地观察与参与观察",
+          "summary": "能说明观察者的角色选择，判断观察记录与伦理要求的处理方式，说明观察资料的信度检验与三角验证。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 2.6,
+          "minutes": 25,
+          "prereqs": [
+            "实验研究的基本逻辑"
+          ]
+        },
+        {
+          "chapter": "第8章 文献研究与内容分析",
+          "title": "内容分析的编码步骤",
+          "summary": "能说明内容分析的抽样与编码步骤，判断编码信度的检验方式，说明类目建构与编码表设计的具体要求。",
+          "importance": 2,
+          "difficulty": 3,
+          "weight": 4.3,
+          "minutes": 90,
+          "prereqs": [
+            "量表与指数的编制"
+          ]
+        },
+        {
+          "chapter": "第9章 资料分析与论文",
+          "title": "定性资料的整理与分析",
+          "summary": "能说明编码、归类与主题提炼的过程，判断典型案例的选择依据，说明理论饱和与负面个案分析的作用。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 6.9,
+          "minutes": 105,
+          "prereqs": [
+            "实地观察与参与观察"
+          ]
+        },
+        {
+          "chapter": "第9章 资料分析与论文",
+          "title": "研究报告的撰写规范",
+          "summary": "能说明研究报告的结构与各部分功能，判断结论与资料证据的对应关系，说明引用规范与学术伦理要求。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 4.3,
+          "minutes": 70,
+          "prereqs": [
+            "定性资料的整理与分析"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "健康与医疗学通识概论",
+      "points": [
+        {
+          "chapter": "第1章 健康与疾病",
+          "title": "健康的概念与影响因素",
+          "summary": "能说明健康在身体、心理与社会适应方面的含义，判断影响健康的生物与行为因素，说明健康观的演变。",
+          "importance": 3,
+          "difficulty": 1,
+          "weight": 9.5,
+          "minutes": 25,
+          "prereqs": []
+        },
+        {
+          "chapter": "第1章 健康与疾病",
+          "title": "疾病的常见分类方式",
+          "summary": "能区分急性病与慢性病、传染病与非传染病，判断疾病谱变化的社会原因，说明分类对防治工作的意义。",
+          "importance": 2,
+          "difficulty": 1,
+          "weight": 5.9,
+          "minutes": 30,
+          "prereqs": [
+            "健康的概念与影响因素"
+          ]
+        },
+        {
+          "chapter": "第2章 人体结构与功能",
+          "title": "人体各系统的基本功能",
+          "summary": "能说明循环、呼吸与消化系统的主要功能，判断系统之间的相互配合，说明维持内环境稳定的生理意义。",
+          "importance": 1,
+          "difficulty": 2,
+          "weight": 3.5,
+          "minutes": 60,
+          "prereqs": [
+            "健康的概念与影响因素"
+          ]
+        },
+        {
+          "chapter": "第2章 人体结构与功能",
+          "title": "生命体征的观察要点",
+          "summary": "能说明体温、脉搏、呼吸与血压的观察方法，判断异常变化的提示意义，说明记录与报告的基本要求。",
+          "importance": 2,
+          "difficulty": 1,
+          "weight": 5.9,
+          "minutes": 40,
+          "prereqs": [
+            "人体各系统的基本功能"
+          ]
+        },
+        {
+          "chapter": "第3章 常见疾病",
+          "title": "慢性非传染性疾病的危险因素",
+          "summary": "能说明慢性病共同的危险因素，判断生活方式与发病风险的关系，说明一级预防与二级预防的分工。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 9.4,
+          "minutes": 120,
+          "prereqs": [
+            "疾病的常见分类方式"
+          ]
+        },
+        {
+          "chapter": "第3章 常见疾病",
+          "title": "传染病流行环节与防控",
+          "summary": "能说明传染源、传播途径与易感人群三个环节，判断各项防控措施的作用环节，说明报告与隔离的要求。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 9.4,
+          "minutes": 50,
+          "prereqs": [
+            "疾病的常见分类方式"
+          ]
+        },
+        {
+          "chapter": "第3章 常见疾病",
+          "title": "常见症状的识别与判断",
+          "summary": "能说明发热、疼痛与呼吸困难的常见原因，判断需要及时就医的提示信号，说明症状观察的记录要点。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5.9,
+          "minutes": 60,
+          "prereqs": [
+            "生命体征的观察要点"
+          ]
+        },
+        {
+          "chapter": "第4章 急救与护理",
+          "title": "现场急救的基本原则",
+          "summary": "能说明评估环境、判断意识与呼救的先后顺序，判断心肺复苏的适用情形，说明急救中的自我保护要求。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 9.4,
+          "minutes": 90,
+          "prereqs": [
+            "生命体征的观察要点"
+          ]
+        },
+        {
+          "chapter": "第4章 急救与护理",
+          "title": "常见意外伤害的处理",
+          "summary": "能说明出血、烧烫伤与骨折的初步处理原则，判断搬运与固定的要点，说明转送过程中的观察重点。",
+          "importance": 2,
+          "difficulty": 3,
+          "weight": 5.9,
+          "minutes": 105,
+          "prereqs": [
+            "现场急救的基本原则"
+          ]
+        },
+        {
+          "chapter": "第4章 急救与护理",
+          "title": "用药安全的基本常识",
+          "summary": "能说明处方药与非处方药的区别，判断合理用药与不良反应的观察要点，说明特殊人群用药的注意事项。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5.9,
+          "minutes": 50,
+          "prereqs": [
+            "生命体征的观察要点"
+          ]
+        },
+        {
+          "chapter": "第5章 公共卫生",
+          "title": "公共卫生的基本职能",
+          "summary": "能说明疾病预防、健康促进与卫生监督的职能，判断公共卫生的群体性特征，说明其与临床医疗的分工。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 9.4,
+          "minutes": 60,
+          "prereqs": [
+            "健康的概念与影响因素"
+          ]
+        },
+        {
+          "chapter": "第5章 公共卫生",
+          "title": "健康教育与健康促进",
+          "summary": "能说明健康行为改变的影响因素，判断健康传播的有效方式，说明健康促进中环境支持措施的作用。",
+          "importance": 1,
+          "difficulty": 2,
+          "weight": 3.5,
+          "minutes": 70,
+          "prereqs": [
+            "公共卫生的基本职能"
+          ]
+        },
+        {
+          "chapter": "第5章 公共卫生",
+          "title": "环境卫生与职业卫生",
+          "summary": "能说明空气、饮水与职业危害对健康的影响，判断防护的基本原则，说明职业健康监护的主要内容。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 3.5,
+          "minutes": 25,
+          "prereqs": [
+            "公共卫生的基本职能"
+          ]
+        },
+        {
+          "chapter": "第6章 医疗保障与健康管理",
+          "title": "医疗保障制度的基本构成",
+          "summary": "能说明基本医疗保险与医疗救助的分工，判断保障范围的边界，说明多层次保障在费用分担中的作用。",
+          "importance": 1,
+          "difficulty": 2,
+          "weight": 3.5,
+          "minutes": 50,
+          "prereqs": [
+            "健康的概念与影响因素"
+          ]
+        },
+        {
+          "chapter": "第6章 医疗保障与健康管理",
+          "title": "健康管理与慢病随访",
+          "summary": "能说明健康档案与风险评估的作用，判断随访管理的主要内容，说明健康管理在连续照护中的位置。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 3.5,
+          "minutes": 35,
+          "prereqs": [
+            "医疗保障制度的基本构成"
+          ]
+        },
+        {
+          "chapter": "第6章 医疗保障与健康管理",
+          "title": "医患沟通与医学伦理",
+          "summary": "能说明知情同意与隐私保护的要求，判断医疗决策中的沟通要点，说明伦理原则在具体情境中的权衡。",
+          "importance": 2,
+          "difficulty": 1,
+          "weight": 5.9,
+          "minutes": 40,
+          "prereqs": [
+            "健康的概念与影响因素"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "社会保障概论",
+      "points": [
+        {
+          "chapter": "第1章 社会保障概述",
+          "title": "社会保障的概念与特征",
+          "summary": "能说明社会保障的强制性、福利性与互济性，判断它与商业保险在风险承担上的区别，说明保障对象范围。",
+          "importance": 2,
+          "difficulty": 1,
+          "weight": 5.3,
+          "minutes": 25,
+          "prereqs": []
+        },
+        {
+          "chapter": "第1章 社会保障概述",
+          "title": "社会保障体系的结构",
+          "summary": "能说明社会保险、社会救助、社会福利与优抚安置的层次关系，判断各部分的保障对象与资金来源差异。",
+          "importance": 3,
+          "difficulty": 1,
+          "weight": 8,
+          "minutes": 30,
+          "prereqs": [
+            "社会保障的概念与特征"
+          ]
+        },
+        {
+          "chapter": "第2章 社会保障历史",
+          "title": "社会保障制度的产生",
+          "summary": "能说明工业革命与社会风险的关系，判断社会保险立法的历史意义，说明制度从社会救济走向保险的原因。",
+          "importance": 2,
+          "difficulty": 1,
+          "weight": 5.3,
+          "minutes": 35,
+          "prereqs": [
+            "社会保障的概念与特征"
+          ]
+        },
+        {
+          "chapter": "第2章 社会保障历史",
+          "title": "福利国家的形成与调整",
+          "summary": "能说明福利国家形成的思想与制度条件，判断其面临的经济与人口压力，说明福利收缩与重新校准的方式。",
+          "importance": 1,
+          "difficulty": 2,
+          "weight": 3.2,
+          "minutes": 70,
+          "prereqs": [
+            "社会保障制度的产生"
+          ]
+        },
+        {
+          "chapter": "第2章 社会保障历史",
+          "title": "中国社会保障制度的改革",
+          "summary": "能说明从单位保障到社会保障的转变，判断统筹层次与责任分担的变化，说明制度改革的主要阶段特征。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5.3,
+          "minutes": 40,
+          "prereqs": [
+            "社会保障体系的结构"
+          ]
+        },
+        {
+          "chapter": "第3章 养老保险",
+          "title": "养老保险的筹资模式",
+          "summary": "能比较现收现付制与基金积累制的收支平衡机制，判断部分积累制的适用条件，说明转制成本的处理。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 8.4,
+          "minutes": 60,
+          "prereqs": [
+            "社会保障的概念与特征"
+          ]
+        },
+        {
+          "chapter": "第3章 养老保险",
+          "title": "养老保险的待遇计发",
+          "summary": "能说明基础养老金与个人账户的构成，判断缴费年限对待遇的影响，说明待遇确定型与缴费确定型的差别。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 8.4,
+          "minutes": 75,
+          "prereqs": [
+            "养老保险的筹资模式"
+          ]
+        },
+        {
+          "chapter": "第3章 养老保险",
+          "title": "多层次养老保险体系",
+          "summary": "能说明基本养老保险、企业年金与个人养老金的定位，判断各层次的保障功能，说明税收政策的作用。",
+          "importance": 2,
+          "difficulty": 1,
+          "weight": 5.3,
+          "minutes": 40,
+          "prereqs": [
+            "养老保险的待遇计发"
+          ]
+        },
+        {
+          "chapter": "第4章 医疗保险",
+          "title": "医疗保险的费用分担机制",
+          "summary": "能说明起付线、共付比例与封顶线的作用，判断费用分担对道德风险的控制，说明补充保险的衔接位置。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5.3,
+          "minutes": 40,
+          "prereqs": [
+            "社会保障的概念与特征"
+          ]
+        },
+        {
+          "chapter": "第4章 医疗保险",
+          "title": "医疗保险的支付方式",
+          "summary": "能比较按项目付费与按病种付费的激励差异，判断支付方式对医疗行为的影响，说明总额预算的控制作用。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 8.4,
+          "minutes": 120,
+          "prereqs": [
+            "医疗保险的费用分担机制"
+          ]
+        },
+        {
+          "chapter": "第5章 失业与工伤",
+          "title": "失业保险的待遇与条件",
+          "summary": "能说明领取失业保险金的条件与期限设置，判断其促进再就业的功能，说明待遇水平与缴费的关联方式。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5.3,
+          "minutes": 60,
+          "prereqs": [
+            "社会保障的概念与特征"
+          ]
+        },
+        {
+          "chapter": "第5章 失业与工伤",
+          "title": "工伤保险的认定与待遇",
+          "summary": "能说明工伤认定的情形与程序，判断劳动能力鉴定与待遇项目的关系，说明工伤预防与康复的结合方式。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 8.4,
+          "minutes": 70,
+          "prereqs": [
+            "社会保障的概念与特征"
+          ]
+        },
+        {
+          "chapter": "第6章 社会救助与社会福利",
+          "title": "社会救助的对象与原则",
+          "summary": "能说明社会救助的选择性原则与家计调查要求，判断它与社会保险的差别，说明救助标准的确定依据。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5.3,
+          "minutes": 40,
+          "prereqs": [
+            "社会保障体系的结构"
+          ]
+        },
+        {
+          "chapter": "第6章 社会救助与社会福利",
+          "title": "社会福利的服务供给",
+          "summary": "能说明福利服务的提供主体与方式，判断普惠型与选择型福利的取舍，说明政府购买服务的机制作用。",
+          "importance": 1,
+          "difficulty": 2,
+          "weight": 3.2,
+          "minutes": 50,
+          "prereqs": [
+            "社会救助的对象与原则"
+          ]
+        },
+        {
+          "chapter": "第7章 基金与管理",
+          "title": "社会保障基金的种类与来源",
+          "summary": "能说明社会保险基金与全国社会保障基金的来源与用途，判断基金结余的形成原因，说明投资运营的约束。",
+          "importance": 2,
+          "difficulty": 1,
+          "weight": 5.3,
+          "minutes": 35,
+          "prereqs": [
+            "社会保障的概念与特征"
+          ]
+        },
+        {
+          "chapter": "第7章 基金与管理",
+          "title": "社会保障的管理体制",
+          "summary": "能说明行政管理、经办服务与监督的分工，判断统筹层次对管理与待遇的影响，说明经办能力建设要求。",
+          "importance": 1,
+          "difficulty": 2,
+          "weight": 3.2,
+          "minutes": 70,
+          "prereqs": [
+            "社会保障基金的种类与来源"
+          ]
+        },
+        {
+          "chapter": "第7章 基金与管理",
+          "title": "社会保障水平与适度性",
+          "summary": "能说明保障水平的衡量指标，判断水平过高或过低带来的后果，说明经济发展水平对保障水平的约束。",
+          "importance": 1,
+          "difficulty": 3,
+          "weight": 3.2,
+          "minutes": 75,
+          "prereqs": [
+            "养老保险的待遇计发"
+          ]
+        },
+        {
+          "chapter": "第7章 基金与管理",
+          "title": "社会保障的法治化",
+          "summary": "能说明社会保险法的基本内容，判断参保人权利救济的途径，说明依法行政与经办规范化的具体要求。",
+          "importance": 1,
+          "difficulty": 2,
+          "weight": 3.2,
+          "minutes": 50,
+          "prereqs": [
+            "社会保障的管理体制"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "劳动经济学",
+      "points": [
+        {
+          "chapter": "第1章 劳动经济学导论",
+          "title": "劳动经济学的研究对象",
+          "summary": "能说明劳动力市场的特殊性，判断劳动经济学与一般经济学的区别，说明其在就业与工资政策中的应用。",
+          "importance": 3,
+          "difficulty": 1,
+          "weight": 8,
+          "minutes": 25,
+          "prereqs": []
+        },
+        {
+          "chapter": "第1章 劳动经济学导论",
+          "title": "劳动力与劳动力市场",
+          "summary": "能说明劳动力的定义与劳动参与率的含义，判断市场均衡的形成条件，说明市场分割对均衡结果的影响。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 3,
+          "minutes": 30,
+          "prereqs": [
+            "劳动经济学的研究对象"
+          ]
+        },
+        {
+          "chapter": "第2章 劳动力供给",
+          "title": "个人劳动力供给曲线",
+          "summary": "能说明工资变动带来的替代效应与收入效应，判断供给曲线向后弯曲的原因，说明非劳动收入的影响。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 8,
+          "minutes": 90,
+          "prereqs": [
+            "劳动力与劳动力市场"
+          ]
+        },
+        {
+          "chapter": "第2章 劳动力供给",
+          "title": "家庭劳动力供给决策",
+          "summary": "能说明家庭内部分工与时间配置的逻辑，判断参与决策的影响因素，说明照料责任对劳动供给的约束。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5,
+          "minutes": 70,
+          "prereqs": [
+            "个人劳动力供给曲线"
+          ]
+        },
+        {
+          "chapter": "第2章 劳动力供给",
+          "title": "劳动力供给弹性的应用",
+          "summary": "能说明供给弹性的类型与衡量方式，判断弹性大小对工资调整的影响，说明政策冲击下的供给反应。",
+          "importance": 1,
+          "difficulty": 2,
+          "weight": 3,
+          "minutes": 40,
+          "prereqs": [
+            "个人劳动力供给曲线"
+          ]
+        },
+        {
+          "chapter": "第3章 劳动力需求",
+          "title": "短期劳动力需求的决定",
+          "summary": "能说明边际产品收益与雇佣量的关系，判断企业最优雇佣决策的条件，说明产品需求对雇佣的传导机制。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 8,
+          "minutes": 50,
+          "prereqs": [
+            "劳动经济学的研究对象"
+          ]
+        },
+        {
+          "chapter": "第3章 劳动力需求",
+          "title": "劳动力需求弹性的因素",
+          "summary": "能说明派生需求法则的含义，判断影响需求弹性的主要因素，说明弹性对最低工资与工会谈判的效果。",
+          "importance": 2,
+          "difficulty": 3,
+          "weight": 5,
+          "minutes": 75,
+          "prereqs": [
+            "短期劳动力需求的决定"
+          ]
+        },
+        {
+          "chapter": "第4章 人力资本投资",
+          "title": "人力资本投资决策",
+          "summary": "能说明教育与培训的收益与成本构成，判断投资回收的判断方法，说明贴现率对投资决策的影响。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 8,
+          "minutes": 90,
+          "prereqs": [
+            "劳动经济学的研究对象"
+          ]
+        },
+        {
+          "chapter": "第4章 人力资本投资",
+          "title": "教育投资的收益率",
+          "summary": "能说明教育收益率的估计思路，判断能力偏差对估计的干扰，说明教育扩张对收益率的长期影响。",
+          "importance": 2,
+          "difficulty": 3,
+          "weight": 5,
+          "minutes": 105,
+          "prereqs": [
+            "人力资本投资决策"
+          ]
+        },
+        {
+          "chapter": "第4章 人力资本投资",
+          "title": "在职培训的类型与分担",
+          "summary": "能区分一般培训与特殊培训，判断培训成本与收益的分担方式，说明特殊培训与离职率之间的关系。",
+          "importance": 1,
+          "difficulty": 2,
+          "weight": 3,
+          "minutes": 50,
+          "prereqs": [
+            "人力资本投资决策"
+          ]
+        },
+        {
+          "chapter": "第5章 工资决定",
+          "title": "竞争条件下的工资决定",
+          "summary": "能说明工资由劳动力供求共同决定，判断工资差异的形成原因，说明补偿性差别与人力资本差别的区分。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 8,
+          "minutes": 60,
+          "prereqs": [
+            "劳动经济学的研究对象"
+          ]
+        },
+        {
+          "chapter": "第5章 工资决定",
+          "title": "补偿性工资差别理论",
+          "summary": "能说明工作条件与工资差别的关系，判断非货币因素在工资补偿中的作用，说明该理论的政策含义。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 3,
+          "minutes": 40,
+          "prereqs": [
+            "竞争条件下的工资决定"
+          ]
+        },
+        {
+          "chapter": "第5章 工资决定",
+          "title": "效率工资理论的解释",
+          "summary": "能说明高工资提高效率的机制，判断效率工资与失业的关系，说明监督成本对企业工资决策的影响。",
+          "importance": 2,
+          "difficulty": 3,
+          "weight": 5,
+          "minutes": 90,
+          "prereqs": [
+            "竞争条件下的工资决定"
+          ]
+        },
+        {
+          "chapter": "第6章 歧视与流动",
+          "title": "劳动力市场歧视的类型",
+          "summary": "能说明歧视的几种表现与衡量方法，判断歧视的市场后果与持续性，说明反歧视政策的适用条件。",
+          "importance": 2,
+          "difficulty": 1,
+          "weight": 5,
+          "minutes": 30,
+          "prereqs": [
+            "劳动经济学的研究对象"
+          ]
+        },
+        {
+          "chapter": "第6章 歧视与流动",
+          "title": "劳动力流动的经济分析",
+          "summary": "能说明迁移的成本与收益构成，判断流动对区域工资差距的影响，说明制度与信息障碍对流动的制约。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5,
+          "minutes": 60,
+          "prereqs": [
+            "劳动力市场歧视的类型"
+          ]
+        },
+        {
+          "chapter": "第7章 失业与就业",
+          "title": "失业的类型与测量",
+          "summary": "能区分摩擦性、结构性与周期性失业，判断失业率的统计口径问题，说明不同失业类型的治理重点。",
+          "importance": 3,
+          "difficulty": 1,
+          "weight": 8,
+          "minutes": 40,
+          "prereqs": [
+            "劳动经济学的研究对象"
+          ]
+        },
+        {
+          "chapter": "第7章 失业与就业",
+          "title": "自然失业率与充分就业",
+          "summary": "能说明自然失业率的含义与影响因素，判断充分就业的政策含义，说明潜在产出与失业缺口的关系。",
+          "importance": 2,
+          "difficulty": 3,
+          "weight": 5,
+          "minutes": 75,
+          "prereqs": [
+            "失业的类型与测量"
+          ]
+        },
+        {
+          "chapter": "第7章 失业与就业",
+          "title": "积极劳动力市场政策",
+          "summary": "能说明职业培训与就业补贴的作用机制，判断政策效果的评估方法，说明政策与失业保险的衔接安排。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5,
+          "minutes": 50,
+          "prereqs": [
+            "失业的类型与测量"
+          ]
+        }
+      ]
+    }
+  ]
+}

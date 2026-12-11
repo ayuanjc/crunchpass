@@ -162,4 +162,8 @@ export interface Settings {
   model: string;
   apiKey: string;
   temperature: number;
+  /** 自建课表服务地址（选填），例如 https://my.host/ykt ；留空则只能手动粘贴课表 */
+  rosterUrl?: string;
+  /** 课表服务口令（选填），服务器上配置的一致即可 */
+  rosterToken?: string;
 }

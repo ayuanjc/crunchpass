@@ -1,0 +1,893 @@
+{
+  "college": "物流管理与工程学院",
+  "major": "物流管理",
+  "batch": 2,
+  "courses": [
+    {
+      "name": "智慧运输",
+      "points": [
+        {
+          "chapter": "第1章 智慧运输与智能交通系统",
+          "title": "智慧运输的内涵与体系框架",
+          "summary": "能说明感知、传输与决策三层架构的组成，判断智慧运输与传统运输在组织方式上的差别，并举出对应环节。",
+          "importance": 3,
+          "difficulty": 1,
+          "weight": 8.4,
+          "minutes": 20,
+          "prereqs": []
+        },
+        {
+          "chapter": "第1章 智慧运输与智能交通系统",
+          "title": "智能交通系统的组成",
+          "summary": "能列举交通信息采集、诱导与信号控制等子系统，说明各子系统在路网运行与出行服务中承担的作用。",
+          "importance": 2,
+          "difficulty": 1,
+          "weight": 4.4,
+          "minutes": 25,
+          "prereqs": []
+        },
+        {
+          "chapter": "第1章 智慧运输与智能交通系统",
+          "title": "运输组织的智能化演进",
+          "summary": "能按人工调度、信息化调度与智能调度三个阶段说明组织方式的演进动力与各自依赖的技术条件。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 1.4,
+          "minutes": 30,
+          "prereqs": []
+        },
+        {
+          "chapter": "第2章 运输需求分析与预测",
+          "title": "运输需求的特征与影响因素",
+          "summary": "能说明运输需求的派生性、时空不均衡性，判断经济水平与产业布局变化对需求规模与方向的影响。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 8.4,
+          "minutes": 64,
+          "prereqs": []
+        },
+        {
+          "chapter": "第2章 运输需求分析与预测",
+          "title": "四阶段法的预测流程",
+          "summary": "能按生成、分布、方式划分与分配四步组织预测，说明各阶段输入输出数据的衔接关系与检查要点。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 8.4,
+          "minutes": 40,
+          "prereqs": [
+            "运输需求的特征与影响因素"
+          ]
+        },
+        {
+          "chapter": "第2章 运输需求分析与预测",
+          "title": "重力模型的应用条件",
+          "summary": "能写出重力模型的基本形式，判断阻抗函数选取与参数标定的适用条件，并指出小样本下的局限。",
+          "importance": 2,
+          "difficulty": 3,
+          "weight": 4.4,
+          "minutes": 95,
+          "prereqs": [
+            "四阶段法的预测流程"
+          ]
+        },
+        {
+          "chapter": "第3章 运输方式与多式联运",
+          "title": "多式联运的组织形式",
+          "summary": "能说明海铁、公铁与空陆联运的衔接环节，判断一单到底与全程责任划分在操作上的实现条件。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 8.4,
+          "minutes": 56,
+          "prereqs": []
+        },
+        {
+          "chapter": "第3章 运输方式与多式联运",
+          "title": "集装箱运输的作业环节",
+          "summary": "能按装箱、交接、装卸与拆箱的顺序描述作业，说明集装箱交接责任与箱体状况记录的判定依据。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 1.4,
+          "minutes": 35,
+          "prereqs": []
+        },
+        {
+          "chapter": "第3章 运输方式与多式联运",
+          "title": "运输方式选择的成本比较",
+          "summary": "能按运价、时间费用与货损计算全程费用，判断不同运距与批量条件下应选用的运输组织方式。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 8.4,
+          "minutes": 95,
+          "prereqs": [
+            "多式联运的组织形式"
+          ]
+        },
+        {
+          "chapter": "第3章 运输方式与多式联运",
+          "title": "车辆路径问题的模型构成",
+          "summary": "能写出目标函数与容量、时间窗约束，判断问题规模扩大后精确解法失效而需启发式方法的原因。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 8.4,
+          "minutes": 65,
+          "prereqs": []
+        },
+        {
+          "chapter": "第4章 车货匹配与路径优化",
+          "title": "节约算法与插入算法",
+          "summary": "能按节约值合并配送路径并用插入法逐步改进，判断所得解是否满足容量约束以及改进幅度大小。",
+          "importance": 2,
+          "difficulty": 3,
+          "weight": 4.4,
+          "minutes": 80,
+          "prereqs": [
+            "车辆路径问题的模型构成"
+          ]
+        },
+        {
+          "chapter": "第4章 车货匹配与路径优化",
+          "title": "动态车货匹配的机制",
+          "summary": "能说明货源与车源信息的匹配规则与竞价方式，判断空驶率下降与运价波动之间的实现条件。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 4.4,
+          "minutes": 64,
+          "prereqs": []
+        },
+        {
+          "chapter": "第5章 运输信息化技术",
+          "title": "北斗定位与轨迹数据应用",
+          "summary": "能说明定位数据的采集频率与坐标转换方法，判断轨迹数据在时效分析与路径还原中的具体用途。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 4.4,
+          "minutes": 40,
+          "prereqs": []
+        },
+        {
+          "chapter": "第5章 运输信息化技术",
+          "title": "车联网与车队管理",
+          "summary": "能描述车载终端与平台之间的数据交互过程，说明车队在油耗、维修与调度三个方面的管理要点。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 4.4,
+          "minutes": 48,
+          "prereqs": []
+        },
+        {
+          "chapter": "第5章 运输信息化技术",
+          "title": "电子运单与网络货运",
+          "summary": "能说明电子运单的流转与签收环节，判断网络货运经营者在运输组织与责任承担上的边界所在。",
+          "importance": 2,
+          "difficulty": 1,
+          "weight": 4.4,
+          "minutes": 30,
+          "prereqs": []
+        },
+        {
+          "chapter": "第6章 运输安全与绿色运输",
+          "title": "驾驶行为监测与安全管理",
+          "summary": "能识别急加速、急转弯与疲劳驾驶的判定指标，说明预警提示与考核约束对事故率的作用机理。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 4.4,
+          "minutes": 64,
+          "prereqs": []
+        },
+        {
+          "chapter": "第6章 运输安全与绿色运输",
+          "title": "新能源车辆的运营组织",
+          "summary": "能说明续航里程与补能条件对线路安排的影响，判断车型替换后运输费用结构与调度方式的变化。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 1.4,
+          "minutes": 20,
+          "prereqs": []
+        },
+        {
+          "chapter": "第6章 运输安全与绿色运输",
+          "title": "运输碳排放的测算方法",
+          "summary": "能按周转量与排放因子估算碳排放，判断燃料类型、装载率与空驶率对测算结果的影响幅度。",
+          "importance": 2,
+          "difficulty": 3,
+          "weight": 4.4,
+          "minutes": 95,
+          "prereqs": []
+        },
+        {
+          "chapter": "第7章 运输平台与数据决策",
+          "title": "网络货运平台的运营模式",
+          "summary": "能说明平台在开票、结算与运力组织上的功能，判断其合规运营需要具备的数据与资质条件。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 4.4,
+          "minutes": 56,
+          "prereqs": [
+            "电子运单与网络货运"
+          ]
+        },
+        {
+          "chapter": "第7章 运输平台与数据决策",
+          "title": "运输大数据分析与决策",
+          "summary": "能说明数据清洗、指标构建与可视化分析的流程，判断分析结论用于调度决策时需要满足的前提。",
+          "importance": 1,
+          "difficulty": 2,
+          "weight": 1.4,
+          "minutes": 64,
+          "prereqs": []
+        }
+      ]
+    },
+    {
+      "name": "智慧采购管理",
+      "points": [
+        {
+          "chapter": "第1章 采购的职能与流程",
+          "title": "采购的职能与目标",
+          "summary": "能说明采购在保障供应、控制费用与协同研发上的作用，判断适价、适时、适质三项目标之间的取舍。",
+          "importance": 3,
+          "difficulty": 1,
+          "weight": 8.2,
+          "minutes": 20,
+          "prereqs": []
+        },
+        {
+          "chapter": "第1章 采购的职能与流程",
+          "title": "采购流程的主要环节",
+          "summary": "能按需求确认、寻源、谈判、签约、履约与付款的顺序描述流程，指出各环节的关键控制点。",
+          "importance": 2,
+          "difficulty": 1,
+          "weight": 4.2,
+          "minutes": 25,
+          "prereqs": []
+        },
+        {
+          "chapter": "第1章 采购的职能与流程",
+          "title": "采购组织的职责划分",
+          "summary": "能区分集中与分散采购组织的职责边界，说明采购部门与生产、财务、仓储部门之间的接口关系。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 1.4,
+          "minutes": 30,
+          "prereqs": []
+        },
+        {
+          "chapter": "第2章 采购需求与计划",
+          "title": "采购需求的确定方法",
+          "summary": "能由生产计划与物料清单推算需求数量与时点，判断独立需求与相关需求在预测方法上的差异。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 8.0,
+          "minutes": 64,
+          "prereqs": []
+        },
+        {
+          "chapter": "第2章 采购需求与计划",
+          "title": "采购计划与预算编制",
+          "summary": "能按需求时点安排采购批量与到货期，说明预算编制中对价格波动与安全库存的处理方式。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 4.2,
+          "minutes": 40,
+          "prereqs": [
+            "采购需求的确定方法"
+          ]
+        },
+        {
+          "chapter": "第2章 采购需求与计划",
+          "title": "物料需求计划MRP的运算",
+          "summary": "能按毛需求、净需求与提前期逐层展开计算，判断低层物料的订货时点与批量确定方式及其依据。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 8.0,
+          "minutes": 95,
+          "prereqs": [
+            "采购需求的确定方法"
+          ]
+        },
+        {
+          "chapter": "第3章 供应商管理",
+          "title": "供应商选择的多因素评价",
+          "summary": "能建立质量、价格、交付与服务四类指标权重，用加权评分法排序并判断结论的稳健程度。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 8.0,
+          "minutes": 65,
+          "prereqs": []
+        },
+        {
+          "chapter": "第3章 供应商管理",
+          "title": "供应商分级与绩效考评",
+          "summary": "能按交货准时率与质量合格率划分供应商等级，说明分级结果在订单分配与淘汰机制中的应用。",
+          "importance": 2,
+          "difficulty": 1,
+          "weight": 4.2,
+          "minutes": 35,
+          "prereqs": []
+        },
+        {
+          "chapter": "第3章 供应商管理",
+          "title": "供应商关系谱系与战略合作",
+          "summary": "能区分交易型、合作型与战略型关系，判断建立长期合作所需的信息共享程度与资源投入条件。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 4.2,
+          "minutes": 40,
+          "prereqs": []
+        },
+        {
+          "chapter": "第4章 采购费用与价格",
+          "title": "采购成本的构成分析",
+          "summary": "能拆分采购价格、物流、库存与质量四类费用，说明单纯压低报价可能带来的隐性损失与质量风险。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 8.0,
+          "minutes": 48,
+          "prereqs": []
+        },
+        {
+          "chapter": "第4章 采购费用与价格",
+          "title": "采购价格谈判的要点",
+          "summary": "能说明谈判底线、筹码与让步节奏的安排，判断批量承诺与付款条件对成交价格的实际影响。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 4.2,
+          "minutes": 56,
+          "prereqs": []
+        },
+        {
+          "chapter": "第4章 采购费用与价格",
+          "title": "总拥有成本TCO的测算",
+          "summary": "能按购置、使用、维护与处置四个阶段汇总费用，判断按总拥有成本比较对设备选型结论的改变。",
+          "importance": 2,
+          "difficulty": 3,
+          "weight": 4.2,
+          "minutes": 95,
+          "prereqs": [
+            "采购成本的构成分析"
+          ]
+        },
+        {
+          "chapter": "第5章 采购方式与合同",
+          "title": "招标采购与竞争性谈判",
+          "summary": "能说明公开招标、邀请招标与竞争性谈判的适用条件，判断程序合规需要把握的关键节点。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 8.0,
+          "minutes": 65,
+          "prereqs": []
+        },
+        {
+          "chapter": "第5章 采购方式与合同",
+          "title": "采购合同的条款与风险",
+          "summary": "能识别标的、价格、交付与违约条款中的风险点，说明验收标准与索赔条款的设置方式与注意点。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 4.2,
+          "minutes": 48,
+          "prereqs": []
+        },
+        {
+          "chapter": "第5章 采购方式与合同",
+          "title": "集中采购与分散采购",
+          "summary": "能比较两种模式在议价能力与响应速度上的差异，判断其适用的企业规模与采购品类具体特征。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 1.4,
+          "minutes": 30,
+          "prereqs": []
+        },
+        {
+          "chapter": "第6章 智慧采购技术",
+          "title": "电子采购平台的业务流程",
+          "summary": "能描述寻源、竞价与订单协同在平台上的实现方式，判断电子化对采购周期与透明度的作用。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 4.2,
+          "minutes": 64,
+          "prereqs": []
+        },
+        {
+          "chapter": "第6章 智慧采购技术",
+          "title": "采购数据分析与支出画像",
+          "summary": "能按品类、供应商与部门汇总支出数据，判断集中度与价格离散度所反映的具体采购管理问题。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 4.2,
+          "minutes": 40,
+          "prereqs": []
+        },
+        {
+          "chapter": "第6章 智慧采购技术",
+          "title": "智能寻源与自动化采购",
+          "summary": "能说明规则引擎与推荐算法在寻源环节的作用，判断自动化下单适用的品类边界与复核要求。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 4.2,
+          "minutes": 48,
+          "prereqs": []
+        },
+        {
+          "chapter": "第7章 采购风险与合规",
+          "title": "采购内控与舞弊防范",
+          "summary": "能识别需求拆分、围标与关联交易等风险信号，说明轮岗、审批分离与稽核在防范中的作用。",
+          "importance": 1,
+          "difficulty": 2,
+          "weight": 1.4,
+          "minutes": 56,
+          "prereqs": []
+        },
+        {
+          "chapter": "第7章 采购风险与合规",
+          "title": "供应中断风险与备选方案",
+          "summary": "能评估单一来源的暴露程度，判断双源采购、安全库存与替代料方案各自能够达到的应对效果。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 4.2,
+          "minutes": 64,
+          "prereqs": [
+            "供应商分级与绩效考评"
+          ]
+        },
+        {
+          "chapter": "第7章 采购风险与合规",
+          "title": "绿色采购的评价标准",
+          "summary": "能说明环境标志、能耗与回收要求纳入评审的方式，判断绿色采购对费用与供应关系的影响。",
+          "importance": 1,
+          "difficulty": 2,
+          "weight": 1.4,
+          "minutes": 40,
+          "prereqs": []
+        }
+      ]
+    },
+    {
+      "name": "国际物流",
+      "points": [
+        {
+          "chapter": "第1章 国际物流的形成与特征",
+          "title": "国际物流的含义与特点",
+          "summary": "能说明国际物流跨越关境、环节多与风险大的特征，判断其与国内物流在单证与责任划分上的差别。",
+          "importance": 3,
+          "difficulty": 1,
+          "weight": 8.4,
+          "minutes": 20,
+          "prereqs": []
+        },
+        {
+          "chapter": "第1章 国际物流的形成与特征",
+          "title": "国际物流系统的构成",
+          "summary": "能按运输、仓储、通关与信息四个子系统描述国际物流，说明各环节之间的衔接要求与信息传递。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 4.4,
+          "minutes": 48,
+          "prereqs": []
+        },
+        {
+          "chapter": "第1章 国际物流的形成与特征",
+          "title": "国际物流与国际贸易的关系",
+          "summary": "能说明贸易合同条款如何决定物流安排，判断交货条件变化对费用分担与风险承担的影响。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 1.4,
+          "minutes": 30,
+          "prereqs": []
+        },
+        {
+          "chapter": "第2章 国际贸易术语与结算",
+          "title": "常用贸易术语的责任划分",
+          "summary": "能比较FOB、CFR与CIF在风险转移点与费用负担上的差别，判断术语选用对报价与投保的影响。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 8.4,
+          "minutes": 65,
+          "prereqs": [
+            "国际物流与国际贸易的关系"
+          ]
+        },
+        {
+          "chapter": "第2章 国际贸易术语与结算",
+          "title": "国际贸易结算方式",
+          "summary": "能说明汇付、托收与信用证的流程与风险，判断不同结算方式下货权控制与收汇安全的强弱。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 4.4,
+          "minutes": 40,
+          "prereqs": []
+        },
+        {
+          "chapter": "第2章 国际贸易术语与结算",
+          "title": "国际货运代理的职能",
+          "summary": "能说明货代在订舱、报关与单证处理中的服务内容，判断其与承运人、委托人在责任上的区别。",
+          "importance": 2,
+          "difficulty": 1,
+          "weight": 4.4,
+          "minutes": 25,
+          "prereqs": []
+        },
+        {
+          "chapter": "第3章 国际货运代理",
+          "title": "提单的性质与种类",
+          "summary": "能说明提单作为货物收据、运输合同证明与物权凭证的三重性质，判断记名与指示提单的转让方式。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 8.4,
+          "minutes": 56,
+          "prereqs": [
+            "国际货运代理的职能"
+          ]
+        },
+        {
+          "chapter": "第3章 国际货运代理",
+          "title": "海运单证流转流程",
+          "summary": "能按订舱、装船、签发与结汇的顺序说明单证流转，判断单证不符时应采取的修改与处理途径。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 8.4,
+          "minutes": 80,
+          "prereqs": [
+            "提单的性质与种类"
+          ]
+        },
+        {
+          "chapter": "第3章 国际货运代理",
+          "title": "班轮运输与租船运输",
+          "summary": "能比较班轮定期定线与租船按需定舱的差别，判断大宗货物与零星货物应选择的运输组织方式。",
+          "importance": 2,
+          "difficulty": 1,
+          "weight": 4.4,
+          "minutes": 20,
+          "prereqs": []
+        },
+        {
+          "chapter": "第4章 国际运输组织",
+          "title": "国际航空货运的方式",
+          "summary": "能说明班机、包机与集中托运的适用情形，判断航空运单与海运提单在性质与作用上的差异。",
+          "importance": 1,
+          "difficulty": 2,
+          "weight": 1.4,
+          "minutes": 48,
+          "prereqs": []
+        },
+        {
+          "chapter": "第4章 国际运输组织",
+          "title": "国际多式联运单据",
+          "summary": "能说明多式联运经营人的全程责任，判断单一单据在分段运输衔接与索赔处理中发挥的作用。",
+          "importance": 2,
+          "difficulty": 3,
+          "weight": 4.4,
+          "minutes": 80,
+          "prereqs": [
+            "海运单证流转流程"
+          ]
+        },
+        {
+          "chapter": "第5章 报关与检验检疫",
+          "title": "报关的基本作业程序",
+          "summary": "能按申报、查验、征税与放行的顺序描述报关流程，判断申报要素不实可能引发的后果与责任。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 8.4,
+          "minutes": 64,
+          "prereqs": []
+        },
+        {
+          "chapter": "第5章 报关与检验检疫",
+          "title": "保税制度与保税仓库",
+          "summary": "能说明保税货物的监管要求与存储条件，判断缓税安排对企业资金占用与库存策略的影响。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 4.4,
+          "minutes": 40,
+          "prereqs": []
+        },
+        {
+          "chapter": "第5章 报关与检验检疫",
+          "title": "进出口商品检验流程",
+          "summary": "能说明报检、抽样与出证的各个环节，判断法定检验与委托检验在适用范围与强制力上的区别。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 1.4,
+          "minutes": 25,
+          "prereqs": []
+        },
+        {
+          "chapter": "第5章 报关与检验检疫",
+          "title": "保税区与自由贸易区功能",
+          "summary": "能比较保税区与自由贸易区在贸易、加工与物流功能上的差别，判断企业选址时的考虑因素。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 4.4,
+          "minutes": 56,
+          "prereqs": []
+        },
+        {
+          "chapter": "第6章 国际仓储与配送",
+          "title": "海外仓的运作模式",
+          "summary": "能说明自营与第三方海外仓的运营流程，判断备货方式对交付时效与库存周转速度的影响。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 4.4,
+          "minutes": 64,
+          "prereqs": []
+        },
+        {
+          "chapter": "第6章 国际仓储与配送",
+          "title": "国际配送中心的布局",
+          "summary": "能说明口岸型与市场型配送中心的选址逻辑，判断辐射范围与运输方式之间应当如何匹配。",
+          "importance": 1,
+          "difficulty": 2,
+          "weight": 1.4,
+          "minutes": 40,
+          "prereqs": []
+        },
+        {
+          "chapter": "第6章 国际仓储与配送",
+          "title": "国际物流费用的构成",
+          "summary": "能拆分运费、保险费、关税与代理费，判断不同贸易术语下费用归集口径所产生的具体差异。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 8.4,
+          "minutes": 95,
+          "prereqs": [
+            "常用贸易术语的责任划分"
+          ]
+        },
+        {
+          "chapter": "第7章 国际物流费用与风险",
+          "title": "运输保险与风险分担",
+          "summary": "能说明投保险别与索赔流程，判断货损责任在承运人、货主与保险人之间的具体划分方式。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 4.4,
+          "minutes": 56,
+          "prereqs": [
+            "国际物流费用的构成"
+          ]
+        },
+        {
+          "chapter": "第7章 国际物流费用与风险",
+          "title": "跨境电商物流模式",
+          "summary": "能比较邮政小包、专线与海外仓的时效与费用，判断不同订单规模下应当选择的跨境物流模式。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 4.4,
+          "minutes": 64,
+          "prereqs": [
+            "海外仓的运作模式"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "物流系统分析与设计",
+      "points": [
+        {
+          "chapter": "第1章 物流系统分析基础",
+          "title": "物流系统的边界与环境",
+          "summary": "能界定系统的组成要素与外部环境，判断企业内部物流与外部物流的划分依据与接口位置。",
+          "importance": 2,
+          "difficulty": 1,
+          "weight": 4.0,
+          "minutes": 20,
+          "prereqs": []
+        },
+        {
+          "chapter": "第1章 物流系统分析基础",
+          "title": "系统分析的要素与程序",
+          "summary": "能按目标、方案、模型、费用与评价五个要素组织分析，说明方案比选时的推理顺序与依据。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 7.6,
+          "minutes": 48,
+          "prereqs": []
+        },
+        {
+          "chapter": "第1章 物流系统分析基础",
+          "title": "物流系统的目标与约束",
+          "summary": "能说明服务水平、费用与投资之间的制约关系，判断多目标条件下可行方案集合的构成范围。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 4.0,
+          "minutes": 56,
+          "prereqs": []
+        },
+        {
+          "chapter": "第2章 物流需求预测",
+          "title": "物流需求预测的定性方法",
+          "summary": "能说明德尔菲法与销售人员意见法的操作过程，判断其在缺乏历史数据时的适用性与偏差来源。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 1.3,
+          "minutes": 35,
+          "prereqs": []
+        },
+        {
+          "chapter": "第2章 物流需求预测",
+          "title": "时间序列预测的移动平均法",
+          "summary": "能计算一次与二次移动平均并建立预测式，判断平滑系数取值对响应速度与平稳性的影响。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 7.7,
+          "minutes": 80,
+          "prereqs": []
+        },
+        {
+          "chapter": "第2章 物流需求预测",
+          "title": "预测误差的衡量指标",
+          "summary": "能计算平均绝对误差与均方误差，判断同一数据集上不同预测模型之间优劣的比较方法与依据。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 4.0,
+          "minutes": 48,
+          "prereqs": [
+            "时间序列预测的移动平均法"
+          ]
+        },
+        {
+          "chapter": "第3章 物流网络规划",
+          "title": "物流设施选址的重心法",
+          "summary": "能按运量加权求解设施坐标，判断运输费率差异与地形限制对选址结果所产生的修正方向。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 7.7,
+          "minutes": 65,
+          "prereqs": []
+        },
+        {
+          "chapter": "第3章 物流网络规划",
+          "title": "多设施选址的覆盖模型",
+          "summary": "能写出覆盖半径约束下的选址模型，判断服务范围要求与设施数量之间的替代关系与费用含义。",
+          "importance": 2,
+          "difficulty": 3,
+          "weight": 4.0,
+          "minutes": 80,
+          "prereqs": [
+            "物流设施选址的重心法"
+          ]
+        },
+        {
+          "chapter": "第3章 物流网络规划",
+          "title": "网络规划的运输问题模型",
+          "summary": "能建立产销平衡的运输模型并用表上作业法求初始解，判断最优性检验得以通过的具体条件。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 7.7,
+          "minutes": 95,
+          "prereqs": []
+        },
+        {
+          "chapter": "第4章 物流中心设计",
+          "title": "物流中心的功能区划分",
+          "summary": "能按收货、储存、拣选与发货划分功能区，判断物流动线走向与区域面积之间的匹配关系。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 7.7,
+          "minutes": 48,
+          "prereqs": []
+        },
+        {
+          "chapter": "第4章 物流中心设计",
+          "title": "仓储面积的测算方法",
+          "summary": "能由存储量、货架层数与通道系数推算面积，判断峰值库存水平对面积需求产生的影响幅度大小。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 4.0,
+          "minutes": 56,
+          "prereqs": [
+            "物流中心的功能区划分"
+          ]
+        },
+        {
+          "chapter": "第4章 物流中心设计",
+          "title": "装卸月台与通道设计",
+          "summary": "能按车辆到达频次确定月台数量，判断通道宽度与转弯半径对作业效率产生的具体约束作用。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 1.3,
+          "minutes": 35,
+          "prereqs": [
+            "物流中心的功能区划分"
+          ]
+        },
+        {
+          "chapter": "第5章 物流作业流程设计",
+          "title": "作业流程的ECRS改善",
+          "summary": "能按取消、合并、重排与简化的顺序分析流程，判断哪些环节可以被消除或合并处理及其理由。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 4.0,
+          "minutes": 40,
+          "prereqs": []
+        },
+        {
+          "chapter": "第5章 物流作业流程设计",
+          "title": "拣货策略与路径设计",
+          "summary": "能比较摘果式与播种式拣货的适用订单结构，说明路径优化对行走距离与拣货效率的影响。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 7.7,
+          "minutes": 48,
+          "prereqs": []
+        },
+        {
+          "chapter": "第5章 物流作业流程设计",
+          "title": "物流设备配置的计算",
+          "summary": "能由作业量与设备效率推算所需台数，判断设备利用率与备用能力之间应当保持的合理平衡位置。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 4.0,
+          "minutes": 56,
+          "prereqs": [
+            "拣货策略与路径设计"
+          ]
+        },
+        {
+          "chapter": "第6章 物流信息系统设计",
+          "title": "物流信息系统的功能结构",
+          "summary": "能描述订单、仓储、运输与结算模块的功能边界，判断模块之间的数据流向与共享要求的具体内容。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 1.3,
+          "minutes": 35,
+          "prereqs": []
+        },
+        {
+          "chapter": "第6章 物流信息系统设计",
+          "title": "系统需求分析与数据建模",
+          "summary": "能用业务流程与实体关系描述需求，判断功能需求与非功能需求的区分方式与验收口径的差别。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 7.7,
+          "minutes": 40,
+          "prereqs": [
+            "物流信息系统的功能结构"
+          ]
+        },
+        {
+          "chapter": "第6章 物流信息系统设计",
+          "title": "订单处理系统的流程设计",
+          "summary": "能说明订单接收、分配与状态回传的流程，判断异常订单在系统中应走的处理分支与告警方式。",
+          "importance": 1,
+          "difficulty": 2,
+          "weight": 1.3,
+          "minutes": 48,
+          "prereqs": []
+        },
+        {
+          "chapter": "第7章 方案评价与实施",
+          "title": "物流方案的财务评价指标",
+          "summary": "能计算投资回收期与净现值，判断多方案比较时现金流发生时点的可比性与折现处理方式。",
+          "importance": 2,
+          "difficulty": 3,
+          "weight": 4.0,
+          "minutes": 65,
+          "prereqs": []
+        },
+        {
+          "chapter": "第7章 方案评价与实施",
+          "title": "层次分析法在方案比选中的应用",
+          "summary": "能构造判断矩阵并做一致性检验，判断权重结果用于方案排序时的可靠程度与需要调整的方向。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 7.7,
+          "minutes": 80,
+          "prereqs": [
+            "物流方案的财务评价指标"
+          ]
+        },
+        {
+          "chapter": "第7章 方案评价与实施",
+          "title": "系统实施的进度与风险管理",
+          "summary": "能编排实施阶段与里程碑节点，判断进度延误与需求变更的主要风险来源与可行的应对方式。",
+          "importance": 1,
+          "difficulty": 2,
+          "weight": 1.3,
+          "minutes": 40,
+          "prereqs": []
+        }
+      ]
+    }
+  ]
+}

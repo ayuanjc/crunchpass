@@ -1,0 +1,909 @@
+{
+  "college": "计算机学院",
+  "major": "智能科学与技术",
+  "batch": 3,
+  "courses": [
+    {
+      "name": "计算机网络",
+      "points": [
+        {
+          "chapter": "第1章 概述",
+          "title": "OSI七层与TCP/IP四层模型",
+          "summary": "能说出各层承担的功能与典型协议，判断一个具体的功能、设备或协议应当归入模型中的哪一层。",
+          "importance": 3,
+          "difficulty": 1,
+          "weight": 6.1,
+          "minutes": 35,
+          "prereqs": []
+        },
+        {
+          "chapter": "第1章 概述",
+          "title": "电路交换与分组交换的比较",
+          "summary": "能比较电路交换、报文交换与分组交换在时延和线路利用上的差别，判断给定业务更适合哪一种交换方式。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 4.9,
+          "minutes": 45,
+          "prereqs": [
+            "OSI七层与TCP/IP四层模型"
+          ]
+        },
+        {
+          "chapter": "第2章 物理层",
+          "title": "时延组成与带宽时延积",
+          "summary": "能分解发送、传播、处理与排队四类时延，判断瓶颈链路的位置以及带宽时延积对确认机制的约束。",
+          "importance": 2,
+          "difficulty": 3,
+          "weight": 4.9,
+          "minutes": 60,
+          "prereqs": [
+            "电路交换与分组交换的比较"
+          ]
+        },
+        {
+          "chapter": "第2章 物理层",
+          "title": "奈氏准则与香农定理",
+          "summary": "能按带宽与信噪比计算信道的极限数据率，判断奈氏准则与香农定理各自适用的信道条件与前提。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 6.1,
+          "minutes": 65,
+          "prereqs": []
+        },
+        {
+          "chapter": "第2章 物理层",
+          "title": "数字信号的编码与调制",
+          "summary": "能说明归零编码与曼彻斯特编码的波形特点，判断码元速率与比特率在多进制调制下的换算关系。",
+          "importance": 1,
+          "difficulty": 2,
+          "weight": 3.8,
+          "minutes": 45,
+          "prereqs": []
+        },
+        {
+          "chapter": "第3章 数据链路层",
+          "title": "差错检测与CRC校验",
+          "summary": "能按生成多项式做模二除法求出余数，判断接收端如何由余数判定传输过程是否发生比特差错。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 4.9,
+          "minutes": 50,
+          "prereqs": [
+            "数字信号的编码与调制"
+          ]
+        },
+        {
+          "chapter": "第3章 数据链路层",
+          "title": "可靠传输与滑动窗口",
+          "summary": "能说明停等协议与后退N帧、选择重传的窗口取值关系，判断序号位数对发送窗口大小的限制。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 6.1,
+          "minutes": 70,
+          "prereqs": [
+            "差错检测与CRC校验"
+          ]
+        },
+        {
+          "chapter": "第3章 数据链路层",
+          "title": "介质访问控制与CSMA/CD",
+          "summary": "能说明载波监听与冲突检测的工作过程，判断最小帧长与冲突窗口之间的对应关系与取值由来。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 6.2,
+          "minutes": 55,
+          "prereqs": []
+        },
+        {
+          "chapter": "第3章 数据链路层",
+          "title": "以太网帧格式与交换机转发",
+          "summary": "能写出以太网帧各字段的作用，判断交换机自学习建立转发表以及未知目的地址时广播泛洪的条件。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 4.9,
+          "minutes": 50,
+          "prereqs": [
+            "介质访问控制与CSMA/CD"
+          ]
+        },
+        {
+          "chapter": "第4章 网络层",
+          "title": "IP地址与子网划分",
+          "summary": "能按子网掩码确定网络号与主机号，判断给定地址块可分配的可用主机地址范围与广播地址。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 4.9,
+          "minutes": 55,
+          "prereqs": [
+            "以太网帧格式与交换机转发"
+          ]
+        },
+        {
+          "chapter": "第4章 网络层",
+          "title": "IP数据报的转发过程",
+          "summary": "能说明路由表最长前缀匹配的选择规则，写出数据报逐跳转发过程中源地址与目的地址的变化。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 6.2,
+          "minutes": 65,
+          "prereqs": [
+            "IP地址与子网划分"
+          ]
+        },
+        {
+          "chapter": "第4章 网络层",
+          "title": "ARP与ICMP的作用",
+          "summary": "能说明地址解析与差错报告各自的工作范围，判断跨网段通信时解析请求实际指向的是哪一个地址。",
+          "importance": 1,
+          "difficulty": 2,
+          "weight": 3.8,
+          "minutes": 45,
+          "prereqs": [
+            "IP地址与子网划分"
+          ]
+        },
+        {
+          "chapter": "第4章 网络层",
+          "title": "路由协议与距离向量算法",
+          "summary": "能按距离向量算法更新路由表，判断链路状态协议与距离向量协议在收敛速度与环路问题上的差别。",
+          "importance": 2,
+          "difficulty": 3,
+          "weight": 4.9,
+          "minutes": 65,
+          "prereqs": [
+            "IP数据报的转发过程"
+          ]
+        },
+        {
+          "chapter": "第5章 运输层",
+          "title": "UDP与TCP的差别",
+          "summary": "能比较两种运输层协议在连接管理、可靠性与首部开销上的差别，判断一个应用应当选择哪一种。",
+          "importance": 2,
+          "difficulty": 1,
+          "weight": 4.9,
+          "minutes": 35,
+          "prereqs": []
+        },
+        {
+          "chapter": "第5章 运输层",
+          "title": "TCP三次握手与四次挥手",
+          "summary": "能画出连接建立与释放的报文序列，判断各阶段序号与确认号的变化以及半关闭状态的含义。",
+          "importance": 2,
+          "difficulty": 3,
+          "weight": 4.9,
+          "minutes": 70,
+          "prereqs": [
+            "UDP与TCP的差别"
+          ]
+        },
+        {
+          "chapter": "第5章 运输层",
+          "title": "TCP流量控制与拥塞控制",
+          "summary": "能说明滑动窗口与拥塞窗口的取值关系，判断慢开始、拥塞避免与快重传阶段窗口的变化规律。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 6.2,
+          "minutes": 75,
+          "prereqs": [
+            "TCP三次握手与四次挥手"
+          ]
+        },
+        {
+          "chapter": "第6章 应用层",
+          "title": "DNS域名解析过程",
+          "summary": "能说明递归查询与迭代查询的区别，写出解析器向本地域名服务器、根服务器逐级查询的完整顺序。",
+          "importance": 1,
+          "difficulty": 2,
+          "weight": 3.8,
+          "minutes": 50,
+          "prereqs": [
+            "UDP与TCP的差别"
+          ]
+        },
+        {
+          "chapter": "第6章 应用层",
+          "title": "HTTP与Web访问过程",
+          "summary": "能说明请求报文与响应报文的组成，判断从输入网址到页面显示所涉及的协议层次与主要步骤。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 4.9,
+          "minutes": 55,
+          "prereqs": [
+            "DNS域名解析过程"
+          ]
+        },
+        {
+          "chapter": "第7章 网络安全",
+          "title": "网络安全与加密体制",
+          "summary": "能区分对称加密与公钥加密在密钥分发上的差别，判断数字签名保证的是完整性、身份还是保密性。",
+          "importance": 1,
+          "difficulty": 2,
+          "weight": 3.8,
+          "minutes": 50,
+          "prereqs": []
+        },
+        {
+          "chapter": "第8章 无线网络",
+          "title": "无线局域网与CSMA/CA",
+          "summary": "能说明无线信道难以进行冲突检测的原因，判断确认帧与退避机制在可靠发送过程中所起的作用。",
+          "importance": 1,
+          "difficulty": 2,
+          "weight": 3.8,
+          "minutes": 45,
+          "prereqs": [
+            "介质访问控制与CSMA/CD"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "机器学习",
+      "points": [
+        {
+          "chapter": "第1章 机器学习概述",
+          "title": "监督学习与无监督学习",
+          "summary": "能按训练数据是否带标签区分学习范式，判断一个具体任务应当归入分类、回归还是聚类问题。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 3.8,
+          "minutes": 30,
+          "prereqs": []
+        },
+        {
+          "chapter": "第1章 机器学习概述",
+          "title": "经验风险与结构风险",
+          "summary": "能说明损失函数与正则项各自的作用，判断模型复杂度提高时经验风险与结构风险的变化方向。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 4.9,
+          "minutes": 50,
+          "prereqs": [
+            "监督学习与无监督学习"
+          ]
+        },
+        {
+          "chapter": "第2章 模型评估与选择",
+          "title": "训练集与验证集的划分",
+          "summary": "能说明留出法、交叉验证与自助法的适用情形，判断数据划分不当造成评估结果偏乐观的原因。",
+          "importance": 2,
+          "difficulty": 1,
+          "weight": 4.9,
+          "minutes": 35,
+          "prereqs": []
+        },
+        {
+          "chapter": "第2章 模型评估与选择",
+          "title": "查准率、查全率与F1值",
+          "summary": "能由混淆矩阵计算查准率、查全率与 F1 值，判断分类阈值移动时两者之间的取舍关系。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 6.1,
+          "minutes": 50,
+          "prereqs": [
+            "训练集与验证集的划分"
+          ]
+        },
+        {
+          "chapter": "第2章 模型评估与选择",
+          "title": "ROC曲线与AUC",
+          "summary": "能说明ROC曲线的绘制依据，判断不同分类器曲线位置与AUC值所反映的排序能力和适用场合。",
+          "importance": 1,
+          "difficulty": 3,
+          "weight": 3.8,
+          "minutes": 55,
+          "prereqs": [
+            "查准率、查全率与F1值"
+          ]
+        },
+        {
+          "chapter": "第3章 线性模型",
+          "title": "线性回归与最小二乘",
+          "summary": "能写出线性回归的假设形式与平方损失，说明用正规方程或梯度下降求解模型参数的基本思路。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 4.9,
+          "minutes": 55,
+          "prereqs": []
+        },
+        {
+          "chapter": "第3章 线性模型",
+          "title": "逻辑回归与交叉熵损失",
+          "summary": "能写出对数几率函数的输出与对数似然的关系，判断分类阈值变化对预测结果与查全率的影响。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 6.1,
+          "minutes": 65,
+          "prereqs": [
+            "线性回归与最小二乘"
+          ]
+        },
+        {
+          "chapter": "第3章 线性模型",
+          "title": "梯度下降与学习率",
+          "summary": "能说明批量、随机与小批量梯度下降在更新次数和方差上的差别，判断学习率过大时损失的表现。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 4.9,
+          "minutes": 55,
+          "prereqs": [
+            "线性回归与最小二乘"
+          ]
+        },
+        {
+          "chapter": "第4章 决策树",
+          "title": "决策树的划分准则",
+          "summary": "能按信息增益、增益率与基尼指数选择划分属性，判断不同准则对取值较多属性的偏好差异。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 6.1,
+          "minutes": 65,
+          "prereqs": [
+            "经验风险与结构风险"
+          ]
+        },
+        {
+          "chapter": "第4章 决策树",
+          "title": "剪枝与决策树泛化",
+          "summary": "能说明预剪枝与后剪枝的判定方式，判断剪枝前后验证集精度与决策树规模所发生的变化。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 4.9,
+          "minutes": 50,
+          "prereqs": [
+            "决策树的划分准则"
+          ]
+        },
+        {
+          "chapter": "第5章 支持向量机",
+          "title": "支持向量与最大间隔",
+          "summary": "能说明分类间隔与支持向量的含义，判断软间隔中惩罚参数对容错程度和决策边界的影响。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 6.2,
+          "minutes": 70,
+          "prereqs": [
+            "经验风险与结构风险"
+          ]
+        },
+        {
+          "chapter": "第5章 支持向量机",
+          "title": "核函数与非线性映射",
+          "summary": "能说明核技巧避免显式高维映射的原理，判断线性核、多项式核与高斯核分别适用的数据分布。",
+          "importance": 1,
+          "difficulty": 3,
+          "weight": 3.8,
+          "minutes": 60,
+          "prereqs": [
+            "支持向量与最大间隔"
+          ]
+        },
+        {
+          "chapter": "第6章 贝叶斯分类器",
+          "title": "朴素贝叶斯与拉普拉斯平滑",
+          "summary": "能按条件独立假设计算后验概率并取最大者完成分类，判断零概率问题用平滑处理解决的方式。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 4.9,
+          "minutes": 50,
+          "prereqs": [
+            "监督学习与无监督学习"
+          ]
+        },
+        {
+          "chapter": "第7章 集成学习",
+          "title": "集成学习与Boosting",
+          "summary": "能说明并行式与串行式集成在训练方式上的差异，判断两类方法主要改善的是偏差还是方差。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 6.2,
+          "minutes": 55,
+          "prereqs": [
+            "决策树的划分准则"
+          ]
+        },
+        {
+          "chapter": "第7章 集成学习",
+          "title": "随机森林的样本与属性扰动",
+          "summary": "能说明样本扰动与属性扰动的作用，判断森林中树的数量增大时泛化误差与计算代价的变化。",
+          "importance": 1,
+          "difficulty": 2,
+          "weight": 3.8,
+          "minutes": 45,
+          "prereqs": [
+            "集成学习与Boosting"
+          ]
+        },
+        {
+          "chapter": "第8章 聚类与降维",
+          "title": "k均值聚类与初始中心",
+          "summary": "能按距离最近原则分配样本并迭代更新聚类中心，判断初始中心选择对聚类结果稳定性的影响。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 4.9,
+          "minutes": 55,
+          "prereqs": [
+            "监督学习与无监督学习"
+          ]
+        },
+        {
+          "chapter": "第8章 聚类与降维",
+          "title": "主成分分析与方差保留",
+          "summary": "能说明主成分方向使投影方差最大的依据，判断保留主成分个数与信息保留程度之间的关系。",
+          "importance": 2,
+          "difficulty": 3,
+          "weight": 4.9,
+          "minutes": 65,
+          "prereqs": [
+            "线性回归与最小二乘"
+          ]
+        },
+        {
+          "chapter": "第9章 特征工程与正则化",
+          "title": "特征选择与维度灾难",
+          "summary": "能说明过滤式与包裹式特征选择在评价方式上的差别，判断维数增加对样本需求与距离度量的影响。",
+          "importance": 1,
+          "difficulty": 2,
+          "weight": 3.8,
+          "minutes": 45,
+          "prereqs": []
+        },
+        {
+          "chapter": "第9章 特征工程与正则化",
+          "title": "过拟合的成因与抑制",
+          "summary": "能判断过拟合时训练误差与验证误差的典型表现，说明增加数据、正则化与早停各自的抑制作用。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 6.2,
+          "minutes": 50,
+          "prereqs": [
+            "经验风险与结构风险"
+          ]
+        },
+        {
+          "chapter": "第9章 特征工程与正则化",
+          "title": "模型的偏差与方差分解",
+          "summary": "能说明偏差、方差与噪声对泛化误差的贡献，判断欠拟合与过拟合分别对应其中哪一项偏大。",
+          "importance": 2,
+          "difficulty": 3,
+          "weight": 4.9,
+          "minutes": 60,
+          "prereqs": [
+            "过拟合的成因与抑制"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "神经网络",
+      "points": [
+        {
+          "chapter": "第1章 神经网络概述",
+          "title": "人工神经元与激活函数",
+          "summary": "能写出神经元的加权求和与激活输出，判断不同激活函数在饱和区与零点附近梯度上的差别。",
+          "importance": 3,
+          "difficulty": 1,
+          "weight": 5.7,
+          "minutes": 35,
+          "prereqs": []
+        },
+        {
+          "chapter": "第2章 神经元与感知机",
+          "title": "感知机与线性可分问题",
+          "summary": "能说明单层感知机的分类边界形式，判断异或问题为何不能由单层结构解决而需要引入隐藏层。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 5.7,
+          "minutes": 50,
+          "prereqs": [
+            "人工神经元与激活函数"
+          ]
+        },
+        {
+          "chapter": "第2章 神经元与感知机",
+          "title": "多层前馈网络的结构",
+          "summary": "能按输入层、隐藏层与输出层写出各层维度关系，判断参数总数与连接数之间的换算方式。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 4.6,
+          "minutes": 50,
+          "prereqs": [
+            "感知机与线性可分问题"
+          ]
+        },
+        {
+          "chapter": "第3章 多层前馈网络与反向传播",
+          "title": "前向传播的计算过程",
+          "summary": "能逐层计算加权和与激活值，写出给定小规模网络的输出，并判断各层张量在计算中的形状变化。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 4.6,
+          "minutes": 55,
+          "prereqs": [
+            "多层前馈网络的结构"
+          ]
+        },
+        {
+          "chapter": "第3章 多层前馈网络与反向传播",
+          "title": "反向传播的链式求导",
+          "summary": "能按链式法则写出输出层与隐藏层的误差项，判断梯度在逐层回传过程中连乘所带来的影响。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 5.7,
+          "minutes": 75,
+          "prereqs": [
+            "前向传播的计算过程"
+          ]
+        },
+        {
+          "chapter": "第3章 多层前馈网络与反向传播",
+          "title": "梯度消失与梯度爆炸",
+          "summary": "能说明深层网络梯度连乘导致衰减或放大的原因，判断改用 ReLU 激活或加入归一化层后的变化。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 5.7,
+          "minutes": 55,
+          "prereqs": [
+            "反向传播的链式求导"
+          ]
+        },
+        {
+          "chapter": "第4章 训练中的优化问题",
+          "title": "参数初始化与批量归一化",
+          "summary": "能说明初始化尺度对激活值分布的影响，判断批归一化放在激活函数前后所起作用的差别。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 4.6,
+          "minutes": 50,
+          "prereqs": []
+        },
+        {
+          "chapter": "第4章 训练中的优化问题",
+          "title": "优化器与动量方法",
+          "summary": "能比较随机梯度下降、动量法与自适应学习率方法在更新方向和步长上的差别与适用场合。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 4.6,
+          "minutes": 55,
+          "prereqs": [
+            "反向传播的链式求导"
+          ]
+        },
+        {
+          "chapter": "第4章 训练中的优化问题",
+          "title": "学习率调度与早停",
+          "summary": "能说明学习率衰减与早停的触发条件，判断训练损失下降而验证损失上升时应当采取的措施。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 3.5,
+          "minutes": 35,
+          "prereqs": []
+        },
+        {
+          "chapter": "第5章 卷积神经网络",
+          "title": "卷积运算与感受野",
+          "summary": "能按卷积核大小与步长计算输出特征图尺寸，判断层数叠加后感受野的扩大方式与计算量。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 5.7,
+          "minutes": 70,
+          "prereqs": [
+            "前向传播的计算过程"
+          ]
+        },
+        {
+          "chapter": "第5章 卷积神经网络",
+          "title": "池化与卷积网络的组成",
+          "summary": "能说明池化对特征图尺寸与平移不变性的影响，判断典型卷积网络中卷积层与池化层的组织方式。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 4.6,
+          "minutes": 50,
+          "prereqs": [
+            "卷积运算与感受野"
+          ]
+        },
+        {
+          "chapter": "第5章 卷积神经网络",
+          "title": "卷积网络的参数共享",
+          "summary": "能说明卷积层相比全连接层参数大幅减少的原因，判断参数量与输入尺寸、通道数之间的关系。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 4.6,
+          "minutes": 45,
+          "prereqs": [
+            "卷积运算与感受野"
+          ]
+        },
+        {
+          "chapter": "第6章 循环神经网络",
+          "title": "循环网络与序列建模",
+          "summary": "能写出循环单元的隐藏状态更新式，判断同一组参数在各个时间步重复使用所带来的影响。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 4.6,
+          "minutes": 55,
+          "prereqs": []
+        },
+        {
+          "chapter": "第6章 循环神经网络",
+          "title": "长短期记忆与门控机制",
+          "summary": "能说明输入门、遗忘门与输出门对信息保留和更新的控制，判断梯度沿记忆单元传播的方式。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 5.8,
+          "minutes": 70,
+          "prereqs": [
+            "循环网络与序列建模"
+          ]
+        },
+        {
+          "chapter": "第7章 注意力机制与Transformer",
+          "title": "注意力机制的加权求和",
+          "summary": "能按查询与键的相似度计算权重并对值加权求和，判断权重分布集中与分散所表示的含义。",
+          "importance": 2,
+          "difficulty": 3,
+          "weight": 4.6,
+          "minutes": 70,
+          "prereqs": [
+            "循环网络与序列建模"
+          ]
+        },
+        {
+          "chapter": "第7章 注意力机制与Transformer",
+          "title": "自注意力与多头结构",
+          "summary": "能说明自注意力中序列内各位置相互关联的方式，判断多头结构并行提取不同类型关系的作用。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 5.8,
+          "minutes": 75,
+          "prereqs": [
+            "注意力机制的加权求和"
+          ]
+        },
+        {
+          "chapter": "第7章 注意力机制与Transformer",
+          "title": "Transformer编码器结构",
+          "summary": "能说出残差连接、层归一化与前馈层在编码器块中的顺序，判断各部件分别缓解什么问题。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 4.6,
+          "minutes": 60,
+          "prereqs": [
+            "自注意力与多头结构"
+          ]
+        },
+        {
+          "chapter": "第7章 注意力机制与Transformer",
+          "title": "位置编码与序列次序",
+          "summary": "能说明自注意力本身不含顺序信息的局限，判断位置编码把序列次序注入模型的几种方式。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 4.6,
+          "minutes": 45,
+          "prereqs": [
+            "自注意力与多头结构"
+          ]
+        },
+        {
+          "chapter": "第8章 正则化与网络设计",
+          "title": "权重衰减与Dropout",
+          "summary": "能说明权重衰减与随机失活在抑制过拟合上的机制，判断训练阶段与测试阶段行为上的差别。",
+          "importance": 3,
+          "difficulty": 1,
+          "weight": 5.8,
+          "minutes": 35,
+          "prereqs": []
+        },
+        {
+          "chapter": "第8章 正则化与网络设计",
+          "title": "网络训练的调试与调参",
+          "summary": "能按损失曲线判断学习率、批大小与模型容量是否合适，说明逐步排查训练问题的先后顺序。",
+          "importance": 2,
+          "difficulty": 3,
+          "weight": 4.6,
+          "minutes": 60,
+          "prereqs": [
+            "学习率调度与早停"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "智能传感与检测技术",
+      "points": [
+        {
+          "chapter": "第1章 传感技术基础",
+          "title": "传感器的组成与静态特性",
+          "summary": "能说明敏感元件、转换元件与转换电路的分工，判断灵敏度、线性度与迟滞各自描述哪种特性。",
+          "importance": 2,
+          "difficulty": 1,
+          "weight": 5.6,
+          "minutes": 30,
+          "prereqs": []
+        },
+        {
+          "chapter": "第1章 传感技术基础",
+          "title": "测量误差的分类与表示",
+          "summary": "能区分系统误差、随机误差与粗大误差，用绝对误差与相对误差表示测量结果偏离真值的程度。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 7,
+          "minutes": 45,
+          "prereqs": []
+        },
+        {
+          "chapter": "第2章 电阻式传感器",
+          "title": "电阻应变片的工作原理",
+          "summary": "能说明应变效应使电阻发生变化的机理，判断应变片粘贴方向与构件受力方向之间的对应关系。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 7,
+          "minutes": 50,
+          "prereqs": [
+            "传感器的组成与静态特性"
+          ]
+        },
+        {
+          "chapter": "第2章 电阻式传感器",
+          "title": "电桥电路与温度补偿",
+          "summary": "能写出单臂、半桥与全桥电路的输出关系，判断桥路补偿与自补偿抑制温度漂移的具体方式。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 7,
+          "minutes": 65,
+          "prereqs": [
+            "电阻应变片的工作原理"
+          ]
+        },
+        {
+          "chapter": "第3章 电容与电感式传感器",
+          "title": "电容式传感器的工作方式",
+          "summary": "能按变极距、变面积与变介电常数三种方式分析电容量的变化，判断灵敏度与非线性程度的差异。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5.5,
+          "minutes": 50,
+          "prereqs": [
+            "传感器的组成与静态特性"
+          ]
+        },
+        {
+          "chapter": "第3章 电容与电感式传感器",
+          "title": "电感式与电涡流传感器",
+          "summary": "能说明自感与互感变化引起输出改变的路径，判断电涡流测距适用的被测材料与量程限制。",
+          "importance": 1,
+          "difficulty": 2,
+          "weight": 4.2,
+          "minutes": 45,
+          "prereqs": []
+        },
+        {
+          "chapter": "第4章 压电与热电式传感器",
+          "title": "压电传感器与电荷放大",
+          "summary": "能说明压电传感器只能测量动态量的原因，判断电荷放大器在高内阻信号源条件下所起的作用。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5.5,
+          "minutes": 50,
+          "prereqs": [
+            "电容式传感器的工作方式"
+          ]
+        },
+        {
+          "chapter": "第4章 压电与热电式传感器",
+          "title": "热电偶与热电阻测温",
+          "summary": "能说明热电效应产生热电动势的条件，判断冷端补偿与三线制接法分别要解决的具体问题。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5.5,
+          "minutes": 50,
+          "prereqs": []
+        },
+        {
+          "chapter": "第5章 光电与图像传感器",
+          "title": "光电效应与光电器件",
+          "summary": "能区分外光电效应与内光电效应，判断光敏电阻与光电二极管在检测电路中的典型接法与用途。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5.5,
+          "minutes": 45,
+          "prereqs": []
+        },
+        {
+          "chapter": "第5章 光电与图像传感器",
+          "title": "图像传感器与视觉采集",
+          "summary": "能说明CCD与CMOS在电荷读出方式上的差别，判断分辨率、帧率与曝光时间对成像质量的影响。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5.5,
+          "minutes": 45,
+          "prereqs": [
+            "光电效应与光电器件"
+          ]
+        },
+        {
+          "chapter": "第6章 检测电路与信号调理",
+          "title": "信号调理与放大电路",
+          "summary": "能按传感器输出形式选择电桥、放大与滤波环节，判断失调电压与温漂对微弱信号检测的影响。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 7,
+          "minutes": 50,
+          "prereqs": [
+            "电桥电路与温度补偿"
+          ]
+        },
+        {
+          "chapter": "第6章 检测电路与信号调理",
+          "title": "滤波器与噪声抑制",
+          "summary": "能说明低通滤波对高频噪声的衰减作用，判断屏蔽、接地与差分传输抑制干扰的机理与适用场合。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5.5,
+          "minutes": 45,
+          "prereqs": [
+            "信号调理与放大电路"
+          ]
+        },
+        {
+          "chapter": "第6章 检测电路与信号调理",
+          "title": "模数转换与采样定理",
+          "summary": "能按信号最高频率确定采样频率，判断量化位数与分辨率、量程之间的对应关系及量化误差大小。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 7,
+          "minutes": 60,
+          "prereqs": [
+            "信号调理与放大电路"
+          ]
+        },
+        {
+          "chapter": "第7章 测量误差与数据处理",
+          "title": "算术平均与中位值滤波",
+          "summary": "能说明算术平均、滑动平均与中位值滤波的适用场合，判断异常值对均值与中位数的影响差别。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5.5,
+          "minutes": 45,
+          "prereqs": [
+            "测量误差的分类与表示"
+          ]
+        },
+        {
+          "chapter": "第7章 测量误差与数据处理",
+          "title": "最小二乘拟合与标定",
+          "summary": "能由标定数据拟合输入输出直线，判断灵敏度、零点漂移与非线性误差的求法与表示方式。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 7,
+          "minutes": 65,
+          "prereqs": [
+            "算术平均与中位值滤波"
+          ]
+        },
+        {
+          "chapter": "第8章 传感器接口与智能检测系统",
+          "title": "传感器总线接口与协议",
+          "summary": "能比较模拟输出与数字总线在抗干扰和组网上的差别，判断地址分配与时钟线在通信中的作用。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5.5,
+          "minutes": 45,
+          "prereqs": []
+        },
+        {
+          "chapter": "第8章 传感器接口与智能检测系统",
+          "title": "智能检测系统的组成",
+          "summary": "能说明多传感器采集、处理与通信的分层结构，判断数据融合在提高检测可靠性方面的作用。",
+          "importance": 1,
+          "difficulty": 2,
+          "weight": 4.2,
+          "minutes": 45,
+          "prereqs": [
+            "传感器总线接口与协议"
+          ]
+        }
+      ]
+    }
+  ]
+}

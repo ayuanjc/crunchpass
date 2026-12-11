@@ -1,0 +1,588 @@
+{
+  "college": "生命科学学院",
+  "major": "食品营养与健康",
+  "batch": 3,
+  "courses": [
+    {
+      "name": "食品微生物学",
+      "points": [
+        {
+          "chapter": "第1章 食品中微生物的类群",
+          "title": "细菌酵母与霉菌的形态差异",
+          "summary": "能比较三类微生物的细胞结构、繁殖方式与菌落特征，判断在培养基上依据形态初步归类的依据。",
+          "importance": 2,
+          "difficulty": 1,
+          "weight": 5,
+          "minutes": 25,
+          "prereqs": []
+        },
+        {
+          "chapter": "第1章 食品中微生物的类群",
+          "title": "食品微生物的生态分布",
+          "summary": "能说明原料、环境与人员作为污染源的传播路径，判断不同食品基质上优势菌群形成的原因。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 3.5,
+          "minutes": 30,
+          "prereqs": [
+            "细菌酵母与霉菌的形态差异"
+          ]
+        },
+        {
+          "chapter": "第2章 微生物的营养与生长",
+          "title": "微生物生长的典型曲线",
+          "summary": "能划分延迟期、对数期、稳定期与衰亡期，判断各期细胞生理状态对检测取样与杀菌处理的意义。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 8,
+          "minutes": 45,
+          "prereqs": []
+        },
+        {
+          "chapter": "第2章 微生物的营养与生长",
+          "title": "水分活度对微生物的限制",
+          "summary": "能说明不同类群微生物耐受的最低水分活度差异，判断干燥、腌制与糖渍保藏的微生物学依据。",
+          "importance": 2,
+          "difficulty": 1,
+          "weight": 5,
+          "minutes": 35,
+          "prereqs": [
+            "微生物生长的典型曲线"
+          ]
+        },
+        {
+          "chapter": "第3章 环境因素对微生物的影响",
+          "title": "温度对微生物生长的影响",
+          "summary": "能区分嗜冷、嗜温与嗜热菌的适宜温度范围，判断冷藏失效与热杀菌不彻底时的菌群变化。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 8,
+          "minutes": 52,
+          "prereqs": []
+        },
+        {
+          "chapter": "第3章 环境因素对微生物的影响",
+          "title": "pH与氧化还原电位的作用",
+          "summary": "能说明氢离子浓度与氧化还原电位对酶活和跨膜运输的影响，判断包装方式改变菌群结构的原因。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5.5,
+          "minutes": 59,
+          "prereqs": [
+            "温度对微生物生长的影响"
+          ]
+        },
+        {
+          "chapter": "第4章 微生物的代谢与发酵",
+          "title": "乳酸发酵与酒精发酵途径",
+          "summary": "能比较同型、异型乳酸发酵与酒精发酵的产物与能量收支，判断发酵类型对产品风味与产气的影响。",
+          "importance": 2,
+          "difficulty": 3,
+          "weight": 6,
+          "minutes": 70,
+          "prereqs": []
+        },
+        {
+          "chapter": "第4章 微生物的代谢与发酵",
+          "title": "微生物代谢产物的类型",
+          "summary": "能区分初级代谢产物与次级代谢产物，判断产气、产酸、产黏与色素形成对应的代谢过程。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 3.5,
+          "minutes": 25,
+          "prereqs": [
+            "乳酸发酵与酒精发酵途径"
+          ]
+        },
+        {
+          "chapter": "第5章 食品腐败的微生物学",
+          "title": "食品腐败的判定指标",
+          "summary": "能综合感官、菌落总数与挥发性盐基氮判断腐败程度，说明不同食品腐败指标的适用与局限。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 8,
+          "minutes": 45,
+          "prereqs": []
+        },
+        {
+          "chapter": "第5章 食品腐败的微生物学",
+          "title": "罐头平酸腐败的成因",
+          "summary": "能说明耐热芽孢菌残存导致产酸不产气的机制，判断杀菌不足与冷却污染两类原因的区分方法。",
+          "importance": 2,
+          "difficulty": 3,
+          "weight": 6,
+          "minutes": 83,
+          "prereqs": [
+            "食品腐败的判定指标"
+          ]
+        },
+        {
+          "chapter": "第6章 食源性致病菌",
+          "title": "沙门氏菌的检验要点",
+          "summary": "能说明前增菌、选择性增菌与分离鉴定的流程安排，判断假阴性结果与样品中菌量低之间的关系。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5.5,
+          "minutes": 52,
+          "prereqs": []
+        },
+        {
+          "chapter": "第6章 食源性致病菌",
+          "title": "金黄色葡萄球菌肠毒素",
+          "summary": "能说明肠毒素耐热而菌体不耐热的特点，判断加热后检出菌体与检出毒素在安全性判定上的差别。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 8,
+          "minutes": 59,
+          "prereqs": [
+            "沙门氏菌的检验要点"
+          ]
+        },
+        {
+          "chapter": "第7章 微生物的遗传与变异",
+          "title": "微生物的基因突变与重组",
+          "summary": "能区分点突变、转化、转导与接合这几种方式，判断耐药性与毒力因子在不同菌株之间转移的途径与条件。",
+          "importance": 2,
+          "difficulty": 3,
+          "weight": 6,
+          "minutes": 96,
+          "prereqs": []
+        },
+        {
+          "chapter": "第8章 食品微生物的检验",
+          "title": "菌落总数与大肠菌群测定",
+          "summary": "能说明平板计数与最适概率法的操作与结果计算，判断菌落总数反映卫生状况而非安全性的原因。",
+          "importance": 2,
+          "difficulty": 1,
+          "weight": 5,
+          "minutes": 30,
+          "prereqs": []
+        },
+        {
+          "chapter": "第9章 微生物的控制与灭菌",
+          "title": "热力杀菌的D值与F值",
+          "summary": "能说明耐热参数与杀菌强度的含义及相互关系，会按目标菌数量级设计杀菌条件并判断过度加热的影响。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 8,
+          "minutes": 70,
+          "prereqs": [
+            "温度对微生物生长的影响"
+          ]
+        },
+        {
+          "chapter": "第9章 微生物的控制与灭菌",
+          "title": "防腐剂与栅栏技术",
+          "summary": "能说明多种保藏因子协同抑制微生物的原理，判断单一因子减弱时用其他因子补偿的可行性。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5.5,
+          "minutes": 45,
+          "prereqs": [
+            "热力杀菌的D值与F值"
+          ]
+        },
+        {
+          "chapter": "第10章 发酵食品与发酵剂",
+          "title": "发酵剂的筛选与驯化",
+          "summary": "能说明发酵剂产酸能力、噬菌体抗性与风味贡献的筛选指标，判断菌种复配与传代退化对产品质量的影响。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 3.5,
+          "minutes": 35,
+          "prereqs": []
+        }
+      ]
+    },
+    {
+      "name": "食品工程原理",
+      "points": [
+        {
+          "chapter": "第1章 流体流动与输送",
+          "title": "流体静力学基本方程",
+          "summary": "能写出静压强随深度变化的表达式并计算设备内压力分布，判断敞口与密闭容器中液位计读数的差异。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 7.5,
+          "minutes": 70,
+          "prereqs": []
+        },
+        {
+          "chapter": "第1章 流体流动与输送",
+          "title": "雷诺数与流型的判别",
+          "summary": "会由密度、黏度、流速与管径计算雷诺数并判断流型，说明层流与湍流在速度分布上的差别。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5.5,
+          "minutes": 45,
+          "prereqs": [
+            "流体静力学基本方程"
+          ]
+        },
+        {
+          "chapter": "第1章 流体流动与输送",
+          "title": "管路阻力损失的估算",
+          "summary": "能区分沿程阻力与局部阻力并查取摩擦系数，判断管径缩小与流速提高对泵功率需求的放大作用。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 7.5,
+          "minutes": 83,
+          "prereqs": [
+            "雷诺数与流型的判别"
+          ]
+        },
+        {
+          "chapter": "第2章 传热与换热设备",
+          "title": "傅里叶定律与导热计算",
+          "summary": "能写出平壁与圆筒壁的导热速率式并计算多层壁温度分布，判断保温层增厚后热损失下降的幅度趋势。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 7.5,
+          "minutes": 52,
+          "prereqs": []
+        },
+        {
+          "chapter": "第2章 传热与换热设备",
+          "title": "对流传热系数的关联式",
+          "summary": "能说明努塞尔数、雷诺数与普朗特数之间的关系，判断强制对流与自然对流传热系数差异的来源。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5.5,
+          "minutes": 59,
+          "prereqs": [
+            "傅里叶定律与导热计算"
+          ]
+        },
+        {
+          "chapter": "第2章 传热与换热设备",
+          "title": "换热器的传热面积计算",
+          "summary": "能用总传热系数与对数平均温差求所需面积，判断污垢热阻与并流逆流布置对传热推动力的影响。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 8,
+          "minutes": 96,
+          "prereqs": [
+            "对流传热系数的关联式"
+          ]
+        },
+        {
+          "chapter": "第3章 蒸发与浓缩",
+          "title": "单效蒸发的物料与热量衡算",
+          "summary": "能建立溶质守恒与热量守恒方程求蒸发水量与蒸汽消耗，判断沸点升高与热损失对衡算结果的修正。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5.5,
+          "minutes": 45,
+          "prereqs": []
+        },
+        {
+          "chapter": "第3章 蒸发与浓缩",
+          "title": "多效蒸发的节能原理",
+          "summary": "能说明效数增加后单位蒸汽蒸发量的提高方式，判断温度差损失与设备投资对效数选择的限制。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 3.5,
+          "minutes": 25,
+          "prereqs": [
+            "单效蒸发的物料与热量衡算"
+          ]
+        },
+        {
+          "chapter": "第4章 干燥与水分扩散",
+          "title": "干燥速率曲线的分区",
+          "summary": "能划分预热、恒速与降速阶段并说明控制因素，判断物料厚度与空气状态对干燥时间的影响。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5.5,
+          "minutes": 52,
+          "prereqs": []
+        },
+        {
+          "chapter": "第4章 干燥与水分扩散",
+          "title": "干燥过程的物料衡算",
+          "summary": "能用湿基与干基含水量的换算求水分蒸发量与空气用量，判断热风循环比例对热效率与产品质量的影响。",
+          "importance": 2,
+          "difficulty": 3,
+          "weight": 6,
+          "minutes": 70,
+          "prereqs": [
+            "干燥速率曲线的分区"
+          ]
+        },
+        {
+          "chapter": "第5章 粉碎与筛分",
+          "title": "粉碎比与能耗关系",
+          "summary": "能说明粉碎前后粒径比与所需功耗的增长趋势，判断物料硬度、水分与过粉碎对能耗和产品的影响。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 3.5,
+          "minutes": 30,
+          "prereqs": []
+        },
+        {
+          "chapter": "第6章 混合与搅拌",
+          "title": "搅拌功率与雷诺数关系",
+          "summary": "能说明功率准数随搅拌雷诺数变化的阶段，判断桨型、挡板与转速对混合时间与剪切强度的影响。",
+          "importance": 2,
+          "difficulty": 1,
+          "weight": 5,
+          "minutes": 35,
+          "prereqs": []
+        },
+        {
+          "chapter": "第7章 沉降与过滤",
+          "title": "斯托克斯沉降速度计算",
+          "summary": "能用斯托克斯公式计算球形颗粒沉降速度，判断粒径、密度差与介质黏度变化对分离效果的影响。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5.5,
+          "minutes": 59,
+          "prereqs": []
+        },
+        {
+          "chapter": "第7章 沉降与过滤",
+          "title": "过滤基本方程与恒压过滤",
+          "summary": "能用恒压过滤方程求滤液量与过滤时间，判断滤饼比阻、压差与洗涤方式对生产能力的影响。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5.5,
+          "minutes": 45,
+          "prereqs": [
+            "斯托克斯沉降速度计算"
+          ]
+        },
+        {
+          "chapter": "第8章 蒸馏与萃取",
+          "title": "精馏塔的理论板数",
+          "summary": "能画平衡线与操作线并用逐板法或图解法求理论板数，判断回流比与进料热状态对分离难度的影响。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 8,
+          "minutes": 83,
+          "prereqs": []
+        },
+        {
+          "chapter": "第8章 蒸馏与萃取",
+          "title": "液液萃取的分配系数",
+          "summary": "能用分配系数与相比计算单级萃取回收率，判断多级逆流与溶剂比对分离效果的改善方式。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 3.5,
+          "minutes": 25,
+          "prereqs": [
+            "精馏塔的理论板数"
+          ]
+        },
+        {
+          "chapter": "第9章 膜分离与冷冻浓缩",
+          "title": "反渗透与超滤的分离机理",
+          "summary": "能区分溶解扩散与筛分机理及各自截留对象，判断操作压力、浓差极化与膜污染对通量的影响。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 3.5,
+          "minutes": 30,
+          "prereqs": []
+        },
+        {
+          "chapter": "第10章 单元操作的能耗分析",
+          "title": "单元操作的能耗与热效率",
+          "summary": "能比较蒸发、干燥与冷冻浓缩的单位能耗水平，判断热回收、多效与热泵组合对能耗的降低空间。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 3.5,
+          "minutes": 35,
+          "prereqs": []
+        }
+      ]
+    },
+    {
+      "name": "食品卫生学",
+      "points": [
+        {
+          "chapter": "第1章 食品污染的分类与来源",
+          "title": "食品污染物的分类与途径",
+          "summary": "能按生物性、化学性与物理性归类污染物，判断原料带入、加工产生与贮运交叉污染各自的传播环节。",
+          "importance": 2,
+          "difficulty": 1,
+          "weight": 5,
+          "minutes": 25,
+          "prereqs": []
+        },
+        {
+          "chapter": "第1章 食品污染的分类与来源",
+          "title": "生物富集与食物链传递",
+          "summary": "能说明污染物沿食物链逐级浓缩的原因，判断脂溶性、难降解物质在高营养级食品中含量偏高的机制。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5.5,
+          "minutes": 45,
+          "prereqs": [
+            "食品污染物的分类与途径"
+          ]
+        },
+        {
+          "chapter": "第2章 细菌性食物中毒",
+          "title": "细菌性食物中毒的特点",
+          "summary": "能区分感染型与毒素型中毒的潜伏期与临床表现差别，判断可疑食品与致病菌对应的推断思路。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 8,
+          "minutes": 52,
+          "prereqs": []
+        },
+        {
+          "chapter": "第2章 细菌性食物中毒",
+          "title": "蜡样芽孢杆菌食物中毒",
+          "summary": "能说明剩米饭与淀粉类食品中该菌繁殖产毒的两种类型，判断加热不彻底与室温存放的影响环节。",
+          "importance": 2,
+          "difficulty": 1,
+          "weight": 5,
+          "minutes": 30,
+          "prereqs": [
+            "细菌性食物中毒的特点"
+          ]
+        },
+        {
+          "chapter": "第3章 化学性污染与残留",
+          "title": "农药残留的来源与限量",
+          "summary": "能说明施药方式、安全间隔期与加工对残留量的影响，判断最大残留限量与膳食暴露估算的关系。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 8,
+          "minutes": 59,
+          "prereqs": []
+        },
+        {
+          "chapter": "第3章 化学性污染与残留",
+          "title": "重金属污染的蓄积规律",
+          "summary": "能说明铅、镉、汞在脏器与水产中的蓄积部位差异，判断土壤背景、灌溉水与加工器具的贡献途径。",
+          "importance": 2,
+          "difficulty": 3,
+          "weight": 6.5,
+          "minutes": 70,
+          "prereqs": [
+            "农药残留的来源与限量"
+          ]
+        },
+        {
+          "chapter": "第4章 真菌毒素与天然毒素",
+          "title": "黄曲霉毒素的生成条件",
+          "summary": "能说明产毒菌生长所需的温度、水分与基质条件，判断花生、玉米在贮藏环节防霉的关键控制点。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 8,
+          "minutes": 45,
+          "prereqs": []
+        },
+        {
+          "chapter": "第4章 真菌毒素与天然毒素",
+          "title": "河豚毒素与组胺中毒",
+          "summary": "能说明河豚毒素的分布部位与组胺由组氨酸脱羧生成的机制，判断两类中毒的预防处理重点。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5.5,
+          "minutes": 52,
+          "prereqs": [
+            "黄曲霉毒素的生成条件"
+          ]
+        },
+        {
+          "chapter": "第5章 添加剂与加工污染物",
+          "title": "亚硝酸盐与亚硝胺生成",
+          "summary": "能说明亚硝酸盐在体内的双重作用与亚硝胺形成条件，判断阻断剂与腌制工艺对生成量的影响。",
+          "importance": 2,
+          "difficulty": 3,
+          "weight": 6.5,
+          "minutes": 83,
+          "prereqs": []
+        },
+        {
+          "chapter": "第5章 添加剂与加工污染物",
+          "title": "热加工产生的有害物质",
+          "summary": "能说明高温油炸与烟熏中生成的多环芳烃与丙烯酰胺途径，判断温度、时间与原料成分的调控作用。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5.5,
+          "minutes": 59,
+          "prereqs": [
+            "亚硝酸盐与亚硝胺生成"
+          ]
+        },
+        {
+          "chapter": "第6章 包装材料与迁移",
+          "title": "包装材料迁移物的控制",
+          "summary": "能说明塑料助剂与印刷油墨向食品迁移的影响因素，判断接触温度、时间与脂肪性食品的迁移倾向。",
+          "importance": 1,
+          "difficulty": 2,
+          "weight": 4,
+          "minutes": 45,
+          "prereqs": []
+        },
+        {
+          "chapter": "第7章 食源性寄生虫与病毒",
+          "title": "食源性寄生虫的感染途径",
+          "summary": "能说明生食水产与未熟肉制品传播寄生虫的方式，判断冷冻、加热与盐渍处理对幼虫活力的影响。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 3.5,
+          "minutes": 35,
+          "prereqs": []
+        },
+        {
+          "chapter": "第7章 食源性寄生虫与病毒",
+          "title": "食源性病毒的传播特点",
+          "summary": "能说明诺如病毒经粪口途径传播且不在食品中增殖的特点，判断贝类富集与从业人员带毒的风险环节。",
+          "importance": 2,
+          "difficulty": 1,
+          "weight": 5,
+          "minutes": 25,
+          "prereqs": [
+            "食源性寄生虫的感染途径"
+          ]
+        },
+        {
+          "chapter": "第8章 食品安全风险评估",
+          "title": "危害分析与关键控制点",
+          "summary": "能按危害分析、确定关键控制点、设定限值与监控纠偏的顺序建立体系，判断关键限值可测量性的要求。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 8.5,
+          "minutes": 96,
+          "prereqs": []
+        },
+        {
+          "chapter": "第8章 食品安全风险评估",
+          "title": "食品安全风险评估的步骤",
+          "summary": "能说明危害识别、危害特征描述、暴露评估与风险特征四步关系，判断不确定性来源对结论表述的影响。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 8.5,
+          "minutes": 70,
+          "prereqs": [
+            "危害分析与关键控制点"
+          ]
+        },
+        {
+          "chapter": "第9章 食品安全标准与监管",
+          "title": "食品卫生标准的指标体系",
+          "summary": "能区分限量标准、方法标准与生产经营规范标准的适用范围，判断标准更新对检验判定结论的影响。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 3.5,
+          "minutes": 30,
+          "prereqs": []
+        },
+        {
+          "chapter": "第10章 企业卫生管理",
+          "title": "餐饮企业的卫生管理要点",
+          "summary": "能说明原料验收、加工分区、温度控制与清洗消毒的管理要求，判断交叉污染高风险环节的识别方式。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 3.5,
+          "minutes": 35,
+          "prereqs": []
+        }
+      ]
+    }
+  ]
+}

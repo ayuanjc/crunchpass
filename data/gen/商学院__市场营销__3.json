@@ -1,0 +1,749 @@
+{
+  "college": "商学院",
+  "major": "市场营销",
+  "batch": 3,
+  "courses": [
+    {
+      "name": "人工智能营销",
+      "points": [
+        {
+          "chapter": "第1章 人工智能与营销变革",
+          "title": "人工智能在营销中的角色边界",
+          "summary": "能区分规则引擎、机器学习与大模型在营销场景中的能力边界，判断哪些任务适合交给算法完成。",
+          "importance": 2,
+          "difficulty": 1,
+          "weight": 6,
+          "minutes": 25,
+          "prereqs": []
+        },
+        {
+          "chapter": "第1章 人工智能与营销变革",
+          "title": "智能营销的技术栈与数据链路",
+          "summary": "能说明数据采集、特征加工、模型训练与线上服务的链路，并指出链路中数据质量最易失守的环节。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 5,
+          "minutes": 30,
+          "prereqs": []
+        },
+        {
+          "chapter": "第2章 机器学习基础与营销数据",
+          "title": "监督学习与无监督学习的任务划分",
+          "summary": "能按是否有标签区分监督学习与无监督学习任务，把客户分群、流失预测归入对应类型，并说明两类任务在数据准备上的差别。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 6,
+          "minutes": 55,
+          "prereqs": [
+            "人工智能在营销中的角色边界"
+          ]
+        },
+        {
+          "chapter": "第2章 机器学习基础与营销数据",
+          "title": "训练集与测试集的划分与过拟合",
+          "summary": "能说明训练集、验证集与测试集的分工，并判断模型在训练集表现好而线上效果差的原因。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 8,
+          "minutes": 65,
+          "prereqs": [
+            "监督学习与无监督学习的任务划分"
+          ]
+        },
+        {
+          "chapter": "第2章 机器学习基础与营销数据",
+          "title": "营销数据的特征工程与标签设计",
+          "summary": "能把交易与行为日志加工成模型可用特征，并说明标签口径不一致、样本偏差如何让模型学到错误规律。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 6,
+          "minutes": 50,
+          "prereqs": [
+            "训练集与测试集的划分与过拟合"
+          ]
+        },
+        {
+          "chapter": "第3章 用户画像与标签体系",
+          "title": "用户画像的标签体系设计",
+          "summary": "能按人口属性、行为属性与价值属性搭建标签体系，并判断标签之间是否互相矛盾或重复。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 7,
+          "minutes": 55,
+          "prereqs": [
+            "营销数据的特征工程与标签设计"
+          ]
+        },
+        {
+          "chapter": "第3章 用户画像与标签体系",
+          "title": "用户生命周期分群与价值分层",
+          "summary": "能按生命周期阶段与价值贡献对客户分层，说明分层结果如何对应差异化的运营动作与预算倾斜。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 6,
+          "minutes": 45,
+          "prereqs": [
+            "用户画像的标签体系设计"
+          ]
+        },
+        {
+          "chapter": "第4章 推荐系统与个性化",
+          "title": "协同过滤与内容推荐的区别",
+          "summary": "能比较基于用户、基于物品的协同过滤与内容推荐的原理，并说明冷启动问题各自的表现。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 8,
+          "minutes": 70,
+          "prereqs": [
+            "监督学习与无监督学习的任务划分"
+          ]
+        },
+        {
+          "chapter": "第4章 推荐系统与个性化",
+          "title": "推荐效果的离线与在线评估",
+          "summary": "能说明准确率、覆盖率与多样性在离线评估中的取舍，并解释离线指标涨而转化跌的原因。",
+          "importance": 2,
+          "difficulty": 3,
+          "weight": 6,
+          "minutes": 75,
+          "prereqs": [
+            "协同过滤与内容推荐的区别"
+          ]
+        },
+        {
+          "chapter": "第5章 智能内容生成与创意优化",
+          "title": "生成式模型的提示设计与约束",
+          "summary": "能把营销诉求拆成角色、任务与输出格式的提示结构，并判断生成内容需要哪些人工复核环节。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 7,
+          "minutes": 45,
+          "prereqs": [
+            "人工智能在营销中的角色边界"
+          ]
+        },
+        {
+          "chapter": "第5章 智能内容生成与创意优化",
+          "title": "营销文案的批量生成与筛选",
+          "summary": "能设计文案的批量生成与打分筛选流程，用统一的评分标准从多个版本中挑出进入投放测试的候选。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5,
+          "minutes": 50,
+          "prereqs": [
+            "生成式模型的提示设计与约束"
+          ]
+        },
+        {
+          "chapter": "第6章 智能客服与对话式营销",
+          "title": "对话机器人的意图识别与话术流程",
+          "summary": "能画出对话机器人的意图识别、信息收集与转人工流程，并判断哪些场景必须保留人工接管。",
+          "importance": 1,
+          "difficulty": 2,
+          "weight": 6,
+          "minutes": 55,
+          "prereqs": []
+        },
+        {
+          "chapter": "第6章 智能客服与对话式营销",
+          "title": "智能客服知识库的构建与更新",
+          "summary": "能组织问答对与知识条目构建客服知识库，并说明知识过期、表述不一致如何造成答非所问。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 5,
+          "minutes": 25,
+          "prereqs": [
+            "对话机器人的意图识别与话术流程"
+          ]
+        },
+        {
+          "chapter": "第7章 程序化广告与智能投放",
+          "title": "程序化广告的竞价与定向逻辑",
+          "summary": "能说明实时竞价中出价、定向与频次控制在投放链路中的作用，并判断预算消耗过快的常见原因。",
+          "importance": 2,
+          "difficulty": 1,
+          "weight": 6,
+          "minutes": 30,
+          "prereqs": []
+        },
+        {
+          "chapter": "第8章 营销效果归因与实验",
+          "title": "营销归因模型与增量实验",
+          "summary": "能比较末次点击、线性与时间衰减归因的差别，并用对照组实验判断营销动作带来的真实增量。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 8,
+          "minutes": 75,
+          "prereqs": [
+            "推荐效果的离线与在线评估"
+          ]
+        },
+        {
+          "chapter": "第9章 算法伦理与合规",
+          "title": "算法推荐的偏见与合规风险",
+          "summary": "能识别训练数据偏见、差别定价与个人信息使用中的风险点，并给出可落地的约束与复核措施。",
+          "importance": 1,
+          "difficulty": 2,
+          "weight": 5,
+          "minutes": 45,
+          "prereqs": []
+        }
+      ]
+    },
+    {
+      "name": "商务大数据分析",
+      "points": [
+        {
+          "chapter": "第1章 商务数据分析的流程与指标体系",
+          "title": "数据分析问题的拆解与假设",
+          "summary": "能把一句业务问题拆成可量化的分析问题与可验证假设，并判断现有数据是否足以支撑验证。",
+          "importance": 3,
+          "difficulty": 1,
+          "weight": 7,
+          "minutes": 25,
+          "prereqs": []
+        },
+        {
+          "chapter": "第1章 商务数据分析的流程与指标体系",
+          "title": "商务指标体系与北极星指标",
+          "summary": "能区分结果指标与过程指标，围绕核心指标搭建可逐层下钻的指标树，并检查各层口径是否一致。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 6,
+          "minutes": 50,
+          "prereqs": [
+            "数据分析问题的拆解与假设"
+          ]
+        },
+        {
+          "chapter": "第2章 数据获取与数据质量管理",
+          "title": "埋点设计与用户行为采集",
+          "summary": "能设计由事件、属性与上报时机组成的埋点方案，并指出漏埋、重复上报会让统计口径失真。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 7,
+          "minutes": 55,
+          "prereqs": []
+        },
+        {
+          "chapter": "第2章 数据获取与数据质量管理",
+          "title": "数据质量检查的常用维度",
+          "summary": "能按完整性、一致性、唯一性与及时性检查数据质量，并判断异常值来自采集环节还是业务本身。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 5,
+          "minutes": 25,
+          "prereqs": [
+            "埋点设计与用户行为采集"
+          ]
+        },
+        {
+          "chapter": "第3章 数据清洗与特征加工",
+          "title": "数据清洗与缺失值处理",
+          "summary": "能对重复值、异常值与缺失值分别采取删除、填补或标记处理，并说明不同处理对结论的影响。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5,
+          "minutes": 50,
+          "prereqs": [
+            "数据质量检查的常用维度"
+          ]
+        },
+        {
+          "chapter": "第3章 数据清洗与特征加工",
+          "title": "多表关联与口径对齐",
+          "summary": "能按主键与时间字段对齐多张业务表，并说明一对多关联造成行数膨胀与指标虚高的原因。",
+          "importance": 2,
+          "difficulty": 3,
+          "weight": 8,
+          "minutes": 75,
+          "prereqs": [
+            "数据清洗与缺失值处理"
+          ]
+        },
+        {
+          "chapter": "第4章 描述性分析与可视化",
+          "title": "分布特征与集中趋势描述",
+          "summary": "能选择均值、中位数与众数描述数据分布，并判断偏态数据用均值概括会掩盖哪一类问题与偏差。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 5,
+          "minutes": 25,
+          "prereqs": []
+        },
+        {
+          "chapter": "第4章 描述性分析与可视化",
+          "title": "可视化图表的选择与误用",
+          "summary": "能按数据类型与比较目的选择图表，并识别截断坐标轴、双轴叠放等做法造成的误导与失真。",
+          "importance": 2,
+          "difficulty": 1,
+          "weight": 5,
+          "minutes": 30,
+          "prereqs": [
+            "分布特征与集中趋势描述"
+          ]
+        },
+        {
+          "chapter": "第5章 SQL 查询与数据整合",
+          "title": "SQL 聚合查询与分组统计",
+          "summary": "能写出分组聚合与条件筛选查询，并说明 where 与 having 执行顺序不同带来的结果差异。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 7,
+          "minutes": 55,
+          "prereqs": [
+            "多表关联与口径对齐"
+          ]
+        },
+        {
+          "chapter": "第5章 SQL 查询与数据整合",
+          "title": "窗口函数与同比环比计算",
+          "summary": "能用窗口函数计算分组排名与同比环比，并处理日期不连续时指标缺失、基数变化的问题。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 6,
+          "minutes": 45,
+          "prereqs": [
+            "SQL 聚合查询与分组统计"
+          ]
+        },
+        {
+          "chapter": "第6章 用户行为分析与漏斗",
+          "title": "转化漏斗的构建与流失定位",
+          "summary": "能按用户行为顺序构建转化漏斗，计算各环节转化率，定位流失最严重的一步并推测其成因。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 8,
+          "minutes": 70,
+          "prereqs": []
+        },
+        {
+          "chapter": "第6章 用户行为分析与漏斗",
+          "title": "同期群分析与留存曲线",
+          "summary": "能按注册批次做同期群分析，读懂留存曲线走平的含义，并判断产品是否真正留住了用户。",
+          "importance": 2,
+          "difficulty": 3,
+          "weight": 8,
+          "minutes": 75,
+          "prereqs": [
+            "转化漏斗的构建与流失定位"
+          ]
+        },
+        {
+          "chapter": "第7章 预测建模与客户价值",
+          "title": "客户分层与 RFM 价值模型",
+          "summary": "能用最近购买、购买频次与消费金额三个维度给客户打分分层，并说明各层对应的运营落点。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5,
+          "minutes": 45,
+          "prereqs": []
+        },
+        {
+          "chapter": "第7章 预测建模与客户价值",
+          "title": "回归预测与模型结果解读",
+          "summary": "能建立回归模型预测销量或客户流失，并解释系数方向与业务直觉不一致时应如何排查与取舍。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5,
+          "minutes": 50,
+          "prereqs": [
+            "客户分层与 RFM 价值模型"
+          ]
+        },
+        {
+          "chapter": "第8章 分析结果表达与看板",
+          "title": "A/B 实验设计与显著性判断",
+          "summary": "能设计分流比例、样本量与观测周期，并判断观测到的差异究竟是真实现象还是随机波动。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 8,
+          "minutes": 75,
+          "prereqs": []
+        },
+        {
+          "chapter": "第8章 分析结果表达与看板",
+          "title": "分析报告与数据看板的呈现",
+          "summary": "能按结论先行的结构组织分析报告，把关键指标固化到看板并设置异常预警的触发条件与通知对象。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 5,
+          "minutes": 25,
+          "prereqs": [
+            "可视化图表的选择与误用"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "商务沟通与谈判",
+      "points": [
+        {
+          "chapter": "第1章 商务沟通的基本要素",
+          "title": "沟通模型与信息编码解码",
+          "summary": "能用编码、渠道、解码与反馈四个环节解释一次沟通，并判断信息最先在哪一环节出现失真。",
+          "importance": 2,
+          "difficulty": 1,
+          "weight": 6,
+          "minutes": 25,
+          "prereqs": []
+        },
+        {
+          "chapter": "第1章 商务沟通的基本要素",
+          "title": "沟通目标与受众分析",
+          "summary": "能在沟通前明确目的与期望反应，并按受众的关切与知识水平调整信息的详略与先后顺序。",
+          "importance": 3,
+          "difficulty": 1,
+          "weight": 7,
+          "minutes": 30,
+          "prereqs": [
+            "沟通模型与信息编码解码"
+          ]
+        },
+        {
+          "chapter": "第2章 倾听与提问技术",
+          "title": "主动倾听的三个层次",
+          "summary": "能区分听到、听懂与共情式倾听，用复述与澄清确认对方的真实意图而不是急于给出回应。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 7,
+          "minutes": 55,
+          "prereqs": []
+        },
+        {
+          "chapter": "第2章 倾听与提问技术",
+          "title": "开放式提问与追问技术",
+          "summary": "能设计开放式问题引导对方展开，并用连续追问把模糊表述还原为具体事实、时间与责任人。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 6,
+          "minutes": 45,
+          "prereqs": [
+            "主动倾听的三个层次"
+          ]
+        },
+        {
+          "chapter": "第3章 非语言沟通与印象管理",
+          "title": "副语言与身体信号的识别",
+          "summary": "能说明语速、语调与肢体姿态各自传递的态度信息，并避免把单一动作当作确定含义来解读。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 5,
+          "minutes": 30,
+          "prereqs": []
+        },
+        {
+          "chapter": "第3章 非语言沟通与印象管理",
+          "title": "首因效应与专业形象管理",
+          "summary": "能说明首次接触中印象形成的偏差，并从着装、开场与材料准备三个方面构建可信的专业形象。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 4,
+          "minutes": 35,
+          "prereqs": [
+            "副语言与身体信号的识别"
+          ]
+        },
+        {
+          "chapter": "第4章 书面沟通与商务文书",
+          "title": "商务邮件的结构与语气",
+          "summary": "能按主题、结论、依据与行动项组织商务邮件，并按收件对象的层级调整正式程度与请求语气。",
+          "importance": 2,
+          "difficulty": 1,
+          "weight": 6,
+          "minutes": 25,
+          "prereqs": []
+        },
+        {
+          "chapter": "第4章 书面沟通与商务文书",
+          "title": "会议组织与会议纪要撰写",
+          "summary": "能设计有明确议题与时间盒的会议议程，并把讨论结果落成含责任人、期限与验收标准的纪要。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 6,
+          "minutes": 50,
+          "prereqs": [
+            "商务邮件的结构与语气"
+          ]
+        },
+        {
+          "chapter": "第5章 演讲与方案呈现",
+          "title": "演讲结构与时长的控制",
+          "summary": "能用开场抓注意、主体三点论证与结尾行动号召搭建演讲，并在限定时长内讲完核心信息。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 7,
+          "minutes": 55,
+          "prereqs": [
+            "沟通目标与受众分析"
+          ]
+        },
+        {
+          "chapter": "第5章 演讲与方案呈现",
+          "title": "演示文稿的信息密度控制",
+          "summary": "能按一页一个论点压缩幻灯片信息，用图表替代大段文字，并预判听众最可能提出的质疑。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 6,
+          "minutes": 45,
+          "prereqs": [
+            "演讲结构与时长的控制"
+          ]
+        },
+        {
+          "chapter": "第6章 跨文化沟通",
+          "title": "高语境与低语境文化差异",
+          "summary": "能区分高语境与低语境文化在表达直接程度上的差异，并据此调整跨文化沟通中的措辞策略。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 6,
+          "minutes": 50,
+          "prereqs": []
+        },
+        {
+          "chapter": "第6章 跨文化沟通",
+          "title": "跨文化谈判中的时间与礼仪",
+          "summary": "能说明不同文化对时间观念、层级关系与决策节奏的差异，并预判由此产生的误判与摩擦。",
+          "importance": 1,
+          "difficulty": 3,
+          "weight": 4,
+          "minutes": 75,
+          "prereqs": [
+            "高语境与低语境文化差异"
+          ]
+        },
+        {
+          "chapter": "第7章 冲突处理与关系维护",
+          "title": "冲突升级的识别与降温",
+          "summary": "能识别从立场分歧到人身对抗的升级信号，用换位陈述与共同目标把对话拉回问题本身讨论。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 7,
+          "minutes": 45,
+          "prereqs": [
+            "主动倾听的三个层次"
+          ]
+        },
+        {
+          "chapter": "第8章 谈判准备与底线设定",
+          "title": "谈判议题排序与 BATNA 评估",
+          "summary": "能区分立场与利益，对可交换的议题排序，并估算谈不成时的最佳替代方案作为报价底线依据。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 8,
+          "minutes": 70,
+          "prereqs": []
+        },
+        {
+          "chapter": "第8章 谈判准备与底线设定",
+          "title": "报价锚定与让步节奏设计",
+          "summary": "能说明首次报价的锚定作用，并设计有条件的、幅度逐次递减的让步以换取对方的对等回报。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 8,
+          "minutes": 75,
+          "prereqs": [
+            "谈判议题排序与 BATNA 评估"
+          ]
+        },
+        {
+          "chapter": "第9章 谈判策略与让步",
+          "title": "僵局破解与谈判结果复盘",
+          "summary": "能识别僵局成因，采用引入新议题、调整期限等手段破局，并在结束后复盘让步与结果得失。",
+          "importance": 2,
+          "difficulty": 3,
+          "weight": 7,
+          "minutes": 65,
+          "prereqs": [
+            "报价锚定与让步节奏设计"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "数字营销与商业智能",
+      "points": [
+        {
+          "chapter": "第1章 数字营销的渠道与漏斗",
+          "title": "数字营销渠道的分类与选择",
+          "summary": "能按付费媒体、自有媒体与口碑媒体给渠道分类，比较获客成本与可控性并给出投放组合建议。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 6,
+          "minutes": 25,
+          "prereqs": []
+        },
+        {
+          "chapter": "第1章 数字营销的渠道与漏斗",
+          "title": "全链路漏斗与转化率拆解",
+          "summary": "能把曝光到复购的全过程拆成可测量的环节，计算各环节转化率并定位最该投入资源的一步。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 7,
+          "minutes": 50,
+          "prereqs": [
+            "数字营销渠道的分类与选择"
+          ]
+        },
+        {
+          "chapter": "第2章 搜索引擎营销",
+          "title": "关键词选择与搜索意图匹配",
+          "summary": "能按信息型、导航型与交易型意图给关键词归类，并判断关键词与落地页内容是否匹配一致。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 7,
+          "minutes": 55,
+          "prereqs": []
+        },
+        {
+          "chapter": "第2章 搜索引擎营销",
+          "title": "搜索广告的质量度与出价",
+          "summary": "能说明质量度对广告排名与点击成本的影响，并从创意相关性与落地页体验两方面提升质量度。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 6,
+          "minutes": 45,
+          "prereqs": [
+            "关键词选择与搜索意图匹配"
+          ]
+        },
+        {
+          "chapter": "第3章 社交媒体与内容营销",
+          "title": "内容选题与平台调性匹配",
+          "summary": "能按平台用户特征调整内容选题与表达方式，并判断同一内容跨平台直接搬运失效的原因。",
+          "importance": 2,
+          "difficulty": 1,
+          "weight": 5,
+          "minutes": 30,
+          "prereqs": []
+        },
+        {
+          "chapter": "第3章 社交媒体与内容营销",
+          "title": "社交传播的裂变机制设计",
+          "summary": "能设计触发用户分享的动机与激励规则，并说明激励过强如何反而带来大量无效注册用户。",
+          "importance": 2,
+          "difficulty": 3,
+          "weight": 6,
+          "minutes": 75,
+          "prereqs": [
+            "内容选题与平台调性匹配"
+          ]
+        },
+        {
+          "chapter": "第4章 电商平台与直播运营",
+          "title": "直播带货的流程与话术节奏",
+          "summary": "能把一场直播拆成引流、讲解、逼单与售后四段，并说明库存与承诺不一致带来的履约风险。",
+          "importance": 2,
+          "difficulty": 1,
+          "weight": 6,
+          "minutes": 25,
+          "prereqs": []
+        },
+        {
+          "chapter": "第4章 电商平台与直播运营",
+          "title": "电商店铺的流量结构与转化优化",
+          "summary": "能区分自然流量、付费流量与活动流量，并从详情页与评价两个方面同时改善店铺的转化率。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 7,
+          "minutes": 50,
+          "prereqs": [
+            "直播带货的流程与话术节奏"
+          ]
+        },
+        {
+          "chapter": "第5章 私域流量与会员运营",
+          "title": "私域流量池的搭建与留存",
+          "summary": "能设计从公域向私域引流的具体路径，并用持续的内容输出与会员权益维持社群活跃与复购。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 6,
+          "minutes": 55,
+          "prereqs": []
+        },
+        {
+          "chapter": "第5章 私域流量与会员运营",
+          "title": "会员等级与权益体系设计",
+          "summary": "能按消费贡献设置会员等级与权益门槛，并判断权益成本是否会侵蚀毛利、拉长回收周期。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 5,
+          "minutes": 25,
+          "prereqs": [
+            "私域流量池的搭建与留存"
+          ]
+        },
+        {
+          "chapter": "第6章 营销自动化与客户旅程",
+          "title": "客户旅程地图与触点识别",
+          "summary": "能画出客户从认知到推荐的完整旅程地图，标出关键触点与情绪低谷，并据此提出改进机会。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 7,
+          "minutes": 50,
+          "prereqs": [
+            "全链路漏斗与转化率拆解"
+          ]
+        },
+        {
+          "chapter": "第6章 营销自动化与客户旅程",
+          "title": "营销自动化规则与触达频次",
+          "summary": "能设置基于用户行为的自动化触达规则，并控制触达频次，避免过度打扰造成取关与屏蔽。",
+          "importance": 1,
+          "difficulty": 2,
+          "weight": 6,
+          "minutes": 55,
+          "prereqs": [
+            "客户旅程地图与触点识别"
+          ]
+        },
+        {
+          "chapter": "第7章 商业智能与数据仓库",
+          "title": "数据仓库分层与指标口径",
+          "summary": "能说明原始层、明细层与汇总层的分工，并解释同一指标在不同层口径不一致造成的后果。",
+          "importance": 2,
+          "difficulty": 3,
+          "weight": 6,
+          "minutes": 65,
+          "prereqs": []
+        },
+        {
+          "chapter": "第7章 商业智能与数据仓库",
+          "title": "报表体系与自助取数",
+          "summary": "能按管理层级设计日报、周报与专题报表，并说明自助取数为什么必须依赖统一的指标字典。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 4,
+          "minutes": 30,
+          "prereqs": [
+            "数据仓库分层与指标口径"
+          ]
+        },
+        {
+          "chapter": "第8章 指标体系与经营分析",
+          "title": "经营分析的归因与拆解方法",
+          "summary": "能用因素拆解与对比分析定位指标波动的来源，区分结构性变化与短期扰动，给出归因结论。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 8,
+          "minutes": 75,
+          "prereqs": [
+            "报表体系与自助取数"
+          ]
+        },
+        {
+          "chapter": "第9章 营销预算分配与效果评估",
+          "title": "营销预算分配与投入产出评估",
+          "summary": "能按边际回报分配各渠道预算，并用增量视角评估投放回报，而不只看平台后台归因的数字。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 8,
+          "minutes": 65,
+          "prereqs": [
+            "经营分析的归因与拆解方法"
+          ]
+        }
+      ]
+    }
+  ]
+}

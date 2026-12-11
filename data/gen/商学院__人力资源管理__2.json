@@ -1,0 +1,937 @@
+{
+  "college": "商学院",
+  "major": "人力资源管理",
+  "batch": 2,
+  "courses": [
+    {
+      "name": "组织设计与工作分析",
+      "points": [
+        {
+          "chapter": "第1章 组织设计的基本问题",
+          "title": "组织设计的任务与原则",
+          "summary": "能说明组织设计需要完成的部门划分、层级确定与权限配置任务，判断方案是否遵循分工协作原则。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 6.1,
+          "minutes": 65,
+          "prereqs": []
+        },
+        {
+          "chapter": "第1章 组织设计的基本问题",
+          "title": "专业化与部门化的权衡",
+          "summary": "能说明专业化提高效率与增加协调成本之间的矛盾，判断部门划分依据对协作与响应速度的影响。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 4.5,
+          "minutes": 55,
+          "prereqs": [
+            "组织设计的任务与原则"
+          ]
+        },
+        {
+          "chapter": "第1章 组织设计的基本问题",
+          "title": "管理幅度的影响因素",
+          "summary": "能从任务相似性、下属成熟程度与沟通条件判断合理的管理幅度，说明幅度变化对层级数量的影响。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 4.5,
+          "minutes": 55,
+          "prereqs": [
+            "组织设计的任务与原则"
+          ]
+        },
+        {
+          "chapter": "第2章 组织结构的基本形式",
+          "title": "直线职能制的结构与缺陷",
+          "summary": "能说明直线指挥与职能参谋并存的权力关系，判断多头指挥与协调不畅问题在实际运行中的原因。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 6.1,
+          "minutes": 65,
+          "prereqs": []
+        },
+        {
+          "chapter": "第2章 组织结构的基本形式",
+          "title": "事业部制的划分与核算",
+          "summary": "能说明按产品或地区划分事业部并实行独立核算所需的条件，判断总部与事业部之间权限划分是否合理。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 6.7,
+          "minutes": 100,
+          "prereqs": [
+            "直线职能制的结构与缺陷"
+          ]
+        },
+        {
+          "chapter": "第2章 组织结构的基本形式",
+          "title": "矩阵制的双重汇报关系",
+          "summary": "能说明项目与职能两条指挥线并存带来的资源共用与责任冲突，判断矩阵制的适用与不适用情形。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 6.7,
+          "minutes": 100,
+          "prereqs": [
+            "事业部制的划分与核算"
+          ]
+        },
+        {
+          "chapter": "第2章 组织结构的基本形式",
+          "title": "网络型组织的边界特征",
+          "summary": "能说明以保留核心能力、将非核心业务外包协作为特征的组织形态，判断其控制与协调上的难点。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 3,
+          "minutes": 25,
+          "prereqs": [
+            "事业部制的划分与核算"
+          ]
+        },
+        {
+          "chapter": "第3章 组织设计的权变因素",
+          "title": "环境不确定性对结构的影响",
+          "summary": "能说明环境复杂程度与变动程度提高时结构趋于分权与灵活，判断机械式与有机式结构的适用差别。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 6.1,
+          "minutes": 65,
+          "prereqs": []
+        },
+        {
+          "chapter": "第3章 组织设计的权变因素",
+          "title": "技术条件与结构选择",
+          "summary": "能从任务的可分析性与例外情况的多少判断结构应偏规范还是偏灵活，并说明这样判断的理由。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 4.5,
+          "minutes": 55,
+          "prereqs": [
+            "环境不确定性对结构的影响"
+          ]
+        },
+        {
+          "chapter": "第3章 组织设计的权变因素",
+          "title": "组织规模与规范化程度",
+          "summary": "能说明组织规模扩大带来规范化与分权压力，判断科层化程度过高造成的反应迟缓与沟通失真。",
+          "importance": 2,
+          "difficulty": 3,
+          "weight": 5,
+          "minutes": 85,
+          "prereqs": [
+            "环境不确定性对结构的影响"
+          ]
+        },
+        {
+          "chapter": "第3章 组织设计的权变因素",
+          "title": "组织生命周期与结构演变",
+          "summary": "能按创业、集体化、规范化与精细化阶段描述结构演变，判断组织当前阶段面临的主要管理危机。",
+          "importance": 2,
+          "difficulty": 3,
+          "weight": 5,
+          "minutes": 85,
+          "prereqs": [
+            "组织规模与规范化程度"
+          ]
+        },
+        {
+          "chapter": "第4章 工作分析的性质与程序",
+          "title": "工作分析在管理中的用途",
+          "summary": "能说明工作分析结果在招聘、培训、考核与薪酬上的具体用途，判断缺少分析基础带来的管理后果。",
+          "importance": 2,
+          "difficulty": 1,
+          "weight": 4.5,
+          "minutes": 30,
+          "prereqs": []
+        },
+        {
+          "chapter": "第4章 工作分析的性质与程序",
+          "title": "工作分析的实施程序",
+          "summary": "能按准备、信息收集、分析整理与结果应用的顺序组织工作分析，指出各阶段应有的输出成果。",
+          "importance": 3,
+          "difficulty": 1,
+          "weight": 6.1,
+          "minutes": 35,
+          "prereqs": []
+        },
+        {
+          "chapter": "第5章 工作分析的方法",
+          "title": "访谈法的实施要点",
+          "summary": "能说明访谈对象选择、提纲设计与信息核对三方面的要点，判断访谈结果失真的常见原因。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 3,
+          "minutes": 25,
+          "prereqs": [
+            "工作分析的实施程序"
+          ]
+        },
+        {
+          "chapter": "第5章 工作分析的方法",
+          "title": "问卷法的设计与回收质量",
+          "summary": "能判断问卷题项是否覆盖任务、职责与任职要求，说明回收率偏低与填答偏差对结论的影响。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 4.5,
+          "minutes": 55,
+          "prereqs": [
+            "工作分析的实施程序"
+          ]
+        },
+        {
+          "chapter": "第5章 工作分析的方法",
+          "title": "关键事件法的记录要求",
+          "summary": "能说明如何记录具体行为及其结果以区分有效与无效绩效，判断记录是否具备可核查与可比较性。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 3,
+          "minutes": 25,
+          "prereqs": [
+            "工作分析的实施程序"
+          ]
+        },
+        {
+          "chapter": "第6章 工作说明书的编写",
+          "title": "工作说明书的编写规范",
+          "summary": "能按职责条目化、动词开头与表述可衡量的要求编写工作描述，判断条款含糊或职责重叠的问题。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 6,
+          "minutes": 65,
+          "prereqs": []
+        },
+        {
+          "chapter": "第6章 工作说明书的编写",
+          "title": "任职资格条件的写法",
+          "summary": "能区分知识、技能、经验与素质四类任职要求，判断资格条件是否与岗位职责逐条相互对应。",
+          "importance": 1,
+          "difficulty": 2,
+          "weight": 3,
+          "minutes": 45,
+          "prereqs": [
+            "工作说明书的编写规范"
+          ]
+        },
+        {
+          "chapter": "第7章 工作设计与工作再设计",
+          "title": "工作丰富化与工作扩大化",
+          "summary": "能区分横向增加任务数量与纵向增加自主性的差别，判断再设计措施能否真正提升内在动机。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 6.7,
+          "minutes": 100,
+          "prereqs": [
+            "任职资格条件的写法"
+          ]
+        },
+        {
+          "chapter": "第7章 工作设计与工作再设计",
+          "title": "工作特征模型的核心维度",
+          "summary": "能说明技能多样性、任务完整性与自主性等核心维度如何影响工作意义感、责任感受与结果认知。",
+          "importance": 2,
+          "difficulty": 3,
+          "weight": 5,
+          "minutes": 85,
+          "prereqs": [
+            "工作丰富化与工作扩大化"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "招聘与人才测评",
+      "points": [
+        {
+          "chapter": "第1章 招聘概述与流程",
+          "title": "招聘与甄选的区别",
+          "summary": "能区分吸引候选人进入组织与判断候选人是否合适两类活动，说明二者在目标与评价标准上的差异。",
+          "importance": 2,
+          "difficulty": 1,
+          "weight": 4.5,
+          "minutes": 30,
+          "prereqs": []
+        },
+        {
+          "chapter": "第1章 招聘概述与流程",
+          "title": "招聘流程的关键环节",
+          "summary": "能按需求确认、计划制定、招募实施、甄选评价与录用安置梳理流程，判断环节缺失带来的后果。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 6,
+          "minutes": 65,
+          "prereqs": [
+            "招聘与甄选的区别"
+          ]
+        },
+        {
+          "chapter": "第1章 招聘概述与流程",
+          "title": "招聘工作的成本与效果",
+          "summary": "能从单位招聘成本、到岗情况与留存情况评价招聘效果，判断各项指标之间存在的取舍关系。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 4.5,
+          "minutes": 55,
+          "prereqs": [
+            "招聘流程的关键环节"
+          ]
+        },
+        {
+          "chapter": "第2章 招聘计划与渠道",
+          "title": "招聘需求的分析依据",
+          "summary": "能依据岗位空缺、业务扩张与人员流动确定需求的数量与结构，判断一项招聘需求是否经审批成立。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 6,
+          "minutes": 65,
+          "prereqs": []
+        },
+        {
+          "chapter": "第2章 招聘计划与渠道",
+          "title": "内部招聘的优势与局限",
+          "summary": "能说明内部晋升在激励效果与熟悉度上的优势，以及近亲繁殖与岗位空缺连锁填补带来的问题。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 6,
+          "minutes": 65,
+          "prereqs": [
+            "招聘需求的分析依据"
+          ]
+        },
+        {
+          "chapter": "第2章 招聘计划与渠道",
+          "title": "外部招聘渠道的适配",
+          "summary": "能比较校园、社会、网络与猎头渠道在不同层级、招聘速度与成本上的适配差别并作出选择。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 6,
+          "minutes": 65,
+          "prereqs": [
+            "招聘需求的分析依据"
+          ]
+        },
+        {
+          "chapter": "第2章 招聘计划与渠道",
+          "title": "招聘广告的信息设计",
+          "summary": "能判断招聘广告是否清楚说明岗位职责、任职要求与应聘方式，说明信息失真带来的筛选成本。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 3,
+          "minutes": 25,
+          "prereqs": []
+        },
+        {
+          "chapter": "第3章 人员甄选的技术基础",
+          "title": "效度与信度的含义",
+          "summary": "能说明测评结果的一致性与准确性两类要求，判断某项工具结果波动或系统性偏离的可能原因。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 6,
+          "minutes": 65,
+          "prereqs": []
+        },
+        {
+          "chapter": "第3章 人员甄选的技术基础",
+          "title": "效标的选取与衡量",
+          "summary": "能选择工作绩效或培训成绩作为参照标准，判断效标本身是否可靠以及测量方式带来的局限。",
+          "importance": 2,
+          "difficulty": 3,
+          "weight": 4.9,
+          "minutes": 85,
+          "prereqs": [
+            "效度与信度的含义"
+          ]
+        },
+        {
+          "chapter": "第3章 人员甄选的技术基础",
+          "title": "测评指标体系的构建",
+          "summary": "能由岗位胜任要求分解出可观察的测评要素与评分等级，判断要素之间是否重叠或存在遗漏。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 6.6,
+          "minutes": 100,
+          "prereqs": []
+        },
+        {
+          "chapter": "第4章 面试技术",
+          "title": "结构化面试的题目设计",
+          "summary": "能依据测评要素设计行为性问题与追问，判断题目是否指向可核实的具体行为而非笼统评价。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 6,
+          "minutes": 65,
+          "prereqs": [
+            "测评指标体系的构建"
+          ]
+        },
+        {
+          "chapter": "第4章 面试技术",
+          "title": "行为性面试的追问技巧",
+          "summary": "能围绕情境、任务、行动与结果逐层追问细节，判断回答中含糊其辞或一味归因于外部的部分。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 6.6,
+          "minutes": 100,
+          "prereqs": [
+            "结构化面试的题目设计"
+          ]
+        },
+        {
+          "chapter": "第4章 面试技术",
+          "title": "面试评分的尺度统一",
+          "summary": "能通过统一评分表与评分说明减少考官之间的宽严差异，判断评分结果离散过大的可能原因。",
+          "importance": 2,
+          "difficulty": 1,
+          "weight": 4.5,
+          "minutes": 30,
+          "prereqs": [
+            "行为性面试的追问技巧"
+          ]
+        },
+        {
+          "chapter": "第5章 心理测验与评价中心",
+          "title": "能力测验的题型与用途",
+          "summary": "能区分言语、数量与逻辑推理测验各自测量的内容，判断其对特定岗位要求的预测价值大小。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 4.5,
+          "minutes": 55,
+          "prereqs": []
+        },
+        {
+          "chapter": "第5章 心理测验与评价中心",
+          "title": "人格测验在甄选中的界限",
+          "summary": "能说明自陈量表存在的作答倾向问题，判断把人格测验结果直接作为淘汰依据时可能承担的风险。",
+          "importance": 1,
+          "difficulty": 2,
+          "weight": 3,
+          "minutes": 45,
+          "prereqs": [
+            "能力测验的题型与用途"
+          ]
+        },
+        {
+          "chapter": "第5章 心理测验与评价中心",
+          "title": "无领导小组讨论的观察要点",
+          "summary": "能从发言质量、角色承担与推动讨论的行为观察候选人表现，判断评价者应避免的印象干扰。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 6.6,
+          "minutes": 100,
+          "prereqs": []
+        },
+        {
+          "chapter": "第5章 心理测验与评价中心",
+          "title": "公文筐测验的设计",
+          "summary": "能按岗位日常文书情境设计任务并规定处理时限，判断测验对计划、授权与应急判断能力的测查效度。",
+          "importance": 1,
+          "difficulty": 3,
+          "weight": 3.3,
+          "minutes": 70,
+          "prereqs": [
+            "无领导小组讨论的观察要点"
+          ]
+        },
+        {
+          "chapter": "第6章 录用决策与入职管理",
+          "title": "录用决策的综合权衡",
+          "summary": "能汇总各环节测评结果并按岗位关键要素加权判断，说明设置否决项与安排备选人选的依据。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 4.5,
+          "minutes": 55,
+          "prereqs": []
+        },
+        {
+          "chapter": "第6章 录用决策与入职管理",
+          "title": "录用通知与入职引导",
+          "summary": "能说明录用条件、报到安排与试用期约定的沟通要点，判断入职引导缺失带来的早期流失风险。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 3,
+          "minutes": 25,
+          "prereqs": [
+            "录用决策的综合权衡"
+          ]
+        },
+        {
+          "chapter": "第6章 录用决策与入职管理",
+          "title": "招聘效果的回溯评估",
+          "summary": "能通过试用期表现与留存情况回溯测评工具的有效性，判断甄选流程中需要改进的具体环节。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 4.5,
+          "minutes": 55,
+          "prereqs": [
+            "录用通知与入职引导"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "培训与人力资源开发",
+      "points": [
+        {
+          "chapter": "第1章 培训与开发概述",
+          "title": "培训与开发的区别与联系",
+          "summary": "能区分以当前岗位技能为目标的培训与面向长期能力的开发，判断一项活动究竟属于哪一类。",
+          "importance": 2,
+          "difficulty": 1,
+          "weight": 4.7,
+          "minutes": 30,
+          "prereqs": []
+        },
+        {
+          "chapter": "第1章 培训与开发概述",
+          "title": "培训在人力资源管理中的作用",
+          "summary": "能说明培训对绩效改进、员工留任与组织能力的贡献路径，判断投入长期不足可能带来的后果。",
+          "importance": 2,
+          "difficulty": 1,
+          "weight": 4.7,
+          "minutes": 30,
+          "prereqs": [
+            "培训与开发的区别与联系"
+          ]
+        },
+        {
+          "chapter": "第1章 培训与开发概述",
+          "title": "成人学习的基本特点",
+          "summary": "能说明成人学习重视已有经验、重视实用与重视自主安排的特点，判断培训设计是否与之相适应。",
+          "importance": 1,
+          "difficulty": 2,
+          "weight": 3.1,
+          "minutes": 45,
+          "prereqs": []
+        },
+        {
+          "chapter": "第2章 培训需求分析",
+          "title": "培训需求分析的三层结构",
+          "summary": "能从组织、任务与人员三个层面分析培训需求，判断培训能否解决当前所面对的绩效问题。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 6.2,
+          "minutes": 65,
+          "prereqs": []
+        },
+        {
+          "chapter": "第2章 培训需求分析",
+          "title": "绩效差距与培训需求的区分",
+          "summary": "能判断绩效差距源于知识技能不足还是流程、激励等非培训因素，避免用培训替代管理改进。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 6.8,
+          "minutes": 100,
+          "prereqs": [
+            "培训需求分析的三层结构"
+          ]
+        },
+        {
+          "chapter": "第2章 培训需求分析",
+          "title": "需求信息的收集方法",
+          "summary": "能比较问卷、访谈、观察与绩效记录在需求分析中的适用条件，判断各类信息可能存在的偏差。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 4.7,
+          "minutes": 55,
+          "prereqs": [
+            "培训需求分析的三层结构"
+          ]
+        },
+        {
+          "chapter": "第3章 培训计划与项目设计",
+          "title": "培训目标的表述要求",
+          "summary": "能用可观察的行为、完成条件与标准来表述培训目标，判断该目标是否便于后续的评估与验收。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 6.2,
+          "minutes": 65,
+          "prereqs": [
+            "绩效差距与培训需求的区分"
+          ]
+        },
+        {
+          "chapter": "第3章 培训计划与项目设计",
+          "title": "培训项目的内容与顺序安排",
+          "summary": "能按由简到繁、由知到行的顺序组织培训内容，判断课时分配与练习环节的安排是否合理可行。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 4.7,
+          "minutes": 55,
+          "prereqs": [
+            "培训目标的表述要求"
+          ]
+        },
+        {
+          "chapter": "第3章 培训计划与项目设计",
+          "title": "内部讲师与外部资源的取舍",
+          "summary": "能从专业深度、成本与组织熟悉度比较内部讲师与外部资源，判断不同课程类型的选择倾向。",
+          "importance": 1,
+          "difficulty": 2,
+          "weight": 3.1,
+          "minutes": 45,
+          "prereqs": []
+        },
+        {
+          "chapter": "第4章 培训方法与技术",
+          "title": "讲授法的适用与局限",
+          "summary": "能说明讲授法在知识传递效率上的优势与在技能转化上的不足，判断它适用于哪一类课程。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 3.1,
+          "minutes": 25,
+          "prereqs": []
+        },
+        {
+          "chapter": "第4章 培训方法与技术",
+          "title": "案例讨论法的组织要点",
+          "summary": "能说明案例选择、问题设计与讨论引导三方面的要点，判断讨论流于空谈或跑题的具体原因。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 4.6,
+          "minutes": 55,
+          "prereqs": [
+            "讲授法的适用与局限"
+          ]
+        },
+        {
+          "chapter": "第4章 培训方法与技术",
+          "title": "角色扮演法的实施条件",
+          "summary": "能说明情境设定、角色说明与反馈环节的要求，判断角色扮演对态度与沟通技能训练的作用。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 4.6,
+          "minutes": 55,
+          "prereqs": [
+            "案例讨论法的组织要点"
+          ]
+        },
+        {
+          "chapter": "第4章 培训方法与技术",
+          "title": "在岗训练与师带徒的安排",
+          "summary": "能说明任务分配、示范指导与进度检查的安排，判断带教关系松散时训练容易失效的原因。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 6.2,
+          "minutes": 65,
+          "prereqs": [
+            "角色扮演法的实施条件"
+          ]
+        },
+        {
+          "chapter": "第4章 培训方法与技术",
+          "title": "电子化学习的课程设计",
+          "summary": "能说明碎片化内容、交互练习与学习跟踪的设计要点，判断自主学习中完成率偏低的成因。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 4.6,
+          "minutes": 55,
+          "prereqs": [
+            "讲授法的适用与局限"
+          ]
+        },
+        {
+          "chapter": "第5章 培训效果评估",
+          "title": "培训效果评估的四个层次",
+          "summary": "能按反应、学习、行为与结果四个层次选择评估指标，判断现有证据能够支持到哪一层的结论。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 6.8,
+          "minutes": 100,
+          "prereqs": []
+        },
+        {
+          "chapter": "第5章 培训效果评估",
+          "title": "评估设计中的对照与前后测",
+          "summary": "能说明设置对照组与前后测对排除干扰因素的作用，判断评估结论在因果解释上的说服力。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 6.8,
+          "minutes": 100,
+          "prereqs": [
+            "培训效果评估的四个层次"
+          ]
+        },
+        {
+          "chapter": "第6章 员工职业生涯管理",
+          "title": "职业生涯阶段与任务",
+          "summary": "能按探索、建立、维持与衰退阶段说明个人任务与组织支持重点，判断阶段错配带来的问题。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 3.1,
+          "minutes": 25,
+          "prereqs": []
+        },
+        {
+          "chapter": "第6章 员工职业生涯管理",
+          "title": "职业发展通道的设计",
+          "summary": "能说明纵向晋升通道与管理、技术双通道的设置逻辑，判断通道堵塞对骨干员工留任的影响。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 4.6,
+          "minutes": 55,
+          "prereqs": [
+            "职业生涯阶段与任务"
+          ]
+        },
+        {
+          "chapter": "第6章 员工职业生涯管理",
+          "title": "继任计划与人才梯队",
+          "summary": "能说明关键岗位继任者识别、培养与评估的安排，判断人才梯队建设中常见的断点与空档。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 6.8,
+          "minutes": 100,
+          "prereqs": [
+            "职业发展通道的设计"
+          ]
+        },
+        {
+          "chapter": "第6章 员工职业生涯管理",
+          "title": "导师制的运行要点",
+          "summary": "能说明导师选配、目标约定与定期沟通三方面的安排，判断指导关系流于形式而失效的原因。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 4.6,
+          "minutes": 55,
+          "prereqs": [
+            "继任计划与人才梯队"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "绩效管理",
+      "points": [
+        {
+          "chapter": "第1章 绩效管理概述",
+          "title": "绩效与绩效管理的含义",
+          "summary": "能区分结果、行为与能力三层绩效含义，说明绩效管理是持续循环的过程而不是一次性考核。",
+          "importance": 2,
+          "difficulty": 1,
+          "weight": 4.6,
+          "minutes": 30,
+          "prereqs": []
+        },
+        {
+          "chapter": "第1章 绩效管理概述",
+          "title": "绩效管理循环的四个环节",
+          "summary": "能按计划、辅导、考核与反馈应用描述绩效管理循环，判断只做考核而缺少辅导带来的后果。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 6.2,
+          "minutes": 65,
+          "prereqs": [
+            "绩效与绩效管理的含义"
+          ]
+        },
+        {
+          "chapter": "第1章 绩效管理概述",
+          "title": "绩效管理体系的构成要素",
+          "summary": "能说明目标、指标、流程与制度四类要素各自的作用，判断体系缺少支撑时出现的执行偏差。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 4.6,
+          "minutes": 55,
+          "prereqs": [
+            "绩效管理循环的四个环节"
+          ]
+        },
+        {
+          "chapter": "第2章 绩效计划与目标设定",
+          "title": "绩效目标的来源与分解",
+          "summary": "能把战略目标逐层分解为部门目标与个人目标，判断分解过程中出现的方向偏离与责任真空。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 6.2,
+          "minutes": 65,
+          "prereqs": [
+            "绩效管理循环的四个环节"
+          ]
+        },
+        {
+          "chapter": "第2章 绩效计划与目标设定",
+          "title": "绩效目标的衡量性检验",
+          "summary": "能判断绩效目标是否具备可衡量、可达成与有时限的特征，并提出修改目标表述的具体方向。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 6.8,
+          "minutes": 100,
+          "prereqs": [
+            "绩效目标的来源与分解"
+          ]
+        },
+        {
+          "chapter": "第2章 绩效计划与目标设定",
+          "title": "绩效计划的双向沟通",
+          "summary": "能说明目标与考核标准需要由上下级共同确认，判断指令式下达导致的认同不足与执行走样。",
+          "importance": 2,
+          "difficulty": 1,
+          "weight": 4.6,
+          "minutes": 30,
+          "prereqs": [
+            "绩效目标的衡量性检验"
+          ]
+        },
+        {
+          "chapter": "第3章 绩效指标与标准设计",
+          "title": "指标与标准的区别",
+          "summary": "能区分考核什么与达到什么程度这两类内容，并判断考核量表把二者混写所造成的评分争议。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 6.1,
+          "minutes": 65,
+          "prereqs": []
+        },
+        {
+          "chapter": "第3章 绩效指标与标准设计",
+          "title": "关键绩效指标的筛选",
+          "summary": "能依据对目标的贡献程度与岗位可控性筛选指标，判断指标过多导致重点模糊与考核失效。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 6.1,
+          "minutes": 65,
+          "prereqs": [
+            "指标与标准的区别"
+          ]
+        },
+        {
+          "chapter": "第3章 绩效指标与标准设计",
+          "title": "指标权重的确定方法",
+          "summary": "能说明按重要性排序与两两比较确定权重的做法，判断权重与实际贡献不符带来的行为扭曲。",
+          "importance": 2,
+          "difficulty": 3,
+          "weight": 5.1,
+          "minutes": 85,
+          "prereqs": [
+            "关键绩效指标的筛选"
+          ]
+        },
+        {
+          "chapter": "第3章 绩效指标与标准设计",
+          "title": "行为锚定等级的设计",
+          "summary": "能为同一考核维度写出不同水平的典型行为描述，判断各等级的锚定描述是否可观察且可区分。",
+          "importance": 1,
+          "difficulty": 3,
+          "weight": 3.4,
+          "minutes": 70,
+          "prereqs": [
+            "指标与标准的区别"
+          ]
+        },
+        {
+          "chapter": "第4章 绩效辅导与过程管理",
+          "title": "持续绩效沟通的方式",
+          "summary": "能说明定期面谈、进度记录与即时反馈的配合使用，判断日常沟通不足造成的期末评价争议。",
+          "importance": 2,
+          "difficulty": 1,
+          "weight": 4.6,
+          "minutes": 30,
+          "prereqs": [
+            "绩效计划的双向沟通"
+          ]
+        },
+        {
+          "chapter": "第4章 绩效辅导与过程管理",
+          "title": "绩效数据的收集与记录",
+          "summary": "能确定绩效数据的来源、采集频率与记录责任人，判断证据不足时评价结论的可靠程度与争议风险。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 4.6,
+          "minutes": 55,
+          "prereqs": [
+            "持续绩效沟通的方式"
+          ]
+        },
+        {
+          "chapter": "第4章 绩效辅导与过程管理",
+          "title": "绩效诊断与改进措施",
+          "summary": "能从知识、动机、资源与流程四方面诊断绩效差距，判断改进措施与真实原因是否相互对应。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 6.1,
+          "minutes": 65,
+          "prereqs": [
+            "绩效数据的收集与记录"
+          ]
+        },
+        {
+          "chapter": "第5章 绩效考核与评价方法",
+          "title": "等级评定与排序法比较",
+          "summary": "能比较量表评定、排序与强制分布的做法差异，判断各方法在团队规模与公平感上的局限。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 4.6,
+          "minutes": 55,
+          "prereqs": []
+        },
+        {
+          "chapter": "第5章 绩效考核与评价方法",
+          "title": "关键事件法的使用",
+          "summary": "能按时间顺序记录有效与无效的关键行为并将其作为评价依据，判断记录不全导致的评价失真。",
+          "importance": 2,
+          "difficulty": 1,
+          "weight": 4.6,
+          "minutes": 30,
+          "prereqs": [
+            "等级评定与排序法比较"
+          ]
+        },
+        {
+          "chapter": "第5章 绩效考核与评价方法",
+          "title": "目标管理考核的要点",
+          "summary": "能说明以目标完成程度评价并与共识目标逐一对照的要点，判断目标僵化带来的短期化行为。",
+          "importance": 1,
+          "difficulty": 2,
+          "weight": 3.1,
+          "minutes": 45,
+          "prereqs": [
+            "等级评定与排序法比较"
+          ]
+        },
+        {
+          "chapter": "第5章 绩效考核与评价方法",
+          "title": "全方位多源反馈的实施",
+          "summary": "能说明上级、同级、下级与自评四类信息源的组合方式，判断匿名性与评分动机对结果的影响。",
+          "importance": 1,
+          "difficulty": 3,
+          "weight": 3.4,
+          "minutes": 70,
+          "prereqs": [
+            "等级评定与排序法比较"
+          ]
+        },
+        {
+          "chapter": "第6章 绩效反馈与面谈",
+          "title": "绩效面谈的准备与结构",
+          "summary": "能按事实准备、共识回顾、差距分析与改进约定组织面谈，判断面谈变成单向批评的原因。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 6.1,
+          "minutes": 65,
+          "prereqs": []
+        },
+        {
+          "chapter": "第6章 绩效反馈与面谈",
+          "title": "考核结果异议的处理",
+          "summary": "能说明申诉渠道、复核程序与证据要求三方面的安排，判断处理不及时对员工信任造成的损失。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 3.1,
+          "minutes": 25,
+          "prereqs": [
+            "绩效面谈的准备与结构"
+          ]
+        },
+        {
+          "chapter": "第7章 考核结果的应用",
+          "title": "考核结果在薪酬与晋升的应用",
+          "summary": "能说明考核结果与奖金、调薪、晋升和培训之间的挂钩方式，判断应用单一造成的导向偏差。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 6.1,
+          "minutes": 65,
+          "prereqs": [
+            "考核结果异议的处理"
+          ]
+        }
+      ]
+    }
+  ]
+}

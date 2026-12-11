@@ -1,0 +1,897 @@
+{
+  "college": "生命科学学院",
+  "major": "新能源材料与器件",
+  "batch": 2,
+  "courses": [
+    {
+      "name": "材料现代分析方法",
+      "points": [
+        {
+          "chapter": "第1章 X射线衍射分析",
+          "title": "X射线的产生与连续谱",
+          "summary": "能说明X射线管产生的连续谱与特征谱的成因，判断管电压与管电流改变时谱线强度的变化，并能判断靶材选择对特征谱强度的影响。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 2.8,
+          "minutes": 30,
+          "prereqs": []
+        },
+        {
+          "chapter": "第1章 X射线衍射分析",
+          "title": "布拉格方程与衍射条件",
+          "summary": "能用布拉格方程判断给定晶面能否产生衍射，说明波长与晶面间距对衍射角范围的限制，并能确定衍射仪的扫描角度范围。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 8.7,
+          "minutes": 85,
+          "prereqs": []
+        },
+        {
+          "chapter": "第1章 X射线衍射分析",
+          "title": "立方晶系的衍射指数标定",
+          "summary": "能由衍射峰位置算出晶面间距并标定衍射指数，判断点阵类型与系统消光规律，并能由消光规律判定未知物相的点阵。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 8.2,
+          "minutes": 85,
+          "prereqs": [
+            "布拉格方程与衍射条件"
+          ]
+        },
+        {
+          "chapter": "第1章 X射线衍射分析",
+          "title": "谢乐公式与晶粒尺寸估算",
+          "summary": "能用谢乐公式由衍射峰宽估算晶粒尺寸，判断仪器宽化与微观应变宽化的分辨方法，并能判断细晶宽化与应变宽化的区分依据。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 7.2,
+          "minutes": 75,
+          "prereqs": [
+            "布拉格方程与衍射条件"
+          ]
+        },
+        {
+          "chapter": "第1章 X射线衍射分析",
+          "title": "物相定性分析的比对步骤",
+          "summary": "能按三强峰比对标准卡片完成物相定性，判断混合物相中重叠峰的归属与误判风险，并能说明重叠峰剥离的处理思路。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 6.7,
+          "minutes": 60,
+          "prereqs": [
+            "立方晶系的衍射指数标定"
+          ]
+        },
+        {
+          "chapter": "第2章 电子显微分析",
+          "title": "电子束与样品的相互作用体积",
+          "summary": "能说明背散射电子、二次电子与特征X射线的出射深度差别，判断信号来源区域的大小，并能由加速电压估算相互作用体积。",
+          "importance": 1,
+          "difficulty": 2,
+          "weight": 3.3,
+          "minutes": 40,
+          "prereqs": []
+        },
+        {
+          "chapter": "第2章 电子显微分析",
+          "title": "扫描电镜的成像衬度来源",
+          "summary": "能说明二次电子与背散射电子的成像衬度来源，判断形貌衬度与成分衬度的区别，并能由衬度差异识别样品的组成偏析。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 6.2,
+          "minutes": 60,
+          "prereqs": [
+            "电子束与样品的相互作用体积"
+          ]
+        },
+        {
+          "chapter": "第2章 电子显微分析",
+          "title": "能谱的成分定量分析",
+          "summary": "能由能谱峰位与峰面积判断元素种类与相对含量，说明定量结果的误差来源与修正方法，并能判断轻元素分析偏差的成因。",
+          "importance": 2,
+          "difficulty": 3,
+          "weight": 5.2,
+          "minutes": 70,
+          "prereqs": [
+            "扫描电镜的成像衬度来源"
+          ]
+        },
+        {
+          "chapter": "第2章 电子显微分析",
+          "title": "透射电镜的样品减薄制备",
+          "summary": "能说明离子减薄与电解双喷的适用对象，判断样品过厚造成的成像模糊与假象，并能判断制样损伤引入的假象。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 2.3,
+          "minutes": 30,
+          "prereqs": []
+        },
+        {
+          "chapter": "第2章 电子显微分析",
+          "title": "电子衍射花样的标定",
+          "summary": "能由选区电子衍射花样算出晶面间距与夹角，判断衍射斑点的指数归属与孪晶特征，并能区分单晶、多晶与孪晶花样。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 7.7,
+          "minutes": 90,
+          "prereqs": [
+            "透射电镜的样品减薄制备"
+          ]
+        },
+        {
+          "chapter": "第2章 电子显微分析",
+          "title": "高分辨像与晶格条纹判读",
+          "summary": "能由晶格条纹间距与方向判断晶面指数与取向关系，说明欠焦量对衬度反转的影响，并能由条纹错位识别界面缺陷。",
+          "importance": 2,
+          "difficulty": 3,
+          "weight": 4.7,
+          "minutes": 70,
+          "prereqs": [
+            "电子衍射花样的标定"
+          ]
+        },
+        {
+          "chapter": "第3章 电子能谱分析",
+          "title": "XPS的结合能位移判读",
+          "summary": "能由结合能位移判断元素的化学价态与配位环境，说明荷电校正与参考碳峰的用法，并能排除荷电效应与污染峰的干扰。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 6.7,
+          "minutes": 60,
+          "prereqs": []
+        },
+        {
+          "chapter": "第3章 电子能谱分析",
+          "title": "俄歇电子能谱的定性分析",
+          "summary": "能由俄歇峰的能量与形状判断轻元素的存在，说明俄歇与XPS在表面分析中的分工，并能判断表面偏析与污染的程度。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 2.3,
+          "minutes": 35,
+          "prereqs": [
+            "XPS的结合能位移判读"
+          ]
+        },
+        {
+          "chapter": "第3章 电子能谱分析",
+          "title": "深度剖析与溅射刻蚀",
+          "summary": "能由溅射时间与溅射速率估算剖析深度，判断择优溅射与混合效应对成分分布的失真，并能判断界面互扩散造成的展宽。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 4.3,
+          "minutes": 50,
+          "prereqs": [
+            "XPS的结合能位移判读"
+          ]
+        },
+        {
+          "chapter": "第4章 光谱分析",
+          "title": "红外光谱的基团归属",
+          "summary": "能由特征吸收峰的位置与形状判断官能团种类，说明氢键与共轭效应对峰位的移动，并能由峰形变化判断氢键强弱。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 4.7,
+          "minutes": 55,
+          "prereqs": []
+        },
+        {
+          "chapter": "第4章 光谱分析",
+          "title": "拉曼光谱的选律与偏振",
+          "summary": "能用选律判断振动模式是否拉曼活性，说明偏振配置对晶体取向信息的提取作用，并能由峰位移动判断残余应力状态。",
+          "importance": 2,
+          "difficulty": 3,
+          "weight": 4.3,
+          "minutes": 65,
+          "prereqs": [
+            "红外光谱的基团归属"
+          ]
+        },
+        {
+          "chapter": "第4章 光谱分析",
+          "title": "原子吸收的定量关系",
+          "summary": "能由标准曲线与灵敏度判断基体干扰程度，说明火焰与石墨炉原子化的适用浓度范围，并能判断化学干扰与电离干扰的消除。",
+          "importance": 1,
+          "difficulty": 2,
+          "weight": 3.8,
+          "minutes": 45,
+          "prereqs": []
+        },
+        {
+          "chapter": "第5章 热分析",
+          "title": "热重曲线的失重阶段判读",
+          "summary": "能按失重台阶与微分曲线划分反应阶段，判断吸附水、结晶水与分解反应的温度区间，并能由残重推算各阶段的组成变化。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 4.8,
+          "minutes": 50,
+          "prereqs": []
+        },
+        {
+          "chapter": "第5章 热分析",
+          "title": "差热与差示扫描量热的区别",
+          "summary": "能区分差热分析与差示扫描量热的测量量，判断吸热峰与放热峰对应的物理化学过程，并能由峰面积估算反应的热效应。",
+          "importance": 2,
+          "difficulty": 1,
+          "weight": 4.3,
+          "minutes": 35,
+          "prereqs": [
+            "热重曲线的失重阶段判读"
+          ]
+        },
+        {
+          "chapter": "第5章 热分析",
+          "title": "升温速率与气氛的影响",
+          "summary": "能说明升温速率对特征温度滞后与分辨率的影响，判断氧化性与惰性气氛下曲线的差别，并能据此选择合适的热分析条件。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 1.8,
+          "minutes": 25,
+          "prereqs": [
+            "差热与差示扫描量热的区别"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "新能源材料",
+      "points": [
+        {
+          "chapter": "第1章 能源转换与储存基础",
+          "title": "储能方式与能量密度比较",
+          "summary": "能比较不同储能方式的质量能量密度与功率密度，判断应用场景对材料性能的取舍依据，并能据此选择适合的储能技术路线。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5,
+          "minutes": 50,
+          "prereqs": []
+        },
+        {
+          "chapter": "第1章 能源转换与储存基础",
+          "title": "电解液的电化学窗口",
+          "summary": "能判断电解液在正负极表面的稳定窗口，说明界面膜对循环稳定性的影响与破坏方式，并能判断高电压正极的匹配难度。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 4.5,
+          "minutes": 55,
+          "prereqs": []
+        },
+        {
+          "chapter": "第2章 锂离子电池材料",
+          "title": "层状正极的容量发挥机理",
+          "summary": "能说明层状正极中锂脱嵌与过渡金属变价的关系，判断容量发挥与结构稳定性的矛盾，并能说明阳离子混排对容量的影响。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 9.4,
+          "minutes": 85,
+          "prereqs": []
+        },
+        {
+          "chapter": "第2章 锂离子电池材料",
+          "title": "橄榄石型正极的结构特点",
+          "summary": "能说明橄榄石型结构的一维锂通道与强共价键，判断其倍率偏低与热稳定性优良的来源，并能判断碳包覆与纳米化的作用。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 6.5,
+          "minutes": 65,
+          "prereqs": []
+        },
+        {
+          "chapter": "第2章 锂离子电池材料",
+          "title": "尖晶石型正极的电压平台",
+          "summary": "能说明尖晶石型正极三维通道与电压平台的关系，判断高温容量衰减与锰溶解的成因，并能说明高电压电解液的匹配要求。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 3.5,
+          "minutes": 30,
+          "prereqs": [
+            "层状正极的容量发挥机理"
+          ]
+        },
+        {
+          "chapter": "第2章 锂离子电池材料",
+          "title": "石墨负极的嵌锂机制",
+          "summary": "能说明石墨的层间嵌锂阶段与理论容量来源，判断首次效率损失与界面膜形成的关系，并能判断快充能力受到的扩散限制。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 8.9,
+          "minutes": 80,
+          "prereqs": []
+        },
+        {
+          "chapter": "第2章 锂离子电池材料",
+          "title": "硅基负极的膨胀与失效",
+          "summary": "能说明硅嵌锂时的体积膨胀与颗粒粉化机理，判断复合化与预锂化对循环寿命的作用，并能判断粘结剂与孔隙设计的作用。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 6.3,
+          "minutes": 60,
+          "prereqs": [
+            "石墨负极的嵌锂机制"
+          ]
+        },
+        {
+          "chapter": "第2章 锂离子电池材料",
+          "title": "电解液的组成与成膜添加剂",
+          "summary": "能说明溶剂、锂盐与添加剂的分工，判断成膜添加剂对界面稳定与低温性能的影响，并能判断高低温性能的调节方向。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5,
+          "minutes": 55,
+          "prereqs": [
+            "电解液的电化学窗口"
+          ]
+        },
+        {
+          "chapter": "第2章 锂离子电池材料",
+          "title": "隔膜的关键性能要求",
+          "summary": "能说明隔膜在孔隙率、闭孔温度与机械强度上的要求，判断穿刺与热收缩引发的风险，并能判断陶瓷涂覆对热稳定的改善。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 2.5,
+          "minutes": 25,
+          "prereqs": []
+        },
+        {
+          "chapter": "第3章 燃料电池材料",
+          "title": "质子交换膜的传导机理",
+          "summary": "能说明磺酸基团与水通道的质子传导机理，判断含水量与温度对电导率的影响，并能判断低湿度下电导率下降的原因。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 6,
+          "minutes": 60,
+          "prereqs": []
+        },
+        {
+          "chapter": "第3章 燃料电池材料",
+          "title": "催化剂的铂载量与利用率",
+          "summary": "能由铂的比表面积与载量判断催化层利用率，说明低铂化对传质与耐久性的影响，并能判断传质极化对性能的限制。",
+          "importance": 1,
+          "difficulty": 3,
+          "weight": 3,
+          "minutes": 70,
+          "prereqs": [
+            "质子交换膜的传导机理"
+          ]
+        },
+        {
+          "chapter": "第3章 燃料电池材料",
+          "title": "双极板材料的耐蚀要求",
+          "summary": "能说明双极板在导电、耐蚀与气密上的矛盾，判断金属板与石墨板各自适用的工况，并能判断涂层对接触电阻的影响。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 2.5,
+          "minutes": 25,
+          "prereqs": []
+        },
+        {
+          "chapter": "第4章 太阳能电池材料",
+          "title": "硅基电池的掺杂与结区",
+          "summary": "能说明掺杂形成的结区对光生载流子的分离作用，判断结深与少子寿命的匹配关系，并能判断前场与背场的作用差别。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 7.3,
+          "minutes": 60,
+          "prereqs": []
+        },
+        {
+          "chapter": "第4章 太阳能电池材料",
+          "title": "钙钛矿材料的带隙调节",
+          "summary": "能说明带隙随卤素组成调节的规律，判断单结与叠层器件对吸收层带隙的选择要求，并能判断容忍因子对结构稳定性的约束。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 8.3,
+          "minutes": 80,
+          "prereqs": [
+            "硅基电池的掺杂与结区"
+          ]
+        },
+        {
+          "chapter": "第4章 太阳能电池材料",
+          "title": "薄膜电池的吸收层选择",
+          "summary": "能说明吸收层对带隙与吸收系数的要求，判断直接带隙材料在薄膜电池中的优势，并能判断缓冲层对界面复合的抑制。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 4.5,
+          "minutes": 55,
+          "prereqs": []
+        },
+        {
+          "chapter": "第5章 储氢材料",
+          "title": "储氢合金的吸放氢平台",
+          "summary": "能读出储氢合金的吸放氢平台压力与滞后，判断温度与合金组成对平台与容量的影响，并能判断滞后与活化难易的成因。",
+          "importance": 2,
+          "difficulty": 3,
+          "weight": 5,
+          "minutes": 70,
+          "prereqs": []
+        },
+        {
+          "chapter": "第5章 储氢材料",
+          "title": "物理吸附储氢的孔结构",
+          "summary": "能说明比表面积与孔径对物理吸附储氢量的影响，判断低温吸附路线的适用条件，并能判断吸附热与放氢温度的关系。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 2.5,
+          "minutes": 30,
+          "prereqs": [
+            "储氢合金的吸放氢平台"
+          ]
+        },
+        {
+          "chapter": "第6章 超级电容器与热电材料",
+          "title": "双电层与赝电容的区分",
+          "summary": "能由充放电曲线的形状区分双电层电容与赝电容，判断材料改性对倍率与循环的影响，并能判断电位窗口对能量密度的影响。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 6.8,
+          "minutes": 55,
+          "prereqs": []
+        },
+        {
+          "chapter": "第6章 超级电容器与热电材料",
+          "title": "热电优值与材料调控",
+          "summary": "能说明热电优值与塞贝克系数、电导率、热导率的关系，判断载流子浓度调控的取舍，并能判断能带简并与共振能级的作用。",
+          "importance": 1,
+          "difficulty": 3,
+          "weight": 2.5,
+          "minutes": 65,
+          "prereqs": [
+            "双电层与赝电容的区分"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "锂离子电池工艺与技术",
+      "points": [
+        {
+          "chapter": "第1章 工作原理与电池结构",
+          "title": "充放电过程的嵌锂与脱锂",
+          "summary": "能写出正负极的嵌锂反应与电池总反应，判断充电时锂离子的迁移方向与外电路电子流向。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 7.2,
+          "minutes": 60,
+          "prereqs": []
+        },
+        {
+          "chapter": "第1章 工作原理与电池结构",
+          "title": "比容量与库仑效率的计算",
+          "summary": "能由充放电曲线算出比容量与首次库仑效率，判断不可逆容量损失的来源与改进方向，并能判断首效偏低对应的工艺原因。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 6.2,
+          "minutes": 55,
+          "prereqs": [
+            "充放电过程的嵌锂与脱锂"
+          ]
+        },
+        {
+          "chapter": "第1章 工作原理与电池结构",
+          "title": "卷绕与叠片结构的差别",
+          "summary": "能区分卷绕与叠片在空间利用率、内阻与散热上的差别，判断不同应用对结构的取舍，并能判断大容量电芯的结构选择依据。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 2.3,
+          "minutes": 25,
+          "prereqs": []
+        },
+        {
+          "chapter": "第2章 电极浆料与涂布",
+          "title": "浆料的分散与稳定性",
+          "summary": "能判断固含量、粘度与分散剂对颗粒团聚的影响，说明浆料沉降与絮凝的成因与对策，并能判断搅拌顺序与固含量的影响。",
+          "importance": 2,
+          "difficulty": 1,
+          "weight": 5.2,
+          "minutes": 35,
+          "prereqs": []
+        },
+        {
+          "chapter": "第2章 电极浆料与涂布",
+          "title": "粘结剂与导电剂的作用",
+          "summary": "能说明粘结剂与导电剂在电子通路与结构稳定上的分工，判断用量过多或过少的后果，并能判断点状与线状导电剂的差别。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 2.8,
+          "minutes": 40,
+          "prereqs": [
+            "浆料的分散与稳定性"
+          ]
+        },
+        {
+          "chapter": "第2章 电极浆料与涂布",
+          "title": "涂布面密度与厚度控制",
+          "summary": "能由涂布间隙与浆料流量判断面密度，说明面密度偏差对容量一致性与析锂的影响，并能判断边缘偏厚造成的容量分散。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 6.2,
+          "minutes": 55,
+          "prereqs": [
+            "浆料的分散与稳定性"
+          ]
+        },
+        {
+          "chapter": "第2章 电极浆料与涂布",
+          "title": "涂布干燥与极片开裂",
+          "summary": "能说明干燥各阶段的传热传质过程，判断干燥过快导致开裂与粘结剂上浮的成因，并能判断溶剂残留对粘结强度的影响。",
+          "importance": 2,
+          "difficulty": 3,
+          "weight": 4.7,
+          "minutes": 70,
+          "prereqs": [
+            "涂布面密度与厚度控制"
+          ]
+        },
+        {
+          "chapter": "第3章 辊压分切与制片",
+          "title": "辊压压实密度的影响",
+          "summary": "能判断压实密度对颗粒破碎、孔隙率与离子传输的影响，说明过高压实带来的浸润困难，并能判断压实与倍率性能的折中。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 6.2,
+          "minutes": 60,
+          "prereqs": [
+            "涂布干燥与极片开裂"
+          ]
+        },
+        {
+          "chapter": "第3章 辊压分切与制片",
+          "title": "极片分切毛刺的控制",
+          "summary": "能判断分切毛刺的产生原因与危害，说明刀具间隙、张力与磨损对毛刺高度的影响，并能判断毛刺引发内短路的路径。",
+          "importance": 1,
+          "difficulty": 2,
+          "weight": 2.8,
+          "minutes": 40,
+          "prereqs": [
+            "辊压压实密度的影响"
+          ]
+        },
+        {
+          "chapter": "第3章 辊压分切与制片",
+          "title": "极耳焊接的工艺要点",
+          "summary": "能说明极耳焊接的能量与压力匹配，判断虚焊与过焊在接触电阻与外观上的表现，并能判断焊接不良造成的局部发热。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 2.3,
+          "minutes": 30,
+          "prereqs": []
+        },
+        {
+          "chapter": "第4章 电芯装配",
+          "title": "叠片对齐度与极片错位",
+          "summary": "能判断叠片对齐度对容量与安全的影响，说明极片错位导致析锂与内短路的机理，并能判断错位量对安全裕度的消耗。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 4.3,
+          "minutes": 30,
+          "prereqs": []
+        },
+        {
+          "chapter": "第4章 电芯装配",
+          "title": "封装方式与密封可靠性",
+          "summary": "能比较铝塑膜软包与金属壳封装的密封方式，判断封装不良引起鼓胀与漏液的路径，并能判断封边工艺参数对强度的影响。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 4.3,
+          "minutes": 30,
+          "prereqs": [
+            "叠片对齐度与极片错位"
+          ]
+        },
+        {
+          "chapter": "第5章 注液化成与分容",
+          "title": "注液量与浸润时间",
+          "summary": "能由极片孔隙体积估算注液量，判断浸润时间不足对化成质量与容量发挥的影响，并能判断浸润不良造成的容量偏低。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 4.3,
+          "minutes": 50,
+          "prereqs": [
+            "封装方式与密封可靠性"
+          ]
+        },
+        {
+          "chapter": "第5章 注液化成与分容",
+          "title": "化成制度与界面膜形成",
+          "summary": "能说明化成首周的界面膜形成过程，判断化成电流、温度与电压区间对膜质量的影响，并能判断化成产气对界面的破坏。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 7.7,
+          "minutes": 85,
+          "prereqs": [
+            "注液量与浸润时间"
+          ]
+        },
+        {
+          "chapter": "第5章 注液化成与分容",
+          "title": "分容分选的判据与指标",
+          "summary": "能按容量、内阻与自放电对电芯分选，判断分选精度对成组一致性与循环寿命的影响，并能判断自放电筛选的必要性。",
+          "importance": 2,
+          "difficulty": 1,
+          "weight": 4.8,
+          "minutes": 35,
+          "prereqs": [
+            "化成制度与界面膜形成"
+          ]
+        },
+        {
+          "chapter": "第6章 电池测试与失效分析",
+          "title": "循环容量衰减的机理",
+          "summary": "能说明容量衰减的三种机理，判断循环曲线拐点所对应的主导失效模式与验证方法，并能判断加速老化试验的设计要点。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 7.2,
+          "minutes": 80,
+          "prereqs": [
+            "分容分选的判据与指标"
+          ]
+        },
+        {
+          "chapter": "第6章 电池测试与失效分析",
+          "title": "内阻与直流内阻的测量",
+          "summary": "能说明直流内阻与交流内阻的测量差别，判断内阻升高与界面劣化、电解液耗尽的对应，并能判断欧姆极化与浓差极化的占比。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 4.3,
+          "minutes": 50,
+          "prereqs": []
+        },
+        {
+          "chapter": "第6章 电池测试与失效分析",
+          "title": "热失控的诱发与蔓延",
+          "summary": "能说明热失控的诱发链与蔓延路径，判断材料体系与结构设计对整包安全性的影响，并能判断隔膜闭孔对蔓延的延缓作用。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 5.7,
+          "minutes": 55,
+          "prereqs": [
+            "循环容量衰减的机理"
+          ]
+        },
+        {
+          "chapter": "第6章 电池测试与失效分析",
+          "title": "析锂的判定与预防",
+          "summary": "能由充电曲线与拆解特征判断析锂程度，说明低温快充与负极过量不足导致析锂的机理，并能判断负极过量系数的影响。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 7.7,
+          "minutes": 80,
+          "prereqs": [
+            "化成制度与界面膜形成"
+          ]
+        },
+        {
+          "chapter": "第7章 生产环境与安全",
+          "title": "干燥房露点与水分控制",
+          "summary": "能说明露点与水分对电解液分解的影响，判断干燥房环境控制与水分检测的关键环节，并能判断水分超标对循环的破坏。",
+          "importance": 2,
+          "difficulty": 1,
+          "weight": 3.8,
+          "minutes": 35,
+          "prereqs": []
+        }
+      ]
+    },
+    {
+      "name": "太阳能电池原理及技术",
+      "points": [
+        {
+          "chapter": "第1章 太阳辐射与光谱",
+          "title": "太阳光谱与大气质量",
+          "summary": "能说明大气质量对太阳光谱分布的影响，判断标准测试条件下辐照度与光谱的取值依据，并能判断光谱失配对短路电流的影响。",
+          "importance": 2,
+          "difficulty": 1,
+          "weight": 4.1,
+          "minutes": 35,
+          "prereqs": []
+        },
+        {
+          "chapter": "第1章 太阳辐射与光谱",
+          "title": "禁带宽度与吸收截止波长",
+          "summary": "能由禁带宽度算出吸收截止波长，判断材料可吸收的光谱范围与理论转换效率的上限，并能判断带隙过窄造成的电压损失。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 7.5,
+          "minutes": 80,
+          "prereqs": []
+        },
+        {
+          "chapter": "第2章 光吸收与PN结",
+          "title": "光生载流子的产生与复合",
+          "summary": "能说明光生载流子的产生、扩散与复合过程，判断扩散长度与收集概率之间的对应关系，并能判断复合中心对收集效率的削弱。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 8,
+          "minutes": 85,
+          "prereqs": [
+            "禁带宽度与吸收截止波长"
+          ]
+        },
+        {
+          "chapter": "第2章 光吸收与PN结",
+          "title": "PN结内建电场与载流子分离",
+          "summary": "能说明内建电场对电子空穴对的分离作用，判断耗尽区宽度对收集效率与串联电阻的影响。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 6.6,
+          "minutes": 60,
+          "prereqs": [
+            "光生载流子的产生与复合"
+          ]
+        },
+        {
+          "chapter": "第2章 光吸收与PN结",
+          "title": "开路电压与短路电流",
+          "summary": "能由光生电流与暗电流曲线的交点判断开路电压与短路电流，说明二者随温度与光照的变化。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 7,
+          "minutes": 75,
+          "prereqs": [
+            "PN结内建电场与载流子分离"
+          ]
+        },
+        {
+          "chapter": "第2章 光吸收与PN结",
+          "title": "填充因子与转换效率",
+          "summary": "能由电流电压曲线读出填充因子与效率，判断串联电阻与并联电阻对曲线形状的影响，并能判断理想因子对填充因子的限制。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 7,
+          "minutes": 80,
+          "prereqs": [
+            "开路电压与短路电流"
+          ]
+        },
+        {
+          "chapter": "第2章 光吸收与PN结",
+          "title": "暗电流与理想因子",
+          "summary": "能说明暗电流与理想因子的物理含义，判断复合机制改变时曲线拐点与开路电压的移动方向。",
+          "importance": 2,
+          "difficulty": 3,
+          "weight": 4.6,
+          "minutes": 70,
+          "prereqs": [
+            "开路电压与短路电流"
+          ]
+        },
+        {
+          "chapter": "第2章 光吸收与PN结",
+          "title": "量子效率的波长响应",
+          "summary": "能说明外量子效率随波长变化的三个区间，判断表面复合与体复合对短波响应的限制，并能判断减反射与背反射的改进效果。",
+          "importance": 2,
+          "difficulty": 3,
+          "weight": 4.6,
+          "minutes": 65,
+          "prereqs": [
+            "光生载流子的产生与复合"
+          ]
+        },
+        {
+          "chapter": "第3章 晶体硅电池工艺",
+          "title": "硅片的绒面与减反射",
+          "summary": "能说明绒面结构与减反射膜的作用，判断反射率下降对短路电流与外观颜色的贡献，并能判断金字塔尺寸对陷光的影响。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5.1,
+          "minutes": 55,
+          "prereqs": []
+        },
+        {
+          "chapter": "第3章 晶体硅电池工艺",
+          "title": "扩散制结与方块电阻",
+          "summary": "能由方块电阻判断扩散浓度与结深，说明死层与结区漏电对填充因子的影响，并能判断扩散不均匀造成的并联失效。",
+          "importance": 2,
+          "difficulty": 3,
+          "weight": 4.6,
+          "minutes": 65,
+          "prereqs": [
+            "硅片的绒面与减反射"
+          ]
+        },
+        {
+          "chapter": "第3章 晶体硅电池工艺",
+          "title": "钝化膜与接触复合",
+          "summary": "能说明钝化膜对表面复合速率的降低作用，判断接触开孔面积与复合损失之间的权衡，并能判断局部开孔对复合速率的抬升。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 4.6,
+          "minutes": 35,
+          "prereqs": [
+            "扩散制结与方块电阻"
+          ]
+        },
+        {
+          "chapter": "第3章 晶体硅电池工艺",
+          "title": "丝网印刷与烧结工艺",
+          "summary": "能说明栅线设计与烧结温度制度的配合，判断接触电阻与栅线遮光面积之间的矛盾，并能判断烧结过度造成的漏电。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 3.6,
+          "minutes": 35,
+          "prereqs": [
+            "钝化膜与接触复合"
+          ]
+        },
+        {
+          "chapter": "第3章 晶体硅电池工艺",
+          "title": "PERC与TOPCon的结构差别",
+          "summary": "能比较背面钝化与隧穿氧化层钝化接触的结构差别，判断两者效率提升的机理与工艺代价。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 5.6,
+          "minutes": 55,
+          "prereqs": [
+            "丝网印刷与烧结工艺"
+          ]
+        },
+        {
+          "chapter": "第4章 薄膜与新型电池",
+          "title": "非晶硅的氢化与光致衰减",
+          "summary": "能说明氢对悬挂键的钝化作用，判断光致衰减的机理与改善稳定性的工艺途径，并能判断退火对效率恢复的作用。",
+          "importance": 1,
+          "difficulty": 2,
+          "weight": 4.1,
+          "minutes": 50,
+          "prereqs": []
+        },
+        {
+          "chapter": "第4章 薄膜与新型电池",
+          "title": "碲化镉与铜铟镓硒吸收层",
+          "summary": "能说明两种吸收层的带隙与工艺特点，判断薄膜电池在材料供应与工艺窗口上的约束，并能判断缓冲层与背接触的匹配。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 2.1,
+          "minutes": 30,
+          "prereqs": []
+        },
+        {
+          "chapter": "第4章 薄膜与新型电池",
+          "title": "钙钛矿电池的界面与稳定性",
+          "summary": "能说明钙钛矿电池的界面钝化与离子迁移问题，判断湿度与温度对器件稳定性的影响，并能判断封装与组分工程的作用。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 6.1,
+          "minutes": 60,
+          "prereqs": [
+            "碲化镉与铜铟镓硒吸收层"
+          ]
+        },
+        {
+          "chapter": "第4章 薄膜与新型电池",
+          "title": "叠层电池的电流匹配",
+          "summary": "能说明叠层电池的电流匹配条件，判断顶底电池带隙组合对整体效率的限制与优化方向，并能判断顶电池厚度对匹配的调节。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 6.1,
+          "minutes": 75,
+          "prereqs": [
+            "钙钛矿电池的界面与稳定性"
+          ]
+        },
+        {
+          "chapter": "第5章 组件封装与测试",
+          "title": "组件封装损失与热斑",
+          "summary": "能说明封装损失与热斑的成因，判断旁路二极管与电池片匹配对组件可靠性的作用，并能判断失配片与遮挡位置的后果。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 4.1,
+          "minutes": 50,
+          "prereqs": [
+            "丝网印刷与烧结工艺"
+          ]
+        },
+        {
+          "chapter": "第5章 组件封装与测试",
+          "title": "电流电压测试与条件修正",
+          "summary": "能说明标准测试条件与修正方法，判断温度系数与辐照度修正对功率评定的影响，并能判断串联电阻对测试结果的影响。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 4.6,
+          "minutes": 55,
+          "prereqs": []
+        }
+      ]
+    }
+  ]
+}

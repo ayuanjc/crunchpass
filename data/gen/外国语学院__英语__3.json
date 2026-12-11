@@ -1,0 +1,1022 @@
+{
+ "college": "外国语学院",
+ "major": "英语",
+ "batch": 3,
+ "courses": [
+  {
+   "name": "跨文化交际",
+   "points": [
+    {
+     "chapter": "第1章 文化与交际的基本概念",
+     "title": "文化的定义与层次特征",
+     "summary": "能说明文化在器物、制度与观念三个层面的表现，判断具体行为属于哪一层次，并说明判断依据。",
+     "importance": 2,
+     "difficulty": 1,
+     "weight": 4.4,
+     "minutes": 24,
+     "prereqs": []
+    },
+    {
+     "chapter": "第1章 文化与交际的基本概念",
+     "title": "交际的编码与解码过程",
+     "summary": "能描述信息从编码到解码的传递环节，说明同一信息在跨文化语境中被不同解读的常见原因。",
+     "importance": 2,
+     "difficulty": 1,
+     "weight": 4.7,
+     "minutes": 28,
+     "prereqs": [
+      "文化的定义与层次特征"
+     ]
+    },
+    {
+     "chapter": "第1章 文化与交际的基本概念",
+     "title": "高低语境文化的差异",
+     "summary": "能判断某种文化偏向高语境还是低语境，说明其在信息明示程度与理解依赖上的具体差别。",
+     "importance": 3,
+     "difficulty": 2,
+     "weight": 6.9,
+     "minutes": 52,
+     "prereqs": [
+      "交际的编码与解码过程"
+     ]
+    },
+    {
+     "chapter": "第2章 价值观与思维方式",
+     "title": "个人主义与集体主义取向",
+     "summary": "能用个人主义与集体主义维度比较群体行为，判断某一情境的决策更看重个体意愿还是群体和谐。",
+     "importance": 3,
+     "difficulty": 2,
+     "weight": 6.6,
+     "minutes": 57,
+     "prereqs": [
+      "高低语境文化的差异"
+     ]
+    },
+    {
+     "chapter": "第2章 价值观与思维方式",
+     "title": "权力距离对交际的影响",
+     "summary": "能说明权力距离大小如何影响称谓、请求与异议表达的方式，判断具体话语体现的距离取向。",
+     "importance": 2,
+     "difficulty": 2,
+     "weight": 5.6,
+     "minutes": 62,
+     "prereqs": [
+      "个人主义与集体主义取向"
+     ]
+    },
+    {
+     "chapter": "第2章 价值观与思维方式",
+     "title": "不确定性规避的表现",
+     "summary": "能说明不确定性规避程度如何影响规则依赖与风险容忍，判断组织行为中对应的制度安排倾向。",
+     "importance": 2,
+     "difficulty": 3,
+     "weight": 6.1,
+     "minutes": 75,
+     "prereqs": [
+      "个人主义与集体主义取向"
+     ]
+    },
+    {
+     "chapter": "第2章 价值观与思维方式",
+     "title": "中西思维方式的对比",
+     "summary": "能比较整体与分析两种思维取向，说明其在语篇组织与论证顺序上的具体表现与可观察差别。",
+     "importance": 2,
+     "difficulty": 2,
+     "weight": 5.5,
+     "minutes": 47,
+     "prereqs": []
+    },
+    {
+     "chapter": "第3章 言语与非言语交际",
+     "title": "礼貌策略与面子理论",
+     "summary": "能区分积极面子与消极面子，判断具体请求使用的是哪一种礼貌策略及其对双方关系的影响。",
+     "importance": 3,
+     "difficulty": 2,
+     "weight": 7,
+     "minutes": 52,
+     "prereqs": [
+      "中西思维方式的对比"
+     ]
+    },
+    {
+     "chapter": "第3章 言语与非言语交际",
+     "title": "称谓系统与身份标记",
+     "summary": "能说明称谓在亲属、职务与亲疏关系上的标记作用，判断翻译称谓时信息缺失的处理方式。",
+     "importance": 2,
+     "difficulty": 1,
+     "weight": 4.5,
+     "minutes": 24,
+     "prereqs": []
+    },
+    {
+     "chapter": "第3章 言语与非言语交际",
+     "title": "非言语交际的类型划分",
+     "summary": "能区分体态、空间、时间与副语言等手段，判断同一动作在不同文化中含义冲突的具体表现。",
+     "importance": 3,
+     "difficulty": 2,
+     "weight": 6.8,
+     "minutes": 62,
+     "prereqs": [
+      "称谓系统与身份标记"
+     ]
+    },
+    {
+     "chapter": "第3章 言语与非言语交际",
+     "title": "时间观念与守时规范",
+     "summary": "能区分单时制与多时制的时间取向，说明其对会议安排与期限约定的实际影响与误解来源。",
+     "importance": 2,
+     "difficulty": 2,
+     "weight": 5.3,
+     "minutes": 42,
+     "prereqs": [
+      "非言语交际的类型划分"
+     ]
+    },
+    {
+     "chapter": "第3章 言语与非言语交际",
+     "title": "沉默与话轮转换规则",
+     "summary": "能说明沉默、插话与轮次接替在不同文化中的规范差异，判断交际中被打断是否构成失礼。",
+     "importance": 1,
+     "difficulty": 3,
+     "weight": 5.2,
+     "minutes": 93,
+     "prereqs": [
+      "时间观念与守时规范"
+     ]
+    },
+    {
+     "chapter": "第4章 文化休克与跨文化适应",
+     "title": "文化休克的发展阶段",
+     "summary": "能按蜜月、沮丧、调整与适应四阶段描述文化休克，判断具体表现所处的阶段及其持续时间。",
+     "importance": 3,
+     "difficulty": 2,
+     "weight": 7,
+     "minutes": 52,
+     "prereqs": [
+      "非言语交际的类型划分"
+     ]
+    },
+    {
+     "chapter": "第4章 文化休克与跨文化适应",
+     "title": "刻板印象与偏见的识别",
+     "summary": "能区分概括与刻板印象，识别话语中的以偏概全，说明过度概括如何阻碍跨文化理解与沟通。",
+     "importance": 2,
+     "difficulty": 2,
+     "weight": 5.4,
+     "minutes": 57,
+     "prereqs": [
+      "文化休克的发展阶段"
+     ]
+    },
+    {
+     "chapter": "第4章 文化休克与跨文化适应",
+     "title": "跨文化适应的策略选择",
+     "summary": "能说明同化、分离、整合与边缘化四种策略的差别，判断个体在适应压力下可能的现实选择。",
+     "importance": 2,
+     "difficulty": 3,
+     "weight": 6.5,
+     "minutes": 84,
+     "prereqs": [
+      "文化休克的发展阶段"
+     ]
+    },
+    {
+     "chapter": "第5章 跨文化商务与教学应用",
+     "title": "跨文化商务谈判的差异",
+     "summary": "能说明不同文化在谈判节奏、让步方式与合同观念上的差异，判断分歧的文化成因与应对思路。",
+     "importance": 2,
+     "difficulty": 3,
+     "weight": 6.1,
+     "minutes": 93,
+     "prereqs": [
+      "跨文化适应的策略选择"
+     ]
+    },
+    {
+     "chapter": "第5章 跨文化商务与教学应用",
+     "title": "跨文化冲突的调解步骤",
+     "summary": "能按澄清事实、识别立场与利益、寻找共同点的顺序处理冲突，说明各步骤的判断依据，并结合实际情境说明。",
+     "importance": 2,
+     "difficulty": 3,
+     "weight": 6.4,
+     "minutes": 66,
+     "prereqs": [
+      "跨文化商务谈判的差异"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "西方文明史",
+   "points": [
+    {
+     "chapter": "第1章 古代文明的起源",
+     "title": "两河流域文明的制度遗产",
+     "summary": "能说明楔形文字、成文法典与城邦组织的作用，判断其对后世法律与行政管理的具体影响。",
+     "importance": 2,
+     "difficulty": 1,
+     "weight": 4,
+     "minutes": 24,
+     "prereqs": []
+    },
+    {
+     "chapter": "第1章 古代文明的起源",
+     "title": "古埃及的宗教与王权",
+     "summary": "能说明法老的神权地位与来世观念如何结合，判断金字塔与丧葬文本所体现的权力结构，并结合实际情境说明。",
+     "importance": 2,
+     "difficulty": 1,
+     "weight": 4.3,
+     "minutes": 28,
+     "prereqs": []
+    },
+    {
+     "chapter": "第1章 古代文明的起源",
+     "title": "古希腊城邦的政治实验",
+     "summary": "能比较雅典民主与斯巴达寡头制的参政范围，判断两种制度在公民资格上的限制条件，并说明判断依据。",
+     "importance": 3,
+     "difficulty": 2,
+     "weight": 6.4,
+     "minutes": 52,
+     "prereqs": [
+      "两河流域文明的制度遗产"
+     ]
+    },
+    {
+     "chapter": "第2章 希腊罗马的遗产",
+     "title": "雅典民主的机构与运作",
+     "summary": "能说明公民大会、议事会与陪审法庭的分工，判断抽签与轮番任职带来的平等与效率风险。",
+     "importance": 3,
+     "difficulty": 2,
+     "weight": 6,
+     "minutes": 57,
+     "prereqs": [
+      "古希腊城邦的政治实验"
+     ]
+    },
+    {
+     "chapter": "第2章 希腊罗马的遗产",
+     "title": "罗马共和到帝国的转变",
+     "summary": "能说明共和时期的权力制衡结构，判断哪些军事与财政变化推动了帝制的形成与巩固，并结合实际情境说明。",
+     "importance": 3,
+     "difficulty": 2,
+     "weight": 6.3,
+     "minutes": 62,
+     "prereqs": [
+      "雅典民主的机构与运作"
+     ]
+    },
+    {
+     "chapter": "第2章 希腊罗马的遗产",
+     "title": "罗马法体系的基本原则",
+     "summary": "能说明市民法与万民法的适用范围，判断契约、财产与诉讼原则在后世的延续方式，并说明理由。",
+     "importance": 2,
+     "difficulty": 2,
+     "weight": 4.8,
+     "minutes": 42,
+     "prereqs": [
+      "罗马共和到帝国的转变"
+     ]
+    },
+    {
+     "chapter": "第2章 希腊罗马的遗产",
+     "title": "希腊哲学的问题转向",
+     "summary": "能说明从自然本原到人事伦理的问题转向，判断柏拉图与亚里士多德在知识来源上的根本分歧。",
+     "importance": 2,
+     "difficulty": 3,
+     "weight": 5.8,
+     "minutes": 84,
+     "prereqs": [
+      "雅典民主的机构与运作"
+     ]
+    },
+    {
+     "chapter": "第3章 中世纪与基督教文化",
+     "title": "基督教的传播与教会组织",
+     "summary": "能说明教会从迫害对象到国教的转变过程，判断主教制与修道院在文化保存中的作用，并结合实际情境说明。",
+     "importance": 2,
+     "difficulty": 1,
+     "weight": 4.5,
+     "minutes": 36,
+     "prereqs": []
+    },
+    {
+     "chapter": "第3章 中世纪与基督教文化",
+     "title": "封建制度与庄园经济",
+     "summary": "能说明封君封臣的契约关系与庄园的生产组织，判断土地分封如何支撑军事义务与等级秩序。",
+     "importance": 3,
+     "difficulty": 2,
+     "weight": 6,
+     "minutes": 57,
+     "prereqs": [
+      "基督教的传播与教会组织"
+     ]
+    },
+    {
+     "chapter": "第3章 中世纪与基督教文化",
+     "title": "大学的兴起与经院哲学",
+     "summary": "能说明大学自治与课程体系的特点，判断经院哲学以理性论证信仰的方法特征与内在张力。",
+     "importance": 2,
+     "difficulty": 2,
+     "weight": 5.2,
+     "minutes": 62,
+     "prereqs": [
+      "基督教的传播与教会组织"
+     ]
+    },
+    {
+     "chapter": "第3章 中世纪与基督教文化",
+     "title": "十字军东征的多重影响",
+     "summary": "能说明东征在贸易、技术与观念交流上的后果，判断其对欧洲内部权力格局的间接作用，并说明判断依据。",
+     "importance": 1,
+     "difficulty": 2,
+     "weight": 3.7,
+     "minutes": 42,
+     "prereqs": [
+      "封建制度与庄园经济"
+     ]
+    },
+    {
+     "chapter": "第4章 文艺复兴与启蒙运动",
+     "title": "文艺复兴的人文主义取向",
+     "summary": "能说明人文主义对古典文本与人的价值的重新关注，判断艺术与教育中的世俗化具体表现。",
+     "importance": 3,
+     "difficulty": 2,
+     "weight": 6.1,
+     "minutes": 47,
+     "prereqs": [
+      "大学的兴起与经院哲学"
+     ]
+    },
+    {
+     "chapter": "第4章 文艺复兴与启蒙运动",
+     "title": "宗教改革与教会分裂",
+     "summary": "能说明因信称义与印刷传播的关系，判断改革如何改变政治权威与个人信仰之间的关系，并给出具体例证。",
+     "importance": 3,
+     "difficulty": 2,
+     "weight": 6.4,
+     "minutes": 52,
+     "prereqs": [
+      "文艺复兴的人文主义取向"
+     ]
+    },
+    {
+     "chapter": "第4章 文艺复兴与启蒙运动",
+     "title": "科学革命的方法转变",
+     "summary": "能说明观察实验与数学推演的结合如何取代权威论证，判断其与旧自然观的核心分歧所在。",
+     "importance": 3,
+     "difficulty": 3,
+     "weight": 6.8,
+     "minutes": 75,
+     "prereqs": [
+      "文艺复兴的人文主义取向"
+     ]
+    },
+    {
+     "chapter": "第4章 文艺复兴与启蒙运动",
+     "title": "启蒙运动的理性与权利观",
+     "summary": "能说明自然权利、社会契约与分权思想的论证方式，判断其对旧制度与旧权威的批判指向。",
+     "importance": 3,
+     "difficulty": 3,
+     "weight": 7,
+     "minutes": 84,
+     "prereqs": [
+      "科学革命的方法转变"
+     ]
+    },
+    {
+     "chapter": "第5章 现代文明的转型",
+     "title": "工业革命的技术与社会后果",
+     "summary": "能说明动力、交通与工厂制度的变化，判断城市化与阶级结构重组之间的具体关联机制，并说明理由。",
+     "importance": 3,
+     "difficulty": 2,
+     "weight": 5.9,
+     "minutes": 42,
+     "prereqs": [
+      "启蒙运动的理性与权利观"
+     ]
+    },
+    {
+     "chapter": "第5章 现代文明的转型",
+     "title": "民族国家与殖民体系",
+     "summary": "能说明民族认同的建构手段与殖民扩张的经济动因，判断二者在历史上相互支撑的方式，并给出具体例证。",
+     "importance": 2,
+     "difficulty": 3,
+     "weight": 5.8,
+     "minutes": 66,
+     "prereqs": [
+      "工业革命的技术与社会后果"
+     ]
+    },
+    {
+     "chapter": "第5章 现代文明的转型",
+     "title": "现代性危机的思想回应",
+     "summary": "能说明对进步与理性的怀疑如何形成，判断现代主义与存在主义在问题意识上的主要差异。",
+     "importance": 1,
+     "difficulty": 3,
+     "weight": 5,
+     "minutes": 75,
+     "prereqs": [
+      "民族国家与殖民体系"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "跨境电商实务",
+   "points": [
+    {
+     "chapter": "第1章 跨境电商模式与平台",
+     "title": "跨境与传统外贸的模式差异",
+     "summary": "能比较跨境电商与一般贸易在交易环节、订单规模与客户关系上的差别，判断适用场景，并说明判断依据。",
+     "importance": 2,
+     "difficulty": 1,
+     "weight": 4.7,
+     "minutes": 24,
+     "prereqs": []
+    },
+    {
+     "chapter": "第1章 跨境电商模式与平台",
+     "title": "主流平台类型与准入条件",
+     "summary": "能区分第三方平台与自建站的开店条件、费用结构，判断某类商品更适合的平台类型，并说明判断依据。",
+     "importance": 3,
+     "difficulty": 1,
+     "weight": 6.3,
+     "minutes": 28,
+     "prereqs": [
+      "跨境与传统外贸的模式差异"
+     ]
+    },
+    {
+     "chapter": "第1章 跨境电商模式与平台",
+     "title": "批发与零售业务的流程差别",
+     "summary": "能说明两类业务在报价、结算与履约环节的不同，判断订单处理与单证要求的实际差别，并结合实际情境说明。",
+     "importance": 2,
+     "difficulty": 2,
+     "weight": 6.2,
+     "minutes": 52,
+     "prereqs": [
+      "主流平台类型与准入条件"
+     ]
+    },
+    {
+     "chapter": "第2章 选品与市场调研",
+     "title": "品类筛选的评估维度",
+     "summary": "能按需求、竞争、物流与合规四个维度评估品类，说明各维度对利润空间的实际约束，并说明判断依据。",
+     "importance": 3,
+     "difficulty": 2,
+     "weight": 7,
+     "minutes": 57,
+     "prereqs": [
+      "主流平台类型与准入条件"
+     ]
+    },
+    {
+     "chapter": "第2章 选品与市场调研",
+     "title": "市场容量与竞争度判断",
+     "summary": "能用搜索量、在售数量与价格带判断市场容量，说明数据滞后带来的判断偏差与修正方法。",
+     "importance": 3,
+     "difficulty": 2,
+     "weight": 7.3,
+     "minutes": 62,
+     "prereqs": [
+      "品类筛选的评估维度"
+     ]
+    },
+    {
+     "chapter": "第2章 选品与市场调研",
+     "title": "知识产权与选品风险排查",
+     "summary": "能排查商标、专利与外观侵权风险，判断上架前需要留存的授权文件与证据材料清单，并说明判断依据。",
+     "importance": 2,
+     "difficulty": 2,
+     "weight": 5.6,
+     "minutes": 42,
+     "prereqs": [
+      "品类筛选的评估维度"
+     ]
+    },
+    {
+     "chapter": "第3章 店铺运营与商品呈现",
+     "title": "商品标题的关键词布局",
+     "summary": "能将核心词与属性词组合进标题，说明长度限制与可读性之间如何取舍，避免关键词堆砌。",
+     "importance": 2,
+     "difficulty": 2,
+     "weight": 5.9,
+     "minutes": 47,
+     "prereqs": []
+    },
+    {
+     "chapter": "第3章 店铺运营与商品呈现",
+     "title": "详情页的信息结构",
+     "summary": "能按卖点、参数、场景与售后组织详情页，判断图片与文案在转化中的作用与常见失误，并说明理由。",
+     "importance": 2,
+     "difficulty": 2,
+     "weight": 6.2,
+     "minutes": 52,
+     "prereqs": [
+      "商品标题的关键词布局"
+     ]
+    },
+    {
+     "chapter": "第3章 店铺运营与商品呈现",
+     "title": "评价管理与口碑维护",
+     "summary": "能区分真实差评与恶意评论的处理路径，说明索评时机与合规边界对店铺评级的影响，并给出具体例证。",
+     "importance": 2,
+     "difficulty": 3,
+     "weight": 6.7,
+     "minutes": 66,
+     "prereqs": [
+      "详情页的信息结构"
+     ]
+    },
+    {
+     "chapter": "第3章 店铺运营与商品呈现",
+     "title": "站内推广的投放逻辑",
+     "summary": "能说明关键词广告与关联流量的投放目标，判断预算、出价与转化之间相互制约的关系，并结合实际情境说明。",
+     "importance": 2,
+     "difficulty": 3,
+     "weight": 6.9,
+     "minutes": 75,
+     "prereqs": [
+      "评价管理与口碑维护"
+     ]
+    },
+    {
+     "chapter": "第4章 跨境物流与支付",
+     "title": "跨境物流渠道的比较",
+     "summary": "能比较邮政小包、专线与海外仓在时效、成本与可追踪性上的差别，判断商品的适配性，并说明理由。",
+     "importance": 3,
+     "difficulty": 2,
+     "weight": 6.9,
+     "minutes": 42,
+     "prereqs": [
+      "批发与零售业务的流程差别"
+     ]
+    },
+    {
+     "chapter": "第4章 跨境物流与支付",
+     "title": "报关与清关的单证要求",
+     "summary": "能列出发票、装箱单与申报要素的作用，说明申报价值与品名不实带来的通关风险，并给出具体例证。",
+     "importance": 3,
+     "difficulty": 2,
+     "weight": 7.2,
+     "minutes": 47,
+     "prereqs": [
+      "跨境物流渠道的比较"
+     ]
+    },
+    {
+     "chapter": "第4章 跨境物流与支付",
+     "title": "跨境收款的结算方式",
+     "summary": "能比较平台放款、第三方收款与信用证的到账周期与费用，判断资金周转的安排依据，并给出具体例证。",
+     "importance": 2,
+     "difficulty": 2,
+     "weight": 6.2,
+     "minutes": 52,
+     "prereqs": [
+      "报关与清关的单证要求"
+     ]
+    },
+    {
+     "chapter": "第5章 合规与客户服务",
+     "title": "平台规则与账号安全",
+     "summary": "能说明违规类型与处罚阶梯，识别关联账号、虚假交易等高风险行为的判定逻辑，并结合实际情境说明。",
+     "importance": 2,
+     "difficulty": 2,
+     "weight": 5.7,
+     "minutes": 57,
+     "prereqs": []
+    },
+    {
+     "chapter": "第5章 合规与客户服务",
+     "title": "跨境售后的纠纷处理",
+     "summary": "能按未收到货与货不对板两类情形整理举证材料，说明退款与索赔的处理顺序与时限，并说明理由。",
+     "importance": 2,
+     "difficulty": 3,
+     "weight": 6.9,
+     "minutes": 84,
+     "prereqs": [
+      "平台规则与账号安全"
+     ]
+    },
+    {
+     "chapter": "第5章 合规与客户服务",
+     "title": "跨文化客服话术设计",
+     "summary": "能根据买家所在市场的表达习惯调整答复语气，说明时差与响应时限对满意度的影响，并说明判断依据。",
+     "importance": 1,
+     "difficulty": 2,
+     "weight": 4.3,
+     "minutes": 42,
+     "prereqs": [
+      "跨境售后的纠纷处理"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "商务英语函电",
+   "points": [
+    {
+     "chapter": "第1章 商务函电的格式与语气",
+     "title": "商务信函的结构要素",
+     "summary": "能按称谓、事由、正文与结尾安排信函，说明主题行与分段如何提升可读性与处理效率，并给出具体例证。",
+     "importance": 2,
+     "difficulty": 1,
+     "weight": 4.9,
+     "minutes": 24,
+     "prereqs": []
+    },
+    {
+     "chapter": "第1章 商务函电的格式与语气",
+     "title": "正式与中性语气的选择",
+     "summary": "能根据收信人关系选择正式或中性措辞，判断指令性表达是否会显得强硬或者失礼，并说明理由。",
+     "importance": 3,
+     "difficulty": 2,
+     "weight": 7.5,
+     "minutes": 47,
+     "prereqs": [
+      "商务信函的结构要素"
+     ]
+    },
+    {
+     "chapter": "第1章 商务函电的格式与语气",
+     "title": "邮件主题与开头句写法",
+     "summary": "能写出信息完整的主题行与开门见山的开头句，判断哪些客套寒暄在此场合可以省略，并说明判断依据。",
+     "importance": 2,
+     "difficulty": 1,
+     "weight": 5.5,
+     "minutes": 32,
+     "prereqs": [
+      "商务信函的结构要素"
+     ]
+    },
+    {
+     "chapter": "第2章 询盘与报盘",
+     "title": "询盘信的信息要素",
+     "summary": "能写明品名、规格、数量与交货期的询问事项，说明留白过大会导致报价无法对等比较，并说明理由。",
+     "importance": 3,
+     "difficulty": 1,
+     "weight": 6.4,
+     "minutes": 36,
+     "prereqs": []
+    },
+    {
+     "chapter": "第2章 询盘与报盘",
+     "title": "报盘与还盘的措辞",
+     "summary": "能区分实盘与虚盘的有效期与约束力，判断还盘中的条件调整如何影响成交的可能性，并说明判断依据。",
+     "importance": 3,
+     "difficulty": 2,
+     "weight": 7.6,
+     "minutes": 62,
+     "prereqs": [
+      "询盘信的信息要素"
+     ]
+    },
+    {
+     "chapter": "第2章 询盘与报盘",
+     "title": "报价单与条款并列",
+     "summary": "能把价格、折扣、包装与付款条件并列呈现，判断表述含糊可能引发的后续履约争议，并给出具体例证。",
+     "importance": 2,
+     "difficulty": 2,
+     "weight": 5.8,
+     "minutes": 42,
+     "prereqs": [
+      "报盘与还盘的措辞"
+     ]
+    },
+    {
+     "chapter": "第2章 询盘与报盘",
+     "title": "样品与目录寄送的应答",
+     "summary": "能就样品费用、运费承担与寄送时间作出明确答复，说明以免责措辞限制义务的写法，并说明判断依据。",
+     "importance": 1,
+     "difficulty": 2,
+     "weight": 4.8,
+     "minutes": 47,
+     "prereqs": [
+      "询盘信的信息要素"
+     ]
+    },
+    {
+     "chapter": "第3章 订单与支付条款",
+     "title": "订单确认与合同要点",
+     "summary": "能逐项确认品名、数量、价格与装运期，判断确认函遗漏条款时的补救与事后追认方式，并说明判断依据。",
+     "importance": 3,
+     "difficulty": 2,
+     "weight": 7.8,
+     "minutes": 52,
+     "prereqs": [
+      "报价单与条款并列"
+     ]
+    },
+    {
+     "chapter": "第3章 订单与支付条款",
+     "title": "信用证条款的核对",
+     "summary": "能核对开证行、金额、装运期与单据要求，说明软条款带来的收汇风险与修改流程，并说明判断依据。",
+     "importance": 3,
+     "difficulty": 3,
+     "weight": 8.2,
+     "minutes": 66,
+     "prereqs": [
+      "订单确认与合同要点"
+     ]
+    },
+    {
+     "chapter": "第3章 订单与支付条款",
+     "title": "装运通知与单据寄送",
+     "summary": "能写出装运通知的时间、船名与单据清单，判断单据不符时应采取的补救措施与顺序，并结合实际情境说明。",
+     "importance": 2,
+     "difficulty": 2,
+     "weight": 6.3,
+     "minutes": 62,
+     "prereqs": [
+      "信用证条款的核对"
+     ]
+    },
+    {
+     "chapter": "第4章 投诉理赔与催款",
+     "title": "投诉信的陈述与诉求",
+     "summary": "能客观陈述问题、附上证据并提出明确诉求，判断情绪化措辞对谈判空间的损害程度，并说明理由。",
+     "importance": 3,
+     "difficulty": 2,
+     "weight": 7.2,
+     "minutes": 42,
+     "prereqs": [
+      "订单确认与合同要点"
+     ]
+    },
+    {
+     "chapter": "第4章 投诉理赔与催款",
+     "title": "理赔信的调查与答复",
+     "summary": "能说明受理、调查与答复的时间节点，判断部分赔付与换货两种方案各自的适用情形，并说明判断依据。",
+     "importance": 2,
+     "difficulty": 3,
+     "weight": 7.1,
+     "minutes": 93,
+     "prereqs": [
+      "投诉信的陈述与诉求"
+     ]
+    },
+    {
+     "chapter": "第4章 投诉理赔与催款",
+     "title": "催款信的层次递进",
+     "summary": "能按提醒、敦促与最后通牒三个层次递进，说明语气升级与保留合作关系之间的平衡，并说明判断依据。",
+     "importance": 2,
+     "difficulty": 2,
+     "weight": 6.4,
+     "minutes": 52,
+     "prereqs": [
+      "理赔信的调查与答复"
+     ]
+    },
+    {
+     "chapter": "第4章 投诉理赔与催款",
+     "title": "拒绝与致歉的替代方案",
+     "summary": "能在拒绝请求时给出理由与替代选择，判断过度道歉与含糊推诿各自造成的实际后果，并说明理由。",
+     "importance": 1,
+     "difficulty": 2,
+     "weight": 4.7,
+     "minutes": 57,
+     "prereqs": [
+      "催款信的层次递进"
+     ]
+    },
+    {
+     "chapter": "第5章 常用商务文体写作",
+     "title": "备忘录与会议纪要",
+     "summary": "能按事由、结论与待办事项组织纪要，判断责任人与期限缺失如何导致决议执行落空，并结合实际情境说明。",
+     "importance": 2,
+     "difficulty": 2,
+     "weight": 6.3,
+     "minutes": 62,
+     "prereqs": []
+    },
+    {
+     "chapter": "第5章 常用商务文体写作",
+     "title": "求职信与简历附函",
+     "summary": "能围绕岗位要求组织经历与能力陈述，说明量化成果与空泛自评在说服力上的实际差别，并说明理由。",
+     "importance": 1,
+     "difficulty": 1,
+     "weight": 3.5,
+     "minutes": 36,
+     "prereqs": [
+      "备忘录与会议纪要"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "国际贸易理论与实务",
+   "points": [
+    {
+     "chapter": "第1章 国际贸易理论与政策",
+     "title": "绝对优势与比较优势",
+     "summary": "能用两国的生产可能性比较说明互利贸易的条件，判断比较优势说与绝对优势说的适用差别。",
+     "importance": 3,
+     "difficulty": 2,
+     "weight": 5.6,
+     "minutes": 42,
+     "prereqs": []
+    },
+    {
+     "chapter": "第1章 国际贸易理论与政策",
+     "title": "要素禀赋理论的解释力",
+     "summary": "能用要素丰裕程度解释贸易结构，判断该理论对产业内贸易现象解释不足的具体原因，并说明理由。",
+     "importance": 3,
+     "difficulty": 3,
+     "weight": 6.5,
+     "minutes": 75,
+     "prereqs": [
+      "绝对优势与比较优势"
+     ]
+    },
+    {
+     "chapter": "第1章 国际贸易理论与政策",
+     "title": "关税效应与福利分析",
+     "summary": "能说明关税对价格、产量与贸易量的影响，判断消费者剩余与生产者剩余的变动方向，并说明理由。",
+     "importance": 3,
+     "difficulty": 3,
+     "weight": 6.8,
+     "minutes": 84,
+     "prereqs": [
+      "要素禀赋理论的解释力"
+     ]
+    },
+    {
+     "chapter": "第1章 国际贸易理论与政策",
+     "title": "非关税壁垒的类型",
+     "summary": "能区分配额、技术标准与反倾销措施的约束方式，判断其与关税在作用机制上的差别，并说明理由。",
+     "importance": 2,
+     "difficulty": 2,
+     "weight": 4.7,
+     "minutes": 57,
+     "prereqs": [
+      "关税效应与福利分析"
+     ]
+    },
+    {
+     "chapter": "第2章 贸易术语与合同",
+     "title": "贸易术语的责任划分",
+     "summary": "能按常用贸易术语划分风险、费用与手续的承担方，判断交货地点改变后的责任转移点，并给出具体例证。",
+     "importance": 3,
+     "difficulty": 2,
+     "weight": 5.9,
+     "minutes": 62,
+     "prereqs": []
+    },
+    {
+     "chapter": "第2章 贸易术语与合同",
+     "title": "装运条款与时间约定",
+     "summary": "能写明装运期、装运港与是否分批装运的约定，判断模糊表述在履约争议中的不利后果，并结合实际情境说明。",
+     "importance": 2,
+     "difficulty": 2,
+     "weight": 4.5,
+     "minutes": 42,
+     "prereqs": [
+      "贸易术语的责任划分"
+     ]
+    },
+    {
+     "chapter": "第2章 贸易术语与合同",
+     "title": "合同的主要条款构成",
+     "summary": "能列明品质、数量、包装、价格与检验条款，判断条款之间出现不一致时的处理顺序，并说明理由。",
+     "importance": 3,
+     "difficulty": 2,
+     "weight": 5.8,
+     "minutes": 47,
+     "prereqs": [
+      "装运条款与时间约定"
+     ]
+    },
+    {
+     "chapter": "第2章 贸易术语与合同",
+     "title": "商品的品质表示方法",
+     "summary": "能比较凭样品与凭规格表示的适用情形，判断品质机动幅度条款的写法与实际作用，并说明判断依据。",
+     "importance": 2,
+     "difficulty": 2,
+     "weight": 5,
+     "minutes": 52,
+     "prereqs": [
+      "合同的主要条款构成"
+     ]
+    },
+    {
+     "chapter": "第3章 国际结算与单据",
+     "title": "汇付与托收的流程",
+     "summary": "能说明汇付与托收的资金与单据流向，判断两种方式下卖方所承担的收汇风险大小，并说明判断依据。",
+     "importance": 3,
+     "difficulty": 2,
+     "weight": 5.7,
+     "minutes": 57,
+     "prereqs": [
+      "合同的主要条款构成"
+     ]
+    },
+    {
+     "chapter": "第3章 国际结算与单据",
+     "title": "信用证的当事人与流程",
+     "summary": "能说明开证行、通知行与受益人的权责，判断单据相符原则对卖方交单的严格要求，并说明理由。",
+     "importance": 3,
+     "difficulty": 3,
+     "weight": 6.7,
+     "minutes": 75,
+     "prereqs": [
+      "汇付与托收的流程"
+     ]
+    },
+    {
+     "chapter": "第3章 国际结算与单据",
+     "title": "商业单据的填制要求",
+     "summary": "能按发票、提单与保险单的栏目要求填制，判断单据之间数据不一致如何导致拒付，并说明理由。",
+     "importance": 3,
+     "difficulty": 3,
+     "weight": 6.3,
+     "minutes": 84,
+     "prereqs": [
+      "信用证的当事人与流程"
+     ]
+    },
+    {
+     "chapter": "第3章 国际结算与单据",
+     "title": "出口收汇风险的防范",
+     "summary": "能说明资信调查、预付比例与信用保险的组合运用，判断不同结算方式的适用条件，并说明判断依据。",
+     "importance": 2,
+     "difficulty": 3,
+     "weight": 5.5,
+     "minutes": 93,
+     "prereqs": [
+      "商业单据的填制要求"
+     ]
+    },
+    {
+     "chapter": "第4章 运输保险与报关",
+     "title": "海运提单的性质与分类",
+     "summary": "能说明提单作为收据、契约与物权凭证的作用，判断记名提单与指示提单的转让差别，并结合实际情境说明。",
+     "importance": 3,
+     "difficulty": 2,
+     "weight": 6,
+     "minutes": 52,
+     "prereqs": []
+    },
+    {
+     "chapter": "第4章 运输保险与报关",
+     "title": "海运货物保险的险别",
+     "summary": "能区分基本险与附加险的承保范围，判断具体损失属于哪一险别下的赔付责任范围，并结合实际情境说明。",
+     "importance": 2,
+     "difficulty": 3,
+     "weight": 5.4,
+     "minutes": 75,
+     "prereqs": [
+      "海运提单的性质与分类"
+     ]
+    },
+    {
+     "chapter": "第4章 运输保险与报关",
+     "title": "报关报检的基本流程",
+     "summary": "能按申报、查验与放行的顺序说明流程，判断单证不全时货物滞留带来的实际后果，并说明理由。",
+     "importance": 2,
+     "difficulty": 2,
+     "weight": 4.9,
+     "minutes": 62,
+     "prereqs": [
+      "海运提单的性质与分类"
+     ]
+    },
+    {
+     "chapter": "第5章 贸易方式与风险管理",
+     "title": "经销与代理方式的差别",
+     "summary": "能比较经销与代理在货物所有权与风险承担上的不同，判断两种方式的选择依据，并给出具体例证。",
+     "importance": 2,
+     "difficulty": 2,
+     "weight": 4.5,
+     "minutes": 42,
+     "prereqs": [
+      "合同的主要条款构成"
+     ]
+    },
+    {
+     "chapter": "第5章 贸易方式与风险管理",
+     "title": "加工贸易与补偿贸易",
+     "summary": "能说明来料加工与进料加工在料件所有权上的差别，判断核销与税务处理的对应要求，并给出具体例证。",
+     "importance": 1,
+     "difficulty": 3,
+     "weight": 4.5,
+     "minutes": 66,
+     "prereqs": [
+      "经销与代理方式的差别"
+     ]
+    },
+    {
+     "chapter": "第5章 贸易方式与风险管理",
+     "title": "贸易摩擦的应对路径",
+     "summary": "能按磋商、仲裁与诉讼的顺序说明争议解决方式，判断仲裁条款约定时需要注意的要素，并结合实际情境说明。",
+     "importance": 2,
+     "difficulty": 3,
+     "weight": 5.7,
+     "minutes": 75,
+     "prereqs": [
+      "经销与代理方式的差别"
+     ]
+    }
+   ]
+  }
+ ]
+}

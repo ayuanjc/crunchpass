@@ -1,0 +1,985 @@
+{
+ "college": "金融与贸易学院",
+ "major": "国际经济与贸易",
+ "batch": 3,
+ "courses": [
+  {
+   "name": "跨国公司经营与管理",
+   "points": [
+    {
+     "chapter": "第1章 跨国公司概述",
+     "title": "跨国公司的界定与特征",
+     "summary": "能判断一个企业是否属于跨国公司，并从股权、经营与战略三个角度说明其区别于国内企业的主要特征。",
+     "importance": 2,
+     "difficulty": 1,
+     "weight": 4.2,
+     "minutes": 30,
+     "prereqs": []
+    },
+    {
+     "chapter": "第1章 跨国公司概述",
+     "title": "直接投资与证券投资的区别",
+     "summary": "能区分直接投资与间接投资在控制权上的差异，判断一项跨境投资是否构成对外直接投资并说明其动机。",
+     "importance": 2,
+     "difficulty": 1,
+     "weight": 4.2,
+     "minutes": 35,
+     "prereqs": [
+      "跨国公司的界定与特征"
+     ]
+    },
+    {
+     "chapter": "第1章 跨国公司概述",
+     "title": "企业国际化的阶段演进",
+     "summary": "能按出口、设立销售机构、海外生产到全球经营的顺序说明国际化阶段，判断各阶段的控制方式与投入。",
+     "importance": 1,
+     "difficulty": 1,
+     "weight": 2,
+     "minutes": 40,
+     "prereqs": [
+      "跨国公司的界定与特征"
+     ]
+    },
+    {
+     "chapter": "第2章 对外直接投资理论",
+     "title": "垄断优势理论的解释力",
+     "summary": "能说明该理论如何用技术、品牌与规模解释对外直接投资，判断其对企业竞争优势来源所作的关键假定。",
+     "importance": 2,
+     "difficulty": 2,
+     "weight": 4.7,
+     "minutes": 50,
+     "prereqs": [
+      "直接投资与证券投资的区别"
+     ]
+    },
+    {
+     "chapter": "第2章 对外直接投资理论",
+     "title": "内部化理论的交易成本逻辑",
+     "summary": "能说明中间产品市场不完全如何促使企业以内部化替代外部交易，判断哪些资产更宜通过内部转移配置。",
+     "importance": 3,
+     "difficulty": 2,
+     "weight": 6.7,
+     "minutes": 55,
+     "prereqs": [
+      "垄断优势理论的解释力"
+     ]
+    },
+    {
+     "chapter": "第2章 对外直接投资理论",
+     "title": "国际生产折衷范式",
+     "summary": "能按所有权、区位与内部化三类优势判断企业能否开展直接投资，并用该范式解释直接投资与许可的取舍。",
+     "importance": 3,
+     "difficulty": 3,
+     "weight": 7.1,
+     "minutes": 90,
+     "prereqs": [
+      "内部化理论的交易成本逻辑"
+     ]
+    },
+    {
+     "chapter": "第2章 对外直接投资理论",
+     "title": "产品生命周期与区位转移",
+     "summary": "能按创新、成熟与标准化阶段说明生产区位如何转移，判断企业在各阶段应采取的进入方式与竞争策略。",
+     "importance": 1,
+     "difficulty": 2,
+     "weight": 2.5,
+     "minutes": 50,
+     "prereqs": [
+      "垄断优势理论的解释力"
+     ]
+    },
+    {
+     "chapter": "第3章 跨国公司的战略管理",
+     "title": "国际市场进入方式的比较",
+     "summary": "能比较出口、许可、合资与独资在控制程度、投入水平与风险上的差别，为特定市场选择可行的进入方式。",
+     "importance": 3,
+     "difficulty": 2,
+     "weight": 6.7,
+     "minutes": 55,
+     "prereqs": [
+      "国际生产折衷范式"
+     ]
+    },
+    {
+     "chapter": "第3章 跨国公司的战略管理",
+     "title": "全球标准化与本土化战略",
+     "summary": "能分析成本压力与本地响应压力如何共同决定战略取向，判断企业应取全球标准化、本土化还是跨国战略。",
+     "importance": 3,
+     "difficulty": 3,
+     "weight": 7.4,
+     "minutes": 90,
+     "prereqs": [
+      "国际市场进入方式的比较"
+     ]
+    },
+    {
+     "chapter": "第3章 跨国公司的战略管理",
+     "title": "跨国战略联盟的动因",
+     "summary": "能说明战略联盟在技术互补、市场准入与分摊风险上的作用，判断联盟失败常见的治理缺陷与信任障碍。",
+     "importance": 1,
+     "difficulty": 2,
+     "weight": 2.5,
+     "minutes": 50,
+     "prereqs": [
+      "国际市场进入方式的比较"
+     ]
+    },
+    {
+     "chapter": "第4章 跨国公司的组织与控制",
+     "title": "全球组织结构的类型",
+     "summary": "能比较全球职能、全球产品与全球地区三种结构的适用条件，判断企业国际化程度提高后结构应如何调整。",
+     "importance": 2,
+     "difficulty": 2,
+     "weight": 4.7,
+     "minutes": 55,
+     "prereqs": [
+      "全球标准化与本土化战略"
+     ]
+    },
+    {
+     "chapter": "第4章 跨国公司的组织与控制",
+     "title": "母子公司间的控制机制",
+     "summary": "能区分股权控制、契约控制与文化控制的作用方式，判断跨国公司在分权与集权之间应如何权衡取舍。",
+     "importance": 3,
+     "difficulty": 2,
+     "weight": 6.7,
+     "minutes": 60,
+     "prereqs": [
+      "全球组织结构的类型"
+     ]
+    },
+    {
+     "chapter": "第5章 跨国公司的国际营销",
+     "title": "国际市场的细分与定位",
+     "summary": "能按地理、收入与文化变量细分国际市场，判断某一定位方案在不同国家市场的可移植性与调整需要。",
+     "importance": 2,
+     "difficulty": 2,
+     "weight": 4.7,
+     "minutes": 50,
+     "prereqs": []
+    },
+    {
+     "chapter": "第5章 跨国公司的国际营销",
+     "title": "全球品牌策略的选择",
+     "summary": "能区分统一品牌、多品牌与联合品牌策略的利弊，判断品牌名称与形象跨国移植时需调整的具体要素。",
+     "importance": 1,
+     "difficulty": 2,
+     "weight": 2.5,
+     "minutes": 55,
+     "prereqs": [
+      "国际市场的细分与定位"
+     ]
+    },
+    {
+     "chapter": "第6章 跨国公司的财务管理",
+     "title": "转移价格的作用与限制",
+     "summary": "能说明转移价格在税负、关税与资金调配上的作用，判断税务机关对关联交易定价可能提出的调整理由。",
+     "importance": 3,
+     "difficulty": 3,
+     "weight": 7.4,
+     "minutes": 90,
+     "prereqs": [
+      "全球组织结构的类型"
+     ]
+    },
+    {
+     "chapter": "第6章 跨国公司的财务管理",
+     "title": "外汇风险的类型与对冲",
+     "summary": "能区分交易、折算与经济三类外汇风险，判断远期合约、期权与货币互换分别适用于哪一类风险敞口。",
+     "importance": 3,
+     "difficulty": 3,
+     "weight": 7.4,
+     "minutes": 80,
+     "prereqs": [
+      "转移价格的作用与限制"
+     ]
+    },
+    {
+     "chapter": "第7章 跨国公司的国际人力资源管理",
+     "title": "外派人员的选拔与培训",
+     "summary": "能说明外派人员的选拔标准与跨文化培训内容，判断外派失败的原因集中在家庭适应、文化距离还是能力匹配。",
+     "importance": 2,
+     "difficulty": 2,
+     "weight": 4.7,
+     "minutes": 55,
+     "prereqs": []
+    },
+    {
+     "chapter": "第7章 跨国公司的国际人力资源管理",
+     "title": "跨文化沟通与团队冲突",
+     "summary": "能识别高低语境文化在沟通方式上的差异，判断跨文化团队冲突的成因并给出可行的协调与激励办法。",
+     "importance": 1,
+     "difficulty": 2,
+     "weight": 2.5,
+     "minutes": 60,
+     "prereqs": [
+      "外派人员的选拔与培训"
+     ]
+    },
+    {
+     "chapter": "第8章 跨国公司的风险与社会责任",
+     "title": "政治风险的评价与防范",
+     "summary": "能识别征收、汇兑限制与暴力冲突等政治风险，判断通过投保、本地化与分散布局降低风险的有效性。",
+     "importance": 3,
+     "difficulty": 2,
+     "weight": 6.7,
+     "minutes": 50,
+     "prereqs": []
+    },
+    {
+     "chapter": "第8章 跨国公司的风险与社会责任",
+     "title": "跨国公司的社会责任边界",
+     "summary": "能说明跨国公司在劳工、环境与反腐败方面的责任边界，判断东道国与母国标准不一致时的处理原则。",
+     "importance": 2,
+     "difficulty": 2,
+     "weight": 4.7,
+     "minutes": 55,
+     "prereqs": [
+      "政治风险的评价与防范"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "国际经济学",
+   "points": [
+    {
+     "chapter": "第1章 国际经济学导论与世界市场",
+     "title": "国际经济学的研究对象",
+     "summary": "能说明国际经济学与封闭经济分析的差别，判断哪些问题属于国际贸易部分、哪些属于国际金融部分。",
+     "importance": 1,
+     "difficulty": 1,
+     "weight": 1.8,
+     "minutes": 30,
+     "prereqs": []
+    },
+    {
+     "chapter": "第1章 国际经济学导论与世界市场",
+     "title": "对外贸易与经济增长",
+     "summary": "能说明贸易如何通过规模经济与技术溢出带动增长，判断贸易依存度变化所反映的开放程度与结构特征。",
+     "importance": 2,
+     "difficulty": 2,
+     "weight": 4.2,
+     "minutes": 55,
+     "prereqs": [
+      "国际经济学的研究对象"
+     ]
+    },
+    {
+     "chapter": "第1章 国际经济学导论与世界市场",
+     "title": "国际分工的类型与格局",
+     "summary": "能区分垂直型与水平型国际分工，判断一国在国际分工体系中的位置以及参与分工可能获得的贸易利益。",
+     "importance": 2,
+     "difficulty": 1,
+     "weight": 3.8,
+     "minutes": 40,
+     "prereqs": [
+      "国际经济学的研究对象"
+     ]
+    },
+    {
+     "chapter": "第2章 古典国际贸易理论",
+     "title": "重商主义的政策主张",
+     "summary": "能概括重商主义关于财富与贸易差额的观点，判断其把贸易视为零和博弈时在推理上的关键缺陷。",
+     "importance": 1,
+     "difficulty": 1,
+     "weight": 1.8,
+     "minutes": 30,
+     "prereqs": []
+    },
+    {
+     "chapter": "第2章 古典国际贸易理论",
+     "title": "绝对优势与比较优势的推导",
+     "summary": "能用两国两商品的劳动投入数据推导比较优势，判断分工方向与贸易后两国福利改善的成立条件。",
+     "importance": 3,
+     "difficulty": 2,
+     "weight": 6,
+     "minutes": 55,
+     "prereqs": []
+    },
+    {
+     "chapter": "第2章 古典国际贸易理论",
+     "title": "机会成本与生产可能性边界",
+     "summary": "能借助生产可能性边界说明机会成本递增下的分工界限，判断专业化推进到何种程度后贸易利益消失。",
+     "importance": 3,
+     "difficulty": 3,
+     "weight": 6.8,
+     "minutes": 90,
+     "prereqs": [
+      "绝对优势与比较优势的推导"
+     ]
+    },
+    {
+     "chapter": "第2章 古典国际贸易理论",
+     "title": "贸易条件及其变动",
+     "summary": "能计算商品贸易条件并判断其改善或恶化的方向，说明贸易条件变动对进口能力与福利水平的实际影响。",
+     "importance": 2,
+     "difficulty": 2,
+     "weight": 4.2,
+     "minutes": 50,
+     "prereqs": [
+      "绝对优势与比较优势的推导"
+     ]
+    },
+    {
+     "chapter": "第3章 现代贸易理论与要素流动",
+     "title": "要素禀赋理论的结论",
+     "summary": "能说明要素丰裕度与产品要素密集度的对应关系，判断该定理成立所需的完全竞争与技术相同假定。",
+     "importance": 3,
+     "difficulty": 2,
+     "weight": 6,
+     "minutes": 55,
+     "prereqs": [
+      "绝对优势与比较优势的推导"
+     ]
+    },
+    {
+     "chapter": "第3章 现代贸易理论与要素流动",
+     "title": "要素价格均等化与收入分配",
+     "summary": "能借助斯托尔珀-萨缪尔森定理判断贸易对要素报酬的影响，说明贸易受益者与受损者在部门间的分布。",
+     "importance": 3,
+     "difficulty": 3,
+     "weight": 6.8,
+     "minutes": 90,
+     "prereqs": [
+      "要素禀赋理论的结论"
+     ]
+    },
+    {
+     "chapter": "第3章 现代贸易理论与要素流动",
+     "title": "规模经济与产业内贸易",
+     "summary": "能说明规模经济与产品差异化如何导致同产业双向贸易，判断产业内贸易比重上升所反映的结构变化。",
+     "importance": 2,
+     "difficulty": 2,
+     "weight": 4.2,
+     "minutes": 50,
+     "prereqs": [
+      "要素禀赋理论的结论"
+     ]
+    },
+    {
+     "chapter": "第3章 现代贸易理论与要素流动",
+     "title": "国际资本流动的福利效应",
+     "summary": "能分析资本跨国流动对输出国与输入国要素报酬的影响，判断资本流动带来总福利增加的具体来源。",
+     "importance": 1,
+     "difficulty": 2,
+     "weight": 2.3,
+     "minutes": 55,
+     "prereqs": [
+      "要素价格均等化与收入分配"
+     ]
+    },
+    {
+     "chapter": "第4章 贸易政策与关税",
+     "title": "关税的分类与计征方式",
+     "summary": "能按征收目的与计征方式对关税分类，判断从价税与从量税在商品价格波动时保护效果的差异。",
+     "importance": 1,
+     "difficulty": 1,
+     "weight": 1.8,
+     "minutes": 40,
+     "prereqs": []
+    },
+    {
+     "chapter": "第4章 贸易政策与关税",
+     "title": "关税的局部均衡效应",
+     "summary": "能画图说明关税的生产、消费、贸易与收入效应，判断净福利损失由生产扭曲与消费扭曲两部分构成。",
+     "importance": 3,
+     "difficulty": 3,
+     "weight": 6.8,
+     "minutes": 80,
+     "prereqs": [
+      "关税的分类与计征方式"
+     ]
+    },
+    {
+     "chapter": "第4章 贸易政策与关税",
+     "title": "关税的有效保护率",
+     "summary": "能区分名义保护率与有效保护率，判断对投入品征税如何使最终品获得的实际保护程度发生改变。",
+     "importance": 2,
+     "difficulty": 3,
+     "weight": 4.9,
+     "minutes": 85,
+     "prereqs": [
+      "关税的局部均衡效应"
+     ]
+    },
+    {
+     "chapter": "第4章 贸易政策与关税",
+     "title": "最优关税与贸易报复",
+     "summary": "能说明大国征收关税如何通过改善贸易条件获益，判断最优关税存在的前提与招致报复后的最终结果。",
+     "importance": 1,
+     "difficulty": 2,
+     "weight": 2.3,
+     "minutes": 60,
+     "prereqs": [
+      "关税的局部均衡效应"
+     ]
+    },
+    {
+     "chapter": "第5章 非关税壁垒与经济一体化",
+     "title": "进口配额的经济效应",
+     "summary": "能比较配额与关税在价格、数量与租金归属上的差别，判断配额租金流向不同主体时的福利后果。",
+     "importance": 3,
+     "difficulty": 2,
+     "weight": 6,
+     "minutes": 50,
+     "prereqs": [
+      "关税的局部均衡效应"
+     ]
+    },
+    {
+     "chapter": "第5章 非关税壁垒与经济一体化",
+     "title": "倾销的类型与反倾销",
+     "summary": "能判别持续性、掠夺性与偶然性倾销，说明反倾销调查的构成要件以及对出口国造成的直接损失。",
+     "importance": 2,
+     "difficulty": 2,
+     "weight": 4.2,
+     "minutes": 55,
+     "prereqs": [
+      "进口配额的经济效应"
+     ]
+    },
+    {
+     "chapter": "第5章 非关税壁垒与经济一体化",
+     "title": "关税同盟的贸易创造与转移",
+     "summary": "能区分贸易创造与贸易转移效应，判断关税同盟对成员国福利的净影响取决于两类效应的相对大小。",
+     "importance": 3,
+     "difficulty": 3,
+     "weight": 6.8,
+     "minutes": 90,
+     "prereqs": [
+      "进口配额的经济效应"
+     ]
+    },
+    {
+     "chapter": "第6章 国际收支与外汇市场",
+     "title": "国际收支平衡表的构成",
+     "summary": "能按经常账户、资本与金融账户归类交易，判断一笔跨境交易应记入借方还是贷方以及储备的变动方向。",
+     "importance": 3,
+     "difficulty": 2,
+     "weight": 6,
+     "minutes": 50,
+     "prereqs": []
+    },
+    {
+     "chapter": "第6章 国际收支与外汇市场",
+     "title": "外汇市场的交易类型",
+     "summary": "能区分即期、远期与掉期交易的功能，判断进出口商在何种情况下应通过远期交易锁定汇率风险。",
+     "importance": 1,
+     "difficulty": 2,
+     "weight": 2.3,
+     "minutes": 55,
+     "prereqs": [
+      "国际收支平衡表的构成"
+     ]
+    },
+    {
+     "chapter": "第7章 汇率决定与开放经济政策",
+     "title": "购买力平价与利率平价",
+     "summary": "能运用两种平价判断汇率的长期水平与远期升贴水，说明现实汇率偏离平价的粘性价格与交易成本原因。",
+     "importance": 3,
+     "difficulty": 3,
+     "weight": 6.8,
+     "minutes": 90,
+     "prereqs": [
+      "国际收支平衡表的构成"
+     ]
+    },
+    {
+     "chapter": "第7章 汇率决定与开放经济政策",
+     "title": "开放经济的政策搭配",
+     "summary": "能说明财政政策与货币政策在固定与浮动汇率下的效果差异，判断同时实现内外均衡可用何种政策组合。",
+     "importance": 2,
+     "difficulty": 2,
+     "weight": 4.2,
+     "minutes": 50,
+     "prereqs": [
+      "购买力平价与利率平价"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "Python经济数据分析与应用",
+   "points": [
+    {
+     "chapter": "第1章 经济数据的获取与文件格式",
+     "title": "常见数据文件的读取方法",
+     "summary": "能用pandas读取CSV、Excel与JSON文件，判断编码、分隔符与表头不匹配时应当调整哪些读取参数。",
+     "importance": 2,
+     "difficulty": 1,
+     "weight": 4.2,
+     "minutes": 30,
+     "prereqs": []
+    },
+    {
+     "chapter": "第1章 经济数据的获取与文件格式",
+     "title": "数据接口与网络数据抓取",
+     "summary": "能通过接口请求获取公开经济数据并解析为表格，判断请求频率、字段缺失与分页处理需要注意的细节。",
+     "importance": 1,
+     "difficulty": 2,
+     "weight": 2.5,
+     "minutes": 55,
+     "prereqs": [
+      "常见数据文件的读取方法"
+     ]
+    },
+    {
+     "chapter": "第1章 经济数据的获取与文件格式",
+     "title": "数据类型的识别与转换",
+     "summary": "能识别数值、字符串与日期三类字段并完成类型转换，判断转换失败产生的缺失值与强制转换的后果。",
+     "importance": 2,
+     "difficulty": 1,
+     "weight": 4.2,
+     "minutes": 40,
+     "prereqs": [
+      "常见数据文件的读取方法"
+     ]
+    },
+    {
+     "chapter": "第2章 Python语言基础与程序结构",
+     "title": "列表与字典的组织数据",
+     "summary": "能用列表与字典组织多组经济指标数据，判断在需要按键取值或需要保持顺序时该选用哪种结构。",
+     "importance": 1,
+     "difficulty": 1,
+     "weight": 2,
+     "minutes": 30,
+     "prereqs": []
+    },
+    {
+     "chapter": "第2章 Python语言基础与程序结构",
+     "title": "条件分支与循环的控制",
+     "summary": "能用条件判断与循环完成分组计算，判断批量处理多个年份数据时循环边界与缩进错误的实际后果。",
+     "importance": 2,
+     "difficulty": 2,
+     "weight": 4.6,
+     "minutes": 55,
+     "prereqs": [
+      "列表与字典的组织数据"
+     ]
+    },
+    {
+     "chapter": "第2章 Python语言基础与程序结构",
+     "title": "函数的定义与参数传递",
+     "summary": "能把重复的指标计算封装为函数并设置默认参数，判断可变对象作默认参数时被多次调用共享的问题。",
+     "importance": 2,
+     "difficulty": 2,
+     "weight": 4.6,
+     "minutes": 60,
+     "prereqs": [
+      "条件分支与循环的控制"
+     ]
+    },
+    {
+     "chapter": "第3章 NumPy数组与数值计算",
+     "title": "NumPy数组的创建与运算",
+     "summary": "能创建一维与二维数组并完成向量化运算，判断广播规则不匹配时维度错误出现的位置与原因。",
+     "importance": 2,
+     "difficulty": 2,
+     "weight": 4.6,
+     "minutes": 50,
+     "prereqs": [
+      "列表与字典的组织数据"
+     ]
+    },
+    {
+     "chapter": "第3章 NumPy数组与数值计算",
+     "title": "数组的索引与切片",
+     "summary": "能用布尔索引与切片筛选满足条件的样本，判断视图与副本的差别以及修改视图对原数组造成的影响。",
+     "importance": 3,
+     "difficulty": 2,
+     "weight": 6.6,
+     "minutes": 55,
+     "prereqs": [
+      "NumPy数组的创建与运算"
+     ]
+    },
+    {
+     "chapter": "第3章 NumPy数组与数值计算",
+     "title": "矩阵运算与聚合函数",
+     "summary": "能用矩阵乘法与聚合函数计算加权指标，判断按行或按列聚合时轴参数取不同值得到的结果差异。",
+     "importance": 1,
+     "difficulty": 3,
+     "weight": 3.2,
+     "minutes": 90,
+     "prereqs": [
+      "数组的索引与切片"
+     ]
+    },
+    {
+     "chapter": "第4章 pandas数据整理与清洗",
+     "title": "DataFrame的索引与筛选",
+     "summary": "能用标签索引与位置索引取数，判断链式赋值失效的原因以及把赋值语句改写为单步操作的写法。",
+     "importance": 3,
+     "difficulty": 2,
+     "weight": 6.6,
+     "minutes": 50,
+     "prereqs": [
+      "数组的索引与切片"
+     ]
+    },
+    {
+     "chapter": "第4章 pandas数据整理与清洗",
+     "title": "缺失值与重复值的处理",
+     "summary": "能识别缺失值的分布并选择删除或填补，判断用均值填补对分组均值与相关系数估计造成的偏差。",
+     "importance": 3,
+     "difficulty": 2,
+     "weight": 6.6,
+     "minutes": 55,
+     "prereqs": [
+      "DataFrame的索引与筛选"
+     ]
+    },
+    {
+     "chapter": "第4章 pandas数据整理与清洗",
+     "title": "分组聚合与透视表",
+     "summary": "能按分组变量计算多项指标并生成透视表，判断多级索引如何重置为普通列以及聚合结果的排序方式。",
+     "importance": 3,
+     "difficulty": 3,
+     "weight": 7.6,
+     "minutes": 90,
+     "prereqs": [
+      "缺失值与重复值的处理"
+     ]
+    },
+    {
+     "chapter": "第4章 pandas数据整理与清洗",
+     "title": "多表合并与连接操作",
+     "summary": "能按公共键完成内连接与外连接，判断连接键重复导致的记录膨胀以及合并后行数核对的具体办法。",
+     "importance": 2,
+     "difficulty": 3,
+     "weight": 5.4,
+     "minutes": 80,
+     "prereqs": [
+      "分组聚合与透视表"
+     ]
+    },
+    {
+     "chapter": "第5章 数据可视化",
+     "title": "折线图与柱状图的绘制",
+     "summary": "能用绘图库画出趋势图与对比图并设置中文标签，判断坐标轴范围与刻度设置不当造成的图形误读。",
+     "importance": 2,
+     "difficulty": 2,
+     "weight": 4.6,
+     "minutes": 55,
+     "prereqs": [
+      "DataFrame的索引与筛选"
+     ]
+    },
+    {
+     "chapter": "第5章 数据可视化",
+     "title": "图形美化与多图组合",
+     "summary": "能调整图例、标注与配色以突出重点数据，判断子图布局参数如何影响多指标对比图的可读性。",
+     "importance": 1,
+     "difficulty": 2,
+     "weight": 2.5,
+     "minutes": 60,
+     "prereqs": [
+      "折线图与柱状图的绘制"
+     ]
+    },
+    {
+     "chapter": "第6章 描述统计与相关分析",
+     "title": "集中趋势与离散程度统计",
+     "summary": "能用代码批量计算均值、中位数与标准差，判断异常值对均值与标准差的影响以及稳健指标的选择。",
+     "importance": 2,
+     "difficulty": 2,
+     "weight": 4.6,
+     "minutes": 50,
+     "prereqs": [
+      "DataFrame的索引与筛选"
+     ]
+    },
+    {
+     "chapter": "第6章 描述统计与相关分析",
+     "title": "相关系数与分组均值比较",
+     "summary": "能计算相关系数矩阵并作分组均值比较，判断相关强弱与样本量对显著性判断产生的共同影响。",
+     "importance": 3,
+     "difficulty": 3,
+     "weight": 7.4,
+     "minutes": 85,
+     "prereqs": [
+      "集中趋势与离散程度统计"
+     ]
+    },
+    {
+     "chapter": "第7章 计量回归的实现与解读",
+     "title": "一元回归的估计与解读",
+     "summary": "能调用回归函数估计系数并读取显著性与拟合优度，判断系数符号的经济含义与遗漏变量带来的偏误。",
+     "importance": 3,
+     "difficulty": 3,
+     "weight": 7.4,
+     "minutes": 90,
+     "prereqs": [
+      "相关系数与分组均值比较"
+     ]
+    },
+    {
+     "chapter": "第7章 计量回归的实现与解读",
+     "title": "虚拟变量与多重共线性",
+     "summary": "能在回归中加入虚拟变量处理类别差异，判断虚拟变量陷阱与解释变量高度相关时系数估计的不稳定。",
+     "importance": 2,
+     "difficulty": 3,
+     "weight": 5.4,
+     "minutes": 80,
+     "prereqs": [
+      "一元回归的估计与解读"
+     ]
+    },
+    {
+     "chapter": "第8章 时间序列与结果输出",
+     "title": "时间序列的趋势与季节分解",
+     "summary": "能对月度或季度数据做趋势与季节分解，判断平稳性不足时直接回归可能出现伪回归的具体原因。",
+     "importance": 2,
+     "difficulty": 3,
+     "weight": 5.4,
+     "minutes": 85,
+     "prereqs": [
+      "一元回归的估计与解读"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "跨境电商实务",
+   "points": [
+    {
+     "chapter": "第1章 跨境电商的业态与平台格局",
+     "title": "跨境电商与传统外贸的区别",
+     "summary": "能说明跨境电商在交易环节、订单特征与主体构成上的变化，判断小额多批次订单对供应链提出的新要求。",
+     "importance": 1,
+     "difficulty": 1,
+     "weight": 2,
+     "minutes": 30,
+     "prereqs": []
+    },
+    {
+     "chapter": "第1章 跨境电商的业态与平台格局",
+     "title": "主流平台的模式差异",
+     "summary": "能比较平台招商、自营与独立站在流量来源与规则约束上的差别，判断新卖家更适合从哪类模式起步。",
+     "importance": 2,
+     "difficulty": 2,
+     "weight": 4.6,
+     "minutes": 55,
+     "prereqs": [
+      "跨境电商与传统外贸的区别"
+     ]
+    },
+    {
+     "chapter": "第1章 跨境电商的业态与平台格局",
+     "title": "跨境电商的监管政策框架",
+     "summary": "能说明综合试验区与零售进口清单的作用，判断某类商品能否按跨境电商方式通关以及相应的申报要求。",
+     "importance": 2,
+     "difficulty": 2,
+     "weight": 4.6,
+     "minutes": 60,
+     "prereqs": [
+      "跨境电商与传统外贸的区别"
+     ]
+    },
+    {
+     "chapter": "第2章 店铺注册与账号运营",
+     "title": "店铺注册与资质准备",
+     "summary": "能列出开店所需的营业执照、品牌授权与收款账户材料，判断资质不全时店铺审核被驳回的常见原因。",
+     "importance": 1,
+     "difficulty": 1,
+     "weight": 2,
+     "minutes": 30,
+     "prereqs": [
+      "主流平台的模式差异"
+     ]
+    },
+    {
+     "chapter": "第2章 店铺注册与账号运营",
+     "title": "商品详情页的撰写要素",
+     "summary": "能按标题、五点描述与关键词布局撰写商品详情，判断卖点表达与平台禁用词之间的合规边界在哪里。",
+     "importance": 3,
+     "difficulty": 2,
+     "weight": 6.6,
+     "minutes": 55,
+     "prereqs": [
+      "店铺注册与资质准备"
+     ]
+    },
+    {
+     "chapter": "第2章 店铺注册与账号运营",
+     "title": "账号绩效与风险控制",
+     "summary": "能读懂订单缺陷率与迟发率等绩效指标，判断指标恶化到何种程度可能触发账号受限以及申诉的流程。",
+     "importance": 2,
+     "difficulty": 2,
+     "weight": 4.6,
+     "minutes": 60,
+     "prereqs": [
+      "店铺注册与资质准备"
+     ]
+    },
+    {
+     "chapter": "第3章 选品与供应链管理",
+     "title": "选品的需求与竞争评估",
+     "summary": "能结合搜索热度、竞争密度与利润空间筛选品类，判断季节性商品与长尾商品在库存风险上的明显差别。",
+     "importance": 3,
+     "difficulty": 3,
+     "weight": 7.4,
+     "minutes": 80,
+     "prereqs": [
+      "商品详情页的撰写要素"
+     ]
+    },
+    {
+     "chapter": "第3章 选品与供应链管理",
+     "title": "供应商开发与产能核实",
+     "summary": "能通过样品测试与产能核实筛选供应商，判断起订量、交期与质量稳定性对补货节奏产生的直接影响。",
+     "importance": 2,
+     "difficulty": 2,
+     "weight": 4.6,
+     "minutes": 55,
+     "prereqs": [
+      "选品的需求与竞争评估"
+     ]
+    },
+    {
+     "chapter": "第3章 选品与供应链管理",
+     "title": "采购成本与毛利率测算",
+     "summary": "能把采购、头程、平台佣金与退货损耗计入成本，判断定价低于盈亏平衡点时的亏损来源与改进方向。",
+     "importance": 3,
+     "difficulty": 3,
+     "weight": 7.3,
+     "minutes": 90,
+     "prereqs": [
+      "供应商开发与产能核实"
+     ]
+    },
+    {
+     "chapter": "第4章 跨境物流与海外仓",
+     "title": "跨境物流方式的比较",
+     "summary": "能比较邮政小包、专线与海外仓在时效、成本与可追踪性上的差别，按商品价值与重量选择物流方案。",
+     "importance": 2,
+     "difficulty": 2,
+     "weight": 4.6,
+     "minutes": 50,
+     "prereqs": [
+      "采购成本与毛利率测算"
+     ]
+    },
+    {
+     "chapter": "第4章 跨境物流与海外仓",
+     "title": "海外仓的备货与周转",
+     "summary": "能根据销售速度确定备货量与补货点，判断滞销库存占用资金与仓储费上升时应当如何清理与止损。",
+     "importance": 3,
+     "difficulty": 3,
+     "weight": 7.3,
+     "minutes": 85,
+     "prereqs": [
+      "跨境物流方式的比较"
+     ]
+    },
+    {
+     "chapter": "第4章 跨境物流与海外仓",
+     "title": "清关与关税的处理",
+     "summary": "能说明报关要素与完税价格的确定方式，判断低报价格或拆单避税可能带来的扣关与罚没风险。",
+     "importance": 2,
+     "difficulty": 2,
+     "weight": 4.6,
+     "minutes": 60,
+     "prereqs": [
+      "跨境物流方式的比较"
+     ]
+    },
+    {
+     "chapter": "第5章 跨境支付与资金结算",
+     "title": "跨境收款账户的选择",
+     "summary": "能比较第三方收款与银行渠道在到账时效与费率上的差异，判断汇率波动对最终结算金额的实际影响。",
+     "importance": 2,
+     "difficulty": 2,
+     "weight": 4.6,
+     "minutes": 50,
+     "prereqs": []
+    },
+    {
+     "chapter": "第5章 跨境支付与资金结算",
+     "title": "平台结算与资金回笼",
+     "summary": "能读懂平台的放款周期与预留金规则，判断账期拉长时现金流缺口出现的时间点以及可行的缓解办法。",
+     "importance": 1,
+     "difficulty": 2,
+     "weight": 2.4,
+     "minutes": 55,
+     "prereqs": [
+      "跨境收款账户的选择"
+     ]
+    },
+    {
+     "chapter": "第6章 站内外营销与流量运营",
+     "title": "站内广告的投放与优化",
+     "summary": "能根据转化率与点击成本调整关键词出价，判断广告花费占比偏高时应优化商品页还是收缩投放范围。",
+     "importance": 3,
+     "difficulty": 3,
+     "weight": 7.3,
+     "minutes": 90,
+     "prereqs": [
+      "商品详情页的撰写要素"
+     ]
+    },
+    {
+     "chapter": "第6章 站内外营销与流量运营",
+     "title": "站外引流与内容营销",
+     "summary": "能说明社交媒体与短视频引流的路径，判断站外流量转化偏低时应先排查落地页还是人群定位问题。",
+     "importance": 1,
+     "difficulty": 2,
+     "weight": 2.4,
+     "minutes": 50,
+     "prereqs": [
+      "站内广告的投放与优化"
+     ]
+    },
+    {
+     "chapter": "第7章 合规、单证与知识产权",
+     "title": "知识产权与侵权风险",
+     "summary": "能识别商标、专利与版权三类侵权情形，判断上架前应完成的检索步骤以及被投诉后应采取的应对顺序。",
+     "importance": 3,
+     "difficulty": 2,
+     "weight": 6.6,
+     "minutes": 55,
+     "prereqs": [
+      "商品详情页的撰写要素"
+     ]
+    },
+    {
+     "chapter": "第7章 合规、单证与知识产权",
+     "title": "出口单证与合规申报",
+     "summary": "能准备报关、商检与退税所需单证，判断单证信息不一致时对通关进度与退税到账造成的影响。",
+     "importance": 2,
+     "difficulty": 2,
+     "weight": 4.6,
+     "minutes": 60,
+     "prereqs": [
+      "清关与关税的处理"
+     ]
+    },
+    {
+     "chapter": "第8章 客服、评价与数据运营",
+     "title": "评价管理与售后处理",
+     "summary": "能制定差评响应与退换货处理流程，判断退款率与评价分数变化对流量分配和转化率产生的连带影响。",
+     "importance": 2,
+     "difficulty": 2,
+     "weight": 4.6,
+     "minutes": 50,
+     "prereqs": [
+      "账号绩效与风险控制"
+     ]
+    },
+    {
+     "chapter": "第8章 客服、评价与数据运营",
+     "title": "经营数据的看板分析",
+     "summary": "能搭建曝光、点击、转化与复购的指标看板，判断某一环节指标下滑时应优先排查流量还是商品本身。",
+     "importance": 3,
+     "difficulty": 3,
+     "weight": 7.3,
+     "minutes": 85,
+     "prereqs": [
+      "评价管理与售后处理"
+     ]
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,859 @@
+{
+  "college": "金融与贸易学院",
+  "major": "金融工程",
+  "batch": 1,
+  "courses": [
+    {
+      "name": "微观经济学",
+      "points": [
+        {
+          "chapter": "第1章 经济学导论",
+          "title": "稀缺性与机会成本",
+          "summary": "能判断资源稀缺条件下的取舍，用机会成本衡量放弃的最大收益，并说明沉没成本不该进入决策。",
+          "importance": 3,
+          "difficulty": 1,
+          "weight": 6.5,
+          "minutes": 25,
+          "prereqs": []
+        },
+        {
+          "chapter": "第1章 经济学导论",
+          "title": "微观经济学的三大基本问题",
+          "summary": "能说明生产什么、如何生产、为谁生产三问如何被价格机制回答，并举例判断计划与市场配置的差别。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 2.5,
+          "minutes": 30,
+          "prereqs": [
+            "稀缺性与机会成本"
+          ]
+        },
+        {
+          "chapter": "第2章 供给与需求",
+          "title": "需求曲线的移动与需求量变动",
+          "summary": "能区分沿需求曲线的移动与整条曲线的移动，判断收入、偏好与替代品价格变化影响的方向。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5,
+          "minutes": 60,
+          "prereqs": []
+        },
+        {
+          "chapter": "第2章 供给与需求",
+          "title": "市场均衡价格与均衡数量",
+          "summary": "会用供求方程联立求解均衡价格与均衡数量，判断价格偏离均衡时出现过剩还是短缺及回归趋势。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 6.6,
+          "minutes": 45,
+          "prereqs": [
+            "需求曲线的移动与需求量变动"
+          ]
+        },
+        {
+          "chapter": "第2章 供给与需求",
+          "title": "需求价格弹性与厂商收益",
+          "summary": "会计算点弹性与弧弹性，判断弹性大小决定涨价或降价对总收益的影响方向，并说明税负转嫁关系。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 6.6,
+          "minutes": 85,
+          "prereqs": [
+            "市场均衡价格与均衡数量"
+          ]
+        },
+        {
+          "chapter": "第2章 供给与需求",
+          "title": "价格管制的福利效应",
+          "summary": "会画最高限价与最低限价，计算消费者剩余、生产者剩余与无谓损失，判断管制造成的短缺或过剩。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5,
+          "minutes": 60,
+          "prereqs": [
+            "市场均衡价格与均衡数量"
+          ]
+        },
+        {
+          "chapter": "第3章 消费者行为理论",
+          "title": "边际效用递减与消费者均衡",
+          "summary": "会用每元边际效用相等条件求最优购买组合，判断消费者是否实现效用最大化，说明递减规律的作用。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5,
+          "minutes": 45,
+          "prereqs": []
+        },
+        {
+          "chapter": "第3章 消费者行为理论",
+          "title": "无差异曲线与边际替代率",
+          "summary": "会画无差异曲线并说明其凸向原点的原因，计算边际替代率并判断递减规律在替代品间是否成立。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5,
+          "minutes": 55,
+          "prereqs": []
+        },
+        {
+          "chapter": "第3章 消费者行为理论",
+          "title": "预算约束线与消费者最优选择",
+          "summary": "会写预算方程并求与无差异曲线的切点，判断收入与价格变化对预算线和最优购买组合的影响。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5,
+          "minutes": 60,
+          "prereqs": [
+            "无差异曲线与边际替代率"
+          ]
+        },
+        {
+          "chapter": "第3章 消费者行为理论",
+          "title": "替代效应与收入效应的分解",
+          "summary": "会用希克斯分解判断价格下降时两种效应的方向与大小，说明吉芬商品违背需求定律的条件。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 6.6,
+          "minutes": 70,
+          "prereqs": [
+            "预算约束线与消费者最优选择"
+          ]
+        },
+        {
+          "chapter": "第4章 生产与成本",
+          "title": "短期生产函数与边际报酬递减",
+          "summary": "会计算总产量、平均产量与边际产量，判断三者关系与合理投入区间，说明边际报酬递减的成立条件。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5,
+          "minutes": 55,
+          "prereqs": []
+        },
+        {
+          "chapter": "第4章 生产与成本",
+          "title": "等产量线与边际技术替代率",
+          "summary": "会画等产量线并计算边际技术替代率，判断要素替代的难易与等成本线相切时的最优要素组合。",
+          "importance": 1,
+          "difficulty": 2,
+          "weight": 2.5,
+          "minutes": 60,
+          "prereqs": [
+            "短期生产函数与边际报酬递减"
+          ]
+        },
+        {
+          "chapter": "第4章 生产与成本",
+          "title": "短期成本曲线的相互关系",
+          "summary": "会由总成本推出平均成本与边际成本，判断边际成本穿过平均成本最低点的原因与各曲线的形状来源。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5,
+          "minutes": 45,
+          "prereqs": [
+            "短期生产函数与边际报酬递减"
+          ]
+        },
+        {
+          "chapter": "第4章 生产与成本",
+          "title": "规模经济与长期平均成本",
+          "summary": "能判断规模经济、规模不经济与范围经济的差别，说明长期平均成本呈U形的原因与学习效应的作用。",
+          "importance": 1,
+          "difficulty": 2,
+          "weight": 2.5,
+          "minutes": 55,
+          "prereqs": [
+            "短期成本曲线的相互关系"
+          ]
+        },
+        {
+          "chapter": "第5章 完全竞争市场",
+          "title": "完全竞争厂商的短期均衡",
+          "summary": "会用边际收益等于边际成本确定产量，判断价格与平均成本关系下厂商盈利、保本还是亏损。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 6.6,
+          "minutes": 105,
+          "prereqs": [
+            "短期成本曲线的相互关系"
+          ]
+        },
+        {
+          "chapter": "第5章 完全竞争市场",
+          "title": "停止营业点与短期供给曲线",
+          "summary": "会判断价格低于平均可变成本时的停产决策，说明短期供给曲线是停止营业点以上的边际成本曲线。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5,
+          "minutes": 45,
+          "prereqs": [
+            "完全竞争厂商的短期均衡"
+          ]
+        },
+        {
+          "chapter": "第6章 不完全竞争市场",
+          "title": "垄断厂商的边际收益与定价",
+          "summary": "会由需求曲线推出边际收益曲线，用边际收益等于边际成本定产量并回代求垄断价格与福利损失。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 6.6,
+          "minutes": 85,
+          "prereqs": [
+            "完全竞争厂商的短期均衡"
+          ]
+        },
+        {
+          "chapter": "第6章 不完全竞争市场",
+          "title": "价格歧视的三种等级",
+          "summary": "能区分一级、二级与三级价格歧视的实施条件，判断同一商品分组定价对垄断厂商利润的影响。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5,
+          "minutes": 60,
+          "prereqs": [
+            "垄断厂商的边际收益与定价"
+          ]
+        },
+        {
+          "chapter": "第7章 要素市场与市场失灵",
+          "title": "外部性与科斯定理",
+          "summary": "会判断正负外部性造成的产量偏离，说明庇古税与科斯定理的适用条件以及交易成本在其中的作用。",
+          "importance": 2,
+          "difficulty": 3,
+          "weight": 5.5,
+          "minutes": 70,
+          "prereqs": []
+        },
+        {
+          "chapter": "第7章 要素市场与市场失灵",
+          "title": "公共物品与搭便车问题",
+          "summary": "能按排他性与竞争性判断物品类型，说明公共物品需求曲线的纵向加总与市场供给不足的原因。",
+          "importance": 1,
+          "difficulty": 2,
+          "weight": 2.5,
+          "minutes": 55,
+          "prereqs": [
+            "外部性与科斯定理"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "宏观经济学",
+      "points": [
+        {
+          "chapter": "第1章 国民收入核算",
+          "title": "国内生产总值的三种核算方法",
+          "summary": "会用支出法、收入法与生产法核算国内生产总值，判断中间产品、二手交易与转移支付是否计入。",
+          "importance": 3,
+          "difficulty": 1,
+          "weight": 7,
+          "minutes": 25,
+          "prereqs": []
+        },
+        {
+          "chapter": "第1章 国民收入核算",
+          "title": "名义GDP与实际GDP的换算",
+          "summary": "会用价格指数把名义值折算为实际值，判断通胀年份两种口径增速的差异与平减指数的含义。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5,
+          "minutes": 55,
+          "prereqs": [
+            "国内生产总值的三种核算方法"
+          ]
+        },
+        {
+          "chapter": "第2章 简单国民收入决定模型",
+          "title": "消费函数与边际消费倾向",
+          "summary": "会由消费函数求边际消费倾向与平均消费倾向，判断收入变动时消费增量的比例与曲线平移因素。",
+          "importance": 2,
+          "difficulty": 1,
+          "weight": 5,
+          "minutes": 35,
+          "prereqs": []
+        },
+        {
+          "chapter": "第2章 简单国民收入决定模型",
+          "title": "乘数原理与乘数计算",
+          "summary": "会算投资乘数、政府购买乘数与税收乘数，判断边际消费倾向变化对乘数大小的放大作用。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 7,
+          "minutes": 70,
+          "prereqs": [
+            "消费函数与边际消费倾向"
+          ]
+        },
+        {
+          "chapter": "第2章 简单国民收入决定模型",
+          "title": "三部门经济的均衡收入",
+          "summary": "会用收入等于消费加投资加政府购买求均衡产出，判断计划支出与实际产出的缺口如何收敛。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5,
+          "minutes": 55,
+          "prereqs": [
+            "乘数原理与乘数计算"
+          ]
+        },
+        {
+          "chapter": "第3章 产品市场与货币市场均衡",
+          "title": "IS曲线的推导与移动",
+          "summary": "会由产品市场均衡条件推导IS方程，判断自发支出与利率敏感度变化引起曲线移动的方向与斜率。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 7.1,
+          "minutes": 105,
+          "prereqs": [
+            "三部门经济的均衡收入"
+          ]
+        },
+        {
+          "chapter": "第3章 产品市场与货币市场均衡",
+          "title": "LM曲线的推导与流动性陷阱",
+          "summary": "会由货币供求均衡推导LM方程，判断投机性货币需求对曲线形状的影响，说明流动性陷阱区间。",
+          "importance": 1,
+          "difficulty": 2,
+          "weight": 2.5,
+          "minutes": 45,
+          "prereqs": [
+            "IS曲线的推导与移动"
+          ]
+        },
+        {
+          "chapter": "第3章 产品市场与货币市场均衡",
+          "title": "IS-LM模型的均衡与政策效应",
+          "summary": "会在IS-LM图上定位均衡点，判断财政政策与货币政策对产出与利率的短期影响及挤出程度。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 7.1,
+          "minutes": 85,
+          "prereqs": [
+            "LM曲线的推导与流动性陷阱"
+          ]
+        },
+        {
+          "chapter": "第4章 总需求与总供给模型",
+          "title": "总需求曲线的推导机制",
+          "summary": "能说明价格水平通过实际货币余额与利率影响总需求，判断曲线向右下倾斜的原因与移动因素。",
+          "importance": 1,
+          "difficulty": 2,
+          "weight": 2.5,
+          "minutes": 60,
+          "prereqs": [
+            "IS-LM模型的均衡与政策效应"
+          ]
+        },
+        {
+          "chapter": "第4章 总需求与总供给模型",
+          "title": "短期与长期总供给曲线",
+          "summary": "能区分粘性价格下向上倾斜的短期供给曲线与长期垂直曲线，判断需求冲击在短期与长期的不同后果。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5,
+          "minutes": 45,
+          "prereqs": [
+            "总需求曲线的推导机制"
+          ]
+        },
+        {
+          "chapter": "第5章 宏观经济政策",
+          "title": "财政政策工具与挤出效应",
+          "summary": "会判断政府购买、转移支付与税收变动对总需求的作用，说明利率上升挤出投资的传导机制。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 7.1,
+          "minutes": 55,
+          "prereqs": []
+        },
+        {
+          "chapter": "第5章 宏观经济政策",
+          "title": "货币政策的三大工具",
+          "summary": "会判断法定准备金率、再贴现率与公开市场操作的方向性效果，说明基础货币与货币供给的变动路径。",
+          "importance": 2,
+          "difficulty": 1,
+          "weight": 5,
+          "minutes": 35,
+          "prereqs": [
+            "财政政策工具与挤出效应"
+          ]
+        },
+        {
+          "chapter": "第5章 宏观经济政策",
+          "title": "财政政策与货币政策的搭配",
+          "summary": "能比较两种政策在产出、利率与通胀上的差别，针对不同经济态势判断应采用的松紧组合。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5,
+          "minutes": 45,
+          "prereqs": [
+            "货币政策的三大工具"
+          ]
+        },
+        {
+          "chapter": "第6章 失业与通货膨胀",
+          "title": "失业的类型与自然失业率",
+          "summary": "能区分摩擦性、结构性与周期性失业，判断充分就业下的失业构成与自然失业率的政策含义。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 2.5,
+          "minutes": 30,
+          "prereqs": []
+        },
+        {
+          "chapter": "第6章 失业与通货膨胀",
+          "title": "菲利普斯曲线的短期与长期",
+          "summary": "会说明短期通胀与失业的替代关系，判断预期调整后长期曲线垂直的原因与理性预期的含义。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 7.1,
+          "minutes": 105,
+          "prereqs": [
+            "失业的类型与自然失业率"
+          ]
+        },
+        {
+          "chapter": "第6章 失业与通货膨胀",
+          "title": "通货膨胀的成因与再分配效应",
+          "summary": "能区分需求拉动与成本推动型通胀，判断未预期通胀对债权人、债务人及持有货币者的实际影响。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5,
+          "minutes": 45,
+          "prereqs": [
+            "菲利普斯曲线的短期与长期"
+          ]
+        },
+        {
+          "chapter": "第7章 经济增长与经济周期",
+          "title": "索洛模型的稳态与资本积累",
+          "summary": "会由人均资本积累方程求稳态，判断储蓄率、折旧率与人口增长率变化对稳态人均产出的影响。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 7.1,
+          "minutes": 85,
+          "prereqs": []
+        },
+        {
+          "chapter": "第7章 经济增长与经济周期",
+          "title": "增长核算方程与全要素生产率",
+          "summary": "会用增长核算方程分解资本、劳动与技术进步的贡献，判断各要素贡献份额的估算思路与残差含义。",
+          "importance": 1,
+          "difficulty": 3,
+          "weight": 3,
+          "minutes": 105,
+          "prereqs": [
+            "索洛模型的稳态与资本积累"
+          ]
+        },
+        {
+          "chapter": "第7章 经济增长与经济周期",
+          "title": "经济周期的阶段与指标",
+          "summary": "能划分繁荣、衰退、萧条与复苏四个阶段，判断领先、同步与滞后指标在预测中的不同作用。",
+          "importance": 2,
+          "difficulty": 1,
+          "weight": 5,
+          "minutes": 25,
+          "prereqs": []
+        }
+      ]
+    },
+    {
+      "name": "计量经济学",
+      "points": [
+        {
+          "chapter": "第1章 导论",
+          "title": "计量经济模型的构建步骤",
+          "summary": "能按设定、估计、检验与应用的顺序说明建模流程，判断模型设定与数据可得性之间的取舍关系。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 2.5,
+          "minutes": 25,
+          "prereqs": []
+        },
+        {
+          "chapter": "第1章 导论",
+          "title": "数据类型与变量分类",
+          "summary": "能区分横截面、时间序列与面板数据，判断被解释变量与解释变量的类型及虚拟变量的取值规则。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 2.5,
+          "minutes": 30,
+          "prereqs": [
+            "计量经济模型的构建步骤"
+          ]
+        },
+        {
+          "chapter": "第2章 一元线性回归模型",
+          "title": "普通最小二乘估计量的推导",
+          "summary": "会由残差平方和最小化条件推导正规方程，写出斜率与截距的估计式并判断估计量的代数性质。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 6.5,
+          "minutes": 105,
+          "prereqs": []
+        },
+        {
+          "chapter": "第2章 一元线性回归模型",
+          "title": "高斯-马尔可夫假定与BLUE性质",
+          "summary": "能逐条说明线性、无偏与最小方差的假定条件，判断某一假定被破坏时估计量性质的改变。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5,
+          "minutes": 45,
+          "prereqs": [
+            "普通最小二乘估计量的推导"
+          ]
+        },
+        {
+          "chapter": "第2章 一元线性回归模型",
+          "title": "拟合优度与可决系数",
+          "summary": "会算总离差平方和的分解与可决系数，判断拟合优度高低的含义及其不能证明因果关系的原因。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 6.5,
+          "minutes": 55,
+          "prereqs": [
+            "普通最小二乘估计量的推导"
+          ]
+        },
+        {
+          "chapter": "第2章 一元线性回归模型",
+          "title": "回归系数的显著性检验",
+          "summary": "会构造t统计量并查表判断系数是否显著，说明p值与置信区间在结论上的一致性与两类错误。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 6.6,
+          "minutes": 105,
+          "prereqs": [
+            "拟合优度与可决系数"
+          ]
+        },
+        {
+          "chapter": "第3章 多元线性回归模型",
+          "title": "多元回归的矩阵形式与参数估计",
+          "summary": "会写出矩阵形式的模型与最小二乘估计式，判断解释变量个数增加时估计结果与解释的变化。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5,
+          "minutes": 45,
+          "prereqs": [
+            "普通最小二乘估计量的推导"
+          ]
+        },
+        {
+          "chapter": "第3章 多元线性回归模型",
+          "title": "调整后可决系数与模型选择",
+          "summary": "会计算调整后的可决系数，判断增加变量对两个指标的不同影响以及在模型比较中的取舍依据。",
+          "importance": 2,
+          "difficulty": 1,
+          "weight": 5,
+          "minutes": 30,
+          "prereqs": [
+            "拟合优度与可决系数"
+          ]
+        },
+        {
+          "chapter": "第3章 多元线性回归模型",
+          "title": "多重共线性的识别与处理",
+          "summary": "会由方差膨胀因子与系数标准误判断共线程度，说明剔除变量、取差分与增加样本的处理效果。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 6.6,
+          "minutes": 60,
+          "prereqs": [
+            "多元回归的矩阵形式与参数估计"
+          ]
+        },
+        {
+          "chapter": "第4章 异方差与自相关",
+          "title": "异方差的检验方法",
+          "summary": "会用怀特检验与残差图示判断方差是否随解释变量变化，说明异方差对标准误与检验的影响。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5,
+          "minutes": 45,
+          "prereqs": []
+        },
+        {
+          "chapter": "第4章 异方差与自相关",
+          "title": "加权最小二乘法修正异方差",
+          "summary": "会按方差结构选取权重做加权估计，判断修正后标准误与显著性检验结果的变化方向与代价。",
+          "importance": 2,
+          "difficulty": 3,
+          "weight": 5.5,
+          "minutes": 85,
+          "prereqs": [
+            "异方差的检验方法"
+          ]
+        },
+        {
+          "chapter": "第4章 异方差与自相关",
+          "title": "自相关的DW检验",
+          "summary": "会计算DW统计量并判断一阶自相关的存在与方向，说明该检验的适用条件与不能使用的场合。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 6.6,
+          "minutes": 60,
+          "prereqs": []
+        },
+        {
+          "chapter": "第4章 异方差与自相关",
+          "title": "广义差分法修正自相关",
+          "summary": "会用已知或估计的自相关系数做差分变换，判断修正后参数含义与预测精度的改善及样本损失。",
+          "importance": 2,
+          "difficulty": 3,
+          "weight": 5.5,
+          "minutes": 70,
+          "prereqs": [
+            "自相关的DW检验"
+          ]
+        },
+        {
+          "chapter": "第5章 虚拟变量与模型设定",
+          "title": "虚拟变量的设置与交互项",
+          "summary": "会为分类变量设置虚拟变量并避开共线性陷阱，用交互项判断两组样本的斜率与截距是否不同。",
+          "importance": 2,
+          "difficulty": 1,
+          "weight": 5,
+          "minutes": 30,
+          "prereqs": []
+        },
+        {
+          "chapter": "第5章 虚拟变量与模型设定",
+          "title": "模型设定偏误的类型与后果",
+          "summary": "能判断遗漏变量、包含无关变量与错误函数形式三类偏误，说明各自对估计偏误与方差的影响。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 6.6,
+          "minutes": 60,
+          "prereqs": [
+            "虚拟变量的设置与交互项"
+          ]
+        },
+        {
+          "chapter": "第6章 联立方程模型",
+          "title": "联立方程模型的识别问题",
+          "summary": "会用阶条件与秩条件判断方程是否可识别，说明不可识别与过度识别在估计上的处理差异。",
+          "importance": 1,
+          "difficulty": 3,
+          "weight": 3,
+          "minutes": 70,
+          "prereqs": []
+        },
+        {
+          "chapter": "第6章 联立方程模型",
+          "title": "两阶段最小二乘法",
+          "summary": "能说明工具变量的选择条件与两阶段估计步骤，判断过度识别检验的作用与使用局限所在。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5,
+          "minutes": 55,
+          "prereqs": [
+            "联立方程模型的识别问题"
+          ]
+        },
+        {
+          "chapter": "第7章 时间序列计量",
+          "title": "平稳性与单位根检验",
+          "summary": "会用ADF检验判断序列是否含单位根，说明非平稳序列直接回归产生伪回归的机制与主要后果。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5,
+          "minutes": 60,
+          "prereqs": []
+        },
+        {
+          "chapter": "第7章 时间序列计量",
+          "title": "协整与误差修正模型",
+          "summary": "能说明协整的经济含义与检验思路，判断误差修正项系数符号所反映的短期调整速度与方向。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 6.6,
+          "minutes": 45,
+          "prereqs": [
+            "平稳性与单位根检验"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "数字经济",
+      "points": [
+        {
+          "chapter": "第1章 数字经济的界定与测度",
+          "title": "数字经济的概念与构成",
+          "summary": "能界定数字产业化和产业数字化两部分，判断某项业务属于核心层、融合层还是治理范畴。",
+          "importance": 3,
+          "difficulty": 1,
+          "weight": 12,
+          "minutes": 25,
+          "prereqs": []
+        },
+        {
+          "chapter": "第1章 数字经济的界定与测度",
+          "title": "数字经济的统计口径与规模测度",
+          "summary": "能比较窄口径与宽口径的测算差异，判断增加值法、卫星账户与指数法各自适用的场景与局限。",
+          "importance": 1,
+          "difficulty": 2,
+          "weight": 2.5,
+          "minutes": 55,
+          "prereqs": [
+            "数字经济的概念与构成"
+          ]
+        },
+        {
+          "chapter": "第2章 数字技术基础",
+          "title": "云计算的服务模式与部署形态",
+          "summary": "能区分基础设施、平台与软件三层服务的责任边界，判断公有云、私有云与混合云的选型依据。",
+          "importance": 2,
+          "difficulty": 1,
+          "weight": 5,
+          "minutes": 35,
+          "prereqs": []
+        },
+        {
+          "chapter": "第2章 数字技术基础",
+          "title": "大数据与数据要素的特征",
+          "summary": "能说明数据的非竞争性与可复制性，判断数据规模、速度与多样性对分析方法形成的约束。",
+          "importance": 2,
+          "difficulty": 1,
+          "weight": 5,
+          "minutes": 25,
+          "prereqs": []
+        },
+        {
+          "chapter": "第2章 数字技术基础",
+          "title": "区块链的共识机制与信任结构",
+          "summary": "能说明分布式账本与共识机制的作用，判断去中心化程度对交易效率与信任成本的影响方向。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5,
+          "minutes": 55,
+          "prereqs": []
+        },
+        {
+          "chapter": "第2章 数字技术基础",
+          "title": "人工智能的经济属性",
+          "summary": "能判断人工智能作为通用目的技术的溢出效应，说明其降低预测成本、改变任务分工的机制。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 11.5,
+          "minutes": 60,
+          "prereqs": [
+            "大数据与数据要素的特征"
+          ]
+        },
+        {
+          "chapter": "第3章 平台经济与网络效应",
+          "title": "双边市场的定价结构",
+          "summary": "能说明平台对两侧用户的价格分配不反映成本，判断补贴一侧以扩大另一侧需求的定价逻辑。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 12,
+          "minutes": 70,
+          "prereqs": []
+        },
+        {
+          "chapter": "第3章 平台经济与网络效应",
+          "title": "网络效应与临界规模",
+          "summary": "能区分直接与间接网络效应，判断用户规模越过临界点后正反馈的形成条件与锁定风险来源。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 9,
+          "minutes": 55,
+          "prereqs": [
+            "双边市场的定价结构"
+          ]
+        },
+        {
+          "chapter": "第3章 平台经济与网络效应",
+          "title": "平台垄断与规制思路",
+          "summary": "能判断平台市场支配地位的认定难点，说明自我优待、二选一与数据壁垒的规制争议所在。",
+          "importance": 2,
+          "difficulty": 3,
+          "weight": 5.5,
+          "minutes": 105,
+          "prereqs": [
+            "网络效应与临界规模"
+          ]
+        },
+        {
+          "chapter": "第4章 数字化转型",
+          "title": "企业数字化转型的路径",
+          "summary": "能区分业务上云、流程重构与模式创新三个层次，判断转型投入与组织能力匹配的关键环节。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5,
+          "minutes": 45,
+          "prereqs": []
+        },
+        {
+          "chapter": "第4章 数字化转型",
+          "title": "产业数字化的价值链重构",
+          "summary": "能说明数字化对研发、生产与流通环节的改造，判断微笑曲线两端价值分布出现的变化与原因。",
+          "importance": 1,
+          "difficulty": 2,
+          "weight": 2.5,
+          "minutes": 55,
+          "prereqs": [
+            "企业数字化转型的路径"
+          ]
+        },
+        {
+          "chapter": "第5章 数据要素市场",
+          "title": "数据确权与交易机制",
+          "summary": "能比较数据持有权、使用权与经营权的分层安排，判断场内交易与场外交易在成本与合规上的差异。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 9,
+          "minutes": 60,
+          "prereqs": []
+        },
+        {
+          "chapter": "第5章 数据要素市场",
+          "title": "数据要素的收益分配",
+          "summary": "能说明数据贡献度难以计量的原因，判断按要素分配在数据场景下的可行做法与主要争议。",
+          "importance": 1,
+          "difficulty": 3,
+          "weight": 3,
+          "minutes": 70,
+          "prereqs": [
+            "数据确权与交易机制"
+          ]
+        },
+        {
+          "chapter": "第6章 数字贸易与数字治理",
+          "title": "跨境电商与数字服务贸易",
+          "summary": "能区分货物贸易数字化与服务贸易数字交付，判断数字服务贸易壁垒的主要表现形式与影响。",
+          "importance": 2,
+          "difficulty": 1,
+          "weight": 5,
+          "minutes": 30,
+          "prereqs": []
+        },
+        {
+          "chapter": "第6章 数字贸易与数字治理",
+          "title": "数字税与全球治理规则",
+          "summary": "能说明用户参与创造价值引发的征税争议，判断单边数字服务税与多边规则之间的冲突点。",
+          "importance": 2,
+          "difficulty": 3,
+          "weight": 5.5,
+          "minutes": 105,
+          "prereqs": [
+            "跨境电商与数字服务贸易"
+          ]
+        },
+        {
+          "chapter": "第6章 数字贸易与数字治理",
+          "title": "数字鸿沟与包容性发展",
+          "summary": "能区分接入鸿沟与使用能力鸿沟，判断数字普惠政策在群体与区域之间的着力点与落地方式。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 2.5,
+          "minutes": 25,
+          "prereqs": []
+        }
+      ]
+    }
+  ]
+}

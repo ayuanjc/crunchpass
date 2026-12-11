@@ -1,0 +1,823 @@
+{
+  "college": "体育科学学院",
+  "major": "休闲体育",
+  "batch": 1,
+  "courses": [
+    {
+      "name": "休闲体育概论",
+      "points": [
+        {
+          "chapter": "第1章 休闲与休闲体育",
+          "title": "休闲的内涵与基本特征",
+          "summary": "能区分休闲与闲暇、游憩三个概念的边界，说明休闲具有自由选择、自我支配与愉悦体验三个基本特征。",
+          "importance": 3,
+          "difficulty": 1,
+          "weight": 6.4,
+          "minutes": 25,
+          "prereqs": []
+        },
+        {
+          "chapter": "第1章 休闲与休闲体育",
+          "title": "休闲体育的概念界定",
+          "summary": "能把休闲体育从时间、活动形式与价值取向三方面界定清楚，判断某类活动是否属于休闲体育范畴。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5.4,
+          "minutes": 45,
+          "prereqs": [
+            "休闲的内涵与基本特征"
+          ]
+        },
+        {
+          "chapter": "第1章 休闲与休闲体育",
+          "title": "休闲体育与竞技体育的差别",
+          "summary": "能从目的、规则约束、参与门槛与胜负取向四个维度比较两类体育，说明两者在组织方式上的分界。",
+          "importance": 1,
+          "difficulty": 2,
+          "weight": 5.4,
+          "minutes": 45,
+          "prereqs": [
+            "休闲体育的概念界定"
+          ]
+        },
+        {
+          "chapter": "第1章 休闲与休闲体育",
+          "title": "休闲体育与学校体育的联系",
+          "summary": "能说明学校体育为休闲体育提供技能基础，休闲体育反过来延长体育学习的时间跨度，判断二者的衔接点。",
+          "importance": 1,
+          "difficulty": 2,
+          "weight": 4.9,
+          "minutes": 40,
+          "prereqs": [
+            "休闲体育的概念界定"
+          ]
+        },
+        {
+          "chapter": "第2章 休闲体育的发展历程",
+          "title": "现代休闲体育兴起的社会条件",
+          "summary": "能列举余暇时间增加、收入提高、健康观念转变与城市化四条条件，解释它们如何共同推动休闲体育出现。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5.4,
+          "minutes": 45,
+          "prereqs": []
+        },
+        {
+          "chapter": "第2章 休闲体育的发展历程",
+          "title": "我国休闲体育发展的阶段特征",
+          "summary": "能按起步、扩展与多元发展三个阶段描述我国休闲体育的变化，判断各阶段主导项目与参与人群的差异。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 4.4,
+          "minutes": 25,
+          "prereqs": []
+        },
+        {
+          "chapter": "第3章 休闲体育的功能与价值",
+          "title": "休闲体育的健身功能表现",
+          "summary": "能说明休闲体育对心肺耐力、肌肉力量与身体成分的作用途径，判断不同项目对体能要素的侧重。",
+          "importance": 3,
+          "difficulty": 1,
+          "weight": 6.4,
+          "minutes": 30,
+          "prereqs": []
+        },
+        {
+          "chapter": "第3章 休闲体育的功能与价值",
+          "title": "休闲体育的心理调节机制",
+          "summary": "能解释注意力转移、情绪宣泄与社会支持三条心理调节路径，判断一次休闲体育活动缓解紧张情绪的原因。",
+          "importance": 2,
+          "difficulty": 3,
+          "weight": 5.4,
+          "minutes": 65,
+          "prereqs": [
+            "休闲的内涵与基本特征"
+          ]
+        },
+        {
+          "chapter": "第3章 休闲体育的功能与价值",
+          "title": "休闲体育的社会整合作用",
+          "summary": "能说明休闲体育如何通过共同规则与共同体验形成群体认同，判断社区活动中人际关系的建立过程与作用。",
+          "importance": 1,
+          "difficulty": 2,
+          "weight": 5.4,
+          "minutes": 45,
+          "prereqs": []
+        },
+        {
+          "chapter": "第4章 休闲体育的分类与项目",
+          "title": "休闲体育的分类标准与类型",
+          "summary": "能按活动空间、参与方式与组织程度三条标准对休闲体育分类，把常见项目归入相应类型并说明依据。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 6.4,
+          "minutes": 60,
+          "prereqs": []
+        },
+        {
+          "chapter": "第4章 休闲体育的分类与项目",
+          "title": "按活动空间划分的项目类型",
+          "summary": "能区分室内、场地、水域、山地与空中五类空间的项目，判断给定项目所依赖的场地与器材条件。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 4.5,
+          "minutes": 30,
+          "prereqs": [
+            "休闲体育的分类标准与类型"
+          ]
+        },
+        {
+          "chapter": "第4章 休闲体育的分类与项目",
+          "title": "新兴休闲体育项目的特征",
+          "summary": "能概括新兴项目在器材、规则与社交传播上的特点，判断一个新出现的运动能否归入新兴休闲体育项目。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 5,
+          "minutes": 25,
+          "prereqs": []
+        },
+        {
+          "chapter": "第5章 休闲体育的参与主体",
+          "title": "休闲体育参与动机的类型",
+          "summary": "能把参与动机分为健康、社交、娱乐、技能与逃避压力五类，判断具体参与行为背后的主导动机。",
+          "importance": 3,
+          "difficulty": 1,
+          "weight": 6,
+          "minutes": 30,
+          "prereqs": []
+        },
+        {
+          "chapter": "第5章 休闲体育的参与主体",
+          "title": "制约休闲体育参与的因素",
+          "summary": "能从时间、经济、场地、技能与同伴五个方面推导参与障碍，判断某一群体参与率偏低的主要原因。",
+          "importance": 2,
+          "difficulty": 3,
+          "weight": 6,
+          "minutes": 70,
+          "prereqs": [
+            "休闲体育参与动机的类型"
+          ]
+        },
+        {
+          "chapter": "第5章 休闲体育的参与主体",
+          "title": "不同年龄群体的参与特征",
+          "summary": "能比较青少年、中年与老年群体在项目选择、强度与组织方式上的差异，判断面向某年龄层的项目设计取向。",
+          "importance": 2,
+          "difficulty": 3,
+          "weight": 5.5,
+          "minutes": 65,
+          "prereqs": []
+        },
+        {
+          "chapter": "第6章 休闲体育产业",
+          "title": "休闲体育产业的基本构成",
+          "summary": "能划分健身服务、赛事表演、体育旅游与装备制造四个板块，判断一家企业属于产业中的哪个环节。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 6,
+          "minutes": 50,
+          "prereqs": []
+        },
+        {
+          "chapter": "第7章 休闲体育的组织与管理",
+          "title": "社区休闲体育活动的组织流程",
+          "summary": "能按需求调查、方案设计、组织实施与效果评估四步排出活动流程，判断各环节需要准备的关键条件。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 6,
+          "minutes": 75,
+          "prereqs": [
+            "休闲体育的分类标准与类型"
+          ]
+        },
+        {
+          "chapter": "第8章 休闲体育的发展趋势",
+          "title": "休闲体育与全民健身的衔接",
+          "summary": "能说明休闲体育在场地开放、项目供给与指导服务上对接全民健身的路径，判断政策落地的可行环节。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5.5,
+          "minutes": 45,
+          "prereqs": []
+        }
+      ]
+    },
+    {
+      "name": "教育心理学",
+      "points": [
+        {
+          "chapter": "第1章 教育心理学概述",
+          "title": "教育心理学的研究对象与范围",
+          "summary": "能说明教育心理学研究教与学情境中的心理规律，判断一项研究问题是否落在该学科的研究范围内。",
+          "importance": 2,
+          "difficulty": 1,
+          "weight": 5.7,
+          "minutes": 25,
+          "prereqs": []
+        },
+        {
+          "chapter": "第1章 教育心理学概述",
+          "title": "教育心理学的研究方法类型",
+          "summary": "能区分观察法、实验法、调查法与个案法的适用条件，判断研究设计所选方法是否与问题匹配。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 4.7,
+          "minutes": 25,
+          "prereqs": [
+            "教育心理学的研究对象与范围"
+          ]
+        },
+        {
+          "chapter": "第2章 学习理论",
+          "title": "经典条件作用的基本过程",
+          "summary": "能说明无条件刺激与条件刺激的配对过程，解释消退、泛化与分化现象，判断日常情境中的条件反应。",
+          "importance": 3,
+          "difficulty": 1,
+          "weight": 6.1,
+          "minutes": 30,
+          "prereqs": []
+        },
+        {
+          "chapter": "第2章 学习理论",
+          "title": "操作性条件作用的强化原理",
+          "summary": "能区分正强化、负强化、惩罚与消退四类结果，判断某一教学措施在行为塑造中起作用的方式。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 6.6,
+          "minutes": 50,
+          "prereqs": [
+            "经典条件作用的基本过程"
+          ]
+        },
+        {
+          "chapter": "第2章 学习理论",
+          "title": "社会学习理论的观察学习",
+          "summary": "能说明注意、保持、再现与动机四个观察学习环节，判断榜样示范对学生行为改变的影响路径。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5.6,
+          "minutes": 45,
+          "prereqs": [
+            "操作性条件作用的强化原理"
+          ]
+        },
+        {
+          "chapter": "第2章 学习理论",
+          "title": "布鲁纳认知发现学习观",
+          "summary": "能概括认知结构、学科基本结构与发现学习三个主张，判断一段教学设计是否体现发现学习的特征。",
+          "importance": 1,
+          "difficulty": 2,
+          "weight": 5.1,
+          "minutes": 45,
+          "prereqs": []
+        },
+        {
+          "chapter": "第2章 学习理论",
+          "title": "奥苏贝尔有意义接受学习",
+          "summary": "能说明有意义学习的实质与同化模式，判断讲授式教学中新材料能否与学生已有观念建立联系。",
+          "importance": 2,
+          "difficulty": 3,
+          "weight": 5.6,
+          "minutes": 60,
+          "prereqs": [
+            "布鲁纳认知发现学习观"
+          ]
+        },
+        {
+          "chapter": "第3章 学习动机",
+          "title": "学习动机的成分与作用",
+          "summary": "能区分学习需要、学习期待与诱因三部分，判断学生动机不足究竟出在期望还是价值判断上。",
+          "importance": 3,
+          "difficulty": 1,
+          "weight": 6.1,
+          "minutes": 30,
+          "prereqs": []
+        },
+        {
+          "chapter": "第3章 学习动机",
+          "title": "成就动机理论与归因训练",
+          "summary": "能运用成败归因的四个维度分析学生的归因倾向，判断其归因偏差并设计改善消极归因的训练思路。",
+          "importance": 2,
+          "difficulty": 3,
+          "weight": 6.1,
+          "minutes": 65,
+          "prereqs": [
+            "学习动机的成分与作用"
+          ]
+        },
+        {
+          "chapter": "第3章 学习动机",
+          "title": "自我效能感的形成来源",
+          "summary": "能列举直接经验、替代经验、言语说服与情绪状态四条来源，判断提高学生自我效能感的可行做法。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5.6,
+          "minutes": 50,
+          "prereqs": [
+            "学习动机的成分与作用"
+          ]
+        },
+        {
+          "chapter": "第4章 知识的学习与迁移",
+          "title": "陈述性知识与程序性知识",
+          "summary": "能区分两类知识的表征方式与获得条件，判断具体教学内容属于哪类知识并说明相应的教学要求。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 6.1,
+          "minutes": 45,
+          "prereqs": []
+        },
+        {
+          "chapter": "第4章 知识的学习与迁移",
+          "title": "学习迁移的共同要素说",
+          "summary": "能说明共同要素与概括化理论对迁移的解释，判断两项学习任务之间产生迁移的条件与限度。",
+          "importance": 2,
+          "difficulty": 3,
+          "weight": 5.6,
+          "minutes": 60,
+          "prereqs": [
+            "陈述性知识与程序性知识"
+          ]
+        },
+        {
+          "chapter": "第5章 技能形成与问题解决",
+          "title": "动作技能形成的阶段特征",
+          "summary": "能描述认知、联系形成与自动化三阶段的动作表现，判断学习者当前处在技能形成的哪个阶段。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 5.6,
+          "minutes": 50,
+          "prereqs": []
+        },
+        {
+          "chapter": "第5章 技能形成与问题解决",
+          "title": "问题解决的影响因素",
+          "summary": "能从知识经验、定势、功能固着与情绪四方面分析问题解决受阻原因，提出相应的教学改进措施。",
+          "importance": 2,
+          "difficulty": 3,
+          "weight": 5.6,
+          "minutes": 60,
+          "prereqs": [
+            "陈述性知识与程序性知识"
+          ]
+        },
+        {
+          "chapter": "第6章 学习策略与自我调节",
+          "title": "认知策略与元认知策略",
+          "summary": "能区分复述、精加工、组织策略与计划、监控、调节策略，判断学生使用的学习方法属于哪一类。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 5.6,
+          "minutes": 50,
+          "prereqs": [
+            "陈述性知识与程序性知识"
+          ]
+        },
+        {
+          "chapter": "第7章 品德与社会性发展",
+          "title": "品德发展的阶段理论",
+          "summary": "能说明道德判断发展阶段与观察学习对品德形成的作用，判断学生某一行为所处的品德发展水平。",
+          "importance": 1,
+          "difficulty": 2,
+          "weight": 5.1,
+          "minutes": 45,
+          "prereqs": []
+        },
+        {
+          "chapter": "第8章 个体差异与教学适应",
+          "title": "智力差异与教学适应",
+          "summary": "能说明智力水平与结构的个别差异，判断分层教学与个别化辅导在什么条件下更适合学生。",
+          "importance": 1,
+          "difficulty": 2,
+          "weight": 4.6,
+          "minutes": 40,
+          "prereqs": []
+        },
+        {
+          "chapter": "第8章 个体差异与教学适应",
+          "title": "学习风格差异的识别",
+          "summary": "能区分场依存与场独立、冲动型与沉思型等风格，判断不同风格学生在课堂任务中的表现差异。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 4.6,
+          "minutes": 25,
+          "prereqs": []
+        }
+      ]
+    },
+    {
+      "name": "体育管理学",
+      "points": [
+        {
+          "chapter": "第1章 体育管理概述",
+          "title": "体育管理的概念与研究对象",
+          "summary": "能界定体育管理是围绕体育资源进行的计划、组织、领导与控制活动，判断一项工作是否属于体育管理范畴。",
+          "importance": 3,
+          "difficulty": 1,
+          "weight": 6.6,
+          "minutes": 30,
+          "prereqs": []
+        },
+        {
+          "chapter": "第1章 体育管理概述",
+          "title": "体育管理学的学科性质",
+          "summary": "能说明体育管理学兼具管理学与体育学的交叉属性，判断其研究对象与相邻学科的分工边界。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 4.6,
+          "minutes": 25,
+          "prereqs": [
+            "体育管理的概念与研究对象"
+          ]
+        },
+        {
+          "chapter": "第1章 体育管理概述",
+          "title": "体育管理的基本原理",
+          "summary": "能说明系统原理、人本原理与效益原理的含义，判断某一管理措施主要依据的是哪条原理。",
+          "importance": 2,
+          "difficulty": 1,
+          "weight": 5.6,
+          "minutes": 30,
+          "prereqs": [
+            "体育管理的概念与研究对象"
+          ]
+        },
+        {
+          "chapter": "第2章 体育管理体制",
+          "title": "我国体育管理体制的特征",
+          "summary": "能描述政府主导、分级管理与社团协同的组织格局，判断各级体育行政部门的职责划分方式。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 6.1,
+          "minutes": 50,
+          "prereqs": [
+            "体育管理的概念与研究对象"
+          ]
+        },
+        {
+          "chapter": "第2章 体育管理体制",
+          "title": "举国体制与市场机制的关系",
+          "summary": "能分析两种机制在资源配置、人才培养与赛事供给上的互补与冲突，判断改革中两者结合的可行方式。",
+          "importance": 2,
+          "difficulty": 3,
+          "weight": 5.6,
+          "minutes": 65,
+          "prereqs": [
+            "我国体育管理体制的特征"
+          ]
+        },
+        {
+          "chapter": "第3章 体育管理的基本职能",
+          "title": "体育管理的计划职能",
+          "summary": "能按目标设定、方案选择与计划分解排出计划工作步骤，判断一份年度体育工作计划是否要素齐全。",
+          "importance": 1,
+          "difficulty": 2,
+          "weight": 5.1,
+          "minutes": 45,
+          "prereqs": [
+            "体育管理的基本原理"
+          ]
+        },
+        {
+          "chapter": "第3章 体育管理的基本职能",
+          "title": "体育管理的组织设计与分工",
+          "summary": "能说明管理跨度、部门划分与责权对应的设计要点，判断某体育组织的机构设置存在哪些职责重叠。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 6.1,
+          "minutes": 50,
+          "prereqs": [
+            "体育管理的计划职能"
+          ]
+        },
+        {
+          "chapter": "第3章 体育管理的基本职能",
+          "title": "体育管理的控制职能",
+          "summary": "能按确立标准、衡量成效与纠正偏差三步说明控制过程，判断反馈控制与预先控制的使用场合。",
+          "importance": 2,
+          "difficulty": 3,
+          "weight": 5.6,
+          "minutes": 60,
+          "prereqs": [
+            "体育管理的计划职能"
+          ]
+        },
+        {
+          "chapter": "第4章 体育人力资源管理",
+          "title": "体育人力资源的配置方式",
+          "summary": "能区分招聘、调配与兼职外聘等配置途径，判断某岗位人力不足时应优先采用的补足方式。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 5.1,
+          "minutes": 30,
+          "prereqs": [
+            "体育管理的组织设计与分工"
+          ]
+        },
+        {
+          "chapter": "第4章 体育人力资源管理",
+          "title": "体育教练员的绩效评价",
+          "summary": "能从训练成绩、运动员成长与工作规范三方面设计评价指标，判断单一成绩指标带来的评价偏差。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 6.1,
+          "minutes": 70,
+          "prereqs": [
+            "体育人力资源的配置方式"
+          ]
+        },
+        {
+          "chapter": "第5章 体育赛事管理",
+          "title": "体育赛事组织的工作流程",
+          "summary": "能按申办、筹备、竞赛实施与赛后收尾排出赛事流程，判断各阶段的核心任务与交接节点。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 6.5,
+          "minutes": 55,
+          "prereqs": [
+            "体育管理的组织设计与分工"
+          ]
+        },
+        {
+          "chapter": "第5章 体育赛事管理",
+          "title": "体育赛事的风险管理要点",
+          "summary": "能识别赛事中的人员、场地、天气与舆情四类风险，判断某类风险应采取的预防措施与应急处置方式。",
+          "importance": 2,
+          "difficulty": 3,
+          "weight": 5.5,
+          "minutes": 65,
+          "prereqs": [
+            "体育赛事组织的工作流程"
+          ]
+        },
+        {
+          "chapter": "第5章 体育赛事管理",
+          "title": "体育赛事市场开发的途径",
+          "summary": "能列举赞助、门票、转播与衍生品四类开发途径，判断不同级别赛事在市场开发上的重点差异。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5.5,
+          "minutes": 50,
+          "prereqs": [
+            "体育赛事组织的工作流程"
+          ]
+        },
+        {
+          "chapter": "第6章 体育场馆与设施管理",
+          "title": "体育场馆的运营模式类型",
+          "summary": "能区分事业单位管理、委托运营与混合所有等模式，判断某场馆适用哪种运营模式及其理由。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 6,
+          "minutes": 50,
+          "prereqs": []
+        },
+        {
+          "chapter": "第6章 体育场馆与设施管理",
+          "title": "体育场馆开放的收费标准",
+          "summary": "能说明免费、低收费与市场化定价的适用对象，判断场馆定价需要兼顾的公益与经营要求。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 4.5,
+          "minutes": 25,
+          "prereqs": []
+        },
+        {
+          "chapter": "第7章 体育组织与社团管理",
+          "title": "体育社团的治理结构",
+          "summary": "能说明会员大会、理事会与监事会的职责关系，判断某社团章程在治理结构上存在的问题。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5.5,
+          "minutes": 45,
+          "prereqs": [
+            "体育管理的组织设计与分工"
+          ]
+        },
+        {
+          "chapter": "第8章 体育管理的发展",
+          "title": "体育管理信息化的发展方向",
+          "summary": "能概括数据共享、智能场馆与线上服务三条方向，判断体育组织推进信息化时应优先改造的环节。",
+          "importance": 1,
+          "difficulty": 2,
+          "weight": 4.5,
+          "minutes": 40,
+          "prereqs": []
+        },
+        {
+          "chapter": "第8章 体育管理的发展",
+          "title": "公共体育服务供给的改进",
+          "summary": "能从供给主体、内容与方式分析公共体育服务的不足，判断政府购买服务在其中的作用与限度。",
+          "importance": 2,
+          "difficulty": 3,
+          "weight": 5.5,
+          "minutes": 60,
+          "prereqs": []
+        }
+      ]
+    },
+    {
+      "name": "运动训练学",
+      "points": [
+        {
+          "chapter": "第1章 运动训练与运动训练学",
+          "title": "运动训练学的研究对象与内容",
+          "summary": "能说明运动训练学研究训练活动规律与训练安排方法，判断一项训练问题是否属于其研究内容。",
+          "importance": 2,
+          "difficulty": 1,
+          "weight": 5.1,
+          "minutes": 30,
+          "prereqs": []
+        },
+        {
+          "chapter": "第1章 运动训练与运动训练学",
+          "title": "运动训练的目的与任务",
+          "summary": "能说明提高竞技能力与创造优异运动成绩的关系，判断不同训练阶段训练任务的侧重与调整方向。",
+          "importance": 2,
+          "difficulty": 1,
+          "weight": 4.6,
+          "minutes": 25,
+          "prereqs": [
+            "运动训练学的研究对象与内容"
+          ]
+        },
+        {
+          "chapter": "第2章 竞技能力与训练原则",
+          "title": "竞技能力的构成要素",
+          "summary": "能区分体能、技能、战术能力、心理能力与运动智能，判断比赛中某一表现主要由哪种能力决定。",
+          "importance": 3,
+          "difficulty": 1,
+          "weight": 6.6,
+          "minutes": 30,
+          "prereqs": []
+        },
+        {
+          "chapter": "第2章 竞技能力与训练原则",
+          "title": "运动训练基本原则的内涵",
+          "summary": "能说明适宜负荷、区别对待与循序渐进等原则的要求，判断一份训练安排违背了哪条原则。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 6.1,
+          "minutes": 45,
+          "prereqs": [
+            "竞技能力的构成要素"
+          ]
+        },
+        {
+          "chapter": "第2章 竞技能力与训练原则",
+          "title": "超量恢复与适宜负荷原则",
+          "summary": "能解释负荷刺激与恢复过程的适应机制，判断训练负荷过大或过小时机体适应出现的不同结果。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 6.1,
+          "minutes": 65,
+          "prereqs": [
+            "运动训练基本原则的内涵"
+          ]
+        },
+        {
+          "chapter": "第3章 运动训练方法",
+          "title": "持续训练法与重复训练法",
+          "summary": "能比较两种方法在负荷时间、强度与间歇安排上的差异，判断某项训练任务应选择哪种训练方法。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 6.1,
+          "minutes": 50,
+          "prereqs": []
+        },
+        {
+          "chapter": "第3章 运动训练方法",
+          "title": "间歇训练法的负荷控制",
+          "summary": "能说明间歇时间与强度组合对训练效果的影响，判断间歇安排不合理时训练目标为何难以达成。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 6.1,
+          "minutes": 65,
+          "prereqs": [
+            "持续训练法与重复训练法"
+          ]
+        },
+        {
+          "chapter": "第3章 运动训练方法",
+          "title": "循环训练法的组织形式",
+          "summary": "能说明站点设置、练习顺序编排与循环轮次的设计要求，判断一套循环练习在负荷结构上的问题。",
+          "importance": 1,
+          "difficulty": 2,
+          "weight": 5.1,
+          "minutes": 45,
+          "prereqs": []
+        },
+        {
+          "chapter": "第4章 体能训练",
+          "title": "力量训练的方法与负荷安排",
+          "summary": "能区分最大力量、快速力量与力量耐力的训练负荷特征，判断某力量训练方案的负荷安排是否对路。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 6.6,
+          "minutes": 55,
+          "prereqs": [
+            "竞技能力的构成要素"
+          ]
+        },
+        {
+          "chapter": "第4章 体能训练",
+          "title": "速度训练的负荷特征",
+          "summary": "能说明反应速度、动作速度与位移速度的训练要求，判断速度练习中负荷与间歇安排是否合理。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 5.1,
+          "minutes": 30,
+          "prereqs": []
+        },
+        {
+          "chapter": "第4章 体能训练",
+          "title": "耐力训练的方法选择",
+          "summary": "能比较持续法、间歇法与比赛法的适用条件，判断不同项目耐力训练应选用的方法与强度区间。",
+          "importance": 2,
+          "difficulty": 3,
+          "weight": 5.5,
+          "minutes": 60,
+          "prereqs": []
+        },
+        {
+          "chapter": "第5章 技术训练",
+          "title": "运动技术形成的过程阶段",
+          "summary": "能描述粗略掌握、改进提高与巩固自动化三阶段的技术表现，判断运动员技术所处的阶段。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 6,
+          "minutes": 50,
+          "prereqs": []
+        },
+        {
+          "chapter": "第5章 技术训练",
+          "title": "技术训练的基本要求",
+          "summary": "能说明技术训练要结合项目特点与个人条件，判断技术教学中忽视个体差异会造成的问题。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 4.5,
+          "minutes": 25,
+          "prereqs": [
+            "运动技术形成的过程阶段"
+          ]
+        },
+        {
+          "chapter": "第6章 战术训练",
+          "title": "战术训练的内容与方法",
+          "summary": "能说明战术意识、战术方案与战术配合三方面的训练内容，判断某次战术训练安排缺少哪个环节。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5,
+          "minutes": 45,
+          "prereqs": [
+            "运动技术形成的过程阶段"
+          ]
+        },
+        {
+          "chapter": "第7章 训练计划与周期",
+          "title": "多年训练计划的阶段划分",
+          "summary": "能按基础、专项提高、最佳竞技与保持四阶段划分多年计划，判断不同年龄运动员的训练重点。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 6.5,
+          "minutes": 75,
+          "prereqs": [
+            "竞技能力的构成要素"
+          ]
+        },
+        {
+          "chapter": "第7章 训练计划与周期",
+          "title": "周课训练计划的安排",
+          "summary": "能说明小周期负荷节奏与训练课的结构安排，判断一周训练中负荷施加与恢复安排是否合理。",
+          "importance": 1,
+          "difficulty": 2,
+          "weight": 5.5,
+          "minutes": 50,
+          "prereqs": [
+            "多年训练计划的阶段划分"
+          ]
+        },
+        {
+          "chapter": "第8章 训练监控与恢复",
+          "title": "训练负荷的监控指标",
+          "summary": "能区分外部负荷与内部负荷两类指标，判断心率、血乳酸等观测值反映的是训练负荷的哪一面。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5,
+          "minutes": 50,
+          "prereqs": []
+        },
+        {
+          "chapter": "第8章 训练监控与恢复",
+          "title": "训练后恢复的手段",
+          "summary": "能列举训练学、医学与心理学三类恢复手段，判断面对不同类型疲劳应优先采用的恢复方式。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 4.5,
+          "minutes": 25,
+          "prereqs": []
+        }
+      ]
+    }
+  ]
+}

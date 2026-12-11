@@ -1,0 +1,923 @@
+{
+  "college": "计算机学院",
+  "major": "智能科学与技术",
+  "batch": 1,
+  "courses": [
+    {
+      "name": "程序设计基础",
+      "points": [
+        {
+          "chapter": "第1章 程序设计与C语言概述",
+          "title": "C程序的编译与执行过程",
+          "summary": "能说明源程序经过预处理、编译、汇编、链接生成可执行文件的先后顺序，并判断各类编译错误分别出现在哪个阶段。",
+          "importance": 2,
+          "difficulty": 1,
+          "weight": 3,
+          "minutes": 25,
+          "prereqs": []
+        },
+        {
+          "chapter": "第2章 数据类型与运算符",
+          "title": "整型与浮点型数据表示",
+          "summary": "能按取值范围为变量选择合适的数据类型，判断有符号与无符号混合运算、整型相除与浮点相除的结果差异。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 4.5,
+          "minutes": 45,
+          "prereqs": []
+        },
+        {
+          "chapter": "第2章 数据类型与运算符",
+          "title": "运算符优先级与表达式求值",
+          "summary": "能按优先级和结合性给含赋值、自增、关系与逻辑运算的表达式加括号，逐步写出求值后各变量的值。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 5,
+          "minutes": 50,
+          "prereqs": [
+            "整型与浮点型数据表示"
+          ]
+        },
+        {
+          "chapter": "第3章 顺序结构与输入输出",
+          "title": "printf与scanf格式控制符的使用",
+          "summary": "能写出整型、浮点、字符与字符串的输入输出语句，判断格式符与参数类型不匹配时输出异常的原因。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 3.5,
+          "minutes": 30,
+          "prereqs": []
+        },
+        {
+          "chapter": "第4章 选择结构",
+          "title": "if 语句的嵌套与配对",
+          "summary": "能根据题意写出单分支、双分支与多分支结构，判断 else 与哪个 if 配对，并把冗余条件化简为等价形式。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 5,
+          "minutes": 40,
+          "prereqs": []
+        },
+        {
+          "chapter": "第4章 选择结构",
+          "title": "switch 语句的执行与 break",
+          "summary": "能说明 case 标号匹配后向下穿透的执行顺序，判断省略 break 时各分支语句连续执行的输出结果。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 3.5,
+          "minutes": 30,
+          "prereqs": []
+        },
+        {
+          "chapter": "第5章 循环结构",
+          "title": "for 循环的三部分与执行流程",
+          "summary": "能写出循环初值、循环条件与增量三部分，按语句顺序模拟循环变量的变化并统计循环体被执行的次数。",
+          "importance": 3,
+          "difficulty": 1,
+          "weight": 4,
+          "minutes": 30,
+          "prereqs": []
+        },
+        {
+          "chapter": "第5章 循环结构",
+          "title": "while 与 do-while 的差别",
+          "summary": "能判断两种循环在条件首次就不成立时的执行差异，并按题意把一种循环形式改写成另一种等价形式。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 3,
+          "minutes": 25,
+          "prereqs": []
+        },
+        {
+          "chapter": "第5章 循环结构",
+          "title": "嵌套循环与穷举算法",
+          "summary": "能分析双重循环内外层的执行关系，用穷举法求解素数判定、百钱百鸡一类问题并估算总的循环次数。",
+          "importance": 2,
+          "difficulty": 3,
+          "weight": 6.5,
+          "minutes": 75,
+          "prereqs": [
+            "for 循环的三部分与执行流程"
+          ]
+        },
+        {
+          "chapter": "第6章 数组",
+          "title": "一维数组的定义与下标访问",
+          "summary": "能正确定义数组并按下标存取元素，判断下标越界、数组长度用变量定义等写法在编译与运行时的后果。",
+          "importance": 2,
+          "difficulty": 1,
+          "weight": 4,
+          "minutes": 30,
+          "prereqs": []
+        },
+        {
+          "chapter": "第6章 数组",
+          "title": "二维数组的存储与遍历",
+          "summary": "能说明二维数组按行优先存放的次序，写出双重循环遍历、按行求和与矩阵转置的程序段并核对结果。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 4.5,
+          "minutes": 45,
+          "prereqs": [
+            "一维数组的定义与下标访问"
+          ]
+        },
+        {
+          "chapter": "第6章 数组",
+          "title": "冒泡排序与选择排序",
+          "summary": "能写出两种排序的循环结构与交换条件，给出每趟结束后的数组状态，并比较两者的比较次数与交换次数。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 6,
+          "minutes": 70,
+          "prereqs": [
+            "一维数组的定义与下标访问"
+          ]
+        },
+        {
+          "chapter": "第6章 数组",
+          "title": "字符数组与字符串结束标志",
+          "summary": "能说明字符串以空字符结尾的存储形式，判断字符数组初始化长度与 strlen、sizeof 两个结果之间的差别。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5.5,
+          "minutes": 50,
+          "prereqs": [
+            "一维数组的定义与下标访问"
+          ]
+        },
+        {
+          "chapter": "第7章 函数",
+          "title": "函数的定义、声明与调用",
+          "summary": "能写出带返回值与形参的函数并正确声明，判断调用前缺少声明、返回类型与实参类型不匹配引起的编译问题。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5,
+          "minutes": 45,
+          "prereqs": []
+        },
+        {
+          "chapter": "第7章 函数",
+          "title": "值传递与数组作函数参数",
+          "summary": "能说明形参是实参的副本，判断函数内修改形参是否影响实参，以及数组名作参数时实际传递的是首地址。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 5.5,
+          "minutes": 55,
+          "prereqs": [
+            "函数的定义、声明与调用"
+          ]
+        },
+        {
+          "chapter": "第7章 函数",
+          "title": "递归函数的执行过程",
+          "summary": "能写出求阶乘、斐波那契数的递归函数，画出递归调用的层次与返回顺序，判断缺少终止条件时的后果。",
+          "importance": 2,
+          "difficulty": 3,
+          "weight": 4.5,
+          "minutes": 70,
+          "prereqs": [
+            "函数的定义、声明与调用"
+          ]
+        },
+        {
+          "chapter": "第8章 指针",
+          "title": "指针变量的定义与间接访问",
+          "summary": "能说明指针保存地址的含义，正确使用取地址与解引用运算，判断指针类型不匹配与空指针解引用带来的错误。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 6,
+          "minutes": 55,
+          "prereqs": []
+        },
+        {
+          "chapter": "第8章 指针",
+          "title": "指针与一维数组的等价写法",
+          "summary": "能解释数组名作为地址常量的性质，用指针算术遍历数组，判断 p+i 与 *(p+i) 分别对应哪个元素的位置。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 6.5,
+          "minutes": 70,
+          "prereqs": [
+            "指针变量的定义与间接访问"
+          ]
+        },
+        {
+          "chapter": "第9章 结构体与链表",
+          "title": "结构体类型的定义与成员访问",
+          "summary": "能定义结构体类型与变量，用成员运算符和指向结构体的指针访问成员，判断类型定义与变量定义的先后关系。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 4,
+          "minutes": 45,
+          "prereqs": []
+        },
+        {
+          "chapter": "第9章 结构体与链表",
+          "title": "链表结点的创建与连接",
+          "summary": "能说明结点由数据域与指针域组成，写出头插法与尾插法建链的语句顺序，判断指针赋值缺失造成的断链。",
+          "importance": 2,
+          "difficulty": 3,
+          "weight": 6.5,
+          "minutes": 70,
+          "prereqs": [
+            "结构体类型的定义与成员访问",
+            "指针变量的定义与间接访问"
+          ]
+        },
+        {
+          "chapter": "第10章 文件",
+          "title": "文件的打开、读写与关闭",
+          "summary": "能按读、写、追加的需求选择打开方式，用返回值判断打开是否成功，并按先打开后关闭的顺序写出文件操作。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 4,
+          "minutes": 40,
+          "prereqs": []
+        }
+      ]
+    },
+    {
+      "name": "脑与认知科学概论",
+      "points": [
+        {
+          "chapter": "第1章 绪论",
+          "title": "脑与认知科学的研究层次",
+          "summary": "能说明认知科学从行为表现、认知过程到神经机制的研究层次，判断一个具体研究问题落在哪一层次上。",
+          "importance": 2,
+          "difficulty": 1,
+          "weight": 4,
+          "minutes": 30,
+          "prereqs": []
+        },
+        {
+          "chapter": "第2章 神经元与神经信号",
+          "title": "神经元的结构与功能分区",
+          "summary": "能指出树突、胞体、轴突与突触各自承担的作用，说明信息在神经元内部与神经元之间的传递方向和形式。",
+          "importance": 3,
+          "difficulty": 1,
+          "weight": 5,
+          "minutes": 30,
+          "prereqs": []
+        },
+        {
+          "chapter": "第2章 神经元与神经信号",
+          "title": "静息电位与动作电位的产生",
+          "summary": "能说明膜电位变化的离子基础，判断去极化、复极化与达到阈值触发动作电位之间的先后与因果关系。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 6,
+          "minutes": 50,
+          "prereqs": [
+            "神经元的结构与功能分区"
+          ]
+        },
+        {
+          "chapter": "第2章 神经元与神经信号",
+          "title": "突触传递与神经递质",
+          "summary": "能描述化学突触传递的基本过程，判断兴奋性与抑制性输入在突触后电位上叠加后对放电的影响。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 5.5,
+          "minutes": 45,
+          "prereqs": [
+            "静息电位与动作电位的产生"
+          ]
+        },
+        {
+          "chapter": "第3章 脑的结构与功能",
+          "title": "大脑皮层的主要分区与功能",
+          "summary": "能按额叶、顶叶、颞叶、枕叶说明各自承担的主要功能，判断某种认知功能受损时可能的病灶区域。",
+          "importance": 3,
+          "difficulty": 1,
+          "weight": 6,
+          "minutes": 35,
+          "prereqs": []
+        },
+        {
+          "chapter": "第3章 脑的结构与功能",
+          "title": "大脑半球分工与信息交叉",
+          "summary": "能说明左右半球在功能上的相对分工，判断一侧肢体感觉与运动信息交叉支配所形成的对侧关系。",
+          "importance": 1,
+          "difficulty": 2,
+          "weight": 4.5,
+          "minutes": 40,
+          "prereqs": [
+            "大脑皮层的主要分区与功能"
+          ]
+        },
+        {
+          "chapter": "第4章 感知",
+          "title": "感觉通路与感受野",
+          "summary": "能说明感觉信息逐级投射到皮层的通路形式，判断感受野大小与刺激位置、邻近细胞反应之间的关系。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5.5,
+          "minutes": 50,
+          "prereqs": [
+            "大脑皮层的主要分区与功能"
+          ]
+        },
+        {
+          "chapter": "第4章 感知",
+          "title": "视觉信息的加工层级",
+          "summary": "能说明从视网膜到视觉皮层的分工，判断形状、颜色与运动信息在不同通路上的加工特点与分离现象。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 5.5,
+          "minutes": 60,
+          "prereqs": [
+            "感觉通路与感受野"
+          ]
+        },
+        {
+          "chapter": "第4章 感知",
+          "title": "知觉的组织原则与恒常性",
+          "summary": "能说明接近、相似、连续等知觉组织原则，判断大小恒常与图形歧义现象背后反映的加工机制。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 4.5,
+          "minutes": 40,
+          "prereqs": []
+        },
+        {
+          "chapter": "第5章 注意",
+          "title": "选择性注意与分心冲突",
+          "summary": "能说明注意对信息筛选的作用，判断双任务条件下成绩下降与认知资源竞争之间的解释关系。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 5,
+          "minutes": 45,
+          "prereqs": []
+        },
+        {
+          "chapter": "第5章 注意",
+          "title": "注意的朝向与执行控制",
+          "summary": "能区分刺激驱动的外源朝向与目标驱动的内源朝向，判断线索化实验中有效与无效线索下反应时的变化方向。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 4.5,
+          "minutes": 45,
+          "prereqs": [
+            "选择性注意与分心冲突"
+          ]
+        },
+        {
+          "chapter": "第6章 记忆",
+          "title": "记忆的多重存储模型",
+          "summary": "能按感觉记忆、短时记忆、长时记忆说明保持时间与容量的差别，判断信息进入下一级存储所需的条件。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 7,
+          "minutes": 50,
+          "prereqs": []
+        },
+        {
+          "chapter": "第6章 记忆",
+          "title": "工作记忆的成分与负荷",
+          "summary": "能说明工作记忆在推理与阅读理解中的作用，判断同时保持与加工信息时负荷升高对成绩的影响。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 5.5,
+          "minutes": 50,
+          "prereqs": [
+            "记忆的多重存储模型"
+          ]
+        },
+        {
+          "chapter": "第6章 记忆",
+          "title": "内隐记忆与外显记忆",
+          "summary": "能说明两类记忆在提取意识与测验方式上的区别，判断启动效应与再认任务分别测查的是哪一类记忆。",
+          "importance": 1,
+          "difficulty": 3,
+          "weight": 4.5,
+          "minutes": 55,
+          "prereqs": [
+            "记忆的多重存储模型"
+          ]
+        },
+        {
+          "chapter": "第7章 语言",
+          "title": "语言加工的心理过程",
+          "summary": "能说明词汇通达与句子整合的加工顺序，判断歧义句与语法违反在阅读时间与眼动指标上的差异。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 4,
+          "minutes": 30,
+          "prereqs": []
+        },
+        {
+          "chapter": "第7章 语言",
+          "title": "语言中枢与失语表现",
+          "summary": "能区分运动性语言中枢与感觉性语言中枢受损后表达、理解障碍的不同表现，判断症状对应的受损部位。",
+          "importance": 2,
+          "difficulty": 1,
+          "weight": 4,
+          "minutes": 30,
+          "prereqs": [
+            "大脑皮层的主要分区与功能"
+          ]
+        },
+        {
+          "chapter": "第8章 情绪与决策",
+          "title": "奖赏预期与决策偏差",
+          "summary": "能说明奖赏预期在风险选择中的作用，判断损失厌恶与框架效应通过什么方式改变最终的选择结果。",
+          "importance": 1,
+          "difficulty": 3,
+          "weight": 4,
+          "minutes": 55,
+          "prereqs": []
+        },
+        {
+          "chapter": "第9章 认知控制",
+          "title": "执行功能与冲突监控",
+          "summary": "能说明抑制、刷新与转换三类执行功能，判断冲突任务中反应时与错误率随条件难度变化的趋势。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5,
+          "minutes": 50,
+          "prereqs": []
+        },
+        {
+          "chapter": "第10章 认知神经科学方法",
+          "title": "脑电与功能磁共振的特点",
+          "summary": "能比较脑电与功能磁共振在时间分辨率、空间分辨率上的优势与局限，判断一个研究问题应选哪种手段。",
+          "importance": 2,
+          "difficulty": 1,
+          "weight": 5.5,
+          "minutes": 35,
+          "prereqs": []
+        },
+        {
+          "chapter": "第10章 认知神经科学方法",
+          "title": "脑损伤与刺激干预的证据",
+          "summary": "能说明病例研究与脑刺激干预如何支持因果推断，判断相关证据与因果证据在解释力上的差别。",
+          "importance": 1,
+          "difficulty": 2,
+          "weight": 4.5,
+          "minutes": 45,
+          "prereqs": []
+        }
+      ]
+    },
+    {
+      "name": "人工智能",
+      "points": [
+        {
+          "chapter": "第1章 人工智能概述",
+          "title": "人工智能的三种研究流派",
+          "summary": "能区分符号主义、连接主义与行为主义的基本假设与代表方法，判断一种技术路线属于哪一派及其局限。",
+          "importance": 2,
+          "difficulty": 1,
+          "weight": 4,
+          "minutes": 30,
+          "prereqs": []
+        },
+        {
+          "chapter": "第1章 人工智能概述",
+          "title": "图灵测试与智能判定标准",
+          "summary": "能说明图灵测试的提问方式与判定条件，判断它对机器智能提出了什么要求、又没有考察哪类能力。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 3,
+          "minutes": 25,
+          "prereqs": []
+        },
+        {
+          "chapter": "第2章 知识表示",
+          "title": "产生式表示与规则推理",
+          "summary": "能写出产生式规则的组成，按事实库与规则库匹配的过程判断一条规则在当前状态下是否被触发。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5,
+          "minutes": 45,
+          "prereqs": []
+        },
+        {
+          "chapter": "第2章 知识表示",
+          "title": "语义网络的结构与继承",
+          "summary": "能画出概念、属性与关系的语义网络，判断属性继承在上下位关系中的传递方向与冲突消解顺序。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 4.5,
+          "minutes": 45,
+          "prereqs": [
+            "产生式表示与规则推理"
+          ]
+        },
+        {
+          "chapter": "第2章 知识表示",
+          "title": "框架表示与槽值填充",
+          "summary": "能说明框架由槽与槽值组成，判断缺省值填充与附加过程在具体情境下的取值顺序与优先级。",
+          "importance": 1,
+          "difficulty": 2,
+          "weight": 4,
+          "minutes": 40,
+          "prereqs": []
+        },
+        {
+          "chapter": "第2章 知识表示",
+          "title": "状态空间表示与问题归约",
+          "summary": "能用状态、操作与目标描述一个具体问题，判断状态数增长的原因并写出初始状态与目标条件。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5.5,
+          "minutes": 50,
+          "prereqs": [
+            "产生式表示与规则推理"
+          ]
+        },
+        {
+          "chapter": "第3章 搜索策略",
+          "title": "广度优先与深度优先搜索",
+          "summary": "能按 OPEN 表与 CLOSED 表的操作顺序展开结点，写出两种搜索的访问次序并判断其完备性与存储代价。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 6,
+          "minutes": 55,
+          "prereqs": [
+            "状态空间表示与问题归约"
+          ]
+        },
+        {
+          "chapter": "第3章 搜索策略",
+          "title": "启发式搜索与评估函数",
+          "summary": "能说明评估函数由已付出代价与估计代价两部分组成，判断估价函数是否满足可采纳性要求。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 6,
+          "minutes": 70,
+          "prereqs": [
+            "广度优先与深度优先搜索"
+          ]
+        },
+        {
+          "chapter": "第3章 搜索策略",
+          "title": "A*算法的搜索过程",
+          "summary": "能按 f 值选择扩展结点并更新 OPEN 表，写出搜索树的扩展次序并判断在何种条件下得到最优解。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 5.5,
+          "minutes": 75,
+          "prereqs": [
+            "启发式搜索与评估函数"
+          ]
+        },
+        {
+          "chapter": "第3章 搜索策略",
+          "title": "博弈树与极小极大分析",
+          "summary": "能按极大极小交替取值计算博弈树各结点的倒推值，判断哪一步走法在对手最优应对下最为有利。",
+          "importance": 1,
+          "difficulty": 3,
+          "weight": 4.5,
+          "minutes": 70,
+          "prereqs": [
+            "启发式搜索与评估函数"
+          ]
+        },
+        {
+          "chapter": "第4章 确定性推理",
+          "title": "谓词逻辑的表示与置换",
+          "summary": "能把自然语言语句写成谓词公式，判断量词辖域与置换、合一时变量替换的一致性与不可替换情形。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5.5,
+          "minutes": 50,
+          "prereqs": []
+        },
+        {
+          "chapter": "第4章 确定性推理",
+          "title": "归结推理的反驳过程",
+          "summary": "能对子句集做归结并画出归结树，判断空子句是否被推出，从而说明原结论在该前提下成立。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 6,
+          "minutes": 70,
+          "prereqs": [
+            "谓词逻辑的表示与置换"
+          ]
+        },
+        {
+          "chapter": "第5章 不确定性推理",
+          "title": "主观贝叶斯方法的更新",
+          "summary": "能按充分性度量与必要性度量更新结论的可信度，判断证据出现与不出现时可信度的变化方向。",
+          "importance": 1,
+          "difficulty": 3,
+          "weight": 4.5,
+          "minutes": 65,
+          "prereqs": [
+            "谓词逻辑的表示与置换"
+          ]
+        },
+        {
+          "chapter": "第5章 不确定性推理",
+          "title": "可信度方法的不确定性传递",
+          "summary": "能写出规则可信度与证据可信度合成结论可信度的算式，判断多条规则支持同一结论时的合并结果。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 4.5,
+          "minutes": 50,
+          "prereqs": []
+        },
+        {
+          "chapter": "第6章 机器学习",
+          "title": "监督学习与无监督学习的区别",
+          "summary": "能按训练数据是否带标签区分学习类型，判断一个具体任务应归入分类、聚类还是回归问题。",
+          "importance": 3,
+          "difficulty": 1,
+          "weight": 5,
+          "minutes": 30,
+          "prereqs": []
+        },
+        {
+          "chapter": "第6章 机器学习",
+          "title": "决策树的信息增益划分",
+          "summary": "能按属性取值划分样本集并比较各属性的信息增益，判断应当选哪个属性作为当前结点的划分依据。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 6,
+          "minutes": 70,
+          "prereqs": [
+            "监督学习与无监督学习的区别"
+          ]
+        },
+        {
+          "chapter": "第6章 机器学习",
+          "title": "过拟合与模型评估",
+          "summary": "能说明训练误差与泛化误差的差别，判断模型复杂度过高时训练集与验证集上的表现如何变化。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 4.5,
+          "minutes": 45,
+          "prereqs": [
+            "监督学习与无监督学习的区别"
+          ]
+        },
+        {
+          "chapter": "第7章 神经网络",
+          "title": "感知机模型与线性可分",
+          "summary": "能写出感知机的加权求和与阈值输出，判断一个逻辑问题是线性可分还是必须借助多层结构解决。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 5.5,
+          "minutes": 50,
+          "prereqs": []
+        },
+        {
+          "chapter": "第7章 神经网络",
+          "title": "误差反向传播的权重更新",
+          "summary": "能说明前向计算与误差反传的对应关系，判断输出层误差如何逐层影响各层权重的调整方向与幅度。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 6,
+          "minutes": 75,
+          "prereqs": [
+            "感知机模型与线性可分"
+          ]
+        },
+        {
+          "chapter": "第8章 智能系统与应用",
+          "title": "专家系统的组成与推理机",
+          "summary": "能说明知识库、推理机与综合数据库的分工，判断系统在知识缺失或规则冲突时的推理行为。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 4.5,
+          "minutes": 45,
+          "prereqs": []
+        }
+      ]
+    },
+    {
+      "name": "离散数学",
+      "points": [
+        {
+          "chapter": "第1章 命题逻辑",
+          "title": "命题与联结词的真值表",
+          "summary": "能判断语句是否为命题并写出含五个联结词的复合命题真值表，指出其中的永真式与矛盾式。",
+          "importance": 3,
+          "difficulty": 1,
+          "weight": 5,
+          "minutes": 30,
+          "prereqs": []
+        },
+        {
+          "chapter": "第1章 命题逻辑",
+          "title": "等值演算与主析取范式",
+          "summary": "能用分配律、德摩根律等等值式化简公式，求出主析取范式并判断两个公式是否逻辑等值。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 6,
+          "minutes": 55,
+          "prereqs": [
+            "命题与联结词的真值表"
+          ]
+        },
+        {
+          "chapter": "第1章 命题逻辑",
+          "title": "推理形式的有效性判定",
+          "summary": "能按推理规则判断前提与结论之间的蕴涵关系，用真值表或主析取范式说明一个推理形式是否有效。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 5.5,
+          "minutes": 50,
+          "prereqs": [
+            "等值演算与主析取范式"
+          ]
+        },
+        {
+          "chapter": "第2章 谓词逻辑",
+          "title": "谓词公式的翻译与约束变元",
+          "summary": "能把全称、存在语句写成谓词公式，判断量词的辖域以及变元在公式中的自由出现与约束出现。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5.5,
+          "minutes": 50,
+          "prereqs": []
+        },
+        {
+          "chapter": "第2章 谓词逻辑",
+          "title": "谓词公式的前束范式",
+          "summary": "能用量词改名与辖域扩充规则把公式化为前束范式，判断变换前后两个公式是否保持等值。",
+          "importance": 2,
+          "difficulty": 3,
+          "weight": 4.5,
+          "minutes": 60,
+          "prereqs": [
+            "谓词公式的翻译与约束变元"
+          ]
+        },
+        {
+          "chapter": "第3章 集合与关系",
+          "title": "集合的运算与幂集",
+          "summary": "能求交、并、差、对称差与幂集，判断元素与集合、集合与幂集之间的属于关系和元素个数。",
+          "importance": 3,
+          "difficulty": 1,
+          "weight": 5,
+          "minutes": 30,
+          "prereqs": []
+        },
+        {
+          "chapter": "第3章 集合与关系",
+          "title": "关系的性质与闭包",
+          "summary": "能按自反、对称与传递的定义判断关系的性质，求出三种闭包的具体结果，并说明闭包运算与性质的对应关系。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 6,
+          "minutes": 55,
+          "prereqs": [
+            "集合的运算与幂集"
+          ]
+        },
+        {
+          "chapter": "第3章 集合与关系",
+          "title": "等价关系与集合的划分",
+          "summary": "能由等价关系写出各元素的等价类与商集，判断一个集合的划分对应的是哪个等价关系并逐项核对。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5.5,
+          "minutes": 50,
+          "prereqs": [
+            "关系的性质与闭包"
+          ]
+        },
+        {
+          "chapter": "第3章 集合与关系",
+          "title": "偏序关系与哈斯图",
+          "summary": "能画出偏序集的哈斯图，判断极大元、极小元、最大元、最小元以及上确界与下确界是否存在。",
+          "importance": 2,
+          "difficulty": 3,
+          "weight": 5,
+          "minutes": 60,
+          "prereqs": [
+            "关系的性质与闭包"
+          ]
+        },
+        {
+          "chapter": "第4章 函数",
+          "title": "函数的单射、满射与双射",
+          "summary": "能按定义判断一个映射的类型，说明两个有限集之间能够建立双射所需要的元素个数条件。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 4,
+          "minutes": 30,
+          "prereqs": []
+        },
+        {
+          "chapter": "第4章 函数",
+          "title": "复合函数与逆函数",
+          "summary": "能求两个映射的复合并判断复合的先后顺序，说明逆函数存在与映射是双射之间的对应关系及其条件。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 3.5,
+          "minutes": 30,
+          "prereqs": [
+            "函数的单射、满射与双射"
+          ]
+        },
+        {
+          "chapter": "第5章 图论基础",
+          "title": "图的度数与握手定理",
+          "summary": "能由度数列判断简单图能否构成，用握手定理计算边数与奇度顶点的个数，并核对两者的奇偶一致性。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 5.5,
+          "minutes": 50,
+          "prereqs": []
+        },
+        {
+          "chapter": "第5章 图论基础",
+          "title": "图的连通性与割点",
+          "summary": "能判断图的连通分支与点连通度，指出割点与割边，并说明删除这些点或边之后的连通变化。",
+          "importance": 1,
+          "difficulty": 2,
+          "weight": 4.5,
+          "minutes": 45,
+          "prereqs": [
+            "图的度数与握手定理"
+          ]
+        },
+        {
+          "chapter": "第5章 图论基础",
+          "title": "欧拉图与哈密顿图",
+          "summary": "能按顶点度数条件判断欧拉回路是否存在，并区分欧拉图与哈密顿图在判定依据上的差别。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5,
+          "minutes": 50,
+          "prereqs": [
+            "图的度数与握手定理"
+          ]
+        },
+        {
+          "chapter": "第5章 图论基础",
+          "title": "邻接矩阵与可达矩阵",
+          "summary": "能写出邻接矩阵与可达矩阵，用矩阵乘法求出指定长度的通路条数，并判断两个顶点之间是否连通。",
+          "importance": 1,
+          "difficulty": 3,
+          "weight": 4.5,
+          "minutes": 60,
+          "prereqs": [
+            "图的度数与握手定理"
+          ]
+        },
+        {
+          "chapter": "第6章 树",
+          "title": "树的等价定义与性质",
+          "summary": "能用无回路、连通、边数与结点数关系等条件互相判定树，并计算结点数与边数的对应关系。",
+          "importance": 2,
+          "difficulty": 1,
+          "weight": 5,
+          "minutes": 30,
+          "prereqs": []
+        },
+        {
+          "chapter": "第6章 树",
+          "title": "生成树与最小生成树",
+          "summary": "能按避圈法或破圈法逐步构造最小生成树，比较不同选边次序下得到的结果，并说明其最优性依据。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 5.5,
+          "minutes": 55,
+          "prereqs": [
+            "树的等价定义与性质",
+            "图的度数与握手定理"
+          ]
+        },
+        {
+          "chapter": "第6章 树",
+          "title": "根树与二叉树的遍历",
+          "summary": "能按先根、中根与后根写出遍历序列，并由其中两种序列还原出一棵根树的分支结构与结点次序。",
+          "importance": 2,
+          "difficulty": 3,
+          "weight": 4.5,
+          "minutes": 60,
+          "prereqs": [
+            "树的等价定义与性质"
+          ]
+        },
+        {
+          "chapter": "第7章 代数系统",
+          "title": "群、环、域的定义与判定",
+          "summary": "能按封闭性、结合律、单位元与逆元判断代数系统是否为群，说明群与环、域的条件差别。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 6,
+          "minutes": 55,
+          "prereqs": []
+        },
+        {
+          "chapter": "第8章 布尔代数",
+          "title": "布尔代数与逻辑电路化简",
+          "summary": "能用布尔代数的运算律化简表达式，判断化简结果与原始表达式是否等值并画出对应的逻辑电路。",
+          "importance": 1,
+          "difficulty": 2,
+          "weight": 4,
+          "minutes": 45,
+          "prereqs": [
+            "命题与联结词的真值表"
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,936 @@
+{
+  "college": "生命科学学院",
+  "major": "化学工程与工艺",
+  "batch": 1,
+  "courses": [
+    {
+      "name": "化工原理",
+      "points": [
+        {
+          "chapter": "第1章 流体流动",
+          "title": "流体静力学基本方程的应用",
+          "summary": "能写出静力学基本方程，判断密闭与敞口容器内压力随高度的变化，会用液柱压差计读数反算压差。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 4.6,
+          "minutes": 55,
+          "prereqs": []
+        },
+        {
+          "chapter": "第1章 流体流动",
+          "title": "连续性方程与伯努利方程",
+          "summary": "能对实际管路选定截面与基准面，列出连续性方程和机械能衡算方程，求解流量、压头与轴功率。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 7.3,
+          "minutes": 90,
+          "prereqs": [
+            "流体静力学基本方程的应用"
+          ]
+        },
+        {
+          "chapter": "第1章 流体流动",
+          "title": "雷诺数与流动型态的判别",
+          "summary": "会算雷诺数并据此判别层流与湍流，说明雷诺数的物理意义，判断管内流动所处的流型区域。",
+          "importance": 2,
+          "difficulty": 1,
+          "weight": 4.1,
+          "minutes": 26,
+          "prereqs": []
+        },
+        {
+          "chapter": "第1章 流体流动",
+          "title": "管内摩擦阻力与局部阻力计算",
+          "summary": "能按流型与相对粗糙度选取摩擦系数，分段算出直管阻力与局部阻力，得到管路总阻力损失。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 6.8,
+          "minutes": 89,
+          "prereqs": [
+            "雷诺数与流动型态的判别"
+          ]
+        },
+        {
+          "chapter": "第1章 流体流动",
+          "title": "管路特性曲线与流量调节",
+          "summary": "能画出管路特性曲线，判断阀门开度、支路并联或泵转速改变时工作点与流量的移动方向。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 3.6,
+          "minutes": 53,
+          "prereqs": [
+            "连续性方程与伯努利方程",
+            "管内摩擦阻力与局部阻力计算"
+          ]
+        },
+        {
+          "chapter": "第2章 流体输送机械",
+          "title": "离心泵的工作原理与性能参数",
+          "summary": "能说明叶轮和蜗壳的作用，解释流量、压头、轴功率与效率的关系，判断汽蚀发生的条件。",
+          "importance": 2,
+          "difficulty": 1,
+          "weight": 4.6,
+          "minutes": 27,
+          "prereqs": []
+        },
+        {
+          "chapter": "第2章 流体输送机械",
+          "title": "离心泵特性曲线与工作点",
+          "summary": "能把泵特性曲线与管路特性曲线交会定出工作点，判断转速或叶轮直径改变后流量与压头的变化。",
+          "importance": 2,
+          "difficulty": 3,
+          "weight": 5.7,
+          "minutes": 86,
+          "prereqs": [
+            "管路特性曲线与流量调节",
+            "离心泵的工作原理与性能参数"
+          ]
+        },
+        {
+          "chapter": "第2章 流体输送机械",
+          "title": "离心泵安装高度与汽蚀余量",
+          "summary": "能用允许吸上真空度或汽蚀余量核算泵的安装高度，判断给定管路上是否发生汽蚀，并说明降低安装高度的办法。",
+          "importance": 1,
+          "difficulty": 2,
+          "weight": 3.6,
+          "minutes": 53,
+          "prereqs": [
+            "离心泵的工作原理与性能参数"
+          ]
+        },
+        {
+          "chapter": "第3章 非均相物系的分离",
+          "title": "沉降速度与重力沉降分离",
+          "summary": "能判断颗粒沉降所属区域并选用相应沉降速度式，估算沉降室与增稠器的分离条件与生产能力。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 4.1,
+          "minutes": 26,
+          "prereqs": []
+        },
+        {
+          "chapter": "第3章 非均相物系的分离",
+          "title": "过滤基本方程与恒压过滤",
+          "summary": "能写出过滤速率方程，用恒压过滤方程由实验数据求过滤常数，算出给定时间内的滤液量与滤饼厚度。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 4.6,
+          "minutes": 55,
+          "prereqs": [
+            "沉降速度与重力沉降分离"
+          ]
+        },
+        {
+          "chapter": "第4章 传热",
+          "title": "热传导与傅里叶定律",
+          "summary": "能用平壁与圆筒壁的导热公式算热通量和壁内温度分布，判断保温层加厚与导热系数变化对热损失的影响。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 3.6,
+          "minutes": 26,
+          "prereqs": []
+        },
+        {
+          "chapter": "第4章 传热",
+          "title": "对流传热与准数关联式",
+          "summary": "能由雷诺数、普朗特数判断流态并选用准数关联式求对流传热系数，说明各准数所反映的物性与流动影响。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 5.7,
+          "minutes": 86,
+          "prereqs": [
+            "热传导与傅里叶定律"
+          ]
+        },
+        {
+          "chapter": "第4章 传热",
+          "title": "传热过程计算与总传热系数",
+          "summary": "能联立总传热方程与热量衡算求换热面积和出口温度，判断污垢热阻与流速对总传热系数的影响。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 6.7,
+          "minutes": 89,
+          "prereqs": [
+            "对流传热与准数关联式"
+          ]
+        },
+        {
+          "chapter": "第4章 传热",
+          "title": "换热器的操作型问题分析",
+          "summary": "能判断冷热流体流量或进口温度变化时出口温度与热负荷的走向，比较并流与逆流的温差差别。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 3.6,
+          "minutes": 53,
+          "prereqs": [
+            "传热过程计算与总传热系数"
+          ]
+        },
+        {
+          "chapter": "第5章 蒸发",
+          "title": "蒸发操作与单效蒸发计算",
+          "summary": "能画出单效蒸发流程，做溶质衡算与热量衡算，判断沸点升高和二次蒸汽利用对汽耗的影响。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 3.1,
+          "minutes": 25,
+          "prereqs": [
+            "传热过程计算与总传热系数"
+          ]
+        },
+        {
+          "chapter": "第6章 蒸馏",
+          "title": "双组分汽液平衡与相对挥发度",
+          "summary": "能读t-x-y图与x-y图，用相对挥发度表达平衡关系，判断物系是否形成恒沸物而难以用普通精馏分离。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 4.6,
+          "minutes": 55,
+          "prereqs": []
+        },
+        {
+          "chapter": "第6章 蒸馏",
+          "title": "精馏塔的物料衡算与操作线",
+          "summary": "能写出全塔与塔段的物料衡算，推导精馏段和提馏段操作线方程，判断回流比改变对操作线位置的影响。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 5.7,
+          "minutes": 86,
+          "prereqs": [
+            "双组分汽液平衡与相对挥发度"
+          ]
+        },
+        {
+          "chapter": "第6章 蒸馏",
+          "title": "理论板数与回流比的选择",
+          "summary": "能用逐板计算或图解法求理论板数，判断最小回流比与适宜回流比的取值依据及各自的能耗代价。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 6.2,
+          "minutes": 88,
+          "prereqs": [
+            "精馏塔的物料衡算与操作线"
+          ]
+        },
+        {
+          "chapter": "第7章 吸收",
+          "title": "吸收相平衡与亨利定律",
+          "summary": "能用亨利定律判断溶解度随温度和总压变化的方向，说明吸收剂选择与温度、压力条件确定的依据。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 3.6,
+          "minutes": 26,
+          "prereqs": []
+        },
+        {
+          "chapter": "第7章 吸收",
+          "title": "吸收速率与传质单元数",
+          "summary": "能写出传质速率方程，用对数平均推动力法或传质单元数法算填料层高度，判断液气比与温度的影响。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 4.6,
+          "minutes": 55,
+          "prereqs": [
+            "吸收相平衡与亨利定律"
+          ]
+        },
+        {
+          "chapter": "第8章 干燥",
+          "title": "干燥过程的物料与热量衡算",
+          "summary": "能查湿空气性质图取湿度和焓，做干燥器的水分衡算与热量衡算，判断预热和部分废气循环的作用。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 3.6,
+          "minutes": 53,
+          "prereqs": []
+        }
+      ]
+    },
+    {
+      "name": "化工热力学",
+      "points": [
+        {
+          "chapter": "第1章 绪论",
+          "title": "热力学基本概念与状态函数",
+          "summary": "能区分状态函数与路径函数，判断强度性质与容量性质，说明体系分类、可逆过程与平衡态的含义。",
+          "importance": 2,
+          "difficulty": 1,
+          "weight": 4,
+          "minutes": 26,
+          "prereqs": []
+        },
+        {
+          "chapter": "第1章 绪论",
+          "title": "热力学第一定律与能量衡算",
+          "summary": "能写出敞开体系的能量衡算通式，对稳流过程化简，判断各项功与热的正负号约定与单位换算。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 6.7,
+          "minutes": 89,
+          "prereqs": [
+            "热力学基本概念与状态函数"
+          ]
+        },
+        {
+          "chapter": "第2章 流体的p-V-T关系",
+          "title": "维里方程与立方型状态方程",
+          "summary": "能写出维里方程与立方型状态方程的形式，判断方程适用的压力范围，由临界性质估算方程常数。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 5.6,
+          "minutes": 56,
+          "prereqs": []
+        },
+        {
+          "chapter": "第2章 流体的p-V-T关系",
+          "title": "对应状态原理与普遍化关联",
+          "summary": "会算对比温度与对比压力，用普遍化压缩因子图或关联式求出压缩因子，判断气体偏离理想的程度。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 4.5,
+          "minutes": 55,
+          "prereqs": []
+        },
+        {
+          "chapter": "第2章 流体的p-V-T关系",
+          "title": "偏心因子与三参数法",
+          "summary": "能说明偏心因子表征分子极性与形状的意义，用三参数法改善对强极性分子体积性质与蒸气压的预测。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 3,
+          "minutes": 25,
+          "prereqs": [
+            "对应状态原理与普遍化关联"
+          ]
+        },
+        {
+          "chapter": "第3章 纯流体的热力学性质",
+          "title": "剩余性质与焓熵的普遍化计算",
+          "summary": "能用剩余性质把实际气体的焓熵拆成理想气体项与偏离项，按状态方程算出过程前后焓熵的变化。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 6.1,
+          "minutes": 87,
+          "prereqs": [
+            "维里方程与立方型状态方程"
+          ]
+        },
+        {
+          "chapter": "第3章 纯流体的热力学性质",
+          "title": "热容与理想气体性质计算",
+          "summary": "能由热容多项式积分求理想气体的焓变与熵变，判断压力对理想气体焓与熵的影响可以忽略。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 3,
+          "minutes": 25,
+          "prereqs": []
+        },
+        {
+          "chapter": "第4章 溶液热力学",
+          "title": "偏摩尔性质与吉布斯-杜亥姆方程",
+          "summary": "能写出偏摩尔性质的定义式，用截距法从摩尔性质求偏摩尔量，并用吉布斯-杜亥姆方程检验结果。",
+          "importance": 2,
+          "difficulty": 3,
+          "weight": 5.6,
+          "minutes": 86,
+          "prereqs": []
+        },
+        {
+          "chapter": "第4章 溶液热力学",
+          "title": "逸度与逸度系数的计算",
+          "summary": "能说明用逸度代替压力的理由，用状态方程或普遍化图表求逸度系数，判断气液两相逸度相等的用法。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 4.5,
+          "minutes": 55,
+          "prereqs": [
+            "偏摩尔性质与吉布斯-杜亥姆方程"
+          ]
+        },
+        {
+          "chapter": "第4章 溶液热力学",
+          "title": "活度系数与过量吉布斯自由能",
+          "summary": "能由过量吉布斯自由能推出活度系数表达式，判断溶液对拉乌尔定律呈正偏差还是负偏差及其后果。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 4.5,
+          "minutes": 55,
+          "prereqs": [
+            "逸度与逸度系数的计算"
+          ]
+        },
+        {
+          "chapter": "第4章 溶液热力学",
+          "title": "无限稀释活度系数与亨利常数",
+          "summary": "能用无限稀释活度系数估算亨利常数，判断难溶气体在液相中的溶解度随温度与压力变化的方向。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 4,
+          "minutes": 54,
+          "prereqs": [
+            "活度系数与过量吉布斯自由能"
+          ]
+        },
+        {
+          "chapter": "第5章 相平衡",
+          "title": "相律与汽液平衡的判据",
+          "summary": "能用相律算出独立变量数，写出汽液平衡的逸度相等与温度压力相等判据，判断体系的自由度数目。",
+          "importance": 2,
+          "difficulty": 1,
+          "weight": 4,
+          "minutes": 26,
+          "prereqs": []
+        },
+        {
+          "chapter": "第5章 相平衡",
+          "title": "低压汽液平衡的活度系数法",
+          "summary": "能按低压简化式用活度系数与饱和蒸气压算平衡组成，判断液相非理想性对相对挥发度的影响程度。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 6.1,
+          "minutes": 87,
+          "prereqs": [
+            "相律与汽液平衡的判据",
+            "活度系数与过量吉布斯自由能"
+          ]
+        },
+        {
+          "chapter": "第5章 相平衡",
+          "title": "高压汽液平衡的状态方程法",
+          "summary": "能对高压体系用同一状态方程算两相逸度系数，判断临界区附近状态方程法与活度系数法的适用差别。",
+          "importance": 2,
+          "difficulty": 3,
+          "weight": 5.1,
+          "minutes": 85,
+          "prereqs": [
+            "相律与汽液平衡的判据"
+          ]
+        },
+        {
+          "chapter": "第5章 相平衡",
+          "title": "液液平衡与共沸的判断",
+          "summary": "能读液液平衡相图，判断部分互溶液系的溶解度曲线与共沸点位置，说明共沸物分离的困难所在。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 3.5,
+          "minutes": 26,
+          "prereqs": [
+            "相律与汽液平衡的判据"
+          ]
+        },
+        {
+          "chapter": "第6章 化工过程的能量分析",
+          "title": "理想功与损失功的计算",
+          "summary": "能对环境可逆过程算理想功，用实际功与理想功之差求损失功，判断过程不可逆程度与节能潜力。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 4.5,
+          "minutes": 55,
+          "prereqs": [
+            "热力学第一定律与能量衡算"
+          ]
+        },
+        {
+          "chapter": "第6章 化工过程的能量分析",
+          "title": "有效能与㶲损失的计算",
+          "summary": "能写出稳流有效能表达式，算各单元的有效能损失并排出薄弱环节，判断能量利用的改进方向。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 6.7,
+          "minutes": 89,
+          "prereqs": [
+            "理想功与损失功的计算"
+          ]
+        },
+        {
+          "chapter": "第6章 化工过程的能量分析",
+          "title": "能量利用效率的评价",
+          "summary": "能区分热效率、有效能效率与能量转化效率的口径，判断不同指标对同一过程给出的结论差异。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 4,
+          "minutes": 54,
+          "prereqs": []
+        },
+        {
+          "chapter": "第7章 化学反应平衡",
+          "title": "反应热效应与标准生成焓",
+          "summary": "能用标准生成焓与标准燃烧焓算反应热，判断温度对反应热的影响及其在能量衡算中的处理方式。",
+          "importance": 2,
+          "difficulty": 1,
+          "weight": 4,
+          "minutes": 26,
+          "prereqs": []
+        },
+        {
+          "chapter": "第7章 化学反应平衡",
+          "title": "平衡常数与平衡组成的计算",
+          "summary": "能由标准吉布斯自由能变算出平衡常数，结合物料衡算与相平衡关系求平衡转化率与平衡产物分布。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 6.1,
+          "minutes": 87,
+          "prereqs": [
+            "反应热效应与标准生成焓"
+          ]
+        },
+        {
+          "chapter": "第7章 化学反应平衡",
+          "title": "反应条件对平衡转化率的影响",
+          "summary": "能判断温度、压力与惰性组分含量对平衡转化率的走向，说明放热反应宜低温高压的条件依据。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 4.5,
+          "minutes": 55,
+          "prereqs": [
+            "平衡常数与平衡组成的计算"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "化学反应工程",
+      "points": [
+        {
+          "chapter": "第1章 绪论",
+          "title": "反应器的分类与操作方式",
+          "summary": "能按操作方式区分间歇、连续与半连续反应器，判断它们在物料流动、温度控制与适用场合上的差别。",
+          "importance": 2,
+          "difficulty": 1,
+          "weight": 3.6,
+          "minutes": 26,
+          "prereqs": []
+        },
+        {
+          "chapter": "第1章 绪论",
+          "title": "反应速率的定义与转化率",
+          "summary": "能写出均相反应速率与转化率的定义式，判断膨胀因子对变容过程浓度、速率与停留时间计算的影响。",
+          "importance": 2,
+          "difficulty": 1,
+          "weight": 4.1,
+          "minutes": 26,
+          "prereqs": []
+        },
+        {
+          "chapter": "第2章 反应动力学基础",
+          "title": "均相反应动力学方程的建立",
+          "summary": "能由实验数据用微分法或积分法判别反应级数，定出速率常数并写出动力学方程及适用条件。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 7.2,
+          "minutes": 90,
+          "prereqs": []
+        },
+        {
+          "chapter": "第2章 反应动力学基础",
+          "title": "复合反应的选择性与收率",
+          "summary": "能算平行与串联反应的选择性和收率，判断浓度、温度对目的产物收率与产物分布的影响方向。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5.2,
+          "minutes": 56,
+          "prereqs": [
+            "均相反应动力学方程的建立"
+          ]
+        },
+        {
+          "chapter": "第2章 反应动力学基础",
+          "title": "温度对反应速率常数的影响",
+          "summary": "能用阿伦尼乌斯式算活化能与速率常数，判断活化能大小与温度灵敏度、最适宜温度的相互关系。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 4.6,
+          "minutes": 55,
+          "prereqs": [
+            "均相反应动力学方程的建立"
+          ]
+        },
+        {
+          "chapter": "第2章 反应动力学基础",
+          "title": "气固催化反应的本征动力学",
+          "summary": "能写出吸附、表面反应、脱附步骤，用控制步骤法推出兰格缪尔型速率方程并判断各参数的意义。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 5.7,
+          "minutes": 57,
+          "prereqs": []
+        },
+        {
+          "chapter": "第2章 反应动力学基础",
+          "title": "内扩散与催化剂有效因子",
+          "summary": "能算梯勒模数与有效因子，判断内扩散阻力对反应速率、表观活化能与选择性的削弱程度。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 5.7,
+          "minutes": 57,
+          "prereqs": [
+            "气固催化反应的本征动力学"
+          ]
+        },
+        {
+          "chapter": "第2章 反应动力学基础",
+          "title": "外扩散与总传质阻力判断",
+          "summary": "能比较传质速率与反应速率，判断过程受外扩散控制还是动力学控制，说明消除外扩散阻力的判据。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 4.6,
+          "minutes": 55,
+          "prereqs": [
+            "气固催化反应的本征动力学"
+          ]
+        },
+        {
+          "chapter": "第3章 理想流动与理想反应器",
+          "title": "理想间歇反应器的设计方程",
+          "summary": "能由物料衡算推出间歇反应器的反应时间式，代入动力学方程算达到规定转化率所需的反应时间。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 6.7,
+          "minutes": 89,
+          "prereqs": [
+            "均相反应动力学方程的建立"
+          ]
+        },
+        {
+          "chapter": "第3章 理想流动与理想反应器",
+          "title": "全混流反应器的容积计算",
+          "summary": "能写出全混流反应器的设计方程，算给定产量与转化率下的有效容积，判断返混对推动力的影响。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 6.2,
+          "minutes": 88,
+          "prereqs": [
+            "均相反应动力学方程的建立"
+          ]
+        },
+        {
+          "chapter": "第3章 理想流动与理想反应器",
+          "title": "平推流反应器的容积计算",
+          "summary": "能对平推流反应器积分设计方程求容积，比较同一反应在平推流与全混流反应器中所需要的容积差别。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 6.2,
+          "minutes": 88,
+          "prereqs": [
+            "均相反应动力学方程的建立"
+          ]
+        },
+        {
+          "chapter": "第3章 理想流动与理想反应器",
+          "title": "多釜串联与反应器组合",
+          "summary": "能算多釜串联的总容积与逐釜出口浓度，判断釜数与串联、并联组合方式对转化率和总容积的影响。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 4.1,
+          "minutes": 54,
+          "prereqs": [
+            "全混流反应器的容积计算"
+          ]
+        },
+        {
+          "chapter": "第4章 非理想流动与停留时间分布",
+          "title": "停留时间分布的实验测定",
+          "summary": "能由脉冲示踪或阶跃示踪的响应曲线算出停留时间分布密度，判断示踪剂选择与检测方式的要求。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 3.1,
+          "minutes": 25,
+          "prereqs": []
+        },
+        {
+          "chapter": "第4章 非理想流动与停留时间分布",
+          "title": "停留时间分布的统计特征值",
+          "summary": "能算平均停留时间与方差，用无因次方差判断流动接近平推流、全混流还是存在短路与死区。",
+          "importance": 2,
+          "difficulty": 3,
+          "weight": 5.2,
+          "minutes": 85,
+          "prereqs": [
+            "停留时间分布的实验测定"
+          ]
+        },
+        {
+          "chapter": "第4章 非理想流动与停留时间分布",
+          "title": "非理想流动模型与转化率估算",
+          "summary": "能选用轴向扩散模型或多釜串联模型拟合停留时间分布，估算非理想流动条件下的出口转化率。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 4.6,
+          "minutes": 55,
+          "prereqs": [
+            "停留时间分布的统计特征值"
+          ]
+        },
+        {
+          "chapter": "第5章 非均相反应与气固催化",
+          "title": "固定床反应器的传热与压降",
+          "summary": "能算床层压降与径向、轴向温度分布，判断热点位置与飞温风险对操作条件变化的敏感性。",
+          "importance": 2,
+          "difficulty": 3,
+          "weight": 5.2,
+          "minutes": 85,
+          "prereqs": [
+            "气固催化反应的本征动力学"
+          ]
+        },
+        {
+          "chapter": "第5章 非均相反应与气固催化",
+          "title": "流化床反应器的操作特性",
+          "summary": "能说明起始流化速度与带出速度的判据，判断鼓泡、节涌等流化状态对气固接触与转化率的影响。",
+          "importance": 1,
+          "difficulty": 2,
+          "weight": 3.6,
+          "minutes": 53,
+          "prereqs": []
+        },
+        {
+          "chapter": "第6章 反应器的热稳定性与操作方式",
+          "title": "反应器的热稳定性分析",
+          "summary": "能画放热与移热曲线，判断定态点的稳定性与多重定态出现的条件，说明操作参数的敏感性与安全边界。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 6.2,
+          "minutes": 88,
+          "prereqs": []
+        },
+        {
+          "chapter": "第6章 反应器的热稳定性与操作方式",
+          "title": "反应器操作方式的比选",
+          "summary": "能按收率、容积、换热与操作弹性比较各类反应器，判断给定反应宜采用的流程组织与操作方式。",
+          "importance": 1,
+          "difficulty": 2,
+          "weight": 3.6,
+          "minutes": 53,
+          "prereqs": []
+        },
+        {
+          "chapter": "第6章 反应器的热稳定性与操作方式",
+          "title": "全流程收率与选择性核算",
+          "summary": "能按循环流程算总收率、单程收率与选择性，判断循环比与分离程度对原料消耗的影响幅度。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 4.6,
+          "minutes": 55,
+          "prereqs": [
+            "复合反应的选择性与收率"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "化学工艺学",
+      "points": [
+        {
+          "chapter": "第1章 绪论",
+          "title": "化工原料路线与工艺路线评价",
+          "summary": "能比较煤、石油、天然气原料路线的资源与成本差别，按技术经济指标判断工艺路线的优劣与取舍。",
+          "importance": 2,
+          "difficulty": 1,
+          "weight": 4.7,
+          "minutes": 27,
+          "prereqs": []
+        },
+        {
+          "chapter": "第1章 绪论",
+          "title": "工艺流程图的阅读与工序划分",
+          "summary": "能按方块流程图划分原料准备、反应、分离、精制工序，判断各工序的进出物料、循环流与排放位置。",
+          "importance": 3,
+          "difficulty": 1,
+          "weight": 5.3,
+          "minutes": 27,
+          "prereqs": []
+        },
+        {
+          "chapter": "第1章 绪论",
+          "title": "催化剂选择与工艺条件确定",
+          "summary": "能根据反应类型选择催化剂类型，判断温度、压力、空速对转化率、选择性与催化剂寿命的影响。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 5.8,
+          "minutes": 57,
+          "prereqs": []
+        },
+        {
+          "chapter": "第2章 合成气与碳一化工",
+          "title": "天然气转化制合成气",
+          "summary": "能说明蒸汽转化与水蒸气变换的作用，判断转化炉出口气组成调整对后续合成工序负荷的影响。",
+          "importance": 1,
+          "difficulty": 2,
+          "weight": 3.5,
+          "minutes": 53,
+          "prereqs": []
+        },
+        {
+          "chapter": "第2章 合成气与碳一化工",
+          "title": "甲醇合成的工艺条件分析",
+          "summary": "能分析合成压力、温度与氢碳比对甲醇平衡组成的影响，判断循环比与弛放气量对单程转化率的作用。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 6.9,
+          "minutes": 89,
+          "prereqs": [
+            "天然气转化制合成气"
+          ]
+        },
+        {
+          "chapter": "第2章 合成气与碳一化工",
+          "title": "碳一化工的产物链",
+          "summary": "能由合成气出发梳理甲醇、甲醛、醋酸等产品的转化关系，判断各链条的技术关键与原料消耗差别。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 2.9,
+          "minutes": 25,
+          "prereqs": []
+        },
+        {
+          "chapter": "第3章 石油炼制与烃类加工",
+          "title": "原油常减压蒸馏流程",
+          "summary": "能说明初馏、常压、减压三段的作用与切割方案，判断原油性质与切割点对产品分布和质量的影响。",
+          "importance": 2,
+          "difficulty": 1,
+          "weight": 4.7,
+          "minutes": 27,
+          "prereqs": []
+        },
+        {
+          "chapter": "第3章 石油炼制与烃类加工",
+          "title": "催化裂化与加氢精制的作用",
+          "summary": "能说明催化裂化提高辛烷值与加氢精制脱硫脱氮的作用，判断精制深度对产品质量与后续加工的影响。",
+          "importance": 2,
+          "difficulty": 1,
+          "weight": 4.7,
+          "minutes": 27,
+          "prereqs": []
+        },
+        {
+          "chapter": "第3章 石油炼制与烃类加工",
+          "title": "乙烯裂解与分离流程",
+          "summary": "能说明裂解原料与裂解深度对产品分布的影响，判断深冷分离的顺序、回流与制冷等级的安排。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 7,
+          "minutes": 90,
+          "prereqs": [
+            "原油常减压蒸馏流程"
+          ]
+        },
+        {
+          "chapter": "第4章 合成氨与化肥",
+          "title": "合成氨的原料气制备与净化",
+          "summary": "能说明造气、脱硫、变换、脱碳、甲烷化的先后顺序与目的，判断各净化步骤出口气应达到的指标。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 6.4,
+          "minutes": 58,
+          "prereqs": []
+        },
+        {
+          "chapter": "第4章 合成氨与化肥",
+          "title": "氨合成的工艺条件与流程",
+          "summary": "能分析压力、温度、惰性气含量对氨合成平衡与速率的影响，判断合成回路与弛放气设置的道理。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 7,
+          "minutes": 90,
+          "prereqs": [
+            "合成氨的原料气制备与净化"
+          ]
+        },
+        {
+          "chapter": "第4章 合成氨与化肥",
+          "title": "尿素合成的工艺原理",
+          "summary": "能说明氨与二氧化碳合成尿素的两步反应，判断提高转化率、未反应物循环与蒸发造粒的工艺安排。",
+          "importance": 2,
+          "difficulty": 1,
+          "weight": 4.1,
+          "minutes": 26,
+          "prereqs": []
+        },
+        {
+          "chapter": "第5章 氯碱与无机盐",
+          "title": "氯碱电解的工艺原理",
+          "summary": "能比较隔膜法与离子膜法的电极反应与产物分离，判断盐水精制、氯氢处理与碱液浓缩的先后次序。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 4.7,
+          "minutes": 55,
+          "prereqs": []
+        },
+        {
+          "chapter": "第5章 氯碱与无机盐",
+          "title": "纯碱生产的工艺路线",
+          "summary": "能说明氨碱法与联碱法的物料循环与副产物处理，判断两种路线在原料利用与废液处置上的差别。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 3.5,
+          "minutes": 26,
+          "prereqs": []
+        },
+        {
+          "chapter": "第6章 基本有机化工",
+          "title": "乙烯氧化制环氧乙烷",
+          "summary": "能说明选择性氧化的主副反应与银催化剂的作用，判断温度、氧浓度对选择性及安全操作的影响。",
+          "importance": 2,
+          "difficulty": 3,
+          "weight": 5.3,
+          "minutes": 85,
+          "prereqs": [
+            "催化剂选择与工艺条件确定"
+          ]
+        },
+        {
+          "chapter": "第6章 基本有机化工",
+          "title": "芳烃转化与对二甲苯生产",
+          "summary": "能说明重整、歧化、异构化与吸附分离的衔接关系，判断对二甲苯纯度要求对分离工艺的影响。",
+          "importance": 1,
+          "difficulty": 2,
+          "weight": 3.5,
+          "minutes": 53,
+          "prereqs": []
+        },
+        {
+          "chapter": "第7章 精细化工与高分子合成",
+          "title": "高分子合成的聚合方式选择",
+          "summary": "能区分本体、溶液、悬浮、乳液聚合的特点，按产品形态与传热要求判断聚合方式与反应器选择。",
+          "importance": 2,
+          "difficulty": 1,
+          "weight": 4.7,
+          "minutes": 27,
+          "prereqs": []
+        },
+        {
+          "chapter": "第7章 精细化工与高分子合成",
+          "title": "精细化学品的合成路线设计",
+          "summary": "能按单元反应组合出合成路线，判断收率、选择性、原料来源与三废对路线取舍的影响权重。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5.3,
+          "minutes": 56,
+          "prereqs": []
+        },
+        {
+          "chapter": "第7章 精细化工与高分子合成",
+          "title": "化工过程的物料与热量集成",
+          "summary": "能核算全流程的原料与公用工程消耗，判断余热回收与蒸汽等级匹配的改进空间与限制条件。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5.3,
+          "minutes": 56,
+          "prereqs": [
+            "氨合成的工艺条件与流程"
+          ]
+        },
+        {
+          "chapter": "第7章 精细化工与高分子合成",
+          "title": "三废产生环节与源头控制",
+          "summary": "能指认各工序的废气、废水、废渣产生点，判断以源头削减替代末端治理的可行性与优先顺序。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 4.7,
+          "minutes": 55,
+          "prereqs": []
+        }
+      ]
+    }
+  ]
+}

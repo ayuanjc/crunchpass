@@ -1,0 +1,979 @@
+{
+  "college": "计算机学院",
+  "major": "软件工程",
+  "batch": 3,
+  "courses": [
+    {
+      "name": "软件建模技术",
+      "points": [
+        {
+          "chapter": "第1章 建模与UML概述",
+          "title": "模型的作用与UML的图分类",
+          "summary": "能说明模型在抽象与沟通上的作用，按结构图与行为图把常见图形分类，判断某图形用于描述哪种视图。",
+          "importance": 2,
+          "difficulty": 1,
+          "weight": 5.5,
+          "minutes": 35,
+          "prereqs": []
+        },
+        {
+          "chapter": "第1章 建模与UML概述",
+          "title": "UML的四种关系与符号",
+          "summary": "能画出依赖、关联、泛化与实现四种关系的符号，判断两段描述之间应使用哪一种关系表示。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 6.5,
+          "minutes": 55,
+          "prereqs": [
+            "模型的作用与UML的图分类"
+          ]
+        },
+        {
+          "chapter": "第2章 用例建模",
+          "title": "参与者与用例的识别",
+          "summary": "能从需求描述中找出系统外部角色与系统提供的服务，判断某个动作应作为用例还是作为用例内部的步骤。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 0.5,
+          "minutes": 60,
+          "prereqs": [
+            "UML的四种关系与符号"
+          ]
+        },
+        {
+          "chapter": "第2章 用例建模",
+          "title": "用例之间的包含与扩展关系",
+          "summary": "能按公共子流程抽取包含用例，按可选行为标注扩展关系与扩展点，判断两个用例之间的箭头方向。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 6.5,
+          "minutes": 55,
+          "prereqs": [
+            "参与者与用例的识别"
+          ]
+        },
+        {
+          "chapter": "第2章 用例建模",
+          "title": "用例规约与场景描述",
+          "summary": "能写出用例的前置条件、基本流、备选流与后置条件，判断某个异常处理应写入基本流还是备选流。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5.5,
+          "minutes": 50,
+          "prereqs": [
+            "参与者与用例的识别"
+          ]
+        },
+        {
+          "chapter": "第3章 类图与对象图",
+          "title": "类的属性、操作与可见性表示",
+          "summary": "能按三层分栏画出类符号并标注可见性，把属性与操作写在正确位置，判断静态属性与实例属性的差别。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 3,
+          "minutes": 60,
+          "prereqs": [
+            "UML的四种关系与符号"
+          ]
+        },
+        {
+          "chapter": "第3章 类图与对象图",
+          "title": "类之间的关联、聚合与组合",
+          "summary": "能按整体与部分的生命周期判断应选聚合还是组合，写出关联的多重性并与需求中的数量描述对应。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 7,
+          "minutes": 60,
+          "prereqs": [
+            "类的属性、操作与可见性表示"
+          ]
+        },
+        {
+          "chapter": "第3章 类图与对象图",
+          "title": "泛化、实现与接口的建模",
+          "summary": "能画出继承层次与接口实现关系，判断子类是否必须重写抽象操作，说明抽象类与接口在使用上的差别。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 6,
+          "minutes": 55,
+          "prereqs": [
+            "类的属性、操作与可见性表示"
+          ]
+        },
+        {
+          "chapter": "第3章 类图与对象图",
+          "title": "对象图与类图的对应",
+          "summary": "能按类图写出某个时刻的对象图并标注链接，判断对象图中某个实例是否符合类图规定的多重性约束。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 4,
+          "minutes": 30,
+          "prereqs": [
+            "类之间的关联、聚合与组合"
+          ]
+        },
+        {
+          "chapter": "第4章 交互建模",
+          "title": "顺序图的生命线与消息类型",
+          "summary": "能画出对象生命线与激活条，区分同步消息、异步消息与返回消息，判断对象创建与销毁在图中如何表示。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 0.5,
+          "minutes": 65,
+          "prereqs": [
+            "类的属性、操作与可见性表示"
+          ]
+        },
+        {
+          "chapter": "第4章 交互建模",
+          "title": "通信图的编号与链接",
+          "summary": "能把顺序图改画成通信图，按嵌套调用的层次给消息编号，判断两种图在表达同一交互时的等价性。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 6,
+          "minutes": 55,
+          "prereqs": [
+            "顺序图的生命线与消息类型"
+          ]
+        },
+        {
+          "chapter": "第4章 交互建模",
+          "title": "交互片段与条件分支的表达",
+          "summary": "能用条件、循环与并行片段框住局部交互，写出守卫条件，判断嵌套片段中消息发送的先后与次数。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 7,
+          "minutes": 70,
+          "prereqs": [
+            "顺序图的生命线与消息类型"
+          ]
+        },
+        {
+          "chapter": "第5章 状态机建模",
+          "title": "状态图的迁移与事件触发",
+          "summary": "能按状态、事件、守卫条件与动作写出迁移，判断某个事件到达时系统停在哪一个状态，说明迁移的触发顺序。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 7,
+          "minutes": 65,
+          "prereqs": [
+            "UML的四种关系与符号"
+          ]
+        },
+        {
+          "chapter": "第5章 状态机建模",
+          "title": "复合状态与并发状态的表达",
+          "summary": "能画出含子状态的复合状态并标注入口与出口，用并发区域表示同时进行的活动，判断状态的层次归属。",
+          "importance": 2,
+          "difficulty": 3,
+          "weight": 6.5,
+          "minutes": 70,
+          "prereqs": [
+            "状态图的迁移与事件触发"
+          ]
+        },
+        {
+          "chapter": "第6章 活动图建模",
+          "title": "活动图的分支、汇合与并发",
+          "summary": "能画出判定节点与合并节点，用分叉与汇合表示并发流程，判断哪些活动必须全部完成后才能继续。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 6.5,
+          "minutes": 60,
+          "prereqs": [
+            "UML的四种关系与符号"
+          ]
+        },
+        {
+          "chapter": "第6章 活动图建模",
+          "title": "泳道划分与职责归属",
+          "summary": "能按执行者划分泳道并放置活动，判断某活动应由哪个角色负责，说明泳道与用例参与者之间的对应关系。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5.5,
+          "minutes": 50,
+          "prereqs": [
+            "活动图的分支、汇合与并发"
+          ]
+        },
+        {
+          "chapter": "第7章 构件图与部署图",
+          "title": "构件图与接口的连接",
+          "summary": "能画出构件及其提供的接口与需要的接口，用连接件表示装配关系，判断替换某个构件时需要满足的接口约定。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 6,
+          "minutes": 55,
+          "prereqs": [
+            "UML的四种关系与符号"
+          ]
+        },
+        {
+          "chapter": "第7章 构件图与部署图",
+          "title": "部署图的节点与制品分布",
+          "summary": "能画出设备节点与执行环境节点，把制品分配到节点并标注通信协议，判断某次部署是否满足分布要求。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 4.5,
+          "minutes": 35,
+          "prereqs": [
+            "构件图与接口的连接"
+          ]
+        },
+        {
+          "chapter": "第8章 模型一致性与工具应用",
+          "title": "模型间的追踪与一致性检查",
+          "summary": "能建立用例到类与交互的追踪关系，检查同名元素在不同图中的命名与多重性是否一致，指出矛盾之处。",
+          "importance": 2,
+          "difficulty": 3,
+          "weight": 6,
+          "minutes": 65,
+          "prereqs": [
+            "顺序图的生命线与消息类型"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "软件设计与体系结构",
+      "points": [
+        {
+          "chapter": "第1章 软件设计概述",
+          "title": "设计在开发中的位置与输入输出",
+          "summary": "能说明概要设计与详细设计各自解决的问题，判断一份设计文档的输入来自需求还是来自体系结构决策。",
+          "importance": 2,
+          "difficulty": 1,
+          "weight": 5,
+          "minutes": 35,
+          "prereqs": []
+        },
+        {
+          "chapter": "第1章 软件设计概述",
+          "title": "设计质量属性与取舍",
+          "summary": "能列出可修改性、性能、安全性等质量属性，说明提高某一属性通常牺牲另一属性的原因并给出权衡方案。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 6,
+          "minutes": 50,
+          "prereqs": [
+            "设计在开发中的位置与输入输出"
+          ]
+        },
+        {
+          "chapter": "第2章 模块化与信息隐藏",
+          "title": "抽象层次与逐步求精",
+          "summary": "能按由粗到细的层次分解一个问题，判断某一层描述是否过早涉及实现细节，写出下一层求精的结果。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5.5,
+          "minutes": 50,
+          "prereqs": [
+            "设计在开发中的位置与输入输出"
+          ]
+        },
+        {
+          "chapter": "第2章 模块化与信息隐藏",
+          "title": "信息隐藏与模块独立性",
+          "summary": "能说明信息隐藏要封装的决策类型，用内聚与耦合判断模块划分质量，指出哪一处暴露了不该公开的细节。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 2.5,
+          "minutes": 60,
+          "prereqs": [
+            "抽象层次与逐步求精"
+          ]
+        },
+        {
+          "chapter": "第3章 面向对象设计原则",
+          "title": "单一职责与开闭原则的应用",
+          "summary": "能判断一个类是否承担了多个变化原因，说明对扩展开放对修改封闭如何在设计中落地，指出违反之处。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 0.5,
+          "minutes": 65,
+          "prereqs": [
+            "信息隐藏与模块独立性"
+          ]
+        },
+        {
+          "chapter": "第3章 面向对象设计原则",
+          "title": "里氏替换与依赖倒置的判断",
+          "summary": "能判断子类替换父类后是否破坏调用方的预期，说明高层模块依赖抽象而非具体实现的改写方式。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 7,
+          "minutes": 70,
+          "prereqs": [
+            "单一职责与开闭原则的应用"
+          ]
+        },
+        {
+          "chapter": "第3章 面向对象设计原则",
+          "title": "接口隔离与迪米特法则",
+          "summary": "能把臃肿接口拆成职责单一的多个接口，按最少知识原则判断一次调用是否跨越了过多对象。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 6,
+          "minutes": 55,
+          "prereqs": [
+            "单一职责与开闭原则的应用"
+          ]
+        },
+        {
+          "chapter": "第4章 设计模式",
+          "title": "创建型模式的适用场景",
+          "summary": "能说明工厂方法、抽象工厂与单例解决的问题，判断对象创建逻辑复杂或需要控制实例个数时应选哪种模式。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 0.5,
+          "minutes": 80,
+          "prereqs": [
+            "里氏替换与依赖倒置的判断"
+          ]
+        },
+        {
+          "chapter": "第4章 设计模式",
+          "title": "结构型模式的组合方式",
+          "summary": "能说明适配器、装饰器与代理在结构上的差别，判断为已有类增加功能或转换接口时应选哪一种模式。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 0.5,
+          "minutes": 80,
+          "prereqs": [
+            "里氏替换与依赖倒置的判断"
+          ]
+        },
+        {
+          "chapter": "第4章 设计模式",
+          "title": "行为型模式的协作过程",
+          "summary": "能画出观察者、策略与模板方法中对象之间的调用顺序，判断算法可替换或状态相关行为应交给哪种模式。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 0.5,
+          "minutes": 80,
+          "prereqs": [
+            "接口隔离与迪米特法则"
+          ]
+        },
+        {
+          "chapter": "第4章 设计模式",
+          "title": "模式选择与过度设计的识别",
+          "summary": "能比较同一问题下多种模式的代价，判断在变化点尚不明确时引入模式带来的复杂度是否值得。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5.5,
+          "minutes": 50,
+          "prereqs": [
+            "创建型模式的适用场景"
+          ]
+        },
+        {
+          "chapter": "第5章 软件体系结构风格",
+          "title": "分层与管道过滤器风格",
+          "summary": "能画出分层结构的调用约束与管道过滤器的数据流，判断某系统更适合按层组织还是按数据变换组织。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 7,
+          "minutes": 60,
+          "prereqs": [
+            "设计质量属性与取舍"
+          ]
+        },
+        {
+          "chapter": "第5章 软件体系结构风格",
+          "title": "客户机服务器与三层结构",
+          "summary": "能说明两层与三层结构在职责划分上的差别，判断业务逻辑应放在哪一层以及这样划分带来的好处。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 7,
+          "minutes": 60,
+          "prereqs": [
+            "分层与管道过滤器风格"
+          ]
+        },
+        {
+          "chapter": "第5章 软件体系结构风格",
+          "title": "面向服务与事件驱动风格",
+          "summary": "能说明服务松耦合与事件发布订阅的特点，判断某交互应采用请求响应还是事件通知，指出各自的时序代价。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 6,
+          "minutes": 55,
+          "prereqs": [
+            "客户机服务器与三层结构"
+          ]
+        },
+        {
+          "chapter": "第5章 软件体系结构风格",
+          "title": "体系结构风格的选择依据",
+          "summary": "能按质量属性需求比较多种风格的适用条件，说明选择某种风格后必须承担的开发与运维代价。",
+          "importance": 2,
+          "difficulty": 3,
+          "weight": 6,
+          "minutes": 65,
+          "prereqs": [
+            "面向服务与事件驱动风格"
+          ]
+        },
+        {
+          "chapter": "第6章 体系结构描述与评估",
+          "title": "体系结构描述语言与视图",
+          "summary": "能区分逻辑视图、进程视图与部署视图各自回答的问题，用构件与连接件描述一次交互并说明其约束。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 6,
+          "minutes": 55,
+          "prereqs": [
+            "分层与管道过滤器风格"
+          ]
+        },
+        {
+          "chapter": "第6章 体系结构描述与评估",
+          "title": "体系结构评估的常用方法",
+          "summary": "能说明场景驱动的评估步骤，按风险点与非风险点整理评估结论，判断某次评估是否覆盖了关键质量属性。",
+          "importance": 1,
+          "difficulty": 2,
+          "weight": 5,
+          "minutes": 50,
+          "prereqs": [
+            "体系结构描述语言与视图"
+          ]
+        },
+        {
+          "chapter": "第6章 体系结构描述与评估",
+          "title": "质量属性场景的构造",
+          "summary": "能按刺激源、刺激、环境、制品、响应与度量写出质量属性场景，判断场景描述是否具备可验证的度量。",
+          "importance": 2,
+          "difficulty": 3,
+          "weight": 6.5,
+          "minutes": 70,
+          "prereqs": [
+            "体系结构评估的常用方法"
+          ]
+        },
+        {
+          "chapter": "第7章 分布式与云原生架构",
+          "title": "微服务划分与通信方式",
+          "summary": "能按业务能力划分服务边界，比较同步调用与消息通信在耦合与一致性上的差别，判断划分是否过细。",
+          "importance": 2,
+          "difficulty": 3,
+          "weight": 6.5,
+          "minutes": 75,
+          "prereqs": [
+            "客户机服务器与三层结构"
+          ]
+        },
+        {
+          "chapter": "第7章 分布式与云原生架构",
+          "title": "容器与弹性伸缩的架构特征",
+          "summary": "能说明容器化部署与无状态设计的关系，判断某服务能否水平扩容以及需要外置哪些状态数据。",
+          "importance": 1,
+          "difficulty": 2,
+          "weight": 5,
+          "minutes": 50,
+          "prereqs": [
+            "微服务划分与通信方式"
+          ]
+        },
+        {
+          "chapter": "第8章 设计文档与重构",
+          "title": "设计模式在重构中的引入时机",
+          "summary": "能识别重复代码与条件分支蔓延等坏味道，判断在重构中引入模式能消除哪些变化点，说明小步改造的顺序。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5.5,
+          "minutes": 50,
+          "prereqs": [
+            "模式选择与过度设计的识别"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "软件测试技术",
+      "points": [
+        {
+          "chapter": "第1章 软件测试基础",
+          "title": "测试的目的与缺陷的经济性",
+          "summary": "能说明测试只能证明缺陷存在而不能证明其不存在，判断在某阶段发现缺陷的修复代价为何远低于后期暴露。",
+          "importance": 2,
+          "difficulty": 1,
+          "weight": 5.5,
+          "minutes": 35,
+          "prereqs": []
+        },
+        {
+          "chapter": "第1章 软件测试基础",
+          "title": "测试与调试的差别",
+          "summary": "能区分测试的发现行为与调试的定位修复行为，判断某项活动属于测试还是调试，说明两者在目标与产出上的区别。",
+          "importance": 2,
+          "difficulty": 1,
+          "weight": 4.5,
+          "minutes": 30,
+          "prereqs": [
+            "测试的目的与缺陷的经济性"
+          ]
+        },
+        {
+          "chapter": "第1章 软件测试基础",
+          "title": "验证与确认的含义",
+          "summary": "能说明验证是检查是否按规格说明正确构造、确认是检查是否满足用户真实需要，判断某项活动属于哪一种。",
+          "importance": 2,
+          "difficulty": 1,
+          "weight": 4.5,
+          "minutes": 30,
+          "prereqs": [
+            "测试的目的与缺陷的经济性"
+          ]
+        },
+        {
+          "chapter": "第2章 测试过程与测试模型",
+          "title": "测试级别的划分与顺序",
+          "summary": "能按单元、集成、系统与验收排出测试级别，判断某项测试内容属于哪个级别以及各级别的测试依据。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 6.5,
+          "minutes": 55,
+          "prereqs": [
+            "验证与确认的含义"
+          ]
+        },
+        {
+          "chapter": "第2章 测试过程与测试模型",
+          "title": "V模型与敏捷测试过程",
+          "summary": "能画出V模型中开发阶段与测试级别的对应关系，说明敏捷迭代中测试左移与持续回归的做法。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5.5,
+          "minutes": 50,
+          "prereqs": [
+            "测试级别的划分与顺序"
+          ]
+        },
+        {
+          "chapter": "第2章 测试过程与测试模型",
+          "title": "测试用例的要素与设计步骤",
+          "summary": "能写出用例的编号、前提、输入、步骤与预期结果，判断一条用例是否可重复执行并能明确判定通过与否。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 6.5,
+          "minutes": 55,
+          "prereqs": [
+            "测试级别的划分与顺序"
+          ]
+        },
+        {
+          "chapter": "第3章 黑盒测试方法",
+          "title": "等价类划分与边界值分析",
+          "summary": "能按输入域划分有效与无效等价类，取边界及其两侧的值设计用例，判断用例集合是否覆盖了全部等价类。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 0.5,
+          "minutes": 70,
+          "prereqs": [
+            "测试用例的要素与设计步骤"
+          ]
+        },
+        {
+          "chapter": "第3章 黑盒测试方法",
+          "title": "判定表与因果图设计用例",
+          "summary": "能由条件与动作列出判定表的规则列，合并化简后为每条规则设计用例，判断条件组合是否遗漏。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 0.5,
+          "minutes": 75,
+          "prereqs": [
+            "等价类划分与边界值分析"
+          ]
+        },
+        {
+          "chapter": "第3章 黑盒测试方法",
+          "title": "场景法与正交试验设计",
+          "summary": "能按基本流与备选流组合出场景，用正交表从多因素多水平中选少量组合，判断因素与水平的设置是否合理。",
+          "importance": 2,
+          "difficulty": 3,
+          "weight": 6,
+          "minutes": 70,
+          "prereqs": [
+            "等价类划分与边界值分析"
+          ]
+        },
+        {
+          "chapter": "第4章 白盒测试方法",
+          "title": "语句覆盖与判定覆盖",
+          "summary": "能按程序流程图设计用例使每条语句至少执行一次、每个判定的真假分支至少各取一次，算出所需用例数。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 5,
+          "minutes": 65,
+          "prereqs": [
+            "测试用例的要素与设计步骤"
+          ]
+        },
+        {
+          "chapter": "第4章 白盒测试方法",
+          "title": "条件覆盖与路径覆盖",
+          "summary": "能设计用例使每个条件的真假都出现，说明条件覆盖不蕴含判定覆盖，判断给定用例集达到了哪一级覆盖。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 0.5,
+          "minutes": 75,
+          "prereqs": [
+            "语句覆盖与判定覆盖"
+          ]
+        },
+        {
+          "chapter": "第4章 白盒测试方法",
+          "title": "基本路径测试与圈复杂度",
+          "summary": "能由控制流图算出圈复杂度，导出独立路径集合为每条路径设计用例，判断环形复杂度与最少用例数的对应。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 0.5,
+          "minutes": 80,
+          "prereqs": [
+            "条件覆盖与路径覆盖"
+          ]
+        },
+        {
+          "chapter": "第5章 单元测试与集成测试",
+          "title": "单元测试的桩与驱动",
+          "summary": "能说明桩模块代替被调用的下层、驱动模块代替调用上层，判断某个测试环境缺少的是桩还是驱动。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 7,
+          "minutes": 65,
+          "prereqs": [
+            "测试用例的要素与设计步骤"
+          ]
+        },
+        {
+          "chapter": "第5章 单元测试与集成测试",
+          "title": "增量集成策略的比较",
+          "summary": "能比较自顶向下、自底向上与三明治集成在桩驱动需求与缺陷暴露时机上的差别，判断某项目适合哪种方式。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 6.5,
+          "minutes": 60,
+          "prereqs": [
+            "单元测试的桩与驱动"
+          ]
+        },
+        {
+          "chapter": "第5章 单元测试与集成测试",
+          "title": "测试替身与模拟对象",
+          "summary": "能区分假对象、存根与模拟对象在验证交互与返回固定值上的分工，判断某依赖应使用哪一种替身。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5.5,
+          "minutes": 55,
+          "prereqs": [
+            "单元测试的桩与驱动"
+          ]
+        },
+        {
+          "chapter": "第6章 系统测试与验收测试",
+          "title": "功能与非功能测试的内容",
+          "summary": "能列出功能测试的检查项与性能、兼容、安全等非功能测试的目标，判断某项测试属于哪一类。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 6,
+          "minutes": 55,
+          "prereqs": [
+            "增量集成策略的比较"
+          ]
+        },
+        {
+          "chapter": "第6章 系统测试与验收测试",
+          "title": "性能测试的指标与场景",
+          "summary": "能说明响应时间、吞吐量与并发用户数的关系，设计负载与压力场景并判断瓶颈出现在哪一层。",
+          "importance": 2,
+          "difficulty": 3,
+          "weight": 6.5,
+          "minutes": 70,
+          "prereqs": [
+            "功能与非功能测试的内容"
+          ]
+        },
+        {
+          "chapter": "第6章 系统测试与验收测试",
+          "title": "验收测试与回归测试",
+          "summary": "能说明验收测试由用户主导并以需求为依据，判断一次修改后应选择哪些用例做回归以及全量与抽样的取舍。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 6.5,
+          "minutes": 60,
+          "prereqs": [
+            "判定表与因果图设计用例"
+          ]
+        },
+        {
+          "chapter": "第7章 面向对象测试",
+          "title": "类测试与方法序列测试",
+          "summary": "能说明面向对象测试中类内方法交互与继承带来的测试难点，判断某个状态相关的调用序列应如何设计用例。",
+          "importance": 2,
+          "difficulty": 3,
+          "weight": 5.5,
+          "minutes": 65,
+          "prereqs": [
+            "测试用例的要素与设计步骤"
+          ]
+        },
+        {
+          "chapter": "第8章 自动化测试与测试管理",
+          "title": "自动化测试框架的分层",
+          "summary": "能说明用例层、业务层与驱动层的分工，判断哪些用例适合自动化、哪些应保留手工执行并说明理由。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 6,
+          "minutes": 60,
+          "prereqs": [
+            "验收测试与回归测试"
+          ]
+        },
+        {
+          "chapter": "第8章 自动化测试与测试管理",
+          "title": "缺陷管理与测试报告",
+          "summary": "能写出缺陷的严重程度与优先级字段并跟踪其状态流转，说明测试报告应包含的覆盖率与遗留风险信息。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 4.5,
+          "minutes": 35,
+          "prereqs": [
+            "自动化测试框架的分层"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "软件项目管理",
+      "points": [
+        {
+          "chapter": "第1章 软件项目管理概述",
+          "title": "项目管理的要素与约束三角",
+          "summary": "能说明范围、时间、成本三者的相互制约关系，判断压缩工期或增加功能时项目需要付出的代价。",
+          "importance": 2,
+          "difficulty": 1,
+          "weight": 5.5,
+          "minutes": 35,
+          "prereqs": []
+        },
+        {
+          "chapter": "第1章 软件项目管理概述",
+          "title": "项目组织结构与角色职责",
+          "summary": "能比较职能型、项目型与矩阵型组织在资源调配与沟通路径上的差别，判断某项目的汇报关系。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 4.5,
+          "minutes": 30,
+          "prereqs": [
+            "项目管理的要素与约束三角"
+          ]
+        },
+        {
+          "chapter": "第2章 项目范围与需求管理",
+          "title": "范围说明书与工作分解结构",
+          "summary": "能把项目范围拆成可交付成果与工作包，检查分解是否覆盖全部范围并满足逐层百分之百覆盖的要求。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 0.5,
+          "minutes": 70,
+          "prereqs": [
+            "项目管理的要素与约束三角"
+          ]
+        },
+        {
+          "chapter": "第2章 项目范围与需求管理",
+          "title": "需求变更控制流程",
+          "summary": "能写出变更申请、影响分析、审批与实施的流程，判断一次变更是否应进入基线以及需要通知哪些角色。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 6.5,
+          "minutes": 55,
+          "prereqs": [
+            "范围说明书与工作分解结构"
+          ]
+        },
+        {
+          "chapter": "第3章 工作量估算与进度计划",
+          "title": "代码行与功能点估算",
+          "summary": "能按历史数据由代码行或功能点推算工作量，说明功能点法中各类元素权重的用途并比较两种方法的局限。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 4.5,
+          "minutes": 80,
+          "prereqs": [
+            "范围说明书与工作分解结构"
+          ]
+        },
+        {
+          "chapter": "第3章 工作量估算与进度计划",
+          "title": "COCOMO模型与估算调整",
+          "summary": "能按模型的基本、中间与详细层次选择估算方式，用成本驱动因子调整结果并判断估算偏差的来源。",
+          "importance": 2,
+          "difficulty": 3,
+          "weight": 6.5,
+          "minutes": 70,
+          "prereqs": [
+            "代码行与功能点估算"
+          ]
+        },
+        {
+          "chapter": "第3章 工作量估算与进度计划",
+          "title": "甘特图与关键路径法",
+          "summary": "能画出网络图算出各活动的最早最迟时间与总时差，确定关键路径并判断缩短哪项活动能压缩总工期。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 0.5,
+          "minutes": 80,
+          "prereqs": [
+            "代码行与功能点估算"
+          ]
+        },
+        {
+          "chapter": "第3章 工作量估算与进度计划",
+          "title": "进度压缩与资源平衡",
+          "summary": "能说明赶工与快速跟进两种压缩方式的代价，判断资源冲突时调整活动顺序对关键路径的影响。",
+          "importance": 2,
+          "difficulty": 3,
+          "weight": 6,
+          "minutes": 70,
+          "prereqs": [
+            "甘特图与关键路径法"
+          ]
+        },
+        {
+          "chapter": "第4章 成本管理与资源配置",
+          "title": "成本估算与挣值分析",
+          "summary": "能算出计划值、挣值与实际成本，由三者导出进度偏差与成本偏差，判断项目是超前还是滞后、超支还是节约。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 7.5,
+          "minutes": 85,
+          "prereqs": [
+            "甘特图与关键路径法"
+          ]
+        },
+        {
+          "chapter": "第4章 成本管理与资源配置",
+          "title": "资源分配与人员组织",
+          "summary": "能按技能匹配与负荷均衡把任务分配给人员，判断某成员负荷过载时应拆分任务还是延长工期并说明理由。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5.5,
+          "minutes": 55,
+          "prereqs": [
+            "甘特图与关键路径法"
+          ]
+        },
+        {
+          "chapter": "第5章 质量管理与过程改进",
+          "title": "质量计划与评审安排",
+          "summary": "能按质量目标安排评审与测试活动，判断评审应放在哪个阶段以及需要哪些角色参加才能发现该类缺陷。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 6,
+          "minutes": 55,
+          "prereqs": [
+            "项目管理的要素与约束三角"
+          ]
+        },
+        {
+          "chapter": "第5章 质量管理与过程改进",
+          "title": "能力成熟度模型的分级",
+          "summary": "能按初始、可重复、已定义、已管理、优化五级说明过程能力特征，判断某组织的做法属于哪一级。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 4.5,
+          "minutes": 35,
+          "prereqs": [
+            "质量计划与评审安排"
+          ]
+        },
+        {
+          "chapter": "第5章 质量管理与过程改进",
+          "title": "度量指标与缺陷分析",
+          "summary": "能选择规模、进度与缺陷密度等度量指标，用缺陷分布判断哪个阶段或模块的质量问题最集中。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5.5,
+          "minutes": 55,
+          "prereqs": [
+            "质量计划与评审安排"
+          ]
+        },
+        {
+          "chapter": "第6章 风险管理",
+          "title": "风险识别与风险分类",
+          "summary": "能按技术、人员、需求与外部环境分类列出风险，判断某条风险描述是否具体到可以评估其概率与影响。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 6.5,
+          "minutes": 55,
+          "prereqs": [
+            "范围说明书与工作分解结构"
+          ]
+        },
+        {
+          "chapter": "第6章 风险管理",
+          "title": "风险评估与应对策略",
+          "summary": "能按概率与影响给风险排序，说明规避、转移、减轻与接受四种应对策略分别适用于什么情形。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 7.5,
+          "minutes": 75,
+          "prereqs": [
+            "风险识别与风险分类"
+          ]
+        },
+        {
+          "chapter": "第7章 团队与沟通管理",
+          "title": "团队建设与激励方式",
+          "summary": "能说明团队发展阶段的特征与不同激励手段的作用，判断某成员积极性下降时适合采用哪种沟通与激励。",
+          "importance": 2,
+          "difficulty": 1,
+          "weight": 5,
+          "minutes": 40,
+          "prereqs": [
+            "项目管理的要素与约束三角"
+          ]
+        },
+        {
+          "chapter": "第7章 团队与沟通管理",
+          "title": "沟通计划与干系人管理",
+          "summary": "能按干系人的关注点与影响力安排沟通频率与形式，判断某次信息传递失效的原因出在渠道还是内容。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 6,
+          "minutes": 55,
+          "prereqs": [
+            "团队建设与激励方式"
+          ]
+        },
+        {
+          "chapter": "第8章 配置管理与项目收尾",
+          "title": "配置管理与变更基线",
+          "summary": "能说明配置项标识、基线建立与变更控制的步骤，判断一次修改是否需要走变更评审以及如何回退。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 6.5,
+          "minutes": 60,
+          "prereqs": [
+            "需求变更控制流程"
+          ]
+        },
+        {
+          "chapter": "第8章 配置管理与项目收尾",
+          "title": "项目验收与经验总结",
+          "summary": "能写出验收依据、遗留问题清单与经验教训记录，判断项目收尾阶段还需要完成哪些移交工作。",
+          "importance": 1,
+          "difficulty": 2,
+          "weight": 5,
+          "minutes": 45,
+          "prereqs": [
+            "配置管理与变更基线"
+          ]
+        }
+      ]
+    }
+  ]
+}

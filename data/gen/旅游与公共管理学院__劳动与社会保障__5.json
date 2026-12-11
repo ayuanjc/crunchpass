@@ -1,0 +1,421 @@
+{
+  "college": "旅游与公共管理学院",
+  "major": "劳动与社会保障",
+  "batch": 5,
+  "courses": [
+    {
+      "name": "劳动法与社会保障法",
+      "points": [
+        {
+          "chapter": "第1章 劳动法概述",
+          "title": "劳动法的调整对象",
+          "summary": "能区分劳动关系与劳务关系，判断劳动法的适用范围，说明从属性在认定劳动关系中的核心作用。",
+          "importance": 3,
+          "difficulty": 1,
+          "weight": 7.8,
+          "minutes": 25,
+          "prereqs": []
+        },
+        {
+          "chapter": "第1章 劳动法概述",
+          "title": "劳动法的基本原则",
+          "summary": "能说明保护劳动者权益与三方协调原则的含义，判断原则在法律适用中的指导作用，说明与平等原则关系。",
+          "importance": 2,
+          "difficulty": 1,
+          "weight": 5.1,
+          "minutes": 30,
+          "prereqs": [
+            "劳动法的调整对象"
+          ]
+        },
+        {
+          "chapter": "第2章 劳动合同",
+          "title": "劳动合同的订立与效力",
+          "summary": "能说明书面形式与必备条款的要求，判断事实劳动关系的认定依据，说明未订立书面合同的后果。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 8.2,
+          "minutes": 60,
+          "prereqs": [
+            "劳动法的调整对象"
+          ]
+        },
+        {
+          "chapter": "第2章 劳动合同",
+          "title": "劳动合同的期限类型",
+          "summary": "能区分固定期限、无固定期限与以完成一定工作任务为期限的合同，判断期限选择对解除成本的影响。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 3.1,
+          "minutes": 40,
+          "prereqs": [
+            "劳动合同的订立与效力"
+          ]
+        },
+        {
+          "chapter": "第2章 劳动合同",
+          "title": "劳动合同的解除规则",
+          "summary": "能区分协商解除、用人单位单方解除与劳动者解除的条件，判断违法解除的后果，说明解除的程序要求。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 8.2,
+          "minutes": 120,
+          "prereqs": [
+            "劳动合同的订立与效力"
+          ]
+        },
+        {
+          "chapter": "第2章 劳动合同",
+          "title": "经济补偿与赔偿金",
+          "summary": "能说明经济补偿的适用情形与计算思路，判断违法解除时赔偿金与补偿金的区别，说明支付义务的履行。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 8.2,
+          "minutes": 60,
+          "prereqs": [
+            "劳动合同的解除规则"
+          ]
+        },
+        {
+          "chapter": "第3章 工资与工时",
+          "title": "工资支付的法律要求",
+          "summary": "能说明按时足额支付与最低工资保障的要求，判断加班工资的适用情形，说明克扣与拖欠的认定标准。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5.1,
+          "minutes": 60,
+          "prereqs": [
+            "劳动合同的订立与效力"
+          ]
+        },
+        {
+          "chapter": "第3章 工资与工时",
+          "title": "工作时间与休息休假",
+          "summary": "能说明标准工时制与延长工时的限制，判断休息休假的安排要求，说明特殊工时制的审批条件。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 3.1,
+          "minutes": 40,
+          "prereqs": [
+            "劳动合同的订立与效力"
+          ]
+        },
+        {
+          "chapter": "第4章 劳动保护与特殊保护",
+          "title": "劳动安全卫生制度",
+          "summary": "能说明用人单位的安全生产义务，判断工伤预防中的责任分配，说明劳动保护设施与安全培训的基本要求。",
+          "importance": 1,
+          "difficulty": 2,
+          "weight": 3.1,
+          "minutes": 40,
+          "prereqs": [
+            "劳动合同的订立与效力"
+          ]
+        },
+        {
+          "chapter": "第4章 劳动保护与特殊保护",
+          "title": "女职工与未成年工保护",
+          "summary": "能说明女职工与未成年工的禁忌劳动范围，判断特殊保护的适用对象，说明保护措施与平等就业的平衡。",
+          "importance": 2,
+          "difficulty": 1,
+          "weight": 5.1,
+          "minutes": 30,
+          "prereqs": [
+            "劳动合同的解除规则"
+          ]
+        },
+        {
+          "chapter": "第5章 劳动争议处理",
+          "title": "劳动争议的处理程序",
+          "summary": "能说明协商、调解、仲裁与诉讼的衔接关系，判断仲裁前置的适用范围，说明处理时限与管辖规则。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 8.2,
+          "minutes": 60,
+          "prereqs": [
+            "劳动合同的订立与效力"
+          ]
+        },
+        {
+          "chapter": "第5章 劳动争议处理",
+          "title": "劳动争议的举证责任",
+          "summary": "能说明用人单位承担举证责任的情形，判断证据规则的倾斜保护，说明劳动者初步举证的证明要求。",
+          "importance": 2,
+          "difficulty": 3,
+          "weight": 5.1,
+          "minutes": 75,
+          "prereqs": [
+            "劳动争议的处理程序"
+          ]
+        },
+        {
+          "chapter": "第6章 社会保障法",
+          "title": "社会保障法的体系",
+          "summary": "能说明社会保险、社会救助与社会福利法律的构成，判断社会保障法的调整对象，说明法律体系的层次。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 3.1,
+          "minutes": 25,
+          "prereqs": [
+            "劳动法的调整对象"
+          ]
+        },
+        {
+          "chapter": "第6章 社会保障法",
+          "title": "社会保险法律关系",
+          "summary": "能说明参保人、用人单位与经办机构之间的权利义务，判断社会保险关系的建立与变更，说明争议的处理。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5.1,
+          "minutes": 50,
+          "prereqs": [
+            "社会保障法的体系"
+          ]
+        },
+        {
+          "chapter": "第7章 社会保险法律实务",
+          "title": "工伤保险的法律适用",
+          "summary": "能说明工伤认定与视同工伤的情形，判断职业病认定的条件，说明工伤认定程序与举证责任的分配。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 8.2,
+          "minutes": 120,
+          "prereqs": [
+            "社会保险法律关系"
+          ]
+        },
+        {
+          "chapter": "第7章 社会保险法律实务",
+          "title": "养老保险的权益保障",
+          "summary": "能说明缴费年限与待遇领取条件，判断关系转移的法律依据，说明个人账户权益的归属与继承规则。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5.1,
+          "minutes": 70,
+          "prereqs": [
+            "社会保险法律关系"
+          ]
+        },
+        {
+          "chapter": "第7章 社会保险法律实务",
+          "title": "社会保险争议的救济",
+          "summary": "能说明行政争议与劳动争议的处理区别，判断救济途径的选择依据，说明复议与诉讼之间的衔接安排。",
+          "importance": 2,
+          "difficulty": 3,
+          "weight": 5.1,
+          "minutes": 75,
+          "prereqs": [
+            "劳动争议的处理程序"
+          ]
+        },
+        {
+          "chapter": "第7章 社会保险法律实务",
+          "title": "劳动监察与法律责任",
+          "summary": "能说明劳动监察的事项范围与处理程序，判断违法行为的法律责任，说明举报投诉的受理与处理时限。",
+          "importance": 1,
+          "difficulty": 2,
+          "weight": 3.1,
+          "minutes": 50,
+          "prereqs": [
+            "劳动合同的解除规则"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "社会保障基金管理",
+      "points": [
+        {
+          "chapter": "第1章 基金概述",
+          "title": "社会保障基金的性质",
+          "summary": "能说明社会保障基金的专项性与公共性，判断它与财政资金在用途上的差别，说明基金管理的受托责任。",
+          "importance": 3,
+          "difficulty": 1,
+          "weight": 8.7,
+          "minutes": 25,
+          "prereqs": []
+        },
+        {
+          "chapter": "第1章 基金概述",
+          "title": "基金的种类与来源结构",
+          "summary": "能说明缴费、财政补贴与投资收益等来源结构，判断不同基金种类的用途差异，说明基金规模的衡量口径。",
+          "importance": 2,
+          "difficulty": 1,
+          "weight": 5.5,
+          "minutes": 30,
+          "prereqs": [
+            "社会保障基金的性质"
+          ]
+        },
+        {
+          "chapter": "第2章 基金筹集",
+          "title": "基金筹集模式的比较",
+          "summary": "能比较现收现付、完全积累与部分积累的收支平衡机制，判断转制成本的来源，说明模式选择的影响因素。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 8.8,
+          "minutes": 90,
+          "prereqs": [
+            "社会保障基金的性质"
+          ]
+        },
+        {
+          "chapter": "第2章 基金筹集",
+          "title": "缴费基数与费率核定",
+          "summary": "能说明缴费基数的核定口径与费率调整的影响，判断费率水平与待遇水平的关系，说明基数下限的作用。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5.5,
+          "minutes": 70,
+          "prereqs": [
+            "基金筹集模式的比较"
+          ]
+        },
+        {
+          "chapter": "第2章 基金筹集",
+          "title": "征缴管理与欠费治理",
+          "summary": "能说明申报核定与征收流程，判断欠费追缴的措施与限制，说明征缴体制对基金收入稳定性的影响。",
+          "importance": 2,
+          "difficulty": 1,
+          "weight": 5.5,
+          "minutes": 25,
+          "prereqs": [
+            "缴费基数与费率核定"
+          ]
+        },
+        {
+          "chapter": "第3章 基金投资运营",
+          "title": "基金投资的基本原则",
+          "summary": "能说明安全性、收益性与流动性之间的权衡，判断投资约束的设定依据，说明受托管理与投资管理的分工。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 8.8,
+          "minutes": 50,
+          "prereqs": [
+            "社会保障基金的性质"
+          ]
+        },
+        {
+          "chapter": "第3章 基金投资运营",
+          "title": "投资工具与资产配置",
+          "summary": "能说明存款、债券与权益类投资的特性，判断资产配置的基本思路，说明投资比例限制的政策含义。",
+          "importance": 2,
+          "difficulty": 3,
+          "weight": 5.5,
+          "minutes": 75,
+          "prereqs": [
+            "基金投资的基本原则"
+          ]
+        },
+        {
+          "chapter": "第3章 基金投资运营",
+          "title": "投资风险的识别管理",
+          "summary": "能说明市场风险与信用风险的识别方法，判断风险限额管理的作用，说明投资绩效评价的指标选择。",
+          "importance": 2,
+          "difficulty": 3,
+          "weight": 5.5,
+          "minutes": 90,
+          "prereqs": [
+            "投资工具与资产配置"
+          ]
+        },
+        {
+          "chapter": "第4章 基金财务与预算",
+          "title": "基金预算的编制依据",
+          "summary": "能说明收入预算与支出预算的编制依据，判断预算执行的监控要点，说明预算调整的审批程序。",
+          "importance": 2,
+          "difficulty": 1,
+          "weight": 5.5,
+          "minutes": 25,
+          "prereqs": [
+            "基金筹集模式的比较"
+          ]
+        },
+        {
+          "chapter": "第4章 基金财务与预算",
+          "title": "基金收支平衡分析",
+          "summary": "能说明当期结余与累计结余的关系，判断基金平衡的压力来源，说明人口结构变化对收支的影响。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 8.8,
+          "minutes": 120,
+          "prereqs": [
+            "基金筹集模式的比较"
+          ]
+        },
+        {
+          "chapter": "第4章 基金财务与预算",
+          "title": "基金会计核算与报表",
+          "summary": "能说明基金会计的核算基础与报表构成，判断两种核算基础的适用差异，说明核算规范的具体要求。",
+          "importance": 1,
+          "difficulty": 2,
+          "weight": 3.3,
+          "minutes": 60,
+          "prereqs": [
+            "基金预算的编制依据"
+          ]
+        },
+        {
+          "chapter": "第5章 基金监管",
+          "title": "基金监管体系的构成",
+          "summary": "能说明行政监管、财政监督与社会监督的分工，判断监管体系的薄弱环节，说明协同监管的实现方式。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 8.8,
+          "minutes": 70,
+          "prereqs": [
+            "社会保障基金的性质"
+          ]
+        },
+        {
+          "chapter": "第5章 基金监管",
+          "title": "基金反欺诈的核查",
+          "summary": "能说明欺诈骗保的常见手法，判断核查与追回的处理流程，说明跨部门信息共享在反欺诈中的作用。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5.5,
+          "minutes": 40,
+          "prereqs": [
+            "基金监管体系的构成"
+          ]
+        },
+        {
+          "chapter": "第5章 基金监管",
+          "title": "基金信息披露的要求",
+          "summary": "能说明信息公开的内容与渠道，判断披露质量的评价标准，说明信息披露与个人隐私保护之间的平衡。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 3.3,
+          "minutes": 30,
+          "prereqs": [
+            "基金监管体系的构成"
+          ]
+        },
+        {
+          "chapter": "第6章 基金风险管理",
+          "title": "基金精算平衡的分析",
+          "summary": "能说明精算假设的作用，判断人口老龄化对基金平衡的影响，说明精算报告在政策调整中的参考价值。",
+          "importance": 2,
+          "difficulty": 3,
+          "weight": 5.5,
+          "minutes": 120,
+          "prereqs": [
+            "基金筹集模式的比较"
+          ]
+        },
+        {
+          "chapter": "第6章 基金风险管理",
+          "title": "基金保值增值与可持续",
+          "summary": "能说明基金可持续性的评价指标，判断保值增值的政策选项，说明多层次保障对基金压力的分担作用。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5.5,
+          "minutes": 70,
+          "prereqs": [
+            "基金收支平衡分析"
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,2405 @@
+{
+  "college": "生命科学学院",
+  "major": "材料科学与工程",
+  "batch": 1,
+  "courses": [
+    {
+      "name": "材料科学基础",
+      "points": [
+        {
+          "chapter": "第1章 原子结构与结合键",
+          "title": "原子间结合键的类型与特征",
+          "summary": "能区分离子键、共价键、金属键与范德华键的电子结构特征，说出各类键的强弱次序与代表物质。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 4.3,
+          "minutes": 25,
+          "prereqs": []
+        },
+        {
+          "chapter": "第1章 原子结构与结合键",
+          "title": "结合键对材料性能的影响",
+          "summary": "能说明结合键强弱如何决定弹性模量、热膨胀与导电性，并对给定材料作出熔点与硬度高低的排序判断。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 4.9,
+          "minutes": 45,
+          "prereqs": [
+            "原子间结合键的类型与特征"
+          ]
+        },
+        {
+          "chapter": "第2章 晶体结构",
+          "title": "空间点阵与晶胞的选取",
+          "summary": "能由阵点周期选出初基晶胞，判断晶胞含有的阵点数与配位数，并说出七大晶系各自的对称特征。",
+          "importance": 2,
+          "difficulty": 1,
+          "weight": 3.8,
+          "minutes": 35,
+          "prereqs": [
+            "原子间结合键的类型与特征"
+          ]
+        },
+        {
+          "chapter": "第2章 晶体结构",
+          "title": "晶面指数与晶向指数的标定",
+          "summary": "能在立方晶胞中标定晶向指数与晶面指数，判断等效晶向族，并核对指数与坐标截距之间的对应关系。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 6.9,
+          "minutes": 60,
+          "prereqs": [
+            "空间点阵与晶胞的选取"
+          ]
+        },
+        {
+          "chapter": "第2章 晶体结构",
+          "title": "常见金属晶体结构的堆垛方式",
+          "summary": "能说出面心立方与密排六方的密排面堆垛顺序，判断两种结构的致密度高低、间隙类型与滑移系数量。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 3.3,
+          "minutes": 30,
+          "prereqs": [
+            "空间点阵与晶胞的选取"
+          ]
+        },
+        {
+          "chapter": "第2章 晶体结构",
+          "title": "固溶体与中间相的组成特征",
+          "summary": "能区分置换固溶体与间隙固溶体，判断休姆罗瑟里规则能否满足，说出中间相与金属间化合物的本质差别。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 3.3,
+          "minutes": 30,
+          "prereqs": []
+        },
+        {
+          "chapter": "第3章 晶体缺陷",
+          "title": "点缺陷的平衡浓度与运动",
+          "summary": "能说明空位平衡浓度随温度变化的指数关系，判断间隙原子的迁移方式，并解释缺陷复合与湮灭的去向。",
+          "importance": 2,
+          "difficulty": 3,
+          "weight": 5.4,
+          "minutes": 60,
+          "prereqs": []
+        },
+        {
+          "chapter": "第3章 晶体缺陷",
+          "title": "位错的类型与柏氏矢量",
+          "summary": "能用柏氏回路确定刃型位错与螺型位错的柏氏矢量，判断位错线方向与矢量方向之间的空间关系。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 6.4,
+          "minutes": 60,
+          "prereqs": [
+            "晶面指数与晶向指数的标定"
+          ]
+        },
+        {
+          "chapter": "第3章 晶体缺陷",
+          "title": "位错的运动与增殖机制",
+          "summary": "能说明滑移与攀移的差别，判断弗兰克瑞德源的增殖过程，并解释位错交割与缠结带来的强化后果。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 6.9,
+          "minutes": 75,
+          "prereqs": [
+            "位错的类型与柏氏矢量"
+          ]
+        },
+        {
+          "chapter": "第3章 晶体缺陷",
+          "title": "晶界与相界的结构类型",
+          "summary": "能区分小角度晶界与大角度晶界、共格与非共格相界，判断界面能高低及其对扩散与形核的促进作用。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 3.3,
+          "minutes": 30,
+          "prereqs": []
+        },
+        {
+          "chapter": "第3章 晶体缺陷",
+          "title": "晶体缺陷对性能的影响",
+          "summary": "能分析点缺陷、位错与晶界对强度、电阻和扩散的贡献，判断各类强化手段所依赖的缺陷类型。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5.4,
+          "minutes": 55,
+          "prereqs": [
+            "位错的运动与增殖机制"
+          ]
+        },
+        {
+          "chapter": "第4章 固体中的扩散",
+          "title": "扩散机制与扩散系数的确定",
+          "summary": "能区分空位机制与间隙机制，说明扩散系数随温度变化的规律与激活能的含义，判断主导扩散通道。",
+          "importance": 2,
+          "difficulty": 3,
+          "weight": 5.9,
+          "minutes": 65,
+          "prereqs": [
+            "点缺陷的平衡浓度与运动"
+          ]
+        },
+        {
+          "chapter": "第4章 固体中的扩散",
+          "title": "扩散定律与渗层浓度分布",
+          "summary": "能用菲克第一定律与第二定律分析稳态与非稳态扩散，判断渗层深度随温度和时间变化的快慢方向。",
+          "importance": 2,
+          "difficulty": 3,
+          "weight": 5.9,
+          "minutes": 70,
+          "prereqs": [
+            "点缺陷的平衡浓度与运动"
+          ]
+        },
+        {
+          "chapter": "第5章 塑性变形与再结晶",
+          "title": "滑移与孪生的塑性变形方式",
+          "summary": "能判断滑移系启动所需的临界分切应力条件，比较滑移与孪生的变形特征，解释加工硬化的来源。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 6.4,
+          "minutes": 60,
+          "prereqs": [
+            "位错的运动与增殖机制"
+          ]
+        },
+        {
+          "chapter": "第5章 塑性变形与再结晶",
+          "title": "冷变形金属的回复与再结晶",
+          "summary": "能划分回复、再结晶与晶粒长大三个阶段，判断再结晶温度的影响因素，说明退火后性能的恢复。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5.4,
+          "minutes": 55,
+          "prereqs": [
+            "滑移与孪生的塑性变形方式"
+          ]
+        },
+        {
+          "chapter": "第6章 纯晶体的凝固",
+          "title": "凝固时的形核与长大方式",
+          "summary": "能说出均匀形核与异质形核的能垒差别，判断过冷度对临界核半径与晶体长大形态的影响方向。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 3.3,
+          "minutes": 35,
+          "prereqs": []
+        },
+        {
+          "chapter": "第7章 二元相图",
+          "title": "二元相图的杠杆定律应用",
+          "summary": "能在两相区确定平衡相的成分与相对量，判断杠杆定律的适用条件，读出共晶反应与包晶反应温度。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 6.9,
+          "minutes": 55,
+          "prereqs": [
+            "凝固时的形核与长大方式"
+          ]
+        },
+        {
+          "chapter": "第7章 二元相图",
+          "title": "铁碳合金的组织转变与识别",
+          "summary": "能按含碳量区分亚共析、共析与过共析组织，判断冷却时先共析相的析出顺序与室温下的组织组成。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 6.9,
+          "minutes": 65,
+          "prereqs": [
+            "二元相图的杠杆定律应用"
+          ]
+        },
+        {
+          "chapter": "第8章 材料的亚稳态",
+          "title": "过饱和固溶体的脱溶与时效",
+          "summary": "能说明脱溶序列与过渡相的形成条件，判断时效温度对强化峰值出现时间与峰值高低的影响方向。",
+          "importance": 2,
+          "difficulty": 3,
+          "weight": 5.4,
+          "minutes": 70,
+          "prereqs": [
+            "二元相图的杠杆定律应用"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "材料物理性能",
+      "points": [
+        {
+          "chapter": "第1章 材料的热学性能",
+          "title": "热容与晶格振动的贡献",
+          "summary": "能区分晶格热容与电子热容各自起作用的温区，判断德拜温度对热容曲线形状与高温平台的影响。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5.8,
+          "minutes": 50,
+          "prereqs": []
+        },
+        {
+          "chapter": "第1章 材料的热学性能",
+          "title": "热膨胀系数与结构的关系",
+          "summary": "能解释热膨胀源于非简谐振动，判断结合键强弱与晶体对称性对膨胀系数大小的影响方向。",
+          "importance": 2,
+          "difficulty": 1,
+          "weight": 4.3,
+          "minutes": 35,
+          "prereqs": [
+            "热容与晶格振动的贡献"
+          ]
+        },
+        {
+          "chapter": "第1章 材料的热学性能",
+          "title": "热导率的机制与测量方法",
+          "summary": "能分析声子与电子对热导的贡献，判断温度与缺陷对热导率的影响，说明稳态法测热导的原理。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 6.9,
+          "minutes": 55,
+          "prereqs": [
+            "热容与晶格振动的贡献"
+          ]
+        },
+        {
+          "chapter": "第1章 材料的热学性能",
+          "title": "热稳定性与抗热震判断",
+          "summary": "能判断热应力的来源与抗热震参数的含义，比较提高抗热震性的途径，说明热震断裂与热震损伤差别。",
+          "importance": 1,
+          "difficulty": 3,
+          "weight": 5.3,
+          "minutes": 60,
+          "prereqs": [
+            "热导率的机制与测量方法"
+          ]
+        },
+        {
+          "chapter": "第2章 材料的电学性能",
+          "title": "金属导电的自由电子理论",
+          "summary": "能用自由电子模型解释电导率与弛豫时间的关系，判断温度与杂质对电阻率贡献的变化规律。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 6.9,
+          "minutes": 60,
+          "prereqs": []
+        },
+        {
+          "chapter": "第2章 材料的电学性能",
+          "title": "半导体载流子与电导行为",
+          "summary": "能区分本征导电与非本征导电，判断载流子浓度随温度的变化，说明掺杂对电导率的调控作用。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 7.4,
+          "minutes": 70,
+          "prereqs": [
+            "金属导电的自由电子理论"
+          ]
+        },
+        {
+          "chapter": "第2章 材料的电学性能",
+          "title": "离子导电与固体电解质",
+          "summary": "能说明离子导电依赖缺陷迁移，判断氧空位浓度与温度对离子电导的影响，举出固体电解质的用途。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5.8,
+          "minutes": 55,
+          "prereqs": [
+            "半导体载流子与电导行为"
+          ]
+        },
+        {
+          "chapter": "第2章 材料的电学性能",
+          "title": "超导现象与临界参数判断",
+          "summary": "能描述零电阻与迈斯纳效应，判断临界温度、临界磁场与临界电流密度之间的相互制约关系。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 3.8,
+          "minutes": 30,
+          "prereqs": []
+        },
+        {
+          "chapter": "第3章 材料的磁学性能",
+          "title": "磁化曲线与磁滞回线读取",
+          "summary": "能从磁滞回线读出饱和磁化强度、剩磁与矫顽力，判断软磁材料与硬磁材料的选用依据与测试条件的差别。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 6.4,
+          "minutes": 55,
+          "prereqs": []
+        },
+        {
+          "chapter": "第3章 材料的磁学性能",
+          "title": "铁磁性的来源与磁畴结构",
+          "summary": "能说明交换作用形成磁畴的原因，判断畴壁移动与磁畴转动在不同磁场阶段各自作出的贡献。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 6.4,
+          "minutes": 60,
+          "prereqs": [
+            "磁化曲线与磁滞回线读取"
+          ]
+        },
+        {
+          "chapter": "第3章 材料的磁学性能",
+          "title": "磁性材料的损耗与频率特性",
+          "summary": "能区分磁滞损耗与涡流损耗的来源，判断频率升高时总损耗的变化，说明降低损耗的材料途径。",
+          "importance": 2,
+          "difficulty": 3,
+          "weight": 6.4,
+          "minutes": 65,
+          "prereqs": [
+            "铁磁性的来源与磁畴结构"
+          ]
+        },
+        {
+          "chapter": "第4章 材料的光学性能",
+          "title": "光的吸收与透射机理",
+          "summary": "能判断本征吸收边与杂质吸收的差别，说明折射率与反射率随波长变化的原因及其对透过率的影响。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 3.8,
+          "minutes": 35,
+          "prereqs": []
+        },
+        {
+          "chapter": "第4章 材料的光学性能",
+          "title": "发光与激光材料的性能要求",
+          "summary": "能区分荧光与磷光的寿命差别，判断激活离子与基质的选择依据，说明受激发射必须满足的条件。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5.8,
+          "minutes": 55,
+          "prereqs": [
+            "光的吸收与透射机理"
+          ]
+        },
+        {
+          "chapter": "第4章 材料的光学性能",
+          "title": "光纤的传输损耗与色散",
+          "summary": "能分析吸收损耗与散射损耗的来源，判断材料色散与波导色散对脉冲展宽与传输距离的影响方向。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 3.8,
+          "minutes": 35,
+          "prereqs": [
+            "光的吸收与透射机理"
+          ]
+        },
+        {
+          "chapter": "第5章 介电与铁电性能",
+          "title": "介电常数与极化机制",
+          "summary": "能区分电子极化、离子极化与取向极化，判断频率与温度变化时各类极化对介电常数的贡献。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 6.9,
+          "minutes": 60,
+          "prereqs": []
+        },
+        {
+          "chapter": "第5章 介电与铁电性能",
+          "title": "铁电体的自发极化与回线",
+          "summary": "能说明自发极化与居里点的关系，从电滞回线读出剩余极化与矫顽场，判断铁电畴的翻转过程。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 7.4,
+          "minutes": 70,
+          "prereqs": [
+            "介电常数与极化机制"
+          ]
+        },
+        {
+          "chapter": "第6章 热电与功能转换",
+          "title": "热电效应与热电优值判断",
+          "summary": "能区分塞贝克效应、珀尔帖效应与汤姆孙效应，判断电导率与热导率对热电优值的相互制约。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 6.9,
+          "minutes": 70,
+          "prereqs": [
+            "半导体载流子与电导行为"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "材料力学性能",
+      "points": [
+        {
+          "chapter": "第1章 弹性与塑性变形",
+          "title": "弹性变形的本质与弹性模量",
+          "summary": "能说明弹性变形源于键长与键角的变化，判断弹性模量与熔点、结合键强弱的关系，区分滞弹性。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5.9,
+          "minutes": 50,
+          "prereqs": []
+        },
+        {
+          "chapter": "第1章 弹性与塑性变形",
+          "title": "屈服现象与塑性变形机制",
+          "summary": "能解释上下屈服点与吕德斯带的形成，判断位错滑移与孪生在塑性变形过程中的分工与先后。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5.9,
+          "minutes": 55,
+          "prereqs": [
+            "弹性变形的本质与弹性模量"
+          ]
+        },
+        {
+          "chapter": "第1章 弹性与塑性变形",
+          "title": "加工硬化与真应力应变曲线",
+          "summary": "能区分工程应力应变曲线与真应力应变曲线，判断颈缩起始条件与硬化指数所代表的变形能力。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 6.9,
+          "minutes": 60,
+          "prereqs": [
+            "屈服现象与塑性变形机制"
+          ]
+        },
+        {
+          "chapter": "第2章 断裂与断裂韧性",
+          "title": "断裂韧性与裂纹尖端场",
+          "summary": "能说明应力强度因子的含义，判断平面应变断裂韧性的测试条件与厚度效应，区分脆性与韧性断裂。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 7.4,
+          "minutes": 75,
+          "prereqs": [
+            "加工硬化与真应力应变曲线"
+          ]
+        },
+        {
+          "chapter": "第2章 断裂与断裂韧性",
+          "title": "裂纹扩展的能量判据",
+          "summary": "能用能量释放率判断裂纹是否失稳扩展，说明裂纹长度与断裂应力之间此消彼长的反比关系。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 6.9,
+          "minutes": 70,
+          "prereqs": [
+            "断裂韧性与裂纹尖端场"
+          ]
+        },
+        {
+          "chapter": "第2章 断裂与断裂韧性",
+          "title": "冲击韧性与韧脆转变温度",
+          "summary": "能读懂夏比冲击试验结果，判断韧脆转变温度的取值方法，说明缺口与温度对吸收功的影响。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5.9,
+          "minutes": 50,
+          "prereqs": []
+        },
+        {
+          "chapter": "第3章 疲劳性能",
+          "title": "疲劳裂纹的萌生与扩展",
+          "summary": "能划分疲劳萌生、稳定扩展与瞬断三个阶段，判断应力比与过载对扩展速率的影响，说明断口特征。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 6.9,
+          "minutes": 75,
+          "prereqs": [
+            "断裂韧性与裂纹尖端场"
+          ]
+        },
+        {
+          "chapter": "第3章 疲劳性能",
+          "title": "疲劳寿命曲线与耐久极限",
+          "summary": "能由应力寿命曲线判断疲劳极限存在的条件，比较不同材料的疲劳比，说明提高疲劳寿命的途径。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 6.9,
+          "minutes": 65,
+          "prereqs": [
+            "疲劳裂纹的萌生与扩展"
+          ]
+        },
+        {
+          "chapter": "第4章 硬度与磨损",
+          "title": "硬度指标与硬度换算判断",
+          "summary": "能区分布氏、洛氏与维氏硬度的压头与适用对象，判断硬度值与抗拉强度之间的经验对应关系。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 3.8,
+          "minutes": 30,
+          "prereqs": []
+        },
+        {
+          "chapter": "第4章 硬度与磨损",
+          "title": "磨损类型与耐磨性评价",
+          "summary": "能区分磨粒磨损、黏着磨损与疲劳磨损的形成机制，判断硬度与润滑条件对磨损率的影响方向。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 3.8,
+          "minutes": 35,
+          "prereqs": []
+        },
+        {
+          "chapter": "第5章 高温力学性能",
+          "title": "高温蠕变与持久强度",
+          "summary": "能描述蠕变的三个阶段，判断温度与应力对稳态蠕变速率的影响，说明持久强度与蠕变极限的差别。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 7.4,
+          "minutes": 80,
+          "prereqs": [
+            "裂纹扩展的能量判据"
+          ]
+        },
+        {
+          "chapter": "第5章 高温力学性能",
+          "title": "高温氧化与热强性判据",
+          "summary": "能判断氧化膜的致密性与附着性对保护作用的影响，说出合金元素提高热强性与抗蚀性的基本途径。",
+          "importance": 2,
+          "difficulty": 1,
+          "weight": 4.4,
+          "minutes": 35,
+          "prereqs": [
+            "高温蠕变与持久强度"
+          ]
+        },
+        {
+          "chapter": "第6章 应力状态与强度设计",
+          "title": "应力状态与强度理论选用",
+          "summary": "能区分四个强度理论的适用场合，判断脆性材料与塑性材料在复杂应力状态下应采用的失效判据。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 6.9,
+          "minutes": 55,
+          "prereqs": []
+        },
+        {
+          "chapter": "第6章 应力状态与强度设计",
+          "title": "缺口效应与应力集中系数",
+          "summary": "能判断缺口引起的三向应力状态，说明应力集中系数的含义与缺口敏感度评价试验的基本思路。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5.9,
+          "minutes": 50,
+          "prereqs": [
+            "应力状态与强度理论选用"
+          ]
+        },
+        {
+          "chapter": "第6章 应力状态与强度设计",
+          "title": "残余应力的产生与测试",
+          "summary": "能说明残余应力的来源及其对强度与变形的影响，判断射线法与盲孔法测残余应力各自的适用条件。",
+          "importance": 1,
+          "difficulty": 2,
+          "weight": 4.9,
+          "minutes": 50,
+          "prereqs": []
+        },
+        {
+          "chapter": "第6章 应力状态与强度设计",
+          "title": "接触应力与接触疲劳判断",
+          "summary": "能用赫兹接触模型判断最大接触应力的位置，说明接触疲劳剥落坑的形成条件与主要影响因素。",
+          "importance": 2,
+          "difficulty": 3,
+          "weight": 6.4,
+          "minutes": 65,
+          "prereqs": [
+            "应力状态与强度理论选用"
+          ]
+        },
+        {
+          "chapter": "第6章 应力状态与强度设计",
+          "title": "力学性能数据的处理与判定",
+          "summary": "能判断试验数据的离散来源，说明多试样取平均与安全系数确定的做法，识别异常数据的处理原则。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 3.8,
+          "minutes": 35,
+          "prereqs": []
+        }
+      ]
+    },
+    {
+      "name": "材料工程基础",
+      "points": [
+        {
+          "chapter": "第1章 流体流动与输送",
+          "title": "流体静压与流动连续性",
+          "summary": "能写出连续性方程并判断流速随管径的变化，说明静压分布规律与液位计和压差计的读数原理。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5.8,
+          "minutes": 50,
+          "prereqs": []
+        },
+        {
+          "chapter": "第1章 流体流动与输送",
+          "title": "伯努利方程与管路阻力",
+          "summary": "能列伯努利方程计算管路压降，判断沿程阻力与局部阻力的占比，说明泵扬程与安装高度的确定。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 7.8,
+          "minutes": 65,
+          "prereqs": [
+            "流体静压与流动连续性"
+          ]
+        },
+        {
+          "chapter": "第1章 流体流动与输送",
+          "title": "雷诺数与流态的判别",
+          "summary": "能由雷诺数判断层流与湍流，说明黏度与流速对流动阻力与管内速度分布的影响趋势，并指出临界值的意义。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 4.3,
+          "minutes": 30,
+          "prereqs": []
+        },
+        {
+          "chapter": "第1章 流体流动与输送",
+          "title": "流体输送设备的选择",
+          "summary": "能比较离心泵与往复泵的流量扬程特性，判断气蚀发生的条件与泵安装高度和吸入管路的限制。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5.8,
+          "minutes": 45,
+          "prereqs": [
+            "伯努利方程与管路阻力"
+          ]
+        },
+        {
+          "chapter": "第2章 热量传递",
+          "title": "导热与傅里叶定律应用",
+          "summary": "能计算平壁与圆筒壁的稳态导热热流，判断保温层厚度对热损失的影响，说明热阻串联的叠加关系。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 7.3,
+          "minutes": 60,
+          "prereqs": []
+        },
+        {
+          "chapter": "第2章 热量传递",
+          "title": "对流换热与准则关联式",
+          "summary": "能用努塞尔数、雷诺数与普朗特数判断对流换热的强弱，说明强制对流与自然对流在机理上的差别。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 7.8,
+          "minutes": 70,
+          "prereqs": [
+            "导热与傅里叶定律应用"
+          ]
+        },
+        {
+          "chapter": "第2章 热量传递",
+          "title": "辐射换热与黑体概念",
+          "summary": "能判断黑体与灰体的辐射特性，用温度四次方关系说明温度对辐射换热量的强烈影响与工程含义。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 4.2,
+          "minutes": 35,
+          "prereqs": []
+        },
+        {
+          "chapter": "第2章 热量传递",
+          "title": "换热器结构与传热计算",
+          "summary": "能判断逆流与并流的平均温差差别，说明污垢热阻与流速对总传热系数的影响方向与强化途径。",
+          "importance": 2,
+          "difficulty": 3,
+          "weight": 6.8,
+          "minutes": 70,
+          "prereqs": [
+            "对流换热与准则关联式"
+          ]
+        },
+        {
+          "chapter": "第3章 质量传递与干燥",
+          "title": "传质方式与扩散通量",
+          "summary": "能区分分子扩散与对流传质，判断浓度梯度与传质系数对通量的影响方向，说明相际传质阻力。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5.8,
+          "minutes": 55,
+          "prereqs": []
+        },
+        {
+          "chapter": "第3章 质量传递与干燥",
+          "title": "干燥过程的物料与热量衡算",
+          "summary": "能划分预热、恒速与降速干燥阶段，判断平衡含水率的意义，说明干燥介质温度与湿度的影响方向。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 7.8,
+          "minutes": 75,
+          "prereqs": [
+            "传质方式与扩散通量"
+          ]
+        },
+        {
+          "chapter": "第4章 粉体与颗粒物料",
+          "title": "粉体的粒度分布与流动性",
+          "summary": "能读懂粒度分布曲线并判断中位径的含义，说明休止角与松装密度对粉体流动性和输送的影响。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 4.2,
+          "minutes": 40,
+          "prereqs": []
+        },
+        {
+          "chapter": "第4章 粉体与颗粒物料",
+          "title": "粉体的压制与烧结基础",
+          "summary": "能说明压制压力与坯体密度之间的关系，判断烧结驱动的来源，解释烧结收缩与致密化的基本过程。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 6.3,
+          "minutes": 55,
+          "prereqs": [
+            "粉体的粒度分布与流动性"
+          ]
+        },
+        {
+          "chapter": "第5章 燃料燃烧与高温过程",
+          "title": "燃料燃烧与理论空气量",
+          "summary": "能判断完全燃烧与不完全燃烧的产物差别，说明过量空气系数对燃烧温度与热损失的影响方向。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 7.8,
+          "minutes": 70,
+          "prereqs": []
+        },
+        {
+          "chapter": "第5章 燃料燃烧与高温过程",
+          "title": "高温炉窑的热工特性",
+          "summary": "能说明炉膛内温度分布与热效率的关系，判断蓄热损失与散热损失各自的主要发生环节与改善方向。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 4.2,
+          "minutes": 35,
+          "prereqs": [
+            "燃料燃烧与理论空气量"
+          ]
+        },
+        {
+          "chapter": "第6章 单元操作与设备选型",
+          "title": "单元操作的物料与能量衡算",
+          "summary": "能对给定流程列出总物料衡算与热量衡算，判断循环量与转化率对设备负荷和能耗的影响方向。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 7.3,
+          "minutes": 60,
+          "prereqs": [
+            "传质方式与扩散通量"
+          ]
+        },
+        {
+          "chapter": "第6章 单元操作与设备选型",
+          "title": "工艺流程与设备选型判断",
+          "summary": "能按处理量与物料特性比较反应器与分离设备的适用性，说明放大过程中传热与传质的主要限制。",
+          "importance": 2,
+          "difficulty": 3,
+          "weight": 6.8,
+          "minutes": 65,
+          "prereqs": [
+            "单元操作的物料与能量衡算"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "材料现代研究方法",
+      "points": [
+        {
+          "chapter": "第1章 X射线衍射分析",
+          "title": "X射线衍射的布拉格条件",
+          "summary": "能用布拉格方程判断衍射峰出现的条件，说明波长与晶面间距对衍射角位置的影响关系，并指出峰宽化的来源。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 7.1,
+          "minutes": 60,
+          "prereqs": []
+        },
+        {
+          "chapter": "第1章 X射线衍射分析",
+          "title": "衍射图谱的物相标定",
+          "summary": "能按三强峰比对标准卡片完成物相检索，判断择优取向与峰重叠给标定结果带来的误判风险。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 7.1,
+          "minutes": 65,
+          "prereqs": [
+            "X射线衍射的布拉格条件"
+          ]
+        },
+        {
+          "chapter": "第1章 X射线衍射分析",
+          "title": "晶粒尺寸与微观应变的估算",
+          "summary": "能用衍射峰宽判断晶粒细化与微观应变两种宽化来源，说明分离二者贡献的常用做法与局限。",
+          "importance": 2,
+          "difficulty": 3,
+          "weight": 6.6,
+          "minutes": 75,
+          "prereqs": [
+            "衍射图谱的物相标定"
+          ]
+        },
+        {
+          "chapter": "第2章 电子显微分析",
+          "title": "电子束与样品的相互作用",
+          "summary": "能区分二次电子、背散射电子与特征X射线的逸出深度，判断各自适合形貌成像还是成分分析。",
+          "importance": 2,
+          "difficulty": 1,
+          "weight": 4.1,
+          "minutes": 35,
+          "prereqs": []
+        },
+        {
+          "chapter": "第2章 电子显微分析",
+          "title": "扫描电镜的形貌观察与能谱",
+          "summary": "能判断加速电压与工作距离对分辨率的影响，说明能谱定量时扣背底与归一化处理的必要性。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 6.6,
+          "minutes": 65,
+          "prereqs": [
+            "电子束与样品的相互作用"
+          ]
+        },
+        {
+          "chapter": "第2章 电子显微分析",
+          "title": "透射电镜的成像与衍射衬度",
+          "summary": "能说明明场像与暗场像的差别，判断衍射衬度的来源，解释选区电子衍射花样的标定思路。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 7.1,
+          "minutes": 80,
+          "prereqs": [
+            "电子束与样品的相互作用"
+          ]
+        },
+        {
+          "chapter": "第3章 光谱与能谱分析",
+          "title": "红外光谱的基团识别",
+          "summary": "能按特征频率区与指纹区判断官能团归属，说明氢键与共轭效应对吸收峰位置移动的影响。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 6.6,
+          "minutes": 55,
+          "prereqs": []
+        },
+        {
+          "chapter": "第3章 光谱与能谱分析",
+          "title": "紫外可见吸收与带隙判断",
+          "summary": "能由吸收边位置估算光学带隙，判断直接跃迁与间接跃迁在作图处理上的差别与适用条件。",
+          "importance": 2,
+          "difficulty": 3,
+          "weight": 6.1,
+          "minutes": 65,
+          "prereqs": [
+            "红外光谱的基团识别"
+          ]
+        },
+        {
+          "chapter": "第3章 光谱与能谱分析",
+          "title": "光电子能谱的元素与价态分析",
+          "summary": "能读懂结合能位移并判断元素价态的变化，说明荷电校正与深度剖析在数据处理中的作用。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 6.1,
+          "minutes": 65,
+          "prereqs": [
+            "电子束与样品的相互作用"
+          ]
+        },
+        {
+          "chapter": "第4章 热分析与热物性测试",
+          "title": "热重分析的失重曲线解读",
+          "summary": "能划分失重台阶并判断分解温度区间，说明升温速率与气氛条件对曲线位置移动的影响方向。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 4.1,
+          "minutes": 35,
+          "prereqs": []
+        },
+        {
+          "chapter": "第4章 热分析与热物性测试",
+          "title": "差示扫描量热的热转变判定",
+          "summary": "能从曲线判断玻璃化转变、结晶与熔融峰，说明升温速率对峰温与峰面积所应作的修正，并指出基线漂移的成因。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 7.1,
+          "minutes": 60,
+          "prereqs": [
+            "热重分析的失重曲线解读"
+          ]
+        },
+        {
+          "chapter": "第4章 热分析与热物性测试",
+          "title": "动态热机械分析的温度谱",
+          "summary": "能由储能模量与损耗因子判断松弛转变，说明频率升高时转变峰向高温移动的原因与含义。",
+          "importance": 2,
+          "difficulty": 3,
+          "weight": 6.1,
+          "minutes": 65,
+          "prereqs": [
+            "差示扫描量热的热转变判定"
+          ]
+        },
+        {
+          "chapter": "第5章 表面与界面分析",
+          "title": "比表面积与孔隙结构的测定",
+          "summary": "能说明吸附等温线的类型含义，判断回滞环形状与孔结构的关系，读懂孔径分布曲线的峰位。",
+          "importance": 2,
+          "difficulty": 3,
+          "weight": 6.1,
+          "minutes": 65,
+          "prereqs": []
+        },
+        {
+          "chapter": "第5章 表面与界面分析",
+          "title": "原子力显微镜的表面形貌表征",
+          "summary": "能判断接触模式与轻敲模式的适用场合，说明探针形貌对横向分辨率与图像假象的限制，并指出扫描参数的选择原则。",
+          "importance": 1,
+          "difficulty": 2,
+          "weight": 5.1,
+          "minutes": 55,
+          "prereqs": [
+            "比表面积与孔隙结构的测定"
+          ]
+        },
+        {
+          "chapter": "第5章 表面与界面分析",
+          "title": "接触角与表面能的估算",
+          "summary": "能由接触角判断润湿性的好坏，说明用多种液体估算表面能分量的基本思路与前提假设，并指出表面粗糙度的影响。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 4,
+          "minutes": 35,
+          "prereqs": [
+            "原子力显微镜的表面形貌表征"
+          ]
+        },
+        {
+          "chapter": "第6章 分离与定量分析",
+          "title": "色谱分离与定量分析",
+          "summary": "能判断保留时间定性、峰面积定量的依据，说明柱温与载气流速对分离度和分析时间的影响。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 4,
+          "minutes": 35,
+          "prereqs": []
+        },
+        {
+          "chapter": "第7章 谱图解析与数据处理",
+          "title": "分析数据的误差与谱图复核",
+          "summary": "能区分系统误差与随机误差的来源，判断谱图基线漂移、峰位偏移是否需要重新采集与校正。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 6.1,
+          "minutes": 50,
+          "prereqs": [
+            "衍射图谱的物相标定"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "高分子化学",
+      "points": [
+        {
+          "chapter": "第1章 缩聚反应",
+          "title": "缩聚反应的类型与官能团",
+          "summary": "能按单体官能团数目判断缩聚反应类型，说明线形缩聚与体形缩聚在配比和官能度上的分界。",
+          "importance": 2,
+          "difficulty": 1,
+          "weight": 3.4,
+          "minutes": 35,
+          "prereqs": []
+        },
+        {
+          "chapter": "第1章 缩聚反应",
+          "title": "缩聚反应的动力学与副反应",
+          "summary": "能说明官能团等活性假设的意义，判断平衡常数与副反应对缩聚产物聚合度上限的限制作用。",
+          "importance": 2,
+          "difficulty": 3,
+          "weight": 5.5,
+          "minutes": 70,
+          "prereqs": [
+            "缩聚反应的类型与官能团"
+          ]
+        },
+        {
+          "chapter": "第1章 缩聚反应",
+          "title": "凝胶点与体型缩聚判断",
+          "summary": "能用卡罗瑟斯方程判断凝胶点出现的临界反应程度，说明配比偏离与单官能团杂质带来的影响。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 7,
+          "minutes": 75,
+          "prereqs": [
+            "缩聚反应的动力学与副反应"
+          ]
+        },
+        {
+          "chapter": "第2章 自由基聚合",
+          "title": "自由基聚合的基元反应",
+          "summary": "能区分链引发、链增长、链终止与链转移四个基元步骤，判断各步速率常数差异带来的后果。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 6.5,
+          "minutes": 60,
+          "prereqs": []
+        },
+        {
+          "chapter": "第2章 自由基聚合",
+          "title": "自由基聚合的速率与自动加速",
+          "summary": "能写出聚合速率与引发剂浓度的关系，判断凝胶效应引起自动加速的原因及其对产物性能的影响。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 7,
+          "minutes": 75,
+          "prereqs": [
+            "自由基聚合的基元反应"
+          ]
+        },
+        {
+          "chapter": "第2章 自由基聚合",
+          "title": "链转移与分子量调节",
+          "summary": "能判断链转移常数大小对聚合度的影响方向，说明链转移剂调节分子量的有效范围与副作用。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5.5,
+          "minutes": 55,
+          "prereqs": [
+            "自由基聚合的速率与自动加速"
+          ]
+        },
+        {
+          "chapter": "第2章 自由基聚合",
+          "title": "阻聚与缓聚的判别",
+          "summary": "能区分阻聚与缓聚在转化率曲线上的不同表现，说明氧气与醌类化合物作用机理的差别，并指出贮存中的防护要求。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 3.4,
+          "minutes": 30,
+          "prereqs": [
+            "自由基聚合的基元反应"
+          ]
+        },
+        {
+          "chapter": "第3章 离子聚合与配位聚合",
+          "title": "离子聚合的活性中心特征",
+          "summary": "能比较阳离子聚合与阴离子聚合对引发剂和溶剂的要求，判断活性链寿命与分子量分布的关系。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 6.5,
+          "minutes": 60,
+          "prereqs": [
+            "自由基聚合的基元反应"
+          ]
+        },
+        {
+          "chapter": "第3章 离子聚合与配位聚合",
+          "title": "配位聚合与立构规整性",
+          "summary": "能说明配位聚合的单体插入机理，判断催化剂对手性中心与等规度的控制作用及其结构后果。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 6,
+          "minutes": 60,
+          "prereqs": [
+            "离子聚合的活性中心特征"
+          ]
+        },
+        {
+          "chapter": "第3章 离子聚合与配位聚合",
+          "title": "共聚合组成方程的应用",
+          "summary": "能用竞聚率判断共聚物组成曲线的走向，说明恒比点的意义与组成漂移带来的工程问题，并指出控制组成均一的手段。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 7,
+          "minutes": 70,
+          "prereqs": [
+            "自由基聚合的速率与自动加速"
+          ]
+        },
+        {
+          "chapter": "第4章 共聚合反应",
+          "title": "单体与自由基的活性比较",
+          "summary": "能根据取代基的共轭效应与极性效应判断单体活性次序，说明竞聚率与活性比之间的对应关系。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5,
+          "minutes": 55,
+          "prereqs": [
+            "共聚合组成方程的应用"
+          ]
+        },
+        {
+          "chapter": "第4章 共聚合反应",
+          "title": "本体与悬浮聚合的实施",
+          "summary": "能比较本体法与悬浮法在散热和产物形态上的差别，判断分散剂用量与搅拌强度的作用，并说明产物纯度上的差异。",
+          "importance": 1,
+          "difficulty": 2,
+          "weight": 5,
+          "minutes": 50,
+          "prereqs": []
+        },
+        {
+          "chapter": "第4章 共聚合反应",
+          "title": "乳液聚合与胶束成核",
+          "summary": "能描述胶束成核与乳胶粒增长的过程，判断乳化剂浓度对聚合速率和乳胶粒径大小的影响。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 7,
+          "minutes": 70,
+          "prereqs": [
+            "本体与悬浮聚合的实施"
+          ]
+        },
+        {
+          "chapter": "第4章 共聚合反应",
+          "title": "溶液聚合与沉淀聚合的判定",
+          "summary": "能判断溶剂对单体和聚合物的溶解能力如何影响聚合过程，说明链转移引起的分子量下降。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 3.4,
+          "minutes": 35,
+          "prereqs": [
+            "本体与悬浮聚合的实施"
+          ]
+        },
+        {
+          "chapter": "第5章 聚合实施方法",
+          "title": "聚合物的侧基反应与交联",
+          "summary": "能区分水解、酯化与加成等侧基反应类型，判断交联与降解对溶解性和力学性能的改变，并说明交联度控制的途径。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 4.9,
+          "minutes": 55,
+          "prereqs": [
+            "自由基聚合的基元反应"
+          ]
+        },
+        {
+          "chapter": "第5章 聚合实施方法",
+          "title": "接枝与嵌段共聚物的制备",
+          "summary": "能比较接枝共聚与嵌段共聚的合成路线，判断活性中心位置对链结构控制精度的影响，并指出两类路线的取舍依据。",
+          "importance": 2,
+          "difficulty": 3,
+          "weight": 5.5,
+          "minutes": 70,
+          "prereqs": [
+            "聚合物的侧基反应与交联"
+          ]
+        },
+        {
+          "chapter": "第6章 聚合物的化学反应",
+          "title": "老化与降解的化学机理",
+          "summary": "能判断热氧老化与光氧老化的引发步骤，说明稳定剂介入的环节及其对降解速率的抑制效果。",
+          "importance": 1,
+          "difficulty": 2,
+          "weight": 4.9,
+          "minutes": 55,
+          "prereqs": [
+            "聚合物的侧基反应与交联"
+          ]
+        },
+        {
+          "chapter": "第7章 分子量与聚合度控制",
+          "title": "分子量分布的表征与调控",
+          "summary": "能区分数均分子量与重均分子量的统计含义，判断多分散指数大小所对应的聚合机理特征。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 6.5,
+          "minutes": 60,
+          "prereqs": [
+            "自由基聚合的速率与自动加速"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "高分子物理",
+      "points": [
+        {
+          "chapter": "第1章 高分子链的结构与柔顺性",
+          "title": "高分子链的构型与构象",
+          "summary": "能区分构型改变与构象改变各自的途径，判断取代基排列方式对链结构规整性与结晶能力的影响。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 3.6,
+          "minutes": 35,
+          "prereqs": []
+        },
+        {
+          "chapter": "第1章 高分子链的结构与柔顺性",
+          "title": "链段与等效自由连接链",
+          "summary": "能用链段长度判断链柔顺性的大小，说明均方末端距与分子量之间的定量对应关系与适用前提。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5.6,
+          "minutes": 55,
+          "prereqs": [
+            "高分子链的构型与构象"
+          ]
+        },
+        {
+          "chapter": "第1章 高分子链的结构与柔顺性",
+          "title": "柔顺性的影响因素",
+          "summary": "能判断主链键型、侧基极性与温度对柔顺性的影响方向，并对不同聚合物的链柔性作出比较。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 3.5,
+          "minutes": 35,
+          "prereqs": [
+            "链段与等效自由连接链"
+          ]
+        },
+        {
+          "chapter": "第2章 聚合物的聚集态结构",
+          "title": "聚合物的晶态与结晶度",
+          "summary": "能判断结晶度对密度与力学性能的影响方向，说明晶区与非晶区共存的两相结构模型要点。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 6.6,
+          "minutes": 60,
+          "prereqs": [
+            "柔顺性的影响因素"
+          ]
+        },
+        {
+          "chapter": "第2章 聚合物的聚集态结构",
+          "title": "球晶形态与结晶速率",
+          "summary": "能说明球晶生长与成核密度之间的关系，判断温度对结晶速率曲线出现峰值的影响与原因。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 6.6,
+          "minutes": 70,
+          "prereqs": [
+            "聚合物的晶态与结晶度"
+          ]
+        },
+        {
+          "chapter": "第2章 聚合物的聚集态结构",
+          "title": "取向结构与各向异性",
+          "summary": "能判断拉伸取向对强度与收缩率产生的方向性影响，说明取向度的表征方法与测定思路，并指出取向与结晶的相互影响。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 3.5,
+          "minutes": 35,
+          "prereqs": [
+            "球晶形态与结晶速率"
+          ]
+        },
+        {
+          "chapter": "第3章 高分子溶液与分子量测定",
+          "title": "高分子溶液的热力学性质",
+          "summary": "能判断良溶剂与不良溶剂在溶解能力上的差别，说明θ条件与排除体积效应所代表的物理含义。",
+          "importance": 2,
+          "difficulty": 3,
+          "weight": 6.1,
+          "minutes": 70,
+          "prereqs": [
+            "链段与等效自由连接链"
+          ]
+        },
+        {
+          "chapter": "第3章 高分子溶液与分子量测定",
+          "title": "黏均分子量的测定原理",
+          "summary": "能用特性黏数与分子量的关系判断分子量大小，说明黏度法标定中作图外推与求取常数的步骤。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5.6,
+          "minutes": 55,
+          "prereqs": [
+            "高分子溶液的热力学性质"
+          ]
+        },
+        {
+          "chapter": "第4章 玻璃化转变与分子运动",
+          "title": "玻璃化转变的自由体积解释",
+          "summary": "能用自由体积理论解释玻璃化转变的实质，判断升温速率与静压力对转变温度移动方向的影响。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 6.6,
+          "minutes": 75,
+          "prereqs": [
+            "黏均分子量的测定原理"
+          ]
+        },
+        {
+          "chapter": "第4章 玻璃化转变与分子运动",
+          "title": "玻璃化温度的影响因素",
+          "summary": "能判断主链刚性、侧基体积与增塑作用对玻璃化温度的影响，比较交联与分子量所起的作用。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 6.6,
+          "minutes": 60,
+          "prereqs": [
+            "玻璃化转变的自由体积解释"
+          ]
+        },
+        {
+          "chapter": "第4章 玻璃化转变与分子运动",
+          "title": "聚合物力学三态的划分",
+          "summary": "能按温度划分玻璃态、高弹态与黏流态，判断各态下形变可恢复性与模量量级的明显差别。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 6.1,
+          "minutes": 55,
+          "prereqs": [
+            "玻璃化温度的影响因素"
+          ]
+        },
+        {
+          "chapter": "第5章 力学状态与黏弹性",
+          "title": "高弹性的热力学本质",
+          "summary": "能说明橡胶弹性由熵变主导的原因，判断拉伸时放热与温度升高时模量上升这两种现象的解释。",
+          "importance": 2,
+          "difficulty": 3,
+          "weight": 5.6,
+          "minutes": 70,
+          "prereqs": [
+            "聚合物力学三态的划分"
+          ]
+        },
+        {
+          "chapter": "第5章 力学状态与黏弹性",
+          "title": "蠕变与应力松弛的判断",
+          "summary": "能读懂蠕变曲线并划分三个阶段，判断应力松弛的实质以及温度与时间之间的等效关系，并指出长期使用的余量考虑。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 6.1,
+          "minutes": 65,
+          "prereqs": [
+            "聚合物力学三态的划分"
+          ]
+        },
+        {
+          "chapter": "第5章 力学状态与黏弹性",
+          "title": "黏弹性的力学模型描述",
+          "summary": "能用麦克斯韦模型与开尔文模型判断应力松弛和延迟回复行为，说明时温等效原理的使用方法。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 7.1,
+          "minutes": 80,
+          "prereqs": [
+            "蠕变与应力松弛的判断"
+          ]
+        },
+        {
+          "chapter": "第5章 力学状态与黏弹性",
+          "title": "聚合物熔体的流变特性",
+          "summary": "能判断剪切变稀现象的成因，说明表观黏度对剪切速率与温度的依赖，识别熔体破裂的外观特征。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 6.6,
+          "minutes": 65,
+          "prereqs": [
+            "蠕变与应力松弛的判断"
+          ]
+        },
+        {
+          "chapter": "第6章 结晶与熔融",
+          "title": "熔融温度与结晶度的关系",
+          "summary": "能说明熔点由晶片厚度与链结构共同决定，判断共聚单元与链缺陷对熔点下降的影响幅度。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5.6,
+          "minutes": 55,
+          "prereqs": [
+            "球晶形态与结晶速率"
+          ]
+        },
+        {
+          "chapter": "第6章 结晶与熔融",
+          "title": "共混物的相容性与相分离",
+          "summary": "能判断溶度参数差与热力学相容性的关系，说明相分离形态对共混物冲击韧性与透明性的影响。",
+          "importance": 1,
+          "difficulty": 2,
+          "weight": 5.1,
+          "minutes": 55,
+          "prereqs": []
+        },
+        {
+          "chapter": "第7章 流变与加工流动性",
+          "title": "聚合物的电性能与击穿",
+          "summary": "能区分体积电阻与表面电阻所反映的不同意义，判断极性、湿度与温度对绝缘性能与击穿场强的影响。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 3.5,
+          "minutes": 35,
+          "prereqs": []
+        }
+      ]
+    },
+    {
+      "name": "高分子材料加工工程",
+      "points": [
+        {
+          "chapter": "第1章 加工流变基础",
+          "title": "加工过程的黏弹性响应",
+          "summary": "能判断口模膨胀与熔体破裂的流变来源，说明剪切速率与熔体温度对挤出物外观质量的影响。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5.8,
+          "minutes": 60,
+          "prereqs": []
+        },
+        {
+          "chapter": "第1章 加工流变基础",
+          "title": "物料在挤出机中的输送",
+          "summary": "能划分加料段、压缩段与均化段各自的功能，判断螺杆压缩比与背压对塑化质量与产量的影响。",
+          "importance": 2,
+          "difficulty": 3,
+          "weight": 6.4,
+          "minutes": 70,
+          "prereqs": [
+            "加工过程的黏弹性响应"
+          ]
+        },
+        {
+          "chapter": "第1章 加工流变基础",
+          "title": "单螺杆挤出的产量与压力",
+          "summary": "能分析拖曳流与压力流的叠加关系，判断螺杆转速与机头阻力对产量和熔体温度的共同影响。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 6.9,
+          "minutes": 75,
+          "prereqs": [
+            "物料在挤出机中的输送"
+          ]
+        },
+        {
+          "chapter": "第1章 加工流变基础",
+          "title": "双螺杆挤出的混合作用",
+          "summary": "能区分分布混合与分散混合各自的目标，判断螺杆元件组合方式对物料剪切历史与混炼效果的作用。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5.8,
+          "minutes": 55,
+          "prereqs": [
+            "物料在挤出机中的输送"
+          ]
+        },
+        {
+          "chapter": "第2章 挤出成型",
+          "title": "挤出机头的口模设计",
+          "summary": "能判断口模压力降与流道收敛角之间的关系，说明定型段长度对制品尺寸稳定性和表面质量的影响。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5.8,
+          "minutes": 55,
+          "prereqs": [
+            "单螺杆挤出的产量与压力"
+          ]
+        },
+        {
+          "chapter": "第3章 注塑成型",
+          "title": "注塑成型的充模过程",
+          "summary": "能判断熔体前沿的流动与滞流效应，说明注射速度对分子取向、熔接痕强度与内应力分布的影响。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 7.4,
+          "minutes": 75,
+          "prereqs": []
+        },
+        {
+          "chapter": "第3章 注塑成型",
+          "title": "保压与冷却阶段的控制",
+          "summary": "能说明保压压力与保压时间对收缩补偿的作用，判断冷却不均造成的翘曲方向与尺寸偏差来源。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 6.9,
+          "minutes": 65,
+          "prereqs": [
+            "注塑成型的充模过程"
+          ]
+        },
+        {
+          "chapter": "第3章 注塑成型",
+          "title": "注塑工艺参数的匹配",
+          "summary": "能按制品壁厚判断料温、模温与注射压力的调整方向，说明常见缺陷与工艺参数之间的排查对应。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 6.9,
+          "minutes": 60,
+          "prereqs": [
+            "保压与冷却阶段的控制"
+          ]
+        },
+        {
+          "chapter": "第4章 压延与压制成型",
+          "title": "压制成型与模压料流动",
+          "summary": "能判断模压料在闭合模腔中的流动路径，说明排气操作与固化时间对制品致密度和外观的影响。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 3.8,
+          "minutes": 35,
+          "prereqs": []
+        },
+        {
+          "chapter": "第4章 压延与压制成型",
+          "title": "压延成型的辊筒操作",
+          "summary": "能判断辊距与辊速比对片材厚度的影响，说明辊筒温度分布不均造成的厚度偏差与表面缺陷。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 3.8,
+          "minutes": 35,
+          "prereqs": [
+            "压制成型与模压料流动"
+          ]
+        },
+        {
+          "chapter": "第5章 吹塑与热成型",
+          "title": "中空吹塑的型坯控制",
+          "summary": "能说明型坯垂伸与吹胀比对制品壁厚分布的影响，判断调整壁厚均匀性的工艺手段与限度。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 3.8,
+          "minutes": 35,
+          "prereqs": []
+        },
+        {
+          "chapter": "第5章 吹塑与热成型",
+          "title": "热成型的加热与拉伸",
+          "summary": "能判断片材必须加热到高弹态区间的原因，说明拉伸比与制品各部位减薄分布之间的对应关系。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 3.8,
+          "minutes": 35,
+          "prereqs": [
+            "中空吹塑的型坯控制"
+          ]
+        },
+        {
+          "chapter": "第6章 纺丝与薄膜成型",
+          "title": "熔融纺丝的拉伸与取向",
+          "summary": "能说明纺丝线上的速度梯度与取向发展过程，判断卷绕速度对纤维强度与断裂伸长率的影响方向。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 6.9,
+          "minutes": 70,
+          "prereqs": [
+            "加工过程的黏弹性响应"
+          ]
+        },
+        {
+          "chapter": "第6章 纺丝与薄膜成型",
+          "title": "薄膜的挤出流延与双向拉伸",
+          "summary": "能判断流延急冷对结晶度的抑制作用，说明纵向与横向拉伸比对薄膜各向同性和热收缩的影响。",
+          "importance": 2,
+          "difficulty": 3,
+          "weight": 6.4,
+          "minutes": 70,
+          "prereqs": [
+            "挤出机头的口模设计"
+          ]
+        },
+        {
+          "chapter": "第7章 加工中的结构与性能控制",
+          "title": "加工中的结晶与取向调控",
+          "summary": "能判断剪切诱导结晶发生的条件，说明取向与结晶对制品收缩率、尺寸稳定性和强度的影响。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 6.9,
+          "minutes": 65,
+          "prereqs": [
+            "注塑成型的充模过程"
+          ]
+        },
+        {
+          "chapter": "第7章 加工中的结构与性能控制",
+          "title": "制品内应力与翘曲的判断",
+          "summary": "能分析内应力来源于流动取向与冷却梯度，判断退火处理对残余应力的消除效果与工艺条件。",
+          "importance": 2,
+          "difficulty": 3,
+          "weight": 6.4,
+          "minutes": 65,
+          "prereqs": [
+            "保压与冷却阶段的控制"
+          ]
+        },
+        {
+          "chapter": "第7章 加工中的结构与性能控制",
+          "title": "加工缺陷的成因与排查",
+          "summary": "能按缺陷形态判断其属于流动、收缩还是分解问题，说明调整温度、压力与时间的先后排查次序。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 6.3,
+          "minutes": 60,
+          "prereqs": [
+            "注塑工艺参数的匹配"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "塑料橡胶成型模具",
+      "points": [
+        {
+          "chapter": "第1章 模具结构与分类",
+          "title": "注塑模具的典型结构组成",
+          "summary": "能指出定模、动模与推出机构各自由哪些零件组成，说明各层模板在合模时承担的定位与承力作用。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 3.9,
+          "minutes": 35,
+          "prereqs": []
+        },
+        {
+          "chapter": "第1章 模具结构与分类",
+          "title": "模具分类与适用制品判断",
+          "summary": "能按制品批量与结构特点判断两板模、三板模与热流道模具的选用依据与各自适用的制品类型。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 3.9,
+          "minutes": 30,
+          "prereqs": [
+            "注塑模具的典型结构组成"
+          ]
+        },
+        {
+          "chapter": "第2章 分型面与成型零件",
+          "title": "分型面的选择原则",
+          "summary": "能按脱模方向与外观要求判断分型面的位置，说明分型面选择对飞边位置、排气效果与模具加工的影响。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 7,
+          "minutes": 55,
+          "prereqs": [
+            "注塑模具的典型结构组成"
+          ]
+        },
+        {
+          "chapter": "第2章 分型面与成型零件",
+          "title": "成型零件的尺寸与强度",
+          "summary": "能按制品收缩率换算型腔与型芯尺寸，判断型腔侧壁和底板的强度与刚度校核条件是否满足。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 7.5,
+          "minutes": 75,
+          "prereqs": [
+            "分型面的选择原则"
+          ]
+        },
+        {
+          "chapter": "第2章 分型面与成型零件",
+          "title": "型腔数目的确定与排布",
+          "summary": "能按锁模力与注射量判断型腔数目的上限，说明平衡式排布对多腔充模一致性和流道平衡的作用。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5.9,
+          "minutes": 55,
+          "prereqs": [
+            "分型面的选择原则"
+          ]
+        },
+        {
+          "chapter": "第3章 浇注系统设计",
+          "title": "主流道与分流道设计",
+          "summary": "能判断主流道锥度与冷料井的作用，说明分流道截面形状和长度对压力损失与熔体温度的影响。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5.9,
+          "minutes": 60,
+          "prereqs": [
+            "型腔数目的确定与排布"
+          ]
+        },
+        {
+          "chapter": "第3章 浇注系统设计",
+          "title": "浇口类型与位置选择",
+          "summary": "能比较侧浇口、点浇口与潜伏浇口的脱模特点，判断浇口位置对熔接痕、取向与外观缺陷的影响。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 6.5,
+          "minutes": 65,
+          "prereqs": [
+            "主流道与分流道设计"
+          ]
+        },
+        {
+          "chapter": "第3章 浇注系统设计",
+          "title": "排气与引气结构设计",
+          "summary": "能判断困气容易发生的位置并确定排气槽开设部位，说明排气不良与烧焦、缺料缺陷之间的对应关系。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 3.9,
+          "minutes": 35,
+          "prereqs": [
+            "浇口类型与位置选择"
+          ]
+        },
+        {
+          "chapter": "第4章 冷却与加热系统",
+          "title": "冷却水路的布置原则",
+          "summary": "能按制品壁厚判断水路间距与距型腔表面的距离，说明冷却不均造成翘曲与局部收缩的方向和后果。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 7,
+          "minutes": 70,
+          "prereqs": [
+            "成型零件的尺寸与强度"
+          ]
+        },
+        {
+          "chapter": "第4章 冷却与加热系统",
+          "title": "模具温度控制方式的选择",
+          "summary": "能比较水冷、油温机与电加热控温的适用场合，判断模温高低对结晶度、收缩率与成型周期的影响。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5.9,
+          "minutes": 55,
+          "prereqs": [
+            "冷却水路的布置原则"
+          ]
+        },
+        {
+          "chapter": "第5章 顶出与脱模机构",
+          "title": "顶出机构的类型与布置",
+          "summary": "能比较顶杆、顶板与推管顶出在受力上的差别，判断顶出位置应避开薄壁、外观面与难脱模部位的原因。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5.9,
+          "minutes": 55,
+          "prereqs": []
+        },
+        {
+          "chapter": "第5章 顶出与脱模机构",
+          "title": "脱模斜度与推出平衡",
+          "summary": "能按制品深度与表面要求判断脱模斜度的取值，说明推出阻力不均导致顶白、变形与拉伤的成因。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 3.9,
+          "minutes": 35,
+          "prereqs": [
+            "顶出机构的类型与布置"
+          ]
+        },
+        {
+          "chapter": "第6章 侧向分型与抽芯",
+          "title": "侧向分型与抽芯机构",
+          "summary": "能判断斜导柱抽芯的行程与干涉条件，说明滑块锁紧块与复位弹簧在合模和开模过程中的作用次序。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 7.5,
+          "minutes": 75,
+          "prereqs": [
+            "脱模斜度与推出平衡"
+          ]
+        },
+        {
+          "chapter": "第6章 侧向分型与抽芯",
+          "title": "螺纹与嵌件的成型方式",
+          "summary": "能判断自动脱螺纹与手动脱螺纹各自适用的批量，说明嵌件预热与定位对制品内应力和渗漏的影响。",
+          "importance": 2,
+          "difficulty": 3,
+          "weight": 6.5,
+          "minutes": 65,
+          "prereqs": [
+            "侧向分型与抽芯机构"
+          ]
+        },
+        {
+          "chapter": "第7章 橡胶模具与模具材料",
+          "title": "橡胶模具的硫化与收缩",
+          "summary": "能判断橡胶压模与传递模在加料和排气方式上的差别，说明硫化收缩与模具型腔尺寸补偿之间的关系。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5.9,
+          "minutes": 60,
+          "prereqs": []
+        },
+        {
+          "chapter": "第7章 橡胶模具与模具材料",
+          "title": "模具材料的选用与热处理",
+          "summary": "能按生产批量与物料腐蚀性判断模具钢的选用，说明淬火与回火处理对型腔硬度与韧性的平衡作用。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5.9,
+          "minutes": 55,
+          "prereqs": []
+        },
+        {
+          "chapter": "第7章 橡胶模具与模具材料",
+          "title": "试模缺陷与模具修正",
+          "summary": "能按缺陷出现的位置判断问题出在浇口、排气还是冷却，说明修模的优先次序与修正后的验证方法。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 7,
+          "minutes": 70,
+          "prereqs": [
+            "浇口类型与位置选择"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "复合材料概论",
+      "points": [
+        {
+          "chapter": "第1章 增强体与基体材料",
+          "title": "复合材料的组分与分类",
+          "summary": "能按基体种类与增强体形态对复合材料分类，判断连续增强与非连续增强在结构与受力上的差别。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 4.3,
+          "minutes": 30,
+          "prereqs": []
+        },
+        {
+          "chapter": "第1章 增强体与基体材料",
+          "title": "纤维增强体的性能特点",
+          "summary": "能比较碳纤维、玻璃纤维与芳纶在比强度与耐热性上的差别，说明纤维直径对缺陷概率与强度的影响。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 6.4,
+          "minutes": 50,
+          "prereqs": [
+            "复合材料的组分与分类"
+          ]
+        },
+        {
+          "chapter": "第1章 增强体与基体材料",
+          "title": "基体的作用与选择依据",
+          "summary": "能说明基体传递载荷与保护纤维的作用，判断基体耐温性与工艺黏度对材料体系和成型方法的限制。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 6.4,
+          "minutes": 50,
+          "prereqs": [
+            "复合材料的组分与分类"
+          ]
+        },
+        {
+          "chapter": "第2章 复合材料的界面",
+          "title": "界面结合与界面层的形成",
+          "summary": "能区分机械结合与化学键合两类界面，判断界面残余应力对结合强度和裂纹扩展路径的影响方向。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 7.4,
+          "minutes": 60,
+          "prereqs": [
+            "纤维增强体的性能特点"
+          ]
+        },
+        {
+          "chapter": "第2章 复合材料的界面",
+          "title": "界面处理与偶联剂作用",
+          "summary": "能说明偶联剂在纤维与树脂之间搭桥的原理，判断表面处理对层间剪切强度与耐水性的提升效果。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 6.4,
+          "minutes": 55,
+          "prereqs": [
+            "界面结合与界面层的形成"
+          ]
+        },
+        {
+          "chapter": "第3章 复合效应与性能估算",
+          "title": "混合定律与弹性模量估算",
+          "summary": "能用串联模型与并联模型判断复合材料模量的上下界，说明纤维体积分数与取向对模量贡献的权重。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 7.9,
+          "minutes": 75,
+          "prereqs": [
+            "纤维增强体的性能特点"
+          ]
+        },
+        {
+          "chapter": "第3章 复合效应与性能估算",
+          "title": "短纤维复合材料的应力传递",
+          "summary": "能判断临界纤维长度与载荷传递效率的关系，说明短纤维取向分布对强度各向异性和加工流动的影响。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 7.4,
+          "minutes": 80,
+          "prereqs": [
+            "混合定律与弹性模量估算"
+          ]
+        },
+        {
+          "chapter": "第3章 复合效应与性能估算",
+          "title": "层合板的铺层与刚度",
+          "summary": "能按铺层角度判断层合板的各向异性程度，说明对称铺层与均衡铺层对耦合变形的抑制作用。",
+          "importance": 2,
+          "difficulty": 3,
+          "weight": 6.9,
+          "minutes": 75,
+          "prereqs": [
+            "混合定律与弹性模量估算"
+          ]
+        },
+        {
+          "chapter": "第4章 聚合物基复合材料成型",
+          "title": "手糊与喷射成型工艺",
+          "summary": "能判断手糊成型质量的主要影响因素，说明模具状态、树脂黏度与压实方式对含胶量和孔隙的影响。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 4.3,
+          "minutes": 35,
+          "prereqs": []
+        },
+        {
+          "chapter": "第4章 聚合物基复合材料成型",
+          "title": "模压与树脂传递模塑",
+          "summary": "能比较模压成型与树脂传递模塑在注胶和固化流程上的差别，判断纤维体积分数与制品缺陷的关系。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 6.9,
+          "minutes": 65,
+          "prereqs": [
+            "手糊与喷射成型工艺"
+          ]
+        },
+        {
+          "chapter": "第4章 聚合物基复合材料成型",
+          "title": "缠绕与拉挤成型的特点",
+          "summary": "能判断缠绕角对环向与轴向强度配比的影响，说明拉挤成型中牵引速度与固化度需要匹配的原因。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 4.3,
+          "minutes": 35,
+          "prereqs": [
+            "手糊与喷射成型工艺"
+          ]
+        },
+        {
+          "chapter": "第4章 聚合物基复合材料成型",
+          "title": "热塑性复合材料的熔融成型",
+          "summary": "能说明热塑性基体浸渍困难的原因，判断熔融温度与熔体黏度对浸渍质量和孔隙率的影响方向。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 6.4,
+          "minutes": 65,
+          "prereqs": [
+            "模压与树脂传递模塑"
+          ]
+        },
+        {
+          "chapter": "第5章 金属基与陶瓷基复合材料",
+          "title": "金属基复合材料的界面反应",
+          "summary": "能判断界面反应产物对结合强度与性能的利弊，说明工艺温度与保温时间对反应层厚度的控制作用。",
+          "importance": 2,
+          "difficulty": 3,
+          "weight": 6.9,
+          "minutes": 75,
+          "prereqs": [
+            "界面结合与界面层的形成"
+          ]
+        },
+        {
+          "chapter": "第5章 金属基与陶瓷基复合材料",
+          "title": "陶瓷基复合材料的增韧机制",
+          "summary": "能判断纤维拔出、裂纹偏转与裂纹桥接各自贡献的增韧量，说明界面结合强弱对韧性与强度的影响。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 7.4,
+          "minutes": 80,
+          "prereqs": [
+            "纤维增强体的性能特点"
+          ]
+        },
+        {
+          "chapter": "第6章 复合材料性能评价",
+          "title": "复合材料孔隙与缺陷检测",
+          "summary": "能判断超声检测与射线检测对分层、孔隙和夹杂的敏感性差别，说明孔隙率对力学性能的影响趋势。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 4.3,
+          "minutes": 35,
+          "prereqs": []
+        },
+        {
+          "chapter": "第6章 复合材料性能评价",
+          "title": "层间剪切与剥离强度评价",
+          "summary": "能说明短梁剪切试验与剥离试验在受力方式上的差别，判断层间性能不足时最先出现失效的部位。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 6.4,
+          "minutes": 60,
+          "prereqs": [
+            "复合材料孔隙与缺陷检测"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "高分子材料加工助剂",
+      "points": [
+        {
+          "chapter": "第1章 助剂的作用与相容性",
+          "title": "助剂的功能分类与加入方式",
+          "summary": "能按功能把助剂分为稳定化、加工改性与功能性三类，说明母粒加入与直接加入在分散效果上的差别。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 4.2,
+          "minutes": 30,
+          "prereqs": []
+        },
+        {
+          "chapter": "第1章 助剂的作用与相容性",
+          "title": "助剂与树脂的相容性判断",
+          "summary": "能用溶度参数判断助剂与树脂的相容性，说明相容性不足引起的喷霜、渗出与制品表面发黏问题。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 6.2,
+          "minutes": 55,
+          "prereqs": [
+            "助剂的功能分类与加入方式"
+          ]
+        },
+        {
+          "chapter": "第2章 增塑剂",
+          "title": "增塑剂的增塑机理",
+          "summary": "能说明增塑剂插入分子链间削弱相互作用力的过程，判断增塑效率与耐久性之间常见的取舍关系。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 7.2,
+          "minutes": 55,
+          "prereqs": []
+        },
+        {
+          "chapter": "第2章 增塑剂",
+          "title": "增塑剂性能与选用",
+          "summary": "能比较邻苯类与环氧类增塑剂的挥发性和耐迁移性，判断制品在低温或长期使用后脆化的成因。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 4.1,
+          "minutes": 35,
+          "prereqs": [
+            "增塑剂的增塑机理"
+          ]
+        },
+        {
+          "chapter": "第3章 热稳定剂",
+          "title": "热稳定剂的作用环节",
+          "summary": "能判断聚氯乙烯脱氯化氢反应的引发部位，说明热稳定剂置换不稳定氯原子并抑制共轭增长的方式。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 7.2,
+          "minutes": 60,
+          "prereqs": []
+        },
+        {
+          "chapter": "第3章 热稳定剂",
+          "title": "热稳定剂的复配与协同",
+          "summary": "能说明主稳定剂与辅助稳定剂各自起作用的环节，判断润滑性对加工温度窗口宽窄的影响程度。",
+          "importance": 2,
+          "difficulty": 3,
+          "weight": 6.7,
+          "minutes": 70,
+          "prereqs": [
+            "热稳定剂的作用环节"
+          ]
+        },
+        {
+          "chapter": "第4章 抗氧剂与光稳定剂",
+          "title": "抗氧剂的链终止机理",
+          "summary": "能区分主抗氧剂与辅助抗氧剂各自的作用阶段，判断酚类与亚磷酸酯类配合使用时互补的原因。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 7.2,
+          "minutes": 60,
+          "prereqs": [
+            "热稳定剂的作用环节"
+          ]
+        },
+        {
+          "chapter": "第4章 抗氧剂与光稳定剂",
+          "title": "光稳定剂的屏蔽与猝灭",
+          "summary": "能比较紫外吸收剂与受阻胺在防护途径上的差别，判断薄壁制品与厚壁制品在选用时的不同侧重。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 6.2,
+          "minutes": 55,
+          "prereqs": [
+            "抗氧剂的链终止机理"
+          ]
+        },
+        {
+          "chapter": "第5章 润滑与加工改性剂",
+          "title": "润滑剂的内外润滑平衡",
+          "summary": "能判断内润滑降低熔体黏度与外润滑改善脱模之间的分工，说明用量过量引起析出和制品表面缺陷的原因。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 6.2,
+          "minutes": 60,
+          "prereqs": []
+        },
+        {
+          "chapter": "第5章 润滑与加工改性剂",
+          "title": "加工改性剂与熔体强度",
+          "summary": "能说明加工助剂促进塑化与提高熔体强度的作用，判断硬质制品配方中必须加入加工助剂的原因。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 6.2,
+          "minutes": 50,
+          "prereqs": [
+            "润滑剂的内外润滑平衡"
+          ]
+        },
+        {
+          "chapter": "第6章 填充增强与阻燃助剂",
+          "title": "偶联剂与填料的表面处理",
+          "summary": "能判断填料表面羟基与偶联剂发生反应的条件，说明表面处理效果对界面黏结与分散均匀性的影响。",
+          "importance": 2,
+          "difficulty": 3,
+          "weight": 6.7,
+          "minutes": 60,
+          "prereqs": [
+            "助剂与树脂的相容性判断"
+          ]
+        },
+        {
+          "chapter": "第6章 填充增强与阻燃助剂",
+          "title": "填充剂对加工与性能的影响",
+          "summary": "能判断填充量对熔体黏度和制品刚性的双向影响，说明粒径分布与分散不良造成的缺陷和性能波动。",
+          "importance": 2,
+          "difficulty": 3,
+          "weight": 6.7,
+          "minutes": 65,
+          "prereqs": [
+            "偶联剂与填料的表面处理"
+          ]
+        },
+        {
+          "chapter": "第6章 填充增强与阻燃助剂",
+          "title": "阻燃剂的阻燃机理分类",
+          "summary": "能区分气相阻燃与凝聚相成炭两条作用途径，判断卤系、磷系与无机阻燃剂各自的适用场合。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 7.2,
+          "minutes": 60,
+          "prereqs": []
+        },
+        {
+          "chapter": "第6章 填充增强与阻燃助剂",
+          "title": "阻燃配方与抑烟协同",
+          "summary": "能说明协效剂降低阻燃剂用量的原因，判断阻燃效率与抑烟、力学性能之间需要作出的平衡取舍。",
+          "importance": 2,
+          "difficulty": 3,
+          "weight": 6.7,
+          "minutes": 65,
+          "prereqs": [
+            "阻燃剂的阻燃机理分类"
+          ]
+        },
+        {
+          "chapter": "第6章 填充增强与阻燃助剂",
+          "title": "发泡剂与成核剂的作用",
+          "summary": "能区分化学发泡与物理发泡在分解或气化过程上的差别，判断成核剂用量对泡孔密度与孔径的影响。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 4.1,
+          "minutes": 35,
+          "prereqs": []
+        },
+        {
+          "chapter": "第7章 配方设计与助剂评价",
+          "title": "助剂配方的相容与迁移评价",
+          "summary": "能设计加速迁移试验判断助剂在制品中的持久性，说明多组分助剂之间可能出现对抗效应的原因。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 7.2,
+          "minutes": 70,
+          "prereqs": [
+            "助剂与树脂的相容性判断"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "高分子材料",
+      "points": [
+        {
+          "chapter": "第1章 通用塑料",
+          "title": "聚乙烯的结构与牌号差别",
+          "summary": "能按支化度区分低密度与高密度聚乙烯，判断结晶度差异对刚性、韧性与透气性的影响方向。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5.9,
+          "minutes": 50,
+          "prereqs": []
+        },
+        {
+          "chapter": "第1章 通用塑料",
+          "title": "聚丙烯的立构与耐热性",
+          "summary": "能判断等规度对结晶度和刚度的影响，说明共聚改性改善低温脆性与冲击强度的作用机理。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5.9,
+          "minutes": 50,
+          "prereqs": [
+            "聚乙烯的结构与牌号差别"
+          ]
+        },
+        {
+          "chapter": "第1章 通用塑料",
+          "title": "聚氯乙烯的热敏性与配方",
+          "summary": "能说明聚氯乙烯加工窗口窄的原因，判断热稳定体系与润滑体系对加工温度上限和使用安全的意义。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 7,
+          "minutes": 55,
+          "prereqs": []
+        },
+        {
+          "chapter": "第1章 通用塑料",
+          "title": "聚苯乙烯与ABS的改性",
+          "summary": "能比较通用聚苯乙烯的脆性与橡胶增韧后的变化，判断接枝共聚物中橡胶相和连续相各自的作用。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5.9,
+          "minutes": 55,
+          "prereqs": [
+            "聚乙烯的结构与牌号差别"
+          ]
+        },
+        {
+          "chapter": "第2章 工程塑料",
+          "title": "聚酰胺的吸水与结晶",
+          "summary": "能判断酰胺基吸水的作用机理及其对尺寸稳定性和强度的影响，说明结晶度对韧性与耐热的贡献。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 6.4,
+          "minutes": 60,
+          "prereqs": []
+        },
+        {
+          "chapter": "第2章 工程塑料",
+          "title": "聚碳酸酯的韧性与应力开裂",
+          "summary": "能说明聚碳酸酯具有高韧性的结构原因，判断内应力与溶剂共同作用引发环境应力开裂的条件与预防方向。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 6.9,
+          "minutes": 65,
+          "prereqs": [
+            "聚酰胺的吸水与结晶"
+          ]
+        },
+        {
+          "chapter": "第2章 工程塑料",
+          "title": "聚甲醛与聚酯的工程特性",
+          "summary": "能比较聚甲醛的耐磨性与聚酯的耐热性差别，判断水解稳定性对二者使用环境和介质选择的限制。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 3.9,
+          "minutes": 35,
+          "prereqs": [
+            "聚碳酸酯的韧性与应力开裂"
+          ]
+        },
+        {
+          "chapter": "第3章 橡胶与弹性体",
+          "title": "天然橡胶与硫化体系",
+          "summary": "能说明硫化网络对弹性回复和强度的作用，判断交联密度过高时伸长率下降、变硬变脆的原因。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 6.9,
+          "minutes": 60,
+          "prereqs": []
+        },
+        {
+          "chapter": "第3章 橡胶与弹性体",
+          "title": "丁苯与顺丁橡胶的性能比较",
+          "summary": "能比较丁苯橡胶的加工性与顺丁橡胶的耐磨性和回弹性，判断二者并用时配比选择的主要依据。",
+          "importance": 2,
+          "difficulty": 1,
+          "weight": 4.9,
+          "minutes": 35,
+          "prereqs": [
+            "天然橡胶与硫化体系"
+          ]
+        },
+        {
+          "chapter": "第3章 橡胶与弹性体",
+          "title": "热塑性弹性体的相分离结构",
+          "summary": "能说明硬段与软段形成物理交联的机理，判断温度升高或溶剂作用下热塑性弹性体失去弹性的原因。",
+          "importance": 2,
+          "difficulty": 3,
+          "weight": 6.4,
+          "minutes": 65,
+          "prereqs": [
+            "天然橡胶与硫化体系"
+          ]
+        },
+        {
+          "chapter": "第4章 纤维与薄膜",
+          "title": "化学纤维的纺丝与拉伸",
+          "summary": "能区分熔融纺丝与溶液纺丝各自适用的聚合物，判断拉伸取向对纤维强度和断裂伸长率的改变。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 3.9,
+          "minutes": 35,
+          "prereqs": []
+        },
+        {
+          "chapter": "第4章 纤维与薄膜",
+          "title": "包装薄膜的阻隔性设计",
+          "summary": "能判断极性强弱对水汽阻隔与氧气阻隔的相反影响，说明多层复合结构中各层承担的阻隔分工。",
+          "importance": 2,
+          "difficulty": 3,
+          "weight": 6.4,
+          "minutes": 60,
+          "prereqs": [
+            "化学纤维的纺丝与拉伸"
+          ]
+        },
+        {
+          "chapter": "第5章 涂料与胶黏剂",
+          "title": "涂料的成膜与附着力",
+          "summary": "能说明溶剂挥发成膜与交联固化在过程和性能上的差别，判断基材表面处理对附着力和耐蚀性的影响。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 3.9,
+          "minutes": 35,
+          "prereqs": []
+        },
+        {
+          "chapter": "第5章 涂料与胶黏剂",
+          "title": "胶黏剂的黏结与固化",
+          "summary": "能判断黏结力主要来自机械嵌合与分子间作用，说明固化收缩与内应力对黏结缺陷和耐久性的影响。",
+          "importance": 1,
+          "difficulty": 2,
+          "weight": 5.4,
+          "minutes": 55,
+          "prereqs": [
+            "涂料的成膜与附着力"
+          ]
+        },
+        {
+          "chapter": "第6章 功能高分子",
+          "title": "离子交换树脂与吸水树脂",
+          "summary": "能说明交联网络与离子基团对吸水倍率的影响，判断外界电解质浓度升高时吸水量的变化方向。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5.9,
+          "minutes": 55,
+          "prereqs": []
+        },
+        {
+          "chapter": "第6章 功能高分子",
+          "title": "导电与介电功能高分子",
+          "summary": "能判断导电通路的形成依赖填料网络，说明渗流阈值附近电阻率突降的原因与复合工艺的影响。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 6.9,
+          "minutes": 65,
+          "prereqs": [
+            "离子交换树脂与吸水树脂"
+          ]
+        },
+        {
+          "chapter": "第7章 材料选用与改性",
+          "title": "高分子材料的选用与改性",
+          "summary": "能按使用温度、受力状态与介质条件筛选树脂品种，判断共混、填充与增强三种改性手段各自的取舍。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 7.5,
+          "minutes": 70,
+          "prereqs": [
+            "聚碳酸酯的韧性与应力开裂"
+          ]
+        }
+      ]
+    }
+  ]
+}

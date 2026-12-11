@@ -1,0 +1,871 @@
+{
+  "college": "金融与贸易学院",
+  "major": "金融工程",
+  "batch": 3,
+  "courses": [
+    {
+      "name": "金融风险管理",
+      "points": [
+        {
+          "chapter": "第1章 风险管理概述",
+          "title": "风险的分类与度量口径",
+          "summary": "能区分市场风险、信用风险与操作风险的三类边界，判断各类风险适用的度量口径、数据要求与管理归属。",
+          "importance": 3,
+          "difficulty": 1,
+          "weight": 6,
+          "minutes": 25,
+          "prereqs": []
+        },
+        {
+          "chapter": "第1章 风险管理概述",
+          "title": "风险管理的目标与组织架构",
+          "summary": "能说明风险偏好声明与业务扩张边界的对应关系，判断风控部门独立于业务条线报告的必要性与代价。",
+          "importance": 2,
+          "difficulty": 1,
+          "weight": 5,
+          "minutes": 30,
+          "prereqs": [
+            "风险的分类与度量口径"
+          ]
+        },
+        {
+          "chapter": "第1章 风险管理概述",
+          "title": "全面风险管理框架",
+          "summary": "能说清治理、战略与流程三者在框架中的分工，判断把风险管理嵌入业务决策环节的落地做法。",
+          "importance": 1,
+          "difficulty": 2,
+          "weight": 2.5,
+          "minutes": 60,
+          "prereqs": []
+        },
+        {
+          "chapter": "第2章 风险识别与度量",
+          "title": "波动率的估计方法",
+          "summary": "会用简单移动平均与指数加权移动平均估计波动率，判断参数选择对估计结果灵敏度的影响。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 6.1,
+          "minutes": 45,
+          "prereqs": [
+            "全面风险管理框架"
+          ]
+        },
+        {
+          "chapter": "第2章 风险识别与度量",
+          "title": "损失分布与分位数估计",
+          "summary": "能拟合收益率分布的尾部并计算分位数，判断正态假设低估极端损失的原因以及厚尾模型的改进途径。",
+          "importance": 2,
+          "difficulty": 3,
+          "weight": 5.5,
+          "minutes": 85,
+          "prereqs": [
+            "波动率的估计方法"
+          ]
+        },
+        {
+          "chapter": "第2章 风险识别与度量",
+          "title": "相关系数与尾部相依",
+          "summary": "会计算相关系数并说明其线性局限，判断市场极端下跌时相关性同步上升导致分散化失效的全过程。",
+          "importance": 2,
+          "difficulty": 3,
+          "weight": 5.5,
+          "minutes": 105,
+          "prereqs": [
+            "波动率的估计方法"
+          ]
+        },
+        {
+          "chapter": "第3章 在险价值与期望损失",
+          "title": "在险价值的三种计算方法",
+          "summary": "会用方差协方差法、历史模拟法与蒙特卡洛法计算在险价值，判断三种方法在假设、数据与计算量上的差异。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 6.1,
+          "minutes": 70,
+          "prereqs": [
+            "损失分布与分位数估计"
+          ]
+        },
+        {
+          "chapter": "第3章 在险价值与期望损失",
+          "title": "期望损失与在险价值的比较",
+          "summary": "能说明期望损失满足次可加性的原因，判断组合分散化时两种风险度量的不同表现与适用条件。",
+          "importance": 2,
+          "difficulty": 3,
+          "weight": 5.5,
+          "minutes": 85,
+          "prereqs": [
+            "在险价值的三种计算方法"
+          ]
+        },
+        {
+          "chapter": "第3章 在险价值与期望损失",
+          "title": "在险价值的回测与模型校验",
+          "summary": "会设计突破次数检验并统计例外数，判断模型高估或低估风险时回测结果呈现的偏差与处理。",
+          "importance": 2,
+          "difficulty": 3,
+          "weight": 5.5,
+          "minutes": 105,
+          "prereqs": [
+            "在险价值的三种计算方法"
+          ]
+        },
+        {
+          "chapter": "第4章 信用风险度量",
+          "title": "信用评级与违约迁移",
+          "summary": "能解释评级符号与迁移矩阵的含义，判断评级下调通过估值与资本占用两条路径对机构损益的传导。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 6.1,
+          "minutes": 45,
+          "prereqs": []
+        },
+        {
+          "chapter": "第4章 信用风险度量",
+          "title": "违约概率与违约损失率",
+          "summary": "能说明两者在预期损失公式中的乘积关系，判断回收率变化对信用风险敞口估计结果的影响。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5,
+          "minutes": 55,
+          "prereqs": [
+            "信用评级与违约迁移"
+          ]
+        },
+        {
+          "chapter": "第4章 信用风险度量",
+          "title": "集中度与信用组合损失",
+          "summary": "能识别行业与区域集中带来的相关性风险，判断组合分散化对尾部损失削减的有效程度与边界条件。",
+          "importance": 1,
+          "difficulty": 3,
+          "weight": 3,
+          "minutes": 105,
+          "prereqs": [
+            "违约概率与违约损失率"
+          ]
+        },
+        {
+          "chapter": "第5章 市场风险与流动性风险",
+          "title": "利率风险的缺口与久期分析",
+          "summary": "会计算重定价缺口与久期缺口，判断利率平行上移与曲线变形时两种方法给出的结论差异。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 6.1,
+          "minutes": 45,
+          "prereqs": [
+            "在险价值的回测与模型校验"
+          ]
+        },
+        {
+          "chapter": "第5章 市场风险与流动性风险",
+          "title": "流动性风险的两类指标",
+          "summary": "能区分融资流动性与资产流动性，判断流动性覆盖率与净稳定资金比率的适用期限与约束对象。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5,
+          "minutes": 55,
+          "prereqs": []
+        },
+        {
+          "chapter": "第5章 市场风险与流动性风险",
+          "title": "压力测试与情景设计",
+          "summary": "会构造历史情景与假设情景并传导至损益，判断情景严重程度选择与反向压力测试的作用。",
+          "importance": 2,
+          "difficulty": 3,
+          "weight": 5.5,
+          "minutes": 105,
+          "prereqs": [
+            "流动性风险的两类指标"
+          ]
+        },
+        {
+          "chapter": "第6章 操作风险与内部控制",
+          "title": "操作风险的计量方法",
+          "summary": "能比较基本指标法、标准法与高级计量法的差异，判断损失数据不足时计量结果的可信度。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5,
+          "minutes": 45,
+          "prereqs": []
+        },
+        {
+          "chapter": "第6章 操作风险与内部控制",
+          "title": "内部控制的三道防线",
+          "summary": "能说明业务部门、风控合规与内部审计的职责边界，判断岗位分离与授权审批的关键控制点。",
+          "importance": 1,
+          "difficulty": 2,
+          "weight": 2.5,
+          "minutes": 55,
+          "prereqs": [
+            "操作风险的计量方法"
+          ]
+        },
+        {
+          "chapter": "第7章 限额与监管资本",
+          "title": "风险限额体系与分解",
+          "summary": "能按产品、条线与交易台逐层分解限额，判断限额触发后的处置流程、超限报告路径与责任归属安排。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5,
+          "minutes": 60,
+          "prereqs": []
+        },
+        {
+          "chapter": "第7章 限额与监管资本",
+          "title": "经济资本与资本配置",
+          "summary": "能说明经济资本与监管资本的口径差异，判断经风险调整后收益指标用于绩效评价的逻辑。",
+          "importance": 1,
+          "difficulty": 3,
+          "weight": 3,
+          "minutes": 70,
+          "prereqs": [
+            "风险限额体系与分解"
+          ]
+        },
+        {
+          "chapter": "第7章 限额与监管资本",
+          "title": "监管资本框架与杠杆率",
+          "summary": "能说明资本充足率的分层要求与缓冲资本安排，判断杠杆率对资产负债表扩张的硬性约束作用。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 6.1,
+          "minutes": 85,
+          "prereqs": []
+        }
+      ]
+    },
+    {
+      "name": "证券投资学",
+      "points": [
+        {
+          "chapter": "第1章 证券与证券市场",
+          "title": "证券品种与收益风险特征",
+          "summary": "能比较股票、债券与基金的风险收益特征，判断不同投资者风险承受能力下的品种选择逻辑。",
+          "importance": 3,
+          "difficulty": 1,
+          "weight": 5.7,
+          "minutes": 25,
+          "prereqs": []
+        },
+        {
+          "chapter": "第1章 证券与证券市场",
+          "title": "发行制度与交易机制",
+          "summary": "能说明核准制与注册制的差别，判断竞价撮合、涨跌幅限制与做市机制对价格发现的影响。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5,
+          "minutes": 55,
+          "prereqs": [
+            "证券品种与收益风险特征"
+          ]
+        },
+        {
+          "chapter": "第1章 证券与证券市场",
+          "title": "股价指数的编制方法",
+          "summary": "会区分价格加权、市值加权与等权指数，判断成分股调整与除权处理对指数连续性的影响。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 2.5,
+          "minutes": 35,
+          "prereqs": []
+        },
+        {
+          "chapter": "第2章 股票估值",
+          "title": "股利贴现模型的三种形式",
+          "summary": "会用零增长、固定增长与两阶段模型估值，判断增长率与贴现率假设变化对估值结果的敏感性。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 5.8,
+          "minutes": 70,
+          "prereqs": []
+        },
+        {
+          "chapter": "第2章 股票估值",
+          "title": "相对估值与市盈率驱动",
+          "summary": "会用市盈率与市净率比较同业估值，判断盈利质量与成长性差异导致的估值倍数偏离原因。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5,
+          "minutes": 55,
+          "prereqs": [
+            "股利贴现模型的三种形式"
+          ]
+        },
+        {
+          "chapter": "第2章 股票估值",
+          "title": "自由现金流估值与终值假设",
+          "summary": "会测算企业自由现金流并折现估值，判断终值在总价值中占比过高时结论可靠性下降及可改进的替代做法。",
+          "importance": 2,
+          "difficulty": 3,
+          "weight": 5.5,
+          "minutes": 105,
+          "prereqs": [
+            "股利贴现模型的三种形式"
+          ]
+        },
+        {
+          "chapter": "第3章 债券投资分析",
+          "title": "债券定价与久期凸性",
+          "summary": "会用贴现法给债券定价并计算久期，判断利率变动幅度扩大时凸性调整项对价格估计的修正。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 5.8,
+          "minutes": 45,
+          "prereqs": []
+        },
+        {
+          "chapter": "第3章 债券投资分析",
+          "title": "收益率曲线与骑乘策略",
+          "summary": "能判断曲线形态与期限溢价的关系，说明骑乘策略在曲线陡峭与平坦两种情形下的收益差异。",
+          "importance": 2,
+          "difficulty": 3,
+          "weight": 5.5,
+          "minutes": 85,
+          "prereqs": [
+            "债券定价与久期凸性"
+          ]
+        },
+        {
+          "chapter": "第3章 债券投资分析",
+          "title": "信用利差与违约补偿",
+          "summary": "能把信用利差分解为违约补偿与流动性溢价两部分，判断经济下行期利差走阔反映的风险定价结构变化。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5,
+          "minutes": 60,
+          "prereqs": []
+        },
+        {
+          "chapter": "第4章 证券投资基金",
+          "title": "基金类型与费用结构",
+          "summary": "能区分开放式与封闭式、主动与被动产品，判断申购赎回费与管理费对长期净收益的侵蚀。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5,
+          "minutes": 45,
+          "prereqs": []
+        },
+        {
+          "chapter": "第4章 证券投资基金",
+          "title": "业绩评价的风险调整指标",
+          "summary": "会用夏普比率、特雷诺比率与信息比率评价组合，判断不同基准选择下排名结论的可比性。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 5.8,
+          "minutes": 85,
+          "prereqs": [
+            "基金类型与费用结构"
+          ]
+        },
+        {
+          "chapter": "第4章 证券投资基金",
+          "title": "主动管理的超额收益来源",
+          "summary": "能说明选股与择时对超额收益的贡献分解方法，判断管理规模扩大对超额收益持续性与换手能力的挤压。",
+          "importance": 1,
+          "difficulty": 2,
+          "weight": 2.5,
+          "minutes": 60,
+          "prereqs": [
+            "业绩评价的风险调整指标"
+          ]
+        },
+        {
+          "chapter": "第5章 组合理论与有效市场",
+          "title": "马科维茨有效前沿",
+          "summary": "会由资产期望收益与协方差矩阵构造有效前沿，判断无风险资产引入后前沿变为直线的条件。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 5.8,
+          "minutes": 70,
+          "prereqs": []
+        },
+        {
+          "chapter": "第5章 组合理论与有效市场",
+          "title": "最优资本配置与分离定理",
+          "summary": "会用资本市场线确定最优风险组合，判断投资者风险偏好差异只影响无风险资产配置比例的原因。",
+          "importance": 2,
+          "difficulty": 3,
+          "weight": 5.5,
+          "minutes": 85,
+          "prereqs": [
+            "马科维茨有效前沿"
+          ]
+        },
+        {
+          "chapter": "第5章 组合理论与有效市场",
+          "title": "有效市场假说与异常现象",
+          "summary": "能说明弱式、半强式与强式三种有效形式的检验含义，判断动量与反转等异常现象对有效性提出的挑战。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5,
+          "minutes": 60,
+          "prereqs": [
+            "马科维茨有效前沿"
+          ]
+        },
+        {
+          "chapter": "第6章 投资分析与行为金融",
+          "title": "自上而下的分析框架",
+          "summary": "能按宏观环境、行业景气与公司质地把标的逐层筛选，判断行业判断失误对个股选择结论的传导与放大。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 5.8,
+          "minutes": 45,
+          "prereqs": []
+        },
+        {
+          "chapter": "第6章 投资分析与行为金融",
+          "title": "行为偏差与市场反应",
+          "summary": "能识别过度自信、锚定与处置效应，判断这些偏差如何造成价格对信息的反应不足或过度。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5,
+          "minutes": 55,
+          "prereqs": [
+            "自上而下的分析框架"
+          ]
+        },
+        {
+          "chapter": "第7章 量化选股与组合风控",
+          "title": "因子构建与择时信号",
+          "summary": "会把基本面与技术指标转化为可检验信号，判断信号标准化方式对分组收益单调性的影响。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 5.8,
+          "minutes": 105,
+          "prereqs": []
+        },
+        {
+          "chapter": "第7章 量化选股与组合风控",
+          "title": "交易成本与策略容量",
+          "summary": "能测算佣金、冲击成本与滑点对净收益的侵蚀幅度，判断换手率提高时策略容量收缩的机制与估算办法。",
+          "importance": 1,
+          "difficulty": 2,
+          "weight": 2.5,
+          "minutes": 45,
+          "prereqs": [
+            "因子构建与择时信号"
+          ]
+        },
+        {
+          "chapter": "第7章 量化选股与组合风控",
+          "title": "风险预算与行业中性",
+          "summary": "会在行业中性与风格中性约束下配置权重，判断约束收紧对跟踪误差与超额收益的替代关系。",
+          "importance": 2,
+          "difficulty": 3,
+          "weight": 5.5,
+          "minutes": 85,
+          "prereqs": [
+            "因子构建与择时信号"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "金融计量学",
+      "points": [
+        {
+          "chapter": "第1章 计量经济学基础",
+          "title": "随机变量与分布假设",
+          "summary": "能说明独立同分布假设的含义，判断样本分布偏离正态时最小二乘估计量性质的受影响程度。",
+          "importance": 2,
+          "difficulty": 1,
+          "weight": 5,
+          "minutes": 25,
+          "prereqs": []
+        },
+        {
+          "chapter": "第1章 计量经济学基础",
+          "title": "假设检验的两类错误",
+          "summary": "能判断原假设设定方向对两类错误概率的影响，说明显著性水平与检验功效之间的权衡取舍。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 7.7,
+          "minutes": 55,
+          "prereqs": [
+            "随机变量与分布假设"
+          ]
+        },
+        {
+          "chapter": "第1章 计量经济学基础",
+          "title": "平稳性检验与白噪声性质",
+          "summary": "能判断序列是否存在趋势与季节成分，说明非平稳序列直接回归产生伪相关的机制与后果。",
+          "importance": 2,
+          "difficulty": 3,
+          "weight": 5.5,
+          "minutes": 105,
+          "prereqs": []
+        },
+        {
+          "chapter": "第2章 时间序列模型",
+          "title": "自回归模型的估计与定阶",
+          "summary": "会用偏自相关函数与信息准则确定滞后阶数，判断阶数过高或过低对预测误差方差的代价。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 7.7,
+          "minutes": 70,
+          "prereqs": [
+            "平稳性检验与白噪声性质"
+          ]
+        },
+        {
+          "chapter": "第2章 时间序列模型",
+          "title": "移动平均与ARMA建模",
+          "summary": "能识别移动平均过程的自相关截尾特征，判断ARMA模型在拟合金融收益率序列时的适用边界。",
+          "importance": 2,
+          "difficulty": 3,
+          "weight": 5.5,
+          "minutes": 85,
+          "prereqs": [
+            "自回归模型的估计与定阶"
+          ]
+        },
+        {
+          "chapter": "第2章 时间序列模型",
+          "title": "单位根检验与协整",
+          "summary": "会用增广迪基富勒检验判断单位根，判断差分与协整两种处理非平稳序列路径的适用条件。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 7.7,
+          "minutes": 105,
+          "prereqs": [
+            "平稳性检验与白噪声性质"
+          ]
+        },
+        {
+          "chapter": "第3章 波动率建模",
+          "title": "ARCH与GARCH模型",
+          "summary": "能估计条件方差方程并解释各参数含义，判断波动率聚集现象对常数方差假设的违背程度与检验办法。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 7.8,
+          "minutes": 70,
+          "prereqs": [
+            "单位根检验与协整"
+          ]
+        },
+        {
+          "chapter": "第3章 波动率建模",
+          "title": "杠杆效应与非对称模型",
+          "summary": "能说明负向冲击引起波动上升幅度更大的非对称性，判断加入非对称项后模型拟合与预测精度的改进。",
+          "importance": 2,
+          "difficulty": 3,
+          "weight": 5.5,
+          "minutes": 85,
+          "prereqs": [
+            "ARCH与GARCH模型"
+          ]
+        },
+        {
+          "chapter": "第3章 波动率建模",
+          "title": "波动率预测的评价",
+          "summary": "会用均方误差与损失函数比较预测精度，判断样本外检验与样本内拟合结论不一致的原因。",
+          "importance": 1,
+          "difficulty": 2,
+          "weight": 2.5,
+          "minutes": 60,
+          "prereqs": [
+            "ARCH与GARCH模型"
+          ]
+        },
+        {
+          "chapter": "第4章 多变量时间序列",
+          "title": "向量自回归与脉冲响应",
+          "summary": "能估计向量自回归模型并做脉冲响应分析，判断变量排序与正交化方式对冲击传导结果的实质性影响。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 7.8,
+          "minutes": 70,
+          "prereqs": [
+            "ARCH与GARCH模型"
+          ]
+        },
+        {
+          "chapter": "第4章 多变量时间序列",
+          "title": "格兰杰因果检验的含义",
+          "summary": "能说明检验的实质是预测力而非因果机制，判断滞后阶数与样本区间调整改变检验结论的可能性。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5,
+          "minutes": 55,
+          "prereqs": [
+            "向量自回归与脉冲响应"
+          ]
+        },
+        {
+          "chapter": "第4章 多变量时间序列",
+          "title": "误差修正模型的设定",
+          "summary": "能由协整关系导出误差修正项，判断短期偏离向长期均衡回归的速度参数含义与解释方式。",
+          "importance": 2,
+          "difficulty": 3,
+          "weight": 5.5,
+          "minutes": 105,
+          "prereqs": [
+            "单位根检验与协整"
+          ]
+        },
+        {
+          "chapter": "第5章 横截面与面板数据",
+          "title": "工具变量与两阶段最小二乘",
+          "summary": "能判断内生性的三类来源并选出合格工具变量，说明弱工具变量对估计量偏误、标准误与推断的影响。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 7.8,
+          "minutes": 70,
+          "prereqs": []
+        },
+        {
+          "chapter": "第5章 横截面与面板数据",
+          "title": "面板固定效应与随机效应",
+          "summary": "会用豪斯曼检验在两种模型间做出选择，判断不可观测个体效应与解释变量相关时估计量的一致性。",
+          "importance": 2,
+          "difficulty": 3,
+          "weight": 5.5,
+          "minutes": 85,
+          "prereqs": [
+            "工具变量与两阶段最小二乘"
+          ]
+        },
+        {
+          "chapter": "第5章 横截面与面板数据",
+          "title": "异方差与稳健标准误",
+          "summary": "能识别残差方差不齐的情形，判断聚类调整对面板回归系数显著性的修正幅度与适用层级。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5,
+          "minutes": 60,
+          "prereqs": [
+            "面板固定效应与随机效应"
+          ]
+        },
+        {
+          "chapter": "第6章 金融计量的专题应用",
+          "title": "事件研究法的窗口设定",
+          "summary": "会设定估计窗与事件窗并计算累计超额收益，判断窗口重叠、信息泄漏与同期事件对检验结论的干扰。",
+          "importance": 2,
+          "difficulty": 3,
+          "weight": 5.5,
+          "minutes": 70,
+          "prereqs": []
+        },
+        {
+          "chapter": "第6章 金融计量的专题应用",
+          "title": "二元选择模型的应用",
+          "summary": "能解释逻辑回归连接函数的含义并估算违约概率，判断样本类别不平衡与阈值选择对分类结果的影响。",
+          "importance": 1,
+          "difficulty": 3,
+          "weight": 3,
+          "minutes": 85,
+          "prereqs": [
+            "事件研究法的窗口设定"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "量化金融与人工智能",
+      "points": [
+        {
+          "chapter": "第1章 量化投研流程",
+          "title": "量化策略的研发流程",
+          "summary": "能说明从假设提出到实盘上线的完整环节，判断研究环节与生产环境结果不一致的常见原因。",
+          "importance": 3,
+          "difficulty": 1,
+          "weight": 7.5,
+          "minutes": 25,
+          "prereqs": []
+        },
+        {
+          "chapter": "第1章 量化投研流程",
+          "title": "数据清洗与复权处理",
+          "summary": "会处理缺失值、停牌与除权除息情形，判断前复权与后复权选择对历史收益率序列连续性的影响。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5,
+          "minutes": 55,
+          "prereqs": [
+            "量化策略的研发流程"
+          ]
+        },
+        {
+          "chapter": "第1章 量化投研流程",
+          "title": "前视偏差与幸存者偏差",
+          "summary": "能识别用未来信息构造特征的情形，判断退市样本缺失导致回测收益被系统性高估的机制。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 7.5,
+          "minutes": 60,
+          "prereqs": [
+            "数据清洗与复权处理"
+          ]
+        },
+        {
+          "chapter": "第2章 因子与特征工程",
+          "title": "因子构建与标准化",
+          "summary": "会把原始指标转化为可比因子并完成去极值与标准化，判断处理方式差异对分组收益单调性的影响。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 7.6,
+          "minutes": 45,
+          "prereqs": [
+            "前视偏差与幸存者偏差"
+          ]
+        },
+        {
+          "chapter": "第2章 因子与特征工程",
+          "title": "单因子检验与信息系数",
+          "summary": "会计算信息系数、分组收益与换手率，判断信息系数稳定性不足时因子在样本外出现失效的可能原因。",
+          "importance": 2,
+          "difficulty": 3,
+          "weight": 5.5,
+          "minutes": 85,
+          "prereqs": [
+            "因子构建与标准化"
+          ]
+        },
+        {
+          "chapter": "第2章 因子与特征工程",
+          "title": "多因子合成与正交化",
+          "summary": "会用回归与主成分方法合成因子，判断正交化后因子解释力下降与共线性缓解的权衡取舍。",
+          "importance": 2,
+          "difficulty": 3,
+          "weight": 5.5,
+          "minutes": 105,
+          "prereqs": [
+            "单因子检验与信息系数"
+          ]
+        },
+        {
+          "chapter": "第3章 机器学习建模",
+          "title": "监督学习在收益预测中的应用",
+          "summary": "能区分分类与回归任务的建模目标，判断标签构造方式对模型预测方向与评价指标的影响。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 7.6,
+          "minutes": 70,
+          "prereqs": [
+            "多因子合成与正交化"
+          ]
+        },
+        {
+          "chapter": "第3章 机器学习建模",
+          "title": "树模型与特征重要性",
+          "summary": "能说明集成树模型的分裂准则与剪枝逻辑，判断特征重要性排序在小样本与强共线下失真的具体原因。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5,
+          "minutes": 55,
+          "prereqs": [
+            "监督学习在收益预测中的应用"
+          ]
+        },
+        {
+          "chapter": "第3章 机器学习建模",
+          "title": "时间序列交叉验证",
+          "summary": "会按时间顺序切分训练与验证集，判断随机打乱切分造成验证结果乐观偏差的机制与修正。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 7.6,
+          "minutes": 105,
+          "prereqs": [
+            "监督学习在收益预测中的应用"
+          ]
+        },
+        {
+          "chapter": "第4章 深度学习与另类数据",
+          "title": "循环网络与时序建模",
+          "summary": "能说明循环结构对序列依赖关系的建模优势，判断长序列训练中梯度消失对中长期预测能力的限制。",
+          "importance": 2,
+          "difficulty": 3,
+          "weight": 5.5,
+          "minutes": 70,
+          "prereqs": [
+            "时间序列交叉验证"
+          ]
+        },
+        {
+          "chapter": "第4章 深度学习与另类数据",
+          "title": "过拟合控制与正则化",
+          "summary": "会用早停、权重衰减与丢弃法抑制过拟合，判断训练损失持续下降而验证损失上升的处置。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5,
+          "minutes": 55,
+          "prereqs": [
+            "循环网络与时序建模"
+          ]
+        },
+        {
+          "chapter": "第4章 深度学习与另类数据",
+          "title": "文本情绪与另类数据",
+          "summary": "能把新闻与研报转化为情绪指标，判断数据来源变更与抓取口径调整对因子可比性的破坏。",
+          "importance": 1,
+          "difficulty": 2,
+          "weight": 2.5,
+          "minutes": 60,
+          "prereqs": [
+            "数据清洗与复权处理"
+          ]
+        },
+        {
+          "chapter": "第5章 组合优化与交易执行",
+          "title": "组合优化与均值方差改进",
+          "summary": "会在约束下求解最优权重并加正则项，判断协方差矩阵估计误差导致权重极端的修正思路。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 7.6,
+          "minutes": 70,
+          "prereqs": [
+            "时间序列交叉验证"
+          ]
+        },
+        {
+          "chapter": "第5章 组合优化与交易执行",
+          "title": "目标仓位与交易成本建模",
+          "summary": "能按信号强度映射目标仓位并计入成本，判断换手约束放松后净收益先升后降的拐点成因。",
+          "importance": 2,
+          "difficulty": 3,
+          "weight": 5.5,
+          "minutes": 85,
+          "prereqs": [
+            "组合优化与均值方差改进"
+          ]
+        },
+        {
+          "chapter": "第5章 组合优化与交易执行",
+          "title": "回测系统与绩效归因",
+          "summary": "会搭建含撮合与费用的回测框架，判断归因结果中风格暴露与选股能力各自贡献的拆分方式。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 7.6,
+          "minutes": 105,
+          "prereqs": [
+            "目标仓位与交易成本建模"
+          ]
+        },
+        {
+          "chapter": "第6章 模型风险与策略治理",
+          "title": "模型风险与可解释性",
+          "summary": "能列出模型假设失效与数据漂移的主要来源，判断黑箱模型上线前需要补充的监控指标与解释手段。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5,
+          "minutes": 45,
+          "prereqs": []
+        },
+        {
+          "chapter": "第6章 模型风险与策略治理",
+          "title": "策略衰减与容量评估",
+          "summary": "能判断因子拥挤导致的超额收益衰减，说明容量测算中冲击成本与持仓集中度的约束作用。",
+          "importance": 1,
+          "difficulty": 2,
+          "weight": 2.5,
+          "minutes": 55,
+          "prereqs": [
+            "模型风险与可解释性"
+          ]
+        }
+      ]
+    }
+  ]
+}

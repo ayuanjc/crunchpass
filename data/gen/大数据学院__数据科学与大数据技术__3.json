@@ -1,0 +1,212 @@
+{
+  "college": "大数据学院",
+  "major": "数据科学与大数据技术",
+  "batch": 3,
+  "courses": [
+    {
+      "name": "数据工程",
+      "points": [
+        {
+          "chapter": "第1章 数据工程概述",
+          "title": "数据工程与数据科学的职责分工",
+          "summary": "能说明数据工程在采集、加工与供应环节承担的职责，判断某需求应由建模分析还是管道建设解决。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 3.6,
+          "minutes": 25,
+          "prereqs": []
+        },
+        {
+          "chapter": "第1章 数据工程概述",
+          "title": "数据管道的端到端流程",
+          "summary": "能按数据源、采集、加工、存储到服务顺序描述管道，指出现有链路中缺失环节与单点故障的位置。",
+          "importance": 2,
+          "difficulty": 1,
+          "weight": 5.6,
+          "minutes": 35,
+          "prereqs": []
+        },
+        {
+          "chapter": "第2章 数据建模与存储设计",
+          "title": "概念模型与逻辑模型设计",
+          "summary": "能从业务实体与关系画出概念模型，再转换为带主外键与约束的逻辑模型并说明字段类型的选择依据。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5.6,
+          "minutes": 45,
+          "prereqs": []
+        },
+        {
+          "chapter": "第2章 数据建模与存储设计",
+          "title": "维度建模的星型与雪花模型",
+          "summary": "能按事实表与维度表组织星型结构，比较星型与雪花模型在连接层数、数据冗余与查询效率上的差别。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 6.8,
+          "minutes": 50,
+          "prereqs": [
+            "概念模型与逻辑模型设计"
+          ]
+        },
+        {
+          "chapter": "第2章 数据建模与存储设计",
+          "title": "事实表与维度表的粒度选择",
+          "summary": "能按业务事件确定事实表的最小粒度，判断粒度与可回答问题的对应关系以及上卷聚合时的口径变化。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 6.1,
+          "minutes": 55,
+          "prereqs": [
+            "维度建模的星型与雪花模型"
+          ]
+        },
+        {
+          "chapter": "第2章 数据建模与存储设计",
+          "title": "缓慢变化维的三种处理方式",
+          "summary": "能对维度属性变化选择类型一覆盖、类型二加版本行或类型三加列的做法，说明历史追溯能力的差别。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 6.1,
+          "minutes": 60,
+          "prereqs": [
+            "事实表与维度表的粒度选择"
+          ]
+        },
+        {
+          "chapter": "第3章 数据采集与集成",
+          "title": "批量抽取与增量抽取策略",
+          "summary": "能用时间戳、自增主键与拉链表实现增量抽取，判断全量重抽与增量合并各自适用的表规模与场景。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 6.1,
+          "minutes": 50,
+          "prereqs": []
+        },
+        {
+          "chapter": "第3章 数据采集与集成",
+          "title": "变更数据捕获的实现方式",
+          "summary": "能区分基于日志、基于触发器与基于快照比对的捕获方式，判断各类做法对源库负载与同步延迟的影响。",
+          "importance": 2,
+          "difficulty": 3,
+          "weight": 5.6,
+          "minutes": 55,
+          "prereqs": [
+            "批量抽取与增量抽取策略"
+          ]
+        },
+        {
+          "chapter": "第3章 数据采集与集成",
+          "title": "消息队列与接口数据的接入",
+          "summary": "能按生产者、主题与消费者的关系设计接入链路，说明分区顺序、重复投递与积压对下游数据的影响。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5.1,
+          "minutes": 45,
+          "prereqs": []
+        },
+        {
+          "chapter": "第4章 数据质量管理",
+          "title": "数据质量校验规则设计",
+          "summary": "能为字段写出非空、唯一、值域与跨表一致性规则，判断规则过严造成误报与过松造成漏检的边界。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 6.1,
+          "minutes": 50,
+          "prereqs": []
+        },
+        {
+          "chapter": "第4章 数据质量管理",
+          "title": "数据质量监控与异常告警",
+          "summary": "能设定质量指标的基线与波动阈值并配置告警，说明告警风暴与静默漏报分别应由何种策略处理。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5.1,
+          "minutes": 45,
+          "prereqs": [
+            "数据质量校验规则设计"
+          ]
+        },
+        {
+          "chapter": "第5章 批处理管道编排",
+          "title": "任务依赖与调度编排",
+          "summary": "能按上游产出表建立任务依赖有向图，判断循环依赖与跨周期依赖在调度中的表现与修复方式。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 6.1,
+          "minutes": 50,
+          "prereqs": [
+            "数据管道的端到端流程"
+          ]
+        },
+        {
+          "chapter": "第5章 批处理管道编排",
+          "title": "幂等设计与失败重跑",
+          "summary": "能按分区覆盖或主键去重设计可重跑的写入，说明部分成功任务重跑后产生重复数据的成因。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 6.6,
+          "minutes": 60,
+          "prereqs": [
+            "任务依赖与调度编排"
+          ]
+        },
+        {
+          "chapter": "第6章 实时数据管道",
+          "title": "流式接入与消息缓冲",
+          "summary": "能说明流式接入中用缓冲层削峰的作用，判断消费滞后与背压出现时应调整并行度还是批大小。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5.1,
+          "minutes": 45,
+          "prereqs": [
+            "消息队列与接口数据的接入"
+          ]
+        },
+        {
+          "chapter": "第6章 实时数据管道",
+          "title": "窗口计算与状态管理",
+          "summary": "能区分滚动、滑动与会话窗口的切分方式，说明有状态计算的状态大小与水位线设置之间的关系。",
+          "importance": 2,
+          "difficulty": 3,
+          "weight": 5.6,
+          "minutes": 55,
+          "prereqs": [
+            "流式接入与消息缓冲"
+          ]
+        },
+        {
+          "chapter": "第7章 数据仓库与数据湖",
+          "title": "数仓分层与宽表构建",
+          "summary": "能按贴源、明细、汇总与应用层归位表，说明宽表冗余对查询加速与口径一致性带来的双重影响。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 6.1,
+          "minutes": 50,
+          "prereqs": [
+            "缓慢变化维的三种处理方式"
+          ]
+        },
+        {
+          "chapter": "第7章 数据仓库与数据湖",
+          "title": "数据湖与湖仓一体的取舍",
+          "summary": "能比较数据湖的原始存储与湖仓一体在事务、模式演化上的差别，判断哪类分析负载更适合哪种形态。",
+          "importance": 1,
+          "difficulty": 2,
+          "weight": 4.6,
+          "minutes": 40,
+          "prereqs": []
+        },
+        {
+          "chapter": "第8章 数据服务与治理",
+          "title": "数据权限与脱敏策略",
+          "summary": "能按行列级权限与脱敏规则控制访问，说明脱敏后仍可关联的标识字段为何需要额外的替换处理。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 4.1,
+          "minutes": 30,
+          "prereqs": []
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,893 @@
+{
+  "college": "生命科学学院",
+  "major": "制药工程",
+  "batch": 1,
+  "courses": [
+    {
+      "name": "有机化学",
+      "points": [
+        {
+          "chapter": "第1章 有机化合物的结构与官能团",
+          "title": "共价键极性与诱导效应判断",
+          "summary": "能根据电负性差与杂化方式判断键的极性和分子极性，并说明诱导效应沿碳链传递的方向与强弱变化。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 4.5,
+          "minutes": 50,
+          "prereqs": []
+        },
+        {
+          "chapter": "第1章 有机化合物的结构与官能团",
+          "title": "官能团与化合物类别对应",
+          "summary": "能由结构式写出官能团名称并归入相应类别，反过来由类别列出特征官能团，用于读题时快速识别反应类型。",
+          "importance": 2,
+          "difficulty": 1,
+          "weight": 4,
+          "minutes": 30,
+          "prereqs": []
+        },
+        {
+          "chapter": "第2章 烷烃与环烷烃",
+          "title": "烷烃构象的纽曼投影分析",
+          "summary": "能画出乙烷与丁烷的纽曼投影式，比较对位交叉、邻位交叉与全重叠构象的能量高低并说明判断依据。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5,
+          "minutes": 55,
+          "prereqs": [
+            "共价键极性与诱导效应判断"
+          ]
+        },
+        {
+          "chapter": "第2章 烷烃与环烷烃",
+          "title": "自由基取代的链式机理",
+          "summary": "能写出卤代烷烃自由基取代的引发、增长与终止三步机理，判断取代位置的选择性并说明光照与温度的作用。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 6.5,
+          "minutes": 85,
+          "prereqs": [
+            "烷烃构象的纽曼投影分析"
+          ]
+        },
+        {
+          "chapter": "第2章 烷烃与环烷烃",
+          "title": "环烷烃张力与开环判断",
+          "summary": "能比较小环与普通环的角张力大小，判断环丙烷、环丁烷在催化加氢与开环加成中的行为差异及其原因。",
+          "importance": 1,
+          "difficulty": 2,
+          "weight": 3,
+          "minutes": 40,
+          "prereqs": []
+        },
+        {
+          "chapter": "第3章 烯烃与炔烃",
+          "title": "烯烃亲电加成机理辨析",
+          "summary": "能写出烯烃与卤素、卤化氢加成的两步机理，区分是否经过碳正离子中间体，并解释产物的立体化学结果。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 6.5,
+          "minutes": 85,
+          "prereqs": []
+        },
+        {
+          "chapter": "第3章 烯烃与炔烃",
+          "title": "马氏规则与过氧化物效应",
+          "summary": "能判断不对称烯烃加成的主产物，说明过氧化物存在下溴化氢发生反马氏加成的原因并写出相应的自由基链机理。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 6.5,
+          "minutes": 80,
+          "prereqs": [
+            "烯烃亲电加成机理辨析"
+          ]
+        },
+        {
+          "chapter": "第3章 烯烃与炔烃",
+          "title": "炔烃加成与末端炔鉴别",
+          "summary": "能说明炔烃加成的阶段性与立体选择性，会用银氨或亚铜氨试剂鉴别末端炔，并比较其酸性与水、醇的强弱。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 4.5,
+          "minutes": 55,
+          "prereqs": []
+        },
+        {
+          "chapter": "第3章 烯烃与炔烃",
+          "title": "共轭二烯的加成取向",
+          "summary": "能区分共轭二烯的1,2-加成与1,4-加成产物，用共振式说明动力学控制与热力学控制在不同温度下的取舍。",
+          "importance": 2,
+          "difficulty": 3,
+          "weight": 5,
+          "minutes": 70,
+          "prereqs": [
+            "烯烃亲电加成机理辨析"
+          ]
+        },
+        {
+          "chapter": "第4章 芳香烃",
+          "title": "休克尔规则与芳香性判断",
+          "summary": "能数出环状共轭体系的π电子数，按休克尔规则判断芳香性、反芳香性与非芳香性，并解释常见环状离子的情况。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 6.5,
+          "minutes": 85,
+          "prereqs": []
+        },
+        {
+          "chapter": "第4章 芳香烃",
+          "title": "苯环亲电取代定位效应",
+          "summary": "能按取代基的给电子或吸电子性质判断邻对位与间位定位，预测二取代苯的主产物并比较反应活性的高低。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 6,
+          "minutes": 65,
+          "prereqs": [
+            "休克尔规则与芳香性判断"
+          ]
+        },
+        {
+          "chapter": "第5章 卤代烃",
+          "title": "亲核取代SN1与SN2判别",
+          "summary": "能从底物结构、亲核试剂、溶剂与离去基团四方面判断反应走SN1还是SN2，并预测构型翻转或外消旋的结果。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 6,
+          "minutes": 80,
+          "prereqs": []
+        },
+        {
+          "chapter": "第5章 卤代烃",
+          "title": "消除反应取向与取代竞争",
+          "summary": "能判断消除反应的主产物是否遵循扎伊采夫取向，说明强碱、高温与位阻对消除和取代比例的调节作用。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5,
+          "minutes": 60,
+          "prereqs": [
+            "亲核取代SN1与SN2判别"
+          ]
+        },
+        {
+          "chapter": "第6章 醇、酚、醚",
+          "title": "醇的脱水与氧化产物判断",
+          "summary": "能按伯醇、仲醇、叔醇判断脱水难易与重排可能，写出不同氧化剂作用下醇被氧化到醛、酮或羧酸的产物。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5,
+          "minutes": 55,
+          "prereqs": []
+        },
+        {
+          "chapter": "第6章 醇、酚、醚",
+          "title": "酚的酸性比较与显色反应",
+          "summary": "能比较苯酚与取代酚的酸性强弱并说明取代基位置的影响，会用三氯化铁显色判断酚羟基是否存在。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 3,
+          "minutes": 30,
+          "prereqs": []
+        },
+        {
+          "chapter": "第6章 醇、酚、醚",
+          "title": "醚的过氧化物与裂解判断",
+          "summary": "能说明醚久置生成过氧化物的原因与检验方法，判断醚在强酸条件下按碳正离子稳定性发生的裂解方向。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 2,
+          "minutes": 25,
+          "prereqs": []
+        },
+        {
+          "chapter": "第7章 醛、酮、醌",
+          "title": "羰基亲核加成活性比较",
+          "summary": "能比较醛、酮与不同羰基化合物对亲核试剂的加成活性，用电子效应与空间效应解释活性顺序的成因。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5,
+          "minutes": 50,
+          "prereqs": []
+        },
+        {
+          "chapter": "第7章 醛、酮、醌",
+          "title": "碘仿反应与羰基鉴别",
+          "summary": "能判断哪些结构可以发生碘仿反应，会用托伦试剂、斐林试剂与希夫试剂区分醛、酮和还原性糖。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 3,
+          "minutes": 30,
+          "prereqs": []
+        },
+        {
+          "chapter": "第8章 羧酸及其衍生物",
+          "title": "羧酸衍生物水解活性比较",
+          "summary": "能按离去基团能力排列酰卤、酸酐、酯与酰胺的水解活性顺序，并判断氨解与醇解反应的主产物。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 4.5,
+          "minutes": 50,
+          "prereqs": [
+            "羰基亲核加成活性比较"
+          ]
+        },
+        {
+          "chapter": "第9章 含氮化合物",
+          "title": "胺的碱性与重氮盐偶联",
+          "summary": "能比较脂肪胺、芳香胺与氨的碱性强弱，说明重氮盐制备的条件与偶联反应在药物合成中的用处。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 4.5,
+          "minutes": 55,
+          "prereqs": []
+        },
+        {
+          "chapter": "第10章 杂环化合物与波谱解析",
+          "title": "红外与核磁谱图的判读",
+          "summary": "能由红外特征吸收峰判断羰基、羟基与氨基的存在，用核磁氢谱的化学位移、积分与裂分推断结构片段。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 4,
+          "minutes": 60,
+          "prereqs": []
+        }
+      ]
+    },
+    {
+      "name": "物理化学",
+      "points": [
+        {
+          "chapter": "第1章 气体的pVT关系",
+          "title": "理想气体状态方程的应用",
+          "summary": "能对混合气体使用分压与分体积关系求组成，并判断真实气体在高压低温下偏离理想行为的方向。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 4.6,
+          "minutes": 50,
+          "prereqs": []
+        },
+        {
+          "chapter": "第1章 气体的pVT关系",
+          "title": "临界温度与液化条件判断",
+          "summary": "能由临界温度与临界压力判断气体能否仅靠加压液化，说明饱和蒸气压随温度升高而增大的趋势。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 2.7,
+          "minutes": 25,
+          "prereqs": []
+        },
+        {
+          "chapter": "第2章 热力学第一定律",
+          "title": "热力学能功与热的符号约定",
+          "summary": "能按体系吸热放热与体积变化判断Q、W与ΔU的正负，区分可逆膨胀与恒外压膨胀所做体积功的大小。",
+          "importance": 2,
+          "difficulty": 1,
+          "weight": 4.1,
+          "minutes": 35,
+          "prereqs": []
+        },
+        {
+          "chapter": "第2章 热力学第一定律",
+          "title": "焓与等压热的计算应用",
+          "summary": "能用生成焓与燃烧焓计算反应的等压热效应，说明焓变与内能变在凝聚相反应与气相反应中的差别。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5,
+          "minutes": 55,
+          "prereqs": [
+            "热力学能功与热的符号约定"
+          ]
+        },
+        {
+          "chapter": "第2章 热力学第一定律",
+          "title": "盖斯定律与反应热组合计算",
+          "summary": "能把多个已知反应热组合成目标反应并求其热效应，判断循环设计是否闭合、相态标注是否一致。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5.5,
+          "minutes": 60,
+          "prereqs": [
+            "焓与等压热的计算应用"
+          ]
+        },
+        {
+          "chapter": "第3章 热力学第二定律",
+          "title": "熵变计算与熵增原理判断",
+          "summary": "能计算理想气体等温膨胀、相变与变温过程的熵变，用体系与环境熵变之和判断过程能否自发进行。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 7,
+          "minutes": 85,
+          "prereqs": []
+        },
+        {
+          "chapter": "第3章 热力学第二定律",
+          "title": "吉布斯自由能判据的应用",
+          "summary": "能用ΔG判断等温等压下过程的方向与限度，说明升温后ΔG符号改变、反应自发方向发生逆转的条件。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 6.4,
+          "minutes": 65,
+          "prereqs": [
+            "熵变计算与熵增原理判断"
+          ]
+        },
+        {
+          "chapter": "第3章 热力学第二定律",
+          "title": "热力学基本方程与麦克斯韦关系",
+          "summary": "能由四个热力学基本方程推出麦克斯韦关系式，把难以测定的偏导数替换为可测的pVT量与熵变。",
+          "importance": 2,
+          "difficulty": 3,
+          "weight": 5,
+          "minutes": 75,
+          "prereqs": []
+        },
+        {
+          "chapter": "第4章 多组分系统与相平衡",
+          "title": "拉乌尔定律与亨利定律应用",
+          "summary": "能区分溶剂与溶质分别适用的拉乌尔定律和亨利定律，计算理想溶液上方各组分的蒸气分压与气相组成。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5,
+          "minutes": 55,
+          "prereqs": []
+        },
+        {
+          "chapter": "第4章 多组分系统与相平衡",
+          "title": "相律计算与相图分析",
+          "summary": "能用相律确定系统的自由度，依据单组分相图判断三相点与临界点处的相态变化和恒压加热的过程步序。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 6.4,
+          "minutes": 80,
+          "prereqs": [
+            "拉乌尔定律与亨利定律应用"
+          ]
+        },
+        {
+          "chapter": "第5章 化学平衡",
+          "title": "标准平衡常数与反应商判断",
+          "summary": "能写出标准平衡常数表达式并正确处理纯固体与纯液体，用反应商与K的比较判断反应的移动方向。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 5.9,
+          "minutes": 60,
+          "prereqs": []
+        },
+        {
+          "chapter": "第5章 化学平衡",
+          "title": "温度对平衡常数的影响估算",
+          "summary": "能由范特霍夫方程判断吸热与放热反应升温时平衡常数的变化方向，并作简单的定量估算。",
+          "importance": 2,
+          "difficulty": 3,
+          "weight": 5,
+          "minutes": 70,
+          "prereqs": [
+            "标准平衡常数与反应商判断"
+          ]
+        },
+        {
+          "chapter": "第6章 电化学",
+          "title": "电导率与摩尔电导率换算",
+          "summary": "能换算电导率、摩尔电导率与浓度之间的关系，说明弱电解质摩尔电导率随稀释而增大的原因。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 4.6,
+          "minutes": 50,
+          "prereqs": []
+        },
+        {
+          "chapter": "第6章 电化学",
+          "title": "可逆电池电动势与能斯特方程",
+          "summary": "能写出电池图式与电极反应，用能斯特方程计算不同浓度下的电动势，并由电动势求反应的ΔG与平衡常数。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 6.4,
+          "minutes": 80,
+          "prereqs": []
+        },
+        {
+          "chapter": "第6章 电化学",
+          "title": "电极极化与电解产物判断",
+          "summary": "能比较阴极与阳极上各离子放电的先后顺序，说明超电势与浓差极化对电解产物和分解电压的影响。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 4.6,
+          "minutes": 55,
+          "prereqs": [
+            "可逆电池电动势与能斯特方程"
+          ]
+        },
+        {
+          "chapter": "第7章 化学动力学",
+          "title": "反应级数的确定与速率方程",
+          "summary": "能由实验数据用积分法或半衰期法确定反应级数与速率常数，写出对应速率方程并判断速率常数的单位。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 6.8,
+          "minutes": 85,
+          "prereqs": []
+        },
+        {
+          "chapter": "第7章 化学动力学",
+          "title": "阿伦尼乌斯方程与活化能估算",
+          "summary": "能由两个温度下的速率常数估算活化能，说明温度与催化剂对速率常数、活化能的影响方式与限度。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5,
+          "minutes": 55,
+          "prereqs": [
+            "反应级数的确定与速率方程"
+          ]
+        },
+        {
+          "chapter": "第7章 化学动力学",
+          "title": "复杂反应与稳态近似处理",
+          "summary": "能对平行、对峙与连续反应判断主产物与控速步骤，用稳态近似处理含活性中间体的速率方程。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 4.6,
+          "minutes": 65,
+          "prereqs": [
+            "反应级数的确定与速率方程"
+          ]
+        },
+        {
+          "chapter": "第8章 表面现象与胶体",
+          "title": "表面张力与润湿现象判断",
+          "summary": "能说明表面张力产生的原因，判断液体对固体的润湿程度与接触角大小的对应关系及表面活性剂的作用。",
+          "importance": 1,
+          "difficulty": 2,
+          "weight": 2.7,
+          "minutes": 40,
+          "prereqs": []
+        },
+        {
+          "chapter": "第8章 表面现象与胶体",
+          "title": "胶体的稳定与聚沉条件",
+          "summary": "能说明胶粒带电与溶剂化层对稳定性的作用，判断电解质聚沉能力与离子价态、反离子半径的关系。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 2.7,
+          "minutes": 30,
+          "prereqs": [
+            "表面张力与润湿现象判断"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "生物化学",
+      "points": [
+        {
+          "chapter": "第1章 糖类的结构与性质",
+          "title": "单糖的构型与变旋现象",
+          "summary": "能判断单糖的D/L构型与α/β端基构型，说明变旋现象产生的原因以及平衡时比旋光度发生变化的过程。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 4.6,
+          "minutes": 50,
+          "prereqs": []
+        },
+        {
+          "chapter": "第1章 糖类的结构与性质",
+          "title": "还原糖与非还原糖的鉴别",
+          "summary": "能据结构判断糖是否具有还原性，选用斐林试剂或班氏试剂检验还原糖，并解释蔗糖水解后还原性出现的原因。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 3.7,
+          "minutes": 30,
+          "prereqs": [
+            "单糖的构型与变旋现象"
+          ]
+        },
+        {
+          "chapter": "第1章 糖类的结构与性质",
+          "title": "糖苷键类型与多糖结构判断",
+          "summary": "能区分α-1,4与β-1,4糖苷键连接的多糖，说明直链淀粉、纤维素与糖原在分支程度和性质上的差别。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 4.6,
+          "minutes": 50,
+          "prereqs": [
+            "单糖的构型与变旋现象"
+          ]
+        },
+        {
+          "chapter": "第2章 脂类与生物膜",
+          "title": "磷脂双分子层与膜流动性",
+          "summary": "能说明磷脂分子的两亲结构如何形成双分子层，判断温度、胆固醇与脂肪酸不饱和度对膜流动性的调节方向。",
+          "importance": 1,
+          "difficulty": 2,
+          "weight": 4.1,
+          "minutes": 45,
+          "prereqs": []
+        },
+        {
+          "chapter": "第3章 蛋白质化学",
+          "title": "氨基酸等电点与带电状态",
+          "summary": "能由氨基酸的pKa判断不同pH下的带电形式，计算等电点并说明电泳与离子交换中的迁移行为。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5,
+          "minutes": 55,
+          "prereqs": []
+        },
+        {
+          "chapter": "第3章 蛋白质化学",
+          "title": "蛋白质一级结构与肽键性质",
+          "summary": "能写出肽链的表示方向与肽键结构，说明肽键的平面性、不可自由旋转与部分双键性质带来的结构后果。",
+          "importance": 2,
+          "difficulty": 1,
+          "weight": 3.7,
+          "minutes": 35,
+          "prereqs": []
+        },
+        {
+          "chapter": "第3章 蛋白质化学",
+          "title": "蛋白质二级结构的作用力",
+          "summary": "能说出α-螺旋与β-折叠的特征与稳定作用力，判断变性后哪些结构层次被破坏、哪些共价键仍然保留。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 6,
+          "minutes": 60,
+          "prereqs": [
+            "蛋白质一级结构与肽键性质"
+          ]
+        },
+        {
+          "chapter": "第3章 蛋白质化学",
+          "title": "蛋白质变性与复性的判断",
+          "summary": "能举例说明盐析、加热与重金属离子对蛋白质作用的差别，判断变性是否可逆以及复性所需的前提条件。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 4.6,
+          "minutes": 50,
+          "prereqs": [
+            "蛋白质二级结构的作用力"
+          ]
+        },
+        {
+          "chapter": "第4章 酶",
+          "title": "酶促反应的米氏方程应用",
+          "summary": "能用米氏方程分析底物浓度与反应速度的关系，由双倒数作图求Km与Vmax，据图形变化判断抑制类型。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 6.9,
+          "minutes": 85,
+          "prereqs": []
+        },
+        {
+          "chapter": "第4章 酶",
+          "title": "酶的活性中心与专一性",
+          "summary": "能说明酶活性中心的结构特点与诱导契合学说的要点，解释酶的绝对专一性与相对专一性的来源。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5,
+          "minutes": 55,
+          "prereqs": []
+        },
+        {
+          "chapter": "第4章 酶",
+          "title": "温度pH对酶活性的影响",
+          "summary": "能解释酶的最适温度与最适pH的形成原因，判断高温失活与低温抑制在本质上的差别及恢复可能。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 3.7,
+          "minutes": 30,
+          "prereqs": [
+            "酶的活性中心与专一性"
+          ]
+        },
+        {
+          "chapter": "第5章 核酸化学",
+          "title": "DNA双螺旋结构与碱基配对",
+          "summary": "能描述双螺旋的主要结构参数与维持作用力，运用碱基组成规律计算双链中各种碱基所占的比例。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 6,
+          "minutes": 60,
+          "prereqs": []
+        },
+        {
+          "chapter": "第5章 核酸化学",
+          "title": "核酸变性与杂交的判读",
+          "summary": "能说明DNA变性时增色效应的原因与Tm的影响因素，判断两条单链能否杂交以及所需的互补条件。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 4.1,
+          "minutes": 50,
+          "prereqs": [
+            "DNA双螺旋结构与碱基配对"
+          ]
+        },
+        {
+          "chapter": "第6章 糖代谢",
+          "title": "糖酵解的关键酶与净产物",
+          "summary": "能写出糖酵解中三个不可逆步骤与关键酶，计算一分子葡萄糖净生成的ATP与NADH数目及无氧条件下的去向。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 6.9,
+          "minutes": 85,
+          "prereqs": []
+        },
+        {
+          "chapter": "第6章 糖代谢",
+          "title": "三羧酸循环的入口与产物",
+          "summary": "能说明丙酮酸氧化脱羧与柠檬酸合成为入口的反应，列出循环每轮产生的还原当量并判断限速环节的调节。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 6.4,
+          "minutes": 80,
+          "prereqs": [
+            "糖酵解的关键酶与净产物"
+          ]
+        },
+        {
+          "chapter": "第6章 糖代谢",
+          "title": "糖异生与糖酵解的差异比较",
+          "summary": "能指出糖异生绕过糖酵解三个不可逆步骤的对应反应与酶，说明两条途径的相互调节关系与能量代价。",
+          "importance": 2,
+          "difficulty": 3,
+          "weight": 5,
+          "minutes": 70,
+          "prereqs": [
+            "糖酵解的关键酶与净产物"
+          ]
+        },
+        {
+          "chapter": "第7章 脂类代谢",
+          "title": "脂肪酸β氧化的能量估算",
+          "summary": "能按碳数推算β氧化的轮数、生成的乙酰辅酶A与还原当量，并换算为净生成ATP的数量级关系。",
+          "importance": 2,
+          "difficulty": 3,
+          "weight": 5,
+          "minutes": 75,
+          "prereqs": []
+        },
+        {
+          "chapter": "第8章 氨基酸代谢",
+          "title": "转氨与氧化脱氨的联合过程",
+          "summary": "能说明转氨基作用与氧化脱氨基的偶联方式，判断氨在体内的运输形式以及尿素合成的主要部位。",
+          "importance": 1,
+          "difficulty": 2,
+          "weight": 4.1,
+          "minutes": 45,
+          "prereqs": []
+        },
+        {
+          "chapter": "第9章 遗传信息的传递",
+          "title": "复制转录与翻译的模板判断",
+          "summary": "能以模板链、编码链与mRNA为线索写出对应序列，判断复制、转录与翻译中碱基配对规则的差别。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 4.6,
+          "minutes": 60,
+          "prereqs": []
+        },
+        {
+          "chapter": "第10章 生物氧化与代谢调节",
+          "title": "呼吸链与氧化磷酸化偶联",
+          "summary": "能按顺序写出呼吸链的递电子体，判断不同底物进入链的位置与P/O比的差别，说明解偶联剂的作用部位。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 6,
+          "minutes": 75,
+          "prereqs": []
+        }
+      ]
+    },
+    {
+      "name": "药物化学",
+      "points": [
+        {
+          "chapter": "第1章 药物化学概论",
+          "title": "药物名称与化学结构对应",
+          "summary": "能由通用名找到药物的化学结构类别，区分通用名、商品名与化学名在处方书写和文献检索中的用途。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 3,
+          "minutes": 25,
+          "prereqs": []
+        },
+        {
+          "chapter": "第1章 药物化学概论",
+          "title": "药物靶点与作用方式分类",
+          "summary": "能按受体、酶、离子通道与核酸四类靶点给药物归类，判断某类药物属于激动、拮抗还是酶抑制作用。",
+          "importance": 2,
+          "difficulty": 1,
+          "weight": 4.1,
+          "minutes": 35,
+          "prereqs": []
+        },
+        {
+          "chapter": "第2章 药物结构与药效关系",
+          "title": "构效关系的取代基效应分析",
+          "summary": "能分析取代基的电子效应与立体效应对活性、选择性的影响，判断引入基团后脂溶性与解离度的变化方向。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 7.3,
+          "minutes": 85,
+          "prereqs": []
+        },
+        {
+          "chapter": "第2章 药物结构与药效关系",
+          "title": "药物解离度与吸收的关系",
+          "summary": "能由pKa判断药物在不同pH肠段中的解离状态，说明解离度与脂溶性对跨膜吸收和体内分布的影响。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5.6,
+          "minutes": 55,
+          "prereqs": [
+            "构效关系的取代基效应分析"
+          ]
+        },
+        {
+          "chapter": "第2章 药物结构与药效关系",
+          "title": "手性药物对映体的活性差异",
+          "summary": "能说明对映体与受体结合的三点模型，判断某一对映体活性更高或产生毒性的原因及其临床意义。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5.1,
+          "minutes": 55,
+          "prereqs": []
+        },
+        {
+          "chapter": "第3章 药物代谢与先导化合物",
+          "title": "Ⅰ相与Ⅱ相代谢反应判断",
+          "summary": "能区分氧化还原水解与结合反应的典型类型，判断某结构易发生哪一相代谢并预测代谢产物极性的变化。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 6.6,
+          "minutes": 65,
+          "prereqs": []
+        },
+        {
+          "chapter": "第3章 药物代谢与先导化合物",
+          "title": "前药设计与生物活化判断",
+          "summary": "能说明前药改善溶解性、吸收与靶向性的思路，判断某前药在体内需经何种转化才释放活性母体。",
+          "importance": 2,
+          "difficulty": 3,
+          "weight": 5.6,
+          "minutes": 70,
+          "prereqs": [
+            "Ⅰ相与Ⅱ相代谢反应判断"
+          ]
+        },
+        {
+          "chapter": "第3章 药物代谢与先导化合物",
+          "title": "先导化合物的发现与优化",
+          "summary": "能列举从天然产物、随机筛选与合理设计获得先导物的途径，说明结构简化与同系物变换的优化作用。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5.1,
+          "minutes": 55,
+          "prereqs": []
+        },
+        {
+          "chapter": "第4章 中枢神经系统药物",
+          "title": "镇静催眠药的构效演变",
+          "summary": "能比较巴比妥类与苯二氮䓬类在结构、作用时长与安全性上的差别，说明结构改造降低副作用的方向。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5.1,
+          "minutes": 50,
+          "prereqs": []
+        },
+        {
+          "chapter": "第4章 中枢神经系统药物",
+          "title": "麻醉药与镇痛药结构分类",
+          "summary": "能按结构把全身麻醉药与局部麻醉药分开，说明吗啡类镇痛药的共同结构特征与成瘾性产生的结构原因。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 3.6,
+          "minutes": 30,
+          "prereqs": []
+        },
+        {
+          "chapter": "第5章 外周神经系统药物",
+          "title": "拟胆碱药与抗胆碱药区分",
+          "summary": "能按作用靶点区分拟胆碱药与抗胆碱药，判断季铵结构对血脑屏障透过与作用选择性的影响。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5.1,
+          "minutes": 50,
+          "prereqs": []
+        },
+        {
+          "chapter": "第5章 外周神经系统药物",
+          "title": "肾上腺素能药物构效要求",
+          "summary": "能说明儿茶酚胺类药物的必需结构片段，判断改变侧链氨基大小或引入位阻后受体选择性的变化。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 4.6,
+          "minutes": 50,
+          "prereqs": [
+            "拟胆碱药与抗胆碱药区分"
+          ]
+        },
+        {
+          "chapter": "第6章 心血管系统药物",
+          "title": "钙通道阻滞剂的结构类型",
+          "summary": "能按二氢吡啶、苯烷胺与苯并硫氮䓬三类区分钙通道阻滞剂，说明光敏性与首过效应相关的结构因素。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5.1,
+          "minutes": 50,
+          "prereqs": []
+        },
+        {
+          "chapter": "第6章 心血管系统药物",
+          "title": "ACE抑制剂与降脂药作用点",
+          "summary": "能说明ACE抑制剂中锌结合基团与脯氨酸片段的必要性，判断他汀类抑制胆固醇合成关键酶的作用部位。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 4.6,
+          "minutes": 55,
+          "prereqs": []
+        },
+        {
+          "chapter": "第7章 抗生素",
+          "title": "β-内酰胺类结构不稳定性",
+          "summary": "能说明β-内酰胺环张力与稠合方式对活性的影响，判断哪些结构改造可耐酶或扩大抗菌谱，并解释抑酶机理。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 7.1,
+          "minutes": 80,
+          "prereqs": []
+        },
+        {
+          "chapter": "第7章 抗生素",
+          "title": "四环素与大环内酯的特点",
+          "summary": "能说明四环素类酸碱两性与金属离子络合带来的配伍禁忌，判断大环内酯类在胃酸中稳定性问题的成因。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 3.6,
+          "minutes": 30,
+          "prereqs": []
+        },
+        {
+          "chapter": "第8章 抗肿瘤与抗病毒药物",
+          "title": "烷化剂与抗代谢药作用环节",
+          "summary": "能判断烷化剂交联DNA的作用位点与抗代谢药伪装正常代谢物的方式，说明两类药物选择性差异的来源。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5.1,
+          "minutes": 55,
+          "prereqs": []
+        },
+        {
+          "chapter": "第8章 抗肿瘤与抗病毒药物",
+          "title": "核苷类抗病毒药活化步骤",
+          "summary": "能写出核苷类抗病毒药需经三步磷酸化才成为活性三磷酸的流程，判断其对病毒酶产生选择性的原因。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 6.1,
+          "minutes": 75,
+          "prereqs": [
+            "烷化剂与抗代谢药作用环节"
+          ]
+        },
+        {
+          "chapter": "第9章 甾体与非甾体抗炎药",
+          "title": "甾体母核与活性构效关系",
+          "summary": "能识别甾体母核的四个环与关键取代位置，说明糖皮质激素抗炎活性与盐皮质激素副作用的构效差别。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5.1,
+          "minutes": 55,
+          "prereqs": []
+        },
+        {
+          "chapter": "第10章 药物设计方法",
+          "title": "计算机辅助药物设计流程",
+          "summary": "能按靶点结构获取、活性位点分析、分子对接与打分筛选的顺序描述计算机辅助药物设计流程及适用前提。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 2.5,
+          "minutes": 30,
+          "prereqs": []
+        }
+      ]
+    }
+  ]
+}

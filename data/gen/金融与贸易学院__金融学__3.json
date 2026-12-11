@@ -1,0 +1,801 @@
+{
+  "college": "金融与贸易学院",
+  "major": "金融学",
+  "batch": 3,
+  "courses": [
+    {
+      "name": "金融风险管理",
+      "points": [
+        {
+          "chapter": "第1章 风险管理导论",
+          "title": "风险的构成要素与分类",
+          "summary": "能区分风险因素、风险事故与损失三者的关系，并按来源把金融风险划分为市场、信用、操作与流动性四类。",
+          "importance": 3,
+          "difficulty": 1,
+          "weight": 5.6,
+          "minutes": 30,
+          "prereqs": []
+        },
+        {
+          "chapter": "第1章 风险管理导论",
+          "title": "风险管理流程与风险偏好",
+          "summary": "能按识别、度量、控制与监测四个环节组织管理流程，并说明风险偏好与限额体系如何落到具体业务。",
+          "importance": 2,
+          "difficulty": 1,
+          "weight": 4.5,
+          "minutes": 30,
+          "prereqs": []
+        },
+        {
+          "chapter": "第2章 风险度量基础",
+          "title": "方差与标准差度量风险",
+          "summary": "能用收益率序列的方差与标准差衡量波动程度，并判断同一资产在不同持有期下风险值的换算方向。",
+          "importance": 2,
+          "difficulty": 3,
+          "weight": 5.8,
+          "minutes": 90,
+          "prereqs": []
+        },
+        {
+          "chapter": "第2章 风险度量基础",
+          "title": "在险价值的计算原理",
+          "summary": "能说明在险价值的置信水平与持有期两个参数含义，并判断参数变化会使该指标朝哪个方向变动。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 6.7,
+          "minutes": 90,
+          "prereqs": [
+            "方差与标准差度量风险"
+          ]
+        },
+        {
+          "chapter": "第2章 风险度量基础",
+          "title": "预期损失与压力测试",
+          "summary": "能区分常规情形下的预期损失与极端情景下的压力测试结果，说明两者在资本计提中的不同用途。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5.1,
+          "minutes": 55,
+          "prereqs": []
+        },
+        {
+          "chapter": "第3章 信用风险管理",
+          "title": "违约概率与违约损失率",
+          "summary": "能区分违约概率、违约损失率与违约风险暴露三个参数，并按三者乘积估算单笔债权的预期损失。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 6.9,
+          "minutes": 90,
+          "prereqs": []
+        },
+        {
+          "chapter": "第3章 信用风险管理",
+          "title": "信用评级与信用评分模型",
+          "summary": "能比较专家打分法与统计评分模型在指标选取上的差别，并说明评级下调对授信成本的影响路径。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5.1,
+          "minutes": 55,
+          "prereqs": [
+            "违约概率与违约损失率"
+          ]
+        },
+        {
+          "chapter": "第3章 信用风险管理",
+          "title": "信用风险缓释工具",
+          "summary": "能列举抵质押、保证与信用衍生品三类缓释手段，并判断抵质押率与担保效力对风险敞口的影响。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 3.4,
+          "minutes": 30,
+          "prereqs": []
+        },
+        {
+          "chapter": "第4章 市场风险管理",
+          "title": "利率风险的缺口与久期",
+          "summary": "能用久期近似估算利率变动引起的债券价格变化幅度，并判断凸性对大幅波动下估值结果的修正作用。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 6.9,
+          "minutes": 90,
+          "prereqs": []
+        },
+        {
+          "chapter": "第4章 市场风险管理",
+          "title": "汇率风险敞口的计量",
+          "summary": "能按外币资产与负债的差额计量净敞口，并判断本币升贬值对企业当期损益与竞争力的不同影响。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5.1,
+          "minutes": 55,
+          "prereqs": []
+        },
+        {
+          "chapter": "第4章 市场风险管理",
+          "title": "股票组合的贝塔与跟踪误差",
+          "summary": "能用贝塔衡量组合对市场指数的敏感度，并说明跟踪误差反映主动管理偏离基准的波动程度。",
+          "importance": 2,
+          "difficulty": 1,
+          "weight": 4.5,
+          "minutes": 30,
+          "prereqs": []
+        },
+        {
+          "chapter": "第5章 操作风险管理",
+          "title": "操作风险的成因与分类",
+          "summary": "能按人员、流程、系统与外部事件四类归因操作风险损失，并判断内控缺陷在事件链中的作用位置。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5.1,
+          "minutes": 55,
+          "prereqs": []
+        },
+        {
+          "chapter": "第5章 操作风险管理",
+          "title": "操作风险资本计量方法",
+          "summary": "能比较基本指标法、标准法与高级计量法在资本计提上的差异，判断银行选择方法的激励与约束。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 3.4,
+          "minutes": 30,
+          "prereqs": []
+        },
+        {
+          "chapter": "第6章 流动性风险管理",
+          "title": "流动性风险的来源与传染",
+          "summary": "能区分融资流动性风险与市场流动性风险，并说明同业依赖与资产抛售如何引发流动性螺旋。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5.1,
+          "minutes": 55,
+          "prereqs": []
+        },
+        {
+          "chapter": "第6章 流动性风险管理",
+          "title": "流动性压力测试情景",
+          "summary": "能设计存款流失与批发性融资中断两类情景，并判断现金流缺口在压力期内逐日累积的路径。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 3.4,
+          "minutes": 30,
+          "prereqs": []
+        },
+        {
+          "chapter": "第7章 风险控制与对冲",
+          "title": "衍生品对冲比率与基差风险",
+          "summary": "能按风险敞口与合约规模确定最优对冲比率，并说明基差变动使套期保值结果偏离完全对冲的原因。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 6.9,
+          "minutes": 90,
+          "prereqs": [
+            "汇率风险敞口的计量"
+          ]
+        },
+        {
+          "chapter": "第7章 风险控制与对冲",
+          "title": "风险限额与止损纪律",
+          "summary": "能按交易台设置敞口、久期与止损三类限额，并判断限额触发时应采取降仓还是对冲的处理方式。",
+          "importance": 2,
+          "difficulty": 1,
+          "weight": 4.5,
+          "minutes": 30,
+          "prereqs": []
+        },
+        {
+          "chapter": "第8章 资本管理与风险调整绩效",
+          "title": "经济资本与风险调整收益",
+          "summary": "能由风险调整后收益与经济资本之比计算业绩指标，并判断一项业务扣除风险成本后是否创造价值。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 6.9,
+          "minutes": 90,
+          "prereqs": [
+            "违约概率与违约损失率"
+          ]
+        },
+        {
+          "chapter": "第9章 全面风险管理与监管",
+          "title": "全面风险管理框架的要素",
+          "summary": "能说明目标设定、事项识别、风险评估与监控等要素的衔接关系，判断框架落地时最易失效的环节。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5.1,
+          "minutes": 55,
+          "prereqs": []
+        }
+      ]
+    },
+    {
+      "name": "证券投资学",
+      "points": [
+        {
+          "chapter": "第1章 证券与证券市场",
+          "title": "股票债券与基金的区别",
+          "summary": "能比较股票、债券与基金在收益来源、剩余索取权与风险承担上的差别，判断投资者的配置选择。",
+          "importance": 2,
+          "difficulty": 1,
+          "weight": 4.3,
+          "minutes": 30,
+          "prereqs": []
+        },
+        {
+          "chapter": "第1章 证券与证券市场",
+          "title": "一级市场与二级市场的功能",
+          "summary": "能说明发行市场的融资功能与流通市场的定价功能，并判断新股发行定价对二级市场价格的影响。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 3.2,
+          "minutes": 30,
+          "prereqs": []
+        },
+        {
+          "chapter": "第1章 证券与证券市场",
+          "title": "股票价格指数的编制方法",
+          "summary": "能按市值加权与价格加权两种方式编制指数，并说明权数变化与样本调整对指数连续性的影响。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 4.9,
+          "minutes": 55,
+          "prereqs": []
+        },
+        {
+          "chapter": "第2章 证券交易制度",
+          "title": "竞价成交与委托方式",
+          "summary": "能说明集合竞价与连续竞价的撮合规则，并判断限价委托与市价委托在不同行情下的成交风险。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 4.9,
+          "minutes": 55,
+          "prereqs": []
+        },
+        {
+          "chapter": "第2章 证券交易制度",
+          "title": "融资融券与保证金交易",
+          "summary": "能计算保证金比例变化对可融资额度的影响，并说明强制平仓线如何放大下跌行情中的亏损幅度。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 4.9,
+          "minutes": 55,
+          "prereqs": []
+        },
+        {
+          "chapter": "第3章 收益与风险度量",
+          "title": "持有期收益率与年化收益",
+          "summary": "能把不同持有期的收益率换算为年化水平，并判断多期收益应按算术方式还是几何方式合并。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 6,
+          "minutes": 55,
+          "prereqs": []
+        },
+        {
+          "chapter": "第3章 收益与风险度量",
+          "title": "系统性风险与分散化",
+          "summary": "能说明组合分散化消除非系统性风险的机理，并判断相关系数下降对组合波动率的影响方向。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 7,
+          "minutes": 90,
+          "prereqs": [
+            "持有期收益率与年化收益"
+          ]
+        },
+        {
+          "chapter": "第4章 证券估值",
+          "title": "债券定价与到期收益率",
+          "summary": "能按现金流贴现给债券定价并反解到期收益率，判断票面利率与市场利率高低对应溢价还是折价。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 6.6,
+          "minutes": 90,
+          "prereqs": []
+        },
+        {
+          "chapter": "第4章 证券估值",
+          "title": "股利贴现模型的运用",
+          "summary": "能用零增长与固定增长两种股利贴现模型估算股票内在价值，并判断增长率假设对估值的敏感性。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 6.6,
+          "minutes": 90,
+          "prereqs": [
+            "债券定价与到期收益率"
+          ]
+        },
+        {
+          "chapter": "第4章 证券估值",
+          "title": "市盈率与市净率的含义",
+          "summary": "能说明市盈率与市净率分别反映盈利与净资产的定价逻辑，并判断指标失真时各自适用的边界。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 4.9,
+          "minutes": 55,
+          "prereqs": []
+        },
+        {
+          "chapter": "第5章 基本面分析",
+          "title": "财务报表的比率分析",
+          "summary": "能从偿债、营运与盈利三类比率评价公司财务质量，并判断报表项目异常变动背后可能的原因。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 4.9,
+          "minutes": 55,
+          "prereqs": []
+        },
+        {
+          "chapter": "第5章 基本面分析",
+          "title": "行业生命周期与竞争格局",
+          "summary": "能按导入、成长、成熟与衰退四阶段判断行业特征，并说明集中度变化对行业内企业盈利的影响。",
+          "importance": 2,
+          "difficulty": 1,
+          "weight": 4.3,
+          "minutes": 30,
+          "prereqs": []
+        },
+        {
+          "chapter": "第6章 技术分析",
+          "title": "移动平均线与趋势判断",
+          "summary": "能说明短期与长期移动平均线交叉所代表的多空转换含义，并判断该信号在震荡行情中失效的情形。",
+          "importance": 2,
+          "difficulty": 1,
+          "weight": 4.3,
+          "minutes": 30,
+          "prereqs": []
+        },
+        {
+          "chapter": "第6章 技术分析",
+          "title": "成交量与价格的关系",
+          "summary": "能结合成交量变化判断价格上涨是否得到资金配合，并说明量价背离常提示的趋势转折风险。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 3.2,
+          "minutes": 30,
+          "prereqs": []
+        },
+        {
+          "chapter": "第7章 投资组合理论",
+          "title": "有效前沿与最优组合",
+          "summary": "能在均值方差框架下说明有效前沿的形成，并判断引入无风险资产后最优组合的确定方式。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 6.6,
+          "minutes": 90,
+          "prereqs": [
+            "系统性风险与分散化"
+          ]
+        },
+        {
+          "chapter": "第7章 投资组合理论",
+          "title": "资本资产定价模型的应用",
+          "summary": "能用贝塔值计算资产的必要收益率，并判断市场组合收益与无风险利率变动对证券市场线的影响。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 6.6,
+          "minutes": 90,
+          "prereqs": [
+            "有效前沿与最优组合"
+          ]
+        },
+        {
+          "chapter": "第8章 投资组合管理与业绩评价",
+          "title": "主动与被动投资策略",
+          "summary": "能比较指数化投资与主动选股在成本与跟踪偏离上的取舍，并判断市场有效性对策略选择的影响。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 4.9,
+          "minutes": 55,
+          "prereqs": []
+        },
+        {
+          "chapter": "第8章 投资组合管理与业绩评价",
+          "title": "夏普比率与特雷诺比率",
+          "summary": "能用超额收益与风险的比值评价基金业绩，并判断两个比率在不同分散程度组合上的适用差别。",
+          "importance": 2,
+          "difficulty": 3,
+          "weight": 5.5,
+          "minutes": 90,
+          "prereqs": []
+        },
+        {
+          "chapter": "第9章 行为金融与投资实务",
+          "title": "过度自信与羊群行为",
+          "summary": "能识别过度自信、锚定与羊群行为在交易中的表现，并说明认知偏差如何造成价格偏离内在价值。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 3.2,
+          "minutes": 30,
+          "prereqs": []
+        },
+        {
+          "chapter": "第9章 行为金融与投资实务",
+          "title": "投资组合的风险预算",
+          "summary": "能按风险贡献而非资金比例分配仓位，并判断相关性上升时等权配置实际承担的风险偏差。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 3.2,
+          "minutes": 30,
+          "prereqs": []
+        }
+      ]
+    },
+    {
+      "name": "数字经济",
+      "points": [
+        {
+          "chapter": "第1章 数字经济的界定与测度",
+          "title": "数字经济的构成与边界",
+          "summary": "能区分数字产业化与产业数字化两大部分，并判断某一行业活动应归入核心层还是融合层。",
+          "importance": 3,
+          "difficulty": 1,
+          "weight": 6.3,
+          "minutes": 30,
+          "prereqs": []
+        },
+        {
+          "chapter": "第1章 数字经济的界定与测度",
+          "title": "数字经济规模的测度方法",
+          "summary": "能说明增加值法、指数法与卫星账户三种测度思路的差异，并判断各口径结果不可直接比较的原因。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5.8,
+          "minutes": 55,
+          "prereqs": []
+        },
+        {
+          "chapter": "第2章 数据要素与数据治理",
+          "title": "数据作为生产要素的特征",
+          "summary": "能说明数据在使用中可复制、边际成本低与非竞争性的特点，并判断其定价与交易面临的困难。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 7.5,
+          "minutes": 90,
+          "prereqs": []
+        },
+        {
+          "chapter": "第2章 数据要素与数据治理",
+          "title": "数据确权与数据流通规则",
+          "summary": "能区分数据持有权、加工使用权与经营权，并说明确权安排如何影响数据交易市场的活跃程度。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 7.8,
+          "minutes": 90,
+          "prereqs": [
+            "数据作为生产要素的特征"
+          ]
+        },
+        {
+          "chapter": "第3章 数字平台与市场结构",
+          "title": "网络效应与平台垄断",
+          "summary": "能说明直接与间接网络效应如何形成赢者通吃的市场结构，并判断多归属行为对垄断力量的削弱。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 7.8,
+          "minutes": 90,
+          "prereqs": []
+        },
+        {
+          "chapter": "第3章 数字平台与市场结构",
+          "title": "双边市场的定价策略",
+          "summary": "能解释平台对两侧用户采取补贴与收费组合的定价逻辑，并判断交叉网络外部性强弱带来的影响。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5.8,
+          "minutes": 55,
+          "prereqs": [
+            "网络效应与平台垄断"
+          ]
+        },
+        {
+          "chapter": "第4章 数字技术与商业模式",
+          "title": "云计算与算力服务模式",
+          "summary": "能区分基础设施、平台与软件三类服务模式的交付边界，并判断企业上云时自建与租用的成本取舍。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5.8,
+          "minutes": 55,
+          "prereqs": []
+        },
+        {
+          "chapter": "第4章 数字技术与商业模式",
+          "title": "平台生态与长尾效应",
+          "summary": "能说明数字渠道降低搜寻成本后小众需求被激活的机理，并判断长尾市场实现盈利的前提条件。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 3.8,
+          "minutes": 30,
+          "prereqs": []
+        },
+        {
+          "chapter": "第5章 数字化转型",
+          "title": "企业数字化转型的路径",
+          "summary": "能按业务流程、组织能力与商业模式三个层次描述转型路径，并判断转型成效评价指标的选取。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5.8,
+          "minutes": 55,
+          "prereqs": []
+        },
+        {
+          "chapter": "第5章 数字化转型",
+          "title": "数字技术与产业链协同",
+          "summary": "能说明工业互联网如何连接上下游环节，并判断信息共享对库存水平与响应速度的影响方向。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 3.8,
+          "minutes": 30,
+          "prereqs": [
+            "企业数字化转型的路径"
+          ]
+        },
+        {
+          "chapter": "第6章 数字金融",
+          "title": "移动支付与普惠金融",
+          "summary": "能说明移动支付降低交易成本并扩展服务覆盖的机制，判断其对传统网点业务形成的替代压力。",
+          "importance": 2,
+          "difficulty": 1,
+          "weight": 5.1,
+          "minutes": 30,
+          "prereqs": []
+        },
+        {
+          "chapter": "第6章 数字金融",
+          "title": "数字货币与支付体系变革",
+          "summary": "能比较中心化电子支付与法定数字货币在清算层级上的差异，并判断其对货币政策传导的影响。",
+          "importance": 2,
+          "difficulty": 3,
+          "weight": 6.5,
+          "minutes": 90,
+          "prereqs": []
+        },
+        {
+          "chapter": "第7章 数字经济治理",
+          "title": "平台责任的界定与监管",
+          "summary": "能区分平台作为交易中介与规则制定者的双重身份，并判断责任划分对平台治理行为的影响。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5.8,
+          "minutes": 55,
+          "prereqs": []
+        },
+        {
+          "chapter": "第7章 数字经济治理",
+          "title": "算法定价与消费者保护",
+          "summary": "能识别个性化定价与算法合谋两类行为，并说明信息披露与算法审计在约束平台行为中的作用。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 3.8,
+          "minutes": 30,
+          "prereqs": []
+        },
+        {
+          "chapter": "第8章 数字鸿沟与就业结构",
+          "title": "数字鸿沟的形成机制",
+          "summary": "能从接入、技能与收益三个层次分析数字鸿沟，并判断弥合鸿沟的政策应优先投向哪一环节。",
+          "importance": 2,
+          "difficulty": 1,
+          "weight": 5.1,
+          "minutes": 30,
+          "prereqs": []
+        },
+        {
+          "chapter": "第8章 数字鸿沟与就业结构",
+          "title": "技术进步对就业结构的影响",
+          "summary": "能区分技术对岗位的替代效应与创造效应，并判断技能偏向型进步对工资分布的影响方向。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 7,
+          "minutes": 55,
+          "prereqs": []
+        },
+        {
+          "chapter": "第8章 数字鸿沟与就业结构",
+          "title": "数字贸易与跨境数据流动",
+          "summary": "能说明数字服务贸易与传统货物贸易在统计口径上的差别，并判断跨境数据规则对平台出海的影响。",
+          "importance": 2,
+          "difficulty": 3,
+          "weight": 6.5,
+          "minutes": 90,
+          "prereqs": []
+        }
+      ]
+    },
+    {
+      "name": "Python（经济数据分析与应用）",
+      "points": [
+        {
+          "chapter": "第1章 Python环境与基础语法",
+          "title": "变量类型与运算符",
+          "summary": "能区分整数、浮点与字符串类型并完成类型转换，判断不同运算符在混合类型表达式中的结果。",
+          "importance": 2,
+          "difficulty": 1,
+          "weight": 4.8,
+          "minutes": 30,
+          "prereqs": []
+        },
+        {
+          "chapter": "第1章 Python环境与基础语法",
+          "title": "条件分支与循环控制",
+          "summary": "能用条件语句与循环结构实现按规则筛选与重复计算，并判断跳出与跳过语句对流程的不同影响。",
+          "importance": 2,
+          "difficulty": 1,
+          "weight": 4.8,
+          "minutes": 30,
+          "prereqs": []
+        },
+        {
+          "chapter": "第2章 数据结构与函数",
+          "title": "列表与字典的常用操作",
+          "summary": "能对列表完成切片、排序与增删，并用字典按键存取数据，判断两种结构在存取方式上的差别。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5.5,
+          "minutes": 55,
+          "prereqs": []
+        },
+        {
+          "chapter": "第2章 数据结构与函数",
+          "title": "自定义函数与参数传递",
+          "summary": "能定义带默认参数与返回值的函数封装计算逻辑，并说明可变对象作为参数被就地修改的风险。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5.5,
+          "minutes": 55,
+          "prereqs": [
+            "列表与字典的常用操作"
+          ]
+        },
+        {
+          "chapter": "第3章 数值计算与数组",
+          "title": "数组与向量化运算",
+          "summary": "能用数组运算代替循环完成逐元素计算，并判断向量化写法在执行速度与内存占用上的优劣。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 6.7,
+          "minutes": 55,
+          "prereqs": []
+        },
+        {
+          "chapter": "第3章 数值计算与数组",
+          "title": "数组的索引与切片",
+          "summary": "能按行列位置与布尔条件筛选数组元素，并判断切片视图与原数组共享内存引发的修改风险。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5.5,
+          "minutes": 55,
+          "prereqs": [
+            "数组与向量化运算"
+          ]
+        },
+        {
+          "chapter": "第4章 数据读取与清洗",
+          "title": "表格数据的读取与清洗",
+          "summary": "能读取表格数据并处理缺失值与重复行，判断删除与填补两种策略对后续分析结果的影响。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 6.7,
+          "minutes": 55,
+          "prereqs": []
+        },
+        {
+          "chapter": "第4章 数据读取与清洗",
+          "title": "分组聚合与交叉统计",
+          "summary": "能按分类变量分组并计算均值与计数等汇总指标，判断分层结果与总体结果出现差异的原因。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 7.9,
+          "minutes": 90,
+          "prereqs": [
+            "表格数据的读取与清洗"
+          ]
+        },
+        {
+          "chapter": "第4章 数据读取与清洗",
+          "title": "多表合并与数据对齐",
+          "summary": "能按公共键合并两张表并识别一对多关系，判断连接方式选择造成的行数膨胀或数据丢失后果。",
+          "importance": 2,
+          "difficulty": 3,
+          "weight": 6.2,
+          "minutes": 90,
+          "prereqs": [
+            "表格数据的读取与清洗"
+          ]
+        },
+        {
+          "chapter": "第5章 数据可视化",
+          "title": "折线图与柱状图的选择",
+          "summary": "能根据变量类型与展示目的选择图形，并判断坐标轴起点与刻度设置对读者结论的引导作用。",
+          "importance": 2,
+          "difficulty": 1,
+          "weight": 4.8,
+          "minutes": 30,
+          "prereqs": []
+        },
+        {
+          "chapter": "第5章 数据可视化",
+          "title": "图形标注与多子图排版",
+          "summary": "能为图形添加标题、图例与注释并排布多个子图，并判断标注缺失时读者容易产生哪种误读。",
+          "importance": 1,
+          "difficulty": 2,
+          "weight": 4.3,
+          "minutes": 55,
+          "prereqs": []
+        },
+        {
+          "chapter": "第6章 统计分析",
+          "title": "描述性统计与分布形态",
+          "summary": "能计算均值、中位数与标准差并判断分布偏斜程度，说明极端值对集中趋势指标的影响差异。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 6.7,
+          "minutes": 55,
+          "prereqs": []
+        },
+        {
+          "chapter": "第6章 统计分析",
+          "title": "相关分析与回归建模",
+          "summary": "能计算相关系数并拟合简单线性回归，判断相关系数大小不能直接说明因果关系的具体理由。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 7.4,
+          "minutes": 90,
+          "prereqs": [
+            "描述性统计与分布形态"
+          ]
+        },
+        {
+          "chapter": "第7章 时间序列与经济数据",
+          "title": "时间序列的趋势与季节项",
+          "summary": "能把序列分解为趋势、季节与随机成分，并判断同比与环比指标在经济数据分析中的适用场合。",
+          "importance": 2,
+          "difficulty": 3,
+          "weight": 6.2,
+          "minutes": 90,
+          "prereqs": []
+        },
+        {
+          "chapter": "第7章 时间序列与经济数据",
+          "title": "价格指数的编制与平减",
+          "summary": "能用环比数据链式合成定基指数，并判断用价格指数把名义值换算为实际值的正确步骤顺序。",
+          "importance": 2,
+          "difficulty": 3,
+          "weight": 6.2,
+          "minutes": 90,
+          "prereqs": [
+            "时间序列的趋势与季节项"
+          ]
+        },
+        {
+          "chapter": "第8章 结果呈现与可复现分析",
+          "title": "分析脚本的结构化组织",
+          "summary": "能把读数据、清洗、计算与输出拆成独立函数，并说明固定随机种子对结果可复现的作用。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 3.6,
+          "minutes": 30,
+          "prereqs": []
+        },
+        {
+          "chapter": "第8章 结果呈现与可复现分析",
+          "title": "结果表格的导出与格式化",
+          "summary": "能把汇总结果按指定小数位导出为表格文件，判断编码与分隔符设置对中文列名显示的影响。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 3.6,
+          "minutes": 30,
+          "prereqs": []
+        },
+        {
+          "chapter": "第8章 结果呈现与可复现分析",
+          "title": "分析结论的表述规范",
+          "summary": "能用有数据支撑的措辞描述发现并避免绝对化断言，判断结论超出样本范围时的适用限制。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 3.6,
+          "minutes": 30,
+          "prereqs": []
+        }
+      ]
+    }
+  ]
+}

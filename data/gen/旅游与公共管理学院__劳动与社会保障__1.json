@@ -1,0 +1,867 @@
+{
+  "college": "旅游与公共管理学院",
+  "major": "劳动与社会保障",
+  "batch": 1,
+  "courses": [
+    {
+      "name": "社会学概论",
+      "points": [
+        {
+          "chapter": "第1章 社会学的学科性质",
+          "title": "社会学的研究对象",
+          "summary": "能说明社会学研究社会关系与社会行动的基本方式，判断它与其他社会科学在研究对象上的层次差别。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 8,
+          "minutes": 40,
+          "prereqs": []
+        },
+        {
+          "chapter": "第1章 社会学的学科性质",
+          "title": "社会学的学科特点",
+          "summary": "能说明社会学整体性、综合性与实证性的学科特点，判断这些特点对研究选题与方法的约束。",
+          "importance": 2,
+          "difficulty": 1,
+          "weight": 5,
+          "minutes": 30,
+          "prereqs": [
+            "社会学的研究对象"
+          ]
+        },
+        {
+          "chapter": "第2章 社会与文化",
+          "title": "文化的构成与特征",
+          "summary": "能列出符号、价值观、规范与物质产品等文化要素，判断文化相对主义与民族中心主义的区别。",
+          "importance": 3,
+          "difficulty": 1,
+          "weight": 8,
+          "minutes": 35,
+          "prereqs": [
+            "社会学的研究对象"
+          ]
+        },
+        {
+          "chapter": "第2章 社会与文化",
+          "title": "文化变迁与文化滞后",
+          "summary": "能用文化滞后说明物质文化变迁快于非物质文化的现象，判断社会整合面临的压力，并说明调适的基本方向。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5,
+          "minutes": 70,
+          "prereqs": [
+            "文化的构成与特征"
+          ]
+        },
+        {
+          "chapter": "第3章 社会化与人格",
+          "title": "社会化的主体与过程",
+          "summary": "能说明家庭、学校、同辈群体与大众传媒在社会化中的作用，判断不同阶段的社会化任务。",
+          "importance": 3,
+          "difficulty": 1,
+          "weight": 8,
+          "minutes": 25,
+          "prereqs": [
+            "社会学的研究对象"
+          ]
+        },
+        {
+          "chapter": "第3章 社会化与人格",
+          "title": "库利的镜中我理论",
+          "summary": "能用镜中我说明自我概念如何在他人评价与想象中形成，判断初级群体对人格发展的意义。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5,
+          "minutes": 50,
+          "prereqs": [
+            "社会化的主体与过程"
+          ]
+        },
+        {
+          "chapter": "第3章 社会化与人格",
+          "title": "米德的自我发展理论",
+          "summary": "能说明模仿、游戏与竞赛三个阶段，判断主我与客我在社会互动中的相互制约，说明符号在自我形成中的作用。",
+          "importance": 2,
+          "difficulty": 3,
+          "weight": 5,
+          "minutes": 75,
+          "prereqs": [
+            "库利的镜中我理论"
+          ]
+        },
+        {
+          "chapter": "第4章 社会互动与社会结构",
+          "title": "社会角色的扮演与失调",
+          "summary": "能区分角色期待、角色领悟与角色实践，判断角色冲突、角色不清与角色失败的表现，说明角色距离的成因。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 8,
+          "minutes": 70,
+          "prereqs": [
+            "社会学的研究对象"
+          ]
+        },
+        {
+          "chapter": "第4章 社会互动与社会结构",
+          "title": "符号互动论的互动观",
+          "summary": "能用情境定义与符号意义说明日常互动中的意义协商，判断印象整饰的常见策略，说明情境定义对行为的影响。",
+          "importance": 2,
+          "difficulty": 3,
+          "weight": 5,
+          "minutes": 105,
+          "prereqs": [
+            "社会角色的扮演与失调"
+          ]
+        },
+        {
+          "chapter": "第4章 社会互动与社会结构",
+          "title": "初级群体与次级群体",
+          "summary": "能从关系性质、互动频率与情感投入比较初级群体与次级群体，判断其功能差异，说明在社会整合中的作用。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 3,
+          "minutes": 30,
+          "prereqs": []
+        },
+        {
+          "chapter": "第5章 社会组织与科层制",
+          "title": "科层制的特征与反功能",
+          "summary": "能列出层级节制、分工与规则化等特征，判断目标置换与仪式主义等反功能的成因，说明科层制的适用边界。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 8,
+          "minutes": 60,
+          "prereqs": [
+            "社会学的研究对象"
+          ]
+        },
+        {
+          "chapter": "第5章 社会组织与科层制",
+          "title": "组织目标与非正式结构",
+          "summary": "能说明正式组织目标的层级体系，判断非正式结构对组织沟通与运行效率的双重影响，说明管理上的应对方式。",
+          "importance": 1,
+          "difficulty": 2,
+          "weight": 3,
+          "minutes": 70,
+          "prereqs": [
+            "科层制的特征与反功能"
+          ]
+        },
+        {
+          "chapter": "第6章 社会分层与社会流动",
+          "title": "社会分层的标准与理论",
+          "summary": "能比较功能论与冲突论对分层原因的解释，判断收入、职业与权力等分层标准的适用，说明结构的再生产机制。",
+          "importance": 2,
+          "difficulty": 3,
+          "weight": 5,
+          "minutes": 90,
+          "prereqs": [
+            "社会学的研究对象"
+          ]
+        },
+        {
+          "chapter": "第6章 社会分层与社会流动",
+          "title": "社会流动的类型与通道",
+          "summary": "能区分垂直流动与水平流动、代际流动与代内流动，判断教育等流动通道的作用，说明结构性流动的成因。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 8,
+          "minutes": 50,
+          "prereqs": [
+            "社会分层的标准与理论"
+          ]
+        },
+        {
+          "chapter": "第7章 社会制度与社会问题",
+          "title": "社会制度的构成与功能",
+          "summary": "能说明社会制度的规范体系与执行机构，判断制度在满足需要与维持秩序上的功能，说明制度变迁的常见形式。",
+          "importance": 1,
+          "difficulty": 2,
+          "weight": 3,
+          "minutes": 60,
+          "prereqs": []
+        },
+        {
+          "chapter": "第7章 社会制度与社会问题",
+          "title": "社会问题的界定与特征",
+          "summary": "能说明社会问题被公众与权力机构认定的过程，判断其公共性、危害性与阶段性特征，说明问题演变的阶段。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5,
+          "minutes": 70,
+          "prereqs": [
+            "社会制度的构成与功能"
+          ]
+        },
+        {
+          "chapter": "第7章 社会制度与社会问题",
+          "title": "越轨行为与失范理论",
+          "summary": "能用默顿的目标与手段脱节解释遵从、创新与退却等适应方式，判断失范的社会条件，说明社会控制的应对方式。",
+          "importance": 2,
+          "difficulty": 3,
+          "weight": 5,
+          "minutes": 75,
+          "prereqs": [
+            "社会问题的界定与特征"
+          ]
+        },
+        {
+          "chapter": "第7章 社会制度与社会问题",
+          "title": "社会变迁与现代化",
+          "summary": "能区分进化、革命与改革等变迁形式，判断现代化的工业化、城市化与理性化维度，说明传统与现代的结构差异。",
+          "importance": 1,
+          "difficulty": 2,
+          "weight": 3,
+          "minutes": 50,
+          "prereqs": [
+            "社会问题的界定与特征"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "管理学原理",
+      "points": [
+        {
+          "chapter": "第1章 管理与管理者",
+          "title": "管理的含义与基本职能",
+          "summary": "能说明管理在效率与效果上的双重目标，判断计划、组织、领导与控制四项职能的分工，说明管理者的职责范围。",
+          "importance": 3,
+          "difficulty": 1,
+          "weight": 7.3,
+          "minutes": 25,
+          "prereqs": []
+        },
+        {
+          "chapter": "第1章 管理与管理者",
+          "title": "管理者的角色与技能",
+          "summary": "能对照明茨伯格的十种角色与三类管理技能，判断不同层级管理者的能力结构差异，说明角色转换的难点。",
+          "importance": 2,
+          "difficulty": 1,
+          "weight": 4.8,
+          "minutes": 30,
+          "prereqs": [
+            "管理的含义与基本职能"
+          ]
+        },
+        {
+          "chapter": "第2章 管理思想的演进",
+          "title": "泰勒的科学管理原理",
+          "summary": "能说明工作定额、标准化与差别计件工资制的主张，判断科学管理的历史贡献与局限，说明其适用条件。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 7.6,
+          "minutes": 60,
+          "prereqs": [
+            "管理的含义与基本职能"
+          ]
+        },
+        {
+          "chapter": "第2章 管理思想的演进",
+          "title": "法约尔的一般管理理论",
+          "summary": "能复述计划、组织、指挥、协调与控制五要素，判断十四条原则在组织管理中的适用范围，说明其理论地位。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 4.8,
+          "minutes": 70,
+          "prereqs": [
+            "泰勒的科学管理原理"
+          ]
+        },
+        {
+          "chapter": "第2章 管理思想的演进",
+          "title": "梅奥的人际关系学说",
+          "summary": "能用霍桑实验说明社会人假设，判断非正式群体与士气对生产效率的实际影响，说明人际关系学说的启示。",
+          "importance": 3,
+          "difficulty": 1,
+          "weight": 7.6,
+          "minutes": 25,
+          "prereqs": [
+            "泰勒的科学管理原理"
+          ]
+        },
+        {
+          "chapter": "第3章 计划与决策",
+          "title": "计划的层次与编制步骤",
+          "summary": "能说明使命、目标、战略与作业计划的层次，判断滚动计划法的适用条件与优点，说明计划编制的基本步骤。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 4.8,
+          "minutes": 50,
+          "prereqs": [
+            "管理的含义与基本职能"
+          ]
+        },
+        {
+          "chapter": "第3章 计划与决策",
+          "title": "目标管理的基本过程",
+          "summary": "能说明目标设定、实施与考核的循环，判断目标管理流于形式的主要原因，说明与其他管理方式的配合。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 4.8,
+          "minutes": 60,
+          "prereqs": [
+            "计划的层次与编制步骤"
+          ]
+        },
+        {
+          "chapter": "第3章 计划与决策",
+          "title": "决策的类型与决策过程",
+          "summary": "能区分程序化与非程序化决策，判断有限理性下满意原则与理性决策步骤的差别，说明决策中的信息约束。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 7.6,
+          "minutes": 90,
+          "prereqs": [
+            "计划的层次与编制步骤"
+          ]
+        },
+        {
+          "chapter": "第4章 组织设计与组织结构",
+          "title": "管理幅度与管理层次",
+          "summary": "能说明管理幅度与管理层次的制约关系，判断扁平结构与高耸结构的适用条件，说明层级设计的权衡。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 4.8,
+          "minutes": 40,
+          "prereqs": [
+            "管理的含义与基本职能"
+          ]
+        },
+        {
+          "chapter": "第4章 组织设计与组织结构",
+          "title": "组织部门化的基本形式",
+          "summary": "能比较职能制、事业部制与矩阵制的优缺点，判断不同规模与战略下的结构选择，说明部门化的划分依据。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 7.6,
+          "minutes": 50,
+          "prereqs": [
+            "管理幅度与管理层次"
+          ]
+        },
+        {
+          "chapter": "第4章 组织设计与组织结构",
+          "title": "组织文化的层次与功能",
+          "summary": "能说明精神层、制度层与物质层的关系，判断组织文化对凝聚力与绩效的作用，说明文化建设的着力点。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 2.9,
+          "minutes": 35,
+          "prereqs": [
+            "管理幅度与管理层次"
+          ]
+        },
+        {
+          "chapter": "第5章 领导与激励",
+          "title": "领导特质与行为理论",
+          "summary": "能比较特质理论与行为理论的解释力，判断领导方式连续统一体与四分图的划分依据，说明领导风格的识别方法。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 4.8,
+          "minutes": 70,
+          "prereqs": [
+            "管理者的角色与技能"
+          ]
+        },
+        {
+          "chapter": "第5章 领导与激励",
+          "title": "需要层次与双因素理论",
+          "summary": "能比较马斯洛与赫茨伯格对激励来源的判断，说明保健因素与激励因素的不同作用，判断激励设计的顺序。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 7.6,
+          "minutes": 40,
+          "prereqs": [
+            "领导特质与行为理论"
+          ]
+        },
+        {
+          "chapter": "第5章 领导与激励",
+          "title": "期望理论与公平理论",
+          "summary": "能用效价、期望与工具性说明激励力，判断公平比较引发的行为调整方式，说明期望理论在管理中的运用。",
+          "importance": 2,
+          "difficulty": 3,
+          "weight": 4.8,
+          "minutes": 105,
+          "prereqs": [
+            "需要层次与双因素理论"
+          ]
+        },
+        {
+          "chapter": "第6章 控制与沟通",
+          "title": "控制过程与控制类型",
+          "summary": "能说明确立标准、衡量绩效与纠正偏差三个环节，判断前馈、同期与反馈控制的差别，说明有效控制的要求。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 7.6,
+          "minutes": 60,
+          "prereqs": [
+            "管理的含义与基本职能"
+          ]
+        },
+        {
+          "chapter": "第6章 控制与沟通",
+          "title": "沟通渠道与沟通障碍",
+          "summary": "能区分正式与非正式沟通网络，判断过滤、选择性知觉与语言差异造成的沟通障碍，说明改善沟通的途径。",
+          "importance": 1,
+          "difficulty": 2,
+          "weight": 2.9,
+          "minutes": 70,
+          "prereqs": [
+            "控制过程与控制类型"
+          ]
+        },
+        {
+          "chapter": "第6章 控制与沟通",
+          "title": "冲突管理与协调方法",
+          "summary": "能说明冲突的建设性与破坏性作用，判断回避、迁就、妥协与协作策略的适用场合，说明冲突管理的步骤。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 4.8,
+          "minutes": 40,
+          "prereqs": [
+            "沟通渠道与沟通障碍"
+          ]
+        },
+        {
+          "chapter": "第6章 控制与沟通",
+          "title": "组织变革与管理创新",
+          "summary": "能说明变革的动因与阻力来源，判断解冻、变革与再冻结三阶段的实施要点，说明变革阻力的化解方式。",
+          "importance": 1,
+          "difficulty": 3,
+          "weight": 2.9,
+          "minutes": 90,
+          "prereqs": [
+            "管理的含义与基本职能"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "法学概论",
+      "points": [
+        {
+          "chapter": "第1章 法的本质与渊源",
+          "title": "法的概念与基本特征",
+          "summary": "能说明法的规范性、国家意志性与强制性，判断法与道德、政策在调整方式上的区别，说明法的社会作用。",
+          "importance": 2,
+          "difficulty": 1,
+          "weight": 5,
+          "minutes": 25,
+          "prereqs": []
+        },
+        {
+          "chapter": "第1章 法的本质与渊源",
+          "title": "法的渊源与效力等级",
+          "summary": "能列举宪法、法律、行政法规与地方性法规，判断法律规范冲突时的适用顺序，说明效力等级的判断规则。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 8,
+          "minutes": 50,
+          "prereqs": [
+            "法的概念与基本特征"
+          ]
+        },
+        {
+          "chapter": "第2章 法律体系与法律关系",
+          "title": "法律部门与法律体系",
+          "summary": "能说明法律体系的构成与划分标准，判断宪法相关法、民商法与行政法的归属，说明部门法的调整对象。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5,
+          "minutes": 60,
+          "prereqs": [
+            "法的渊源与效力等级"
+          ]
+        },
+        {
+          "chapter": "第2章 法律体系与法律关系",
+          "title": "法律关系的构成要素",
+          "summary": "能辨识法律关系的主体、客体与内容，判断法律事实引起权利义务变动的两种情形，说明权利能力的差别。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 8,
+          "minutes": 70,
+          "prereqs": [
+            "法律部门与法律体系"
+          ]
+        },
+        {
+          "chapter": "第2章 法律体系与法律关系",
+          "title": "法律责任的构成与种类",
+          "summary": "能区分民事、行政、刑事与违宪责任，判断归责原则与免责条件在具体情形中的适用，说明责任竞合的处理。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5,
+          "minutes": 40,
+          "prereqs": [
+            "法律关系的构成要素"
+          ]
+        },
+        {
+          "chapter": "第3章 法的制定与实施",
+          "title": "法律制定的基本程序",
+          "summary": "能说明提出议案、审议、表决与公布四个阶段，判断立法权限与备案审查的要求，说明公众参与的方式。",
+          "importance": 2,
+          "difficulty": 1,
+          "weight": 5,
+          "minutes": 30,
+          "prereqs": [
+            "法的渊源与效力等级"
+          ]
+        },
+        {
+          "chapter": "第3章 法的制定与实施",
+          "title": "法的适用与法律解释",
+          "summary": "能比较文义、体系与目的解释方法，判断法律推理中演绎与类比推理的适用条件，说明解释冲突的解决。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 8,
+          "minutes": 75,
+          "prereqs": [
+            "法律制定的基本程序"
+          ]
+        },
+        {
+          "chapter": "第3章 法的制定与实施",
+          "title": "违法构成与法律制裁",
+          "summary": "能说明违法的构成要件与制裁种类，判断法律监督体系中的国家监督与社会监督，说明制裁的适用原则。",
+          "importance": 1,
+          "difficulty": 2,
+          "weight": 3,
+          "minutes": 70,
+          "prereqs": [
+            "法律责任的构成与种类"
+          ]
+        },
+        {
+          "chapter": "第4章 宪法与行政法",
+          "title": "宪法的基本原则与效力",
+          "summary": "能说明人民主权、基本人权与法治原则在宪法制度中的体现，判断宪法至上的要求，说明宪法监督的方式。",
+          "importance": 3,
+          "difficulty": 1,
+          "weight": 8,
+          "minutes": 25,
+          "prereqs": [
+            "法的概念与基本特征"
+          ]
+        },
+        {
+          "chapter": "第4章 宪法与行政法",
+          "title": "公民基本权利与义务",
+          "summary": "能分类说明平等权、政治权利与人身自由，判断权利行使的界限与义务的对应关系，说明权利救济的途径。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 8,
+          "minutes": 50,
+          "prereqs": [
+            "宪法的基本原则与效力"
+          ]
+        },
+        {
+          "chapter": "第4章 宪法与行政法",
+          "title": "行政行为的合法要件",
+          "summary": "能说明主体、权限、内容与程序合法要求，判断行政行为无效与可撤销的区分，说明行政救济途径的选择。",
+          "importance": 2,
+          "difficulty": 3,
+          "weight": 5,
+          "minutes": 60,
+          "prereqs": [
+            "公民基本权利与义务"
+          ]
+        },
+        {
+          "chapter": "第5章 民法与刑法",
+          "title": "民事法律行为的效力",
+          "summary": "能区分有效、无效、可撤销与效力待定，判断意思表示瑕疵对行为效力的影响，说明效力补正的条件。",
+          "importance": 2,
+          "difficulty": 3,
+          "weight": 5,
+          "minutes": 75,
+          "prereqs": [
+            "法律关系的构成要素"
+          ]
+        },
+        {
+          "chapter": "第5章 民法与刑法",
+          "title": "物权与债权的区别",
+          "summary": "能从权利性质、客体与效力比较物权和债权，判断物权法定与公示公信原则的意义，说明担保物权的功能。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 8,
+          "minutes": 40,
+          "prereqs": [
+            "民事法律行为的效力"
+          ]
+        },
+        {
+          "chapter": "第5章 民法与刑法",
+          "title": "犯罪构成的基本要件",
+          "summary": "能说明犯罪客体、客观方面、主体与主观方面，判断故意、过失与意外事件的界限，说明共同犯罪的认定。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 8,
+          "minutes": 50,
+          "prereqs": [
+            "法律责任的构成与种类"
+          ]
+        },
+        {
+          "chapter": "第5章 民法与刑法",
+          "title": "刑罚种类与适用制度",
+          "summary": "能区分主刑与附加刑，判断累犯、自首与缓刑的适用条件及数罪并罚的基本规则，说明量刑的情节考量。",
+          "importance": 2,
+          "difficulty": 3,
+          "weight": 5,
+          "minutes": 120,
+          "prereqs": [
+            "犯罪构成的基本要件"
+          ]
+        },
+        {
+          "chapter": "第6章 诉讼与法治",
+          "title": "三大诉讼程序的基本构造",
+          "summary": "能比较民事、刑事与行政诉讼的启动方式，判断证明责任分配与审判监督的差别，说明诉讼时效的意义。",
+          "importance": 1,
+          "difficulty": 2,
+          "weight": 3,
+          "minutes": 70,
+          "prereqs": [
+            "犯罪构成的基本要件"
+          ]
+        },
+        {
+          "chapter": "第6章 诉讼与法治",
+          "title": "法治国家与法治政府",
+          "summary": "能说明依法治国与以德治国相结合的要求，判断法治政府与公正司法的基本标准，说明法律监督的体系。",
+          "importance": 1,
+          "difficulty": 2,
+          "weight": 3,
+          "minutes": 40,
+          "prereqs": [
+            "宪法的基本原则与效力"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "经济学基础",
+      "points": [
+        {
+          "chapter": "第1章 经济学的研究对象",
+          "title": "稀缺性与机会成本",
+          "summary": "能用生产可能性边界说明资源稀缺下的取舍，判断机会成本与沉没成本的区别，说明资源配置的效率含义。",
+          "importance": 3,
+          "difficulty": 1,
+          "weight": 7.3,
+          "minutes": 25,
+          "prereqs": []
+        },
+        {
+          "chapter": "第1章 经济学的研究对象",
+          "title": "微观与宏观经济学",
+          "summary": "能区分微观的资源配置分析与宏观的总量分析，判断实证分析与规范分析的差别，说明经济学的基本假设。",
+          "importance": 2,
+          "difficulty": 1,
+          "weight": 4.8,
+          "minutes": 30,
+          "prereqs": [
+            "稀缺性与机会成本"
+          ]
+        },
+        {
+          "chapter": "第2章 供求与价格",
+          "title": "需求定理与需求变动",
+          "summary": "能区分需求量的变动与需求的变动，判断收入、偏好与相关商品价格的影响，说明需求曲线的移动方向。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 4.8,
+          "minutes": 60,
+          "prereqs": [
+            "稀缺性与机会成本"
+          ]
+        },
+        {
+          "chapter": "第2章 供求与价格",
+          "title": "供给定理与市场均衡",
+          "summary": "能说明供给与需求共同决定均衡价格，判断过剩与短缺条件下价格的调整方向，说明均衡变动的比较分析。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 7.6,
+          "minutes": 70,
+          "prereqs": [
+            "需求定理与需求变动"
+          ]
+        },
+        {
+          "chapter": "第2章 供求与价格",
+          "title": "需求价格弹性及其应用",
+          "summary": "能说明需求价格弹性的计算思路，判断弹性大小与总收益变动之间的关系，说明弹性在企业定价中的运用。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 7.6,
+          "minutes": 120,
+          "prereqs": [
+            "供给定理与市场均衡"
+          ]
+        },
+        {
+          "chapter": "第2章 供求与价格",
+          "title": "价格管制的经济后果",
+          "summary": "能说明最高限价与最低保护价对均衡数量与效率的影响，判断短缺与过剩的成因，说明管制带来的福利损失。",
+          "importance": 1,
+          "difficulty": 2,
+          "weight": 2.9,
+          "minutes": 50,
+          "prereqs": [
+            "供给定理与市场均衡"
+          ]
+        },
+        {
+          "chapter": "第3章 消费者行为",
+          "title": "效用与边际效用递减",
+          "summary": "能用边际效用递减规律解释需求曲线向右下方倾斜，判断消费者剩余的含义，说明效用最大化的条件。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 4.8,
+          "minutes": 60,
+          "prereqs": [
+            "需求价格弹性及其应用"
+          ]
+        },
+        {
+          "chapter": "第3章 消费者行为",
+          "title": "无差异曲线与预算约束",
+          "summary": "能说明消费者均衡的相切条件，判断收入效应与替代效应对需求量的不同方向，说明需求曲线的推导思路。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 7.6,
+          "minutes": 90,
+          "prereqs": [
+            "效用与边际效用递减"
+          ]
+        },
+        {
+          "chapter": "第4章 厂商与生产",
+          "title": "生产函数与边际报酬递减",
+          "summary": "能说明短期生产的三个阶段，判断可变要素投入的合理区间与边际产量的变化，说明规模报酬的类型。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 7.6,
+          "minutes": 40,
+          "prereqs": [
+            "稀缺性与机会成本"
+          ]
+        },
+        {
+          "chapter": "第4章 厂商与生产",
+          "title": "成本分类与成本曲线",
+          "summary": "能区分固定成本与可变成本，判断平均成本与边际成本相交于最低点的原因，说明长期成本曲线的形成。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 4.8,
+          "minutes": 50,
+          "prereqs": [
+            "生产函数与边际报酬递减"
+          ]
+        },
+        {
+          "chapter": "第5章 市场结构",
+          "title": "完全竞争市场的厂商均衡",
+          "summary": "能说明价格接受者的短期均衡条件，判断停业点与长期经济利润消失的原因，说明行业供给曲线的形成。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 7.6,
+          "minutes": 60,
+          "prereqs": [
+            "成本分类与成本曲线"
+          ]
+        },
+        {
+          "chapter": "第5章 市场结构",
+          "title": "垄断市场的定价与效率",
+          "summary": "能说明垄断厂商按边际收益等于边际成本定产，判断垄断造成的无谓损失，说明价格歧视的适用条件。",
+          "importance": 2,
+          "difficulty": 3,
+          "weight": 4.8,
+          "minutes": 75,
+          "prereqs": [
+            "完全竞争市场的厂商均衡"
+          ]
+        },
+        {
+          "chapter": "第5章 市场结构",
+          "title": "垄断竞争与寡头市场",
+          "summary": "能比较四种市场结构的特征，判断寡头市场相互依存下的博弈与合谋现象，说明产品差异的竞争作用。",
+          "importance": 1,
+          "difficulty": 2,
+          "weight": 2.9,
+          "minutes": 40,
+          "prereqs": [
+            "完全竞争市场的厂商均衡"
+          ]
+        },
+        {
+          "chapter": "第6章 国民收入与宏观调控",
+          "title": "国内生产总值的核算",
+          "summary": "能说明GDP的支出法构成，判断其作为经济福利指标的局限，说明国民收入核算中的恒等关系。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 7.6,
+          "minutes": 50,
+          "prereqs": [
+            "稀缺性与机会成本"
+          ]
+        },
+        {
+          "chapter": "第6章 国民收入与宏观调控",
+          "title": "通货膨胀的类型与影响",
+          "summary": "能区分需求拉动与成本推动型通胀，判断通胀对债权人、债务人与固定收入者的影响，说明预期的治理。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 4.8,
+          "minutes": 60,
+          "prereqs": [
+            "国内生产总值的核算"
+          ]
+        },
+        {
+          "chapter": "第6章 国民收入与宏观调控",
+          "title": "失业类型与充分就业",
+          "summary": "能区分摩擦性、结构性与周期性失业，判断自然失业率与充分就业的政策含义，说明失业治理的工具。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 4.8,
+          "minutes": 70,
+          "prereqs": [
+            "国内生产总值的核算"
+          ]
+        },
+        {
+          "chapter": "第6章 国民收入与宏观调控",
+          "title": "财政政策与货币政策工具",
+          "summary": "能说明政府支出、税收与存款准备金率等工具的作用方向，判断政策搭配的效果，说明自动稳定器的作用。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 4.8,
+          "minutes": 40,
+          "prereqs": [
+            "国内生产总值的核算"
+          ]
+        },
+        {
+          "chapter": "第6章 国民收入与宏观调控",
+          "title": "乘数原理与政策时滞",
+          "summary": "能说明投资乘数的传导过程，判断财政与货币政策在决策与执行时滞上的差异，说明政策协调的必要性。",
+          "importance": 1,
+          "difficulty": 3,
+          "weight": 2.9,
+          "minutes": 90,
+          "prereqs": [
+            "财政政策与货币政策工具"
+          ]
+        }
+      ]
+    }
+  ]
+}

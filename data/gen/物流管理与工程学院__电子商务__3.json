@@ -1,0 +1,383 @@
+{
+  "college": "物流管理与工程学院",
+  "major": "电子商务",
+  "batch": 3,
+  "courses": [
+    {
+      "name": "新媒体技术基础与应用",
+      "points": [
+        {
+          "chapter": "第1章 新媒体技术与传播特征",
+          "title": "新媒体的技术特征",
+          "summary": "能说明新媒体在数字化、互动性、即时性上的技术特征，判断其与传统媒体在传播链路上的差异。",
+          "importance": 2,
+          "difficulty": 1,
+          "weight": 5.6,
+          "minutes": 25,
+          "prereqs": []
+        },
+        {
+          "chapter": "第1章 新媒体技术与传播特征",
+          "title": "平台推荐算法的基本逻辑",
+          "summary": "能说明标签匹配、初始流量池与逐层放量的机制，判断完播与互动数据对推荐量的实际影响。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 7.8,
+          "minutes": 55,
+          "prereqs": []
+        },
+        {
+          "chapter": "第1章 新媒体技术与传播特征",
+          "title": "用户画像与内容定位",
+          "summary": "能按兴趣标签与消费场景刻画目标用户，判断账号定位、选题范围与变现方式之间是否一致。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 6.1,
+          "minutes": 45,
+          "prereqs": [
+            "平台推荐算法的基本逻辑"
+          ]
+        },
+        {
+          "chapter": "第2章 图文内容生产",
+          "title": "图文排版的视觉规范",
+          "summary": "能按留白、层级、配色规范调整版式，判断字号、行间距与图文比例变化对可读性的影响。",
+          "importance": 2,
+          "difficulty": 1,
+          "weight": 5.3,
+          "minutes": 30,
+          "prereqs": []
+        },
+        {
+          "chapter": "第2章 图文内容生产",
+          "title": "标题写作的结构与改写",
+          "summary": "能用数字、悬念、对比三种结构改写标题，判断标题与内容不符带来的负面效果与平台处罚。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5.8,
+          "minutes": 45,
+          "prereqs": []
+        },
+        {
+          "chapter": "第2章 图文内容生产",
+          "title": "选题库的建立与复用",
+          "summary": "能按热点、常青、系列三类归档选题，判断同一选题在不同平台上的重组、改写与复用方式。",
+          "importance": 1,
+          "difficulty": 2,
+          "weight": 3.4,
+          "minutes": 40,
+          "prereqs": []
+        },
+        {
+          "chapter": "第3章 短视频拍摄与剪辑",
+          "title": "短视频脚本的分镜设计",
+          "summary": "能把文案拆成分镜表并标注景别与时长，判断节奏与信息密度是否匹配目标时长与受众耐心。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 8.3,
+          "minutes": 70,
+          "prereqs": []
+        },
+        {
+          "chapter": "第3章 短视频拍摄与剪辑",
+          "title": "手机拍摄的构图与光线",
+          "summary": "能使用三分法与引导线安排主体位置，判断顺光、侧光、逆光条件下应如何调整曝光与补光。",
+          "importance": 2,
+          "difficulty": 1,
+          "weight": 5.2,
+          "minutes": 35,
+          "prereqs": []
+        },
+        {
+          "chapter": "第3章 短视频拍摄与剪辑",
+          "title": "剪辑软件的时间线操作",
+          "summary": "能在时间线上完成分割、裁切与拼接，判断轨道层级对画面叠加顺序与音画同步的具体影响。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 7.5,
+          "minutes": 55,
+          "prereqs": []
+        },
+        {
+          "chapter": "第3章 短视频拍摄与剪辑",
+          "title": "字幕与转场的添加",
+          "summary": "能批量生成并逐句校对字幕时间轴，判断转场与特效过多对观看节奏造成的干扰与取舍标准。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5.9,
+          "minutes": 45,
+          "prereqs": [
+            "剪辑软件的时间线操作"
+          ]
+        },
+        {
+          "chapter": "第4章 直播技术与运营",
+          "title": "直播间的场景搭建",
+          "summary": "能按机位、灯光、背景、收音四个要素布置直播间，判断画面信息与商品展示之间的配合关系。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5.6,
+          "minutes": 50,
+          "prereqs": []
+        },
+        {
+          "chapter": "第4章 直播技术与运营",
+          "title": "直播话术的节奏控制",
+          "summary": "能按开场留人、产品讲解、促成下单、返场四段安排话术，判断停留时长与转化节点的关系。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 8.1,
+          "minutes": 65,
+          "prereqs": [
+            "直播间的场景搭建"
+          ]
+        },
+        {
+          "chapter": "第4章 直播技术与运营",
+          "title": "直播推流与设备连接",
+          "summary": "能说明采集、编码、推流三个环节的设备连接方式，判断卡顿、掉帧与延迟的逐层排查顺序。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 6,
+          "minutes": 50,
+          "prereqs": []
+        },
+        {
+          "chapter": "第5章 数据监测与矩阵运营",
+          "title": "平台数据后台的核心指标",
+          "summary": "能区分曝光、点击、完播、涨粉四类指标，判断指标异常时该从内容、封面还是投放找原因。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 7.4,
+          "minutes": 50,
+          "prereqs": [
+            "平台推荐算法的基本逻辑"
+          ]
+        },
+        {
+          "chapter": "第5章 数据监测与矩阵运营",
+          "title": "内容矩阵的账号分工",
+          "summary": "能按主号、垂类号、素人号划分矩阵角色，判断内容互推与流量承接路径的设计是否成立。",
+          "importance": 1,
+          "difficulty": 2,
+          "weight": 3.8,
+          "minutes": 40,
+          "prereqs": []
+        },
+        {
+          "chapter": "第5章 数据监测与矩阵运营",
+          "title": "自然流量与付费投放的配比",
+          "summary": "能按自然流量的稳定程度确定投放比例，判断付费投放拉动自然推荐成立所需的内容条件。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 8.2,
+          "minutes": 65,
+          "prereqs": [
+            "平台数据后台的核心指标"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "跨境电商运营与实务",
+      "points": [
+        {
+          "chapter": "第1章 跨境电商模式与平台",
+          "title": "跨境电商的主要业务模式",
+          "summary": "能区分平台自营、第三方卖家与独立站三种模式，判断各自在流量获取与品牌沉淀上的得失。",
+          "importance": 2,
+          "difficulty": 1,
+          "weight": 5.3,
+          "minutes": 30,
+          "prereqs": []
+        },
+        {
+          "chapter": "第1章 跨境电商模式与平台",
+          "title": "主流跨境平台的规则差异",
+          "summary": "能比较不同平台在佣金、账期、纠纷裁决上的规则差别，判断选择平台时应优先核对的条款。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5.7,
+          "minutes": 50,
+          "prereqs": []
+        },
+        {
+          "chapter": "第1章 跨境电商模式与平台",
+          "title": "海外市场的需求调研",
+          "summary": "能用搜索趋势与竞品评价挖掘需求缺口，判断区域市场在季节性、价格带与合规门槛上的差异。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 7.4,
+          "minutes": 55,
+          "prereqs": []
+        },
+        {
+          "chapter": "第2章 选品与供应链管理",
+          "title": "选品的成本与竞争分析",
+          "summary": "能把采购、头程、佣金与退货损耗计入成本，判断毛利率能否覆盖推广投入并留出安全边际。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 7.8,
+          "minutes": 70,
+          "prereqs": [
+            "海外市场的需求调研"
+          ]
+        },
+        {
+          "chapter": "第2章 选品与供应链管理",
+          "title": "供应商开发与验货要点",
+          "summary": "能按产能、资质、交期筛选供应商，判断到货抽检中外观与功能缺陷的判定标准与处理方式。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5,
+          "minutes": 50,
+          "prereqs": []
+        },
+        {
+          "chapter": "第2章 选品与供应链管理",
+          "title": "跨境商品信息的本地化",
+          "summary": "能按目标市场的用词习惯与合规要求改写标题与描述，判断直译造成的理解偏差与搜索失效。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5.5,
+          "minutes": 45,
+          "prereqs": [
+            "海外市场的需求调研"
+          ]
+        },
+        {
+          "chapter": "第2章 选品与供应链管理",
+          "title": "跨境包装与合规标识",
+          "summary": "能识别标签、认证与环保标识的要求，判断包装不合规被扣关或下架的常见原因与整改顺序。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 3.2,
+          "minutes": 30,
+          "prereqs": []
+        },
+        {
+          "chapter": "第3章 跨境店铺运营",
+          "title": "跨境店铺的评分体系",
+          "summary": "能说明订单缺陷率、迟发率与有效追踪率的口径，判断账号受限前会出现的风险信号与整改动作。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 7.1,
+          "minutes": 45,
+          "prereqs": []
+        },
+        {
+          "chapter": "第3章 跨境店铺运营",
+          "title": "关键词与类目匹配",
+          "summary": "能按核心词与长尾词分层布局标题，判断类目错放对曝光、点击与转化带来的连锁负面影响。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 7.6,
+          "minutes": 50,
+          "prereqs": [
+            "跨境商品信息的本地化"
+          ]
+        },
+        {
+          "chapter": "第3章 跨境店铺运营",
+          "title": "站内广告的投放结构",
+          "summary": "能按自动、手动、品牌三类广告分组搭建投放结构，判断否定词添加、预算分配与出价调整的节奏。",
+          "importance": 2,
+          "difficulty": 3,
+          "weight": 4.9,
+          "minutes": 70,
+          "prereqs": [
+            "关键词与类目匹配"
+          ]
+        },
+        {
+          "chapter": "第3章 跨境店铺运营",
+          "title": "跨境评价与售后维护",
+          "summary": "能设计评价邀约与差评挽回流程，判断退款、补发与申诉三种处理在账号健康指标上的轻重。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5.6,
+          "minutes": 45,
+          "prereqs": [
+            "跨境店铺的评分体系"
+          ]
+        },
+        {
+          "chapter": "第4章 跨境物流与关务",
+          "title": "海外仓与直邮的选择",
+          "summary": "能比较海外仓与直邮在时效、资金占用与滞销风险上的差别，判断适合采用海外仓的品类。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 7,
+          "minutes": 60,
+          "prereqs": []
+        },
+        {
+          "chapter": "第4章 跨境物流与关务",
+          "title": "国际物流时效与成本",
+          "summary": "能按重量段与目的地核算头程与尾程成本，判断对买家承诺的时效是否可达、运费如何定价。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5.3,
+          "minutes": 45,
+          "prereqs": [
+            "海外仓与直邮的选择"
+          ]
+        },
+        {
+          "chapter": "第4章 跨境物流与关务",
+          "title": "出口报关的单证准备",
+          "summary": "能列出报关所需的商业发票、装箱单与申报要素，判断申报价值与品名不一致带来的风险。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5.7,
+          "minutes": 50,
+          "prereqs": []
+        },
+        {
+          "chapter": "第4章 跨境物流与关务",
+          "title": "跨境退货与逆向物流",
+          "summary": "能设计退货先入海外仓再集中处理的路径，判断退货成本高于货值时应当放弃退货的判断条件。",
+          "importance": 1,
+          "difficulty": 2,
+          "weight": 3.6,
+          "minutes": 40,
+          "prereqs": [
+            "海外仓与直邮的选择"
+          ]
+        },
+        {
+          "chapter": "第5章 跨境支付与合规",
+          "title": "跨境收款账户的类型",
+          "summary": "能区分平台收款、第三方收款与银行账户的到账与结汇方式，判断资金归集效率与费用差异。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5,
+          "minutes": 45,
+          "prereqs": []
+        },
+        {
+          "chapter": "第5章 跨境支付与合规",
+          "title": "汇率与结算风险控制",
+          "summary": "能说明汇率波动对毛利的影响，判断锁定汇率、分散结算币种与调价三种手段的操作时点。",
+          "importance": 2,
+          "difficulty": 3,
+          "weight": 5.5,
+          "minutes": 60,
+          "prereqs": [
+            "跨境收款账户的类型"
+          ]
+        },
+        {
+          "chapter": "第5章 跨境支付与合规",
+          "title": "知识产权与品牌备案",
+          "summary": "能说明商标注册与品牌备案的先后关系，判断侵权投诉与申诉中需要准备的授权链条材料。",
+          "importance": 1,
+          "difficulty": 2,
+          "weight": 2.8,
+          "minutes": 40,
+          "prereqs": []
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,421 @@
+{
+  "college": "外国语学院",
+  "major": "日语",
+  "batch": 3,
+  "courses": [
+    {
+      "name": "日语语言学概论",
+      "points": [
+        {
+          "chapter": "第1章 语言的本质与日语的特征",
+          "title": "语言符号的任意性与双层性",
+          "summary": "能说明符号的能指与所指之间没有必然联系，用双层性解释有限的音位如何组成无限的句子。",
+          "importance": 2,
+          "difficulty": 1,
+          "weight": 5,
+          "minutes": 25,
+          "prereqs": []
+        },
+        {
+          "chapter": "第1章 语言的本质与日语的特征",
+          "title": "日语作为黏着语的特征",
+          "summary": "能说明日语靠助词和助动词黏附在词干后表示语法关系，并指出它与孤立语、屈折语的区别在哪里。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 6,
+          "minutes": 45,
+          "prereqs": [
+            "语言符号的任意性与双层性"
+          ]
+        },
+        {
+          "chapter": "第2章 音声与音韵",
+          "title": "音素与音节的区分方法",
+          "summary": "能区分音素与音节两个单位，用最小对立对证明两个音属于不同音素，并说明自由变体的表现。",
+          "importance": 2,
+          "difficulty": 1,
+          "weight": 5.5,
+          "minutes": 25,
+          "prereqs": []
+        },
+        {
+          "chapter": "第2章 音声与音韵",
+          "title": "モーラ与音节的差异",
+          "summary": "能说明日语以拍为单位计时的特点，指出长音、促音和拨音各占一拍而汉语中并无对应单位。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5.5,
+          "minutes": 45,
+          "prereqs": [
+            "音素与音节的区分方法"
+          ]
+        },
+        {
+          "chapter": "第2章 音声与音韵",
+          "title": "声调的类型与地域分布",
+          "summary": "能区分平板式与起伏式声调，说明东京式与京阪式在词中高低位置上的差别及其分布地区。",
+          "importance": 1,
+          "difficulty": 3,
+          "weight": 5,
+          "minutes": 60,
+          "prereqs": [
+            "モーラ与音节的差异"
+          ]
+        },
+        {
+          "chapter": "第3章 文字与表记",
+          "title": "三种文字的功能分工",
+          "summary": "能说明汉字表义、平假名表语法成分、片假名表外来语和强调的分工，并判断混用是否规范。",
+          "importance": 2,
+          "difficulty": 1,
+          "weight": 5,
+          "minutes": 25,
+          "prereqs": []
+        },
+        {
+          "chapter": "第3章 文字与表记",
+          "title": "常用汉字表的沿革",
+          "summary": "能说明当用汉字表与常用汉字表的关系，指出汉字字数与音训限制随着表的修订而发生的变化。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 4.5,
+          "minutes": 25,
+          "prereqs": [
+            "三种文字的功能分工"
+          ]
+        },
+        {
+          "chapter": "第4章 语汇论",
+          "title": "和语汉语外来语的层级",
+          "summary": "能按来源把词汇分为和语、汉语和外来语，说明三者在语感正式程度与使用场合上的差别。",
+          "importance": 3,
+          "difficulty": 1,
+          "weight": 6,
+          "minutes": 30,
+          "prereqs": []
+        },
+        {
+          "chapter": "第4章 语汇论",
+          "title": "语汇的位相与使用域",
+          "summary": "能按性别、年龄、职业和场合划分词汇的使用域，判断某个说法在特定语境中是否得体可用。",
+          "importance": 1,
+          "difficulty": 2,
+          "weight": 5,
+          "minutes": 45,
+          "prereqs": [
+            "和语汉语外来语的层级"
+          ]
+        },
+        {
+          "chapter": "第5章 形态论与品词",
+          "title": "词类划分与品词体系",
+          "summary": "能按能否单独作谓语、有无活用等标准划分品词，说明名词、动词、形容词和助词之间的界线。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 6,
+          "minutes": 45,
+          "prereqs": []
+        },
+        {
+          "chapter": "第5章 形态论与品词",
+          "title": "用言活用形与活用类型",
+          "summary": "能列出动词、形容词和形容动词的活用形，判断一个用言属于哪种活用类型并说明判断理由。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 6.5,
+          "minutes": 65,
+          "prereqs": [
+            "词类划分与品词体系"
+          ]
+        },
+        {
+          "chapter": "第5章 形态论与品词",
+          "title": "助词的分类与格关系",
+          "summary": "能按格助词、接续助词、副助词和终助词分类，说明格助词如何标示名词与谓语的语法关系。",
+          "importance": 2,
+          "difficulty": 3,
+          "weight": 6,
+          "minutes": 60,
+          "prereqs": [
+            "词类划分与品词体系"
+          ]
+        },
+        {
+          "chapter": "第6章 统语论",
+          "title": "句子成分与句法结构",
+          "summary": "能划分主语、谓语、宾语和修饰语，说明日语句子以谓语为中心、修饰语一律前置的结构特点。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 6,
+          "minutes": 50,
+          "prereqs": [
+            "助词的分类与格关系"
+          ]
+        },
+        {
+          "chapter": "第6章 统语论",
+          "title": "主题与主语的区分",
+          "summary": "能区分提示主题的「は」与标示主格的「が」，说明主题可超出单句范围而主语受句法结构约束。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 6.5,
+          "minutes": 70,
+          "prereqs": [
+            "句子成分与句法结构"
+          ]
+        },
+        {
+          "chapter": "第6章 统语论",
+          "title": "修饰结构的嵌套关系",
+          "summary": "能分析连体修饰与连用修饰的层级，判断多层修饰中哪一层先结合，画出修饰关系的树形结构。",
+          "importance": 1,
+          "difficulty": 2,
+          "weight": 5.5,
+          "minutes": 50,
+          "prereqs": [
+            "句子成分与句法结构"
+          ]
+        },
+        {
+          "chapter": "第7章 敬语与待遇表现",
+          "title": "敬语的分类与构成",
+          "summary": "能按尊敬、谦让和郑重三类说明敬语的构成方式，判断同一动作在不同人物关系下的表述形式。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 6.5,
+          "minutes": 50,
+          "prereqs": []
+        },
+        {
+          "chapter": "第8章 社会语言学与方言",
+          "title": "方言与位相语的分布",
+          "summary": "能说明方言在音韵、语法和词汇三个层面的差异，指出共通语与方言并用时所受到的社会评价。",
+          "importance": 1,
+          "difficulty": 3,
+          "weight": 5,
+          "minutes": 60,
+          "prereqs": [
+            "语汇的位相与使用域"
+          ]
+        },
+        {
+          "chapter": "第8章 社会语言学与方言",
+          "title": "敬语使用的社会因素",
+          "summary": "能说明上下关系、亲疏关系和场合正式度如何共同决定敬语选择，并分析过度敬语产生的原因。",
+          "importance": 2,
+          "difficulty": 1,
+          "weight": 4.5,
+          "minutes": 30,
+          "prereqs": [
+            "敬语的分类与构成"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "日本文学概论",
+      "points": [
+        {
+          "chapter": "第1章 文学的基本概念与研究方法",
+          "title": "文学体裁的分类与界线",
+          "summary": "能按韵文、散文和戏剧划分体裁，说明小说、物语、和歌与随笔在形式上的区别与交叉之处。",
+          "importance": 2,
+          "difficulty": 1,
+          "weight": 5,
+          "minutes": 30,
+          "prereqs": []
+        },
+        {
+          "chapter": "第1章 文学的基本概念与研究方法",
+          "title": "文本细读与作品分析",
+          "summary": "能从用词、句式和叙述者位置入手分析一段文本，把语言特征与作品主题联系起来加以说明。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5,
+          "minutes": 45,
+          "prereqs": [
+            "文学体裁的分类与界线"
+          ]
+        },
+        {
+          "chapter": "第2章 上代文学",
+          "title": "记纪歌谣的文体特征",
+          "summary": "能说明记纪中歌谣的字数与句式特点，指出其口诵性、反复表现与后来定型和歌之间的差别。",
+          "importance": 2,
+          "difficulty": 1,
+          "weight": 6,
+          "minutes": 30,
+          "prereqs": []
+        },
+        {
+          "chapter": "第2章 上代文学",
+          "title": "万叶集的成立与歌风",
+          "summary": "能说明万叶集的编成层次与主要歌人群体，区分雄浑直抒与细腻抒情两种歌风在用语上的表现。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 6,
+          "minutes": 30,
+          "prereqs": [
+            "记纪歌谣的文体特征"
+          ]
+        },
+        {
+          "chapter": "第3章 中古文学",
+          "title": "物语的成立与源氏物语结构",
+          "summary": "能说明物语从说话文学到虚构叙事的形成过程，指出源氏物语由正篇与后篇构成的结构特点。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 6.5,
+          "minutes": 65,
+          "prereqs": []
+        },
+        {
+          "chapter": "第3章 中古文学",
+          "title": "和歌的枕词与挂词",
+          "summary": "能辨认和歌中的枕词、序词和挂词，说明枕词固定修饰某词、挂词借同音连接两层意思的机制。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 6,
+          "minutes": 45,
+          "prereqs": []
+        },
+        {
+          "chapter": "第3章 中古文学",
+          "title": "日记与随笔文学的特质",
+          "summary": "能区分日记文学的自传性与随笔文学的观照性，说明两者在叙述时间与作者位置上的差异。",
+          "importance": 2,
+          "difficulty": 1,
+          "weight": 5.5,
+          "minutes": 30,
+          "prereqs": [
+            "物语的成立与源氏物语结构"
+          ]
+        },
+        {
+          "chapter": "第4章 中世文学",
+          "title": "军记物语的叙事方式",
+          "summary": "能说明军记物语以和汉混交体叙述战记的特点，指出其由说唱传承到读本化过程中留下的演变痕迹。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5.5,
+          "minutes": 45,
+          "prereqs": []
+        },
+        {
+          "chapter": "第4章 中世文学",
+          "title": "能乐与狂言的戏剧特征",
+          "summary": "能说明能乐以谣曲、舞与面构成的复合表演形式，区分能与狂言在题材、角色和风格上的分工。",
+          "importance": 1,
+          "difficulty": 2,
+          "weight": 5.5,
+          "minutes": 45,
+          "prereqs": []
+        },
+        {
+          "chapter": "第5章 近世文学",
+          "title": "俳谐的季语与切字",
+          "summary": "能说明季语标示季节的作用与切字断开句意的功能，判断一句俳谐的切字位置与季语归属。",
+          "importance": 3,
+          "difficulty": 1,
+          "weight": 6,
+          "minutes": 30,
+          "prereqs": [
+            "和歌的枕词与挂词"
+          ]
+        },
+        {
+          "chapter": "第5章 近世文学",
+          "title": "近世小说的类型区分",
+          "summary": "能区分浮世草子、读本与人情本在题材、读者和文体上的差别，说明其与出版市场的关系。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5.5,
+          "minutes": 45,
+          "prereqs": []
+        },
+        {
+          "chapter": "第6章 近代文学",
+          "title": "言文一致运动的意义",
+          "summary": "能说明言文一致主张用口语体书写的背景，指出它对近代小说文体形成的影响与历史局限。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 5.5,
+          "minutes": 60,
+          "prereqs": [
+            "近世小说的类型区分"
+          ]
+        },
+        {
+          "chapter": "第6章 近代文学",
+          "title": "近代小说的叙述视角",
+          "summary": "能判断作品采用第一人称还是第三人称叙述，说明视角选择如何限制读者所能获得的信息。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 6,
+          "minutes": 70,
+          "prereqs": [
+            "言文一致运动的意义"
+          ]
+        },
+        {
+          "chapter": "第6章 近代文学",
+          "title": "自然主义与浪漫主义差异",
+          "summary": "能对比自然主义重事实与自我暴露、浪漫主义重理想与情感的特点，据作品倾向判断流派归属。",
+          "importance": 2,
+          "difficulty": 3,
+          "weight": 5.5,
+          "minutes": 65,
+          "prereqs": [
+            "近代小说的叙述视角"
+          ]
+        },
+        {
+          "chapter": "第6章 近代文学",
+          "title": "私小说的文体特征",
+          "summary": "能说明私小说以作者自身经验为素材、弱化虚构情节的特点，指出其与日记体写作的相近之处。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 6,
+          "minutes": 30,
+          "prereqs": [
+            "自然主义与浪漫主义差异"
+          ]
+        },
+        {
+          "chapter": "第7章 现代文学",
+          "title": "战后文学的主题转向",
+          "summary": "能说明战后文学对战争责任、生存虚无与身份认同的关注，指出其与战前作品在题材上的断裂。",
+          "importance": 2,
+          "difficulty": 3,
+          "weight": 5.5,
+          "minutes": 70,
+          "prereqs": []
+        },
+        {
+          "chapter": "第7章 现代文学",
+          "title": "现代文学的文体实验",
+          "summary": "能举例说明现代文学在叙述顺序、人称切换和文体混用上的实验，判断其阅读难度的来源。",
+          "importance": 1,
+          "difficulty": 2,
+          "weight": 5,
+          "minutes": 45,
+          "prereqs": [
+            "战后文学的主题转向"
+          ]
+        },
+        {
+          "chapter": "第7章 现代文学",
+          "title": "文学与媒体改编的关系",
+          "summary": "能说明作品被改编为影视或漫画时情节取舍与人物简化的规律，比较原作与改编的叙述重心。",
+          "importance": 1,
+          "difficulty": 2,
+          "weight": 4,
+          "minutes": 45,
+          "prereqs": [
+            "现代文学的文体实验"
+          ]
+        }
+      ]
+    }
+  ]
+}

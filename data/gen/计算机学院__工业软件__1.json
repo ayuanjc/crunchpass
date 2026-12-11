@@ -1,0 +1,952 @@
+{
+  "college": "计算机学院",
+  "major": "工业软件",
+  "batch": 1,
+  "courses": [
+    {
+      "name": "程序设计基础",
+      "points": [
+        {
+          "chapter": "第1章 程序设计与C语言",
+          "title": "C程序的构成与编译过程",
+          "summary": "能说明一个C程序由函数构成、源程序到可执行文件经过编译与连接的过程，会读懂简单程序的结构。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 2.6,
+          "minutes": 25,
+          "prereqs": []
+        },
+        {
+          "chapter": "第2章 数据类型与运算",
+          "title": "基本数据类型与常量表示",
+          "summary": "能区分整型、实型与字符型数据的存储方式与取值范围，正确书写整型、实型、字符与字符串常量。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 2.6,
+          "minutes": 25,
+          "prereqs": []
+        },
+        {
+          "chapter": "第2章 数据类型与运算",
+          "title": "运算符与表达式求值",
+          "summary": "能按优先级和结合性计算算术、赋值、关系与逻辑表达式，判断自增自减与强制类型转换后的结果。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 7,
+          "minutes": 59,
+          "prereqs": [
+            "基本数据类型与常量表示"
+          ]
+        },
+        {
+          "chapter": "第3章 顺序结构程序设计",
+          "title": "格式化输入输出函数的使用",
+          "summary": "能正确使用printf与scanf的格式控制符，使输入输出项与格式串类型匹配，排查常见的输入失效问题。",
+          "importance": 2,
+          "difficulty": 1,
+          "weight": 3.9,
+          "minutes": 30,
+          "prereqs": [
+            "基本数据类型与常量表示"
+          ]
+        },
+        {
+          "chapter": "第4章 选择结构程序设计",
+          "title": "if语句与嵌套选择",
+          "summary": "会根据问题画出分支流程，写出单分支、双分支与多分支的if结构，判断嵌套if中else的配对关系。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 7,
+          "minutes": 59,
+          "prereqs": [
+            "运算符与表达式求值"
+          ]
+        },
+        {
+          "chapter": "第4章 选择结构程序设计",
+          "title": "switch语句与break控制",
+          "summary": "能把多分支问题改写成switch结构，正确设置case标号与break，说明缺少break时继续执行后续分支的后果。",
+          "importance": 2,
+          "difficulty": 1,
+          "weight": 3.9,
+          "minutes": 30,
+          "prereqs": [
+            "if语句与嵌套选择"
+          ]
+        },
+        {
+          "chapter": "第5章 循环结构程序设计",
+          "title": "for循环的执行流程",
+          "summary": "能写出计数型循环，按初值、条件、循环体与增量的顺序推演变量变化，判断循环体被执行的实际次数。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 7,
+          "minutes": 59,
+          "prereqs": [
+            "运算符与表达式求值"
+          ]
+        },
+        {
+          "chapter": "第5章 循环结构程序设计",
+          "title": "while与do-while的选择",
+          "summary": "能区分先判断后执行与先执行后判断两类循环的差别，用它们处理次数未知的重复，判断循环结束的边界。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5.2,
+          "minutes": 52,
+          "prereqs": [
+            "for循环的执行流程"
+          ]
+        },
+        {
+          "chapter": "第5章 循环结构程序设计",
+          "title": "循环嵌套与break、continue",
+          "summary": "能分析双重循环的执行次数与内外层变量的变化，说明break与continue在不同层次中的作用范围与跳转结果。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 7.8,
+          "minutes": 95,
+          "prereqs": [
+            "for循环的执行流程"
+          ]
+        },
+        {
+          "chapter": "第6章 数组",
+          "title": "一维数组的定义与遍历",
+          "summary": "会定义一维数组并按下标访问元素，完成求最值、求和与逆序等遍历型处理，注意下标越界带来的错误。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 7,
+          "minutes": 59,
+          "prereqs": [
+            "for循环的执行流程"
+          ]
+        },
+        {
+          "chapter": "第6章 数组",
+          "title": "数组的排序与查找",
+          "summary": "能实现冒泡排序或选择排序的一趟过程，用顺序查找与折半查找定位元素，说明折半查找对有序性的要求。",
+          "importance": 2,
+          "difficulty": 3,
+          "weight": 6.1,
+          "minutes": 85,
+          "prereqs": [
+            "一维数组的定义与遍历"
+          ]
+        },
+        {
+          "chapter": "第6章 数组",
+          "title": "二维数组与字符数组",
+          "summary": "会按行存储方式访问二维数组元素，用字符数组存放字符串并说明结束标志的作用与常用字符串函数的用法。",
+          "importance": 1,
+          "difficulty": 3,
+          "weight": 4.3,
+          "minutes": 75,
+          "prereqs": [
+            "一维数组的定义与遍历"
+          ]
+        },
+        {
+          "chapter": "第7章 函数",
+          "title": "函数的定义、调用与参数传递",
+          "summary": "能把功能划分写成函数，说明形参与实参的对应关系，判断值传递方式下实参的值是否会被函数改变。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5.2,
+          "minutes": 52,
+          "prereqs": [
+            "一维数组的定义与遍历"
+          ]
+        },
+        {
+          "chapter": "第7章 函数",
+          "title": "数组作函数参数与递归",
+          "summary": "会把数组作为参数传给函数处理批量数据，读懂递归的终止条件与递推过程，写出阶乘与斐波那契类递归。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 7.8,
+          "minutes": 95,
+          "prereqs": [
+            "函数的定义、调用与参数传递"
+          ]
+        },
+        {
+          "chapter": "第7章 函数",
+          "title": "变量的作用域与存储类别",
+          "summary": "能区分局部变量与全局变量的可见范围与生存期，说明静态局部变量的初值特点及其对多次调用结果的影响。",
+          "importance": 1,
+          "difficulty": 2,
+          "weight": 3.5,
+          "minutes": 45,
+          "prereqs": [
+            "函数的定义、调用与参数传递"
+          ]
+        },
+        {
+          "chapter": "第8章 指针",
+          "title": "指针与变量的地址关系",
+          "summary": "能说明指针变量存放地址的含义，运用取地址与解引用运算，通过指针间接访问并修改普通变量的值。",
+          "importance": 2,
+          "difficulty": 3,
+          "weight": 6.1,
+          "minutes": 85,
+          "prereqs": [
+            "基本数据类型与常量表示"
+          ]
+        },
+        {
+          "chapter": "第8章 指针",
+          "title": "指针与数组、字符串",
+          "summary": "能用指针遍历数组元素并做地址运算，说明数组名与指针的联系与区别，用字符指针处理字符串。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 7.8,
+          "minutes": 95,
+          "prereqs": [
+            "指针与变量的地址关系",
+            "一维数组的定义与遍历"
+          ]
+        },
+        {
+          "chapter": "第9章 结构体与文件",
+          "title": "结构体类型与文件读写",
+          "summary": "会定义结构体类型与结构体变量，用成员运算符组织多条相关数据，按文本方式打开、读写并关闭文件。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5.2,
+          "minutes": 52,
+          "prereqs": [
+            "指针与变量的地址关系"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "离散数学",
+      "points": [
+        {
+          "chapter": "第1章 命题逻辑",
+          "title": "命题与五种基本联结词",
+          "summary": "能判断语句是否为命题，用否定、合取、析取、蕴涵与等价五种联结词符号化复合命题并说明真值含义。",
+          "importance": 2,
+          "difficulty": 1,
+          "weight": 3.7,
+          "minutes": 30,
+          "prereqs": []
+        },
+        {
+          "chapter": "第1章 命题逻辑",
+          "title": "真值表与等值演算",
+          "summary": "会列真值表判断公式类型，用等值式与代入规则化简公式，识别重言式、矛盾式与可满足式并互相转换。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5,
+          "minutes": 52,
+          "prereqs": [
+            "命题与五种基本联结词"
+          ]
+        },
+        {
+          "chapter": "第1章 命题逻辑",
+          "title": "主析取范式与主合取范式",
+          "summary": "能由真值表直接写出主析取范式，用等值变换求主合取范式，说明两种范式的唯一性以及小项与大项的对应。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 7.5,
+          "minutes": 95,
+          "prereqs": [
+            "真值表与等值演算"
+          ]
+        },
+        {
+          "chapter": "第1章 命题逻辑",
+          "title": "推理形式的有效性证明",
+          "summary": "能用真值表法、直接证明法与附加前提法验证推理形式有效，判断结论能否由给定前提合乎逻辑地推出。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5,
+          "minutes": 52,
+          "prereqs": [
+            "真值表与等值演算"
+          ]
+        },
+        {
+          "chapter": "第2章 谓词逻辑",
+          "title": "谓词与量词的符号化",
+          "summary": "能把自然语言命题符号化为谓词公式，正确使用全称量词与存在量词，确定量词辖域与变元的约束关系。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 6.6,
+          "minutes": 59,
+          "prereqs": [
+            "命题与五种基本联结词"
+          ]
+        },
+        {
+          "chapter": "第2章 谓词逻辑",
+          "title": "谓词公式的解释与等值式",
+          "summary": "能在给定个体域与解释下判断谓词公式的真值，用量词否定、量词分配等值式化简公式并判断等价关系。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5,
+          "minutes": 52,
+          "prereqs": [
+            "谓词与量词的符号化"
+          ]
+        },
+        {
+          "chapter": "第2章 谓词逻辑",
+          "title": "谓词推理规则的应用",
+          "summary": "能对带量词的公式做全称示例与存在推广，按推理规则完成简单的谓词推理，并检查变元替换的限制条件。",
+          "importance": 2,
+          "difficulty": 3,
+          "weight": 5.8,
+          "minutes": 85,
+          "prereqs": [
+            "谓词公式的解释与等值式"
+          ]
+        },
+        {
+          "chapter": "第3章 集合与关系",
+          "title": "集合运算与恒等式证明",
+          "summary": "会用列举法与描述法表示集合，做交、并、差、补与对称差运算，用集合恒等式证明两个集合的包含或相等。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 2.5,
+          "minutes": 25,
+          "prereqs": []
+        },
+        {
+          "chapter": "第3章 集合与关系",
+          "title": "二元关系的性质判定",
+          "summary": "能判断关系是否具有自反、反自反、对称、反对称与传递性，由关系矩阵和关系图读出并验证对应性质。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 6.6,
+          "minutes": 59,
+          "prereqs": [
+            "集合运算与恒等式证明"
+          ]
+        },
+        {
+          "chapter": "第3章 集合与关系",
+          "title": "关系的复合与闭包",
+          "summary": "会求关系的复合与逆关系，用关系矩阵乘法或图上路径的方法求自反闭包、对称闭包与传递闭包。",
+          "importance": 2,
+          "difficulty": 3,
+          "weight": 5.8,
+          "minutes": 85,
+          "prereqs": [
+            "二元关系的性质判定"
+          ]
+        },
+        {
+          "chapter": "第3章 集合与关系",
+          "title": "等价关系与集合的划分",
+          "summary": "能验证一个关系是否为等价关系，求出各元素的等价类与商集，说明等价关系与集合划分之间的一一对应。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5,
+          "minutes": 52,
+          "prereqs": [
+            "二元关系的性质判定"
+          ]
+        },
+        {
+          "chapter": "第3章 集合与关系",
+          "title": "偏序关系与哈斯图",
+          "summary": "会由偏序关系画哈斯图，判断偏序集中的极大元、极小元、最大元、最小元以及上界、下界与确界。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 7.5,
+          "minutes": 95,
+          "prereqs": [
+            "二元关系的性质判定"
+          ]
+        },
+        {
+          "chapter": "第4章 函数与集合的基数",
+          "title": "映射的类型与复合函数",
+          "summary": "能判断映射是否单射、满射与双射，求复合函数与反函数，说明反函数存在所需的条件与定义域的选取。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5,
+          "minutes": 52,
+          "prereqs": [
+            "集合运算与恒等式证明"
+          ]
+        },
+        {
+          "chapter": "第4章 函数与集合的基数",
+          "title": "可数集与不可数集",
+          "summary": "能说明有限集与无限集、可数集与不可数集的差别，用对角线方法论证实数集不可数并比较集合的基数。",
+          "importance": 1,
+          "difficulty": 3,
+          "weight": 4.1,
+          "minutes": 75,
+          "prereqs": [
+            "映射的类型与复合函数"
+          ]
+        },
+        {
+          "chapter": "第5章 图论基础",
+          "title": "图的基本概念与握手定理",
+          "summary": "能判断简单图、多重图与完全图，用握手定理计算顶点度数与边数的关系，判断给定度数序列能否构成图。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5,
+          "minutes": 52,
+          "prereqs": [
+            "集合运算与恒等式证明"
+          ]
+        },
+        {
+          "chapter": "第5章 图论基础",
+          "title": "图的连通性与矩阵表示",
+          "summary": "会求图的连通分支与割点，写出邻接矩阵与可达矩阵，由矩阵判断连通性并计算指定长度通路的条数。",
+          "importance": 2,
+          "difficulty": 3,
+          "weight": 5.8,
+          "minutes": 85,
+          "prereqs": [
+            "图的基本概念与握手定理"
+          ]
+        },
+        {
+          "chapter": "第5章 图论基础",
+          "title": "欧拉图与哈密顿图",
+          "summary": "能判断欧拉回路与欧拉通路的存在条件，识别哈密顿图，说明判定充分条件与构造方法之间的差别。",
+          "importance": 1,
+          "difficulty": 2,
+          "weight": 3.3,
+          "minutes": 45,
+          "prereqs": [
+            "图的基本概念与握手定理"
+          ]
+        },
+        {
+          "chapter": "第6章 树与特殊图",
+          "title": "树的等价定义与生成树",
+          "summary": "能说明树的多个等价定义，求连通图的生成树与最小生成树，判断树边与弦在回路中的对应关系。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 7.5,
+          "minutes": 95,
+          "prereqs": [
+            "图的基本概念与握手定理"
+          ]
+        },
+        {
+          "chapter": "第7章 代数系统",
+          "title": "代数运算性质与同态",
+          "summary": "能判断二元运算的封闭性、交换性与结合性，找出单位元与逆元，说明同态与同构在代数系统间的意义。",
+          "importance": 1,
+          "difficulty": 2,
+          "weight": 3.3,
+          "minutes": 45,
+          "prereqs": [
+            "集合运算与恒等式证明"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "数据结构与算法",
+      "points": [
+        {
+          "chapter": "第1章 绪论",
+          "title": "数据结构的基本概念",
+          "summary": "能区分逻辑结构与存储结构，说明集合、线性、树形与图形四种逻辑结构的特点及其常见存储实现。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 2.2,
+          "minutes": 25,
+          "prereqs": []
+        },
+        {
+          "chapter": "第1章 绪论",
+          "title": "算法的时间复杂度分析",
+          "summary": "能统计语句频度，写出大O表示的时间复杂度，比较不同算法的增长阶，并判断最坏与平均情况下的差异。",
+          "importance": 2,
+          "difficulty": 3,
+          "weight": 5.2,
+          "minutes": 85,
+          "prereqs": [
+            "数据结构的基本概念"
+          ]
+        },
+        {
+          "chapter": "第2章 线性表",
+          "title": "顺序表的插入与删除",
+          "summary": "能写出顺序表插入与删除时元素的移动过程，计算移动元素个数，判断表满、表空与下标越界的边界条件。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 4.4,
+          "minutes": 52,
+          "prereqs": [
+            "数据结构的基本概念"
+          ]
+        },
+        {
+          "chapter": "第2章 线性表",
+          "title": "单链表的建立与遍历",
+          "summary": "会用头插法与尾插法建立单链表，遍历输出并统计结点个数，说明头结点在插入删除操作中的作用。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 4.4,
+          "minutes": 52,
+          "prereqs": [
+            "数据结构的基本概念"
+          ]
+        },
+        {
+          "chapter": "第2章 线性表",
+          "title": "链表结点的插入与删除",
+          "summary": "能修改指针完成指定位置的结点插入与删除，画出指针变化过程，避免断链、丢结点与野指针的问题。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 6.7,
+          "minutes": 95,
+          "prereqs": [
+            "单链表的建立与遍历"
+          ]
+        },
+        {
+          "chapter": "第2章 线性表",
+          "title": "循环链表与双向链表",
+          "summary": "能说明循环链表的判尾条件，在双向链表中完成前插与删除，比较循环链表、双向链表与单链表的差别。",
+          "importance": 1,
+          "difficulty": 2,
+          "weight": 3,
+          "minutes": 45,
+          "prereqs": [
+            "单链表的建立与遍历"
+          ]
+        },
+        {
+          "chapter": "第3章 栈与队列",
+          "title": "栈的顺序存储与链式存储",
+          "summary": "能说明栈的后进先出特性，写出顺序栈的入栈、出栈与判空判满条件，判断栈满与栈空时的处理方式。",
+          "importance": 2,
+          "difficulty": 1,
+          "weight": 3.3,
+          "minutes": 30,
+          "prereqs": [
+            "顺序表的插入与删除"
+          ]
+        },
+        {
+          "chapter": "第3章 栈与队列",
+          "title": "栈的应用与表达式求值",
+          "summary": "能把中缀表达式转换为后缀表达式，用栈完成括号匹配与后缀求值，说明运算符优先级与结合性的处理。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 6.8,
+          "minutes": 95,
+          "prereqs": [
+            "栈的顺序存储与链式存储"
+          ]
+        },
+        {
+          "chapter": "第3章 栈与队列",
+          "title": "循环队列的判空与判满",
+          "summary": "能写出循环队列的入队与出队操作，用取模运算判断队空与队满，说明牺牲一个存储单元方案的原理。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 4.4,
+          "minutes": 52,
+          "prereqs": [
+            "栈的顺序存储与链式存储"
+          ]
+        },
+        {
+          "chapter": "第4章 串与数组",
+          "title": "串的模式匹配与next数组",
+          "summary": "能说明朴素匹配的回溯过程，写出KMP算法next数组的求解步骤，比较两种算法中主串指针是否回溯。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 6.7,
+          "minutes": 95,
+          "prereqs": [
+            "数据结构的基本概念"
+          ]
+        },
+        {
+          "chapter": "第4章 串与数组",
+          "title": "数组的压缩存储与地址计算",
+          "summary": "能计算二维数组按行或按列存储时的元素地址，说明对称矩阵、三角矩阵与稀疏矩阵的压缩存储方法。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 2.2,
+          "minutes": 25,
+          "prereqs": [
+            "数据结构的基本概念"
+          ]
+        },
+        {
+          "chapter": "第5章 树与二叉树",
+          "title": "二叉树的定义与性质",
+          "summary": "能运用二叉树的性质计算结点数、叶子数与高度之间的关系，说明满二叉树与完全二叉树的区别与判定。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 4.4,
+          "minutes": 52,
+          "prereqs": [
+            "数据结构的基本概念"
+          ]
+        },
+        {
+          "chapter": "第5章 树与二叉树",
+          "title": "二叉树的遍历与还原",
+          "summary": "能写出先序、中序、后序与层次遍历的访问序列，由两种遍历序列还原出唯一确定的二叉树结构。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 6.7,
+          "minutes": 95,
+          "prereqs": [
+            "二叉树的定义与性质"
+          ]
+        },
+        {
+          "chapter": "第5章 树与二叉树",
+          "title": "哈夫曼树与哈夫曼编码",
+          "summary": "能由给定权值构造哈夫曼树，计算带权路径长度，生成哈夫曼编码并判断编码是否满足前缀性质。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 4.4,
+          "minutes": 52,
+          "prereqs": [
+            "二叉树的定义与性质"
+          ]
+        },
+        {
+          "chapter": "第6章 图",
+          "title": "图的存储结构与适用场合",
+          "summary": "能写出邻接矩阵与邻接表，说明两者在空间开销与遍历效率上的差别，按图的稀疏程度选择合适的存储结构。",
+          "importance": 2,
+          "difficulty": 1,
+          "weight": 3.3,
+          "minutes": 30,
+          "prereqs": [
+            "二叉树的定义与性质"
+          ]
+        },
+        {
+          "chapter": "第6章 图",
+          "title": "图的深度优先与广度优先遍历",
+          "summary": "能写出深度优先与广度优先遍历的访问序列，借助栈或队列说明遍历过程，判断非连通图的遍历处理。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 5.9,
+          "minutes": 59,
+          "prereqs": [
+            "图的存储结构与适用场合"
+          ]
+        },
+        {
+          "chapter": "第6章 图",
+          "title": "最小生成树与最短路径",
+          "summary": "能按普里姆与克鲁斯卡尔算法逐步选出最小生成树的边，用迪杰斯特拉算法求单源最短路径并更新距离表。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 6.7,
+          "minutes": 95,
+          "prereqs": [
+            "图的存储结构与适用场合"
+          ]
+        },
+        {
+          "chapter": "第7章 查找",
+          "title": "折半查找与二叉排序树",
+          "summary": "能画出折半查找的判定树并计算比较次数，在二叉排序树上插入与删除结点，判断平均查找长度的变化。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 4.4,
+          "minutes": 52,
+          "prereqs": [
+            "二叉树的定义与性质"
+          ]
+        },
+        {
+          "chapter": "第7章 查找",
+          "title": "散列表与冲突处理方法",
+          "summary": "能由散列函数计算存储地址，用开放定址法与链地址法处理冲突，计算装填因子并比较平均查找长度。",
+          "importance": 2,
+          "difficulty": 3,
+          "weight": 5.2,
+          "minutes": 85,
+          "prereqs": [
+            "折半查找与二叉排序树"
+          ]
+        },
+        {
+          "chapter": "第8章 排序",
+          "title": "插入排序与交换排序",
+          "summary": "能写出直接插入排序与冒泡排序的一趟结果，说明算法的稳定性，比较不同初始序列下的比较与移动次数。",
+          "importance": 1,
+          "difficulty": 2,
+          "weight": 3,
+          "minutes": 45,
+          "prereqs": [
+            "数据结构的基本概念"
+          ]
+        },
+        {
+          "chapter": "第8章 排序",
+          "title": "快速排序与归并排序",
+          "summary": "能写出快速排序一趟划分的结果与递归过程，说明归并排序的合并步骤与额外空间开销，比较两者的稳定性。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 6.7,
+          "minutes": 95,
+          "prereqs": [
+            "插入排序与交换排序"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "操作系统",
+      "points": [
+        {
+          "chapter": "第1章 操作系统引论",
+          "title": "操作系统的功能与基本特征",
+          "summary": "能说明操作系统在资源管理与用户接口两方面的作用，判断并发、共享、虚拟与异步四个基本特征的含义。",
+          "importance": 2,
+          "difficulty": 1,
+          "weight": 3.5,
+          "minutes": 30,
+          "prereqs": []
+        },
+        {
+          "chapter": "第1章 操作系统引论",
+          "title": "内核态、用户态与系统调用",
+          "summary": "能区分内核态与用户态的权限差别，说明系统调用的执行过程，判断哪些操作必须通过陷入内核完成。",
+          "importance": 2,
+          "difficulty": 1,
+          "weight": 3.5,
+          "minutes": 30,
+          "prereqs": [
+            "操作系统的功能与基本特征"
+          ]
+        },
+        {
+          "chapter": "第2章 进程的描述与控制",
+          "title": "进程的定义与三态转换",
+          "summary": "能说明进程与程序的区别，画出就绪、运行与阻塞三态转换图，判断引起状态变化的典型事件。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 6.3,
+          "minutes": 59,
+          "prereqs": [
+            "内核态、用户态与系统调用"
+          ]
+        },
+        {
+          "chapter": "第2章 进程的描述与控制",
+          "title": "进程控制块与进程控制",
+          "summary": "能说明进程控制块包含的信息与作用，描述进程创建、终止、阻塞与唤醒时PCB队列组织方式的变化。",
+          "importance": 2,
+          "difficulty": 1,
+          "weight": 3.5,
+          "minutes": 30,
+          "prereqs": [
+            "进程的定义与三态转换"
+          ]
+        },
+        {
+          "chapter": "第2章 进程的描述与控制",
+          "title": "进程同步与临界区管理",
+          "summary": "能判断一段代码是否满足互斥与空闲让进，写出进入区与退出区，说明同步机制应遵循的四条准则。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 4.7,
+          "minutes": 52,
+          "prereqs": [
+            "进程的定义与三态转换"
+          ]
+        },
+        {
+          "chapter": "第2章 进程的描述与控制",
+          "title": "信号量机制与PV操作",
+          "summary": "能用整型与记录型信号量描述互斥与同步关系，写出P、V操作，推演信号量值变化与进程阻塞唤醒的过程。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 7.1,
+          "minutes": 95,
+          "prereqs": [
+            "进程同步与临界区管理"
+          ]
+        },
+        {
+          "chapter": "第2章 进程的描述与控制",
+          "title": "经典进程同步问题",
+          "summary": "能把生产者消费者、读者写者与哲学家进餐问题写成信号量程序，检查其中的死锁风险与饥饿现象。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 7.2,
+          "minutes": 95,
+          "prereqs": [
+            "信号量机制与PV操作"
+          ]
+        },
+        {
+          "chapter": "第2章 进程的描述与控制",
+          "title": "线程与多线程模型",
+          "summary": "能比较线程与进程在资源占用与切换开销上的差别，说明用户级线程与内核级线程的映射关系及优缺点。",
+          "importance": 1,
+          "difficulty": 2,
+          "weight": 3.1,
+          "minutes": 45,
+          "prereqs": [
+            "进程的定义与三态转换"
+          ]
+        },
+        {
+          "chapter": "第3章 处理机调度与死锁",
+          "title": "处理机调度算法与指标",
+          "summary": "能画出先来先服务、短作业优先与时间片轮转的调度顺序，计算周转时间与带权周转时间并比较算法优劣。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 7.2,
+          "minutes": 95,
+          "prereqs": [
+            "进程的定义与三态转换"
+          ]
+        },
+        {
+          "chapter": "第3章 处理机调度与死锁",
+          "title": "死锁的必要条件与处理策略",
+          "summary": "能说明互斥、占有并等待、不可抢占与循环等待四个必要条件，判断资源分配图能否化简并找出死锁进程。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 4.7,
+          "minutes": 52,
+          "prereqs": [
+            "处理机调度算法与指标"
+          ]
+        },
+        {
+          "chapter": "第3章 处理机调度与死锁",
+          "title": "银行家算法与安全序列",
+          "summary": "能写出银行家算法的安全性检查过程，求出安全序列，判断某次资源请求能否立即分配并说明判断依据。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 7.1,
+          "minutes": 95,
+          "prereqs": [
+            "死锁的必要条件与处理策略"
+          ]
+        },
+        {
+          "chapter": "第4章 存储器管理",
+          "title": "连续分配与分区管理",
+          "summary": "能说明首次适应、最佳适应与最坏适应的分配结果，判断内部碎片与外部碎片的产生原因与回收方式。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 2.4,
+          "minutes": 25,
+          "prereqs": [
+            "操作系统的功能与基本特征"
+          ]
+        },
+        {
+          "chapter": "第4章 存储器管理",
+          "title": "分页与分段地址变换",
+          "summary": "能由逻辑地址计算页号与页内偏移，完成页表地址变换，比较分页与分段在信息共享与碎片上的差别。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 7.1,
+          "minutes": 95,
+          "prereqs": [
+            "连续分配与分区管理"
+          ]
+        },
+        {
+          "chapter": "第5章 虚拟存储器",
+          "title": "请求分页与缺页处理",
+          "summary": "能说明缺页中断的处理流程与有效访问时间的计算，判断页面分配策略与置换范围对系统性能的影响。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 4.7,
+          "minutes": 52,
+          "prereqs": [
+            "分页与分段地址变换"
+          ]
+        },
+        {
+          "chapter": "第5章 虚拟存储器",
+          "title": "页面置换算法与抖动",
+          "summary": "能对给定访问串用最佳置换、先进先出与最近最久未使用算法求缺页次数，说明抖动产生的原因与抑制办法。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 7.1,
+          "minutes": 95,
+          "prereqs": [
+            "请求分页与缺页处理"
+          ]
+        },
+        {
+          "chapter": "第6章 输入输出系统",
+          "title": "I/O控制方式比较",
+          "summary": "能比较程序查询、中断驱动与直接存储器存取方式中CPU的参与程度，按设备特点选择合适的控制方式。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 2.4,
+          "minutes": 25,
+          "prereqs": [
+            "操作系统的功能与基本特征"
+          ]
+        },
+        {
+          "chapter": "第6章 输入输出系统",
+          "title": "缓冲技术与设备分配",
+          "summary": "能说明单缓冲与双缓冲对处理时间的影响，描述SPOOLing系统的组成与独占设备分配释放的步骤。",
+          "importance": 1,
+          "difficulty": 2,
+          "weight": 3.1,
+          "minutes": 45,
+          "prereqs": [
+            "I/O控制方式比较"
+          ]
+        },
+        {
+          "chapter": "第7章 文件管理",
+          "title": "文件的逻辑结构与物理结构",
+          "summary": "能区分顺序、链接与索引三种物理结构，判断其随机访问能力与空间开销，说明文件逻辑结构的组织方式。",
+          "importance": 2,
+          "difficulty": 1,
+          "weight": 3.5,
+          "minutes": 30,
+          "prereqs": [
+            "操作系统的功能与基本特征"
+          ]
+        },
+        {
+          "chapter": "第7章 文件管理",
+          "title": "目录结构与索引结点",
+          "summary": "能说明目录项与索引结点的分工，写出多级目录的路径查找过程，比较硬链接与符号链接的实现差别。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 4.7,
+          "minutes": 52,
+          "prereqs": [
+            "文件的逻辑结构与物理结构"
+          ]
+        },
+        {
+          "chapter": "第8章 磁盘存储器的管理",
+          "title": "磁盘调度算法与寻道计算",
+          "summary": "能对给定请求序列用先来先服务、最短寻道时间优先与扫描算法计算磁头移动的磁道数并比较结果。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 7.1,
+          "minutes": 95,
+          "prereqs": [
+            "文件的逻辑结构与物理结构"
+          ]
+        }
+      ]
+    }
+  ]
+}

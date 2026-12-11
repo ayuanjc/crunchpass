@@ -1,0 +1,939 @@
+{
+  "college": "智能制造与航空学院",
+  "major": "机器人工程",
+  "batch": 1,
+  "courses": [
+    {
+      "name": "自动控制原理",
+      "points": [
+        {
+          "chapter": "第1章 绪论",
+          "title": "开环与闭环系统的结构差别",
+          "summary": "能根据方框图判断系统属于开环还是闭环，说清反馈通路与检测环节各自的作用，并指出闭环对精度和稳定性的影响。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 3.9,
+          "minutes": 30,
+          "prereqs": []
+        },
+        {
+          "chapter": "第1章 绪论",
+          "title": "对控制系统性能的三项要求",
+          "summary": "能分别说清稳定性、快速性与准确性的含义，判断给定指标属于哪一类要求，并说明三者之间相互制约的关系。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 2.9,
+          "minutes": 26,
+          "prereqs": []
+        },
+        {
+          "chapter": "第2章 控制系统的数学模型",
+          "title": "传递函数的定义与适用条件",
+          "summary": "能说清传递函数在零初始条件下的定义，会由线性微分方程直接写出传递函数，并判断它只适用于线性定常系统。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 5.9,
+          "minutes": 48,
+          "prereqs": [
+            "开环与闭环系统的结构差别"
+          ]
+        },
+        {
+          "chapter": "第2章 控制系统的数学模型",
+          "title": "结构图的等效变换与化简",
+          "summary": "会用串联、并联与反馈三种等效规则化简结构图，能完成比较点的前后移动，并求出系统的闭环传递函数。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5.9,
+          "minutes": 50,
+          "prereqs": [
+            "传递函数的定义与适用条件"
+          ]
+        },
+        {
+          "chapter": "第2章 控制系统的数学模型",
+          "title": "梅森增益公式求闭环传递函数",
+          "summary": "能从前向通路与回路中查出各段增益，判断回路之间是否接触，再用梅森公式写出闭环传递函数并逐项核对。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 5.9,
+          "minutes": 72,
+          "prereqs": [
+            "结构图的等效变换与化简"
+          ]
+        },
+        {
+          "chapter": "第3章 线性系统的时域分析法",
+          "title": "一阶系统的阶跃响应",
+          "summary": "能写出一阶系统阶跃响应的形式，说明时间常数对上升过程的影响，并由响应曲线读出调节时间与稳态输出。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 3.9,
+          "minutes": 45,
+          "prereqs": [
+            "传递函数的定义与适用条件"
+          ]
+        },
+        {
+          "chapter": "第3章 线性系统的时域分析法",
+          "title": "二阶系统的阻尼比与动态性能",
+          "summary": "能由特征方程判断欠阻尼、临界阻尼与过阻尼状态，说明阻尼比和自然频率对超调量与调节时间的影响。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 7.8,
+          "minutes": 85,
+          "prereqs": [
+            "一阶系统的阶跃响应"
+          ]
+        },
+        {
+          "chapter": "第3章 线性系统的时域分析法",
+          "title": "系统稳定性的劳斯判据",
+          "summary": "能列出劳斯表并判断闭环系统是否稳定，会处理首列出现零元素与整行全零这两种特殊情况的处理步骤。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 6.9,
+          "minutes": 55,
+          "prereqs": [
+            "二阶系统的阻尼比与动态性能"
+          ]
+        },
+        {
+          "chapter": "第3章 线性系统的时域分析法",
+          "title": "稳态误差与系统型别",
+          "summary": "能由开环传递函数判断系统的型别，写出典型输入下的稳态误差，并说明型别与静态误差系数之间的对应关系。",
+          "importance": 2,
+          "difficulty": 3,
+          "weight": 5.9,
+          "minutes": 65,
+          "prereqs": [
+            "二阶系统的阻尼比与动态性能"
+          ]
+        },
+        {
+          "chapter": "第4章 根轨迹法",
+          "title": "根轨迹的绘制规则",
+          "summary": "能确定根轨迹的起点、终点与渐近线，按规则画出根轨迹草图，并判断实轴上哪些区段属于根轨迹的范围。",
+          "importance": 2,
+          "difficulty": 3,
+          "weight": 5.9,
+          "minutes": 75,
+          "prereqs": [
+            "二阶系统的阻尼比与动态性能"
+          ]
+        },
+        {
+          "chapter": "第4章 根轨迹法",
+          "title": "根轨迹与系统性能的关系",
+          "summary": "能由根轨迹判断闭环极点随增益的变化方向，说明增益增大过程中稳定性与动态性能会怎样随之改变。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 3.9,
+          "minutes": 32,
+          "prereqs": [
+            "根轨迹的绘制规则"
+          ]
+        },
+        {
+          "chapter": "第5章 频域分析法",
+          "title": "频率特性的物理意义与表示",
+          "summary": "能说清频率特性与传递函数之间的对应关系，会在极坐标图与对数坐标图上表示同一系统的频率特性。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 4.9,
+          "minutes": 36,
+          "prereqs": [
+            "传递函数的定义与适用条件"
+          ]
+        },
+        {
+          "chapter": "第5章 频域分析法",
+          "title": "伯德图的绘制与斜率分析",
+          "summary": "能把典型环节的伯德图叠加成系统伯德图，由幅频斜率变化判断环节类型，并读出穿越频率处的相位数值。",
+          "importance": 2,
+          "difficulty": 3,
+          "weight": 6.9,
+          "minutes": 80,
+          "prereqs": [
+            "频率特性的物理意义与表示"
+          ]
+        },
+        {
+          "chapter": "第5章 频域分析法",
+          "title": "奈奎斯特稳定判据",
+          "summary": "能画出开环幅相曲线，判断它与临界点的包围关系，再由包围圈数与右半平面极点数判定闭环稳定性。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5.9,
+          "minutes": 58,
+          "prereqs": [
+            "伯德图的绘制与斜率分析"
+          ]
+        },
+        {
+          "chapter": "第5章 频域分析法",
+          "title": "相角裕度与幅值裕度",
+          "summary": "能在伯德图上求取相角裕度与幅值裕度，说明二者与系统相对稳定性、超调量之间的对应联系。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 5.9,
+          "minutes": 52,
+          "prereqs": [
+            "伯德图的绘制与斜率分析"
+          ]
+        },
+        {
+          "chapter": "第6章 控制系统的校正",
+          "title": "串联超前校正的设计",
+          "summary": "能针对相角裕度不足的系统选用超前校正装置，按所需相角确定参数，并说明校正后动态性能的改善。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 7.8,
+          "minutes": 88,
+          "prereqs": [
+            "相角裕度与幅值裕度"
+          ]
+        },
+        {
+          "chapter": "第6章 控制系统的校正",
+          "title": "串联滞后校正的适用场合",
+          "summary": "能判断哪些系统宜用滞后校正提高稳态精度，说清它对快速性与相角裕度带来的不利影响。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 4.9,
+          "minutes": 34,
+          "prereqs": [
+            "串联超前校正的设计"
+          ]
+        },
+        {
+          "chapter": "第7章 离散控制系统",
+          "title": "采样定理与z变换性质",
+          "summary": "能说清采样定理成立的条件，会用z变换的线性与位移性质求离散系统的脉冲传递函数，并判断采样周期是否合适。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 4.9,
+          "minutes": 50,
+          "prereqs": []
+        }
+      ]
+    },
+    {
+      "name": "C语言程序设计",
+      "points": [
+        {
+          "chapter": "第1章 C语言概述与程序结构",
+          "title": "源程序到可执行文件的编译过程",
+          "summary": "能说出预处理、编译、汇编与链接四个阶段各自完成的工作，判断某个语法错误或链接错误出现在哪一阶段。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 3.2,
+          "minutes": 28,
+          "prereqs": []
+        },
+        {
+          "chapter": "第2章 数据类型、运算符与表达式",
+          "title": "整型与浮点型的取值范围",
+          "summary": "能根据类型所占的位数判断可表示的数值范围，说明有符号与无符号整型在溢出时表现出的不同结果。",
+          "importance": 2,
+          "difficulty": 1,
+          "weight": 4.2,
+          "minutes": 32,
+          "prereqs": []
+        },
+        {
+          "chapter": "第2章 数据类型、运算符与表达式",
+          "title": "强制转换与自动类型转换",
+          "summary": "能判断混合类型表达式的转换方向，会写出显式强制转换，并说明截断与精度丢失发生在计算的哪一步。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 4.2,
+          "minutes": 45,
+          "prereqs": [
+            "整型与浮点型的取值范围"
+          ]
+        },
+        {
+          "chapter": "第2章 数据类型、运算符与表达式",
+          "title": "自增自减与复合赋值运算",
+          "summary": "能区分前缀与后缀自增在表达式中的取值差异，会按优先级与结合性还原复合赋值语句的执行顺序。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 3.2,
+          "minutes": 30,
+          "prereqs": []
+        },
+        {
+          "chapter": "第3章 顺序结构与输入输出",
+          "title": "printf与scanf的格式控制",
+          "summary": "能按数据类型选择正确的格式符，说明宽度、精度与地址符的写法要求，判断常见输入输出错误的原因。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 5.3,
+          "minutes": 48,
+          "prereqs": [
+            "整型与浮点型的取值范围"
+          ]
+        },
+        {
+          "chapter": "第4章 选择结构与循环结构",
+          "title": "if与switch语句的分支选择",
+          "summary": "能改写嵌套if为switch结构，说明case分支缺少break时的贯穿现象，并判断两种写法在条件上的等价性。",
+          "importance": 2,
+          "difficulty": 1,
+          "weight": 5.3,
+          "minutes": 35,
+          "prereqs": [
+            "自增自减与复合赋值运算"
+          ]
+        },
+        {
+          "chapter": "第4章 选择结构与循环结构",
+          "title": "for与while循环的控制流程",
+          "summary": "能画出循环的初始化、条件判断与迭代三步执行顺序，会改写for与while的等价形式并判断循环次数。",
+          "importance": 3,
+          "difficulty": 1,
+          "weight": 5.3,
+          "minutes": 38,
+          "prereqs": [
+            "if与switch语句的分支选择"
+          ]
+        },
+        {
+          "chapter": "第4章 选择结构与循环结构",
+          "title": "break与continue的跳转作用",
+          "summary": "能说明break跳出整个循环、continue只结束本次迭代的差别，并判断在嵌套循环中跳转的实际去向。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 3.2,
+          "minutes": 30,
+          "prereqs": [
+            "for与while循环的控制流程"
+          ]
+        },
+        {
+          "chapter": "第5章 数组",
+          "title": "一维数组的定义与元素引用",
+          "summary": "能说明下标从零开始与数组名代表首地址的含义，会正确写出定义、初始化与越界判断的代码片段。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 5.3,
+          "minutes": 48,
+          "prereqs": [
+            "for与while循环的控制流程"
+          ]
+        },
+        {
+          "chapter": "第5章 数组",
+          "title": "冒泡排序与选择排序实现",
+          "summary": "能写出两种排序的循环框架，说明比较与交换发生在第几轮，并判断给定序列经过若干轮之后的中间结果。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 6.3,
+          "minutes": 78,
+          "prereqs": [
+            "一维数组的定义与元素引用"
+          ]
+        },
+        {
+          "chapter": "第5章 数组",
+          "title": "二维数组的存储与遍历",
+          "summary": "能说明二维数组按行优先存放的顺序，会用双重循环遍历并按行列输出元素，判断地址计算的偏移量。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 4.2,
+          "minutes": 50,
+          "prereqs": [
+            "一维数组的定义与元素引用"
+          ]
+        },
+        {
+          "chapter": "第5章 数组",
+          "title": "字符数组与字符串处理函数",
+          "summary": "能说明字符串以结束符结尾的存储方式，会用常用的字符串函数完成复制、连接、比较与求长度的操作。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5.3,
+          "minutes": 48,
+          "prereqs": [
+            "一维数组的定义与元素引用"
+          ]
+        },
+        {
+          "chapter": "第6章 函数",
+          "title": "函数的定义声明与调用",
+          "summary": "能写出带返回值的函数定义与原型声明，说明形参与实参的对应关系，并判断调用时参数不匹配带来的错误。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5.3,
+          "minutes": 45,
+          "prereqs": [
+            "一维数组的定义与元素引用"
+          ]
+        },
+        {
+          "chapter": "第6章 函数",
+          "title": "函数参数的传值调用",
+          "summary": "能说明C语言只做单向值传递的规则，判断在函数内修改形参能否影响实参，并解释数组名作参数的特殊性。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 6.3,
+          "minutes": 70,
+          "prereqs": [
+            "函数的定义声明与调用"
+          ]
+        },
+        {
+          "chapter": "第6章 函数",
+          "title": "变量的作用域与存储类别",
+          "summary": "能区分局部变量、全局变量与静态变量的生存期，判断同名变量在不同作用域中的可见范围与取值。",
+          "importance": 1,
+          "difficulty": 2,
+          "weight": 3.2,
+          "minutes": 42,
+          "prereqs": [
+            "函数的定义声明与调用"
+          ]
+        },
+        {
+          "chapter": "第7章 指针",
+          "title": "指针变量的定义与间接访问",
+          "summary": "能说明指针存放地址的含义，会写出取地址与解引用运算，并判断指针类型与所指对象类型不匹配的后果。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 7.2,
+          "minutes": 82,
+          "prereqs": [
+            "函数参数的传值调用"
+          ]
+        },
+        {
+          "chapter": "第7章 指针",
+          "title": "指针与一维数组的关系",
+          "summary": "能用指针算术访问数组元素，说明下标法与指针法之间的等价写法，并判断指针移动若干次后的指向位置。",
+          "importance": 2,
+          "difficulty": 3,
+          "weight": 6.3,
+          "minutes": 75,
+          "prereqs": [
+            "指针变量的定义与间接访问"
+          ]
+        },
+        {
+          "chapter": "第7章 指针",
+          "title": "指针作为函数参数传地址",
+          "summary": "能通过指针参数在被调函数中修改调用者的变量，说明交换函数必须传地址的原因，并写出正确的调用形式。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 7.2,
+          "minutes": 80,
+          "prereqs": [
+            "指针与一维数组的关系"
+          ]
+        },
+        {
+          "chapter": "第8章 结构体与共用体",
+          "title": "结构体类型定义与成员访问",
+          "summary": "能定义结构体类型并声明变量，会用点运算符与指向运算符访问成员，说明结构体变量可以整体赋值的原因。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5.3,
+          "minutes": 50,
+          "prereqs": [
+            "指针变量的定义与间接访问"
+          ]
+        },
+        {
+          "chapter": "第9章 文件",
+          "title": "文件的打开读写与关闭",
+          "summary": "能按读写方式选择文件打开模式，会写出判断打开失败的语句，并说明关闭文件对缓冲区写回磁盘的作用。",
+          "importance": 1,
+          "difficulty": 2,
+          "weight": 4.2,
+          "minutes": 45,
+          "prereqs": []
+        }
+      ]
+    },
+    {
+      "name": "单片机与嵌入式系统原理及应用",
+      "points": [
+        {
+          "chapter": "第1章 单片机概述",
+          "title": "单片机最小系统的组成",
+          "summary": "能说出电源、时钟、复位与下载接口在最小系统中的作用，判断给定电路缺少了哪个必要的部分。",
+          "importance": 2,
+          "difficulty": 1,
+          "weight": 4,
+          "minutes": 30,
+          "prereqs": []
+        },
+        {
+          "chapter": "第1章 单片机概述",
+          "title": "哈佛结构与冯诺依曼结构",
+          "summary": "能说明程序存储器与数据存储器是否统一编址的差别，判断给定芯片属于哪种结构及其对取指的影响。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 3,
+          "minutes": 26,
+          "prereqs": []
+        },
+        {
+          "chapter": "第2章 8051单片机硬件结构",
+          "title": "内部存储器空间的划分",
+          "summary": "能区分片内程序存储器与数据存储器的地址范围，说明位寻址区与寄存器区的用途，并判断变量存放位置。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5.9,
+          "minutes": 48,
+          "prereqs": [
+            "单片机最小系统的组成"
+          ]
+        },
+        {
+          "chapter": "第2章 8051单片机硬件结构",
+          "title": "并行I/O口的结构与驱动",
+          "summary": "能说明各并行口内部上拉与锁存器的作用，解释口线作输入前必须先写1的原因，并判断带负载能力是否足够。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5,
+          "minutes": 55,
+          "prereqs": [
+            "内部存储器空间的划分"
+          ]
+        },
+        {
+          "chapter": "第2章 8051单片机硬件结构",
+          "title": "时钟电路与复位电路的作用",
+          "summary": "能说出机器周期与振荡周期之间的关系，说明上电复位与按键复位的电路差别，并判断复位后寄存器的初态。",
+          "importance": 2,
+          "difficulty": 1,
+          "weight": 4,
+          "minutes": 32,
+          "prereqs": []
+        },
+        {
+          "chapter": "第3章 指令系统与汇编语言程序设计",
+          "title": "七种寻址方式的判别",
+          "summary": "能根据操作数的写法判断属于立即、直接、寄存器、寄存器间接、变址、相对还是位寻址，并说明访问范围。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5,
+          "minutes": 50,
+          "prereqs": [
+            "内部存储器空间的划分"
+          ]
+        },
+        {
+          "chapter": "第3章 指令系统与汇编语言程序设计",
+          "title": "数据传送类指令的执行效果",
+          "summary": "能判断传送指令执行后源操作数与目的操作数的内容变化，说明堆栈操作对栈指针的影响方向与范围。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 4,
+          "minutes": 45,
+          "prereqs": [
+            "七种寻址方式的判别"
+          ]
+        },
+        {
+          "chapter": "第3章 指令系统与汇编语言程序设计",
+          "title": "循环与查表程序的编写",
+          "summary": "能写出循环计数与条件跳转配合的程序框架，会用查表指令取出表格中的常量，并说明表格基址的设定方法。",
+          "importance": 2,
+          "difficulty": 3,
+          "weight": 5,
+          "minutes": 68,
+          "prereqs": [
+            "数据传送类指令的执行效果"
+          ]
+        },
+        {
+          "chapter": "第4章 中断系统与定时器",
+          "title": "中断响应过程与优先级",
+          "summary": "能说出中断请求、响应、保护断点与返回的完整过程，判断同级与不同级中断同时请求时的响应次序。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 5.9,
+          "minutes": 55,
+          "prereqs": [
+            "时钟电路与复位电路的作用"
+          ]
+        },
+        {
+          "chapter": "第4章 中断系统与定时器",
+          "title": "外部中断的初始化编程",
+          "summary": "能按需要设置触发方式与允许位，写出外部中断的初始化片段，并说明中断服务函数应放在程序的什么位置。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 5.9,
+          "minutes": 72,
+          "prereqs": [
+            "中断响应过程与优先级"
+          ]
+        },
+        {
+          "chapter": "第4章 中断系统与定时器",
+          "title": "定时器工作方式与初值计算",
+          "summary": "能根据定时长度选择工作方式，按机器周期反推计数器初值，并判断方式选择与计数器位数是否匹配。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 6.7,
+          "minutes": 78,
+          "prereqs": [
+            "中断响应过程与优先级"
+          ]
+        },
+        {
+          "chapter": "第4章 中断系统与定时器",
+          "title": "定时器中断输出方波",
+          "summary": "能在中断服务中重装初值并翻转输出口线，说明定时长度与输出周期的对应关系，判断占空比是否正确。",
+          "importance": 2,
+          "difficulty": 3,
+          "weight": 5.9,
+          "minutes": 72,
+          "prereqs": [
+            "定时器工作方式与初值计算"
+          ]
+        },
+        {
+          "chapter": "第5章 串行通信接口",
+          "title": "串口工作方式与波特率设置",
+          "summary": "能说明各工作方式的帧格式差别，按晶振频率与波特率选择定时器初值，并判断双方参数不一致的后果。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 6.8,
+          "minutes": 80,
+          "prereqs": [
+            "定时器工作方式与初值计算"
+          ]
+        },
+        {
+          "chapter": "第5章 串行通信接口",
+          "title": "双机通信的收发程序结构",
+          "summary": "能写出查询方式下的发送与接收流程，说明接收允许位的作用，并判断接收数据发生错位的常见原因。",
+          "importance": 1,
+          "difficulty": 3,
+          "weight": 5,
+          "minutes": 62,
+          "prereqs": [
+            "串口工作方式与波特率设置"
+          ]
+        },
+        {
+          "chapter": "第6章 存储器与并行I/O扩展",
+          "title": "地址总线与片选译码",
+          "summary": "能根据译码电路确定外扩芯片的地址范围，说明线选与译码两种片选方式的差别以及地址重叠问题。",
+          "importance": 1,
+          "difficulty": 3,
+          "weight": 5,
+          "minutes": 62,
+          "prereqs": [
+            "并行I/O口的结构与驱动"
+          ]
+        },
+        {
+          "chapter": "第6章 存储器与并行I/O扩展",
+          "title": "可编程接口芯片的初始化",
+          "summary": "能按控制字格式设置接口芯片的工作方式，写出初始化命令序列，并判断各端口此时作为输入还是输出。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 4,
+          "minutes": 52,
+          "prereqs": [
+            "地址总线与片选译码"
+          ]
+        },
+        {
+          "chapter": "第7章 嵌入式接口与应用",
+          "title": "键盘扫描与消抖程序设计",
+          "summary": "能写出行列扫描识别按键的程序流程，说明硬件消抖与软件消抖的差别，并判断键值映射出错的位置。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 5.9,
+          "minutes": 70,
+          "prereqs": [
+            "并行I/O口的结构与驱动"
+          ]
+        },
+        {
+          "chapter": "第7章 嵌入式接口与应用",
+          "title": "数码管动态显示的实现",
+          "summary": "能说明共阴与共阳数码管的段码差别，用定时刷新实现动态显示，并判断亮度闪烁与重影现象的成因。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 5,
+          "minutes": 55,
+          "prereqs": [
+            "键盘扫描与消抖程序设计"
+          ]
+        },
+        {
+          "chapter": "第7章 嵌入式接口与应用",
+          "title": "A/D与PWM接口的应用",
+          "summary": "能说明逐次比较型转换的分辨率含义，会配置转换启动与结果读取，并用定时器产生可调占空比的输出。",
+          "importance": 2,
+          "difficulty": 3,
+          "weight": 5,
+          "minutes": 65,
+          "prereqs": [
+            "定时器中断输出方波"
+          ]
+        },
+        {
+          "chapter": "第7章 嵌入式接口与应用",
+          "title": "嵌入式程序的调试与在线仿真",
+          "summary": "能使用单步执行、断点与变量观察定位逻辑错误，说明仿真器与目标板联调时应当注意的事项。",
+          "importance": 1,
+          "difficulty": 2,
+          "weight": 3,
+          "minutes": 38,
+          "prereqs": []
+        }
+      ]
+    },
+    {
+      "name": "电气控制与PLC应用",
+      "points": [
+        {
+          "chapter": "第1章 常用低压电器",
+          "title": "接触器与继电器的结构差别",
+          "summary": "能说明二者在触头容量、驱动方式与使用场合上的差别，判断给定控制回路中应当选用哪一种电器。",
+          "importance": 3,
+          "difficulty": 1,
+          "weight": 4.7,
+          "minutes": 35,
+          "prereqs": []
+        },
+        {
+          "chapter": "第1章 常用低压电器",
+          "title": "熔断器与热继电器的保护作用",
+          "summary": "能区分短路保护与过载保护各自的动作依据，说明热元件整定电流的选择原则，并判断误动作的常见原因。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 3.8,
+          "minutes": 30,
+          "prereqs": [
+            "接触器与继电器的结构差别"
+          ]
+        },
+        {
+          "chapter": "第1章 常用低压电器",
+          "title": "按钮与行程开关的触点类型",
+          "summary": "能分辨常开与常闭触点的图形符号与动作状态，说明复合按钮先断开后闭合的切换过程及接线差别。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 3.7,
+          "minutes": 30,
+          "prereqs": [
+            "接触器与继电器的结构差别"
+          ]
+        },
+        {
+          "chapter": "第2章 电气控制线路的基本环节",
+          "title": "点动与自锁控制线路",
+          "summary": "能画出点动与自锁线路，说明自锁触点并联在启动按钮两端的作用，并判断按下与松开按钮时各电器的状态。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5.6,
+          "minutes": 52,
+          "prereqs": [
+            "按钮与行程开关的触点类型"
+          ]
+        },
+        {
+          "chapter": "第2章 电气控制线路的基本环节",
+          "title": "正反转控制与互锁环节",
+          "summary": "能说明电气互锁与机械互锁的作用位置，画出正反转线路，并判断两只接触器同时得电会造成什么后果。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 6.5,
+          "minutes": 70,
+          "prereqs": [
+            "点动与自锁控制线路"
+          ]
+        },
+        {
+          "chapter": "第2章 电气控制线路的基本环节",
+          "title": "顺序启动与多地控制线路",
+          "summary": "能按工艺要求把前一电器的辅助触点串入后一电器的线圈回路，实现顺序启动、顺序停止与多地控制。",
+          "importance": 2,
+          "difficulty": 3,
+          "weight": 4.7,
+          "minutes": 62,
+          "prereqs": [
+            "正反转控制与互锁环节"
+          ]
+        },
+        {
+          "chapter": "第2章 电气控制线路的基本环节",
+          "title": "电气原理图的绘制与识读",
+          "summary": "能按主电路与控制电路分开的原则读图，找出各支路的电源路径，并说明图区编号与触点索引的用途。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 5.6,
+          "minutes": 55,
+          "prereqs": [
+            "点动与自锁控制线路"
+          ]
+        },
+        {
+          "chapter": "第3章 典型生产机械的电气控制",
+          "title": "三相异步电动机的降压启动",
+          "summary": "能比较星三角与自耦降压启动的接线差别，说明启动电流与启动转矩的变化趋势以及各自的适用场合。",
+          "importance": 2,
+          "difficulty": 3,
+          "weight": 4.7,
+          "minutes": 65,
+          "prereqs": [
+            "正反转控制与互锁环节"
+          ]
+        },
+        {
+          "chapter": "第3章 典型生产机械的电气控制",
+          "title": "电动机的制动控制线路",
+          "summary": "能说明反接制动与能耗制动的实现方式，判断制动接触器与速度继电器之间的配合时序是否正确。",
+          "importance": 1,
+          "difficulty": 2,
+          "weight": 3.7,
+          "minutes": 50,
+          "prereqs": [
+            "正反转控制与互锁环节"
+          ]
+        },
+        {
+          "chapter": "第4章 PLC的组成与工作原理",
+          "title": "PLC的循环扫描工作过程",
+          "summary": "能说出输入采样、程序执行与输出刷新三个阶段的工作内容，说明扫描周期对输入响应速度的影响。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5.6,
+          "minutes": 50,
+          "prereqs": [
+            "电气原理图的绘制与识读"
+          ]
+        },
+        {
+          "chapter": "第4章 PLC的组成与工作原理",
+          "title": "输入输出映像区与软元件",
+          "summary": "能说明映像区与物理端子之间的刷新关系，区分输入继电器、辅助继电器与输出继电器各自的用法。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5.6,
+          "minutes": 55,
+          "prereqs": [
+            "PLC的循环扫描工作过程"
+          ]
+        },
+        {
+          "chapter": "第5章 PLC的指令系统",
+          "title": "基本逻辑指令与梯形图编程",
+          "summary": "能把继电器线路改写为梯形图，正确使用常开常闭触点与线圈指令，并判断双线圈输出造成的问题。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5.6,
+          "minutes": 60,
+          "prereqs": [
+            "输入输出映像区与软元件"
+          ]
+        },
+        {
+          "chapter": "第5章 PLC的指令系统",
+          "title": "定时器与计数器的类型选择",
+          "summary": "能按延时精度与计时范围选择定时器类型，说明接通延时与断开延时的差别，并判断计数器的复位条件。",
+          "importance": 2,
+          "difficulty": 3,
+          "weight": 5.6,
+          "minutes": 70,
+          "prereqs": [
+            "基本逻辑指令与梯形图编程"
+          ]
+        },
+        {
+          "chapter": "第5章 PLC的指令系统",
+          "title": "定时器与计数器的扩展应用",
+          "summary": "能把多个定时器串联实现长延时，用计数器配合定时器完成循环动作，并核对累计时间是否与要求一致。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 5.6,
+          "minutes": 78,
+          "prereqs": [
+            "定时器与计数器的类型选择"
+          ]
+        },
+        {
+          "chapter": "第5章 PLC的指令系统",
+          "title": "比较指令与数据传送指令",
+          "summary": "能使用比较触点实现区间判断，用传送指令给参数赋值，并说明数据类型不匹配时程序会出现的结果。",
+          "importance": 1,
+          "difficulty": 2,
+          "weight": 4.7,
+          "minutes": 48,
+          "prereqs": [
+            "基本逻辑指令与梯形图编程"
+          ]
+        },
+        {
+          "chapter": "第6章 PLC程序设计方法",
+          "title": "经验法与顺序控制设计法",
+          "summary": "能比较两种设计方法的适用场合，按工步划分把工艺流程整理成可编程的步序关系与转换条件。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 5.6,
+          "minutes": 55,
+          "prereqs": [
+            "定时器与计数器的扩展应用"
+          ]
+        },
+        {
+          "chapter": "第6章 PLC程序设计方法",
+          "title": "顺序功能图的绘制与转换",
+          "summary": "能按工艺画出顺序功能图，正确使用单序列、选择序列与并行序列，并把功能图转换成可运行的梯形图。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 5.6,
+          "minutes": 75,
+          "prereqs": [
+            "经验法与顺序控制设计法"
+          ]
+        },
+        {
+          "chapter": "第6章 PLC程序设计方法",
+          "title": "步进顺控指令的程序实现",
+          "summary": "能用步进指令写出状态转移程序，说明初始状态与活动步的复位关系，并判断步序丢失或跳步的原因。",
+          "importance": 2,
+          "difficulty": 3,
+          "weight": 4.7,
+          "minutes": 65,
+          "prereqs": [
+            "顺序功能图的绘制与转换"
+          ]
+        },
+        {
+          "chapter": "第7章 PLC控制系统的设计与应用",
+          "title": "系统设计步骤与I/O分配",
+          "summary": "能按工艺列出输入输出清单并分配地址，画出端子接线图，说明预留点数对后续扩展与检修的意义。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 4.7,
+          "minutes": 55,
+          "prereqs": [
+            "步进顺控指令的程序实现"
+          ]
+        },
+        {
+          "chapter": "第7章 PLC控制系统的设计与应用",
+          "title": "控制系统的调试与故障排查",
+          "summary": "能按分段调试与强制输出的方法定位故障，区分接线错误、程序逻辑错误与外围元件损坏三类原因。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 3.7,
+          "minutes": 50,
+          "prereqs": [
+            "系统设计步骤与I/O分配"
+          ]
+        }
+      ]
+    }
+  ]
+}

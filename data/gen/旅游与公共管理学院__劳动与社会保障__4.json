@@ -1,0 +1,823 @@
+{
+  "college": "旅游与公共管理学院",
+  "major": "劳动与社会保障",
+  "batch": 4,
+  "courses": [
+    {
+      "name": "风险管理",
+      "points": [
+        {
+          "chapter": "第1章 风险与风险管理",
+          "title": "风险的含义与构成要素",
+          "summary": "能说明风险的不确定性与损失可能性，判断风险因素、风险事故与损失的关系，说明风险的度量视角。",
+          "importance": 3,
+          "difficulty": 1,
+          "weight": 9,
+          "minutes": 25,
+          "prereqs": []
+        },
+        {
+          "chapter": "第1章 风险与风险管理",
+          "title": "风险的分类与特征",
+          "summary": "能区分纯粹风险与投机风险、基本风险与特定风险，判断分类对管理策略的影响，说明可保风险的边界。",
+          "importance": 2,
+          "difficulty": 1,
+          "weight": 5.6,
+          "minutes": 30,
+          "prereqs": [
+            "风险的含义与构成要素"
+          ]
+        },
+        {
+          "chapter": "第1章 风险与风险管理",
+          "title": "风险管理的目标与程序",
+          "summary": "能说明风险管理的损前目标与损后目标，判断识别、评估与处理各环节的任务，说明管理方案的选优标准。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 9,
+          "minutes": 60,
+          "prereqs": [
+            "风险的含义与构成要素"
+          ]
+        },
+        {
+          "chapter": "第2章 风险识别",
+          "title": "风险识别的主要方法",
+          "summary": "能说明流程图法、故障树分析与专家调查的用途，判断各类方法在识别中的适用场合，说明识别清单的编制。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5.6,
+          "minutes": 70,
+          "prereqs": [
+            "风险管理的目标与程序"
+          ]
+        },
+        {
+          "chapter": "第2章 风险识别",
+          "title": "风险清单与风险源分析",
+          "summary": "能编制风险清单并归类风险源，判断人、物与责任风险的来源，说明风险识别的组织与信息收集方式。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5.6,
+          "minutes": 40,
+          "prereqs": [
+            "风险识别的主要方法"
+          ]
+        },
+        {
+          "chapter": "第3章 风险评估",
+          "title": "风险衡量的基本指标",
+          "summary": "能说明损失频率与损失程度的作用，判断风险等级矩阵的划分依据，说明期望损失与最大可能损失的区别。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 9,
+          "minutes": 60,
+          "prereqs": [
+            "风险的含义与构成要素"
+          ]
+        },
+        {
+          "chapter": "第3章 风险评估",
+          "title": "风险评价与可接受风险",
+          "summary": "能说明风险评价的标准与程序，判断风险容忍度的确定依据，说明评价结果与管理决策之间的衔接关系。",
+          "importance": 2,
+          "difficulty": 3,
+          "weight": 5.6,
+          "minutes": 75,
+          "prereqs": [
+            "风险衡量的基本指标"
+          ]
+        },
+        {
+          "chapter": "第3章 风险评估",
+          "title": "大数法则与风险分散",
+          "summary": "能说明大数法则对保险经营的意义，判断风险集合的成立条件，说明风险单位独立性与同质性的基本要求。",
+          "importance": 2,
+          "difficulty": 3,
+          "weight": 5.6,
+          "minutes": 90,
+          "prereqs": [
+            "风险的含义与构成要素"
+          ]
+        },
+        {
+          "chapter": "第4章 风险控制",
+          "title": "风险回避与损失预防",
+          "summary": "能说明回避策略的适用情形与代价，判断损失预防措施的效费比，说明预防与抑制在手段与目标上的区别。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 9,
+          "minutes": 40,
+          "prereqs": [
+            "风险管理的目标与程序"
+          ]
+        },
+        {
+          "chapter": "第4章 风险控制",
+          "title": "损失抑制与风险分离",
+          "summary": "能说明损失抑制与备份措施的作用，判断风险分离与分散的实施方式，说明控制措施的局限与可能的副作用。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5.6,
+          "minutes": 50,
+          "prereqs": [
+            "风险回避与损失预防"
+          ]
+        },
+        {
+          "chapter": "第4章 风险控制",
+          "title": "内部控制与风险治理",
+          "summary": "能说明内部控制的要素与目标，判断全面风险管理框架的构成，说明治理层在风险偏好确定中的作用。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5.6,
+          "minutes": 60,
+          "prereqs": [
+            "风险管理的目标与程序"
+          ]
+        },
+        {
+          "chapter": "第5章 风险转移与保险",
+          "title": "保险转移的可保条件",
+          "summary": "能说明可保风险的基本条件，判断免赔额与赔偿限额的作用，说明保险合同中的除外责任与告知义务设置。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 9,
+          "minutes": 70,
+          "prereqs": [
+            "大数法则与风险分散"
+          ]
+        },
+        {
+          "chapter": "第5章 风险转移与保险",
+          "title": "非保险转移的方式",
+          "summary": "能说明外包、担保与合同条款的风险转移作用，判断转移安排的效力与限制，说明转移中的道德风险。",
+          "importance": 1,
+          "difficulty": 2,
+          "weight": 3.4,
+          "minutes": 40,
+          "prereqs": [
+            "保险转移的可保条件"
+          ]
+        },
+        {
+          "chapter": "第6章 危机管理与预警",
+          "title": "危机管理的阶段划分",
+          "summary": "能说明危机前的预防、危机中的应对与恢复，判断危机沟通的要点，说明危机管理预案的编制要求。",
+          "importance": 2,
+          "difficulty": 1,
+          "weight": 5.6,
+          "minutes": 30,
+          "prereqs": [
+            "风险管理的目标与程序"
+          ]
+        },
+        {
+          "chapter": "第6章 危机管理与预警",
+          "title": "风险预警体系的构建",
+          "summary": "能说明预警指标的设置方法，判断预警阈值确定的原则，说明预警信息发布与响应流程之间的衔接。",
+          "importance": 1,
+          "difficulty": 3,
+          "weight": 3.4,
+          "minutes": 120,
+          "prereqs": [
+            "危机管理的阶段划分"
+          ]
+        },
+        {
+          "chapter": "第6章 危机管理与预警",
+          "title": "风险管理效果的评价",
+          "summary": "能说明效果评价的指标与方法，判断管理措施的改进方向，说明评价结果在组织学习与制度完善中的作用。",
+          "importance": 1,
+          "difficulty": 2,
+          "weight": 3.4,
+          "minutes": 70,
+          "prereqs": [
+            "风险管理的目标与程序"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "社会保险学",
+      "points": [
+        {
+          "chapter": "第1章 社会保险概述",
+          "title": "社会保险的性质与特征",
+          "summary": "能说明社会保险的强制性、互济性与待遇确定性，判断它与商业保险在经营目标上的区别，说明保障边界。",
+          "importance": 3,
+          "difficulty": 1,
+          "weight": 8.1,
+          "minutes": 25,
+          "prereqs": []
+        },
+        {
+          "chapter": "第1章 社会保险概述",
+          "title": "社会保险与商业保险的关系",
+          "summary": "能比较两类保险在风险承担、资金来源与经营方式上的差异，判断互补与替代的边界，说明多层次保障意义。",
+          "importance": 2,
+          "difficulty": 1,
+          "weight": 5.3,
+          "minutes": 30,
+          "prereqs": [
+            "社会保险的性质与特征"
+          ]
+        },
+        {
+          "chapter": "第2章 基金与精算",
+          "title": "社会保险基金的筹集",
+          "summary": "能说明缴费基数与费率的确定方式，判断现收现付与积累制的选择依据，说明筹资模式对负担分配的影响。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5.3,
+          "minutes": 60,
+          "prereqs": [
+            "社会保险的性质与特征"
+          ]
+        },
+        {
+          "chapter": "第2章 基金与精算",
+          "title": "社会保险精算的基础",
+          "summary": "能说明生命表与给付现值的用途，判断费率厘定的基本思路，说明精算假设对基金平衡预测的影响。",
+          "importance": 2,
+          "difficulty": 3,
+          "weight": 5.3,
+          "minutes": 105,
+          "prereqs": [
+            "社会保险基金的筹集"
+          ]
+        },
+        {
+          "chapter": "第3章 养老保险",
+          "title": "养老保险的制度模式",
+          "summary": "能比较投保资助型与强制储蓄型的差别，判断待遇确定型与缴费确定型的激励差异，说明模式选择条件。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 8.4,
+          "minutes": 40,
+          "prereqs": [
+            "社会保险基金的筹集"
+          ]
+        },
+        {
+          "chapter": "第3章 养老保险",
+          "title": "养老金待遇的调整机制",
+          "summary": "能说明指数化调整的作用与方式，判断待遇水平与基金平衡的关系，说明调整机制在通货膨胀下的保障功能。",
+          "importance": 2,
+          "difficulty": 3,
+          "weight": 5.3,
+          "minutes": 60,
+          "prereqs": [
+            "养老保险的制度模式"
+          ]
+        },
+        {
+          "chapter": "第3章 养老保险",
+          "title": "延迟退休与制度可持续",
+          "summary": "能说明退休年龄对基金收支的影响，判断延迟退休的多重政策目标，说明改革推进中的配套安排与主要争议。",
+          "importance": 1,
+          "difficulty": 3,
+          "weight": 3.2,
+          "minutes": 75,
+          "prereqs": [
+            "养老金待遇的调整机制"
+          ]
+        },
+        {
+          "chapter": "第4章 医疗保险",
+          "title": "医疗保险的保障范围",
+          "summary": "能说明医保支付范围的管理思路，判断报销目录与个人自付比例的关系，说明保障范围界定的基本依据。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 8.4,
+          "minutes": 70,
+          "prereqs": [
+            "社会保险的性质与特征"
+          ]
+        },
+        {
+          "chapter": "第4章 医疗保险",
+          "title": "医保支付方式的改革",
+          "summary": "能说明总额预付与按病种付费的激励差异，判断控费与质量之间的平衡，说明支付改革对医疗行为的影响。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 8.4,
+          "minutes": 40,
+          "prereqs": [
+            "医疗保险的保障范围"
+          ]
+        },
+        {
+          "chapter": "第5章 失业保险",
+          "title": "失业保险的覆盖与待遇",
+          "summary": "能说明参保范围与待遇期限的设置原则，判断失业保险的就业激励作用，说明待遇领取与求职行为的关联。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5.3,
+          "minutes": 50,
+          "prereqs": [
+            "社会保险的性质与特征"
+          ]
+        },
+        {
+          "chapter": "第5章 失业保险",
+          "title": "失业监测与就业服务",
+          "summary": "能说明失业监测的主要指标，判断就业服务与失业保险的衔接方式，说明主动服务在促进再就业中的作用。",
+          "importance": 1,
+          "difficulty": 2,
+          "weight": 3.2,
+          "minutes": 60,
+          "prereqs": [
+            "失业保险的覆盖与待遇"
+          ]
+        },
+        {
+          "chapter": "第6章 工伤保险与生育保险",
+          "title": "工伤保险的无过错原则",
+          "summary": "能说明无过错补偿与雇主责任的含义，判断工伤预防、补偿与康复三者的结合，说明费率浮动的激励作用。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 8.4,
+          "minutes": 70,
+          "prereqs": [
+            "社会保险的性质与特征"
+          ]
+        },
+        {
+          "chapter": "第6章 工伤保险与生育保险",
+          "title": "生育保险的待遇内容",
+          "summary": "能说明生育医疗费用与生育津贴的保障内容，判断其与医疗保险合并实施的影响，说明待遇享受的条件。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5.3,
+          "minutes": 40,
+          "prereqs": [
+            "社会保险的性质与特征"
+          ]
+        },
+        {
+          "chapter": "第7章 社保经办与监管",
+          "title": "社会保险关系转移接续",
+          "summary": "能说明跨地区转移的权益累计规则，判断统筹层次对转移的影响，说明转移手续办理与信息衔接的要求。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5.3,
+          "minutes": 50,
+          "prereqs": [
+            "社会保险的性质与特征"
+          ]
+        },
+        {
+          "chapter": "第7章 社保经办与监管",
+          "title": "社会保险基金的监管",
+          "summary": "能说明基金征缴、支付与投资环节的风险点，判断监管体系的构成，说明信息披露与社会监督的作用。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 8.4,
+          "minutes": 120,
+          "prereqs": [
+            "社会保险基金的筹集"
+          ]
+        },
+        {
+          "chapter": "第7章 社保经办与监管",
+          "title": "社会保险经办服务",
+          "summary": "能说明经办机构的职责与业务流程，判断信息化对经办效率的作用，说明经办标准化与便民服务的要求。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 3.2,
+          "minutes": 40,
+          "prereqs": [
+            "社会保险的性质与特征"
+          ]
+        },
+        {
+          "chapter": "第7章 社保经办与监管",
+          "title": "灵活就业人员的参保",
+          "summary": "能说明灵活就业人员参保的难点，判断提高参保率的政策工具，说明缴费负担与待遇获得之间的平衡。",
+          "importance": 1,
+          "difficulty": 2,
+          "weight": 3.2,
+          "minutes": 40,
+          "prereqs": [
+            "社会保险关系转移接续"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "社会福利与社会救助",
+      "points": [
+        {
+          "chapter": "第1章 社会福利理论",
+          "title": "社会福利的概念与范围",
+          "summary": "能区分广义与狭义的社会福利，判断社会福利与慈善救济的差别，说明福利供给的对象与内容范围。",
+          "importance": 3,
+          "difficulty": 1,
+          "weight": 9.8,
+          "minutes": 25,
+          "prereqs": []
+        },
+        {
+          "chapter": "第1章 社会福利理论",
+          "title": "社会福利的理论基础",
+          "summary": "能说明需要理论与社会权利观对福利制度的支撑，判断不同理论对政府责任的解释，说明理论争论的实践含义。",
+          "importance": 2,
+          "difficulty": 1,
+          "weight": 5.7,
+          "minutes": 30,
+          "prereqs": [
+            "社会福利的概念与范围"
+          ]
+        },
+        {
+          "chapter": "第1章 社会福利理论",
+          "title": "福利多元主义的责任分担",
+          "summary": "能说明国家、市场、家庭与志愿部门的责任分工，判断福利三角与福利混合的差别，说明责任转移的风险。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 9.2,
+          "minutes": 60,
+          "prereqs": [
+            "社会福利的概念与范围"
+          ]
+        },
+        {
+          "chapter": "第2章 福利体制与模式",
+          "title": "福利体制的三种类型",
+          "summary": "能比较自由主义、保守主义与社会民主主义的福利安排，判断三类体制在去商品化上的差异，说明划分限度。",
+          "importance": 2,
+          "difficulty": 3,
+          "weight": 5.7,
+          "minutes": 105,
+          "prereqs": [
+            "社会福利的概念与范围"
+          ]
+        },
+        {
+          "chapter": "第2章 福利体制与模式",
+          "title": "中国社会福利体系的构成",
+          "summary": "能说明老年人、儿童与残疾人福利的项目框架，判断各项福利的管理主体与资金来源，说明体系整合方向。",
+          "importance": 2,
+          "difficulty": 3,
+          "weight": 5.7,
+          "minutes": 120,
+          "prereqs": [
+            "福利多元主义的责任分担"
+          ]
+        },
+        {
+          "chapter": "第3章 老年与儿童福利",
+          "title": "老年社会福利服务供给",
+          "summary": "能说明居家、社区与机构养老的分工，判断服务供给中的资源配置问题，说明长期照护需求评估的作用。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5.7,
+          "minutes": 50,
+          "prereqs": [
+            "中国社会福利体系的构成"
+          ]
+        },
+        {
+          "chapter": "第3章 老年与儿童福利",
+          "title": "儿童福利与未成年人保护",
+          "summary": "能说明困境儿童分类保障的做法，判断强制报告与监护干预的适用情形，说明儿童福利机构的职责边界。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5.7,
+          "minutes": 60,
+          "prereqs": [
+            "中国社会福利体系的构成"
+          ]
+        },
+        {
+          "chapter": "第4章 残疾人福利",
+          "title": "残疾人福利的主要内容",
+          "summary": "能说明康复、教育与就业保障的具体内容，判断无障碍环境建设的要求，说明残疾人两项补贴的功能定位。",
+          "importance": 1,
+          "difficulty": 2,
+          "weight": 3.4,
+          "minutes": 70,
+          "prereqs": [
+            "中国社会福利体系的构成"
+          ]
+        },
+        {
+          "chapter": "第5章 社会救助制度",
+          "title": "社会救助体系的构成",
+          "summary": "能说明最低生活保障、特困供养与临时救助的分工，判断救助体系的层次关系，说明各项制度的衔接方式。",
+          "importance": 3,
+          "difficulty": 1,
+          "weight": 9.2,
+          "minutes": 25,
+          "prereqs": [
+            "社会福利的概念与范围"
+          ]
+        },
+        {
+          "chapter": "第5章 社会救助制度",
+          "title": "社会救助的瞄准机制",
+          "summary": "能说明家庭经济状况核对的方法，判断瞄准偏差的主要来源，说明收入财产核查与民主评议的结合方式。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 9.2,
+          "minutes": 120,
+          "prereqs": [
+            "社会救助体系的构成"
+          ]
+        },
+        {
+          "chapter": "第5章 社会救助制度",
+          "title": "临时救助与专项救助",
+          "summary": "能说明急难救助的触发条件与程序，判断医疗、住房与教育救助的衔接，说明救助方式的组合选择。",
+          "importance": 2,
+          "difficulty": 3,
+          "weight": 5.7,
+          "minutes": 60,
+          "prereqs": [
+            "社会救助体系的构成"
+          ]
+        },
+        {
+          "chapter": "第6章 最低生活保障",
+          "title": "低保标准的确定与调整",
+          "summary": "能说明低保标准与基本生活支出的关系，判断动态调整的依据与周期，说明标准确定中的地区差异。",
+          "importance": 2,
+          "difficulty": 3,
+          "weight": 5.7,
+          "minutes": 75,
+          "prereqs": [
+            "社会救助体系的构成"
+          ]
+        },
+        {
+          "chapter": "第6章 最低生活保障",
+          "title": "低保的申请审核程序",
+          "summary": "能说明申请、核对、公示与审批的环节，判断动态管理与退出机制的要求，说明审核过程中的信息公开。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 3.4,
+          "minutes": 25,
+          "prereqs": [
+            "社会救助体系的构成"
+          ]
+        },
+        {
+          "chapter": "第7章 福利治理与改革",
+          "title": "社会福利的社会化",
+          "summary": "能说明政府购买服务的机制，判断社会组织承接服务的能力要求，说明社会化改革中的监管与评估安排。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 3.4,
+          "minutes": 30,
+          "prereqs": [
+            "福利多元主义的责任分担"
+          ]
+        },
+        {
+          "chapter": "第7章 福利治理与改革",
+          "title": "福利给付方式的选择",
+          "summary": "能比较现金给付、实物给付与服务给付的适用情形，判断给付方式对受助者行为的影响，说明组合使用。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5.7,
+          "minutes": 60,
+          "prereqs": [
+            "社会福利的社会化"
+          ]
+        },
+        {
+          "chapter": "第7章 福利治理与改革",
+          "title": "福利依赖与就业激励",
+          "summary": "能说明福利依赖争议的主要论点，判断给付设计中就业激励的安排，说明给付递减率对劳动供给的影响。",
+          "importance": 1,
+          "difficulty": 3,
+          "weight": 3.4,
+          "minutes": 60,
+          "prereqs": [
+            "福利给付方式的选择"
+          ]
+        },
+        {
+          "chapter": "第7章 福利治理与改革",
+          "title": "社会救助与福利的法治化",
+          "summary": "能说明社会救助制度的基本规范，判断救助权利与义务的平衡，说明行政复议与诉讼在权利救济中的作用。",
+          "importance": 1,
+          "difficulty": 2,
+          "weight": 3.4,
+          "minutes": 40,
+          "prereqs": [
+            "社会救助体系的构成"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "公共部门人力资源管理",
+      "points": [
+        {
+          "chapter": "第1章 概述与制度",
+          "title": "公共部门人力资源管理的特点",
+          "summary": "能说明公共部门用人在政治性与公共性上的约束，判断与企业管理的主要差别，说明价值冲突带来的难题。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 8.8,
+          "minutes": 40,
+          "prereqs": []
+        },
+        {
+          "chapter": "第1章 概述与制度",
+          "title": "公务员制度的基本框架",
+          "summary": "能说明分类管理、录用、考核与晋升的制度安排，判断制度设计的激励导向，说明法制化管理的基本要求。",
+          "importance": 3,
+          "difficulty": 1,
+          "weight": 8.7,
+          "minutes": 30,
+          "prereqs": [
+            "公共部门人力资源管理的特点"
+          ]
+        },
+        {
+          "chapter": "第2章 职位分析与分类",
+          "title": "职位分析的方法与产出",
+          "summary": "能说明职位说明书的构成要素，判断工作信息收集的方法选择，说明职位分析在薪酬与考核中的基础作用。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5.4,
+          "minutes": 60,
+          "prereqs": [
+            "公共部门人力资源管理的特点"
+          ]
+        },
+        {
+          "chapter": "第2章 职位分析与分类",
+          "title": "职位分类与品位分类",
+          "summary": "能比较职位分类与品位分类的特点，判断分类制度对薪酬与晋升的影响，说明我国分类管理的过渡安排。",
+          "importance": 2,
+          "difficulty": 1,
+          "weight": 5.4,
+          "minutes": 40,
+          "prereqs": [
+            "职位分析的方法与产出"
+          ]
+        },
+        {
+          "chapter": "第3章 招募与甄选",
+          "title": "公共部门招募的程序",
+          "summary": "能说明发布公告、资格审查与考试录用的环节，判断公开招考的程序要求，说明招募中的公平与效率权衡。",
+          "importance": 2,
+          "difficulty": 1,
+          "weight": 5.4,
+          "minutes": 25,
+          "prereqs": [
+            "公务员制度的基本框架"
+          ]
+        },
+        {
+          "chapter": "第3章 招募与甄选",
+          "title": "甄选方法与测评效度",
+          "summary": "能说明笔试、面试与评价中心的特点，判断测评工具的效度与公平性，说明结构化面试的设计要点。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 8.7,
+          "minutes": 60,
+          "prereqs": [
+            "公共部门招募的程序"
+          ]
+        },
+        {
+          "chapter": "第4章 培训与开发",
+          "title": "培训需求分析的层次",
+          "summary": "能说明组织、任务与人员三个层次的需求分析，判断需求优先级的确定依据，说明培训计划与岗位的匹配。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 3.3,
+          "minutes": 35,
+          "prereqs": [
+            "公共部门人力资源管理的特点"
+          ]
+        },
+        {
+          "chapter": "第4章 培训与开发",
+          "title": "培训效果评估的模型",
+          "summary": "能用反应、学习、行为与结果四个层次评估培训效果，判断各层次证据的收集方式，说明评估结果的运用。",
+          "importance": 2,
+          "difficulty": 3,
+          "weight": 5.4,
+          "minutes": 90,
+          "prereqs": [
+            "培训需求分析的层次"
+          ]
+        },
+        {
+          "chapter": "第4章 培训与开发",
+          "title": "职业生涯管理与继任",
+          "summary": "能说明职业通道设计与继任计划的内容，判断公职人员发展路径的特点，说明人才梯队建设的实施要求。",
+          "importance": 1,
+          "difficulty": 2,
+          "weight": 3.3,
+          "minutes": 40,
+          "prereqs": [
+            "培训需求分析的层次"
+          ]
+        },
+        {
+          "chapter": "第5章 绩效管理",
+          "title": "绩效指标的设定方法",
+          "summary": "能说明关键绩效指标的设计原则，判断指标可测量性与可控性的要求，说明指标体系的层级分解方式。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 8.7,
+          "minutes": 50,
+          "prereqs": [
+            "公共部门人力资源管理的特点"
+          ]
+        },
+        {
+          "chapter": "第5章 绩效管理",
+          "title": "绩效考核的方法比较",
+          "summary": "能比较目标管理法、三百六十度考核与关键事件法的适用性，判断考核主体的选择，说明考核误差的来源。",
+          "importance": 2,
+          "difficulty": 3,
+          "weight": 5.4,
+          "minutes": 60,
+          "prereqs": [
+            "绩效指标的设定方法"
+          ]
+        },
+        {
+          "chapter": "第5章 绩效管理",
+          "title": "绩效反馈与结果应用",
+          "summary": "能说明绩效面谈的要点，判断考核结果与奖惩、晋升的衔接方式，说明绩效改进计划的制定要求。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5.4,
+          "minutes": 70,
+          "prereqs": [
+            "绩效考核的方法比较"
+          ]
+        },
+        {
+          "chapter": "第6章 薪酬与激励",
+          "title": "薪酬结构与薪酬调查",
+          "summary": "能说明基本薪酬与津贴补贴的构成，判断薪酬水平的外部竞争性，说明薪酬调查在调整机制中的作用。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5.4,
+          "minutes": 40,
+          "prereqs": [
+            "公共部门人力资源管理的特点"
+          ]
+        },
+        {
+          "chapter": "第6章 薪酬与激励",
+          "title": "公共部门的激励机制",
+          "summary": "能说明物质激励与精神激励的结合，判断激励不足与激励扭曲的后果，说明职务职级并行的激励作用。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5.4,
+          "minutes": 50,
+          "prereqs": [
+            "薪酬结构与薪酬调查"
+          ]
+        },
+        {
+          "chapter": "第7章 公务员制度与职业发展",
+          "title": "公务员的考核与奖惩",
+          "summary": "能说明德能勤绩廉的考核内容，判断考核等次与奖惩的适用情形，说明考核程序的公开与申诉渠道。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 8.7,
+          "minutes": 60,
+          "prereqs": [
+            "公务员制度的基本框架"
+          ]
+        },
+        {
+          "chapter": "第7章 公务员制度与职业发展",
+          "title": "公务员的交流与回避",
+          "summary": "能说明调任、转任与挂职的情形，判断任职回避与地域回避的要求，说明交流制度在廉政建设中的作用。",
+          "importance": 1,
+          "difficulty": 2,
+          "weight": 3.3,
+          "minutes": 70,
+          "prereqs": [
+            "公务员的考核与奖惩"
+          ]
+        },
+        {
+          "chapter": "第7章 公务员制度与职业发展",
+          "title": "公职人员的伦理与责任",
+          "summary": "能说明职业道德规范的主要内容，判断利益冲突的防范要求，说明行政问责与伦理培训的结合方式。",
+          "importance": 1,
+          "difficulty": 2,
+          "weight": 3.3,
+          "minutes": 40,
+          "prereqs": [
+            "公共部门人力资源管理的特点"
+          ]
+        }
+      ]
+    }
+  ]
+}

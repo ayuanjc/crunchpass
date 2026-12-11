@@ -1,0 +1,723 @@
+{
+  "college": "物流管理与工程学院",
+  "major": "物流工程",
+  "batch": 1,
+  "courses": [
+    {
+      "name": "物流工程概论",
+      "points": [
+        {
+          "chapter": "第1章 物流与物流工程",
+          "title": "物流与物流工程的概念界定",
+          "summary": "能区分物流运作与物流工程各自的研究对象，判断题给活动应归入流程管理、设施设计还是技术选型。",
+          "importance": 2,
+          "difficulty": 1,
+          "weight": 6,
+          "minutes": 30,
+          "prereqs": []
+        },
+        {
+          "chapter": "第1章 物流与物流工程",
+          "title": "物流七项功能要素的构成",
+          "summary": "能列举运输、储存、装卸搬运、包装、流通加工、配送、信息处理七项功能，说明各自承担的业务环节与衔接顺序。",
+          "importance": 3,
+          "difficulty": 1,
+          "weight": 7,
+          "minutes": 30,
+          "prereqs": []
+        },
+        {
+          "chapter": "第1章 物流与物流工程",
+          "title": "物流成本与服务水平的权衡",
+          "summary": "能画出成本与服务水平的权衡曲线，判断提高响应速度时总成本的变化方向与调整幅度，指出曲线的拐点含义。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 7.7,
+          "minutes": 55,
+          "prereqs": [
+            "物流七项功能要素的构成"
+          ]
+        },
+        {
+          "chapter": "第2章 物流系统的构成",
+          "title": "物流系统的输入输出与边界",
+          "summary": "能指出一个具体物流系统的输入资源、输出服务与系统边界，识别土地、政策与技术等环境因素对运行的约束。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 7,
+          "minutes": 50,
+          "prereqs": []
+        },
+        {
+          "chapter": "第2章 物流系统的构成",
+          "title": "物流系统五大组成要素",
+          "summary": "能说明流体、载体、流向、流量、流程五个要素的含义，判断给定场景中各要素的具体取值与相互制约关系。",
+          "importance": 2,
+          "difficulty": 1,
+          "weight": 6,
+          "minutes": 30,
+          "prereqs": []
+        },
+        {
+          "chapter": "第2章 物流系统的构成",
+          "title": "效益背反规律的表现形式",
+          "summary": "能识别库存与运输、包装与装卸之间的效益背反，推算两项费用此消彼长的方向与净收益变化，判断总费用最低点。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 7.8,
+          "minutes": 85,
+          "prereqs": [
+            "物流成本与服务水平的权衡"
+          ]
+        },
+        {
+          "chapter": "第2章 物流系统的构成",
+          "title": "物流节点的功能与布局约束",
+          "summary": "能说明物流园区、配送中心与货运站各自承担的功能，判断选址时土地、交通与需求密度三方面约束的强度。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 6.5,
+          "minutes": 55,
+          "prereqs": []
+        },
+        {
+          "chapter": "第2章 物流系统的构成",
+          "title": "物流系统的层次结构划分",
+          "summary": "能按作业层、管理层、决策层划分物流系统的功能层次，说明各层关注的时间尺度与核心考核指标的差异。",
+          "importance": 1,
+          "difficulty": 2,
+          "weight": 5,
+          "minutes": 45,
+          "prereqs": []
+        },
+        {
+          "chapter": "第3章 物流工程的理论基础",
+          "title": "物流冰山说与第三利润源",
+          "summary": "能解释物流冰山说所指的隐藏成本，说明第三利润源提法的依据、适用前提与局限，判断企业核算口径的偏差。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 5,
+          "minutes": 25,
+          "prereqs": []
+        },
+        {
+          "chapter": "第3章 物流工程的理论基础",
+          "title": "物流活动的价值增值机理",
+          "summary": "能说明时间价值、空间价值与加工附加价值的形成条件，判断一项物流服务创造的价值类型与相应的计量方式。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 6.5,
+          "minutes": 50,
+          "prereqs": []
+        },
+        {
+          "chapter": "第3章 物流工程的理论基础",
+          "title": "物流网络的基本结构类型",
+          "summary": "能画出点对点、轴辐式与多点直连三类网络，比较其在运输成本、时效与可靠性上的差异，判断适用场景。",
+          "importance": 2,
+          "difficulty": 3,
+          "weight": 6.5,
+          "minutes": 75,
+          "prereqs": []
+        },
+        {
+          "chapter": "第4章 物流标准化",
+          "title": "物流标准化的层次与内容",
+          "summary": "能区分国际标准、国家标准、行业标准与企业标准，说明物流模数与标准化的主要对象以及各自的约束力大小。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 5,
+          "minutes": 25,
+          "prereqs": []
+        },
+        {
+          "chapter": "第4章 物流标准化",
+          "title": "托盘与集装箱的规格体系",
+          "summary": "能写出常用托盘与集装箱的规格代号，判断题货单元尺寸与载具内尺寸之间的匹配关系与装载利用率。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 6,
+          "minutes": 45,
+          "prereqs": []
+        },
+        {
+          "chapter": "第4章 物流标准化",
+          "title": "物流服务合同的要素构成",
+          "summary": "能列出物流服务合同的服务范围、时效指标、费用结算与责任划分条款，判断条款缺失可能引发的争议类型。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 4.5,
+          "minutes": 20,
+          "prereqs": []
+        },
+        {
+          "chapter": "第5章 物流工程的演进",
+          "title": "绿色物流与碳排放核算",
+          "summary": "能按运输周转量与排放因子估算物流环节碳排放，判断各类减排措施对总排放的贡献大小与实施优先顺序。",
+          "importance": 2,
+          "difficulty": 3,
+          "weight": 6,
+          "minutes": 70,
+          "prereqs": [
+            "物流七项功能要素的构成"
+          ]
+        },
+        {
+          "chapter": "第5章 物流工程的演进",
+          "title": "智慧物流的技术架构层次",
+          "summary": "能按感知层、传输层、平台层、应用层拆解智慧物流系统，说明各层典型技术与层间衔接关系，判断集成难点。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 7.5,
+          "minutes": 95,
+          "prereqs": [
+            "物流网络的基本结构类型"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "低空技术与工程导论",
+      "points": [
+        {
+          "chapter": "第1章 低空经济与空域管理",
+          "title": "低空空域的分层划设",
+          "summary": "能按真高划分微轻小中型无人机的适飞空域，判断给定飞行任务所处空域的管理要求与报备层级。",
+          "importance": 2,
+          "difficulty": 1,
+          "weight": 6,
+          "minutes": 30,
+          "prereqs": []
+        },
+        {
+          "chapter": "第1章 低空经济与空域管理",
+          "title": "低空经济产业链的环节",
+          "summary": "能列出低空制造、飞行运营、保障服务与基础设施四个环节，说明各环节的主要参与者与产出形态。",
+          "importance": 3,
+          "difficulty": 1,
+          "weight": 6.5,
+          "minutes": 30,
+          "prereqs": []
+        },
+        {
+          "chapter": "第1章 低空经济与空域管理",
+          "title": "有人机与无人机的运行差异",
+          "summary": "能比较有人驾驶航空器与无人机在操控方式、适航管理与运行审批上的主要差别，判断监管适用的规则类型。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 6,
+          "minutes": 45,
+          "prereqs": []
+        },
+        {
+          "chapter": "第2章 无人机平台与系统",
+          "title": "多旋翼与固定翼平台特性",
+          "summary": "能比较多旋翼与固定翼在续航、载荷、起降条件上的差异，判断给定任务的机型适配与作业半径限制。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 8,
+          "minutes": 55,
+          "prereqs": []
+        },
+        {
+          "chapter": "第2章 无人机平台与系统",
+          "title": "无人机系统的五大分系统",
+          "summary": "能说明飞行平台、动力、导航飞控、任务载荷、通信链路五个分系统的功能与接口，判断故障的传导路径。",
+          "importance": 2,
+          "difficulty": 1,
+          "weight": 6,
+          "minutes": 30,
+          "prereqs": []
+        },
+        {
+          "chapter": "第2章 无人机平台与系统",
+          "title": "垂直起降飞行器的构型",
+          "summary": "能说明多旋翼、复合翼、倾转旋翼三类构型的升力来源与飞行模式转换过程，判断各自的效率与安全风险。",
+          "importance": 1,
+          "difficulty": 2,
+          "weight": 5,
+          "minutes": 45,
+          "prereqs": []
+        },
+        {
+          "chapter": "第2章 无人机平台与系统",
+          "title": "任务载荷的选型依据",
+          "summary": "能根据成像幅宽、重量与功耗约束选择相机、激光雷达或多光谱载荷，判断载荷与平台承载能力的匹配度。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 4.5,
+          "minutes": 25,
+          "prereqs": []
+        },
+        {
+          "chapter": "第3章 低空飞行保障技术",
+          "title": "低空感知与监视手段",
+          "summary": "能说明一次雷达、广播式自动相关监视与远程识别在低空目标发现中的作用与覆盖局限，判断监视盲区位置。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 6,
+          "minutes": 50,
+          "prereqs": []
+        },
+        {
+          "chapter": "第3章 低空飞行保障技术",
+          "title": "无人机通信链路与频段",
+          "summary": "能区分测控链路与图传链路承担的任务，说明视距链路与蜂窝网覆盖的适用场景以及链路失效后的处置。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 6,
+          "minutes": 50,
+          "prereqs": []
+        },
+        {
+          "chapter": "第3章 低空飞行保障技术",
+          "title": "低空航路与起降场规划",
+          "summary": "能按噪声、障碍物与人口密度约束规划低空航路，判断起降点布局方案的可行性与对地面风险的影响。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 8,
+          "minutes": 80,
+          "prereqs": []
+        },
+        {
+          "chapter": "第3章 低空飞行保障技术",
+          "title": "导航定位的组合与冗余",
+          "summary": "能说明卫星导航、惯导与视觉定位的组合方式，判断单点失效时应采用的降级策略与可接受的安全裕度。",
+          "importance": 2,
+          "difficulty": 3,
+          "weight": 7,
+          "minutes": 70,
+          "prereqs": []
+        },
+        {
+          "chapter": "第4章 低空物流配送",
+          "title": "无人机配送的时效与成本",
+          "summary": "能估算单架次配送的载重、航程与时间，比较无人机与地面配送的成本临界点，判断规模化运营的前提。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 9,
+          "minutes": 85,
+          "prereqs": [
+            "多旋翼与固定翼平台特性"
+          ]
+        },
+        {
+          "chapter": "第4章 低空物流配送",
+          "title": "末端配送的接驳模式",
+          "summary": "能说明机巢、驿站与移动接驳三种模式的作业流程，判断订单密度对模式选择与设备投入规模的影响。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 6.5,
+          "minutes": 50,
+          "prereqs": []
+        },
+        {
+          "chapter": "第4章 低空物流配送",
+          "title": "低空物流网络的节点布局",
+          "summary": "能按服务半径与订单分布确定机巢数量与位置，评估覆盖盲区与建设成本，判断网络的分期建设顺序。",
+          "importance": 1,
+          "difficulty": 3,
+          "weight": 5,
+          "minutes": 70,
+          "prereqs": []
+        },
+        {
+          "chapter": "第5章 低空安全与法规",
+          "title": "无人机运行的风险源识别",
+          "summary": "能识别失控、链路中断、气象突变与人为干扰四类风险，说明对应的处置措施与优先级，判断预案缺口。",
+          "importance": 2,
+          "difficulty": 1,
+          "weight": 6,
+          "minutes": 30,
+          "prereqs": []
+        },
+        {
+          "chapter": "第5章 低空安全与法规",
+          "title": "低空飞行的合规要求",
+          "summary": "能说明实名登记、飞行计划报备与操控员资质的基本要求，判断一次作业是否具备启动条件与责任主体。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 4.5,
+          "minutes": 25,
+          "prereqs": []
+        }
+      ]
+    },
+    {
+      "name": "冷链物流",
+      "points": [
+        {
+          "chapter": "第1章 冷链物流基础",
+          "title": "冷链物流的适用范围界定",
+          "summary": "能判断哪些品类必须全程控温，说明冷链与普通物流在作业环节、设备条件与成本结构上的主要差别。",
+          "importance": 2,
+          "difficulty": 1,
+          "weight": 4.9,
+          "minutes": 30,
+          "prereqs": []
+        },
+        {
+          "chapter": "第1章 冷链物流基础",
+          "title": "冷链链条的环节构成",
+          "summary": "能按预冷、加工、储藏、运输、配送、销售列出冷链环节，指出断链最易发生的节点与应设的监测点位。",
+          "importance": 3,
+          "difficulty": 1,
+          "weight": 5.4,
+          "minutes": 30,
+          "prereqs": []
+        },
+        {
+          "chapter": "第1章 冷链物流基础",
+          "title": "冷链温度带的划分",
+          "summary": "能区分冷冻、冷藏、恒温三类温度带，判断给定品类的储运温度归属与运输途中允许的波动范围。",
+          "importance": 2,
+          "difficulty": 1,
+          "weight": 4.5,
+          "minutes": 25,
+          "prereqs": []
+        },
+        {
+          "chapter": "第1章 冷链物流基础",
+          "title": "冷链成本结构与投入特征",
+          "summary": "能拆解冷库折旧、制冷能耗、保温包装与货损四类成本，说明冷链投资回收期的影响因素与压缩空间。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 7.1,
+          "minutes": 55,
+          "prereqs": []
+        },
+        {
+          "chapter": "第2章 易腐品品质与腐损机理",
+          "title": "食品腐败的微生物机理",
+          "summary": "能说明温度对微生物繁殖速率的影响，判断储温升高对货架期的缩短作用与腐败加速的临界区间。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5.4,
+          "minutes": 50,
+          "prereqs": []
+        },
+        {
+          "chapter": "第2章 易腐品品质与腐损机理",
+          "title": "呼吸强度与果蔬保鲜",
+          "summary": "能解释呼吸跃变型果蔬的后熟过程，判断气调与降温措施对保鲜期的延长效果与实施成本。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5.4,
+          "minutes": 55,
+          "prereqs": []
+        },
+        {
+          "chapter": "第2章 易腐品品质与腐损机理",
+          "title": "冻结过程中的冰晶生成",
+          "summary": "能说明冻结速率与冰晶尺寸的关系，判断慢冻对细胞结构、解冻汁液流失与口感品质的影响程度。",
+          "importance": 2,
+          "difficulty": 3,
+          "weight": 6.3,
+          "minutes": 70,
+          "prereqs": []
+        },
+        {
+          "chapter": "第2章 易腐品品质与腐损机理",
+          "title": "货架期预测的基本方法",
+          "summary": "能按温度与时间的累积效应估算剩余货架期，判断温度波动造成的品质折损与可接受的上架期限。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 7.1,
+          "minutes": 85,
+          "prereqs": [
+            "食品腐败的微生物机理"
+          ]
+        },
+        {
+          "chapter": "第3章 冷链设施与装备",
+          "title": "冷库的库体与保温构造",
+          "summary": "能说明冷库隔热层、防潮层与地坪防冻的构造做法，判断结露、热桥与冻胀最易出现的部位。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 4.5,
+          "minutes": 35,
+          "prereqs": []
+        },
+        {
+          "chapter": "第3章 冷链设施与装备",
+          "title": "制冷系统的主要部件",
+          "summary": "能说出压缩机、冷凝器、节流阀、蒸发器的作用，判断制冷量不足可能的故障环节与排查顺序。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5.4,
+          "minutes": 50,
+          "prereqs": []
+        },
+        {
+          "chapter": "第3章 冷链设施与装备",
+          "title": "冷藏车与保温箱的选型",
+          "summary": "能按货物批量与温区要求选择机械冷藏车、蓄冷车或保温箱，说明各自适用的配送里程与成本区间。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5.4,
+          "minutes": 50,
+          "prereqs": []
+        },
+        {
+          "chapter": "第3章 冷链设施与装备",
+          "title": "冷库库容与吞吐能力核算",
+          "summary": "能按存储吨位与周转次数计算所需库容，判断旺季峰值下的能力缺口与扩建、外租两种方案的取舍。",
+          "importance": 1,
+          "difficulty": 3,
+          "weight": 4.5,
+          "minutes": 65,
+          "prereqs": []
+        },
+        {
+          "chapter": "第4章 冷链运输与配送组织",
+          "title": "冷链运输的装载与预冷",
+          "summary": "能说明装载前预冷、堆码留隙与车厢预冷的作业要求，判断违规装载导致的温升后果与责任归属。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5.4,
+          "minutes": 55,
+          "prereqs": []
+        },
+        {
+          "chapter": "第4章 冷链运输与配送组织",
+          "title": "多温共配的路径组织",
+          "summary": "能按温区将订单分组并规划配送路径，权衡车辆利用率与温度隔离要求，判断共同配送的经济边界。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 7.1,
+          "minutes": 90,
+          "prereqs": [
+            "冷链温度带的划分"
+          ]
+        },
+        {
+          "chapter": "第4章 冷链运输与配送组织",
+          "title": "冷链断链的识别与处置",
+          "summary": "能根据温度记录判定断链区间，说明隔离、降级销售与报废的处置顺序、判定依据与记录留档要求。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5.4,
+          "minutes": 50,
+          "prereqs": []
+        },
+        {
+          "chapter": "第5章 冷链信息化与质量管理",
+          "title": "冷链温湿度的监测手段",
+          "summary": "能说明温度记录仪、无线传感与红外测温的部署位置与采样频率要求，判断监测数据能否作为凭证。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 4.5,
+          "minutes": 30,
+          "prereqs": []
+        },
+        {
+          "chapter": "第5章 冷链信息化与质量管理",
+          "title": "冷链追溯的编码与档案",
+          "summary": "能按批次码关联产地、库温与运输记录，判断追溯链缺失后的召回范围、责任划分与损失分担。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 4.5,
+          "minutes": 30,
+          "prereqs": []
+        },
+        {
+          "chapter": "第5章 冷链信息化与质量管理",
+          "title": "冷链物流的能耗与节能",
+          "summary": "能分析冷库围护结构、开门次数与制冷设定对能耗的影响，提出节能改造的方向与投入优先顺序。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 7.2,
+          "minutes": 85,
+          "prereqs": []
+        }
+      ]
+    },
+    {
+      "name": "智慧仓储与配送",
+      "points": [
+        {
+          "chapter": "第1章 仓储系统与库存管理",
+          "title": "仓储在供应链中的功能",
+          "summary": "能说明仓储的集散、调节与增值加工三类功能，判断给定业务中仓库承担的角色与对应的考核指标。",
+          "importance": 2,
+          "difficulty": 1,
+          "weight": 5.3,
+          "minutes": 30,
+          "prereqs": []
+        },
+        {
+          "chapter": "第1章 仓储系统与库存管理",
+          "title": "库存费用的构成与计算",
+          "summary": "能分解订货费、持有费与缺货费，按订货批量推算年库存总费用的构成比例与主要驱动项目。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 6.6,
+          "minutes": 55,
+          "prereqs": []
+        },
+        {
+          "chapter": "第1章 仓储系统与库存管理",
+          "title": "经济订货批量的推导",
+          "summary": "能由费用函数求导得出经济订货批量，判断需求与订货费变化对批量的影响方向与敏感程度。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 7.1,
+          "minutes": 85,
+          "prereqs": [
+            "库存费用的构成与计算"
+          ]
+        },
+        {
+          "chapter": "第1章 仓储系统与库存管理",
+          "title": "安全库存的设定逻辑",
+          "summary": "能说明服务水平与安全库存系数的对应关系，判断提前期波动下的库存冗余水平是否处于合理区间。",
+          "importance": 2,
+          "difficulty": 3,
+          "weight": 6.2,
+          "minutes": 75,
+          "prereqs": []
+        },
+        {
+          "chapter": "第2章 仓储作业与拣选策略",
+          "title": "入库验收与上架作业",
+          "summary": "能列出收货、质检、码盘、上架的作业顺序，判断单据与实物不一致时应走的处理步骤与责任人。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 4,
+          "minutes": 25,
+          "prereqs": []
+        },
+        {
+          "chapter": "第2章 仓储作业与拣选策略",
+          "title": "储位分配的基本策略",
+          "summary": "能比较定位存储、随机存储与分类存储的库容利用率和拣选效率差异，判断货品结构的适配策略。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5.3,
+          "minutes": 55,
+          "prereqs": []
+        },
+        {
+          "chapter": "第2章 仓储作业与拣选策略",
+          "title": "拣选作业的四种方式",
+          "summary": "能区分按单拣选、批量拣选、分区拣选与波次拣选，判断订单结构与作业量下应采用的拣选方式。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 6.2,
+          "minutes": 50,
+          "prereqs": []
+        },
+        {
+          "chapter": "第2章 仓储作业与拣选策略",
+          "title": "订单波次划分的依据",
+          "summary": "能按承运商时限、订单量与拣选路径将订单划分为波次，评估划分后的作业均衡性与时窗满足率。",
+          "importance": 2,
+          "difficulty": 3,
+          "weight": 5.8,
+          "minutes": 70,
+          "prereqs": []
+        },
+        {
+          "chapter": "第2章 仓储作业与拣选策略",
+          "title": "包装与集货的作业规范",
+          "summary": "能说明复核、称重、贴标、集货的作业要点，判断错发漏发的常见成因、卡控环节与补救流程。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 3.5,
+          "minutes": 20,
+          "prereqs": []
+        },
+        {
+          "chapter": "第3章 自动化立体库与搬运设备",
+          "title": "自动化立体库的构成",
+          "summary": "能说明货架、堆垛机、输送机与出入库站台的组成，判断立体库的适用条件、投资门槛与布置限制。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 4.4,
+          "minutes": 30,
+          "prereqs": []
+        },
+        {
+          "chapter": "第3章 自动化立体库与搬运设备",
+          "title": "堆垛机作业循环时间",
+          "summary": "能按单循环与复合作业计算堆垛机平均作业时间，判断出入库能力是否匹配订单量峰值与库区布置。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 7.6,
+          "minutes": 90,
+          "prereqs": []
+        },
+        {
+          "chapter": "第3章 自动化立体库与搬运设备",
+          "title": "输送与分拣系统的选型",
+          "summary": "能比较交叉带、滑块与滚柱分拣在分拣能力、适用件型与场地占用上的差异，判断选型的主要依据。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5.3,
+          "minutes": 55,
+          "prereqs": []
+        },
+        {
+          "chapter": "第3章 自动化立体库与搬运设备",
+          "title": "自动导引车的调度逻辑",
+          "summary": "能说明任务分配、路径规划与避障的三层调度结构，判断车辆数量与订单峰值之间的匹配关系。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5.3,
+          "minutes": 50,
+          "prereqs": []
+        },
+        {
+          "chapter": "第4章 仓储信息系统与数字孪生",
+          "title": "仓储管理系统的模块划分",
+          "summary": "能说明入库、库存、出库、盘点与报表模块的职责边界，判断跨模块数据不一致时的排查顺序。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 4.4,
+          "minutes": 30,
+          "prereqs": []
+        },
+        {
+          "chapter": "第4章 仓储信息系统与数字孪生",
+          "title": "库位编码与条码采集",
+          "summary": "能设计库区、巷道、货架、层、位的编码规则，说明条码与射频识别采集各自的适用场景与成本。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 4.4,
+          "minutes": 25,
+          "prereqs": []
+        },
+        {
+          "chapter": "第4章 仓储信息系统与数字孪生",
+          "title": "数字孪生的建模要素",
+          "summary": "能说明几何模型、业务逻辑与实时数据的对应关系，判断孪生体用于瓶颈分析与方案验证的可行性。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5.3,
+          "minutes": 50,
+          "prereqs": []
+        },
+        {
+          "chapter": "第5章 配送网络与路径优化",
+          "title": "配送线路优化的约束条件",
+          "summary": "能将载重、时间窗与里程约束写成车辆路径模型，判断可行解与最优解的差距来源与求解代价。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 7.5,
+          "minutes": 85,
+          "prereqs": []
+        },
+        {
+          "chapter": "第5章 配送网络与路径优化",
+          "title": "末端配送模式与时效",
+          "summary": "能比较快递柜、驿站与即时配送到门的成本与时效，判断订单密度下各模式的适用门槛与组合方式。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5.8,
+          "minutes": 50,
+          "prereqs": []
+        }
+      ]
+    }
+  ]
+}

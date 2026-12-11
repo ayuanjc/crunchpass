@@ -1,0 +1,789 @@
+{
+  "college": "文学院",
+  "major": "汉语国际教育",
+  "batch": 2,
+  "courses": [
+    {
+      "name": "中国现当代文学",
+      "points": [
+        {
+          "chapter": "第1章 文学革命与鲁迅",
+          "title": "文学革命的发生与白话文运动",
+          "summary": "能说明文学革命在主张、阵地和反对对象上的要点，判断白话取代文言在文体上带来的实际后果。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5.5,
+          "minutes": 50,
+          "prereqs": []
+        },
+        {
+          "chapter": "第1章 文学革命与鲁迅",
+          "title": "狂人日记的叙事视角与象征",
+          "summary": "能说明日记体与第一人称限知视角的效果，判断“吃人”意象在全文中的多重象征层次，并说明象征手法与写实成分的关系。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 7.9,
+          "minutes": 100,
+          "prereqs": [
+            "文学革命的发生与白话文运动"
+          ]
+        },
+        {
+          "chapter": "第1章 文学革命与鲁迅",
+          "title": "阿Q正传的精神胜利法",
+          "summary": "能概括精神胜利法的几种表现方式，判断这一性格在国民性批判中的典型意义与限度，并说明其与国民性问题的关联。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 7.3,
+          "minutes": 60,
+          "prereqs": [
+            "文学革命的发生与白话文运动"
+          ]
+        },
+        {
+          "chapter": "第2章 二十年代小说与诗歌",
+          "title": "郭沫若女神集的自我抒情",
+          "summary": "能说明女神集雄浑奔放的抒情风格与泛神论色彩，判断诗中自我形象与时代情绪的合流，并说明其诗体解放的意义。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5.5,
+          "minutes": 50,
+          "prereqs": []
+        },
+        {
+          "chapter": "第2章 二十年代小说与诗歌",
+          "title": "郁达夫小说的自叙传色彩",
+          "summary": "能说明自叙传小说的抒情笔调与零余者形象，判断其作品在叙事视角和情绪渲染上的特点。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 2.7,
+          "minutes": 20,
+          "prereqs": []
+        },
+        {
+          "chapter": "第2章 二十年代小说与诗歌",
+          "title": "新月派的格律主张",
+          "summary": "能说明新月派提倡格律、讲究音乐美与建筑美的主张，判断闻一多、徐志摩诗作的格律实践。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5.5,
+          "minutes": 50,
+          "prereqs": []
+        },
+        {
+          "chapter": "第3章 三十年代文学",
+          "title": "茅盾社会剖析小说的结构",
+          "summary": "能说明以宏大结构展现社会全貌的写法，判断人物命运与时代经济关系之间的对应，并说明人物设置与结构的关系。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 8.2,
+          "minutes": 100,
+          "prereqs": []
+        },
+        {
+          "chapter": "第3章 三十年代文学",
+          "title": "巴金家的人物系列",
+          "summary": "能说明觉新、觉慧两类人物的性格差异，判断大家庭内部新旧两代冲突如何一步步推动情节发展。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 2.7,
+          "minutes": 20,
+          "prereqs": []
+        },
+        {
+          "chapter": "第3章 三十年代文学",
+          "title": "老舍小说的京味语言",
+          "summary": "能说明老舍以北京口语写市井人物的语言特点，判断幽默笔调中隐含的悲悯与批判，并举例说明京味语言的构成。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 8.2,
+          "minutes": 100,
+          "prereqs": [
+            "茅盾社会剖析小说的结构"
+          ]
+        },
+        {
+          "chapter": "第3章 三十年代文学",
+          "title": "沈从文湘西世界的牧歌情调",
+          "summary": "能说明湘西题材作品对人性美的理想化书写，判断牧歌情调与现实苦难之间形成的张力，并说明其笔下人物的人性内涵。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5.5,
+          "minutes": 50,
+          "prereqs": []
+        },
+        {
+          "chapter": "第3章 三十年代文学",
+          "title": "曹禺雷雨的戏剧冲突",
+          "summary": "能说明雷雨在一天之内集中展开的结构，判断血缘秘密、阶级对立与命运观念交织的冲突。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 8.2,
+          "minutes": 100,
+          "prereqs": []
+        },
+        {
+          "chapter": "第3章 三十年代文学",
+          "title": "现代派诗歌的意象经营",
+          "summary": "能说明现代派诗以意象暗示情绪、避免直说的写法，判断其与新月派在语言观念上的分歧。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 2.7,
+          "minutes": 20,
+          "prereqs": []
+        },
+        {
+          "chapter": "第4章 四十年代文学",
+          "title": "赵树理方向与通俗化",
+          "summary": "能说明赵树理小说故事化、口语化的通俗追求，判断其作品在人物设置和叙事立场上的特点。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5.5,
+          "minutes": 50,
+          "prereqs": []
+        },
+        {
+          "chapter": "第5章 当代文学的发展",
+          "title": "十七年小说的革命叙事",
+          "summary": "能说明革命历史题材小说在人物塑造与情节模式上的规范，判断其史诗追求与实际写作之间的落差。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 2.7,
+          "minutes": 20,
+          "prereqs": [
+            "赵树理方向与通俗化"
+          ]
+        },
+        {
+          "chapter": "第5章 当代文学的发展",
+          "title": "朦胧诗的崛起与论争",
+          "summary": "能说明朦胧诗以意象暗示、语言陌生化的特点，判断围绕“看不懂”展开的论争焦点，并说明其语言革新的具体表现。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5.5,
+          "minutes": 50,
+          "prereqs": [
+            "十七年小说的革命叙事"
+          ]
+        },
+        {
+          "chapter": "第5章 当代文学的发展",
+          "title": "寻根文学的文化取向",
+          "summary": "能说明寻根文学向民间与地域文化取材的取向，判断其作品中文化批判与文化认同的双重态度。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5.5,
+          "minutes": 50,
+          "prereqs": []
+        },
+        {
+          "chapter": "第5章 当代文学的发展",
+          "title": "先锋小说的叙事实验",
+          "summary": "能说明先锋小说在叙述视角、时间处理和虚构自曝上的实验，判断其对传统故事性的拆解。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 8.2,
+          "minutes": 100,
+          "prereqs": []
+        },
+        {
+          "chapter": "第5章 当代文学的发展",
+          "title": "九十年代长篇小说的多元化",
+          "summary": "能说明九十年代长篇小说在题材、文体和个人化写作上的分化，判断其与前期文学格局的区别。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 2.7,
+          "minutes": 20,
+          "prereqs": [
+            "先锋小说的叙事实验"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "汉语国际教育概论",
+      "points": [
+        {
+          "chapter": "第1章 学科性质与发展",
+          "title": "对外汉语教学的学科定位",
+          "summary": "能说明本学科是以语言教学为核心的应用学科，判断它与语言学、教育学、心理学的交叉关系。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 6.1,
+          "minutes": 50,
+          "prereqs": []
+        },
+        {
+          "chapter": "第1章 学科性质与发展",
+          "title": "学科发展的阶段与标志",
+          "summary": "能按时间顺序说明对外汉语教学从创立到更名的关键阶段，判断各阶段在办学规模上的标志。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 3.1,
+          "minutes": 20,
+          "prereqs": [
+            "对外汉语教学的学科定位"
+          ]
+        },
+        {
+          "chapter": "第2章 语言习得与学习",
+          "title": "第一语言习得与第二语言习得的差别",
+          "summary": "能比较习得环境、动机和过程在母语与二语中的不同，判断具体现象属于习得还是学习，并能举例说明两方面的具体差异。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 6.1,
+          "minutes": 50,
+          "prereqs": []
+        },
+        {
+          "chapter": "第2章 语言习得与学习",
+          "title": "对比分析与偏误分析",
+          "summary": "能用对比分析预测母语干扰造成的困难，用偏误分析区分失误与偏误并说明错误的来源，并能对一则偏误作出归类。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 9.1,
+          "minutes": 100,
+          "prereqs": [
+            "第一语言习得与第二语言习得的差别"
+          ]
+        },
+        {
+          "chapter": "第2章 语言习得与学习",
+          "title": "中介语与化石化现象",
+          "summary": "能说明中介语是自成体系并不断发展的语言系统，判断化石化在语音、词汇、语法层面的表现。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 8.2,
+          "minutes": 60,
+          "prereqs": [
+            "对比分析与偏误分析"
+          ]
+        },
+        {
+          "chapter": "第2章 语言习得与学习",
+          "title": "克拉申输入假说的五个假说",
+          "summary": "能说明习得与学习、自然顺序、监控、输入、情感过滤五个假说的内容，判断它们之间的层次关系。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 8.2,
+          "minutes": 60,
+          "prereqs": [
+            "中介语与化石化现象"
+          ]
+        },
+        {
+          "chapter": "第3章 教学法与课堂",
+          "title": "交际能力与语言交际任务",
+          "summary": "能说明交际能力包含语法、社会语言、语篇、策略四方面，判断一项活动是否具有真实交际价值。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 6.1,
+          "minutes": 50,
+          "prereqs": []
+        },
+        {
+          "chapter": "第3章 教学法与课堂",
+          "title": "语法翻译法与直接法",
+          "summary": "能说明两种教学法的理论依据与课堂特征，判断一段教学步骤属于语法翻译还是直接法，并能比较二者的长处与短处。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 3.1,
+          "minutes": 20,
+          "prereqs": []
+        },
+        {
+          "chapter": "第3章 教学法与课堂",
+          "title": "听说法与交际法的比较",
+          "summary": "能比较听说法的句型操练与交际法的意义协商，判断课堂活动的操练性与交际性比重，并能说明各自适用的课型。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 8.2,
+          "minutes": 60,
+          "prereqs": [
+            "语法翻译法与直接法"
+          ]
+        },
+        {
+          "chapter": "第3章 教学法与课堂",
+          "title": "教学大纲的四种类型",
+          "summary": "能区分结构大纲、功能大纲、情景大纲、任务大纲的编排单位，判断一部教材所属的大纲类型。",
+          "importance": 2,
+          "difficulty": 3,
+          "weight": 7.1,
+          "minutes": 85,
+          "prereqs": []
+        },
+        {
+          "chapter": "第4章 教材与测试",
+          "title": "汉语语音教学的常见偏误",
+          "summary": "能指出声调、送气音与连续变调是成人学习者的主要障碍，说明示范、对比、带读的训练方式，并能针对偏误设计一组对比练习。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 6.1,
+          "minutes": 50,
+          "prereqs": []
+        },
+        {
+          "chapter": "第4章 教材与测试",
+          "title": "词汇教学的基本原则",
+          "summary": "能说明词汇教学的重现率、语境化和搭配优先原则，判断一份词表的编排在哪些方面不合理。",
+          "importance": 2,
+          "difficulty": 3,
+          "weight": 7.1,
+          "minutes": 85,
+          "prereqs": [
+            "汉语语音教学的常见偏误"
+          ]
+        },
+        {
+          "chapter": "第4章 教材与测试",
+          "title": "语法教学的三阶段",
+          "summary": "能按感知、理解、运用三个阶段设计语法点教学，判断讲练比例与例句选择是否恰当，并能为一个语法点写出三阶段步骤。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 8.2,
+          "minutes": 60,
+          "prereqs": []
+        },
+        {
+          "chapter": "第4章 教材与测试",
+          "title": "教材评估与选用标准",
+          "summary": "能按针对性、实用性、科学性、趣味性四项标准评估教材，判断教材与课型、学段是否适配。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 3.1,
+          "minutes": 20,
+          "prereqs": [
+            "教学大纲的四种类型"
+          ]
+        },
+        {
+          "chapter": "第4章 教材与测试",
+          "title": "语言测试的类型与效度",
+          "summary": "能区分水平测试、成绩测试与诊断测试，说明信度与效度的关系以及提高效度的主要途径。",
+          "importance": 2,
+          "difficulty": 3,
+          "weight": 7.1,
+          "minutes": 85,
+          "prereqs": [
+            "教材评估与选用标准"
+          ]
+        },
+        {
+          "chapter": "第5章 教师发展",
+          "title": "教师的教学反思与专业发展",
+          "summary": "能说明反思性教学与行动研究的基本步骤，判断课堂观察记录中哪些信息对改进教学有效。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 3.1,
+          "minutes": 20,
+          "prereqs": [
+            "语言测试的类型与效度"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "语言教学法",
+      "points": [
+        {
+          "chapter": "第1章 教学法流派",
+          "title": "语法翻译法的课堂程序",
+          "summary": "能说明先讲语法规则再逐句翻译的课堂程序，判断其重读写、轻听说的取向带来的问题，并说明其适用与不适用的课型。",
+          "importance": 2,
+          "difficulty": 1,
+          "weight": 4.4,
+          "minutes": 25,
+          "prereqs": []
+        },
+        {
+          "chapter": "第1章 教学法流派",
+          "title": "直接法的实物与情景教学",
+          "summary": "能说明直接用目的语、以实物和情景释义的原则，判断课堂上禁止使用母语的具体做法，并说明其在实际课堂中的限度。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 2.7,
+          "minutes": 20,
+          "prereqs": [
+            "语法翻译法的课堂程序"
+          ]
+        },
+        {
+          "chapter": "第1章 教学法流派",
+          "title": "听说法的句型替换操练",
+          "summary": "能说明听说法以句型为中心、反复操练形成习惯的做法，判断替换、转换、扩展操练的类型。",
+          "importance": 2,
+          "difficulty": 1,
+          "weight": 4.4,
+          "minutes": 25,
+          "prereqs": [
+            "语法翻译法的课堂程序"
+          ]
+        },
+        {
+          "chapter": "第1章 教学法流派",
+          "title": "交际法的意义协商活动",
+          "summary": "能说明交际法以意义为中心、允许容错的主张，判断活动是否具备信息差和真实交际目的。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 7.1,
+          "minutes": 60,
+          "prereqs": [
+            "听说法的句型替换操练"
+          ]
+        },
+        {
+          "chapter": "第1章 教学法流派",
+          "title": "任务型教学的任务设计",
+          "summary": "能按任务前、任务中、任务后三环节设计活动，判断任务是否具备信息差、真实目的与明确结果。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 7.7,
+          "minutes": 100,
+          "prereqs": [
+            "交际法的意义协商活动"
+          ]
+        },
+        {
+          "chapter": "第1章 教学法流派",
+          "title": "全身反应法的指令设计",
+          "summary": "能说明以身体动作回应指令、先听后说的顺序，判断一组指令在难度递增上的编排是否合理。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 2.7,
+          "minutes": 20,
+          "prereqs": [
+            "直接法的实物与情景教学"
+          ]
+        },
+        {
+          "chapter": "第2章 课堂教学技能",
+          "title": "教案的编写要素与格式",
+          "summary": "能写出教学目标、教学内容、教学环节与时间分配，判断各环节之间的衔接是否合乎教学逻辑。",
+          "importance": 2,
+          "difficulty": 3,
+          "weight": 6.2,
+          "minutes": 85,
+          "prereqs": []
+        },
+        {
+          "chapter": "第2章 课堂教学技能",
+          "title": "课堂导入与提问技巧",
+          "summary": "能说明导入的关联性与提问的层次性，判断封闭式与开放式问题在课堂互动中的不同作用。",
+          "importance": 2,
+          "difficulty": 1,
+          "weight": 4.4,
+          "minutes": 25,
+          "prereqs": [
+            "教案的编写要素与格式"
+          ]
+        },
+        {
+          "chapter": "第2章 课堂教学技能",
+          "title": "板书与多媒体辅助",
+          "summary": "能说明板书的结构化要求与多媒体使用的限度，判断课件文字与图片是否分散了学生的注意。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 2.7,
+          "minutes": 20,
+          "prereqs": [
+            "教案的编写要素与格式"
+          ]
+        },
+        {
+          "chapter": "第3章 语言要素教学",
+          "title": "语音教学的示范与纠音",
+          "summary": "能按听辨、模仿、对比的顺序示范声韵调，判断学习者偏误属于发音部位还是声调调值的错误。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 8,
+          "minutes": 100,
+          "prereqs": []
+        },
+        {
+          "chapter": "第3章 语言要素教学",
+          "title": "汉字教学的笔画部件策略",
+          "summary": "能说明先笔画、再部件、后整字的顺序，判断独体字与合体字在教学中应采用的不同策略。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 7.1,
+          "minutes": 60,
+          "prereqs": [
+            "语音教学的示范与纠音"
+          ]
+        },
+        {
+          "chapter": "第3章 语言要素教学",
+          "title": "词汇教学的语境呈现",
+          "summary": "能说明在句子和情景中呈现生词的做法，判断直译、图片、情境等释义方式的适用与不适用。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 8,
+          "minutes": 100,
+          "prereqs": [
+            "语音教学的示范与纠音"
+          ]
+        },
+        {
+          "chapter": "第3章 语言要素教学",
+          "title": "语法点的讲练设计",
+          "summary": "能按引入、讲解、操练、活用四步设计语法点，判断例句是否体现该语法点的典型用法，并能指出一份教案中操练环节的缺陷。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 8,
+          "minutes": 100,
+          "prereqs": [
+            "词汇教学的语境呈现"
+          ]
+        },
+        {
+          "chapter": "第4章 语言技能训练",
+          "title": "听力微技能的分解训练",
+          "summary": "能说明抓关键词、预测内容、推断语气等微技能，判断听力练习的设问是否对应具体技能。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5.3,
+          "minutes": 50,
+          "prereqs": [
+            "语法点的讲练设计"
+          ]
+        },
+        {
+          "chapter": "第4章 语言技能训练",
+          "title": "口语交际活动的组织",
+          "summary": "能说明角色扮演、信息互补、讨论等活动的组织要点，判断活动中的话轮分配是否均衡，并能设计一个两人信息互补的活动。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5.3,
+          "minutes": 50,
+          "prereqs": [
+            "语法点的讲练设计"
+          ]
+        },
+        {
+          "chapter": "第4章 语言技能训练",
+          "title": "阅读精读与泛读的差别",
+          "summary": "能说明精读重语言点分析、泛读重整体理解的差别，判断一篇材料适合作精读还是泛读，并能说明两种课型的时间分配。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 2.7,
+          "minutes": 20,
+          "prereqs": []
+        },
+        {
+          "chapter": "第4章 语言技能训练",
+          "title": "写作的过程法与结果法",
+          "summary": "能说明过程法重构思与修改、结果法重成品的差别，判断写作课的环节安排偏向哪一种，并能设计一次作文的修改环节。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5.3,
+          "minutes": 50,
+          "prereqs": []
+        },
+        {
+          "chapter": "第5章 课堂管理与评价",
+          "title": "课堂管理与突发情况处理",
+          "summary": "能说明课堂规则的建立方式与突发问题的处理顺序，判断教师应对是否兼顾秩序与学习情绪。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 2.7,
+          "minutes": 20,
+          "prereqs": []
+        },
+        {
+          "chapter": "第5章 课堂管理与评价",
+          "title": "形成性评价与课堂观察",
+          "summary": "能说明形成性评价以反馈促学习的特点，判断课堂观察量表记录的信息能否用于改进教学。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5.3,
+          "minutes": 50,
+          "prereqs": [
+            "教案的编写要素与格式"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "汉语写作",
+      "points": [
+        {
+          "chapter": "第1章 写作的基本素养",
+          "title": "观察、积累与选材",
+          "summary": "能说明观察的角度与积累的方式，判断一则材料是否切题、真实、有表现力，能否支撑主题。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 3.2,
+          "minutes": 20,
+          "prereqs": []
+        },
+        {
+          "chapter": "第1章 写作的基本素养",
+          "title": "主题的提炼与线索设置",
+          "summary": "能从事象中提炼出单一明确的主题，判断线索是否贯穿全文、能否把分散材料串联成一个整体。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 8.5,
+          "minutes": 60,
+          "prereqs": [
+            "观察、积累与选材"
+          ]
+        },
+        {
+          "chapter": "第1章 写作的基本素养",
+          "title": "结构的开头结尾与过渡照应",
+          "summary": "能写出开门见山、设问引题等开头方式，判断段与段之间的过渡和首尾照应是否自然，并能修改一段过渡生硬的文字。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 6.4,
+          "minutes": 50,
+          "prereqs": [
+            "主题的提炼与线索设置"
+          ]
+        },
+        {
+          "chapter": "第2章 记叙与描写",
+          "title": "记叙的顺叙倒叙插叙",
+          "summary": "能判断一篇记叙文用的是顺叙、倒叙还是插叙，说明倒叙与插叙在制造悬念和补充背景上的作用。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 6.4,
+          "minutes": 50,
+          "prereqs": []
+        },
+        {
+          "chapter": "第2章 记叙与描写",
+          "title": "人物描写的白描与细节",
+          "summary": "能说明白描以简笔勾勒、细节以局部见整体的写法，判断一段人物描写是否抓住个性化特征。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 8.5,
+          "minutes": 60,
+          "prereqs": [
+            "记叙的顺叙倒叙插叙"
+          ]
+        },
+        {
+          "chapter": "第2章 记叙与描写",
+          "title": "场面描写与氛围营造",
+          "summary": "能说明场面描写要点面结合、动静相衬，判断一段文字是否写出特定场合的气氛与人群状态。",
+          "importance": 2,
+          "difficulty": 3,
+          "weight": 7.4,
+          "minutes": 85,
+          "prereqs": [
+            "人物描写的白描与细节"
+          ]
+        },
+        {
+          "chapter": "第2章 记叙与描写",
+          "title": "抒情方式的直接与间接",
+          "summary": "能区分直接抒情与借景、借事、借物抒情，判断抒情段落是否与叙事内容相称而不流于空泛。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 3.2,
+          "minutes": 20,
+          "prereqs": []
+        },
+        {
+          "chapter": "第3章 议论与说明",
+          "title": "议论文的三要素与论点提炼",
+          "summary": "能说明论点、论据、论证三者的关系，判断中心论点是否明确、分论点能否支撑中心论点。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 8.5,
+          "minutes": 60,
+          "prereqs": []
+        },
+        {
+          "chapter": "第3章 议论与说明",
+          "title": "论据的选择与论证方法",
+          "summary": "能判断事实论据与道理论据的适用性，说明举例、引用、对比、比喻论证各自的作用与限度。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 9.6,
+          "minutes": 100,
+          "prereqs": [
+            "议论文的三要素与论点提炼"
+          ]
+        },
+        {
+          "chapter": "第3章 议论与说明",
+          "title": "驳论的展开方式与结构",
+          "summary": "能说明先破后立、边破边立的驳论结构，判断一篇驳论是否抓住对方论点的要害而非枝节。",
+          "importance": 2,
+          "difficulty": 3,
+          "weight": 7.4,
+          "minutes": 85,
+          "prereqs": [
+            "论据的选择与论证方法"
+          ]
+        },
+        {
+          "chapter": "第3章 议论与说明",
+          "title": "说明的顺序与方法",
+          "summary": "能按时间、空间、逻辑顺序组织说明内容，判断定义、分类、举例、比较等方法使用是否得当。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 3.2,
+          "minutes": 20,
+          "prereqs": []
+        },
+        {
+          "chapter": "第4章 应用文写作",
+          "title": "通知请示总结的格式",
+          "summary": "能写出通知、请示、总结的标题、主送机关、正文与落款，判断行文方向和用语是否合乎规范。",
+          "importance": 2,
+          "difficulty": 1,
+          "weight": 5.3,
+          "minutes": 25,
+          "prereqs": []
+        },
+        {
+          "chapter": "第4章 应用文写作",
+          "title": "求职信与自荐材料",
+          "summary": "能按求职意向组织个人经历与能力证明，判断求职信的语气是否得体、条理是否清楚、篇幅是否合适。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 3.2,
+          "minutes": 20,
+          "prereqs": []
+        },
+        {
+          "chapter": "第5章 修改与文风",
+          "title": "语言的准确简明得体",
+          "summary": "能判断词语搭配是否恰当、句子是否冗赘、语体是否与场合相称，并给出具体的修改方案。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 6.4,
+          "minutes": 50,
+          "prereqs": []
+        },
+        {
+          "chapter": "第5章 修改与文风",
+          "title": "修改的层次与病句的修改",
+          "summary": "能按立意、结构、语言三个层次依次修改，判断成分残缺、搭配不当、语序不当等病句的类型。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 9.6,
+          "minutes": 100,
+          "prereqs": [
+            "语言的准确简明得体"
+          ]
+        },
+        {
+          "chapter": "第5章 修改与文风",
+          "title": "文风与常见套话的克服",
+          "summary": "能识别空话套话、堆砌辞藻的弊病，判断一段文字是否言之有物、语气自然、详略得当，并能改写一段空话较多的文字。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 3.2,
+          "minutes": 20,
+          "prereqs": [
+            "修改的层次与病句的修改"
+          ]
+        }
+      ]
+    }
+  ]
+}

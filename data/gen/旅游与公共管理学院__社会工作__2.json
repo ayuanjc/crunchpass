@@ -1,0 +1,813 @@
+{
+  "college": "旅游与公共管理学院",
+  "major": "社会工作",
+  "batch": 2,
+  "courses": [
+    {
+      "name": "社会研究方法",
+      "points": [
+        {
+          "chapter": "第1章 研究基础与伦理",
+          "title": "社会研究的类型划分",
+          "summary": "能区分探索、描述与解释三类研究的目的，判断一项研究问题更适合采用哪种类型与设计。",
+          "importance": 2,
+          "difficulty": 1,
+          "weight": 5.6,
+          "minutes": 25,
+          "prereqs": []
+        },
+        {
+          "chapter": "第1章 研究基础与伦理",
+          "title": "研究问题与假设的提出",
+          "summary": "能把现实困惑转化为可检验的研究问题，判断假设表述是否清晰、可证伪并与变量相扣，并指出其中的关键条件。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 8,
+          "minutes": 45,
+          "prereqs": []
+        },
+        {
+          "chapter": "第1章 研究基础与伦理",
+          "title": "概念操作化与测量层次",
+          "summary": "能把抽象概念分解为可测指标，判断定类、定序、定距与定比测量在统计处理上的差别，并说明理由与适用条件。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 8,
+          "minutes": 55,
+          "prereqs": [
+            "研究问题与假设的提出"
+          ]
+        },
+        {
+          "chapter": "第1章 研究基础与伦理",
+          "title": "研究伦理的基本原则",
+          "summary": "能说明知情同意、匿名保密与不伤害的要求，判断研究实施中可能侵害被研究者权益的环节。",
+          "importance": 2,
+          "difficulty": 1,
+          "weight": 5.6,
+          "minutes": 30,
+          "prereqs": []
+        },
+        {
+          "chapter": "第2章 抽样与设计",
+          "title": "概率抽样的几种方式",
+          "summary": "能比较简单随机、系统、分层与整群抽样的适用条件，判断哪种方式更贴合给定总体特征。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 8,
+          "minutes": 65,
+          "prereqs": [
+            "概念操作化与测量层次"
+          ]
+        },
+        {
+          "chapter": "第2章 抽样与设计",
+          "title": "非概率抽样的适用条件",
+          "summary": "能说明方便、判断与滚雪球抽样的用途与局限，判断研究结论能否推广到所研究的总体，并说明这样判断的依据。",
+          "importance": 2,
+          "difficulty": 1,
+          "weight": 5.6,
+          "minutes": 35,
+          "prereqs": [
+            "概率抽样的几种方式"
+          ]
+        },
+        {
+          "chapter": "第2章 抽样与设计",
+          "title": "抽样误差与样本规模",
+          "summary": "能说明样本规模、总体异质性与误差范围之间的关系，判断给定研究所需的样本量是否够用。",
+          "importance": 2,
+          "difficulty": 3,
+          "weight": 5.6,
+          "minutes": 70,
+          "prereqs": [
+            "概率抽样的几种方式"
+          ]
+        },
+        {
+          "chapter": "第2章 抽样与设计",
+          "title": "实验设计的基本要素",
+          "summary": "能说出前测、后测与控制组的设置逻辑，判断一项实验能否排除历史与成熟等干扰因素，并说明理由与适用条件。",
+          "importance": 1,
+          "difficulty": 3,
+          "weight": 3,
+          "minutes": 90,
+          "prereqs": []
+        },
+        {
+          "chapter": "第3章 资料收集方法",
+          "title": "问卷设计的问题措辞",
+          "summary": "能识别双重问题、诱导性表述与专业术语，判断一份问卷中哪些题目会系统扭曲回答，并结合具体情形说明。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 8.1,
+          "minutes": 45,
+          "prereqs": [
+            "抽样误差与样本规模"
+          ]
+        },
+        {
+          "chapter": "第3章 资料收集方法",
+          "title": "量表编制与信度检验",
+          "summary": "能说明量表条目的筛选与信度、效度检验顺序，判断测量结果是否稳定且测到了目标概念。",
+          "importance": 2,
+          "difficulty": 3,
+          "weight": 5.6,
+          "minutes": 110,
+          "prereqs": [
+            "问卷设计的问题措辞"
+          ]
+        },
+        {
+          "chapter": "第3章 资料收集方法",
+          "title": "结构式访谈的实施要点",
+          "summary": "能按统一顺序提问并控制追问方式，判断访问员的语气与解释如何影响受访者回答的一致性。",
+          "importance": 1,
+          "difficulty": 2,
+          "weight": 3,
+          "minutes": 55,
+          "prereqs": []
+        },
+        {
+          "chapter": "第3章 资料收集方法",
+          "title": "参与观察的记录方式",
+          "summary": "能区分观察笔记与反省笔记的用途，判断田野记录中哪些内容属于推断而非直接观察，并指出其中的关键条件。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 3,
+          "minutes": 25,
+          "prereqs": []
+        },
+        {
+          "chapter": "第3章 资料收集方法",
+          "title": "文献研究的使用限度",
+          "summary": "能说明既有资料的可得性与原始目的限制，判断用文献回答新问题时可能出现的系统性偏差。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 3,
+          "minutes": 30,
+          "prereqs": []
+        },
+        {
+          "chapter": "第4章 资料分析与写作",
+          "title": "单变量与双变量分析",
+          "summary": "能按变量层次选择频数、均值或交叉表，判断两个变量之间的关系是否具备统计显著性，并结合具体情形说明。",
+          "importance": 2,
+          "difficulty": 3,
+          "weight": 5.6,
+          "minutes": 70,
+          "prereqs": [
+            "量表编制与信度检验"
+          ]
+        },
+        {
+          "chapter": "第4章 资料分析与写作",
+          "title": "相关与因果的区分",
+          "summary": "能说明相关不等于因果的原因，判断一项研究是否满足时间顺序、非虚假与机制三项条件。",
+          "importance": 2,
+          "difficulty": 3,
+          "weight": 5.6,
+          "minutes": 90,
+          "prereqs": [
+            "单变量与双变量分析"
+          ]
+        },
+        {
+          "chapter": "第4章 资料分析与写作",
+          "title": "定性资料的编码过程",
+          "summary": "能按开放、主轴与选择性编码逐层归纳材料，判断一份访谈资料的主题归属是否成立，并说明这样判断的依据。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5.6,
+          "minutes": 65,
+          "prereqs": [
+            "参与观察的记录方式"
+          ]
+        },
+        {
+          "chapter": "第4章 资料分析与写作",
+          "title": "研究报告的结构要求",
+          "summary": "能按问题、方法、结果与讨论的顺序组织报告，判断各部分是否交代了可复核的研究细节。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 3,
+          "minutes": 35,
+          "prereqs": []
+        },
+        {
+          "chapter": "第4章 资料分析与写作",
+          "title": "研究结论的效度评估",
+          "summary": "能区分内部效度与外部效度的威胁来源，判断一项结论在推广时最可能受到的质疑，并说明理由与适用条件。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 8.1,
+          "minutes": 110,
+          "prereqs": [
+            "相关与因果的区分"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "社会心理学",
+      "points": [
+        {
+          "chapter": "第1章 社会认知与归因",
+          "title": "社会认知的基本加工方式",
+          "summary": "能说明自动化与受控加工在判断中的分工，判断第一印象形成时哪些线索起到了决定作用。",
+          "importance": 2,
+          "difficulty": 1,
+          "weight": 5.6,
+          "minutes": 25,
+          "prereqs": []
+        },
+        {
+          "chapter": "第1章 社会认知与归因",
+          "title": "归因偏差的常见类型",
+          "summary": "能识别基本归因错误与行动者观察者偏差，判断一次冲突中双方对成因的归因为何出现分歧。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 8,
+          "minutes": 45,
+          "prereqs": []
+        },
+        {
+          "chapter": "第1章 社会认知与归因",
+          "title": "态度改变的说服路径",
+          "summary": "能区分中心路径与边缘路径的作用条件，判断一则说服信息对特定受众更可能走哪条路径。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 8,
+          "minutes": 55,
+          "prereqs": [
+            "社会认知的基本加工方式"
+          ]
+        },
+        {
+          "chapter": "第1章 社会认知与归因",
+          "title": "自我概念的形成来源",
+          "summary": "能说明社会比较与镜像自我的作用，判断个体自我评价在何种互动情境下最易发生动摇，并结合具体情形说明。",
+          "importance": 2,
+          "difficulty": 1,
+          "weight": 5.6,
+          "minutes": 30,
+          "prereqs": []
+        },
+        {
+          "chapter": "第2章 社会影响与互动",
+          "title": "从众行为的经典实验",
+          "summary": "能说明从众的规范影响与信息影响机制，判断群体一致压力在什么条件下会明显增强，据此提出可操作的处理方向。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 8,
+          "minutes": 65,
+          "prereqs": []
+        },
+        {
+          "chapter": "第2章 社会影响与互动",
+          "title": "服从权威的影响条件",
+          "summary": "能指出权威合法性、距离与责任分散的作用，判断一次服从行为背后的情境压力来源，并说明这样判断的依据。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 8.1,
+          "minutes": 70,
+          "prereqs": [
+            "从众行为的经典实验"
+          ]
+        },
+        {
+          "chapter": "第2章 社会影响与互动",
+          "title": "群体极化与群体思维",
+          "summary": "能说明讨论如何强化原有倾向，判断一个决策群体是否已出现追求一致而压制异议的迹象。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 8.1,
+          "minutes": 90,
+          "prereqs": []
+        },
+        {
+          "chapter": "第2章 社会影响与互动",
+          "title": "社会助长与社会惰化",
+          "summary": "能说明他人在场对任务表现的双向影响，判断小组作业中个体投入下降的具体条件，并说明理由与适用条件。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5.6,
+          "minutes": 45,
+          "prereqs": [
+            "群体极化与群体思维"
+          ]
+        },
+        {
+          "chapter": "第2章 社会影响与互动",
+          "title": "人际吸引的影响因素",
+          "summary": "能按接近、相似与互惠原则解释关系形成，判断一段初识关系能否继续发展的可能条件，并结合具体情形说明。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 3,
+          "minutes": 35,
+          "prereqs": []
+        },
+        {
+          "chapter": "第2章 社会影响与互动",
+          "title": "亲社会行为的触发条件",
+          "summary": "能说明旁观者效应与责任分散的作用，判断紧急情境中有人出手相助的关键影响因素，据此提出可操作的处理方向。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5.6,
+          "minutes": 55,
+          "prereqs": []
+        },
+        {
+          "chapter": "第2章 社会影响与互动",
+          "title": "侵犯行为的理论解释",
+          "summary": "能比较挫折攻击与学习模仿两种解释，判断一次冲突行为更符合哪种成因路径与干预方向。",
+          "importance": 2,
+          "difficulty": 3,
+          "weight": 5.6,
+          "minutes": 110,
+          "prereqs": [
+            "亲社会行为的触发条件"
+          ]
+        },
+        {
+          "chapter": "第2章 社会影响与互动",
+          "title": "偏见与刻板印象的形成",
+          "summary": "能区分认知简化与社会学习的作用，判断某类偏见在群体接触增加后是否可能减轻，并指出其中的关键条件。",
+          "importance": 2,
+          "difficulty": 1,
+          "weight": 5.6,
+          "minutes": 25,
+          "prereqs": []
+        },
+        {
+          "chapter": "第3章 群体与文化",
+          "title": "群体规范的形成与作用",
+          "summary": "能说明规范如何约束成员行为并维持群体秩序，判断一个新成员融入群体时的实际压力，并说明理由与适用条件。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 3,
+          "minutes": 30,
+          "prereqs": []
+        },
+        {
+          "chapter": "第3章 群体与文化",
+          "title": "社会认同与群际冲突",
+          "summary": "能说明内群体偏好与类别化的作用，判断资源竞争情境下群际对立加剧的具体机制，并结合具体情形说明。",
+          "importance": 2,
+          "difficulty": 3,
+          "weight": 5.6,
+          "minutes": 70,
+          "prereqs": [
+            "群体规范的形成与作用"
+          ]
+        },
+        {
+          "chapter": "第3章 群体与文化",
+          "title": "沟通中的非言语线索",
+          "summary": "能解读表情、语调与距离传递的信息，判断面对面沟通中出现误解时的线索冲突点，据此提出可操作的处理方向。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 3,
+          "minutes": 35,
+          "prereqs": []
+        },
+        {
+          "chapter": "第3章 群体与文化",
+          "title": "人际冲突的化解策略",
+          "summary": "能比较竞争、回避、迁就与合作策略的后果，判断一次争端应当优先采用哪种处理方式，并说明这样判断的依据。",
+          "importance": 2,
+          "difficulty": 3,
+          "weight": 5.6,
+          "minutes": 90,
+          "prereqs": [
+            "沟通中的非言语线索"
+          ]
+        },
+        {
+          "chapter": "第3章 群体与文化",
+          "title": "文化对自我建构的影响",
+          "summary": "能区分独立与互依自我建构的特点，判断同一行为在不同文化中被理解为自利还是尽责，并指出其中的关键条件。",
+          "importance": 1,
+          "difficulty": 2,
+          "weight": 3,
+          "minutes": 65,
+          "prereqs": []
+        },
+        {
+          "chapter": "第3章 群体与文化",
+          "title": "社会心态的测量思路",
+          "summary": "能说明量表与文本分析各自的取径，判断一项社会心态调查在抽样与解释上的主要限制，并说明理由与适用条件。",
+          "importance": 1,
+          "difficulty": 3,
+          "weight": 3,
+          "minutes": 110,
+          "prereqs": []
+        }
+      ]
+    },
+    {
+      "name": "社会保障概论",
+      "points": [
+        {
+          "chapter": "第1章 制度基础",
+          "title": "社会保障的基本功能",
+          "summary": "能说明社会保障在收入补偿、风险分散与再分配上的作用，判断一项制度主要承担哪类功能。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 8,
+          "minutes": 45,
+          "prereqs": []
+        },
+        {
+          "chapter": "第1章 制度基础",
+          "title": "社会保险与商业保险",
+          "summary": "能比较两者在强制程度、缴费责任与给付确定上的差别，判断某类风险更适合哪种保障方式。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 8,
+          "minutes": 55,
+          "prereqs": [
+            "社会保障的基本功能"
+          ]
+        },
+        {
+          "chapter": "第1章 制度基础",
+          "title": "社会保障的制度模式",
+          "summary": "能区分保险型、救助型与福利型模式的特征，判断一个国家制度安排的主导取向与成因，并说明理由与适用条件。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 3,
+          "minutes": 25,
+          "prereqs": []
+        },
+        {
+          "chapter": "第1章 制度基础",
+          "title": "福利国家的类型划分",
+          "summary": "能说明自由主义、保守主义与社会民主三类体制的差异，判断某项政策属于哪种福利体制逻辑。",
+          "importance": 2,
+          "difficulty": 3,
+          "weight": 5.6,
+          "minutes": 70,
+          "prereqs": [
+            "社会保障的制度模式"
+          ]
+        },
+        {
+          "chapter": "第2章 养老与医疗保障",
+          "title": "养老保险的筹资模式",
+          "summary": "能比较现收现付与基金积累的差异，判断人口结构变化对两种筹资方式可持续性的影响，据此提出可操作的处理方向。",
+          "importance": 2,
+          "difficulty": 1,
+          "weight": 5.6,
+          "minutes": 30,
+          "prereqs": []
+        },
+        {
+          "chapter": "第2章 养老与医疗保障",
+          "title": "养老金的计发与调整",
+          "summary": "能说明缴费年限、缴费基数与替代率的关系，判断一次调整方案对不同收入群体的实际影响。",
+          "importance": 3,
+          "difficulty": 1,
+          "weight": 8,
+          "minutes": 35,
+          "prereqs": [
+            "养老保险的筹资模式"
+          ]
+        },
+        {
+          "chapter": "第2章 养老与医疗保障",
+          "title": "医疗保险的付费方式",
+          "summary": "能比较按项目、按病种与总额预付的激励差异，判断一种付费方式可能诱导的医疗行为，并指出其中的关键条件。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 8.1,
+          "minutes": 90,
+          "prereqs": []
+        },
+        {
+          "chapter": "第2章 养老与医疗保障",
+          "title": "长期护理保险的制度设计",
+          "summary": "能说明失能评估、给付形式与筹资安排的要点，判断试点方案中最容易出现的缺口与争议。",
+          "importance": 2,
+          "difficulty": 3,
+          "weight": 5.6,
+          "minutes": 110,
+          "prereqs": [
+            "医疗保险的付费方式"
+          ]
+        },
+        {
+          "chapter": "第3章 就业与救助",
+          "title": "失业保险的给付条件",
+          "summary": "能说明缴费、失业原因与求职要求的条件，判断一次申领被拒的可能依据与救济途径，并结合具体情形说明。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 8.1,
+          "minutes": 65,
+          "prereqs": []
+        },
+        {
+          "chapter": "第3章 就业与救助",
+          "title": "工伤保险的认定流程",
+          "summary": "能按申报、调查、认定与鉴定的顺序梳理流程，判断一起事故应当适用哪种认定标准，据此提出可操作的处理方向。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 3,
+          "minutes": 25,
+          "prereqs": [
+            "失业保险的给付条件"
+          ]
+        },
+        {
+          "chapter": "第3章 就业与救助",
+          "title": "最低生活保障的准入",
+          "summary": "能说明家庭收入与财产核算的口径差异，判断一个家庭是否达到低保的准入条件，并说明这样判断的依据。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5.6,
+          "minutes": 45,
+          "prereqs": []
+        },
+        {
+          "chapter": "第3章 就业与救助",
+          "title": "临时救助的适用情形",
+          "summary": "能说明突发困难与支出型贫困的适用边界，判断一起急难事件该由哪类救助制度承接，并指出其中的关键条件。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 3,
+          "minutes": 30,
+          "prereqs": [
+            "最低生活保障的准入"
+          ]
+        },
+        {
+          "chapter": "第3章 就业与救助",
+          "title": "社会救助的瞄准机制",
+          "summary": "能比较资产审查与代理家计调查的准确程度，判断一种瞄准办法可能造成的错保与漏保，并说明理由与适用条件。",
+          "importance": 2,
+          "difficulty": 3,
+          "weight": 5.6,
+          "minutes": 70,
+          "prereqs": [
+            "最低生活保障的准入"
+          ]
+        },
+        {
+          "chapter": "第4章 基金与管理",
+          "title": "社会保障基金的筹集",
+          "summary": "能说明缴费、财政补贴与投资收益的来源结构，判断基金收支平衡受到的直接压力，并结合具体情形说明。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5.6,
+          "minutes": 55,
+          "prereqs": []
+        },
+        {
+          "chapter": "第4章 基金与管理",
+          "title": "基金投资运营的原则",
+          "summary": "能说明安全性、流动性与收益性的权衡，判断一项投资安排是否突破风险承受的限度，据此提出可操作的处理方向。",
+          "importance": 2,
+          "difficulty": 3,
+          "weight": 5.6,
+          "minutes": 90,
+          "prereqs": [
+            "社会保障基金的筹集"
+          ]
+        },
+        {
+          "chapter": "第4章 基金与管理",
+          "title": "社会保障的经办服务",
+          "summary": "能说明参保登记、待遇审核与关系转移的经办环节，判断一次跨地区转移的办理顺序，并说明这样判断的依据。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 3,
+          "minutes": 35,
+          "prereqs": []
+        },
+        {
+          "chapter": "第4章 基金与管理",
+          "title": "社会保障水平的测定",
+          "summary": "能说明替代率与保障覆盖面的测量口径，判断一个地区保障水平偏低的判断依据，并指出其中的关键条件。",
+          "importance": 1,
+          "difficulty": 3,
+          "weight": 3,
+          "minutes": 110,
+          "prereqs": []
+        },
+        {
+          "chapter": "第4章 基金与管理",
+          "title": "多层次保障体系的构成",
+          "summary": "能说明基本保险、补充保险与商业保险的层次分工，判断一项保障需求应由哪一层次承担。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5.6,
+          "minutes": 65,
+          "prereqs": [
+            "社会保险与商业保险"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "个案工作",
+      "points": [
+        {
+          "chapter": "第1章 个案工作的基础",
+          "title": "个案工作的基本要素",
+          "summary": "能说出个案工作在工作对象、关系与方法上的特征，判断一项服务是否属于个案工作的范围。",
+          "importance": 3,
+          "difficulty": 1,
+          "weight": 8,
+          "minutes": 25,
+          "prereqs": []
+        },
+        {
+          "chapter": "第1章 个案工作的基础",
+          "title": "个案工作的专业关系",
+          "summary": "能说明专业关系与私人关系的界限，判断会谈中出现的情感卷入是否已影响判断独立性，并指出其中的关键条件。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5.6,
+          "minutes": 45,
+          "prereqs": [
+            "个案工作的基本要素"
+          ]
+        },
+        {
+          "chapter": "第1章 个案工作的基础",
+          "title": "个案工作的过程阶段",
+          "summary": "能按接案、预估、计划、介入与评估结案排列流程，判断当前个案处在哪个阶段及任务，并说明理由与适用条件。",
+          "importance": 2,
+          "difficulty": 1,
+          "weight": 5.6,
+          "minutes": 30,
+          "prereqs": []
+        },
+        {
+          "chapter": "第2章 主要服务模式",
+          "title": "心理社会治疗模式",
+          "summary": "能说明人在情境中的评估取径与直接、间接治疗技术，判断案主问题中环境因素所占比重。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 8,
+          "minutes": 70,
+          "prereqs": [
+            "个案工作的过程阶段"
+          ]
+        },
+        {
+          "chapter": "第2章 主要服务模式",
+          "title": "人本治疗模式的核心",
+          "summary": "能说明无条件的积极关注与共情的作用，判断工作者的回应是否真正促成了案主自我探索。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5.6,
+          "minutes": 55,
+          "prereqs": []
+        },
+        {
+          "chapter": "第2章 主要服务模式",
+          "title": "行为治疗模式的技术",
+          "summary": "能说明强化、消退与系统脱敏的操作步骤，判断一项行为改变计划的目标设定是否可测量。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5.6,
+          "minutes": 65,
+          "prereqs": []
+        },
+        {
+          "chapter": "第2章 主要服务模式",
+          "title": "理性情绪治疗模式",
+          "summary": "能说明非理性信念如何引发情绪困扰，判断案主叙述中哪些信念属于应当挑战的对象，并指出其中的关键条件。",
+          "importance": 2,
+          "difficulty": 3,
+          "weight": 5.6,
+          "minutes": 90,
+          "prereqs": [
+            "人本治疗模式的核心"
+          ]
+        },
+        {
+          "chapter": "第2章 主要服务模式",
+          "title": "危机介入模式的原则",
+          "summary": "能说明危机介入的时限性与聚焦性要求，判断一次危机事件应优先处理的问题与顺序，并说明理由与适用条件。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 8,
+          "minutes": 110,
+          "prereqs": []
+        },
+        {
+          "chapter": "第2章 主要服务模式",
+          "title": "任务中心模式的步骤",
+          "summary": "能说明问题界定、任务约定与回顾的环节，判断一份任务清单是否由案主与工作者共同确定。",
+          "importance": 2,
+          "difficulty": 1,
+          "weight": 5.6,
+          "minutes": 35,
+          "prereqs": []
+        },
+        {
+          "chapter": "第3章 技术与会谈",
+          "title": "支持性技术的运用",
+          "summary": "能说明接纳、保证与鼓励的分寸，判断一句回应是在支持案主还是在替案主作出决定，据此提出可操作的处理方向。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 3,
+          "minutes": 25,
+          "prereqs": [
+            "个案工作的专业关系"
+          ]
+        },
+        {
+          "chapter": "第3章 技术与会谈",
+          "title": "直接影响的适用分寸",
+          "summary": "能说明建议、劝告与干预的使用条件，判断工作者在何种情形下可以替案主采取行动，并说明这样判断的依据。",
+          "importance": 1,
+          "difficulty": 2,
+          "weight": 3,
+          "minutes": 45,
+          "prereqs": [
+            "支持性技术的运用"
+          ]
+        },
+        {
+          "chapter": "第3章 技术与会谈",
+          "title": "会谈中的倾听与回应",
+          "summary": "能区分复述、澄清与反映感受的功能，判断一次会谈中工作者是否准确把握了案主的核心关切。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 8.1,
+          "minutes": 55,
+          "prereqs": []
+        },
+        {
+          "chapter": "第3章 技术与会谈",
+          "title": "面谈提纲的拟定方法",
+          "summary": "能按主题顺序安排面谈问题并预留弹性，判断提纲过细或过粗对会谈深度的实际影响，并说明理由与适用条件。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 3,
+          "minutes": 30,
+          "prereqs": [
+            "会谈中的倾听与回应"
+          ]
+        },
+        {
+          "chapter": "第3章 技术与会谈",
+          "title": "家庭访视的组织安排",
+          "summary": "能说明访视前准备、现场观察与访后记录的要求，判断家庭访视中获得的信息的可信程度。",
+          "importance": 1,
+          "difficulty": 2,
+          "weight": 3,
+          "minutes": 65,
+          "prereqs": []
+        },
+        {
+          "chapter": "第3章 技术与会谈",
+          "title": "个案记录的撰写要求",
+          "summary": "能按事实、判断与计划分层记录并及时归档，判断记录中哪些表述属于越界的价值评断，据此提出可操作的处理方向。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 3,
+          "minutes": 35,
+          "prereqs": []
+        },
+        {
+          "chapter": "第4章 专业判断与结案",
+          "title": "个案评估的主要维度",
+          "summary": "能按目标达成、案主变化与过程质量评估服务成效，判断一次结案评估是否有足够依据，并说明这样判断的依据。",
+          "importance": 2,
+          "difficulty": 3,
+          "weight": 5.6,
+          "minutes": 70,
+          "prereqs": [
+            "个案工作的过程阶段"
+          ]
+        },
+        {
+          "chapter": "第4章 专业判断与结案",
+          "title": "转介与结案的处理",
+          "summary": "能说明转介时机、信息交接与结案告别的处理，判断一次结案是否可能引发案主的问题退回。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 8.1,
+          "minutes": 45,
+          "prereqs": [
+            "个案评估的主要维度"
+          ]
+        },
+        {
+          "chapter": "第4章 专业判断与结案",
+          "title": "个案工作中的伦理议题",
+          "summary": "能识别保密、自决与双重关系在个案中的具体冲突，判断处置时应当优先保护的利益，并说明理由与适用条件。",
+          "importance": 2,
+          "difficulty": 3,
+          "weight": 5.6,
+          "minutes": 90,
+          "prereqs": []
+        }
+      ]
+    }
+  ]
+}

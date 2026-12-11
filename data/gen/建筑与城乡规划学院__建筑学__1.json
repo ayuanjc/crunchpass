@@ -1,0 +1,807 @@
+{
+  "college": "建筑与城乡规划学院",
+  "major": "建筑学",
+  "batch": 1,
+  "courses": [
+    {
+      "name": "建筑设计基础",
+      "points": [
+        {
+          "chapter": "第1章 建筑与建筑设计的基本认识",
+          "title": "建筑的本质与构成要素",
+          "summary": "能说明建筑同时承担使用功能、技术支撑与艺术表达三重目标，并对给定建筑判断其三要素的具体体现与相互制约关系。",
+          "importance": 2,
+          "difficulty": 1,
+          "weight": 5,
+          "minutes": 30,
+          "prereqs": []
+        },
+        {
+          "chapter": "第1章 建筑与建筑设计的基本认识",
+          "title": "建筑设计的基本程序",
+          "summary": "能按方案设计、初步设计、施工图设计三个阶段说明各自要交付的图纸与文件，并判断一份设计成果处于哪个阶段、还缺哪些内容。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 6,
+          "minutes": 50,
+          "prereqs": [
+            "建筑的本质与构成要素"
+          ]
+        },
+        {
+          "chapter": "第1章 建筑与建筑设计的基本认识",
+          "title": "建筑模数与尺度概念",
+          "summary": "能说明建筑模数的含义与作用，并用人体尺度判断门窗洞口、踏步、栏杆、窗台等常见构件的尺寸是否合理。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 3,
+          "minutes": 25,
+          "prereqs": []
+        },
+        {
+          "chapter": "第2章 建筑空间与形式",
+          "title": "空间限定与围合方式",
+          "summary": "能区分用墙、地面、顶棚、柱列限定空间的不同手法，并判断同一场地中不同围合程度带来的开敞感与私密性差异。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 8,
+          "minutes": 60,
+          "prereqs": [
+            "建筑的本质与构成要素"
+          ]
+        },
+        {
+          "chapter": "第2章 建筑空间与形式",
+          "title": "空间的分隔与联系",
+          "summary": "能说明绝对分隔、局部分隔、象征性分隔的差别，并判断两个相邻空间采用何种处理能兼顾使用独立与视觉连通。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 6.5,
+          "minutes": 55,
+          "prereqs": [
+            "空间限定与围合方式"
+          ]
+        },
+        {
+          "chapter": "第2章 建筑空间与形式",
+          "title": "建筑形式的美学原则",
+          "summary": "能用统一与变化、对比、比例、尺度、韵律等原则分析一个立面，指出其构图处理成功或失衡的具体之处。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 6,
+          "minutes": 50,
+          "prereqs": []
+        },
+        {
+          "chapter": "第3章 建筑制图与表达",
+          "title": "建筑制图的基本规范",
+          "summary": "能按制图标准设置图幅、比例、线型与尺寸标注，判断一张平面图中的线宽层次与标注是否规范、有无遗漏。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 3.5,
+          "minutes": 30,
+          "prereqs": []
+        },
+        {
+          "chapter": "第3章 建筑制图与表达",
+          "title": "三视图与轴测图的表达",
+          "summary": "能由平面与立面推出剖面关系，判断三视图之间是否对应一致，并用轴测图补足形体的立体阅读与空间想象。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 6,
+          "minutes": 55,
+          "prereqs": [
+            "建筑制图的基本规范"
+          ]
+        },
+        {
+          "chapter": "第3章 建筑制图与表达",
+          "title": "建筑方案图的绘制深度",
+          "summary": "能区分方案阶段总平面、各层平面、立面、剖面应表达到的程度，判断图纸是否画出了该有的内容或过度深化。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 4.5,
+          "minutes": 40,
+          "prereqs": [
+            "建筑制图的基本规范"
+          ]
+        },
+        {
+          "chapter": "第4章 空间限定与组合",
+          "title": "小型建筑的功能分区",
+          "summary": "能按使用性质把房间分成主要使用、辅助与交通三类，判断分区是否清晰、有无相互干扰与面积浪费。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 8.5,
+          "minutes": 65,
+          "prereqs": [
+            "空间限定与围合方式"
+          ]
+        },
+        {
+          "chapter": "第4章 空间限定与组合",
+          "title": "交通流线与出入口组织",
+          "summary": "能组织从入口到各功能房间的通行路径，判断流线是否短捷、有无交叉迂回，出入口位置与数量是否匹配人流。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 7.5,
+          "minutes": 60,
+          "prereqs": [
+            "小型建筑的功能分区"
+          ]
+        },
+        {
+          "chapter": "第5章 造型要素与构图",
+          "title": "建筑造型的体量处理",
+          "summary": "能通过体块的加减、穿插、错落形成主次关系，判断一个造型的体量组合是否失衡、是否有明确的视觉中心。",
+          "importance": 2,
+          "difficulty": 3,
+          "weight": 6.5,
+          "minutes": 70,
+          "prereqs": [
+            "建筑形式的美学原则"
+          ]
+        },
+        {
+          "chapter": "第5章 造型要素与构图",
+          "title": "立面构图与虚实关系",
+          "summary": "能安排门窗洞口与实墙面的比例关系，判断立面虚实对比、分段与收头是否协调，开窗是否有秩序。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 6,
+          "minutes": 50,
+          "prereqs": [
+            "建筑形式的美学原则"
+          ]
+        },
+        {
+          "chapter": "第6章 环境与场地认知",
+          "title": "场地条件与朝向分析",
+          "summary": "能读出场地的形状、坡度、周边道路与相邻建筑，判断主要使用房间的朝向选择与日照、通风条件是否成立。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 8,
+          "minutes": 60,
+          "prereqs": []
+        },
+        {
+          "chapter": "第6章 环境与场地认知",
+          "title": "建筑与外部环境的衔接",
+          "summary": "能处理建筑入口、边界、室外场地与城市道路的过渡关系，判断建筑是否恰当地嵌入场地而非生硬摆放。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 7,
+          "minutes": 80,
+          "prereqs": [
+            "场地条件与朝向分析"
+          ]
+        },
+        {
+          "chapter": "第7章 小型建筑设计入门",
+          "title": "小型建筑设计成果校核",
+          "summary": "能按任务书逐条核对面积、房间数、层高与图纸一致性，判断成果是否满足要求并列出需要修改的具体条目。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 8,
+          "minutes": 95,
+          "prereqs": [
+            "交通流线与出入口组织",
+            "建筑造型的体量处理"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "建筑设计",
+      "points": [
+        {
+          "chapter": "第1章 设计任务与前期调研",
+          "title": "设计任务的解读与拆解",
+          "summary": "能从任务书中提取建筑面积、功能组成、使用对象与场地条件等约束，把总体要求拆成可逐条核对的设计条件清单。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 6,
+          "minutes": 50,
+          "prereqs": []
+        },
+        {
+          "chapter": "第1章 设计任务与前期调研",
+          "title": "场地踏勘与调研方法",
+          "summary": "能通过现场观察记录场地边界、高差、植被与周边建筑，判断哪些现状条件会直接限制设计的布局方式。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 3.5,
+          "minutes": 30,
+          "prereqs": []
+        },
+        {
+          "chapter": "第1章 设计任务与前期调研",
+          "title": "案例分析与类型比较",
+          "summary": "能选取同类建筑案例，从功能组织、空间处理、结构选型三方面比较，判断哪些做法可以迁移到自己的设计中。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5.5,
+          "minutes": 45,
+          "prereqs": [
+            "设计任务的解读与拆解"
+          ]
+        },
+        {
+          "chapter": "第2章 功能组织与流线设计",
+          "title": "功能分区的组织原则",
+          "summary": "能按使用性质与联系紧密度划分区域，判断分区是否做到内外有别、动静分离、辅助空间不占主要位置。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 8,
+          "minutes": 60,
+          "prereqs": [
+            "设计任务的解读与拆解"
+          ]
+        },
+        {
+          "chapter": "第2章 功能组织与流线设计",
+          "title": "水平与垂直流线组织",
+          "summary": "能安排主要人流、辅助人流与货流的路径，判断交叉点是否合理、垂直交通位置是否居中便捷。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 8,
+          "minutes": 65,
+          "prereqs": [
+            "功能分区的组织原则"
+          ]
+        },
+        {
+          "chapter": "第2章 功能组织与流线设计",
+          "title": "房间面积与尺寸的确定",
+          "summary": "能由使用人数与家具设备尺寸推算房间开间与进深，判断给定平面是否存在尺寸不足或面积浪费。",
+          "importance": 1,
+          "difficulty": 2,
+          "weight": 5.5,
+          "minutes": 50,
+          "prereqs": [
+            "功能分区的组织原则"
+          ]
+        },
+        {
+          "chapter": "第3章 空间序列与体验",
+          "title": "空间序列的起承转合",
+          "summary": "能安排由入口到主要空间的收放节奏，判断序列是否有铺垫、有高潮、有收束，而不只是房间的简单排列。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 7.5,
+          "minutes": 60,
+          "prereqs": [
+            "水平与垂直流线组织"
+          ]
+        },
+        {
+          "chapter": "第3章 空间序列与体验",
+          "title": "入口与门厅的空间处理",
+          "summary": "能通过雨篷、台阶、门斗与门厅尺度形成识别性，判断入口是否易找、过渡是否自然、人流是否拥堵。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 5.5,
+          "minutes": 40,
+          "prereqs": [
+            "空间序列的起承转合"
+          ]
+        },
+        {
+          "chapter": "第4章 结构与构造的整合",
+          "title": "结构体系的选型判断",
+          "summary": "能根据跨度、层数与空间要求选择框架、剪力墙或混合体系，判断所选体系与建筑空间是否冲突。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 8,
+          "minutes": 85,
+          "prereqs": [
+            "功能分区的组织原则"
+          ]
+        },
+        {
+          "chapter": "第4章 结构与构造的整合",
+          "title": "构件尺度与空间净高协调",
+          "summary": "能由梁高、板厚与设备管线推算净高，判断给定剖面中吊顶标高与门窗高度是否还能成立。",
+          "importance": 2,
+          "difficulty": 3,
+          "weight": 4.5,
+          "minutes": 70,
+          "prereqs": [
+            "结构体系的选型判断"
+          ]
+        },
+        {
+          "chapter": "第5章 场地与环境响应",
+          "title": "朝向日照与主导风向的利用",
+          "summary": "能根据当地气候确定主要房间朝向，判断平面布局是否让主要空间获得日照并避开冬季主导风向。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 7,
+          "minutes": 55,
+          "prereqs": []
+        },
+        {
+          "chapter": "第5章 场地与环境响应",
+          "title": "地形高差与场地竖向处理",
+          "summary": "能用台地、坡道、错层处理高差，判断竖向设计是否减少土方、是否保证来者通行顺畅与排水组织合理。",
+          "importance": 2,
+          "difficulty": 3,
+          "weight": 6,
+          "minutes": 75,
+          "prereqs": [
+            "朝向日照与主导风向的利用"
+          ]
+        },
+        {
+          "chapter": "第6章 建筑方案表达",
+          "title": "总平面图与各层平面的表达",
+          "summary": "能画出建筑与道路、用地红线、相邻建筑的关系，判断总平面与各层平面在层数、出入口位置上是否一致。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 6,
+          "minutes": 40,
+          "prereqs": [
+            "水平与垂直流线组织"
+          ]
+        },
+        {
+          "chapter": "第6章 建筑方案表达",
+          "title": "剖面与立面的一致性核对",
+          "summary": "能由剖面核对层高、楼板厚度与屋顶形式，判断立面开窗位置、檐口高度与剖面所示是否矛盾，指出不一致的具体部位。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 6.5,
+          "minutes": 55,
+          "prereqs": [
+            "总平面图与各层平面的表达"
+          ]
+        },
+        {
+          "chapter": "第7章 设计深化与图纸校核",
+          "title": "设计说明与技术经济指标",
+          "summary": "能写出设计依据、功能组成与主要做法，并计算面积、容积率等指标，判断说明与图纸内容是否对应。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 3.5,
+          "minutes": 40,
+          "prereqs": [
+            "设计任务的解读与拆解"
+          ]
+        },
+        {
+          "chapter": "第7章 设计深化与图纸校核",
+          "title": "方案自审与常见错误排查",
+          "summary": "能按规范与任务书逐项自查疏散、采光、尺寸与图纸表达，判断成果中哪些属于硬性错误、哪些只是表达不足。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 9,
+          "minutes": 110,
+          "prereqs": [
+            "剖面与立面的一致性核对",
+            "设计说明与技术经济指标"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "公共建筑设计原理",
+      "points": [
+        {
+          "chapter": "第1章 公共建筑的类型与设计程序",
+          "title": "公共建筑的类型划分",
+          "summary": "能按使用功能把公共建筑分为办公、商业、文教、观演、医疗等类别，判断一个具体项目属于哪类及其设计侧重点。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 3.5,
+          "minutes": 25,
+          "prereqs": []
+        },
+        {
+          "chapter": "第1章 公共建筑的类型与设计程序",
+          "title": "公共建筑设计的一般程序",
+          "summary": "能说明从可行性研究、方案设计到施工图配合的各环节任务，判断某阶段应完成哪些图纸与技术论证。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5.5,
+          "minutes": 45,
+          "prereqs": [
+            "公共建筑的类型划分"
+          ]
+        },
+        {
+          "chapter": "第2章 功能分区与流线组织",
+          "title": "功能分区的原则与手法",
+          "summary": "能按对外与内部、闹与静、洁与污划分区域，判断分区是否便于管理、是否减少不同人流之间的相互干扰。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 8.5,
+          "minutes": 65,
+          "prereqs": [
+            "公共建筑设计的一般程序"
+          ]
+        },
+        {
+          "chapter": "第2章 功能分区与流线组织",
+          "title": "人流流线的组织与分流",
+          "summary": "能区分观众、办公、后勤三股流线并使其各行其道，判断平面中是否存在流线交叉、回流与相互穿越。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 8,
+          "minutes": 60,
+          "prereqs": [
+            "功能分区的原则与手法"
+          ]
+        },
+        {
+          "chapter": "第2章 功能分区与流线组织",
+          "title": "辅助空间与后勤流线",
+          "summary": "能安排卫生间、设备间、库房与货运通道的位置，判断辅助空间是否隐蔽、服务半径是否过长、货运是否穿越公共区。",
+          "importance": 2,
+          "difficulty": 1,
+          "weight": 4.5,
+          "minutes": 35,
+          "prereqs": [
+            "功能分区的原则与手法"
+          ]
+        },
+        {
+          "chapter": "第3章 空间组合与空间序列",
+          "title": "大厅式与串联式空间组合",
+          "summary": "能说明以大厅为核心和以序列串联两类组合方式的适用条件，判断给定的功能要求该采用哪一种组合。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 6,
+          "minutes": 50,
+          "prereqs": [
+            "人流流线的组织与分流"
+          ]
+        },
+        {
+          "chapter": "第3章 空间组合与空间序列",
+          "title": "空间序列与节奏组织",
+          "summary": "能通过层高、亮度、尺度的变化形成节奏，判断一个公共空间序列是否有明确的引导、停顿与高潮。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5.5,
+          "minutes": 50,
+          "prereqs": [
+            "大厅式与串联式空间组合"
+          ]
+        },
+        {
+          "chapter": "第4章 交通联系与安全疏散",
+          "title": "水平交通与垂直交通的布置",
+          "summary": "能确定走廊宽度、电梯楼梯位置与数量，判断交通面积占比是否合理、疏散路径是否短捷且便于识别。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 7.5,
+          "minutes": 60,
+          "prereqs": [
+            "人流流线的组织与分流"
+          ]
+        },
+        {
+          "chapter": "第4章 交通联系与安全疏散",
+          "title": "安全疏散的距离与出口设置",
+          "summary": "能按房间性质确定疏散出口的数量与分散布置要求，判断袋形走道尽端房间是否满足安全疏散条件。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 8,
+          "minutes": 85,
+          "prereqs": [
+            "水平交通与垂直交通的布置"
+          ]
+        },
+        {
+          "chapter": "第4章 交通联系与安全疏散",
+          "title": "楼梯电梯数量与位置判断",
+          "summary": "能根据层数与使用人数估算垂直交通设施的数量，判断楼梯是否靠近出入口、电梯是否便于寻找。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5.5,
+          "minutes": 50,
+          "prereqs": [
+            "水平交通与垂直交通的布置"
+          ]
+        },
+        {
+          "chapter": "第5章 无障碍与人性化设计",
+          "title": "无障碍设施的设置要求",
+          "summary": "能指出坡道、无障碍电梯、无障碍卫生间的位置与基本尺寸要求，判断入口与通行路径是否存在高差障碍。",
+          "importance": 2,
+          "difficulty": 1,
+          "weight": 4,
+          "minutes": 35,
+          "prereqs": []
+        },
+        {
+          "chapter": "第5章 无障碍与人性化设计",
+          "title": "公共建筑的人性化细部",
+          "summary": "能从休息座椅、导向标识、采光通风等细部判断公共空间是否照顾到老人、儿童与行动不便者的使用需要。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 3,
+          "minutes": 25,
+          "prereqs": [
+            "无障碍设施的设置要求"
+          ]
+        },
+        {
+          "chapter": "第6章 结构技术与设备协调",
+          "title": "结构柱网与建筑模数的配合",
+          "summary": "能用统一柱网协调房间划分与地下车库，判断柱网尺寸与使用功能是否匹配、有无柱子落在关键使用位置。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 7,
+          "minutes": 80,
+          "prereqs": [
+            "功能分区的原则与手法"
+          ]
+        },
+        {
+          "chapter": "第6章 结构技术与设备协调",
+          "title": "设备用房与管井的空间预留",
+          "summary": "能确定空调机房、变配电间与管井的位置和面积需求，判断其是否靠近负荷中心且不侵占主要使用空间。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5,
+          "minutes": 45,
+          "prereqs": [
+            "结构柱网与建筑模数的配合"
+          ]
+        },
+        {
+          "chapter": "第7章 造型处理与风格表达",
+          "title": "公共建筑造型的体量组合",
+          "summary": "能通过主体与附属体量的主从关系形成整体形象，判断造型是否反映了内部功能与主要入口的位置。",
+          "importance": 2,
+          "difficulty": 3,
+          "weight": 6,
+          "minutes": 75,
+          "prereqs": [
+            "空间序列与节奏组织"
+          ]
+        },
+        {
+          "chapter": "第7章 造型处理与风格表达",
+          "title": "立面材质与风格统一",
+          "summary": "能选择与外立面性格相符的材料与划分方式，判断立面在材质、色彩与分格上是否统一协调。",
+          "importance": 1,
+          "difficulty": 2,
+          "weight": 4,
+          "minutes": 40,
+          "prereqs": [
+            "公共建筑造型的体量组合"
+          ]
+        },
+        {
+          "chapter": "第7章 造型处理与风格表达",
+          "title": "总平面与城市界面的关系",
+          "summary": "能处理建筑退线、广场、人行入口与街道的关系，判断建筑对城市界面是封闭还是开放、是否形成良好过渡。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 8.5,
+          "minutes": 55,
+          "prereqs": [
+            "辅助空间与后勤流线"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "中外建筑史",
+      "points": [
+        {
+          "chapter": "第1章 中国古建筑的基本特征",
+          "title": "木构架体系与开间进深",
+          "summary": "能说明抬梁与穿斗两种木构架的区别，判断一座传统建筑的面阔、进深与柱网如何反映其等级与结构逻辑。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 5.5,
+          "minutes": 55,
+          "prereqs": []
+        },
+        {
+          "chapter": "第1章 中国古建筑的基本特征",
+          "title": "屋顶形式与等级秩序",
+          "summary": "能辨认庑殿、歇山、悬山、硬山与攒尖等屋顶形式，判断建筑群中屋顶形制所体现的主次与等级关系。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 6.5,
+          "minutes": 50,
+          "prereqs": [
+            "木构架体系与开间进深"
+          ]
+        },
+        {
+          "chapter": "第1章 中国古建筑的基本特征",
+          "title": "院落式布局的组织逻辑",
+          "summary": "能说明以院落为单元沿轴线纵深组织的布局方式，判断一组建筑在门、院与主体之间的空间层次。",
+          "importance": 2,
+          "difficulty": 1,
+          "weight": 5.5,
+          "minutes": 40,
+          "prereqs": [
+            "木构架体系与开间进深"
+          ]
+        },
+        {
+          "chapter": "第1章 中国古建筑的基本特征",
+          "title": "中国古建筑的装饰与色彩",
+          "summary": "能指出彩画、脊饰、门窗格心的常见做法，判断装饰部位与建筑等级、材料做法之间的对应关系。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 3,
+          "minutes": 25,
+          "prereqs": [
+            "屋顶形式与等级秩序"
+          ]
+        },
+        {
+          "chapter": "第2章 中国古代建筑的主要类型",
+          "title": "宫殿与坛庙建筑的形制",
+          "summary": "能用中轴对称、前朝后寝、祭祀序列等特征分析宫殿与坛庙，判断其平面组织的共同点与相互差异。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5.5,
+          "minutes": 50,
+          "prereqs": [
+            "屋顶形式与等级秩序"
+          ]
+        },
+        {
+          "chapter": "第2章 中国古代建筑的主要类型",
+          "title": "宗教建筑的布局特点",
+          "summary": "能说明佛寺以塔或殿为中心的布局演变，判断寺院在山地与平地上处理轴线与高差的差别。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 5,
+          "minutes": 40,
+          "prereqs": [
+            "院落式布局的组织逻辑"
+          ]
+        },
+        {
+          "chapter": "第2章 中国古代建筑的主要类型",
+          "title": "中国园林的造景手法",
+          "summary": "能运用借景、对景、框景、障景分析园林空间，判断一处园景如何通过路径与视点组织层层展开。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 6.5,
+          "minutes": 55,
+          "prereqs": [
+            "院落式布局的组织逻辑"
+          ]
+        },
+        {
+          "chapter": "第2章 中国古代建筑的主要类型",
+          "title": "民居的地方类型差异",
+          "summary": "能比较四合院、天井式、土楼等民居在气候适应与家族组织上的差别，判断其平面形制形成的原因。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 4,
+          "minutes": 40,
+          "prereqs": [
+            "院落式布局的组织逻辑"
+          ]
+        },
+        {
+          "chapter": "第3章 中国近现代建筑的发展",
+          "title": "近代城市与建筑转型",
+          "summary": "能说明开埠通商后城市格局与建筑类型的变化，判断近代建筑在中西做法并存上的具体表现。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5.5,
+          "minutes": 50,
+          "prereqs": []
+        },
+        {
+          "chapter": "第3章 中国近现代建筑的发展",
+          "title": "现代主义在中国的实践",
+          "summary": "能举出近代以来引入现代主义手法的建筑现象，判断其在形式简化与功能组织上的取舍，并说明与传统做法的差异。",
+          "importance": 2,
+          "difficulty": 3,
+          "weight": 6,
+          "minutes": 70,
+          "prereqs": [
+            "近代城市与建筑转型"
+          ]
+        },
+        {
+          "chapter": "第4章 外国古代与古典建筑",
+          "title": "古希腊柱式与神庙形制",
+          "summary": "能区分多立克、爱奥尼、科林斯柱式的比例特征，判断神庙平面与柱廊排列所体现的视觉校正手法。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 6.5,
+          "minutes": 55,
+          "prereqs": []
+        },
+        {
+          "chapter": "第4章 外国古代与古典建筑",
+          "title": "古罗马拱券与空间技术",
+          "summary": "能说明拱、券、穹顶与天然混凝土的作用，判断罗马建筑如何以结构手段获得大跨度内部空间。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 6.5,
+          "minutes": 70,
+          "prereqs": [
+            "古希腊柱式与神庙形制"
+          ]
+        },
+        {
+          "chapter": "第5章 中世纪与文艺复兴建筑",
+          "title": "哥特式教堂的结构与形象",
+          "summary": "能说明尖券、飞扶壁、束柱如何共同作用，判断教堂立面与剖面之间的受力逻辑与形象对应关系。",
+          "importance": 2,
+          "difficulty": 3,
+          "weight": 6,
+          "minutes": 70,
+          "prereqs": [
+            "古罗马拱券与空间技术"
+          ]
+        },
+        {
+          "chapter": "第5章 中世纪与文艺复兴建筑",
+          "title": "文艺复兴建筑的构图原则",
+          "summary": "能运用对称、比例、集中式平面分析文艺复兴建筑，判断其与中世纪建筑在构图观念上的根本差别。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5.5,
+          "minutes": 50,
+          "prereqs": [
+            "古罗马拱券与空间技术"
+          ]
+        },
+        {
+          "chapter": "第6章 近现代建筑运动",
+          "title": "现代建筑运动的主张",
+          "summary": "能概括形式服从功能、少即是多、空间流动等主张，判断一栋作品在哪些方面体现了现代建筑运动的原则。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 6.5,
+          "minutes": 85,
+          "prereqs": [
+            "文艺复兴建筑的构图原则"
+          ]
+        },
+        {
+          "chapter": "第6章 近现代建筑运动",
+          "title": "现代主义大师的代表作品",
+          "summary": "能识别几位现代建筑代表人物的典型手法，判断给定作品在体量、开窗与材料上的师承关系。",
+          "importance": 2,
+          "difficulty": 1,
+          "weight": 5.5,
+          "minutes": 40,
+          "prereqs": [
+            "现代建筑运动的主张"
+          ]
+        },
+        {
+          "chapter": "第7章 当代建筑思潮与流派",
+          "title": "后现代与解构的取向",
+          "summary": "能说明后现代对历史符号的借用与解构对秩序的打散，判断作品在哪些处理上背离现代主义的匀质原则。",
+          "importance": 1,
+          "difficulty": 2,
+          "weight": 4.5,
+          "minutes": 70,
+          "prereqs": [
+            "现代主义大师的代表作品"
+          ]
+        },
+        {
+          "chapter": "第7章 当代建筑思潮与流派",
+          "title": "当代建筑的地域性与生态倾向",
+          "summary": "能从地方材料、气候回应与地形结合判断建筑的地域性，并说明生态设计在形态与构造上的常见表现。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 6,
+          "minutes": 80,
+          "prereqs": [
+            "后现代与解构的取向"
+          ]
+        }
+      ]
+    }
+  ]
+}

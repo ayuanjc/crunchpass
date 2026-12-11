@@ -1,0 +1,901 @@
+{
+  "college": "音乐舞蹈学院",
+  "major": "音乐学",
+  "batch": 4,
+  "courses": [
+    {
+      "name": "中国音乐史",
+      "points": [
+        {
+          "chapter": "第1章 先秦时期的音乐",
+          "title": "贾湖骨笛的音阶与年代",
+          "summary": "能说明骨笛的出土层位与测音结果，判断孔位排列所反映的音阶结构，并指出乐器史证据链的可靠性限度。",
+          "importance": 3,
+          "difficulty": 1,
+          "weight": 6.7,
+          "minutes": 35,
+          "prereqs": []
+        },
+        {
+          "chapter": "第1章 先秦时期的音乐",
+          "title": "先秦礼乐的制度内涵",
+          "summary": "能说明礼乐在祭祀、宴飨与等级秩序中的具体功能，判断乐悬规格与身份等级的对应关系及其政治含义。",
+          "importance": 2,
+          "difficulty": 1,
+          "weight": 5.4,
+          "minutes": 28,
+          "prereqs": [
+            "贾湖骨笛的音阶与年代"
+          ]
+        },
+        {
+          "chapter": "第1章 先秦时期的音乐",
+          "title": "编钟一钟双音的律制",
+          "summary": "能说明一钟双音的发音原理与编钟音列排列，判断律制推定所依据的测音数据是否足以支撑结论，并指出解释边界。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5.7,
+          "minutes": 55,
+          "prereqs": [
+            "贾湖骨笛的音阶与年代"
+          ]
+        },
+        {
+          "chapter": "第2章 汉唐时期的音乐",
+          "title": "汉代乐府的采诗职能",
+          "summary": "能说明乐府采集民歌与创制新声的职能，判断相和歌与鼓吹乐在伴奏编制、使用场合上的差别及其成因。",
+          "importance": 2,
+          "difficulty": 1,
+          "weight": 5,
+          "minutes": 32,
+          "prereqs": [
+            "先秦礼乐的制度内涵"
+          ]
+        },
+        {
+          "chapter": "第2章 汉唐时期的音乐",
+          "title": "相和大曲的段落结构",
+          "summary": "能指出艳、解、趋、乱在大曲中的位置，判断各段落的速度与情绪变化如何构成大型歌舞结构，并说明其结构逻辑。",
+          "importance": 1,
+          "difficulty": 2,
+          "weight": 3.4,
+          "minutes": 45,
+          "prereqs": [
+            "汉代乐府的采诗职能"
+          ]
+        },
+        {
+          "chapter": "第2章 汉唐时期的音乐",
+          "title": "唐代燕乐的多部伎乐",
+          "summary": "能说明立部伎与坐部伎在演奏水平与场合上的区别，判断多部伎乐在中外音乐交流中的来源构成与演出形式差异。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 7.4,
+          "minutes": 90,
+          "prereqs": [
+            "相和大曲的段落结构"
+          ]
+        },
+        {
+          "chapter": "第3章 宋元时期的音乐",
+          "title": "宋词词调与曲调的对应",
+          "summary": "能说明词牌与曲调之间固定与变化的关系，判断依声填词和自度曲在音乐结构上的不同要求，并指出各自的写作限制。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5,
+          "minutes": 60,
+          "prereqs": [
+            "唐代燕乐的多部伎乐"
+          ]
+        },
+        {
+          "chapter": "第3章 宋元时期的音乐",
+          "title": "姜夔自度曲的旁谱解读",
+          "summary": "能读出旁谱的谱字与节奏记号，判断自度曲在宫调标注与旋律进行上的记录习惯，并指出转写时的主要疑难点。",
+          "importance": 2,
+          "difficulty": 3,
+          "weight": 5.3,
+          "minutes": 75,
+          "prereqs": [
+            "宋词词调与曲调的对应"
+          ]
+        },
+        {
+          "chapter": "第3章 宋元时期的音乐",
+          "title": "元杂剧的四折与用调",
+          "summary": "能说明四折一楔子的结构形式与一宫到底的用调原则，判断曲牌联套在戏剧推进与情绪铺陈中的具体作用。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 7.4,
+          "minutes": 48,
+          "prereqs": [
+            "宋词词调与曲调的对应"
+          ]
+        },
+        {
+          "chapter": "第4章 明清时期的音乐",
+          "title": "明代戏曲声腔的流变",
+          "summary": "能说明四大声腔的流布与兴替过程，判断板腔因素出现后曲牌体戏曲在结构与用调上发生的松动与变化。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5,
+          "minutes": 52,
+          "prereqs": [
+            "元杂剧的四折与用调"
+          ]
+        },
+        {
+          "chapter": "第4章 明清时期的音乐",
+          "title": "工尺谱的谱字与板眼",
+          "summary": "能读出工尺谱的谱字与板眼记号，判断它与简谱、五线谱换写时容易出现的节拍与音高误差，并说明校对方法。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 7.1,
+          "minutes": 100,
+          "prereqs": [
+            "姜夔自度曲的旁谱解读"
+          ]
+        },
+        {
+          "chapter": "第4章 明清时期的音乐",
+          "title": "十二平均律的律学推算",
+          "summary": "能说明新法密率的推算思路与律学意义，判断平均律在演奏实践中被普遍接受所经历的条件与阻力。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 7.4,
+          "minutes": 110,
+          "prereqs": [
+            "工尺谱的谱字与板眼"
+          ]
+        },
+        {
+          "chapter": "第5章 近现代音乐的转型",
+          "title": "学堂乐歌的选曲填词",
+          "summary": "能说明选曲填词的做法与集体歌唱的形式，判断乐歌活动对简谱普及与国民音乐教育所起的具体作用。",
+          "importance": 2,
+          "difficulty": 1,
+          "weight": 5,
+          "minutes": 38,
+          "prereqs": [
+            "汉代乐府的采诗职能"
+          ]
+        },
+        {
+          "chapter": "第5章 近现代音乐的转型",
+          "title": "近代专业音乐教育的建立",
+          "summary": "能说明早期音乐教育机构的课程设置与师资来源，判断专业教育与师范教育在培养目标与课程结构上的分工。",
+          "importance": 1,
+          "difficulty": 2,
+          "weight": 3.4,
+          "minutes": 58,
+          "prereqs": [
+            "学堂乐歌的选曲填词"
+          ]
+        },
+        {
+          "chapter": "第5章 近现代音乐的转型",
+          "title": "民族管弦乐队的声部编成",
+          "summary": "能说明吹拉弹打四个声部的乐器配置与音区安排，判断移植改编时音响平衡与音色融合的处理难点。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 3.7,
+          "minutes": 26,
+          "prereqs": [
+            "汉代乐府的采诗职能"
+          ]
+        },
+        {
+          "chapter": "第6章 二十世纪的专业创作",
+          "title": "抗战救亡歌咏的形态",
+          "summary": "能说明救亡歌咏的演唱形式与传播方式，判断进行曲节奏与集体歌唱如何服务于当时的社会动员需要。",
+          "importance": 2,
+          "difficulty": 1,
+          "weight": 5,
+          "minutes": 30,
+          "prereqs": [
+            "学堂乐歌的选曲填词"
+          ]
+        },
+        {
+          "chapter": "第6章 二十世纪的专业创作",
+          "title": "民族风格管弦乐的写法",
+          "summary": "能说明改编中运用民歌主题与民族调式的具体手法，判断配器上模仿民族乐器音色时的取舍与调整。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5.3,
+          "minutes": 50,
+          "prereqs": [
+            "抗战救亡歌咏的形态"
+          ]
+        },
+        {
+          "chapter": "第7章 音乐考古与史料",
+          "title": "音乐考古的实物证据",
+          "summary": "能区分乐器、乐俑与图像三类实物史料，判断出土材料在推定音阶、律制与演奏方式时的证明力强弱。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 3.7,
+          "minutes": 35,
+          "prereqs": [
+            "编钟一钟双音的律制"
+          ]
+        },
+        {
+          "chapter": "第7章 音乐考古与史料",
+          "title": "史料互证与辨伪方法",
+          "summary": "能对文献记载与实物材料作交叉核对，判断某一乐种传承关系记载中存在争议的环节，并说明争议的成因。",
+          "importance": 1,
+          "difficulty": 3,
+          "weight": 3.1,
+          "minutes": 85,
+          "prereqs": [
+            "音乐考古的实物证据"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "视唱练耳",
+      "points": [
+        {
+          "chapter": "第1章 音高与音准训练",
+          "title": "固定唱名法的音高定位",
+          "summary": "能按固定唱名读出各调号下的音高位置，判断临时升降号出现时唱名与键盘位置的对应关系是否正确。",
+          "importance": 3,
+          "difficulty": 1,
+          "weight": 7.1,
+          "minutes": 35,
+          "prereqs": []
+        },
+        {
+          "chapter": "第1章 音高与音准训练",
+          "title": "首调唱名法的调内关系",
+          "summary": "能按首调唱名说出各音级在调内的级数，判断同一旋律换调后唱名不变而实际音高改变这一现象。",
+          "importance": 2,
+          "difficulty": 1,
+          "weight": 5.6,
+          "minutes": 28,
+          "prereqs": [
+            "固定唱名法的音高定位"
+          ]
+        },
+        {
+          "chapter": "第1章 音高与音准训练",
+          "title": "音准偏高偏低的纠正",
+          "summary": "能通过慢速长音与音阶模唱校正音准，判断跑调属于气息支持不足还是音高概念模糊，并说明纠正顺序。",
+          "importance": 1,
+          "difficulty": 2,
+          "weight": 3.9,
+          "minutes": 55,
+          "prereqs": [
+            "首调唱名法的调内关系"
+          ]
+        },
+        {
+          "chapter": "第2章 节拍与节奏训练",
+          "title": "常见拍号的强弱规律",
+          "summary": "能说出二拍子、三拍子与四拍子的强弱位置，判断乐曲开头弱起时小节线应当落在何处以及如何记写。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 3.3,
+          "minutes": 32,
+          "prereqs": []
+        },
+        {
+          "chapter": "第2章 节拍与节奏训练",
+          "title": "切分节奏的记写与击拍",
+          "summary": "能按重音移动把切分节奏准确记写与击拍，判断连线跨拍时值组合的两种写法在演奏上的实际差别。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5.6,
+          "minutes": 45,
+          "prereqs": [
+            "常见拍号的强弱规律"
+          ]
+        },
+        {
+          "chapter": "第2章 节拍与节奏训练",
+          "title": "三连音的击拍与记谱",
+          "summary": "能均匀划分三连音并把不规则连音归入正确拍位，判断连音标记与实际时值冲突时应作何种记谱选择。",
+          "importance": 2,
+          "difficulty": 1,
+          "weight": 6,
+          "minutes": 38,
+          "prereqs": [
+            "常见拍号的强弱规律"
+          ]
+        },
+        {
+          "chapter": "第3章 音程与和弦的听辨",
+          "title": "协和音程的听辨标志",
+          "summary": "能用音程色彩与拍频感判断协和程度，说明纯音程、大小音程与增减音程在听辨标志上的具体差别。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 7.1,
+          "minutes": 60,
+          "prereqs": [
+            "固定唱名法的音高定位"
+          ]
+        },
+        {
+          "chapter": "第3章 音程与和弦的听辨",
+          "title": "三和弦原位与转位听辨",
+          "summary": "能按低音位置与音响稳定度判断三和弦的转位，指出六和弦与四六和弦在听感与解决方向上的区别。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 7.4,
+          "minutes": 48,
+          "prereqs": [
+            "协和音程的听辨标志"
+          ]
+        },
+        {
+          "chapter": "第3章 音程与和弦的听辨",
+          "title": "七和弦性质的判断步骤",
+          "summary": "能按三音、五音与七音的叠置关系判断七和弦性质，说明减七与半减七和弦在听辨上的关键差别。",
+          "importance": 1,
+          "difficulty": 3,
+          "weight": 3.9,
+          "minutes": 90,
+          "prereqs": [
+            "三和弦原位与转位听辨"
+          ]
+        },
+        {
+          "chapter": "第4章 旋律的视唱与分析",
+          "title": "旋律音程跳进的构唱",
+          "summary": "能按音程距离构唱跳进并保持音准，判断大跳之后反向级进对音准回归所起的作用与练习方法。",
+          "importance": 2,
+          "difficulty": 1,
+          "weight": 5.3,
+          "minutes": 26,
+          "prereqs": [
+            "固定唱名法的音高定位"
+          ]
+        },
+        {
+          "chapter": "第4章 旋律的视唱与分析",
+          "title": "视唱中的分句与呼吸",
+          "summary": "能根据乐句与和声停顿安排换气位置，判断换气点选择不当对乐句完整性与后续音准造成的影响。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5.6,
+          "minutes": 52,
+          "prereqs": [
+            "旋律音程跳进的构唱"
+          ]
+        },
+        {
+          "chapter": "第4章 旋律的视唱与分析",
+          "title": "旋律的调式与调性判断",
+          "summary": "能依靠主音位置、结束音与特征音级判断调式，说明五声调式与大小调在判断依据上的具体差别。",
+          "importance": 2,
+          "difficulty": 3,
+          "weight": 6,
+          "minutes": 75,
+          "prereqs": [
+            "视唱中的分句与呼吸"
+          ]
+        },
+        {
+          "chapter": "第5章 和声与多声部听写",
+          "title": "二声部听写的声部处理",
+          "summary": "能分声部记写两个声部的音高与节奏，判断声部交叉与平行进行出现时应以哪一条声部线作为记写基准。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 7.1,
+          "minutes": 100,
+          "prereqs": [
+            "七和弦性质的判断步骤"
+          ]
+        },
+        {
+          "chapter": "第5章 和声与多声部听写",
+          "title": "四部和声的连接听辨",
+          "summary": "能听辨四声部的功能进行并写出和弦标记，判断低音走向与内声部解决是否合乎连接规则。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5.6,
+          "minutes": 58,
+          "prereqs": [
+            "二声部听写的声部处理"
+          ]
+        },
+        {
+          "chapter": "第5章 和声与多声部听写",
+          "title": "节奏听写的速记符号",
+          "summary": "能用简写符号快速记录节奏型再补全时值，判断速度较快时应先记强拍骨架还是先记细节的取舍。",
+          "importance": 2,
+          "difficulty": 1,
+          "weight": 5.9,
+          "minutes": 30,
+          "prereqs": [
+            "切分节奏的记写与击拍"
+          ]
+        },
+        {
+          "chapter": "第6章 调性与转调的听辨",
+          "title": "近关系转调的听辨线索",
+          "summary": "能依靠新调主和弦与特征音的出现判断转调，说明共同和弦为何会在听觉上造成调性的暂时混淆。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 7.1,
+          "minutes": 110,
+          "prereqs": [
+            "旋律的调式与调性判断"
+          ]
+        },
+        {
+          "chapter": "第6章 调性与转调的听辨",
+          "title": "离调音级的临时标记",
+          "summary": "能标出离调处的临时升降号与新调音级，判断离调与转调在持续时间与解决方向上的具体差别。",
+          "importance": 1,
+          "difficulty": 3,
+          "weight": 3.6,
+          "minutes": 85,
+          "prereqs": [
+            "近关系转调的听辨线索"
+          ]
+        },
+        {
+          "chapter": "第7章 节奏记谱与综合训练",
+          "title": "综合听写的检查顺序",
+          "summary": "能按音高、节奏、调号与临时记号四项依次复查听写结果，判断错漏最常集中的环节与复查的优先次序。",
+          "importance": 1,
+          "difficulty": 2,
+          "weight": 3.9,
+          "minutes": 50,
+          "prereqs": [
+            "离调音级的临时标记"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "合唱（合奏）与指挥",
+      "points": [
+        {
+          "chapter": "第1章 合唱的声音基础",
+          "title": "合唱的呼吸与气息支持",
+          "summary": "能说明合唱呼吸与独唱呼吸的差别，判断长乐句与高音区调配气息的方法，指出气息不足导致的声部塌陷。",
+          "importance": 3,
+          "difficulty": 1,
+          "weight": 7,
+          "minutes": 35,
+          "prereqs": []
+        },
+        {
+          "chapter": "第1章 合唱的声音基础",
+          "title": "歌唱位置的统一训练",
+          "summary": "能用统一母音与轻声练习调整发声位置，判断声部音色不齐是由喉位不稳还是母音不准造成的。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5.5,
+          "minutes": 55,
+          "prereqs": [
+            "合唱的呼吸与气息支持"
+          ]
+        },
+        {
+          "chapter": "第1章 合唱的声音基础",
+          "title": "声部音量的平衡原则",
+          "summary": "能按旋律声部与和声声部的关系调整音量，判断内声部压过主旋律时应先削减哪一层，并说明调整依据。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5.8,
+          "minutes": 45,
+          "prereqs": [
+            "歌唱位置的统一训练"
+          ]
+        },
+        {
+          "chapter": "第2章 声部划分与音色融合",
+          "title": "混声四部的声部划分",
+          "summary": "能按音域与音色把队员分入女高、女低、男高与男低四个声部，判断音域不足时的临时声部调整方案。",
+          "importance": 3,
+          "difficulty": 1,
+          "weight": 7,
+          "minutes": 28,
+          "prereqs": []
+        },
+        {
+          "chapter": "第2章 声部划分与音色融合",
+          "title": "同声与混声的音色差别",
+          "summary": "能说明同声合唱与混声合唱在音色与织体上的差别，判断曲目改编为同声编制后声部关系的适配问题。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5.5,
+          "minutes": 60,
+          "prereqs": [
+            "混声四部的声部划分"
+          ]
+        },
+        {
+          "chapter": "第3章 合唱排练的组织",
+          "title": "排练计划的曲目安排",
+          "summary": "能按难度与体力分配安排一次排练的曲目顺序，判断先合排还是先分排更符合曲目的难点分布。",
+          "importance": 1,
+          "difficulty": 2,
+          "weight": 3.9,
+          "minutes": 48,
+          "prereqs": [
+            "声部音量的平衡原则"
+          ]
+        },
+        {
+          "chapter": "第3章 合唱排练的组织",
+          "title": "分排与合排的排练组织",
+          "summary": "能按声部难点设计分排内容再进入合排，判断合排中反复中断对整体流畅度与队员注意力的损害。",
+          "importance": 1,
+          "difficulty": 2,
+          "weight": 3.2,
+          "minutes": 52,
+          "prereqs": [
+            "排练计划的曲目安排"
+          ]
+        },
+        {
+          "chapter": "第4章 指挥的基本图式",
+          "title": "二拍子的指挥图式",
+          "summary": "能画出二拍子的击拍线与反射线并保持落点稳定，判断图式走形时声部进入不齐的具体表现与成因。",
+          "importance": 2,
+          "difficulty": 1,
+          "weight": 5.5,
+          "minutes": 32,
+          "prereqs": []
+        },
+        {
+          "chapter": "第4章 指挥的基本图式",
+          "title": "三拍子与四拍子的图式",
+          "summary": "能画出三拍子与四拍子的完整图式，说明各拍点方向差异与手腕放松程度对拍点清晰度的作用。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 7.6,
+          "minutes": 90,
+          "prereqs": [
+            "二拍子的指挥图式"
+          ]
+        },
+        {
+          "chapter": "第4章 指挥的基本图式",
+          "title": "六拍子的复合图式",
+          "summary": "能把六拍子按两个三拍子的组合划分，判断快速段落改用二拍子手势时是否损失原有的重音层次。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 3.2,
+          "minutes": 38,
+          "prereqs": [
+            "三拍子与四拍子的图式"
+          ]
+        },
+        {
+          "chapter": "第4章 指挥的基本图式",
+          "title": "预备拍的预示方法",
+          "summary": "能按作品速度与情绪给出预备拍，判断起唱不齐是由预备拍速度不当还是气息准备不足造成的。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 7.3,
+          "minutes": 75,
+          "prereqs": [
+            "六拍子的复合图式"
+          ]
+        },
+        {
+          "chapter": "第5章 起拍收拍与力度处理",
+          "title": "收拍动作的三种手法",
+          "summary": "能按乐句收束的力度与长度选择收拍手势，判断收拍过早或过晚对和声收束与余音处理的影响。",
+          "importance": 2,
+          "difficulty": 1,
+          "weight": 5.8,
+          "minutes": 26,
+          "prereqs": [
+            "预备拍的预示方法"
+          ]
+        },
+        {
+          "chapter": "第5章 起拍收拍与力度处理",
+          "title": "力度层次的手势幅度",
+          "summary": "能用手的高度与幅度区分强弱层次，判断渐强渐弱过程中手势超前于实际音响会造成何种失控。",
+          "importance": 2,
+          "difficulty": 3,
+          "weight": 5.2,
+          "minutes": 100,
+          "prereqs": [
+            "收拍动作的三种手法"
+          ]
+        },
+        {
+          "chapter": "第5章 起拍收拍与力度处理",
+          "title": "速度变化的手势处理",
+          "summary": "能在渐慢与回原速处调整击拍幅度与呼吸提示，判断自由速度处理中合唱队跟随滞后的常见成因与提示办法。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 3.5,
+          "minutes": 30,
+          "prereqs": [
+            "力度层次的手势幅度"
+          ]
+        },
+        {
+          "chapter": "第6章 合唱作品的风格处理",
+          "title": "咬字吐字的统一处理",
+          "summary": "能按声母韵母的归韵要求统一咬字，判断字头不清、归韵不到位与拖腔走音之间的关联，并指出排练时应先纠正的环节。",
+          "importance": 2,
+          "difficulty": 3,
+          "weight": 5.8,
+          "minutes": 110,
+          "prereqs": [
+            "收拍动作的三种手法"
+          ]
+        },
+        {
+          "chapter": "第6章 合唱作品的风格处理",
+          "title": "无伴奏合唱的音准维持",
+          "summary": "能依靠纯律音程关系调整和声音准，判断无伴奏演唱时音准逐段下坠的具体声部原因与补救办法。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 6.9,
+          "minutes": 58,
+          "prereqs": [
+            "混声四部的声部划分"
+          ]
+        },
+        {
+          "chapter": "第7章 合奏与伴奏的配合",
+          "title": "钢琴伴奏与合唱的配合",
+          "summary": "能说明前奏、间奏与尾奏中指挥与伴奏的分工，判断速度给不准时伴奏与合唱脱节发生在哪些环节。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5.5,
+          "minutes": 50,
+          "prereqs": [
+            "无伴奏合唱的音准维持"
+          ]
+        },
+        {
+          "chapter": "第7章 合奏与伴奏的配合",
+          "title": "合奏中声部进入的次序",
+          "summary": "能按谱面标记安排声部依次进入并给出提示，判断进入次序混乱属于手势不清还是排练不足所致。",
+          "importance": 2,
+          "difficulty": 3,
+          "weight": 5.8,
+          "minutes": 85,
+          "prereqs": [
+            "钢琴伴奏与合唱的配合"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "计算机应用技术课程",
+      "points": [
+        {
+          "chapter": "第1章 计算机基础与系统组成",
+          "title": "计算机系统的组成部件",
+          "summary": "能说出运算器、控制器、存储器与输入输出设备的功能，判断某一性能指标主要由哪个部件决定。",
+          "importance": 2,
+          "difficulty": 1,
+          "weight": 5,
+          "minutes": 35,
+          "prereqs": []
+        },
+        {
+          "chapter": "第2章 操作系统与文件管理",
+          "title": "操作系统的资源管理",
+          "summary": "能说明操作系统对处理器、内存与外设的调度方式，判断多任务运行卡顿的常见成因与排查先后顺序。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5.3,
+          "minutes": 55,
+          "prereqs": [
+            "计算机系统的组成部件"
+          ]
+        },
+        {
+          "chapter": "第2章 操作系统与文件管理",
+          "title": "文件与文件夹的组织",
+          "summary": "能按用途建立目录层级并规范命名规则，判断文件散落与重名冲突对检索效率和后续交接的具体影响。",
+          "importance": 3,
+          "difficulty": 1,
+          "weight": 7.4,
+          "minutes": 28,
+          "prereqs": [
+            "计算机系统的组成部件"
+          ]
+        },
+        {
+          "chapter": "第2章 操作系统与文件管理",
+          "title": "文件路径与扩展名的识别",
+          "summary": "能读懂绝对路径与相对路径并识别扩展名，判断扩展名被系统隐藏后误改文件类型带来的风险。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 3.1,
+          "minutes": 32,
+          "prereqs": [
+            "文件与文件夹的组织"
+          ]
+        },
+        {
+          "chapter": "第3章 文字处理与文档排版",
+          "title": "文档样式与格式刷的运用",
+          "summary": "能用样式统一标题与正文格式，判断逐段手工调格式与套用样式在后期修改时的工作量差别。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 7.1,
+          "minutes": 45,
+          "prereqs": [
+            "文件路径与扩展名的识别"
+          ]
+        },
+        {
+          "chapter": "第3章 文字处理与文档排版",
+          "title": "长文档的目录与页码生成",
+          "summary": "能插入自动目录并分节设置页码，判断页码错乱是源于分节符缺失还是起始页码设置不当。",
+          "importance": 1,
+          "difficulty": 2,
+          "weight": 3.7,
+          "minutes": 60,
+          "prereqs": [
+            "文档样式与格式刷的运用"
+          ]
+        },
+        {
+          "chapter": "第3章 文字处理与文档排版",
+          "title": "表格结构的拆分与合并",
+          "summary": "能按内容需要拆分与合并单元格并调整行高列宽，判断表格跨页时重复表头应当如何设置。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5,
+          "minutes": 48,
+          "prereqs": [
+            "文件路径与扩展名的识别"
+          ]
+        },
+        {
+          "chapter": "第4章 电子表格与数据处理",
+          "title": "单元格引用与公式的写法",
+          "summary": "能区分相对引用、绝对引用与混合引用并写出计算式，判断复制公式后结果出错的具体原因。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 7.1,
+          "minutes": 90,
+          "prereqs": [
+            "表格结构的拆分与合并"
+          ]
+        },
+        {
+          "chapter": "第4章 电子表格与数据处理",
+          "title": "排序筛选与数据透视表",
+          "summary": "能对数据排序、筛选并生成透视表汇总，判断透视结果与原始表不一致时应检查的字段与区域设置。",
+          "importance": 2,
+          "difficulty": 3,
+          "weight": 5.7,
+          "minutes": 75,
+          "prereqs": [
+            "单元格引用与公式的写法"
+          ]
+        },
+        {
+          "chapter": "第4章 电子表格与数据处理",
+          "title": "图表类型的选用依据",
+          "summary": "能按数据类型选择柱形图、折线图或饼图，判断图表类型选错造成的趋势误读与结论偏差。",
+          "importance": 2,
+          "difficulty": 3,
+          "weight": 5,
+          "minutes": 100,
+          "prereqs": [
+            "排序筛选与数据透视表"
+          ]
+        },
+        {
+          "chapter": "第5章 演示文稿与多媒体",
+          "title": "演示文稿母版的应用",
+          "summary": "能用母版统一字体、配色与版式，判断逐页手工调整导致风格不一致与后续修改量膨胀的问题。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5.3,
+          "minutes": 52,
+          "prereqs": [
+            "文档样式与格式刷的运用"
+          ]
+        },
+        {
+          "chapter": "第5章 演示文稿与多媒体",
+          "title": "动画与切换的节奏控制",
+          "summary": "能按讲解节奏设置进入动画与切换方式，判断动画过多对听众注意力与放映稳定性的实际影响。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 3.7,
+          "minutes": 38,
+          "prereqs": [
+            "演示文稿母版的应用"
+          ]
+        },
+        {
+          "chapter": "第5章 演示文稿与多媒体",
+          "title": "音视频格式的选择",
+          "summary": "能按用途选择常见音视频格式与码率，判断格式不兼容导致文件无法在播放设备上正常打开的原因。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 3.1,
+          "minutes": 26,
+          "prereqs": [
+            "动画与切换的节奏控制"
+          ]
+        },
+        {
+          "chapter": "第5章 演示文稿与多媒体",
+          "title": "图片分辨率与压缩设置",
+          "summary": "能按输出媒介确定图片像素与压缩比，判断分辨率过高造成的文件过大与放映卡顿之间的关联。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5.3,
+          "minutes": 58,
+          "prereqs": [
+            "音视频格式的选择"
+          ]
+        },
+        {
+          "chapter": "第6章 网络与信息安全",
+          "title": "网络协议与地址配置",
+          "summary": "能说明常用协议的作用并配置本机地址与网关，判断无法上网时应先查物理链路还是先查地址设置。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 7.4,
+          "minutes": 110,
+          "prereqs": [
+            "操作系统的资源管理"
+          ]
+        },
+        {
+          "chapter": "第6章 网络与信息安全",
+          "title": "检索技巧与信息筛选",
+          "summary": "能用关键词组合与限定条件检索资料，判断检索结果可靠性应从来源、时间与引用三方面逐项核对。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 3.1,
+          "minutes": 30,
+          "prereqs": [
+            "图片分辨率与压缩设置"
+          ]
+        },
+        {
+          "chapter": "第6章 网络与信息安全",
+          "title": "密码设置与数据备份",
+          "summary": "能设置强密码并安排本地与云端双重备份，判断勒索类故障中备份策略失效的具体环节与补救顺序。",
+          "importance": 2,
+          "difficulty": 1,
+          "weight": 5.3,
+          "minutes": 35,
+          "prereqs": [
+            "操作系统的资源管理"
+          ]
+        },
+        {
+          "chapter": "第7章 教学资源的数字化制作",
+          "title": "乐谱与音频的数字化",
+          "summary": "能把纸质乐谱扫描为可读文档并转换音频格式，判断扫描分辨率与压缩参数对后续使用效果的影响。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5.7,
+          "minutes": 50,
+          "prereqs": [
+            "音视频格式的选择"
+          ]
+        },
+        {
+          "chapter": "第7章 教学资源的数字化制作",
+          "title": "课件制作的整合流程",
+          "summary": "能按选题、素材、版式与试放的顺序完成课件，判断整合阶段返工较多源于素材规格不统一这一问题。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 6.7,
+          "minutes": 85,
+          "prereqs": [
+            "检索技巧与信息筛选"
+          ]
+        }
+      ]
+    }
+  ]
+}

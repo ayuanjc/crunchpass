@@ -54,8 +54,18 @@ PORT=8080 node server/server.mjs
 
 App 本身**不包含任何第三方平台的协议代码**，只认一个公开的 JSON 格式。外部工具（例如从课堂平台导出本人课表、课件文字和随堂小测）按这个格式导出即可，见 [docs/course-pack.md](docs/course-pack.md)。
 
-## 实验
+## 课表服务（一键读本人课表，可选）
 
+不想手动粘课表，可以自己搭一个只读的课表服务：
+
+```bash
+ROSTER_TOKEN='自己定一个随机串' PORT=8791 node server/roster-service.mjs
+```
+
+然后在应用「设置 → 课表服务」里填地址与口令，新建课程页就会出现「读取我的课表」。
+接口契约、nginx 反代、从已有采集结果生成数据文件的做法见 [docs/roster-service.md](docs/roster-service.md)。
+
+## 实验
 ```bash
 npm run experiment   # 排期算法仿真对比，结果写入 docs/实验一_排期仿真结果.md
 ```

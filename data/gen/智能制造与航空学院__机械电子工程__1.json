@@ -1,0 +1,845 @@
+{
+  "college": "智能制造与航空学院",
+  "major": "机械电子工程",
+  "batch": 1,
+  "courses": [
+    {
+      "name": "机械制图",
+      "points": [
+        {
+          "chapter": "第1章 制图基本知识与技能",
+          "title": "图纸幅面与比例的选用规定",
+          "summary": "能按国家标准选定图幅与绘图比例，判断放大与缩小比例的使用场合，说明图线线型与线宽的选择依据。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 4,
+          "minutes": 25,
+          "prereqs": []
+        },
+        {
+          "chapter": "第1章 制图基本知识与技能",
+          "title": "尺寸标注的四要素与常见错误",
+          "summary": "能写出尺寸界线、尺寸线、尺寸数字与符号的标注要求，找出图中漏标、重复标注和尺寸矛盾的位置并改正。",
+          "importance": 2,
+          "difficulty": 1,
+          "weight": 6,
+          "minutes": 30,
+          "prereqs": [
+            "图纸幅面与比例的选用规定"
+          ]
+        },
+        {
+          "chapter": "第2章 投影基础与三视图",
+          "title": "正投影法基本性质与视图对应",
+          "summary": "能说明正投影的实形性、积聚性与类似性，判断机件各表面对应哪个视图，解释视图之间必须保持对应关系的原因。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5,
+          "minutes": 45,
+          "prereqs": []
+        },
+        {
+          "chapter": "第2章 投影基础与三视图",
+          "title": "三视图的投影规律与作图",
+          "summary": "能按长对正、高平齐、宽相等的规律由立体图画三视图，判断视图上多余或遗漏的图线，说明三等关系的适用前提。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 7,
+          "minutes": 50,
+          "prereqs": [
+            "正投影法基本性质与视图对应"
+          ]
+        },
+        {
+          "chapter": "第3章 点线面的投影",
+          "title": "点的三面投影与坐标关系",
+          "summary": "能由点的坐标作出三面投影，判断点的空间位置与所属象限，说明投影连线垂直于投影轴的原因及重影点的处理。",
+          "importance": 2,
+          "difficulty": 1,
+          "weight": 4,
+          "minutes": 30,
+          "prereqs": []
+        },
+        {
+          "chapter": "第3章 点线面的投影",
+          "title": "直线的投影与倾角判断",
+          "summary": "能判别直线对三个投影面的位置，画出投影并求实长与倾角，判断直线上的点是否属于该直线及两直线的相对位置。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 4,
+          "minutes": 40,
+          "prereqs": [
+            "点的三面投影与坐标关系"
+          ]
+        },
+        {
+          "chapter": "第3章 点线面的投影",
+          "title": "平面的投影与可见性判别",
+          "summary": "能识别投影面平行面、垂直面与一般位置平面，作出平面上的点和线，判断平面对投影面的倾斜情况及投影的可见性。",
+          "importance": 1,
+          "difficulty": 3,
+          "weight": 3,
+          "minutes": 60,
+          "prereqs": [
+            "直线的投影与倾角判断"
+          ]
+        },
+        {
+          "chapter": "第4章 立体及其表面交线",
+          "title": "平面立体截交线的求作",
+          "summary": "能用棱线法或棱面法求棱柱、棱锥被平面切割后的截交线，判断截断面的实形，补全被切立体的三面投影。",
+          "importance": 2,
+          "difficulty": 3,
+          "weight": 7,
+          "minutes": 80,
+          "prereqs": [
+            "平面的投影与可见性判别"
+          ]
+        },
+        {
+          "chapter": "第4章 立体及其表面交线",
+          "title": "回转体相贯线的近似画法",
+          "summary": "能判断两回转体相贯线的空间形状与投影特点，用辅助平面法求作相贯线，说明特殊点与一般点的取点顺序。",
+          "importance": 1,
+          "difficulty": 3,
+          "weight": 4,
+          "minutes": 90,
+          "prereqs": [
+            "平面立体截交线的求作"
+          ]
+        },
+        {
+          "chapter": "第5章 组合体",
+          "title": "组合体的形体分析与画图",
+          "summary": "能把组合体分解为若干基本体并判断表面连接关系，按形体分析顺序画出三视图，合理选定主视图的投射方向。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 8,
+          "minutes": 50,
+          "prereqs": [
+            "三视图的投影规律与作图"
+          ]
+        },
+        {
+          "chapter": "第5章 组合体",
+          "title": "组合体尺寸标注的完整性",
+          "summary": "能区分定形尺寸、定位尺寸与总体尺寸，找出重复或遗漏的尺寸，按形体分析法补全尺寸并避免出现封闭尺寸链。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 6,
+          "minutes": 45,
+          "prereqs": [
+            "组合体的形体分析与画图"
+          ]
+        },
+        {
+          "chapter": "第5章 组合体",
+          "title": "读组合体视图的形体分析法",
+          "summary": "能由两视图补画第三视图，用形体分析和线面分析判断各部分形状与相对位置，说明读图时如何排除假想轮廓线。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 9,
+          "minutes": 70,
+          "prereqs": [
+            "组合体的形体分析与画图"
+          ]
+        },
+        {
+          "chapter": "第6章 机件的常用表达方法",
+          "title": "剖视图的种类与画法规定",
+          "summary": "能判断全剖、半剖与局部剖的适用场合，按国标要求画出剖切符号与剖面线，说明剖视图中按不剖处理的结构。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 8,
+          "minutes": 55,
+          "prereqs": []
+        },
+        {
+          "chapter": "第6章 机件的常用表达方法",
+          "title": "断面图的分类与省略画法",
+          "summary": "能区分移出断面与重合断面的画法差别，判断断面图的配置位置与标注省略条件，正确表达肋板和轮辐的断面。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 4,
+          "minutes": 40,
+          "prereqs": [
+            "剖视图的种类与画法规定"
+          ]
+        },
+        {
+          "chapter": "第7章 标准件与常用件",
+          "title": "螺纹的规定画法与标注",
+          "summary": "能按国标画出外螺纹、内螺纹与螺纹连接的视图，判断螺纹的旋向、线数与公差带代号，读懂螺纹标记的组成。",
+          "importance": 2,
+          "difficulty": 1,
+          "weight": 5,
+          "minutes": 25,
+          "prereqs": []
+        },
+        {
+          "chapter": "第8章 零件图",
+          "title": "零件图的视图选择与工艺结构",
+          "summary": "能根据零件的结构特点选择主视图与其它视图，判断铸造圆角、倒角与退刀槽的表达方式，说明工艺结构的作用。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 6,
+          "minutes": 60,
+          "prereqs": [
+            "组合体尺寸标注的完整性"
+          ]
+        },
+        {
+          "chapter": "第8章 零件图",
+          "title": "表面粗糙度与公差配合识读",
+          "summary": "能读懂表面粗糙度代号的含义与标注位置，判断配合的基准制与配合性质，说明极限偏差与公差带图之间的对应关系。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 7,
+          "minutes": 85,
+          "prereqs": []
+        },
+        {
+          "chapter": "第9章 装配图",
+          "title": "装配图的序号与明细栏识读",
+          "summary": "能按装配图的序号查找零件并读懂明细栏，判断装配图中的配合尺寸与安装尺寸，说明拆卸画法与简化画法的用法。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 3,
+          "minutes": 20,
+          "prereqs": [
+            "零件图的视图选择与工艺结构"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "机械设计基础",
+      "points": [
+        {
+          "chapter": "第1章 机械设计概论",
+          "title": "机械零件的失效形式与设计准则",
+          "summary": "能列举断裂、塑性变形、磨损与疲劳等失效形式，判断具体零件应满足的强度、刚度与寿命准则。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 4,
+          "minutes": 25,
+          "prereqs": []
+        },
+        {
+          "chapter": "第2章 平面机构的运动简图与自由度",
+          "title": "运动副的分类与约束数判断",
+          "summary": "能区分低副与高副并判断各自引入的约束数，把实际机构抽象为运动简图，标出构件与运动副的符号。",
+          "importance": 2,
+          "difficulty": 1,
+          "weight": 5,
+          "minutes": 30,
+          "prereqs": []
+        },
+        {
+          "chapter": "第2章 平面机构的运动简图与自由度",
+          "title": "平面机构自由度的计算与虚约束",
+          "summary": "能写出平面机构自由度公式并计算，识别复合铰链、局部自由度与虚约束，判断机构是否具有确定运动。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 7,
+          "minutes": 80,
+          "prereqs": [
+            "运动副的分类与约束数判断"
+          ]
+        },
+        {
+          "chapter": "第3章 平面连杆机构",
+          "title": "铰链四杆机构曲柄存在条件",
+          "summary": "能根据各杆长度判断机构类型，写出曲柄存在的条件，说明机架选择对机构运动形式的影响并举例。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 7,
+          "minutes": 50,
+          "prereqs": [
+            "平面机构自由度的计算与虚约束"
+          ]
+        },
+        {
+          "chapter": "第3章 平面连杆机构",
+          "title": "四杆机构的急回特性与行程速比",
+          "summary": "能由极位夹角判断机构有无急回特性，计算行程速比系数，说明急回特性在往复工作机械中的作用。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5,
+          "minutes": 50,
+          "prereqs": [
+            "铰链四杆机构曲柄存在条件"
+          ]
+        },
+        {
+          "chapter": "第3章 平面连杆机构",
+          "title": "压力角与死点位置的判断",
+          "summary": "能画出机构传动角与压力角并判断传力性能，找出死点位置，说明克服死点的常用措施与适用场合。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 4,
+          "minutes": 45,
+          "prereqs": [
+            "铰链四杆机构曲柄存在条件"
+          ]
+        },
+        {
+          "chapter": "第4章 凸轮机构",
+          "title": "凸轮从动件常用运动规律",
+          "summary": "能比较等速、等加速等减速与简谐运动规律的位移线图，判断刚性冲击与柔性冲击出现的位置。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 4,
+          "minutes": 30,
+          "prereqs": []
+        },
+        {
+          "chapter": "第4章 凸轮机构",
+          "title": "凸轮轮廓曲线的反转法设计",
+          "summary": "能用反转法原理作出盘形凸轮的轮廓，确定基圆半径与滚子半径，判断轮廓是否出现失真现象。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 4,
+          "minutes": 60,
+          "prereqs": [
+            "凸轮从动件常用运动规律"
+          ]
+        },
+        {
+          "chapter": "第5章 齿轮机构",
+          "title": "渐开线齿轮的啮合基本定律",
+          "summary": "能说明渐开线的性质与定传动比条件，判断一对齿轮能否正确啮合，解释中心距可分性的来源。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 6,
+          "minutes": 70,
+          "prereqs": []
+        },
+        {
+          "chapter": "第5章 齿轮机构",
+          "title": "标准直齿圆柱齿轮的参数计算",
+          "summary": "能由模数、齿数与压力角计算分度圆、齿顶圆与齿根圆尺寸，判断一对齿轮的标准中心距。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 8,
+          "minutes": 90,
+          "prereqs": [
+            "渐开线齿轮的啮合基本定律"
+          ]
+        },
+        {
+          "chapter": "第5章 齿轮机构",
+          "title": "齿轮传动的失效形式与设计准则",
+          "summary": "能识别轮齿折断、点蚀、胶合与磨损的形貌，判断闭式与开式传动的主要失效，选择相应的设计准则。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5,
+          "minutes": 55,
+          "prereqs": [
+            "标准直齿圆柱齿轮的参数计算"
+          ]
+        },
+        {
+          "chapter": "第6章 轮系",
+          "title": "定轴轮系传动比的计算",
+          "summary": "能判断轮系的类型并写出传动比表达式，确定末轮转向，处理惰轮与圆锥齿轮传动中的方向问题。",
+          "importance": 2,
+          "difficulty": 1,
+          "weight": 6,
+          "minutes": 30,
+          "prereqs": []
+        },
+        {
+          "chapter": "第6章 轮系",
+          "title": "周转轮系传动比的转化机构法",
+          "summary": "能判断周转轮系的组成与自由度，用转化机构法列式求解传动比，确定各构件转向与行星架转速。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 8,
+          "minutes": 85,
+          "prereqs": [
+            "定轴轮系传动比的计算"
+          ]
+        },
+        {
+          "chapter": "第7章 连接",
+          "title": "螺纹连接的预紧与防松措施",
+          "summary": "能说明预紧的目的与控制方法，判断摩擦防松、机械防松与永久防松的适用场合，识别松脱的原因。",
+          "importance": 2,
+          "difficulty": 1,
+          "weight": 4,
+          "minutes": 25,
+          "prereqs": []
+        },
+        {
+          "chapter": "第8章 带传动与链传动",
+          "title": "带传动的弹性滑动与打滑区别",
+          "summary": "能说明弹性滑动产生的原因与后果，判断打滑发生的条件，解释二者对传动比与效率的不同影响。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 6,
+          "minutes": 50,
+          "prereqs": []
+        },
+        {
+          "chapter": "第9章 轴与轴承",
+          "title": "轴的结构设计与轴向定位",
+          "summary": "能按轴上零件的装拆顺序确定各轴段直径与长度，选择轴向定位方式，判断轴肩高度与圆角半径是否合理。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 6,
+          "minutes": 60,
+          "prereqs": [
+            "齿轮传动的失效形式与设计准则"
+          ]
+        },
+        {
+          "chapter": "第9章 轴与轴承",
+          "title": "滚动轴承的代号与寿命校核",
+          "summary": "能读懂轴承代号中的类型、尺寸系列与内径，判断轴承的受力类型，按当量动载荷校核寿命。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 7,
+          "minutes": 80,
+          "prereqs": [
+            "轴的结构设计与轴向定位"
+          ]
+        },
+        {
+          "chapter": "第10章 机械传动系统设计",
+          "title": "传动方案的类型选择与布置",
+          "summary": "能比较带、链、齿轮传动的性能并安排传动顺序，判断多级传动的合理布置，说明方案选择的影响因素。",
+          "importance": 1,
+          "difficulty": 2,
+          "weight": 4,
+          "minutes": 55,
+          "prereqs": [
+            "带传动的弹性滑动与打滑区别"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "电工技术",
+      "points": [
+        {
+          "chapter": "第1章 电路的基本概念与定律",
+          "title": "电路模型与参考方向的设定",
+          "summary": "能把实际元件抽象为理想电路元件，正确设定电压电流的参考方向，判断计算结果正负号的实际含义。",
+          "importance": 2,
+          "difficulty": 1,
+          "weight": 4,
+          "minutes": 25,
+          "prereqs": []
+        },
+        {
+          "chapter": "第1章 电路的基本概念与定律",
+          "title": "基尔霍夫定律的列写与应用",
+          "summary": "能对节点写电流方程、对回路写电压方程，判断方程个数是否独立，用定律求解多支路电路。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 6,
+          "minutes": 55,
+          "prereqs": [
+            "电路模型与参考方向的设定"
+          ]
+        },
+        {
+          "chapter": "第1章 电路的基本概念与定律",
+          "title": "理想电源的等效变换方法",
+          "summary": "能完成电压源与电流源的等效互换，判断变换前后外部电路是否等效，处理含受控源的等效问题。",
+          "importance": 1,
+          "difficulty": 2,
+          "weight": 4,
+          "minutes": 50,
+          "prereqs": [
+            "电路模型与参考方向的设定"
+          ]
+        },
+        {
+          "chapter": "第2章 电路的分析方法",
+          "title": "支路电流法与节点电压法",
+          "summary": "能按支路数设定未知电流并列方程组，选择合适的分析方法，判断节点电压法在含理想电压源时的处理方式。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 6,
+          "minutes": 50,
+          "prereqs": [
+            "基尔霍夫定律的列写与应用"
+          ]
+        },
+        {
+          "chapter": "第2章 电路的分析方法",
+          "title": "叠加定理与戴维南定理",
+          "summary": "能用叠加定理分解多电源电路，求戴维南等效参数并化简为等效电路，说明两个定理的适用条件。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 7,
+          "minutes": 80,
+          "prereqs": [
+            "基尔霍夫定律的列写与应用"
+          ]
+        },
+        {
+          "chapter": "第2章 电路的分析方法",
+          "title": "最大功率传输条件的求解",
+          "summary": "能求出含源二端网络的等效内阻，判断负载获得最大功率的条件，说明此时传输效率不高的原因。",
+          "importance": 1,
+          "difficulty": 3,
+          "weight": 4,
+          "minutes": 60,
+          "prereqs": [
+            "叠加定理与戴维南定理"
+          ]
+        },
+        {
+          "chapter": "第3章 正弦交流电路",
+          "title": "正弦量的相量表示与三要素",
+          "summary": "能把正弦量写成相量形式并画出相量图，判断幅值、角频率与初相位的关系，完成同频正弦量的加减。",
+          "importance": 3,
+          "difficulty": 1,
+          "weight": 7,
+          "minutes": 30,
+          "prereqs": []
+        },
+        {
+          "chapter": "第3章 正弦交流电路",
+          "title": "单一参数电路的伏安关系",
+          "summary": "能写出电阻、电感、电容元件的相量伏安关系，判断电压与电流的相位差，说明感抗与容抗随频率的变化。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5,
+          "minutes": 45,
+          "prereqs": [
+            "正弦量的相量表示与三要素"
+          ]
+        },
+        {
+          "chapter": "第3章 正弦交流电路",
+          "title": "RLC串联电路的阻抗与谐振",
+          "summary": "能由相量法求串联电路的阻抗与电流，判断电路呈感性、容性还是阻性，确定谐振条件与谐振时的特征。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 7,
+          "minutes": 90,
+          "prereqs": [
+            "单一参数电路的伏安关系"
+          ]
+        },
+        {
+          "chapter": "第3章 正弦交流电路",
+          "title": "交流电路的功率与功率因数提高",
+          "summary": "能区分有功、无功与视在功率，计算功率因数，说明并联电容提高功率因数的原理与容量选择。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5,
+          "minutes": 50,
+          "prereqs": [
+            "RLC串联电路的阻抗与谐振"
+          ]
+        },
+        {
+          "chapter": "第4章 三相电路",
+          "title": "三相电源的星三角连接",
+          "summary": "能画出三相电源的星形与三角形连接，判断线电压与相电压的关系，说明三相四线制中中性线的作用。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 4,
+          "minutes": 25,
+          "prereqs": []
+        },
+        {
+          "chapter": "第4章 三相电路",
+          "title": "三相负载的功率与中性线作用",
+          "summary": "能计算对称与不对称负载的相电流，判断中性线断开后的后果，写出三相有功功率的计算式。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 6,
+          "minutes": 60,
+          "prereqs": [
+            "三相电源的星三角连接"
+          ]
+        },
+        {
+          "chapter": "第5章 电路的暂态分析",
+          "title": "换路定则与初始值的确定",
+          "summary": "能用电感电流与电容电压不跃变的定则求初始值，画出等效电路，判断换路前后各元件电压电流的变化。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 5,
+          "minutes": 70,
+          "prereqs": []
+        },
+        {
+          "chapter": "第5章 电路的暂态分析",
+          "title": "一阶电路三要素法的应用",
+          "summary": "能确定初始值、稳态值与时间常数并写出响应表达式，画出响应曲线，判断充电与放电过程的区别。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 6,
+          "minutes": 50,
+          "prereqs": [
+            "换路定则与初始值的确定"
+          ]
+        },
+        {
+          "chapter": "第6章 磁路与铁心线圈",
+          "title": "变压器的变比与阻抗变换",
+          "summary": "能由额定值判断变比关系，计算副边电压与电流，说明阻抗折算的方法与同名端的判断依据。",
+          "importance": 2,
+          "difficulty": 1,
+          "weight": 4,
+          "minutes": 25,
+          "prereqs": []
+        },
+        {
+          "chapter": "第7章 交流电动机",
+          "title": "三相异步电动机的转矩与机械特性",
+          "summary": "能说明旋转磁场的产生与转差率的意义，画出机械特性曲线，判断负载变化时工作点的移动方向。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 10,
+          "minutes": 85,
+          "prereqs": []
+        },
+        {
+          "chapter": "第8章 继电接触器控制系统",
+          "title": "继电接触器控制的自锁与互锁",
+          "summary": "能读懂点动、自锁与正反转控制线路，判断自锁触点与互锁触点的作用，分析线路中的保护环节。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 7,
+          "minutes": 55,
+          "prereqs": []
+        },
+        {
+          "chapter": "第9章 供电与安全用电",
+          "title": "触电防护与接地保护方式",
+          "summary": "能区分保护接地与保护接零的适用系统，判断漏电保护器的作用范围，说明安全电压与绝缘防护的措施。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 3,
+          "minutes": 20,
+          "prereqs": []
+        }
+      ]
+    },
+    {
+      "name": "电子技术基础",
+      "points": [
+        {
+          "chapter": "第1章 半导体器件基础",
+          "title": "PN结的单向导电性与伏安特性",
+          "summary": "能说明PN结形成的扩散与漂移过程，判断正向导通与反向截止的条件，读懂二极管伏安特性的分段近似。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 4,
+          "minutes": 25,
+          "prereqs": []
+        },
+        {
+          "chapter": "第1章 半导体器件基础",
+          "title": "晶体管的电流放大与三种工作状态",
+          "summary": "能判断晶体管处于放大、饱和还是截止状态，写出各极电流关系，说明发射结与集电结的偏置条件。",
+          "importance": 3,
+          "difficulty": 1,
+          "weight": 8,
+          "minutes": 30,
+          "prereqs": []
+        },
+        {
+          "chapter": "第2章 基本放大电路",
+          "title": "共射放大电路的静态工作点",
+          "summary": "能画出直流通路并估算静态工作点，判断工作点偏离合适位置时的失真类型，说明基极偏置电阻的作用。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 6,
+          "minutes": 55,
+          "prereqs": [
+            "晶体管的电流放大与三种工作状态"
+          ]
+        },
+        {
+          "chapter": "第2章 基本放大电路",
+          "title": "微变等效电路法的动态分析",
+          "summary": "能画出微变等效电路并求电压放大倍数、输入电阻与输出电阻，判断负载电阻对放大倍数的影响。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 8,
+          "minutes": 85,
+          "prereqs": [
+            "共射放大电路的静态工作点"
+          ]
+        },
+        {
+          "chapter": "第2章 基本放大电路",
+          "title": "分压式偏置电路的稳定原理",
+          "summary": "能说明分压式偏置稳定静态工作点的过程，判断旁路电容对交流通路的影响，分析温度变化时的补偿作用。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 4,
+          "minutes": 50,
+          "prereqs": [
+            "共射放大电路的静态工作点"
+          ]
+        },
+        {
+          "chapter": "第3章 集成运算放大器",
+          "title": "理想运放的两条基本分析依据",
+          "summary": "能根据虚短与虚断列写节点方程，判断电路是否工作在线性区，说明虚短成立的前提条件。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 6,
+          "minutes": 55,
+          "prereqs": []
+        },
+        {
+          "chapter": "第3章 集成运算放大器",
+          "title": "比例与加减运算电路的推导",
+          "summary": "能推导反相、同相比例电路及加减运算电路的输出表达式，判断各电阻取值对运算关系的影响。",
+          "importance": 2,
+          "difficulty": 3,
+          "weight": 5,
+          "minutes": 70,
+          "prereqs": [
+            "理想运放的两条基本分析依据"
+          ]
+        },
+        {
+          "chapter": "第3章 集成运算放大器",
+          "title": "电压比较器的阈值与输出波形",
+          "summary": "能求出比较器的门限电压并画出传输特性，判断输入信号变化时输出波形的翻转时刻与输出幅值。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 4,
+          "minutes": 50,
+          "prereqs": [
+            "理想运放的两条基本分析依据"
+          ]
+        },
+        {
+          "chapter": "第4章 反馈与振荡电路",
+          "title": "反馈类型的判别方法",
+          "summary": "能按反馈支路的连接点判断电压反馈与电流反馈、串联与并联反馈，并确定反馈极性的正负。",
+          "importance": 3,
+          "difficulty": 1,
+          "weight": 6,
+          "minutes": 25,
+          "prereqs": []
+        },
+        {
+          "chapter": "第4章 反馈与振荡电路",
+          "title": "负反馈对放大性能的影响",
+          "summary": "能判断负反馈对放大倍数、输入输出电阻与通频带的影响方向，说明深度负反馈下闭环增益的估算方法。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 4,
+          "minutes": 55,
+          "prereqs": [
+            "反馈类型的判别方法"
+          ]
+        },
+        {
+          "chapter": "第5章 直流稳压电源",
+          "title": "整流滤波电路的参数估算",
+          "summary": "能分析单相桥式整流与电容滤波的工作过程，判断二极管承受的最高反向电压，估算输出直流电压。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 3,
+          "minutes": 25,
+          "prereqs": []
+        },
+        {
+          "chapter": "第5章 直流稳压电源",
+          "title": "串联型稳压电路的工作原理",
+          "summary": "能说出取样、基准、比较放大与调整四个环节的作用，判断输出电压波动时电路的自动调整过程。",
+          "importance": 2,
+          "difficulty": 3,
+          "weight": 5,
+          "minutes": 60,
+          "prereqs": [
+            "整流滤波电路的参数估算"
+          ]
+        },
+        {
+          "chapter": "第6章 数字逻辑基础",
+          "title": "逻辑代数的基本定律与化简",
+          "summary": "能运用交换、结合、分配与摩根定律化简逻辑表达式，判断化简结果是否最简，写出反演规则。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 6,
+          "minutes": 60,
+          "prereqs": []
+        },
+        {
+          "chapter": "第6章 数字逻辑基础",
+          "title": "卡诺图化简与无关项处理",
+          "summary": "能由真值表填写卡诺图并圈组化简，判断约束项与任意项的取舍，说明圈组原则与竞争冒险现象。",
+          "importance": 2,
+          "difficulty": 3,
+          "weight": 5,
+          "minutes": 75,
+          "prereqs": [
+            "逻辑代数的基本定律与化简"
+          ]
+        },
+        {
+          "chapter": "第7章 组合逻辑电路",
+          "title": "组合逻辑电路的分析与设计",
+          "summary": "能由逻辑图写出表达式并列出真值表，判断电路功能，按设计要求选择器件完成逻辑设计。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 7,
+          "minutes": 80,
+          "prereqs": [
+            "卡诺图化简与无关项处理"
+          ]
+        },
+        {
+          "chapter": "第7章 组合逻辑电路",
+          "title": "译码器与数据选择器的应用",
+          "summary": "能用译码器和数据选择器实现组合逻辑函数，判断使能端的作用，说明多片级联扩展的方法与地址分配。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5,
+          "minutes": 55,
+          "prereqs": [
+            "组合逻辑电路的分析与设计"
+          ]
+        },
+        {
+          "chapter": "第8章 触发器与时序逻辑电路",
+          "title": "触发器的逻辑功能与转换",
+          "summary": "能写出基本RS、JK、D触发器的特性方程，判断触发方式与现态次态关系，完成不同类型间的转换。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 6,
+          "minutes": 50,
+          "prereqs": []
+        },
+        {
+          "chapter": "第8章 触发器与时序逻辑电路",
+          "title": "寄存器与计数器的功能分析",
+          "summary": "能分析移位寄存器与同步计数器的状态转换，画出时序图，判断计数器的模值与能否自启动。",
+          "importance": 1,
+          "difficulty": 2,
+          "weight": 4,
+          "minutes": 50,
+          "prereqs": [
+            "触发器的逻辑功能与转换"
+          ]
+        },
+        {
+          "chapter": "第9章 脉冲波形的产生与变换",
+          "title": "555定时器的三种基本应用",
+          "summary": "能由内部结构判断比较器与放电管的工作状态，分析单稳、多谐与施密特电路的输出波形。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 4,
+          "minutes": 20,
+          "prereqs": []
+        }
+      ]
+    }
+  ]
+}

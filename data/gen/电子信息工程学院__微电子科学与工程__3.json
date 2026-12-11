@@ -1,0 +1,823 @@
+{
+  "college": "电子信息工程学院",
+  "major": "微电子科学与工程",
+  "batch": 3,
+  "courses": [
+    {
+      "name": "数字集成电路设计基础",
+      "points": [
+        {
+          "chapter": "第1章 数字集成电路的设计流程",
+          "title": "抽象层次与自顶向下的设计流程",
+          "summary": "能说明从系统级到版图级的抽象层次划分，描述自顶向下设计中规格定义、综合与验证各阶段的任务。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 3.5,
+          "minutes": 30,
+          "prereqs": []
+        },
+        {
+          "chapter": "第1章 数字集成电路的设计流程",
+          "title": "面积速度功耗的指标折中",
+          "summary": "能说明面积、速度与功耗三类指标之间的相互制约，判断工艺升级与结构改进分别对指标的影响。",
+          "importance": 1,
+          "difficulty": 2,
+          "weight": 4,
+          "minutes": 45,
+          "prereqs": [
+            "抽象层次与自顶向下的设计流程"
+          ]
+        },
+        {
+          "chapter": "第2章 CMOS反相器的工作特性",
+          "title": "反相器的电压传输特性与开关阈值",
+          "summary": "能画出反相器的电压传输特性曲线，标出开关阈值与噪声容限并判断晶体管尺寸比对曲线的影响。",
+          "importance": 2,
+          "difficulty": 1,
+          "weight": 5.5,
+          "minutes": 40,
+          "prereqs": [
+            "面积速度功耗的指标折中"
+          ]
+        },
+        {
+          "chapter": "第2章 CMOS反相器的工作特性",
+          "title": "噪声容限的计算与判据",
+          "summary": "能由电压传输特性读出高低电平的容限边界，判断级联电路抗干扰能力与电源电压下降之间的关系。",
+          "importance": 2,
+          "difficulty": 1,
+          "weight": 5,
+          "minutes": 40,
+          "prereqs": [
+            "反相器的电压传输特性与开关阈值"
+          ]
+        },
+        {
+          "chapter": "第3章 CMOS反相器的延时设计",
+          "title": "传播延时与等效电阻模型",
+          "summary": "能用等效电阻与负载电容估算传播延时，说明增大晶体管宽度后延时与自载效应同时变化的原因。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 6.5,
+          "minutes": 75,
+          "prereqs": [
+            "噪声容限的计算与判据"
+          ]
+        },
+        {
+          "chapter": "第3章 CMOS反相器的延时设计",
+          "title": "反相器链的尺寸优化",
+          "summary": "能说明级数增加时总延时先降后升的原因，判断给定负载电容下最优级数与每级放大倍数的选取。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5.5,
+          "minutes": 70,
+          "prereqs": [
+            "传播延时与等效电阻模型"
+          ]
+        },
+        {
+          "chapter": "第4章 静态组合逻辑门的设计",
+          "title": "互补CMOS门的上拉与下拉网络",
+          "summary": "能由逻辑函数画出互补CMOS门的上拉与下拉网络，判断晶体管串联数目对等效电阻与延时的影响。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 7,
+          "minutes": 80,
+          "prereqs": [
+            "反相器链的尺寸优化"
+          ]
+        },
+        {
+          "chapter": "第4章 静态组合逻辑门的设计",
+          "title": "复合逻辑门的实现方式",
+          "summary": "能把给定逻辑式化为适合CMOS实现的形式，说明某些逻辑用复合门实现更省面积与延时的原因。",
+          "importance": 3,
+          "difficulty": 1,
+          "weight": 6,
+          "minutes": 40,
+          "prereqs": [
+            "互补CMOS门的上拉与下拉网络"
+          ]
+        },
+        {
+          "chapter": "第4章 静态组合逻辑门的设计",
+          "title": "关键路径与逻辑重构",
+          "summary": "能说明逻辑重构、输入排序与尺寸调整对延时的不同作用，判断关键路径优化时应优先改动的位置。",
+          "importance": 1,
+          "difficulty": 2,
+          "weight": 5,
+          "minutes": 65,
+          "prereqs": [
+            "复合逻辑门的实现方式"
+          ]
+        },
+        {
+          "chapter": "第5章 传输门与动态逻辑电路",
+          "title": "传输门与三态门的应用",
+          "summary": "能说明传输门导通电阻与电荷共享带来的问题，判断三态总线与多路选择电路适用的场合并给出接法。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 4.5,
+          "minutes": 40,
+          "prereqs": [
+            "关键路径与逻辑重构"
+          ]
+        },
+        {
+          "chapter": "第5章 传输门与动态逻辑电路",
+          "title": "动态逻辑的预充与求值",
+          "summary": "能说明动态门预充与求值两相的工作过程，判断电荷泄漏和电荷分享造成的逻辑失效及相应的对策。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5.5,
+          "minutes": 65,
+          "prereqs": [
+            "传输门与三态门的应用"
+          ]
+        },
+        {
+          "chapter": "第6章 时序逻辑与时钟策略",
+          "title": "建立时间与保持时间的含义",
+          "summary": "能说明建立时间、保持时间与传输延时的物理含义，判断时钟偏移超出允许范围时数据捕获失败的原因。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 7,
+          "minutes": 75,
+          "prereqs": [
+            "动态逻辑的预充与求值"
+          ]
+        },
+        {
+          "chapter": "第6章 时序逻辑与时钟策略",
+          "title": "时钟偏移与时钟树设计",
+          "summary": "能比较单相时钟与多相时钟的差别，说明时钟树偏斜、时钟功耗对同步系统最高工作频率的制约。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5.5,
+          "minutes": 70,
+          "prereqs": [
+            "建立时间与保持时间的含义"
+          ]
+        },
+        {
+          "chapter": "第7章 互连线寄生与信号完整性",
+          "title": "互连线的电阻电容与延时",
+          "summary": "能说明互连线分布电阻电容造成延时增加与串扰的机理，判断线宽缩小后互连延时在总延时中的占比。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5.5,
+          "minutes": 55,
+          "prereqs": [
+            "时钟偏移与时钟树设计"
+          ]
+        },
+        {
+          "chapter": "第8章 功耗分析与低功耗设计",
+          "title": "动态功耗与短路功耗的构成",
+          "summary": "能写出动态功耗与翻转率、负载电容、电源电压的关系，说明降低电源电压对功耗与速度的双重影响。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 8,
+          "minutes": 85,
+          "prereqs": [
+            "互连线的电阻电容与延时"
+          ]
+        },
+        {
+          "chapter": "第9章 存储器阵列与外围电路",
+          "title": "六管SRAM单元的读写过程",
+          "summary": "能画出六管SRAM单元的读写通路，说明位线与字线在读写时的作用并判断单元保持稳定的条件。",
+          "importance": 1,
+          "difficulty": 2,
+          "weight": 4.5,
+          "minutes": 65,
+          "prereqs": [
+            "动态功耗与短路功耗的构成"
+          ]
+        },
+        {
+          "chapter": "第10章 时序收敛与可测性设计",
+          "title": "静态时序分析与违例修复",
+          "summary": "能说明静态时序分析中路径起点、终点与约束的确定方法，判断违例来源于逻辑深度还是布线延迟。",
+          "importance": 2,
+          "difficulty": 3,
+          "weight": 6,
+          "minutes": 80,
+          "prereqs": [
+            "六管SRAM单元的读写过程"
+          ]
+        },
+        {
+          "chapter": "第10章 时序收敛与可测性设计",
+          "title": "扫描链与故障覆盖率",
+          "summary": "能说明扫描插入如何提高电路的可控性与可观测性，判断故障覆盖率提高时测试时间与面积付出的代价。",
+          "importance": 2,
+          "difficulty": 1,
+          "weight": 5.5,
+          "minutes": 40,
+          "prereqs": [
+            "静态时序分析与违例修复"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "集成电路设计与EDA工具实践",
+      "points": [
+        {
+          "chapter": "第1章 Linux工作环境与工具链配置",
+          "title": "命令行操作与批处理脚本",
+          "summary": "能在命令行完成文件管理与文本编辑，用脚本批量调用仿真工具并整理输出，判断路径与权限报错的原因。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 5,
+          "minutes": 35,
+          "prereqs": []
+        },
+        {
+          "chapter": "第1章 Linux工作环境与工具链配置",
+          "title": "工艺设计套件的组成与用途",
+          "summary": "能说明套件中模型文件、符号库与设计规则文件的用途，判断仿真模型与工艺角设置不匹配时出现的现象。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 4,
+          "minutes": 40,
+          "prereqs": [
+            "命令行操作与批处理脚本"
+          ]
+        },
+        {
+          "chapter": "第2章 电路仿真工具的使用",
+          "title": "网表结构与仿真激励描述",
+          "summary": "能写出含器件实例、电源与信号源的网表，正确设置直流、交流与瞬态分析语句并排查语法错误。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 6.5,
+          "minutes": 60,
+          "prereqs": [
+            "工艺设计套件的组成与用途"
+          ]
+        },
+        {
+          "chapter": "第2章 电路仿真工具的使用",
+          "title": "直流扫描与工作点分析",
+          "summary": "能设置直流扫描与工作点分析，从输出文件读取静态工作点与器件参数，判断电路偏置是否合理。",
+          "importance": 2,
+          "difficulty": 1,
+          "weight": 6,
+          "minutes": 40,
+          "prereqs": [
+            "网表结构与仿真激励描述"
+          ]
+        },
+        {
+          "chapter": "第3章 模拟电路仿真与波形分析",
+          "title": "交流小信号与频率响应仿真",
+          "summary": "能设置交流分析并读取幅频相频曲线，由曲线确定增益、带宽与相位裕度，判断闭环系统是否稳定。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 7,
+          "minutes": 75,
+          "prereqs": [
+            "直流扫描与工作点分析"
+          ]
+        },
+        {
+          "chapter": "第3章 模拟电路仿真与波形分析",
+          "title": "瞬态仿真与建立时间测量",
+          "summary": "能设置瞬态仿真并测量阶跃响应的上升时间、过冲与建立时间，判断仿真步长设置对测量精度的影响。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 6,
+          "minutes": 65,
+          "prereqs": [
+            "交流小信号与频率响应仿真"
+          ]
+        },
+        {
+          "chapter": "第4章 标准单元库与工艺设计套件",
+          "title": "库文件中单元的时序与功耗参数",
+          "summary": "能读懂库文件中单元的延时、功耗与面积参数，说明工艺角与温度电压条件对时序库数值的影响。",
+          "importance": 2,
+          "difficulty": 1,
+          "weight": 6,
+          "minutes": 40,
+          "prereqs": [
+            "瞬态仿真与建立时间测量"
+          ]
+        },
+        {
+          "chapter": "第5章 硬件描述语言与功能仿真",
+          "title": "数据流与行为级建模风格",
+          "summary": "能用数据流与行为级两种风格描述同一逻辑功能，判断组合逻辑与时序逻辑在赋值语句写法上的差别。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 5.5,
+          "minutes": 40,
+          "prereqs": [
+            "库文件中单元的时序与功耗参数"
+          ]
+        },
+        {
+          "chapter": "第5章 硬件描述语言与功能仿真",
+          "title": "测试平台与仿真波形判读",
+          "summary": "能编写测试平台产生激励并观察输出结果，判断仿真波形与预期不符时的排查顺序与定位方法。",
+          "importance": 2,
+          "difficulty": 1,
+          "weight": 6,
+          "minutes": 40,
+          "prereqs": [
+            "数据流与行为级建模风格"
+          ]
+        },
+        {
+          "chapter": "第6章 逻辑综合与约束设置",
+          "title": "时钟与输入输出延时约束",
+          "summary": "能编写时钟、输入输出延时与面积约束，说明约束缺失或过紧时综合结果出现的时序与面积偏差。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 10,
+          "minutes": 85,
+          "prereqs": [
+            "测试平台与仿真波形判读"
+          ]
+        },
+        {
+          "chapter": "第6章 逻辑综合与约束设置",
+          "title": "综合报告的时序与资源分析",
+          "summary": "能读懂综合报告的时序与资源占用部分，判断逻辑被映射到查找表还是专用单元及其对性能的影响。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 6.5,
+          "minutes": 60,
+          "prereqs": [
+            "时钟与输入输出延时约束"
+          ]
+        },
+        {
+          "chapter": "第7章 布局布线与物理实现",
+          "title": "布局布线流程与拥塞判断",
+          "summary": "能说明布局、时钟树综合与布线的先后关系，判断布线拥塞与面积利用率过高带来的时序恶化。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 7,
+          "minutes": 70,
+          "prereqs": [
+            "综合报告的时序与资源分析"
+          ]
+        },
+        {
+          "chapter": "第7章 布局布线与物理实现",
+          "title": "物理实现报告的审查",
+          "summary": "能查看布局布线后的时序与面积报告，判断违例来自逻辑深度还是布线延迟并选择相应的修正方向。",
+          "importance": 1,
+          "difficulty": 2,
+          "weight": 6,
+          "minutes": 65,
+          "prereqs": [
+            "布局布线流程与拥塞判断"
+          ]
+        },
+        {
+          "chapter": "第8章 寄生参数提取与后仿真",
+          "title": "寄生网表与前后仿真对比",
+          "summary": "能说明寄生提取得到的网表与原理图网表的差别，判断后仿真结果偏离前仿真结果的主要原因。",
+          "importance": 1,
+          "difficulty": 3,
+          "weight": 5.5,
+          "minutes": 70,
+          "prereqs": [
+            "物理实现报告的审查"
+          ]
+        },
+        {
+          "chapter": "第9章 设计规则检查与版图比对",
+          "title": "DRC与LVS报告的错误判读",
+          "summary": "能读懂设计规则检查与版图比对报告的错误类型，判断是图形绘制错误还是连接关系不一致导致失败。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 6.5,
+          "minutes": 55,
+          "prereqs": [
+            "寄生网表与前后仿真对比"
+          ]
+        },
+        {
+          "chapter": "第10章 设计流程的自动化脚本",
+          "title": "流程脚本编写与结果归档",
+          "summary": "能用脚本把仿真、综合与验证串成流程并规范目录结构，判断重复实验中结果可复现所依赖的条件。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 6.5,
+          "minutes": 55,
+          "prereqs": [
+            "DRC与LVS报告的错误判读"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "集成电路版图设计",
+      "points": [
+        {
+          "chapter": "第1章 版图设计基础与工艺层",
+          "title": "工艺层与版图图层的对应关系",
+          "summary": "能说明有源区、多晶硅、扩散区与金属层在版图中的表示，判断各层叠加之后形成的器件结构。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 4.5,
+          "minutes": 30,
+          "prereqs": []
+        },
+        {
+          "chapter": "第1章 版图设计基础与工艺层",
+          "title": "版图坐标网格与尺寸单位",
+          "summary": "能按工艺文件约定的网格与单位绘制图形，判断尺寸换算错误引起的面积偏差与规则违例问题。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 3.5,
+          "minutes": 25,
+          "prereqs": [
+            "工艺层与版图图层的对应关系"
+          ]
+        },
+        {
+          "chapter": "第2章 设计规则与几何绘图",
+          "title": "设计规则的类型与判读",
+          "summary": "能区分最小线宽、最小间距与包围扩展等规则类型，判断给定图形是否满足规则并说明违例原因。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 6.5,
+          "minutes": 55,
+          "prereqs": [
+            "版图坐标网格与尺寸单位"
+          ]
+        },
+        {
+          "chapter": "第2章 设计规则与几何绘图",
+          "title": "天线效应规则与规避方法",
+          "summary": "能说明长金属连线电荷积累造成栅氧损伤的机理，判断跳线与二极管插入对天线比的改善作用。",
+          "importance": 2,
+          "difficulty": 1,
+          "weight": 5.5,
+          "minutes": 40,
+          "prereqs": [
+            "设计规则的类型与判读"
+          ]
+        },
+        {
+          "chapter": "第3章 MOS管的版图绘制",
+          "title": "多指结构与版图尺寸换算",
+          "summary": "能按叉指结构画出MOS管版图，说明折合宽度与版图画法的对应关系并估算源漏区的结面积。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 7,
+          "minutes": 75,
+          "prereqs": [
+            "天线效应规则与规避方法"
+          ]
+        },
+        {
+          "chapter": "第3章 MOS管的版图绘制",
+          "title": "源漏共用与版图紧凑化",
+          "summary": "能说明相邻管子共用源漏区减少面积的做法，判断共用之后寄生电容与匹配性发生的变化。",
+          "importance": 2,
+          "difficulty": 1,
+          "weight": 5.5,
+          "minutes": 40,
+          "prereqs": [
+            "多指结构与版图尺寸换算"
+          ]
+        },
+        {
+          "chapter": "第4章 电阻电容与无源器件版图",
+          "title": "多晶硅电阻与扩散电阻的绘制",
+          "summary": "能画出多晶硅电阻与扩散电阻的版图，说明方块数与阻值的对应关系及端头与拐角引入的误差。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5.5,
+          "minutes": 50,
+          "prereqs": [
+            "源漏共用与版图紧凑化"
+          ]
+        },
+        {
+          "chapter": "第4章 电阻电容与无源器件版图",
+          "title": "电容与电感的版图实现",
+          "summary": "能说明平板电容与叉指电容的面积构成，判断金属电感在面积、品质因数与寄生参数上的取舍。",
+          "importance": 1,
+          "difficulty": 2,
+          "weight": 5.5,
+          "minutes": 50,
+          "prereqs": [
+            "多晶硅电阻与扩散电阻的绘制"
+          ]
+        },
+        {
+          "chapter": "第5章 匹配与对称布局",
+          "title": "共质心布局与梯度误差抑制",
+          "summary": "能画出差分对的共质心布局，说明交叉对称抑制线性梯度误差的原理及其对匹配精度的作用。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 7,
+          "minutes": 75,
+          "prereqs": [
+            "电容与电感的版图实现"
+          ]
+        },
+        {
+          "chapter": "第5章 匹配与对称布局",
+          "title": "虚拟器件与边缘效应补偿",
+          "summary": "能说明在匹配器件周围加虚拟管的用途，判断边缘器件与内部器件在刻蚀和扩散上的差异。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 5,
+          "minutes": 40,
+          "prereqs": [
+            "共质心布局与梯度误差抑制"
+          ]
+        },
+        {
+          "chapter": "第6章 寄生参数与版图优化",
+          "title": "寄生电容与连线电阻的估算",
+          "summary": "能按面积与周长估算结电容和连线电容，判断版图布局改变之后寄生参数与电路性能的变化方向。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 6.5,
+          "minutes": 60,
+          "prereqs": [
+            "虚拟器件与边缘效应补偿"
+          ]
+        },
+        {
+          "chapter": "第6章 寄生参数与版图优化",
+          "title": "衬底噪声耦合与隔离",
+          "summary": "能说明衬底噪声的耦合路径，判断保护环、深阱与隔离岛在抑制衬底耦合上的作用与面积代价。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 5.5,
+          "minutes": 40,
+          "prereqs": [
+            "寄生电容与连线电阻的估算"
+          ]
+        },
+        {
+          "chapter": "第7章 闩锁效应与保护结构",
+          "title": "闩锁效应的形成与防护",
+          "summary": "能说明寄生可控硅被触发导通形成闩锁的条件，判断保护环、衬底接点与加大间距对防护的贡献。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 7,
+          "minutes": 75,
+          "prereqs": [
+            "衬底噪声耦合与隔离"
+          ]
+        },
+        {
+          "chapter": "第7章 闩锁效应与保护结构",
+          "title": "ESD保护器件的版图要求",
+          "summary": "能说明静电放电电流的泄放路径，判断保护器件版图中接触孔、间距与布线宽度对可靠性的影响。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 6,
+          "minutes": 70,
+          "prereqs": [
+            "闩锁效应的形成与防护"
+          ]
+        },
+        {
+          "chapter": "第8章 标准单元与数字版图",
+          "title": "标准单元版图的结构约束",
+          "summary": "能说明标准单元等高、电源轨与栅极间距统一的理由，判断单元拼接后出现的对齐与规则问题。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 6.5,
+          "minutes": 55,
+          "prereqs": [
+            "ESD保护器件的版图要求"
+          ]
+        },
+        {
+          "chapter": "第8章 标准单元与数字版图",
+          "title": "电源网络与阱接触布放",
+          "summary": "能说明电源网格与阱接触的布放要求，判断电源压降、电迁移与接触密度对版图布局的约束。",
+          "importance": 2,
+          "difficulty": 3,
+          "weight": 6,
+          "minutes": 70,
+          "prereqs": [
+            "标准单元版图的结构约束"
+          ]
+        },
+        {
+          "chapter": "第9章 版图验证与数据交付",
+          "title": "设计规则检查与版图比对流程",
+          "summary": "能按顺序运行规则检查与版图比对，读懂报告中的错误定位并判断错误属于绘制问题还是连接问题。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 7,
+          "minutes": 80,
+          "prereqs": [
+            "电源网络与阱接触布放"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "现代数字系统设计和微电子系列实验",
+      "points": [
+        {
+          "chapter": "第1章 数字系统设计的实验流程",
+          "title": "实验任务的分解与方案设计",
+          "summary": "能把实验任务拆成可独立验证的功能模块，画出框图并给出模块之间的接口定义与验证顺序。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 5,
+          "minutes": 35,
+          "prereqs": []
+        },
+        {
+          "chapter": "第1章 数字系统设计的实验流程",
+          "title": "仪器接线与实验安全规范",
+          "summary": "能说明电源、示波器与信号源的接线与共地要求，判断通电前检查与静电防护的必要步骤。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 4,
+          "minutes": 25,
+          "prereqs": [
+            "实验任务的分解与方案设计"
+          ]
+        },
+        {
+          "chapter": "第2章 硬件描述语言与仿真实验",
+          "title": "并行赋值与过程语句的建模",
+          "summary": "能用并行赋值与过程语句描述同一逻辑功能，判断描述风格对综合结果与仿真行为的影响。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 6.5,
+          "minutes": 60,
+          "prereqs": [
+            "仪器接线与实验安全规范"
+          ]
+        },
+        {
+          "chapter": "第2章 硬件描述语言与仿真实验",
+          "title": "激励编写与功能验证",
+          "summary": "能编写激励并读波形判断功能是否正确，说明仿真通过而下载失败时还需要检查的中间环节。",
+          "importance": 2,
+          "difficulty": 1,
+          "weight": 6,
+          "minutes": 40,
+          "prereqs": [
+            "并行赋值与过程语句的建模"
+          ]
+        },
+        {
+          "chapter": "第3章 组合逻辑模块的设计实验",
+          "title": "编码器与译码器模块的实现",
+          "summary": "能实现编码与译码功能并用真值表逐项验证，判断输入优先级的设置方式对输出结果产生的影响。",
+          "importance": 2,
+          "difficulty": 1,
+          "weight": 6,
+          "minutes": 40,
+          "prereqs": [
+            "激励编写与功能验证"
+          ]
+        },
+        {
+          "chapter": "第3章 组合逻辑模块的设计实验",
+          "title": "加法器与比较器模块的实现",
+          "summary": "能实现多位加法与大小比较功能，说明进位链结构对运算速度的影响并用边界数据验证结果。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 7,
+          "minutes": 60,
+          "prereqs": [
+            "编码器与译码器模块的实现"
+          ]
+        },
+        {
+          "chapter": "第4章 时序逻辑模块的设计实验",
+          "title": "计数器与分频模块的实现",
+          "summary": "能实现计数与分频功能，判断计数值满时的清零条件以及分频比与输入时钟频率的对应关系。",
+          "importance": 2,
+          "difficulty": 1,
+          "weight": 6,
+          "minutes": 40,
+          "prereqs": [
+            "加法器与比较器模块的实现"
+          ]
+        },
+        {
+          "chapter": "第4章 时序逻辑模块的设计实验",
+          "title": "状态机的设计与状态验证",
+          "summary": "能用状态机实现序列检测或节拍控制，画出状态图并逐状态验证转移条件是否与设计要求一致。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 7,
+          "minutes": 75,
+          "prereqs": [
+            "计数器与分频模块的实现"
+          ]
+        },
+        {
+          "chapter": "第5章 综合实现与板级下载验证",
+          "title": "综合报告与目标频率检查",
+          "summary": "能读懂综合的资源与频率报告，判断设计能否在目标时钟下收敛并定位限制频率的关键路径。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 7.5,
+          "minutes": 65,
+          "prereqs": [
+            "状态机的设计与状态验证"
+          ]
+        },
+        {
+          "chapter": "第5章 综合实现与板级下载验证",
+          "title": "引脚分配与下载测试",
+          "summary": "能按开发板原理图分配引脚并下载测试，判断引脚冲突、时钟来源错误与电平不匹配造成的现象。",
+          "importance": 1,
+          "difficulty": 2,
+          "weight": 6,
+          "minutes": 55,
+          "prereqs": [
+            "综合报告与目标频率检查"
+          ]
+        },
+        {
+          "chapter": "第6章 微电子器件特性测试实验",
+          "title": "二极管伏安特性的测量",
+          "summary": "能按实验电路测出二极管的正向与反向伏安特性，说明限流电阻取值与测量点分布对曲线的影响。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 7,
+          "minutes": 55,
+          "prereqs": [
+            "引脚分配与下载测试"
+          ]
+        },
+        {
+          "chapter": "第6章 微电子器件特性测试实验",
+          "title": "晶体管输出特性的测绘",
+          "summary": "能改变基极电流逐条测绘输出特性曲线，判断测量过程中管子的发热与仪表内阻带来的误差来源。",
+          "importance": 1,
+          "difficulty": 3,
+          "weight": 6,
+          "minutes": 65,
+          "prereqs": [
+            "二极管伏安特性的测量"
+          ]
+        },
+        {
+          "chapter": "第7章 集成电路仿真与版图实验",
+          "title": "单元电路的仿真验证",
+          "summary": "能搭建单元电路完成直流与瞬态仿真，把仿真波形与手算结果对照并说明两者偏差产生的原因。",
+          "importance": 2,
+          "difficulty": 3,
+          "weight": 7,
+          "minutes": 75,
+          "prereqs": [
+            "晶体管输出特性的测绘"
+          ]
+        },
+        {
+          "chapter": "第7章 集成电路仿真与版图实验",
+          "title": "版图绘制与规则检查",
+          "summary": "能完成指定单元的版图绘制并运行规则检查，判断违例报告中的错误位置与相应的修改方向。",
+          "importance": 1,
+          "difficulty": 3,
+          "weight": 6,
+          "minutes": 70,
+          "prereqs": [
+            "单元电路的仿真验证"
+          ]
+        },
+        {
+          "chapter": "第8章 实验数据处理与报告撰写",
+          "title": "实验数据的处理与误差分析",
+          "summary": "能整理测量数据并作图求取器件参数，说明系统误差与随机误差的区分方法及结果可信度的判断。",
+          "importance": 2,
+          "difficulty": 1,
+          "weight": 6.5,
+          "minutes": 40,
+          "prereqs": [
+            "版图绘制与规则检查"
+          ]
+        },
+        {
+          "chapter": "第8章 实验数据处理与报告撰写",
+          "title": "实验报告的撰写与结论表述",
+          "summary": "能按目的、原理、步骤、数据与结论组织报告，用数据支撑结论并说明实验中的异常现象及其原因。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 6.5,
+          "minutes": 45,
+          "prereqs": [
+            "实验数据的处理与误差分析"
+          ]
+        }
+      ]
+    }
+  ]
+}

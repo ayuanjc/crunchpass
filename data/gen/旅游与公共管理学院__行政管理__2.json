@@ -1,0 +1,731 @@
+{
+  "college": "旅游与公共管理学院",
+  "major": "行政管理",
+  "batch": 2,
+  "courses": [
+    {
+      "name": "行政管理学",
+      "points": [
+        {
+          "chapter": "第1章 行政管理与行政环境",
+          "title": "行政管理的研究对象与范围",
+          "summary": "能界定行政管理是国家行政机关依法管理国家事务与社会公共事务的活动，划清它与政治学在研究对象上的分工。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 5,
+          "minutes": 30,
+          "prereqs": []
+        },
+        {
+          "chapter": "第1章 行政管理与行政环境",
+          "title": "行政环境的构成与影响",
+          "summary": "能区分自然环境、经济环境与政治文化环境三类要素，分析环境变化对行政职能与机构设置提出的新要求。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5,
+          "minutes": 45,
+          "prereqs": []
+        },
+        {
+          "chapter": "第2章 行政职能",
+          "title": "行政职能的构成体系",
+          "summary": "能按政治、经济、文化与社会四类划分行政职能，判断某项具体政府工作属于哪一类职能范畴。",
+          "importance": 3,
+          "difficulty": 1,
+          "weight": 8,
+          "minutes": 35,
+          "prereqs": []
+        },
+        {
+          "chapter": "第2章 行政职能",
+          "title": "行政职能转变的动因",
+          "summary": "能说明经济体制转轨与市场发育程度对职能范围的影响，指出政企分开、政事分开的具体内容。",
+          "importance": 2,
+          "difficulty": 3,
+          "weight": 6,
+          "minutes": 70,
+          "prereqs": []
+        },
+        {
+          "chapter": "第3章 行政组织",
+          "title": "行政组织设置的层级与部门",
+          "summary": "能说明层级化与部门化两条设置线索，分析机构重叠与职责交叉造成推诿扯皮的作用机制。",
+          "importance": 2,
+          "difficulty": 3,
+          "weight": 6,
+          "minutes": 70,
+          "prereqs": []
+        },
+        {
+          "chapter": "第4章 行政领导",
+          "title": "行政领导者的素质结构",
+          "summary": "能按政治素质、知识素质与能力素质归类对领导者的要求，判断某一岗位最欠缺的素质类型。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 3,
+          "minutes": 30,
+          "prereqs": []
+        },
+        {
+          "chapter": "第4章 行政领导",
+          "title": "行政首长负责制的内涵",
+          "summary": "能说明首长对重大事务有最终决定权并承担相应责任，区分首长负责制与委员会制的决策方式。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 7.5,
+          "minutes": 50,
+          "prereqs": []
+        },
+        {
+          "chapter": "第5章 行政决策",
+          "title": "行政决策的程序环节",
+          "summary": "能复述问题界定、方案设计、方案选择与实施反馈四个环节，指出跳过论证环节可能带来的后果。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 7.5,
+          "minutes": 50,
+          "prereqs": []
+        },
+        {
+          "chapter": "第5章 行政决策",
+          "title": "行政决策的听证与公示",
+          "summary": "能说明听证适用的重大事项范围与公示的功能，判断一项决策在程序上是否缺失听证或公示环节。",
+          "importance": 2,
+          "difficulty": 3,
+          "weight": 6,
+          "minutes": 75,
+          "prereqs": [
+            "行政决策的程序环节"
+          ]
+        },
+        {
+          "chapter": "第6章 行政执行",
+          "title": "行政执行的手段与偏差",
+          "summary": "能区分行政手段、经济手段与法律手段的适用条件，识别执行中的替换性执行与象征性执行。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 6.5,
+          "minutes": 60,
+          "prereqs": []
+        },
+        {
+          "chapter": "第7章 行政沟通与协调",
+          "title": "行政沟通的渠道与失真",
+          "summary": "能区分正式沟通与非正式沟通两类渠道，分析层级过多造成信息过滤的机制并提出矫正办法。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 3.5,
+          "minutes": 35,
+          "prereqs": []
+        },
+        {
+          "chapter": "第8章 行政监督",
+          "title": "行政监督的内部体系",
+          "summary": "能列举层级监督、审计监督与监察监督三类内部监督，说明各自的对象、权限与手段差别。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 7.5,
+          "minutes": 50,
+          "prereqs": []
+        },
+        {
+          "chapter": "第8章 行政监督",
+          "title": "外部监督的主要形式",
+          "summary": "能说明权力机关监督、司法监督与社会舆论监督的途径，判断具体监督属于内部监督还是外部监督。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5.5,
+          "minutes": 45,
+          "prereqs": []
+        },
+        {
+          "chapter": "第9章 人事行政",
+          "title": "公务员的录用与考核",
+          "summary": "能说明考试录用与平时考核、年度考核的结合方式，判断考核等次对职务调整与待遇的影响。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 6,
+          "minutes": 50,
+          "prereqs": []
+        },
+        {
+          "chapter": "第10章 财务行政",
+          "title": "行政支出的分类与原则",
+          "summary": "能区分维持性支出与建设性支出，说明量入为出与讲求效益原则在预算编制中的具体体现。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 4,
+          "minutes": 30,
+          "prereqs": []
+        },
+        {
+          "chapter": "第11章 行政效率与改革",
+          "title": "行政效率的测量方法",
+          "summary": "能比较投入产出法与要素评分法的适用条件，说明单纯追求效率可能损害公平与回应性的原因。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 8.5,
+          "minutes": 75,
+          "prereqs": []
+        },
+        {
+          "chapter": "第11章 行政效率与改革",
+          "title": "机构改革的主要路径",
+          "summary": "能说出精简机构、转变职能与理顺关系三条改革路径，分析机构改革反复出现的制度原因。",
+          "importance": 1,
+          "difficulty": 3,
+          "weight": 4.5,
+          "minutes": 70,
+          "prereqs": []
+        }
+      ]
+    },
+    {
+      "name": "政府经济学",
+      "points": [
+        {
+          "chapter": "第1章 政府经济职能与市场失灵",
+          "title": "市场失灵的主要表现",
+          "summary": "能列举垄断、外部性、公共物品与信息不对称四类市场失灵，判断具体问题是否需要政府介入。",
+          "importance": 3,
+          "difficulty": 1,
+          "weight": 7,
+          "minutes": 35,
+          "prereqs": []
+        },
+        {
+          "chapter": "第1章 政府经济职能与市场失灵",
+          "title": "政府干预的边界与政府失灵",
+          "summary": "能说明信息不足、寻租与内部性如何导致干预失效，评析政府替代市场并非必然更优的理由。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 6.5,
+          "minutes": 50,
+          "prereqs": []
+        },
+        {
+          "chapter": "第2章 公共物品理论",
+          "title": "公共物品的最优供给条件",
+          "summary": "能说明总需求曲线纵向加总与边际收益等于边际成本的条件，解释市场供给不足的推理过程。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 8,
+          "minutes": 85,
+          "prereqs": [
+            "市场失灵的主要表现"
+          ]
+        },
+        {
+          "chapter": "第2章 公共物品理论",
+          "title": "免费搭车与需求显示",
+          "summary": "能说明免费搭车动机如何使真实偏好被隐藏，指出公共物品需求显示在技术上难以解决之处。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 4,
+          "minutes": 30,
+          "prereqs": []
+        },
+        {
+          "chapter": "第3章 外部性",
+          "title": "外部性的类型与内部化",
+          "summary": "能区分正外部性与负外部性，说明庇古税与补贴如何使私人成本接近社会成本而实现内部化。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 7,
+          "minutes": 55,
+          "prereqs": [
+            "市场失灵的主要表现"
+          ]
+        },
+        {
+          "chapter": "第3章 外部性",
+          "title": "科斯定理的适用条件",
+          "summary": "能说明产权明晰与交易成本为零前提下可自愿协商解决，指出该定理在现实中难以适用的条件。",
+          "importance": 2,
+          "difficulty": 3,
+          "weight": 6,
+          "minutes": 75,
+          "prereqs": [
+            "外部性的类型与内部化"
+          ]
+        },
+        {
+          "chapter": "第4章 公共选择理论",
+          "title": "公共选择的基本假设",
+          "summary": "能把经济人假设用于分析官员、选民与利益集团的行为，说明其与公共利益假设在推论上的差别。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 4.5,
+          "minutes": 30,
+          "prereqs": []
+        },
+        {
+          "chapter": "第4章 公共选择理论",
+          "title": "投票悖论与中位选民定理",
+          "summary": "能说明多数票循环出现的条件，推出中位选民偏好决定投票结果的结论并解释该结论的局限。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 7,
+          "minutes": 85,
+          "prereqs": [
+            "公共选择的基本假设"
+          ]
+        },
+        {
+          "chapter": "第5章 政府规制",
+          "title": "政府规制的主要类型",
+          "summary": "能区分经济性规制与社会性规制，判断价格管制、准入限制与安全标准各属于哪一类规制。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 4,
+          "minutes": 30,
+          "prereqs": []
+        },
+        {
+          "chapter": "第5章 政府规制",
+          "title": "规制俘获及其防范",
+          "summary": "能说明被规制企业通过信息与人员流动影响规制决策的途径，提出信息公开与程序约束的防范思路。",
+          "importance": 1,
+          "difficulty": 2,
+          "weight": 5,
+          "minutes": 45,
+          "prereqs": [
+            "政府规制的主要类型"
+          ]
+        },
+        {
+          "chapter": "第6章 公共支出",
+          "title": "公共支出增长趋势的解释",
+          "summary": "能用瓦格纳法则与官僚预算最大化假说解释支出持续扩张，指出两种解释在证据上的差别。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 6,
+          "minutes": 55,
+          "prereqs": []
+        },
+        {
+          "chapter": "第7章 公共收入与税收",
+          "title": "税收的效率公平与适度原则",
+          "summary": "能说明税收效率、公平与适度三原则的含义，判断一项税制安排在哪一原则上存在明显缺陷。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 4,
+          "minutes": 35,
+          "prereqs": []
+        },
+        {
+          "chapter": "第7章 公共收入与税收",
+          "title": "税负转嫁与归宿分析",
+          "summary": "能按供求弹性大小判断税负在生产者与消费者之间的分担，说明需求弹性小的商品税负归宿。",
+          "importance": 2,
+          "difficulty": 3,
+          "weight": 6.5,
+          "minutes": 80,
+          "prereqs": [
+            "税收的效率公平与适度原则"
+          ]
+        },
+        {
+          "chapter": "第7章 公共收入与税收",
+          "title": "累进税与累退税的再分配",
+          "summary": "能比较累进税与累退税对收入分配的不同影响，用基尼系数的变化判断一种税制的再分配力度。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 6.5,
+          "minutes": 55,
+          "prereqs": [
+            "税收的效率公平与适度原则"
+          ]
+        },
+        {
+          "chapter": "第8章 公债",
+          "title": "公债挤出效应的传导链条",
+          "summary": "能说明政府借款推高利率进而抑制私人投资的传导链条，并指出货币供给扩张时挤出效应可能减弱的条件。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 4,
+          "minutes": 30,
+          "prereqs": []
+        },
+        {
+          "chapter": "第9章 财政政策",
+          "title": "财政政策的自动稳定器",
+          "summary": "能说明累进税与转移支付在经济波动中的自动调节作用，比较其与相机抉择在时滞上的差别。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 7.5,
+          "minutes": 55,
+          "prereqs": []
+        },
+        {
+          "chapter": "第10章 政府间财政关系",
+          "title": "政府间事权与财权的划分",
+          "summary": "能按受益范围与外部性划分事权，说明转移支付在弥补纵向财政缺口与实现地区间均等化中的作用。",
+          "importance": 2,
+          "difficulty": 3,
+          "weight": 6.5,
+          "minutes": 75,
+          "prereqs": []
+        }
+      ]
+    },
+    {
+      "name": "公共政策学",
+      "points": [
+        {
+          "chapter": "第1章 公共政策与政策科学",
+          "title": "公共政策的本质与功能",
+          "summary": "能说明公共政策是权威性的价值分配，区分分配性、再分配性与规制性政策各自的功能与受益结构。",
+          "importance": 3,
+          "difficulty": 1,
+          "weight": 7.5,
+          "minutes": 35,
+          "prereqs": []
+        },
+        {
+          "chapter": "第1章 公共政策与政策科学",
+          "title": "政策科学的研究取向",
+          "summary": "能说明政策科学强调问题导向与跨学科综合，区分政策研究与政策分析在研究目的上的分工。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 3.5,
+          "minutes": 30,
+          "prereqs": []
+        },
+        {
+          "chapter": "第2章 政策系统与政策主体",
+          "title": "政策主体的类型与作用",
+          "summary": "能区分官方主体与非官方主体，说明执政党、行政机关与智库在政策形成过程中承担的不同作用。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 5,
+          "minutes": 35,
+          "prereqs": []
+        },
+        {
+          "chapter": "第3章 政策问题的构建",
+          "title": "政策问题的认定标准",
+          "summary": "能按影响范围、紧迫程度与政府可处理性判断一个社会问题能否进入政策议程，并说明判断理由。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 7.5,
+          "minutes": 55,
+          "prereqs": []
+        },
+        {
+          "chapter": "第3章 政策问题的构建",
+          "title": "政策问题构建的结构偏差",
+          "summary": "能说明问题表述方式的改变会导致方案差异，识别把结构不良问题误作结构良好问题带来的风险。",
+          "importance": 2,
+          "difficulty": 3,
+          "weight": 6,
+          "minutes": 80,
+          "prereqs": [
+            "政策问题的认定标准"
+          ]
+        },
+        {
+          "chapter": "第4章 政策议程",
+          "title": "多源流模型的三条源流",
+          "summary": "能区分问题流、政策流与政治流，说明政策之窗开启时三流耦合促成议程设置的具体条件。",
+          "importance": 2,
+          "difficulty": 3,
+          "weight": 6.5,
+          "minutes": 75,
+          "prereqs": []
+        },
+        {
+          "chapter": "第4章 政策议程",
+          "title": "议程设置的精英与大众模式",
+          "summary": "能比较精英主导与大众推动两种议程路径，说明媒体在把社会问题推上政策议程中的作用。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5.5,
+          "minutes": 50,
+          "prereqs": [
+            "多源流模型的三条源流"
+          ]
+        },
+        {
+          "chapter": "第5章 政策规划与方案设计",
+          "title": "政策方案规划的基本步骤",
+          "summary": "能按目标确立、方案设计、后果预测与方案择优推进规划，指出遗漏后果预测可能付出的代价。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5.5,
+          "minutes": 50,
+          "prereqs": []
+        },
+        {
+          "chapter": "第5章 政策规划与方案设计",
+          "title": "政策方案的可行性分析",
+          "summary": "能从政治、经济、技术与行政四方面评估方案可行性，判断一项方案在哪一维度上难以落地。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 7.5,
+          "minutes": 80,
+          "prereqs": [
+            "政策方案规划的基本步骤"
+          ]
+        },
+        {
+          "chapter": "第6章 政策合法化",
+          "title": "政策合法化的主要途径",
+          "summary": "能说明立法机关审议通过、行政机关授权与公众参与认可等途径，判断政策取得合法性的方式。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 4,
+          "minutes": 30,
+          "prereqs": []
+        },
+        {
+          "chapter": "第7章 政策执行",
+          "title": "政策执行的模型解释",
+          "summary": "能比较自上而下与自下而上两种执行模型的关注点，说明基层执行者的自由裁量为何重要。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5.5,
+          "minutes": 50,
+          "prereqs": []
+        },
+        {
+          "chapter": "第7章 政策执行",
+          "title": "政策执行偏差的表现形式",
+          "summary": "能识别替换、附加、选择性与象征性执行四种偏差，分析目标模糊与资源不足对偏差的影响。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 8,
+          "minutes": 55,
+          "prereqs": [
+            "政策执行的模型解释"
+          ]
+        },
+        {
+          "chapter": "第8章 政策评估",
+          "title": "政策评估的标准与类型",
+          "summary": "能区分效果、效率、公平与回应性四类标准，说明事前评估与事后评估在用途与难点上的差别。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 7.5,
+          "minutes": 55,
+          "prereqs": []
+        },
+        {
+          "chapter": "第8章 政策评估",
+          "title": "政策评估中的利益干扰",
+          "summary": "能说明委托方压力与数据选择性披露如何影响评估结论，提出独立评估与数据公开的对策。",
+          "importance": 2,
+          "difficulty": 3,
+          "weight": 6,
+          "minutes": 70,
+          "prereqs": [
+            "政策评估的标准与类型"
+          ]
+        },
+        {
+          "chapter": "第9章 政策监控与调整",
+          "title": "政策调整的触发条件",
+          "summary": "能说明评估结论不利、环境突变与公众反对三类触发情形，判断政策宜微调还是整体重构。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 4,
+          "minutes": 30,
+          "prereqs": []
+        },
+        {
+          "chapter": "第10章 政策终结",
+          "title": "政策终结的阻力与实现方式",
+          "summary": "能列举既得利益、组织惯性与沉没成本造成的终结阻力，说明终结常以替代方式实现的原因。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 4,
+          "minutes": 30,
+          "prereqs": []
+        },
+        {
+          "chapter": "第11章 政策分析的方法",
+          "title": "政策分析的成本收益方法",
+          "summary": "能按现值折算比较各方案的净收益，指出难以货币化的公平与健康收益在评估中应如何处理。",
+          "importance": 2,
+          "difficulty": 3,
+          "weight": 6.5,
+          "minutes": 80,
+          "prereqs": []
+        }
+      ]
+    },
+    {
+      "name": "行政组织学",
+      "points": [
+        {
+          "chapter": "第1章 行政组织的性质与要素",
+          "title": "行政组织的构成要素",
+          "summary": "能列举目标、人员、机构、权责与物质条件五项要素，判断一个机构是否具备完整的组织形态。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 5,
+          "minutes": 30,
+          "prereqs": []
+        },
+        {
+          "chapter": "第1章 行政组织的性质与要素",
+          "title": "行政组织与企业的属性差异",
+          "summary": "能从目标公共性、权力来源与监督约束三方面比较，说明行政组织效率评价比企业更困难的原因。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 8.5,
+          "minutes": 50,
+          "prereqs": []
+        },
+        {
+          "chapter": "第2章 行政组织理论",
+          "title": "官僚制组织的结构特征",
+          "summary": "能说明分工、层级节制、规则化与文书化四条特征，分析规则过度运用带来的目标置换现象。",
+          "importance": 1,
+          "difficulty": 2,
+          "weight": 6,
+          "minutes": 45,
+          "prereqs": []
+        },
+        {
+          "chapter": "第2章 行政组织理论",
+          "title": "古典组织理论的局限",
+          "summary": "能指出古典理论忽视非正式关系与环境适应的主张，用具体案例说明其解释力的不足之处。",
+          "importance": 2,
+          "difficulty": 1,
+          "weight": 4,
+          "minutes": 30,
+          "prereqs": []
+        },
+        {
+          "chapter": "第3章 行政组织结构",
+          "title": "高耸结构与扁平结构比较",
+          "summary": "能从沟通速度、控制跨度与管理成本三方面比较两种结构，判断组织规模扩大时宜采用哪一种。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 6.5,
+          "minutes": 50,
+          "prereqs": []
+        },
+        {
+          "chapter": "第3章 行政组织结构",
+          "title": "部门化的主要方式",
+          "summary": "能区分按职能、按区域与按服务对象设置部门三种方式，指出同一机构混用多种方式造成的冲突。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 4,
+          "minutes": 30,
+          "prereqs": []
+        },
+        {
+          "chapter": "第4章 行政组织体制",
+          "title": "首长制与委员会制的取舍",
+          "summary": "能比较两种体制在决策速度与责任明确程度上的差异，说明重大事项宜合议、执行事务宜首长负责的理由。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 8.5,
+          "minutes": 85,
+          "prereqs": []
+        },
+        {
+          "chapter": "第4章 行政组织体制",
+          "title": "集权与分权的程度判断",
+          "summary": "能按决策权归属、审批环节与资源支配判断集权程度，分析过度集权造成基层僵化的机制。",
+          "importance": 2,
+          "difficulty": 3,
+          "weight": 6.5,
+          "minutes": 75,
+          "prereqs": [
+            "首长制与委员会制的取舍"
+          ]
+        },
+        {
+          "chapter": "第5章 行政组织设计",
+          "title": "管理幅度的影响因素",
+          "summary": "能说明工作性质、人员能力与信息手段对幅度的制约，在给定条件下推算合理的层次数量。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 8.5,
+          "minutes": 55,
+          "prereqs": []
+        },
+        {
+          "chapter": "第5章 行政组织设计",
+          "title": "组织设计中的权责一致",
+          "summary": "能说明授权必须同时给责并保留监督的道理，识别有权无责与有责无权两种失衡状态及其后果。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 6,
+          "minutes": 50,
+          "prereqs": [
+            "管理幅度的影响因素"
+          ]
+        },
+        {
+          "chapter": "第6章 行政组织气候与文化",
+          "title": "组织气候的测量维度",
+          "summary": "能按领导支持、规则清晰与参与程度描述组织气候的差异，并判断成员士气与协作意愿可能出现的变化。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 4.5,
+          "minutes": 50,
+          "prereqs": []
+        },
+        {
+          "chapter": "第7章 行政组织中的非正式组织",
+          "title": "非正式组织的功能与引导",
+          "summary": "能说明非正式群体满足归属感与传递信息的作用，提出把其规范引入正式目标的引导办法。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 6.5,
+          "minutes": 50,
+          "prereqs": [
+            "官僚制组织的结构特征"
+          ]
+        },
+        {
+          "chapter": "第8章 行政组织变革",
+          "title": "组织变革的动力与阻力",
+          "summary": "能识别外部环境压力与内部效率诉求两类变革动力，分析利益受损与习惯造成的抵制机制。",
+          "importance": 2,
+          "difficulty": 3,
+          "weight": 6.5,
+          "minutes": 70,
+          "prereqs": []
+        },
+        {
+          "chapter": "第8章 行政组织变革",
+          "title": "变革推进的渐进与激进路径",
+          "summary": "能比较渐进与激进两种路径在风险与速度上的取舍，说明选择路径需考虑组织承受力的原因。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 8.5,
+          "minutes": 85,
+          "prereqs": [
+            "组织变革的动力与阻力"
+          ]
+        },
+        {
+          "chapter": "第9章 行政组织绩效与发展",
+          "title": "组织绩效的评价维度",
+          "summary": "能按效率、效果、公平与适应性四个维度评价绩效，指出只看投入产出比可能忽略的方面。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 6,
+          "minutes": 50,
+          "prereqs": []
+        },
+        {
+          "chapter": "第9章 行政组织绩效与发展",
+          "title": "学习型组织的五项修炼",
+          "summary": "能说出自我超越、改善心智模式与系统思考等修炼，说明系统思考在五项修炼中的核心地位。",
+          "importance": 1,
+          "difficulty": 2,
+          "weight": 4.5,
+          "minutes": 45,
+          "prereqs": []
+        }
+      ]
+    }
+  ]
+}

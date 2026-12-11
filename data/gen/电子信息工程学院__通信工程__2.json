@@ -1,0 +1,807 @@
+{
+  "college": "电子信息工程学院",
+  "major": "通信工程",
+  "batch": 2,
+  "courses": [
+    {
+      "name": "电磁场与电磁波",
+      "points": [
+        {
+          "chapter": "第1章 矢量分析与场论基础",
+          "title": "梯度散度与旋度的物理意义",
+          "summary": "能解释梯度指向标量场增长最快的方向，散度描述通量源，旋度描述涡旋源，并据此判断场的有源性。",
+          "importance": 2,
+          "difficulty": 1,
+          "weight": 3,
+          "minutes": 35,
+          "prereqs": []
+        },
+        {
+          "chapter": "第1章 矢量分析与场论基础",
+          "title": "高斯定理与斯托克斯定理应用",
+          "summary": "能把面积分与体积分、线积分与面积分互相转换，用于求解对称场分布或验证场表达式的一致性。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 3.8,
+          "minutes": 50,
+          "prereqs": []
+        },
+        {
+          "chapter": "第2章 静电场",
+          "title": "库仑定律与电场强度叠加",
+          "summary": "能用点电荷场强公式和矢量叠加求多个点电荷的合成场强，说明连续分布电荷的积分求法。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 3.8,
+          "minutes": 45,
+          "prereqs": []
+        },
+        {
+          "chapter": "第2章 静电场",
+          "title": "高斯定律求解对称电场",
+          "summary": "能按球、柱、面对称性选取高斯面，由包围电荷求场强分布并判断面电荷两侧场强的跃变。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 6.8,
+          "minutes": 65,
+          "prereqs": []
+        },
+        {
+          "chapter": "第2章 静电场",
+          "title": "电位函数与泊松方程",
+          "summary": "能由场强积分求电位差并确定参考点，说明泊松方程与拉普拉斯方程的适用条件和边界条件。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 3.8,
+          "minutes": 50,
+          "prereqs": []
+        },
+        {
+          "chapter": "第2章 静电场",
+          "title": "导体与介质边界条件",
+          "summary": "能写出法向与切向场量的边界关系，判断理想导体表面电荷和电流分布以及介质分界面的折射。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 5.3,
+          "minutes": 50,
+          "prereqs": []
+        },
+        {
+          "chapter": "第2章 静电场",
+          "title": "电容与静电场能量",
+          "summary": "会用定义式求平行板与同轴结构的电容，说明电场能量密度的表达和能量与电容电压的关系。",
+          "importance": 1,
+          "difficulty": 2,
+          "weight": 2.3,
+          "minutes": 40,
+          "prereqs": []
+        },
+        {
+          "chapter": "第3章 恒定电场与恒定磁场",
+          "title": "恒定电流场与电阻计算",
+          "summary": "能把恒定电流场与静电场类比，由电导率求电阻和接地电阻，说明电流场中功率损耗的分布。",
+          "importance": 1,
+          "difficulty": 2,
+          "weight": 2.3,
+          "minutes": 45,
+          "prereqs": []
+        },
+        {
+          "chapter": "第3章 恒定电场与恒定磁场",
+          "title": "毕奥-萨伐尔定律求磁场",
+          "summary": "能用电流元磁场公式积分求直导线与圆环轴线的磁感应强度，判断磁场方向与右手螺旋关系。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 3.8,
+          "minutes": 45,
+          "prereqs": []
+        },
+        {
+          "chapter": "第3章 恒定电场与恒定磁场",
+          "title": "安培环路定理的应用",
+          "summary": "能按对称性选取安培环路求磁场，分析螺线管与同轴电缆的内外磁场分布、方向及通过截面的磁通。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 5.3,
+          "minutes": 50,
+          "prereqs": []
+        },
+        {
+          "chapter": "第3章 恒定电场与恒定磁场",
+          "title": "磁介质与边界条件",
+          "summary": "能说明顺磁、抗磁与铁磁材料的磁化差别，写出磁场强度法向连续与切向跃变的边界关系。",
+          "importance": 1,
+          "difficulty": 2,
+          "weight": 2.3,
+          "minutes": 40,
+          "prereqs": []
+        },
+        {
+          "chapter": "第3章 恒定电场与恒定磁场",
+          "title": "自感互感与磁场能量",
+          "summary": "会由磁通与电流求自感与互感，用磁场能量密度计算储能并说明电感元件中能量的建立过程。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 3.8,
+          "minutes": 45,
+          "prereqs": []
+        },
+        {
+          "chapter": "第4章 时变电磁场",
+          "title": "法拉第电磁感应定律",
+          "summary": "能判断感应电动势的方向与大小，说明动生与感生电动势的成因差别以及楞次定律的适用场合。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 5.3,
+          "minutes": 50,
+          "prereqs": []
+        },
+        {
+          "chapter": "第4章 时变电磁场",
+          "title": "位移电流与麦克斯韦方程",
+          "summary": "能写出四个麦克斯韦方程的积分与微分形式，说明位移电流假设如何使安培定律在时变场中自洽。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 6.8,
+          "minutes": 70,
+          "prereqs": []
+        },
+        {
+          "chapter": "第4章 时变电磁场",
+          "title": "坡印廷矢量与电磁能量流",
+          "summary": "会计算坡印廷矢量的方向与大小，说明电磁能在空间流动的路径以及导体中损耗的能量来源。",
+          "importance": 2,
+          "difficulty": 3,
+          "weight": 4.6,
+          "minutes": 60,
+          "prereqs": []
+        },
+        {
+          "chapter": "第5章 平面电磁波",
+          "title": "理想介质中平面波的性质",
+          "summary": "能写出均匀平面波的场量关系，说明电场磁场正交、波阻抗与相速的表达式以及能量密度均分。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 6.8,
+          "minutes": 65,
+          "prereqs": []
+        },
+        {
+          "chapter": "第5章 平面电磁波",
+          "title": "导电媒质中的衰减与趋肤",
+          "summary": "能由衰减常数判断波在有耗媒质中的衰减快慢，说明趋肤深度与频率、电导率之间的关系。",
+          "importance": 2,
+          "difficulty": 3,
+          "weight": 4.5,
+          "minutes": 60,
+          "prereqs": []
+        },
+        {
+          "chapter": "第5章 平面电磁波",
+          "title": "电磁波的极化方式判断",
+          "summary": "能由两个正交分量的幅度与相位差判断线极化、圆极化和椭圆极化，说明旋向的判别方法。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 3.8,
+          "minutes": 50,
+          "prereqs": []
+        },
+        {
+          "chapter": "第5章 平面电磁波",
+          "title": "平面波的反射与驻波比",
+          "summary": "能由波阻抗求垂直入射时的反射系数与透射系数，说明驻波比与阻抗匹配状态之间的对应关系。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 6.8,
+          "minutes": 65,
+          "prereqs": []
+        },
+        {
+          "chapter": "第6章 传输线与波导",
+          "title": "传输线方程与特性阻抗",
+          "summary": "能写出传输线方程的解并求特性阻抗与输入阻抗，说明行波与驻波状态下电压电流的分布。",
+          "importance": 2,
+          "difficulty": 3,
+          "weight": 4.5,
+          "minutes": 60,
+          "prereqs": []
+        },
+        {
+          "chapter": "第6章 传输线与波导",
+          "title": "矩形波导的截止与传播模式",
+          "summary": "能判断波导中模式的截止条件与单模传输范围，说明波导波长与相速随频率变化的色散特性。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 6.8,
+          "minutes": 70,
+          "prereqs": []
+        },
+        {
+          "chapter": "第6章 传输线与波导",
+          "title": "阻抗匹配与驻波测量",
+          "summary": "能用四分之一波长变换与支节匹配实现阻抗匹配，说明失配时驻波测量与反射损耗的关系。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 3.8,
+          "minutes": 45,
+          "prereqs": []
+        }
+      ]
+    },
+    {
+      "name": "通信原理A",
+      "points": [
+        {
+          "chapter": "第1章 绪论与随机信号分析",
+          "title": "通信系统的组成与分类",
+          "summary": "能画出模拟与数字通信系统的方框图，指出各环节的作用并区分数模转换与信源编码所处的位置。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 1.4,
+          "minutes": 25,
+          "prereqs": []
+        },
+        {
+          "chapter": "第1章 绪论与随机信号分析",
+          "title": "随机过程的数字特征",
+          "summary": "能求随机过程的均值、方差与自相关函数，说明广义平稳的判定条件以及各态历经过程的具体含义。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 4.7,
+          "minutes": 50,
+          "prereqs": []
+        },
+        {
+          "chapter": "第1章 绪论与随机信号分析",
+          "title": "高斯白噪声的统计特性",
+          "summary": "能写出高斯白噪声的功率谱与概率密度，说明窄带噪声的同相正交分解与包络服从何种分布。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 3.4,
+          "minutes": 45,
+          "prereqs": []
+        },
+        {
+          "chapter": "第2章 信道与信道容量",
+          "title": "信道模型与传输特性",
+          "summary": "能区分恒参与随参信道，说明幅频畸变、相频畸变和多径时延扩展对信号传输造成的不同影响。",
+          "importance": 2,
+          "difficulty": 1,
+          "weight": 2.7,
+          "minutes": 35,
+          "prereqs": []
+        },
+        {
+          "chapter": "第2章 信道与信道容量",
+          "title": "香农公式与信道容量分析",
+          "summary": "能用香农公式分析带宽与信噪比对容量的影响，说明该式给出的是可靠传输上限而非实现方法。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 6,
+          "minutes": 60,
+          "prereqs": []
+        },
+        {
+          "chapter": "第3章 模拟调制传输",
+          "title": "AM与DSB的调制与解调",
+          "summary": "能写出调幅信号的表达式与频谱，说明包络检波所需条件以及双边带信号采用相干解调的必要性。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 4.7,
+          "minutes": 50,
+          "prereqs": []
+        },
+        {
+          "chapter": "第3章 模拟调制传输",
+          "title": "SSB与VSB的频谱利用",
+          "summary": "能画出单边带与残留边带信号的频谱，说明其带宽优势以及滤波法与相移法实现时的主要难点。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 3.4,
+          "minutes": 45,
+          "prereqs": []
+        },
+        {
+          "chapter": "第3章 模拟调制传输",
+          "title": "FM的调频指数与带宽",
+          "summary": "能由调频指数判断宽带与窄带调频，用卡森公式估算带宽并说明小信噪比时门限效应的成因。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 6,
+          "minutes": 65,
+          "prereqs": []
+        },
+        {
+          "chapter": "第4章 模拟信号数字化",
+          "title": "抽样定理与PCM编码",
+          "summary": "能说明低通抽样定理的成立条件，完成量化与编码的脉码调制过程并计算码元速率与信道带宽。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 4.7,
+          "minutes": 55,
+          "prereqs": []
+        },
+        {
+          "chapter": "第4章 模拟信号数字化",
+          "title": "量化噪声与量化信噪比",
+          "summary": "能分析均匀量化的量化噪声功率，说明量化信噪比与编码位数的关系以及采用非均匀量化的原因。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 6,
+          "minutes": 65,
+          "prereqs": []
+        },
+        {
+          "chapter": "第4章 模拟信号数字化",
+          "title": "时分复用与帧结构",
+          "summary": "能画出时分复用系统的帧结构，判断帧同步码位置与各路时隙分配并完成码元速率的换算。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 3.4,
+          "minutes": 50,
+          "prereqs": []
+        },
+        {
+          "chapter": "第5章 数字基带传输",
+          "title": "基带信号的码型选择",
+          "summary": "能比较单极性、双极性、差分与交替传导反转码的频谱与时钟提取能力，按信道条件选择码型。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 3.4,
+          "minutes": 45,
+          "prereqs": []
+        },
+        {
+          "chapter": "第5章 数字基带传输",
+          "title": "无码间串扰的传输条件",
+          "summary": "能写出奈奎斯特第一准则的频域条件，判断给定系统是否满足无码间串扰并求其最高传码率。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 6,
+          "minutes": 70,
+          "prereqs": []
+        },
+        {
+          "chapter": "第5章 数字基带传输",
+          "title": "眼图与均衡的作用",
+          "summary": "能由眼图张开程度判断码间串扰与噪声容限，说明时域均衡器消除残留串扰所依据的基本原理。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 3.4,
+          "minutes": 45,
+          "prereqs": []
+        },
+        {
+          "chapter": "第6章 数字调制技术",
+          "title": "二进制调制方式的比较",
+          "summary": "能画出二进制的幅移键控、频移键控与相移键控波形，比较频带利用率与抗噪性能的差异。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 6,
+          "minutes": 65,
+          "prereqs": []
+        },
+        {
+          "chapter": "第6章 数字调制技术",
+          "title": "四相调制与正交幅度调制",
+          "summary": "能说明四相调制的相位映射与正交幅度调制的幅度相位联合调制，比较相同带宽下的比特速率。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 6,
+          "minutes": 65,
+          "prereqs": []
+        },
+        {
+          "chapter": "第6章 数字调制技术",
+          "title": "差分相位调制的解调",
+          "summary": "能说明差分编码克服相位模糊的原理，画出差分检测的解调框图并判断误码扩散带来的影响。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 3.4,
+          "minutes": 50,
+          "prereqs": []
+        },
+        {
+          "chapter": "第7章 差错控制编码",
+          "title": "线性分组码的监督矩阵",
+          "summary": "能由生成矩阵求监督矩阵与许用码组，计算最小码距并判断检错纠错能力与伴随式译码过程。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 6,
+          "minutes": 70,
+          "prereqs": []
+        },
+        {
+          "chapter": "第7章 差错控制编码",
+          "title": "循环码与生成多项式",
+          "summary": "能用生成多项式构造循环码，说明多项式除法求余得到校验位的步骤以及译码时伴随式的判定。",
+          "importance": 2,
+          "difficulty": 3,
+          "weight": 4,
+          "minutes": 60,
+          "prereqs": []
+        },
+        {
+          "chapter": "第7章 差错控制编码",
+          "title": "卷积码与维特比译码",
+          "summary": "能画出卷积码的状态图与网格图，说明维特比译码按最大似然准则逐步选择幸存路径的过程。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 6,
+          "minutes": 70,
+          "prereqs": []
+        },
+        {
+          "chapter": "第8章 同步与最佳接收",
+          "title": "载波同步与位同步方法",
+          "summary": "能比较直接提取法与插入导频法的适用场合，说明位同步中超前滞后锁相环调整相位的机理。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 3.4,
+          "minutes": 50,
+          "prereqs": []
+        },
+        {
+          "chapter": "第8章 同步与最佳接收",
+          "title": "匹配滤波器与最佳接收",
+          "summary": "能由信号波形求匹配滤波器的冲激响应，说明输出信噪比最大的抽样时刻与最佳判决门限的确定。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 6,
+          "minutes": 65,
+          "prereqs": []
+        }
+      ]
+    },
+    {
+      "name": "高频电子线路",
+      "points": [
+        {
+          "chapter": "第1章 高频电路基础",
+          "title": "高频电路中元件的频率特性",
+          "summary": "能说明电阻、电容与电感在高频下的寄生参数表现，判断分布电容与引线电感对电路性能的影响。",
+          "importance": 2,
+          "difficulty": 1,
+          "weight": 3.9,
+          "minutes": 35,
+          "prereqs": []
+        },
+        {
+          "chapter": "第1章 高频电路基础",
+          "title": "串并联阻抗等效与匹配",
+          "summary": "能完成串联与并联阻抗的等效互换，用品质因数判断等效误差并设计简单的阻抗匹配网络。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 4.9,
+          "minutes": 45,
+          "prereqs": []
+        },
+        {
+          "chapter": "第2章 高频小信号放大器",
+          "title": "单调谐回路谐振放大器",
+          "summary": "能计算谐振电压增益、通频带与矩形系数，说明回路品质因数对增益带宽积与选择性的制约。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 8.8,
+          "minutes": 65,
+          "prereqs": []
+        },
+        {
+          "chapter": "第2章 高频小信号放大器",
+          "title": "晶体管y参数等效电路",
+          "summary": "能画出高频晶体管的y参数等效电路，由参数求输入输出导纳并判断单向化近似的适用条件。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 4.9,
+          "minutes": 50,
+          "prereqs": []
+        },
+        {
+          "chapter": "第2章 高频小信号放大器",
+          "title": "放大器稳定性与中和",
+          "summary": "能由反向传输导纳判断自激的可能性，说明中和电容与失配法提高稳定性的具体原理与代价。",
+          "importance": 1,
+          "difficulty": 2,
+          "weight": 3,
+          "minutes": 45,
+          "prereqs": []
+        },
+        {
+          "chapter": "第3章 高频功率放大器",
+          "title": "丙类功放的工作原理",
+          "summary": "能说明丙类放大器导通角小于半周的工作特点，解释集电极电流脉冲分解为各次谐波的过程。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 6.9,
+          "minutes": 55,
+          "prereqs": []
+        },
+        {
+          "chapter": "第3章 高频功率放大器",
+          "title": "负载特性与匹配网络",
+          "summary": "能画出负载变化时的动态特性曲线，说明最佳负载的确定以及L型匹配网络的参数计算方法。",
+          "importance": 2,
+          "difficulty": 3,
+          "weight": 5.9,
+          "minutes": 60,
+          "prereqs": []
+        },
+        {
+          "chapter": "第3章 高频功率放大器",
+          "title": "功放的功率与效率关系",
+          "summary": "能区分输出功率、直流输入功率与集电极效率，说明提高效率与减小导通角之间的权衡关系。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 8.8,
+          "minutes": 60,
+          "prereqs": []
+        },
+        {
+          "chapter": "第4章 正弦波振荡器",
+          "title": "LC振荡器的起振与平衡",
+          "summary": "能写出起振条件与平衡条件，判断振荡幅度的稳定过程并分析回路参数变化对振荡频率的影响。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 8.8,
+          "minutes": 65,
+          "prereqs": []
+        },
+        {
+          "chapter": "第4章 正弦波振荡器",
+          "title": "三点式振荡器的相位判断",
+          "summary": "能按射同基反的原则判断电感三点式与电容三点式的相位关系，说明两者起振难易的差别。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 6.9,
+          "minutes": 50,
+          "prereqs": []
+        },
+        {
+          "chapter": "第4章 正弦波振荡器",
+          "title": "石英晶体振荡电路",
+          "summary": "能说明石英晶体的等效电路与高品质因数特点，判断串联型与并联型振荡电路的工作频率。",
+          "importance": 1,
+          "difficulty": 2,
+          "weight": 2.9,
+          "minutes": 40,
+          "prereqs": []
+        },
+        {
+          "chapter": "第5章 频率变换电路",
+          "title": "模拟乘法器与混频原理",
+          "summary": "能说明混频器实现频谱搬移的原理，画出混频前后的频谱并判断中频选择对镜像干扰的抑制。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 6.9,
+          "minutes": 50,
+          "prereqs": []
+        },
+        {
+          "chapter": "第5章 频率变换电路",
+          "title": "混频器的干扰与抑制",
+          "summary": "能区分镜像干扰、中频干扰与组合频率干扰，说明提高前端选择性对抑制干扰程度的作用。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 4.9,
+          "minutes": 45,
+          "prereqs": []
+        },
+        {
+          "chapter": "第5章 频率变换电路",
+          "title": "变频损耗与噪声系数",
+          "summary": "能说明变频损耗的来源，判断混频级噪声对整机噪声系数的贡献以及前置低噪声放大器的作用。",
+          "importance": 1,
+          "difficulty": 2,
+          "weight": 2.9,
+          "minutes": 45,
+          "prereqs": []
+        },
+        {
+          "chapter": "第6章 振幅与角度调制解调",
+          "title": "振幅调制电路与电平控制",
+          "summary": "能说明低电平调制与高电平调制的适用场合，判断集电极调制与基极调制时工作状态的变化。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 4.9,
+          "minutes": 45,
+          "prereqs": []
+        },
+        {
+          "chapter": "第6章 振幅与角度调制解调",
+          "title": "包络检波与对角线切割",
+          "summary": "能分析二极管包络检波器的充放电过程，判断对角线切割与负峰切割失真的成因及避免条件。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 8.8,
+          "minutes": 60,
+          "prereqs": []
+        },
+        {
+          "chapter": "第6章 振幅与角度调制解调",
+          "title": "变容二极管调频与鉴频",
+          "summary": "能说明变容二极管实现调频的原理，比较斜率鉴频与相位鉴频的电路结构与失真来源的差别。",
+          "importance": 2,
+          "difficulty": 3,
+          "weight": 5.9,
+          "minutes": 60,
+          "prereqs": []
+        }
+      ]
+    },
+    {
+      "name": "通信网基础",
+      "points": [
+        {
+          "chapter": "第1章 通信网概述",
+          "title": "通信网的拓扑与组成",
+          "summary": "能画出星形、环形、网状与总线型拓扑，说明各拓扑在可靠性、时延与建设成本上的差别。",
+          "importance": 2,
+          "difficulty": 1,
+          "weight": 4.2,
+          "minutes": 30,
+          "prereqs": []
+        },
+        {
+          "chapter": "第1章 通信网概述",
+          "title": "网络协议的分层结构",
+          "summary": "能说明分层设计的思想，指出各层负责的功能并区分面向连接与无连接服务在实现上的差别。",
+          "importance": 2,
+          "difficulty": 1,
+          "weight": 4.2,
+          "minutes": 30,
+          "prereqs": []
+        },
+        {
+          "chapter": "第2章 业务与排队分析",
+          "title": "泊松到达与指数服务时间",
+          "summary": "能写出泊松过程的到达间隔分布，说明无记忆性对排队分析的意义并判断业务流的适用条件。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5.2,
+          "minutes": 45,
+          "prereqs": []
+        },
+        {
+          "chapter": "第2章 业务与排队分析",
+          "title": "M/M/1队列的性能指标",
+          "summary": "能用到达率与服务率求平均队长、平均等待时间，说明利用率趋近一时时延急剧上升的原因。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 9.4,
+          "minutes": 65,
+          "prereqs": []
+        },
+        {
+          "chapter": "第2章 业务与排队分析",
+          "title": "呼损与爱尔兰公式的应用",
+          "summary": "能说明阻塞率与中继线数量的关系，用爱尔兰公式查表确定给定话务量所需的中继线配置。",
+          "importance": 2,
+          "difficulty": 3,
+          "weight": 6.2,
+          "minutes": 60,
+          "prereqs": []
+        },
+        {
+          "chapter": "第3章 交换技术",
+          "title": "电路交换与分组交换对比",
+          "summary": "能比较两种交换方式在时延、带宽占用与适用业务上的差异，判断实时业务应选用的方式。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 7.3,
+          "minutes": 50,
+          "prereqs": []
+        },
+        {
+          "chapter": "第3章 交换技术",
+          "title": "交换结构与信令流程",
+          "summary": "能说明空分与时分交换网络的结构，描述呼叫建立、维持与释放过程中信令交互的先后顺序。",
+          "importance": 1,
+          "difficulty": 2,
+          "weight": 3.1,
+          "minutes": 40,
+          "prereqs": []
+        },
+        {
+          "chapter": "第3章 交换技术",
+          "title": "虚电路与数据报的区别",
+          "summary": "能说明虚电路与数据报在路由决策时机、分组顺序与故障恢复上的差别，判断其各自适用场景。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5.2,
+          "minutes": 45,
+          "prereqs": []
+        },
+        {
+          "chapter": "第4章 路由与流量控制",
+          "title": "最短路径路由算法",
+          "summary": "能用迪杰斯特拉算法逐步求最短路径树，说明距离向量与链路状态算法在收敛过程上的差别。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 9.4,
+          "minutes": 60,
+          "prereqs": []
+        },
+        {
+          "chapter": "第4章 路由与流量控制",
+          "title": "拥塞控制与流量整形",
+          "summary": "能区分流量控制与拥塞控制在目标上的差别，说明漏桶与令牌桶整形对突发流量的平滑作用。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5.2,
+          "minutes": 45,
+          "prereqs": []
+        },
+        {
+          "chapter": "第4章 路由与流量控制",
+          "title": "网络可靠性与冗余设计",
+          "summary": "能由链路可靠度计算串并联网络的连通可靠度，说明自愈环与双归属在故障时的倒换过程。",
+          "importance": 2,
+          "difficulty": 3,
+          "weight": 6.2,
+          "minutes": 55,
+          "prereqs": []
+        },
+        {
+          "chapter": "第5章 网络体系与编址",
+          "title": "OSI与TCP/IP模型对照",
+          "summary": "能把开放系统互连七层与TCP/IP四层的功能对应起来，指出各层的典型协议与协议数据单元名称。",
+          "importance": 2,
+          "difficulty": 1,
+          "weight": 4.2,
+          "minutes": 30,
+          "prereqs": []
+        },
+        {
+          "chapter": "第5章 网络体系与编址",
+          "title": "IP编址与子网划分",
+          "summary": "能由地址与掩码确定网络号、广播地址与可用主机范围，按需求划分子网并汇总路由条目。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 9.4,
+          "minutes": 65,
+          "prereqs": []
+        },
+        {
+          "chapter": "第5章 网络体系与编址",
+          "title": "TCP的可靠传输机制",
+          "summary": "能说明确认重传、滑动窗口与拥塞窗口的配合，判断超时重传与快速重传的触发条件及影响。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 7.3,
+          "minutes": 50,
+          "prereqs": []
+        },
+        {
+          "chapter": "第6章 网络性能与规划",
+          "title": "网络性能指标体系",
+          "summary": "能区分时延、抖动、丢包率与吞吐量的测量口径，说明各指标对业务体验影响的不同程度。",
+          "importance": 2,
+          "difficulty": 1,
+          "weight": 4.2,
+          "minutes": 35,
+          "prereqs": []
+        },
+        {
+          "chapter": "第6章 网络性能与规划",
+          "title": "业务量预测与容量配置",
+          "summary": "能由历史业务量趋势预测规划期话务，按忙时峰值与冗余系数确定链路与设备的容量配置。",
+          "importance": 2,
+          "difficulty": 3,
+          "weight": 6.2,
+          "minutes": 60,
+          "prereqs": []
+        },
+        {
+          "chapter": "第6章 网络性能与规划",
+          "title": "网络优化与QoS保障",
+          "summary": "能说明业务分类与优先级标记的作用，判断队列调度与带宽预留对关键业务质量的改善效果。",
+          "importance": 1,
+          "difficulty": 2,
+          "weight": 3.1,
+          "minutes": 45,
+          "prereqs": []
+        }
+      ]
+    }
+  ]
+}

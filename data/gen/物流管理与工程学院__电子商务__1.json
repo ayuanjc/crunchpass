@@ -1,0 +1,825 @@
+{
+  "college": "物流管理与工程学院",
+  "major": "电子商务",
+  "batch": 1,
+  "courses": [
+    {
+      "name": "管理学",
+      "points": [
+        {
+          "chapter": "第1章 管理与管理者",
+          "title": "管理的定义与四项职能",
+          "summary": "能说明管理是为达成目标而协调他人活动的过程，并区分计划、组织、领导、控制四项职能的边界。",
+          "importance": 3,
+          "difficulty": 1,
+          "weight": 6.9,
+          "minutes": 30,
+          "prereqs": []
+        },
+        {
+          "chapter": "第1章 管理与管理者",
+          "title": "管理者的角色与技能结构",
+          "summary": "能列举管理者的十种角色，判断基层、中层、高层在技术技能、人际技能、概念技能上的侧重差异。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 3,
+          "minutes": 30,
+          "prereqs": []
+        },
+        {
+          "chapter": "第1章 管理与管理者",
+          "title": "管理环境的构成与分析方法",
+          "summary": "能区分一般环境与任务环境的具体要素，用 SWOT 归纳外部机会威胁与内部优势劣势。",
+          "importance": 1,
+          "difficulty": 2,
+          "weight": 3.4,
+          "minutes": 45,
+          "prereqs": []
+        },
+        {
+          "chapter": "第2章 管理思想的演进",
+          "title": "古典管理理论的三大流派",
+          "summary": "能说出泰勒科学管理、法约尔一般管理、韦伯科层制各自针对的管理问题，并比较三者在人性假设上的分歧。",
+          "importance": 2,
+          "difficulty": 1,
+          "weight": 5,
+          "minutes": 35,
+          "prereqs": []
+        },
+        {
+          "chapter": "第2章 管理思想的演进",
+          "title": "行为科学理论的核心主张",
+          "summary": "能说明霍桑试验的结论，解释非正式组织与社会心理因素对生产效率的影响，并指出其对管理实践的启示。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 2.7,
+          "minutes": 25,
+          "prereqs": []
+        },
+        {
+          "chapter": "第2章 管理思想的演进",
+          "title": "现代管理理论的主要学说",
+          "summary": "能区分系统管理理论、权变管理理论与决策理论看待组织问题的角度，判断哪种理论更适合解释特定管理现象。",
+          "importance": 1,
+          "difficulty": 2,
+          "weight": 3.2,
+          "minutes": 40,
+          "prereqs": []
+        },
+        {
+          "chapter": "第3章 计划与决策",
+          "title": "计划工作的性质与编制步骤",
+          "summary": "能按估量机会、设定目标、确定前提、拟定方案、择优、编制预算的顺序说明计划编制过程。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 7.3,
+          "minutes": 50,
+          "prereqs": []
+        },
+        {
+          "chapter": "第3章 计划与决策",
+          "title": "目标管理与目标体系分解",
+          "summary": "能把总目标按部门与个人逐层分解为可考核指标，并说明目标设定、过程检查与成果评价的循环步骤。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 6.6,
+          "minutes": 55,
+          "prereqs": [
+            "计划工作的性质与编制步骤"
+          ]
+        },
+        {
+          "chapter": "第3章 计划与决策",
+          "title": "决策的类型与一般过程",
+          "summary": "能区分程序化与非程序化决策，按识别问题、确定目标、拟定与评价方案、选择实施的顺序描述决策过程。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 7.1,
+          "minutes": 45,
+          "prereqs": []
+        },
+        {
+          "chapter": "第3章 计划与决策",
+          "title": "确定型与风险型决策方法",
+          "summary": "能用盈亏平衡分析和期望值法比较备选方案，判断不同自然状态概率下各方案收益与风险的大小。",
+          "importance": 2,
+          "difficulty": 3,
+          "weight": 5.3,
+          "minutes": 70,
+          "prereqs": [
+            "决策的类型与一般过程"
+          ]
+        },
+        {
+          "chapter": "第3章 计划与决策",
+          "title": "决策树的多阶段期望值计算",
+          "summary": "能画出多阶段决策树，从叶节点回推各方案期望收益并逐级剪枝，选出期望值最大的方案序列。",
+          "importance": 2,
+          "difficulty": 3,
+          "weight": 4.7,
+          "minutes": 80,
+          "prereqs": [
+            "确定型与风险型决策方法"
+          ]
+        },
+        {
+          "chapter": "第4章 组织设计",
+          "title": "管理幅度与管理层次的确定",
+          "summary": "能说明管理幅度与组织层次的相互制约关系，判断扁平结构与高耸结构在信息传递效率上的利弊。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5.1,
+          "minutes": 45,
+          "prereqs": []
+        },
+        {
+          "chapter": "第4章 组织设计",
+          "title": "直线制与事业部制的适用",
+          "summary": "能比较直线制、职能制、事业部制在指挥链、专业化分工与责任中心上的差别并选择适用场景。",
+          "importance": 1,
+          "difficulty": 2,
+          "weight": 2.6,
+          "minutes": 40,
+          "prereqs": [
+            "管理幅度与管理层次的确定"
+          ]
+        },
+        {
+          "chapter": "第4章 组织设计",
+          "title": "集权分权与授权的基本原则",
+          "summary": "能判断哪些权力应当集中、哪些可以下放，按责权对等与命令统一原则设计授权过程并说明越权的后果。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 3.3,
+          "minutes": 30,
+          "prereqs": []
+        },
+        {
+          "chapter": "第5章 领导与激励",
+          "title": "领导特质理论与行为理论",
+          "summary": "能说明领导者与管理者的区别，用关怀与结构两个维度解释领导行为四分图，判断四种风格的适用场合。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 4.6,
+          "minutes": 45,
+          "prereqs": []
+        },
+        {
+          "chapter": "第5章 领导与激励",
+          "title": "费德勒权变领导模型",
+          "summary": "能按上下级关系、任务结构、职位权力判断情境有利度，为不同情境匹配任务型或关系型领导风格。",
+          "importance": 2,
+          "difficulty": 3,
+          "weight": 5.2,
+          "minutes": 60,
+          "prereqs": [
+            "领导特质理论与行为理论"
+          ]
+        },
+        {
+          "chapter": "第5章 领导与激励",
+          "title": "需要层次与双因素理论",
+          "summary": "能区分保健因素与激励因素，用需要层次递进关系解释同一激励手段在不同员工身上的效果差异。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 6.5,
+          "minutes": 50,
+          "prereqs": []
+        },
+        {
+          "chapter": "第5章 领导与激励",
+          "title": "期望理论与公平理论",
+          "summary": "能用效价、期望值与工具性分析员工努力意愿，用投入产出比解释报酬不公平引发的行为调整。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5,
+          "minutes": 45,
+          "prereqs": [
+            "需要层次与双因素理论"
+          ]
+        },
+        {
+          "chapter": "第6章 控制与绩效改进",
+          "title": "控制过程与控制类型划分",
+          "summary": "能按确立标准、衡量绩效、纠正偏差三个环节说明控制过程，区分前馈、同期与反馈控制。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 7.2,
+          "minutes": 50,
+          "prereqs": []
+        },
+        {
+          "chapter": "第6章 控制与绩效改进",
+          "title": "绩效偏差分析与纠偏措施",
+          "summary": "能判断偏差来自标准设定还是执行环节，选择调整标准、改进作业或重新配置资源等纠偏方式。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5.3,
+          "minutes": 45,
+          "prereqs": [
+            "控制过程与控制类型划分"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "经济学",
+      "points": [
+        {
+          "chapter": "第1章 经济学导论与供求分析",
+          "title": "稀缺性与机会成本",
+          "summary": "能用生产可能性边界说明资源稀缺下的取舍，判断某项选择的机会成本由放弃的最高价值方案构成。",
+          "importance": 2,
+          "difficulty": 1,
+          "weight": 5.3,
+          "minutes": 25,
+          "prereqs": []
+        },
+        {
+          "chapter": "第1章 经济学导论与供求分析",
+          "title": "需求定理与需求曲线移动",
+          "summary": "能区分需求量变动与需求变动，判断价格、收入、偏好、相关品价格变化引起的是线上移动还是曲线平移。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 7.4,
+          "minutes": 45,
+          "prereqs": []
+        },
+        {
+          "chapter": "第1章 经济学导论与供求分析",
+          "title": "供给定理与市场均衡形成",
+          "summary": "能画出供给曲线并求出均衡价格与均衡数量，说明超额需求与超额供给如何推动价格回归均衡。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 7.9,
+          "minutes": 45,
+          "prereqs": [
+            "需求定理与需求曲线移动"
+          ]
+        },
+        {
+          "chapter": "第1章 经济学导论与供求分析",
+          "title": "供求同时变动的均衡比较",
+          "summary": "能同时移动供求曲线，判断新均衡价格与数量的方向，说明供需同向变动时价格与数量的不确定情形。",
+          "importance": 1,
+          "difficulty": 3,
+          "weight": 3.2,
+          "minutes": 65,
+          "prereqs": [
+            "供给定理与市场均衡形成"
+          ]
+        },
+        {
+          "chapter": "第2章 弹性与消费者行为",
+          "title": "需求价格弹性的计算",
+          "summary": "能用点弹性与弧弹性公式计算需求价格弹性，判断弹性大小与厂商总收益变动方向的关系。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 7.1,
+          "minutes": 65,
+          "prereqs": [
+            "需求定理与需求曲线移动"
+          ]
+        },
+        {
+          "chapter": "第2章 弹性与消费者行为",
+          "title": "弹性与厂商定价策略",
+          "summary": "能根据弹性差异判断提价或降价的收益效果，说明薄利多销成立所需的价格区间与需求条件。",
+          "importance": 1,
+          "difficulty": 2,
+          "weight": 3.6,
+          "minutes": 45,
+          "prereqs": [
+            "需求价格弹性的计算"
+          ]
+        },
+        {
+          "chapter": "第2章 弹性与消费者行为",
+          "title": "交叉弹性与收入弹性判别",
+          "summary": "能由交叉弹性符号判断商品是替代品还是互补品，用收入弹性区分正常品、必需品与奢侈品。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5.7,
+          "minutes": 40,
+          "prereqs": [
+            "需求价格弹性的计算"
+          ]
+        },
+        {
+          "chapter": "第2章 弹性与消费者行为",
+          "title": "基数效用与边际效用递减",
+          "summary": "能说明总效用与边际效用的关系，用边际效用递减规律解释需求曲线向右下方倾斜的原因。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 2.9,
+          "minutes": 30,
+          "prereqs": []
+        },
+        {
+          "chapter": "第2章 弹性与消费者行为",
+          "title": "无差异曲线与消费者均衡",
+          "summary": "能画出预算线与无差异曲线，按边际替代率等于价格比的条件求出效用最大化的商品组合。",
+          "importance": 2,
+          "difficulty": 3,
+          "weight": 5,
+          "minutes": 70,
+          "prereqs": [
+            "基数效用与边际效用递减"
+          ]
+        },
+        {
+          "chapter": "第3章 生产成本与市场结构",
+          "title": "短期成本曲线的相互关系",
+          "summary": "能说明平均成本、平均可变成本与边际成本的交点和走向，判断边际成本对平均成本曲线的拉动作用。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 7.6,
+          "minutes": 70,
+          "prereqs": []
+        },
+        {
+          "chapter": "第3章 生产成本与市场结构",
+          "title": "完全竞争厂商的短期均衡",
+          "summary": "能按价格等于边际成本确定产量，判断盈利、盈亏平衡与停业三种短期均衡状态的临界条件。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 7,
+          "minutes": 70,
+          "prereqs": [
+            "短期成本曲线的相互关系"
+          ]
+        },
+        {
+          "chapter": "第3章 生产成本与市场结构",
+          "title": "垄断厂商的定价与产量",
+          "summary": "能用边际收益等于边际成本确定垄断产量，比较垄断与竞争在价格、产量与社会福利上的差异。",
+          "importance": 2,
+          "difficulty": 3,
+          "weight": 5.5,
+          "minutes": 65,
+          "prereqs": [
+            "完全竞争厂商的短期均衡"
+          ]
+        },
+        {
+          "chapter": "第3章 生产成本与市场结构",
+          "title": "垄断竞争与寡头市场特征",
+          "summary": "能说出垄断竞争的产品差别与自由进出条件，列举寡头市场相互依存下厂商行为的典型特征。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 3.4,
+          "minutes": 25,
+          "prereqs": []
+        },
+        {
+          "chapter": "第4章 国民收入核算与决定",
+          "title": "国内生产总值的核算方法",
+          "summary": "能按支出法把消费、投资、政府购买与净出口加总核算国内生产总值，识别不计入核算范围的交易类型。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 7.7,
+          "minutes": 50,
+          "prereqs": []
+        },
+        {
+          "chapter": "第4章 国民收入核算与决定",
+          "title": "消费函数与乘数原理",
+          "summary": "能由边际消费倾向推出乘数，计算投资或政府支出变动引起的国民收入变动量并判断乘数发挥的条件。",
+          "importance": 2,
+          "difficulty": 3,
+          "weight": 4.9,
+          "minutes": 65,
+          "prereqs": [
+            "国内生产总值的核算方法"
+          ]
+        },
+        {
+          "chapter": "第5章 失业通胀与宏观政策",
+          "title": "失业的类型与衡量指标",
+          "summary": "能计算失业率与劳动参与率，区分摩擦性、结构性与周期性失业的成因，并判断其治理措施差异。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 2.8,
+          "minutes": 30,
+          "prereqs": []
+        },
+        {
+          "chapter": "第5章 失业通胀与宏观政策",
+          "title": "通货膨胀的成因与效应",
+          "summary": "能用消费物价指数衡量通胀，说明需求拉动与成本推动的传导过程及对债权人和储蓄者的影响。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5.6,
+          "minutes": 45,
+          "prereqs": [
+            "失业的类型与衡量指标"
+          ]
+        },
+        {
+          "chapter": "第5章 失业通胀与宏观政策",
+          "title": "财政政策与货币政策的工具",
+          "summary": "能列举政府购买、转移支付、税率与存款准备金率、公开市场操作等工具，判断紧缩或扩张的方向。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 7.4,
+          "minutes": 50,
+          "prereqs": []
+        }
+      ]
+    },
+    {
+      "name": "电子商务概论",
+      "points": [
+        {
+          "chapter": "第1章 电子商务概述与模式",
+          "title": "电子商务的概念与交易流程",
+          "summary": "能按交易前、交易中、交易后三个阶段描述电子商务流程，说明信息流、资金流与物流的配合关系。",
+          "importance": 2,
+          "difficulty": 1,
+          "weight": 5.5,
+          "minutes": 30,
+          "prereqs": []
+        },
+        {
+          "chapter": "第1章 电子商务概述与模式",
+          "title": "B2B 模式的业务形态",
+          "summary": "能区分企业间交易平台与供应链协同两类企业间形态，说明其在采购与分销环节承担的作用。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 6,
+          "minutes": 45,
+          "prereqs": []
+        },
+        {
+          "chapter": "第1章 电子商务概述与模式",
+          "title": "B2C 与 C2C 模式比较",
+          "summary": "能比较自营零售与平台零售在库存承担、信任机制与盈利来源上的差别，判断两类模式适用的商品品类。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5.2,
+          "minutes": 40,
+          "prereqs": [
+            "B2B 模式的业务形态"
+          ]
+        },
+        {
+          "chapter": "第1章 电子商务概述与模式",
+          "title": "线上引流线下消费的闭环设计",
+          "summary": "能说明线上领券、线下核销的闭环路径，判断社交关系链在拼团与分销中的转化方式与适用条件。",
+          "importance": 1,
+          "difficulty": 2,
+          "weight": 3.3,
+          "minutes": 45,
+          "prereqs": []
+        },
+        {
+          "chapter": "第1章 电子商务概述与模式",
+          "title": "电子商务对流通环节的影响",
+          "summary": "能说明电商缩短渠道层级、降低搜寻成本的作用，判断中间商被替代与被重构的具体情形。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 3.8,
+          "minutes": 25,
+          "prereqs": []
+        },
+        {
+          "chapter": "第2章 电子商务技术基础",
+          "title": "互联网体系结构与域名解析",
+          "summary": "能说明地址与域名的对应关系，描述域名解析把网址转换为服务器地址的过程并指出缓存的作用。",
+          "importance": 2,
+          "difficulty": 1,
+          "weight": 5.7,
+          "minutes": 35,
+          "prereqs": []
+        },
+        {
+          "chapter": "第2章 电子商务技术基础",
+          "title": "客户端与服务器的交互过程",
+          "summary": "能按请求、处理、响应三个阶段说明浏览器与服务器交互，解释状态码与页面渲染的关系。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5.1,
+          "minutes": 45,
+          "prereqs": [
+            "互联网体系结构与域名解析"
+          ]
+        },
+        {
+          "chapter": "第2章 电子商务技术基础",
+          "title": "电子商务网站的三层架构",
+          "summary": "能区分表示层、业务逻辑层与数据访问层的职责，判断一项功能改动应落在哪一层并说明理由。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5.8,
+          "minutes": 45,
+          "prereqs": []
+        },
+        {
+          "chapter": "第2章 电子商务技术基础",
+          "title": "数据库在商品管理中的应用",
+          "summary": "能说明商品、库存、订单三类数据表的关联方式，解释主键与外键在保证数据一致上的作用。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5.5,
+          "minutes": 45,
+          "prereqs": []
+        },
+        {
+          "chapter": "第3章 网络营销与客户关系",
+          "title": "网络市场调研的实施方法",
+          "summary": "能设计问卷调研与竞品抓取两类方案，判断样本偏差、回收率与问题设计对结论可靠性的影响。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 6,
+          "minutes": 50,
+          "prereqs": []
+        },
+        {
+          "chapter": "第3章 网络营销与客户关系",
+          "title": "网络消费者行为影响因素",
+          "summary": "能从价格敏感、信任、体验三方面分析购买决策，说明评价与晒单在成交环节起到的推动作用。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 7.7,
+          "minutes": 60,
+          "prereqs": []
+        },
+        {
+          "chapter": "第3章 网络营销与客户关系",
+          "title": "客户关系管理的核心指标",
+          "summary": "能计算复购率、客单价与客户终身价值，判断拉新投入与留存投入的优先顺序及资源配比。",
+          "importance": 2,
+          "difficulty": 3,
+          "weight": 5.2,
+          "minutes": 60,
+          "prereqs": []
+        },
+        {
+          "chapter": "第4章 电子支付与物流",
+          "title": "电子支付系统的构成",
+          "summary": "能说出支付网关、清算机构与银行账户体系的分工，说明一笔线上支付从下单到回执的信息流转。",
+          "importance": 2,
+          "difficulty": 1,
+          "weight": 5.7,
+          "minutes": 30,
+          "prereqs": []
+        },
+        {
+          "chapter": "第4章 电子支付与物流",
+          "title": "第三方支付与移动支付流程",
+          "summary": "能描述扫码支付中付款方、收款方与支付机构之间的授权与扣款顺序，判断资金到账时点。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 8.2,
+          "minutes": 50,
+          "prereqs": [
+            "电子支付系统的构成"
+          ]
+        },
+        {
+          "chapter": "第4章 电子支付与物流",
+          "title": "电子商务物流模式的比较",
+          "summary": "能比较自营物流、第三方物流与仓配一体的成本结构，按订单密度与时效要求选择配送方案。",
+          "importance": 2,
+          "difficulty": 3,
+          "weight": 5.1,
+          "minutes": 60,
+          "prereqs": []
+        },
+        {
+          "chapter": "第5章 电子商务安全与法律",
+          "title": "电子商务交易的安全需求",
+          "summary": "能按保密性、完整性、身份真实性、不可否认性四类需求，把具体攻击手法归类到对应的安全目标。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5.8,
+          "minutes": 45,
+          "prereqs": []
+        },
+        {
+          "chapter": "第5章 电子商务安全与法律",
+          "title": "数字证书与电子签名",
+          "summary": "能说明证书颁发与逐级校验的信任链，解释电子签名如何同时实现身份确认、内容防篡改与不可否认。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 7.4,
+          "minutes": 55,
+          "prereqs": [
+            "电子商务交易的安全需求"
+          ]
+        },
+        {
+          "chapter": "第5章 电子商务安全与法律",
+          "title": "电子商务消费者权益保护",
+          "summary": "能说明七日无理由退货的适用与排除情形，判断平台与商家在交易纠纷中的责任分担与处理流程。",
+          "importance": 1,
+          "difficulty": 2,
+          "weight": 3,
+          "minutes": 45,
+          "prereqs": []
+        }
+      ]
+    },
+    {
+      "name": "电子商务运营管理与实务",
+      "points": [
+        {
+          "chapter": "第1章 运营体系与指标口径",
+          "title": "电商运营的指标体系构成",
+          "summary": "能按流量、转化、客单、复购四层拆解运营指标，说明各层指标之间的乘数关系与提升优先级。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 7.4,
+          "minutes": 50,
+          "prereqs": []
+        },
+        {
+          "chapter": "第1章 运营体系与指标口径",
+          "title": "店铺定位与目标人群画像",
+          "summary": "能从年龄、消费能力、使用场景三个维度刻画人群画像，据此确定价格带、视觉风格与主推品类。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5.3,
+          "minutes": 45,
+          "prereqs": []
+        },
+        {
+          "chapter": "第1章 运营体系与指标口径",
+          "title": "运营岗位分工与协作流程",
+          "summary": "能说明运营、推广、视觉、客服、仓储的职责边界，判断一次上新活动中各岗位的任务流转顺序。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 3.1,
+          "minutes": 30,
+          "prereqs": []
+        },
+        {
+          "chapter": "第2章 商品与店铺运营",
+          "title": "商品结构规划与品类组合",
+          "summary": "能按引流款、利润款、形象款划分商品角色，判断品类宽度与深度对动销率和库存压力的影响。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 7.8,
+          "minutes": 65,
+          "prereqs": [
+            "店铺定位与目标人群画像"
+          ]
+        },
+        {
+          "chapter": "第2章 商品与店铺运营",
+          "title": "商品标题与主图的优化",
+          "summary": "能按核心词、属性词、场景词组合商品标题，判断主图中可用于提升点击率的具体改动方向。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 7,
+          "minutes": 50,
+          "prereqs": []
+        },
+        {
+          "chapter": "第2章 商品与店铺运营",
+          "title": "商品定价的常用方法",
+          "summary": "能比较成本加成、竞争导向与心理定价的适用条件，判断促销价与日常价之间的价格锚如何设置。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 3.6,
+          "minutes": 35,
+          "prereqs": []
+        },
+        {
+          "chapter": "第2章 商品与店铺运营",
+          "title": "详情页卖点提炼与排版",
+          "summary": "能按痛点、卖点、证据、行动的顺序组织详情页，判断长图的信息密度对成交转化的实际影响。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5.7,
+          "minutes": 50,
+          "prereqs": [
+            "商品标题与主图的优化"
+          ]
+        },
+        {
+          "chapter": "第2章 商品与店铺运营",
+          "title": "库存周转与补货计划",
+          "summary": "能计算周转天数与安全库存，按销量趋势、备货周期与资金占用确定补货点与单次补货量。",
+          "importance": 2,
+          "difficulty": 3,
+          "weight": 4.9,
+          "minutes": 60,
+          "prereqs": []
+        },
+        {
+          "chapter": "第3章 流量运营与活动策划",
+          "title": "站内搜索流量的获取",
+          "summary": "能判断关键词与类目对搜索排序的影响，说明销量、评价、点击率在搜索权重中各自的作用。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 7.6,
+          "minutes": 50,
+          "prereqs": [
+            "商品标题与主图的优化"
+          ]
+        },
+        {
+          "chapter": "第3章 流量运营与活动策划",
+          "title": "付费推广的出价与调优",
+          "summary": "能按点击成本与转化率计算推广投产比，判断提价抢位、降价控成本与人群收窄之间的取舍。",
+          "importance": 2,
+          "difficulty": 3,
+          "weight": 5.5,
+          "minutes": 70,
+          "prereqs": []
+        },
+        {
+          "chapter": "第3章 流量运营与活动策划",
+          "title": "平台大促的报名与备货",
+          "summary": "能按蓄水、预热、爆发、返场排定活动时间表，估算活动期的备货量与仓储发货的承压能力。",
+          "importance": 2,
+          "difficulty": 3,
+          "weight": 4.8,
+          "minutes": 65,
+          "prereqs": [
+            "库存周转与补货计划"
+          ]
+        },
+        {
+          "chapter": "第3章 流量运营与活动策划",
+          "title": "内容种草与直播引流",
+          "summary": "能设计短视频预热、直播间承接的引流路径，判断内容调性与目标人群的匹配度及转化节点。",
+          "importance": 1,
+          "difficulty": 2,
+          "weight": 2.8,
+          "minutes": 50,
+          "prereqs": []
+        },
+        {
+          "chapter": "第4章 订单履约与客户服务",
+          "title": "订单处理与发货时效管理",
+          "summary": "能说明订单审核、拣货、打包、交接的节点，判断超时发货的考核口径与流程中的改善方向。",
+          "importance": 3,
+          "difficulty": 1,
+          "weight": 6.9,
+          "minutes": 35,
+          "prereqs": []
+        },
+        {
+          "chapter": "第4章 订单履约与客户服务",
+          "title": "退换货与纠纷处理流程",
+          "summary": "能按责任归属区分品质、物流、描述不符三类售后，说明举证材料与赔付标准的确定方式。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5.6,
+          "minutes": 50,
+          "prereqs": [
+            "订单处理与发货时效管理"
+          ]
+        },
+        {
+          "chapter": "第4章 订单履约与客户服务",
+          "title": "客服话术与询单转化提升",
+          "summary": "能设计询单阶段的应答结构与催付话术，判断首响时长、响应质量与询单转化率之间的关联。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 3.4,
+          "minutes": 30,
+          "prereqs": []
+        },
+        {
+          "chapter": "第5章 运营数据分析与复盘",
+          "title": "转化率漏斗的拆解方法",
+          "summary": "能按曝光、点击、加购、下单、支付逐层计算流失率，定位流失最严重的那一段环节并给出改进动作。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 7.7,
+          "minutes": 65,
+          "prereqs": [
+            "电商运营的指标体系构成"
+          ]
+        },
+        {
+          "chapter": "第5章 运营数据分析与复盘",
+          "title": "投产比与推广预算评估",
+          "summary": "能由客单价、毛利率与转化率推算可承受的获客成本，判断推广预算的盈亏边界与放量条件。",
+          "importance": 2,
+          "difficulty": 3,
+          "weight": 5.2,
+          "minutes": 60,
+          "prereqs": [
+            "付费推广的出价与调优"
+          ]
+        },
+        {
+          "chapter": "第5章 运营数据分析与复盘",
+          "title": "运营复盘报告的撰写",
+          "summary": "能按目标、结果、差异、原因、动作的结构写出复盘结论，把指标差异落到可执行改进项。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5.7,
+          "minutes": 50,
+          "prereqs": [
+            "转化率漏斗的拆解方法"
+          ]
+        }
+      ]
+    }
+  ]
+}

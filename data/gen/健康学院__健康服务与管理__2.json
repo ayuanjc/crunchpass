@@ -1,0 +1,779 @@
+{
+  "college": "健康学院",
+  "major": "健康服务与管理",
+  "batch": 2,
+  "courses": [
+    {
+      "name": "中医学概论",
+      "points": [
+        {
+          "chapter": "第1章 中医学的哲学基础",
+          "title": "阴阳学说的基本内容",
+          "summary": "能说明阴阳的对立制约、互根互用与消长转化，判断人体生理状态与病理变化中的阴阳属性归属。",
+          "importance": 2,
+          "difficulty": 1,
+          "weight": 6,
+          "minutes": 35,
+          "prereqs": []
+        },
+        {
+          "chapter": "第1章 中医学的哲学基础",
+          "title": "五行学说的生克乘侮",
+          "summary": "能按五行次序说明相生相克关系，判断相乘与相侮的形成条件及其在脏腑病变传变中的具体表现。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 6,
+          "minutes": 60,
+          "prereqs": [
+            "阴阳学说的基本内容"
+          ]
+        },
+        {
+          "chapter": "第2章 藏象学说",
+          "title": "五脏的生理功能与特性",
+          "summary": "能概括心主血脉、肺主气与脾主运化等核心功能，判断五脏在气血生成与运行中的具体分工。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 8.2,
+          "minutes": 65,
+          "prereqs": []
+        },
+        {
+          "chapter": "第2章 藏象学说",
+          "title": "六腑的传化特点与共性",
+          "summary": "能说明六腑传化物而不藏的共性，判断胆、胃与三焦在饮食消化与气化过程中承担的具体作用。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 3.8,
+          "minutes": 35,
+          "prereqs": [
+            "五脏的生理功能与特性"
+          ]
+        },
+        {
+          "chapter": "第2章 藏象学说",
+          "title": "脏腑之间的生理联系",
+          "summary": "能说明心肾相交、肝脾协调与肺肾相生的机制，判断一脏病变波及他脏时的传变路径与先后次序。",
+          "importance": 2,
+          "difficulty": 3,
+          "weight": 6,
+          "minutes": 70,
+          "prereqs": [
+            "五脏的生理功能与特性",
+            "六腑的传化特点与共性"
+          ]
+        },
+        {
+          "chapter": "第3章 精气血津液",
+          "title": "气的分类与生理功能",
+          "summary": "能区分元气、宗气、营气与卫气四类，判断推动、温煦、防御与固摄功能不足时的典型表现。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 7.7,
+          "minutes": 60,
+          "prereqs": []
+        },
+        {
+          "chapter": "第3章 精气血津液",
+          "title": "血的生成过程与运行机制",
+          "summary": "能说明水谷精微化生血液的过程，判断心气推动与肝藏血、脾统血在血液运行中的配合关系。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 6,
+          "minutes": 55,
+          "prereqs": [
+            "气的分类与生理功能"
+          ]
+        },
+        {
+          "chapter": "第4章 经络学说",
+          "title": "十二经脉的走向与流注",
+          "summary": "能手三阴从胸走手、手三阳从手走头等走向规律，判断十二经脉之间的交接次序与气血流注方向。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 3.8,
+          "minutes": 40,
+          "prereqs": []
+        },
+        {
+          "chapter": "第5章 病因病机",
+          "title": "六淫的致病特点与规律",
+          "summary": "能概括风、寒、暑、湿、燥、火各自的致病特征，判断其与季节、病位和证候表现之间的对应关系。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 7.7,
+          "minutes": 65,
+          "prereqs": []
+        },
+        {
+          "chapter": "第5章 病因病机",
+          "title": "七情内伤的致病机制",
+          "summary": "能说明情志过极伤及五脏的对应关系，判断气机紊乱在情志致病中的核心作用与典型证候表现。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 6,
+          "minutes": 55,
+          "prereqs": [
+            "六淫的致病特点与规律"
+          ]
+        },
+        {
+          "chapter": "第6章 诊法",
+          "title": "望诊的主要内容与要点",
+          "summary": "能说明望神、望色与望舌的观察要点，判断面色与舌象变化所提示的脏腑虚实倾向与病情转归。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 3.8,
+          "minutes": 40,
+          "prereqs": []
+        },
+        {
+          "chapter": "第6章 诊法",
+          "title": "脉诊的部位与常见脉象",
+          "summary": "能说明寸口诊法的脏腑分候，判断浮沉迟数与滑涩等常见脉象的主病方向与相兼脉的临床意义。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 6,
+          "minutes": 65,
+          "prereqs": [
+            "望诊的主要内容与要点"
+          ]
+        },
+        {
+          "chapter": "第7章 辨证",
+          "title": "八纲辨证的基本要点",
+          "summary": "能按表里、寒热、虚实与阴阳归纳证候，判断复杂证候中主次关系与真假寒热的辨别思路。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 7.7,
+          "minutes": 80,
+          "prereqs": [
+            "望诊的主要内容与要点",
+            "脉诊的部位与常见脉象"
+          ]
+        },
+        {
+          "chapter": "第7章 辨证",
+          "title": "脏腑辨证的基本方法",
+          "summary": "能按病位与病性确定脏腑证型，判断同一症状在不同脏腑证候中的鉴别要点与相应的选方依据。",
+          "importance": 2,
+          "difficulty": 3,
+          "weight": 6,
+          "minutes": 75,
+          "prereqs": [
+            "八纲辨证的基本要点"
+          ]
+        },
+        {
+          "chapter": "第8章 治则与治法",
+          "title": "治病求本与正治反治",
+          "summary": "能说明治病求本的含义，判断正治与反治、标本缓急在具体病证中的选用依据与实施先后次序。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 7.7,
+          "minutes": 60,
+          "prereqs": [
+            "脏腑辨证的基本方法"
+          ]
+        },
+        {
+          "chapter": "第9章 中药与方剂基础",
+          "title": "中药的四气五味与归经",
+          "summary": "能说明四气五味与升降浮沉的药性含义，判断药物功效取向与配伍时的取舍原则及使用禁忌。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 3.8,
+          "minutes": 30,
+          "prereqs": []
+        },
+        {
+          "chapter": "第10章 针灸推拿基础",
+          "title": "常用腧穴的定位与主治",
+          "summary": "能按体表标志定位合谷、足三里等常用腧穴，判断其主治范围与针刺操作中的注意事项与禁忌。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 3.8,
+          "minutes": 30,
+          "prereqs": [
+            "中药的四气五味与归经"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "流行病学",
+      "points": [
+        {
+          "chapter": "第1章 流行病学绪论",
+          "title": "流行病学的定义与研究内容",
+          "summary": "能说明流行病学以人群为对象、以分布与影响因素为核心的研究内容，判断其与临床医学的分工差别。",
+          "importance": 2,
+          "difficulty": 1,
+          "weight": 6.1,
+          "minutes": 30,
+          "prereqs": []
+        },
+        {
+          "chapter": "第2章 疾病的分布",
+          "title": "疾病频率的测量指标",
+          "summary": "能区分发病率、患病率与死亡率，判断不同指标在描述疾病负担与评价防制效果时的适用情形。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 8.3,
+          "minutes": 60,
+          "prereqs": [
+            "流行病学的定义与研究内容"
+          ]
+        },
+        {
+          "chapter": "第2章 疾病的分布",
+          "title": "疾病分布的三间描述",
+          "summary": "能按时间、地区与人群三个维度描述疾病分布，判断聚集性与季节性分布在资料表达上的基本方式。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 3.9,
+          "minutes": 35,
+          "prereqs": [
+            "疾病频率的测量指标"
+          ]
+        },
+        {
+          "chapter": "第3章 描述性研究",
+          "title": "现况调查的设计与用途",
+          "summary": "能说明抽样方法与样本量确定的基本要求，判断现况调查在提供患病率与病因线索上的主要局限。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 6.1,
+          "minutes": 60,
+          "prereqs": [
+            "疾病分布的三间描述"
+          ]
+        },
+        {
+          "chapter": "第4章 队列研究",
+          "title": "队列研究的基本原理",
+          "summary": "能说明暴露组与非暴露组的随访比较逻辑，判断累积发病率与发病密度两类指标的使用条件。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 7.8,
+          "minutes": 65,
+          "prereqs": [
+            "疾病频率的测量指标"
+          ]
+        },
+        {
+          "chapter": "第4章 队列研究",
+          "title": "队列研究的资料分析",
+          "summary": "能计算相对危险度与归因危险度，判断失访比例与随访时间长短对效应估计结果的影响方向。",
+          "importance": 2,
+          "difficulty": 3,
+          "weight": 6.1,
+          "minutes": 80,
+          "prereqs": [
+            "队列研究的基本原理"
+          ]
+        },
+        {
+          "chapter": "第5章 病例对照研究",
+          "title": "病例对照研究的设计",
+          "summary": "能说明病例与对照的选择原则与匹配的目的，判断其与队列研究在时序与证据强度上的主要差别。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 7.8,
+          "minutes": 65,
+          "prereqs": [
+            "队列研究的基本原理"
+          ]
+        },
+        {
+          "chapter": "第5章 病例对照研究",
+          "title": "OR值的计算与解释",
+          "summary": "能由四格表计算比值比并解释其含义，判断罕见病假设下比值比对相对危险度的近似条件。",
+          "importance": 2,
+          "difficulty": 3,
+          "weight": 6.1,
+          "minutes": 75,
+          "prereqs": [
+            "病例对照研究的设计"
+          ]
+        },
+        {
+          "chapter": "第6章 实验流行病学",
+          "title": "实验性研究的分组与盲法",
+          "summary": "能说明随机分组、设立对照与盲法的实施要点，判断其在控制偏倚与保证组间可比性上的作用。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 6.1,
+          "minutes": 60,
+          "prereqs": []
+        },
+        {
+          "chapter": "第6章 实验流行病学",
+          "title": "现场试验与社区干预试验",
+          "summary": "能区分临床试验、现场试验与社区干预试验的对象与目的，判断各自在实施中面临的组织难点。",
+          "importance": 1,
+          "difficulty": 2,
+          "weight": 3.9,
+          "minutes": 45,
+          "prereqs": [
+            "实验性研究的分组与盲法"
+          ]
+        },
+        {
+          "chapter": "第7章 偏倚与混杂",
+          "title": "选择偏倚与信息偏倚",
+          "summary": "能说明选择偏倚与信息偏倚的产生环节，判断回忆偏倚与报告偏倚对效应估计的扭曲方向。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 7.8,
+          "minutes": 60,
+          "prereqs": []
+        },
+        {
+          "chapter": "第7章 偏倚与混杂",
+          "title": "混杂因素的控制方法",
+          "summary": "能说明混杂因素需与研究因素和结局同时相关的条件，判断设计阶段与分析阶段的控制手段。",
+          "importance": 2,
+          "difficulty": 3,
+          "weight": 6.1,
+          "minutes": 75,
+          "prereqs": [
+            "病例对照研究的设计",
+            "选择偏倚与信息偏倚"
+          ]
+        },
+        {
+          "chapter": "第8章 病因推断",
+          "title": "病因推断的因果标准",
+          "summary": "能列举关联的时间顺序、剂量反应与一致性等标准，判断关联与因果之间推断的限度与适用条件。",
+          "importance": 1,
+          "difficulty": 2,
+          "weight": 3.9,
+          "minutes": 60,
+          "prereqs": [
+            "队列研究的资料分析",
+            "病例对照研究的设计"
+          ]
+        },
+        {
+          "chapter": "第9章 传染病流行病学",
+          "title": "传染病流行过程的三环节",
+          "summary": "能说明传染源、传播途径与易感人群的相互关系，判断针对各环节的防制措施及其效果差别。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 6.1,
+          "minutes": 60,
+          "prereqs": []
+        },
+        {
+          "chapter": "第9章 传染病流行病学",
+          "title": "暴发调查的基本步骤",
+          "summary": "能按核实诊断、病例搜索、描述分布与提出假设的次序开展暴发调查，判断控制措施的介入时机。",
+          "importance": 2,
+          "difficulty": 3,
+          "weight": 6.1,
+          "minutes": 85,
+          "prereqs": [
+            "传染病流行过程的三环节"
+          ]
+        },
+        {
+          "chapter": "第10章 疾病筛检与诊断试验",
+          "title": "筛检试验的评价指标",
+          "summary": "能计算灵敏度、特异度与预测值，判断患病率变化对阳性预测值的影响以及各类偏倚的识别。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 7.8,
+          "minutes": 80,
+          "prereqs": [
+            "疾病频率的测量指标"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "卫生统计学",
+      "points": [
+        {
+          "chapter": "第1章 绪论与基本概念",
+          "title": "统计资料的变量类型",
+          "summary": "能区分计量、计数与等级资料三类变量，判断不同变量类型对应的统计描述与分析方法选择。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 3.9,
+          "minutes": 25,
+          "prereqs": []
+        },
+        {
+          "chapter": "第1章 绪论与基本概念",
+          "title": "总体与样本的基本概念",
+          "summary": "能说明总体、样本、参数与统计量之间的含义差别，判断抽样误差产生的原因与其主要表现。",
+          "importance": 2,
+          "difficulty": 1,
+          "weight": 6.1,
+          "minutes": 30,
+          "prereqs": [
+            "统计资料的变量类型"
+          ]
+        },
+        {
+          "chapter": "第2章 统计表与统计图",
+          "title": "统计表的编制规范",
+          "summary": "能按标题、标目与线条的基本要求编制统计表，判断三线表与复合表各自适用的表达场合。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 3.9,
+          "minutes": 30,
+          "prereqs": []
+        },
+        {
+          "chapter": "第2章 统计表与统计图",
+          "title": "常用统计图的选用",
+          "summary": "能按资料类型选择直方图、条图与散点图等图形，判断误用图形导致的表达失真与信息丢失。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 3.9,
+          "minutes": 35,
+          "prereqs": [
+            "统计表的编制规范"
+          ]
+        },
+        {
+          "chapter": "第3章 定量资料的统计描述",
+          "title": "集中趋势的描述指标",
+          "summary": "能计算均数、中位数与几何均数，判断偏态分布与等比数列资料下应当选用的描述指标及其适用条件。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 6.1,
+          "minutes": 55,
+          "prereqs": [
+            "总体与样本的基本概念"
+          ]
+        },
+        {
+          "chapter": "第3章 定量资料的统计描述",
+          "title": "离散趋势的描述指标",
+          "summary": "能计算标准差、四分位数间距与变异系数，判断不同量纲资料之间变异程度的比较方法与适用条件。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 6.1,
+          "minutes": 55,
+          "prereqs": [
+            "集中趋势的描述指标"
+          ]
+        },
+        {
+          "chapter": "第4章 正态分布与参考值范围",
+          "title": "正态分布的特征与面积规律",
+          "summary": "能说明正态曲线的对称性与标准差面积分布规律，判断变量取值落在指定区间的概率估算。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 6.1,
+          "minutes": 60,
+          "prereqs": [
+            "离散趋势的描述指标"
+          ]
+        },
+        {
+          "chapter": "第4章 正态分布与参考值范围",
+          "title": "医学参考值范围的制定",
+          "summary": "能按百分位数法或正态分布法确定参考值范围，判断单双侧界值与所需样本量的选择依据。",
+          "importance": 2,
+          "difficulty": 3,
+          "weight": 6.1,
+          "minutes": 65,
+          "prereqs": [
+            "正态分布的特征与面积规律"
+          ]
+        },
+        {
+          "chapter": "第5章 参数估计与假设检验",
+          "title": "标准误与可信区间",
+          "summary": "能说明均数标准误的含义及其与标准差的关系，判断总体均数95%可信区间的计算与解释。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 6.1,
+          "minutes": 65,
+          "prereqs": [
+            "正态分布的特征与面积规律"
+          ]
+        },
+        {
+          "chapter": "第5章 参数估计与假设检验",
+          "title": "假设检验的基本步骤",
+          "summary": "能按建立假设、选定检验、计算统计量与推断结论四步完成检验，判断两类错误的含义与控制。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 8.3,
+          "minutes": 60,
+          "prereqs": [
+            "标准误与可信区间"
+          ]
+        },
+        {
+          "chapter": "第6章 t检验",
+          "title": "配对与成组t检验",
+          "summary": "能按设计类型选择配对或成组t检验，判断方差齐性检验与校正方法的使用条件及适用场合。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 7.8,
+          "minutes": 75,
+          "prereqs": [
+            "假设检验的基本步骤"
+          ]
+        },
+        {
+          "chapter": "第7章 方差分析",
+          "title": "方差分析的基本思想",
+          "summary": "能说明总变异分解为组间与组内变异的思路，判断多组比较不宜反复使用t检验的原因与后果。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 7.8,
+          "minutes": 80,
+          "prereqs": [
+            "配对与成组t检验"
+          ]
+        },
+        {
+          "chapter": "第8章 卡方检验",
+          "title": "四格表卡方检验的步骤",
+          "summary": "能由四格表计算卡方值并判断关联方向，说明理论频数较小时应采用的校正公式或确切概率法。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 7.8,
+          "minutes": 75,
+          "prereqs": [
+            "配对与成组t检验"
+          ]
+        },
+        {
+          "chapter": "第9章 秩和检验",
+          "title": "秩和检验的适用情形",
+          "summary": "能说明秩和检验基于秩次比较的原理，判断等级资料与严重偏态资料应当选用的分析方法。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 6.1,
+          "minutes": 60,
+          "prereqs": [
+            "离散趋势的描述指标"
+          ]
+        },
+        {
+          "chapter": "第10章 直线相关与回归",
+          "title": "相关系数的计算与解释",
+          "summary": "能计算积差相关系数并判断其方向与强度，说明相关关系不能直接推定为因果关系的理由。",
+          "importance": 2,
+          "difficulty": 3,
+          "weight": 6.1,
+          "minutes": 70,
+          "prereqs": [
+            "离散趋势的描述指标"
+          ]
+        },
+        {
+          "chapter": "第10章 直线相关与回归",
+          "title": "直线回归方程的建立",
+          "summary": "能按最小二乘原则求回归系数与截距，判断回归系数假设检验与决定系数取值的解释方式。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 7.8,
+          "minutes": 80,
+          "prereqs": [
+            "相关系数的计算与解释"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "健康管理学",
+      "points": [
+        {
+          "chapter": "第1章 健康管理概论",
+          "title": "健康管理的概念与流程",
+          "summary": "能说明健康管理的定义与检测、评估、干预的循环流程，判断其与临床诊疗在目标上的根本区别。",
+          "importance": 3,
+          "difficulty": 1,
+          "weight": 8.3,
+          "minutes": 35,
+          "prereqs": []
+        },
+        {
+          "chapter": "第1章 健康管理概论",
+          "title": "健康管理的服务对象与层次",
+          "summary": "能区分健康人群、亚健康人群与患病人群的服务重点，判断三级预防策略在健康管理中的对应关系。",
+          "importance": 2,
+          "difficulty": 1,
+          "weight": 6.1,
+          "minutes": 30,
+          "prereqs": [
+            "健康管理的概念与流程"
+          ]
+        },
+        {
+          "chapter": "第2章 健康信息收集与健康档案",
+          "title": "健康信息的收集内容",
+          "summary": "能列举生活方式、既往史与体格检查等收集内容，判断问卷设计、知情同意与质量控制的要求。",
+          "importance": 2,
+          "difficulty": 1,
+          "weight": 6.1,
+          "minutes": 35,
+          "prereqs": []
+        },
+        {
+          "chapter": "第2章 健康信息收集与健康档案",
+          "title": "健康档案的建立与管理",
+          "summary": "能说明个人健康档案的构成要素与记录格式，判断档案更新、隐私保护与信息共享的实施要点。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 6.1,
+          "minutes": 55,
+          "prereqs": [
+            "健康信息的收集内容"
+          ]
+        },
+        {
+          "chapter": "第3章 健康风险评估",
+          "title": "健康风险评估的基本原理",
+          "summary": "能说明危险因素与发病风险之间的量化关系，判断相对危险度与人群归因危险度在评估中的用途。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 7.8,
+          "minutes": 60,
+          "prereqs": [
+            "健康管理的概念与流程"
+          ]
+        },
+        {
+          "chapter": "第3章 健康风险评估",
+          "title": "风险评估的问卷与指标",
+          "summary": "能识别问卷中的生活方式、代谢指标与家族史条目，判断评分模型输出风险等级的含义与解读方式。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 6.1,
+          "minutes": 55,
+          "prereqs": [
+            "健康风险评估的基本原理"
+          ]
+        },
+        {
+          "chapter": "第3章 健康风险评估",
+          "title": "风险沟通与结果解释",
+          "summary": "能说明风险沟通中绝对风险与相对风险的表述差异，判断避免过度解读与不当恐吓的沟通策略。",
+          "importance": 1,
+          "difficulty": 2,
+          "weight": 3.9,
+          "minutes": 45,
+          "prereqs": [
+            "风险评估的问卷与指标"
+          ]
+        },
+        {
+          "chapter": "第4章 健康干预",
+          "title": "健康干预方案的设计",
+          "summary": "能按目标设定、措施选择与进度安排设计干预方案，判断其与风险等级相匹配的干预强度要求。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 6.1,
+          "minutes": 65,
+          "prereqs": [
+            "健康风险评估的基本原理"
+          ]
+        },
+        {
+          "chapter": "第4章 健康干预",
+          "title": "干预实施与依从性管理",
+          "summary": "能说明提高依从性的随访、提醒与激励机制，判断脱落与失访对干预效果评价结果的影响方向。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 6.1,
+          "minutes": 60,
+          "prereqs": [
+            "健康干预方案的设计"
+          ]
+        },
+        {
+          "chapter": "第5章 生活方式管理",
+          "title": "生活方式管理的核心内容",
+          "summary": "能概括合理膳食、适量运动、戒烟限酒与心理平衡四项内容，判断行为改变中的关键环节与常见障碍。",
+          "importance": 2,
+          "difficulty": 1,
+          "weight": 6.1,
+          "minutes": 35,
+          "prereqs": []
+        },
+        {
+          "chapter": "第5章 生活方式管理",
+          "title": "行为改变阶段与干预策略",
+          "summary": "能按前意向、意向、准备、行动与维持五个阶段划分，判断各阶段相匹配的干预策略与工作重点。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 7.8,
+          "minutes": 70,
+          "prereqs": [
+            "生活方式管理的核心内容"
+          ]
+        },
+        {
+          "chapter": "第6章 慢性病健康管理",
+          "title": "高血压的健康管理",
+          "summary": "能说明血压监测、用药依从与生活方式干预的要点，判断分级管理中的随访频次与转诊时机安排。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 7.8,
+          "minutes": 60,
+          "prereqs": [
+            "健康干预方案的设计"
+          ]
+        },
+        {
+          "chapter": "第6章 慢性病健康管理",
+          "title": "糖尿病的健康管理",
+          "summary": "能说明血糖监测、饮食控制与运动处方的配合，判断并发症筛查在长期管理中的时间安排与频次。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 7.8,
+          "minutes": 60,
+          "prereqs": [
+            "健康干预方案的设计"
+          ]
+        },
+        {
+          "chapter": "第7章 重点人群健康管理",
+          "title": "老年人健康管理要点",
+          "summary": "能说明老年人功能评估、跌倒预防与多重用药管理的重点，判断综合评估的实施步骤与复查频次。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 6.1,
+          "minutes": 55,
+          "prereqs": [
+            "健康风险评估的基本原理"
+          ]
+        },
+        {
+          "chapter": "第7章 重点人群健康管理",
+          "title": "职业人群健康管理",
+          "summary": "能说明职业人群久坐、压力与代谢风险的干预重点，判断单位健康促进项目的组织与评价要点。",
+          "importance": 1,
+          "difficulty": 2,
+          "weight": 3.9,
+          "minutes": 45,
+          "prereqs": [
+            "健康风险评估的基本原理"
+          ]
+        },
+        {
+          "chapter": "第8章 健康管理服务与产业",
+          "title": "健康管理服务模式与产业",
+          "summary": "能区分体检机构、保险机构与互联网平台的服务模式，判断健康管理服务的定价与费用支付方式。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 3.9,
+          "minutes": 30,
+          "prereqs": [
+            "健康管理的服务对象与层次"
+          ]
+        }
+      ]
+    }
+  ]
+}

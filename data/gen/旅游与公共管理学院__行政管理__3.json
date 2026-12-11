@@ -1,0 +1,749 @@
+{
+  "college": "旅游与公共管理学院",
+  "major": "行政管理",
+  "batch": 3,
+  "courses": [
+    {
+      "name": "公共部门人力资源管理",
+      "points": [
+        {
+          "chapter": "第1章 公共部门人力资源管理概论",
+          "title": "公共部门人事管理的特征",
+          "summary": "能说明公共部门人事管理受法律与编制约束、目标多元的特点，指出其与企业人力资源管理的差别。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 4.5,
+          "minutes": 30,
+          "prereqs": []
+        },
+        {
+          "chapter": "第1章 公共部门人力资源管理概论",
+          "title": "人力资源管理的基本职能",
+          "summary": "能列举获取、整合、保持、开发与评价五项职能，判断某项具体人事工作落在哪一职能环节。",
+          "importance": 3,
+          "difficulty": 1,
+          "weight": 7,
+          "minutes": 35,
+          "prereqs": []
+        },
+        {
+          "chapter": "第2章 职位分类与工作分析",
+          "title": "职位分类与品位分类",
+          "summary": "能比较以事定岗与以人定岗两种分类思路，说明职位分类在考核标准与薪酬确定中的基础作用。",
+          "importance": 3,
+          "difficulty": 1,
+          "weight": 7,
+          "minutes": 35,
+          "prereqs": []
+        },
+        {
+          "chapter": "第2章 职位分类与工作分析",
+          "title": "工作分析的方法与产出",
+          "summary": "能说明工作分析产出职位说明书与任职资格两类结果，判断说明书缺项对招募与考核的影响。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 6,
+          "minutes": 55,
+          "prereqs": []
+        },
+        {
+          "chapter": "第3章 人力资源规划与预测",
+          "title": "人力资源需求的预测方法",
+          "summary": "能用比率分析法与工作负荷法测算未来一段时期的人员需求，指出业务量假设失真导致的预测偏差。",
+          "importance": 2,
+          "difficulty": 3,
+          "weight": 6,
+          "minutes": 75,
+          "prereqs": [
+            "工作分析的方法与产出"
+          ]
+        },
+        {
+          "chapter": "第3章 人力资源规划与预测",
+          "title": "人力资源供给的内部与外部来源",
+          "summary": "能区分内部晋升与外部招募两类供给来源，说明内部补充在激励效果与能力更新上的两面性。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 4,
+          "minutes": 30,
+          "prereqs": []
+        },
+        {
+          "chapter": "第4章 人员招募与甄选",
+          "title": "招募渠道的类型与选择",
+          "summary": "能比较公开招考与内部选任的适用场合，说明招募渠道如何影响候选池质量与用人成本的高低。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 4,
+          "minutes": 30,
+          "prereqs": []
+        },
+        {
+          "chapter": "第4章 人员招募与甄选",
+          "title": "结构化面试与评价中心",
+          "summary": "能说明结构化面试按要素打分与评价中心情景模拟的设计要点，判断测评工具的效度高低。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 7.5,
+          "minutes": 85,
+          "prereqs": [
+            "招募渠道的类型与选择"
+          ]
+        },
+        {
+          "chapter": "第5章 培训与开发",
+          "title": "培训需求分析的三层次",
+          "summary": "能按组织、任务与人员三个层次分析培训需求，指出只做组织层分析可能遗漏的具体问题。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 6.5,
+          "minutes": 50,
+          "prereqs": []
+        },
+        {
+          "chapter": "第5章 培训与开发",
+          "title": "培训效果的四级评估",
+          "summary": "能用反应、学习、行为与结果四级评估培训效果，说明行为层评估必须依靠跟踪观察的原因。",
+          "importance": 2,
+          "difficulty": 3,
+          "weight": 6.5,
+          "minutes": 75,
+          "prereqs": [
+            "培训需求分析的三层次"
+          ]
+        },
+        {
+          "chapter": "第6章 绩效考评",
+          "title": "绩效考评的方法比较",
+          "summary": "能比较量表法、关键事件法与目标管理法的适用条件，判断岗位产出可量化程度对方法选择的影响。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 7.5,
+          "minutes": 55,
+          "prereqs": []
+        },
+        {
+          "chapter": "第6章 绩效考评",
+          "title": "考评误差的来源与矫正",
+          "summary": "能识别宽严倾向、趋中效应与晕轮效应三类误差，提出多源评价与评价校准会的矫正办法。",
+          "importance": 2,
+          "difficulty": 3,
+          "weight": 6,
+          "minutes": 70,
+          "prereqs": [
+            "绩效考评的方法比较"
+          ]
+        },
+        {
+          "chapter": "第6章 绩效考评",
+          "title": "绩效反馈面谈的技巧",
+          "summary": "能说明绩效反馈面谈的准备、倾听与改进约定三个环节，指出只通报分数而不谈改进造成的后果。",
+          "importance": 2,
+          "difficulty": 3,
+          "weight": 6,
+          "minutes": 70,
+          "prereqs": [
+            "绩效考评的方法比较"
+          ]
+        },
+        {
+          "chapter": "第7章 薪酬与福利",
+          "title": "薪酬结构与公平性",
+          "summary": "能说明薪酬由基本工资、津贴与绩效工资三部分构成，分析内部公平与外部竞争之间的取舍。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 6.5,
+          "minutes": 55,
+          "prereqs": []
+        },
+        {
+          "chapter": "第8章 人员激励",
+          "title": "内容型激励理论的比较",
+          "summary": "能比较需要层次与双因素理论对激励来源的划分，判断一项措施属于保健因素还是激励因素。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 4,
+          "minutes": 35,
+          "prereqs": []
+        },
+        {
+          "chapter": "第9章 职业生涯管理",
+          "title": "职业生涯的阶段与通道",
+          "summary": "能说明职业探索、建立、维持与衰退各阶段的特征，判断组织在某一阶段可提供的支持方式。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 4,
+          "minutes": 30,
+          "prereqs": []
+        },
+        {
+          "chapter": "第10章 人员流动与退出",
+          "title": "人员退出机制的设计",
+          "summary": "能说明辞退、退休与交流三种退出方式的适用条件，分析退出通道不畅造成的人员积压后果。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 7,
+          "minutes": 50,
+          "prereqs": []
+        }
+      ]
+    },
+    {
+      "name": "行政法与行政诉讼法",
+      "points": [
+        {
+          "chapter": "第1章 行政法与行政法基本原则",
+          "title": "行政法的调整对象与法源",
+          "summary": "能说明行政法调整行政关系与监督行政关系，列举法律、行政法规、地方性法规与规章的效力层级。",
+          "importance": 3,
+          "difficulty": 1,
+          "weight": 7,
+          "minutes": 35,
+          "prereqs": []
+        },
+        {
+          "chapter": "第1章 行政法与行政法基本原则",
+          "title": "依法行政原则的具体要求",
+          "summary": "能说明合法行政、合理行政与程序正当三项要求，判断一项行政决定是否违反依法行政原则。",
+          "importance": 2,
+          "difficulty": 1,
+          "weight": 6,
+          "minutes": 40,
+          "prereqs": []
+        },
+        {
+          "chapter": "第1章 行政法与行政法基本原则",
+          "title": "比例原则的判断步骤",
+          "summary": "能按目的正当、手段适当与损害最小三步逐层审查，指出执法中违反比例原则的具体情形。",
+          "importance": 2,
+          "difficulty": 3,
+          "weight": 6,
+          "minutes": 75,
+          "prereqs": [
+            "依法行政原则的具体要求"
+          ]
+        },
+        {
+          "chapter": "第2章 行政主体",
+          "title": "行政主体的资格要件",
+          "summary": "能说明行政主体须有法定职权并能独立承担责任，判断内设机构与受委托组织能否作为被告。",
+          "importance": 2,
+          "difficulty": 1,
+          "weight": 5.5,
+          "minutes": 40,
+          "prereqs": []
+        },
+        {
+          "chapter": "第2章 行政主体",
+          "title": "行政机关与授权组织的区别",
+          "summary": "能区分法律法规授权组织与受委托组织，说明两者在责任归属与行政诉讼地位上的不同处理。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5.5,
+          "minutes": 50,
+          "prereqs": [
+            "行政主体的资格要件"
+          ]
+        },
+        {
+          "chapter": "第3章 行政行为概述",
+          "title": "行政行为的成立与生效",
+          "summary": "能说明行政行为须具备主体、权限与意思表示等成立要件，区分成立、生效与合法三个层次。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 7.5,
+          "minutes": 55,
+          "prereqs": []
+        },
+        {
+          "chapter": "第3章 行政行为概述",
+          "title": "行政行为无效与可撤销",
+          "summary": "能区分无效、可撤销与可补正三种法律后果，并按违法程度判断应当适用哪一种处理方式。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 7.5,
+          "minutes": 80,
+          "prereqs": [
+            "行政行为的成立与生效"
+          ]
+        },
+        {
+          "chapter": "第4章 行政许可",
+          "title": "行政许可的设定权限",
+          "summary": "能说明法律、行政法规与地方性法规各自的许可设定权限，判断一份规范性文件能否设定许可。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 4,
+          "minutes": 30,
+          "prereqs": []
+        },
+        {
+          "chapter": "第4章 行政许可",
+          "title": "许可实施的听证程序",
+          "summary": "能说明涉及公共利益与重大利益调整的许可事项应举行听证，判断听证笔录对许可决定的约束力。",
+          "importance": 1,
+          "difficulty": 2,
+          "weight": 4.5,
+          "minutes": 50,
+          "prereqs": [
+            "行政许可的设定权限"
+          ]
+        },
+        {
+          "chapter": "第5章 行政处罚",
+          "title": "行政处罚的种类与设定",
+          "summary": "能按人身罚、财产罚、行为罚与申诫罚四类划分处罚，判断规范性文件能否设定某类处罚。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 7,
+          "minutes": 50,
+          "prereqs": []
+        },
+        {
+          "chapter": "第5章 行政处罚",
+          "title": "一事不再罚的适用",
+          "summary": "能说明同一违法行为不得给予两次以上罚款，区分一事不再罚与并处、连续违法之间的界限。",
+          "importance": 2,
+          "difficulty": 3,
+          "weight": 6,
+          "minutes": 70,
+          "prereqs": [
+            "行政处罚的种类与设定"
+          ]
+        },
+        {
+          "chapter": "第6章 行政强制",
+          "title": "行政强制措施的适用条件",
+          "summary": "能说明行政强制措施须有法律设定并符合暂时性要求，判断查封扣押的期限是否超过规定。",
+          "importance": 1,
+          "difficulty": 2,
+          "weight": 4.5,
+          "minutes": 45,
+          "prereqs": []
+        },
+        {
+          "chapter": "第6章 行政强制",
+          "title": "行政强制执行的方式与程序",
+          "summary": "能区分加处罚款、划拨存款与代履行等执行方式，说明催告程序在强制执行实施前的必经地位。",
+          "importance": 2,
+          "difficulty": 3,
+          "weight": 6,
+          "minutes": 75,
+          "prereqs": [
+            "行政强制措施的适用条件"
+          ]
+        },
+        {
+          "chapter": "第7章 行政程序",
+          "title": "正当程序的基本要求",
+          "summary": "能说明回避、说明理由与听取意见三项基本要求，判断行政决定缺少说明理由时的效力后果。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 7,
+          "minutes": 55,
+          "prereqs": []
+        },
+        {
+          "chapter": "第8章 行政复议",
+          "title": "行政复议的受案范围",
+          "summary": "能说明复议受案范围采概括加列举方式，判断抽象行政行为与内部人事处理能否单独申请复议。",
+          "importance": 1,
+          "difficulty": 2,
+          "weight": 4.5,
+          "minutes": 45,
+          "prereqs": []
+        },
+        {
+          "chapter": "第9章 行政诉讼",
+          "title": "行政诉讼的举证责任",
+          "summary": "能说明被告对行政行为合法性负举证责任，并指出原告在起诉期限与损害事实上的举证义务。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 7.5,
+          "minutes": 75,
+          "prereqs": []
+        },
+        {
+          "chapter": "第10章 行政赔偿与补偿",
+          "title": "行政赔偿的归责原则",
+          "summary": "能说明行政赔偿采违法归责原则，区分行政赔偿与行政补偿在成因、范围与标准上的差别。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 4,
+          "minutes": 30,
+          "prereqs": []
+        }
+      ]
+    },
+    {
+      "name": "公共伦理学",
+      "points": [
+        {
+          "chapter": "第1章 公共伦理学的对象与价值基础",
+          "title": "公共伦理与私人伦理的分界",
+          "summary": "能说明公共伦理关注公共权力行使的正当性，区分公共领域与私人领域在伦理评价标准上的差异。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 7,
+          "minutes": 50,
+          "prereqs": []
+        },
+        {
+          "chapter": "第1章 公共伦理学的对象与价值基础",
+          "title": "正义原则与公共利益",
+          "summary": "能说明公共利益须经受公开检验并使弱势者受益，用正义原则评析一项政策造成的分配结果。",
+          "importance": 2,
+          "difficulty": 3,
+          "weight": 6,
+          "minutes": 75,
+          "prereqs": [
+            "公共伦理与私人伦理的分界"
+          ]
+        },
+        {
+          "chapter": "第1章 公共伦理学的对象与价值基础",
+          "title": "公共伦理的价值排序",
+          "summary": "能按价值位阶排出安全、公平与效率三者之间的优先顺序，指出不同排序导致的行为选择差异。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 4,
+          "minutes": 30,
+          "prereqs": []
+        },
+        {
+          "chapter": "第2章 公共管理者的角色伦理",
+          "title": "公共管理者的角色冲突",
+          "summary": "能说明公共管理者同时承担公民、职业与组织成员三重角色，分析角色要求冲突时的具体表现。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 7,
+          "minutes": 55,
+          "prereqs": []
+        },
+        {
+          "chapter": "第2章 公共管理者的角色伦理",
+          "title": "行政责任的三重结构",
+          "summary": "能按主观责任、客观责任与角色责任三层结构分析责任落实，指出仅有问责而无信念的弊端。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 7.5,
+          "minutes": 80,
+          "prereqs": [
+            "公共管理者的角色冲突"
+          ]
+        },
+        {
+          "chapter": "第3章 效率与公平的价值冲突",
+          "title": "效率与公平的取舍",
+          "summary": "能说明效率导向如何挤压公平考量，并判断一项具体考核办法是否把公平价值置于从属地位。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 6,
+          "minutes": 50,
+          "prereqs": []
+        },
+        {
+          "chapter": "第3章 效率与公平的价值冲突",
+          "title": "政策排斥与少数群体保护",
+          "summary": "能识别政策在准入条件与资源分配上造成的隐性排斥，提出面向少数群体的补救性制度安排。",
+          "importance": 2,
+          "difficulty": 3,
+          "weight": 6,
+          "minutes": 70,
+          "prereqs": [
+            "效率与公平的取舍"
+          ]
+        },
+        {
+          "chapter": "第4章 廉政与反腐败伦理",
+          "title": "廉政风险的主要环节",
+          "summary": "能列举审批、采购与人事三个廉政风险环节，说明自由裁量空间与监督缺位叠加后的后果。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 6,
+          "minutes": 30,
+          "prereqs": []
+        },
+        {
+          "chapter": "第4章 廉政与反腐败伦理",
+          "title": "利益冲突的回避制度",
+          "summary": "能说明利益冲突须以申报、回避与公开处置，判断一项兼职或亲属经商情形是否应当回避。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 7,
+          "minutes": 50,
+          "prereqs": [
+            "廉政风险的主要环节"
+          ]
+        },
+        {
+          "chapter": "第5章 行政忠诚与责任",
+          "title": "行政忠诚的对象与界限",
+          "summary": "能说明忠诚指向法律与公共利益而非个人，指出面对上级明显违法指令时的正确处理选择。",
+          "importance": 2,
+          "difficulty": 3,
+          "weight": 6,
+          "minutes": 75,
+          "prereqs": []
+        },
+        {
+          "chapter": "第6章 伦理困境与决策方法",
+          "title": "伦理困境的识别方法",
+          "summary": "能按事实不清、价值冲突与角色冲突三类识别伦理困境，说明仅靠查找先例难以解决的原因。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 7,
+          "minutes": 55,
+          "prereqs": []
+        },
+        {
+          "chapter": "第6章 伦理困境与决策方法",
+          "title": "伦理决策的多因素权衡",
+          "summary": "能按后果、义务与德性三条路径权衡同一决策，说明不同路径给出不同结论时的取舍办法。",
+          "importance": 2,
+          "difficulty": 3,
+          "weight": 6.5,
+          "minutes": 80,
+          "prereqs": [
+            "伦理困境的识别方法"
+          ]
+        },
+        {
+          "chapter": "第7章 公共伦理的制度化",
+          "title": "伦理准则与伦理培训",
+          "summary": "能说明伦理准则以正面清单与负面清单相结合的方式呈现，指出仅有准则而无培训的局限。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 4,
+          "minutes": 30,
+          "prereqs": []
+        },
+        {
+          "chapter": "第7章 公共伦理的制度化",
+          "title": "伦理监督与问责机制",
+          "summary": "能说明伦理监督依靠内部举报与外部审计两条渠道，分析问责不力削弱准则约束力的具体机制。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 6,
+          "minutes": 50,
+          "prereqs": [
+            "伦理准则与伦理培训"
+          ]
+        },
+        {
+          "chapter": "第8章 公共伦理与社会信任",
+          "title": "公共信任的形成与流失",
+          "summary": "能说明公开、回应与兑现承诺三项条件如何积累公共信任，分析一次失信造成信任骤降的原因。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 6,
+          "minutes": 50,
+          "prereqs": []
+        },
+        {
+          "chapter": "第8章 公共伦理与社会信任",
+          "title": "信息透明与公众知情",
+          "summary": "能说明决策依据、过程与结果三个层面的公开要求，判断以保密为由拒绝公开是否能够成立。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 4,
+          "minutes": 30,
+          "prereqs": []
+        },
+        {
+          "chapter": "第5章 行政忠诚与责任",
+          "title": "举报人的保护与义务",
+          "summary": "能说明举报人保护在受理、调查与追责各环节的具体要求，指出缺少保护时内部监督的失效。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 4,
+          "minutes": 30,
+          "prereqs": [
+            "行政忠诚的对象与界限"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "行政公文写作",
+      "points": [
+        {
+          "chapter": "第1章 公文的特点与种类",
+          "title": "公文的基本特点与作用",
+          "summary": "能说明公文具有法定作者、规范体式与法定效力三个特点，判断一份材料能否作为公文行文。",
+          "importance": 3,
+          "difficulty": 1,
+          "weight": 7,
+          "minutes": 35,
+          "prereqs": []
+        },
+        {
+          "chapter": "第1章 公文的特点与种类",
+          "title": "法定公文的十五种文种",
+          "summary": "能列举决议、决定、命令、通知、请示、报告、批复与函等文种，判断具体事项宜用何文种。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 5,
+          "minutes": 35,
+          "prereqs": []
+        },
+        {
+          "chapter": "第2章 公文的格式规范",
+          "title": "公文版头的要素与排布",
+          "summary": "能说出份号、密级、紧急程度与发文机关标志的位置要求，判断版头要素的排列是否规范。",
+          "importance": 2,
+          "difficulty": 1,
+          "weight": 5.5,
+          "minutes": 40,
+          "prereqs": []
+        },
+        {
+          "chapter": "第2章 公文的格式规范",
+          "title": "公文格式的常见错误",
+          "summary": "能识别文种误用、标题残缺与成文日期错写三类常见错误，指出各自的修改依据与规范写法。",
+          "importance": 1,
+          "difficulty": 2,
+          "weight": 4,
+          "minutes": 45,
+          "prereqs": [
+            "公文版头的要素与排布"
+          ]
+        },
+        {
+          "chapter": "第3章 公文的行文规则",
+          "title": "上行文与下行文的行文规则",
+          "summary": "能说明上行文不得多头主送、下行文应逐级传递的规则，判断一份文件在行文方向上是否越位。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 7.5,
+          "minutes": 55,
+          "prereqs": []
+        },
+        {
+          "chapter": "第3章 公文的行文规则",
+          "title": "越级行文与多头主送的禁止",
+          "summary": "能说明越级行文仅限特殊紧急情形且须抄送被越过的机关，分析多头主送造成的推诿后果。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 6,
+          "minutes": 50,
+          "prereqs": [
+            "上行文与下行文的行文规则"
+          ]
+        },
+        {
+          "chapter": "第4章 通知与通报",
+          "title": "通知的种类与写法",
+          "summary": "能区分指示性、知照性与事务性通知三类用途，并按用途拟出标题与正文主体的三段结构。",
+          "importance": 3,
+          "difficulty": 1,
+          "weight": 7,
+          "minutes": 40,
+          "prereqs": []
+        },
+        {
+          "chapter": "第4章 通知与通报",
+          "title": "通报的表彰与批评写法",
+          "summary": "能说明表彰性通报写清事实与评价、批评性通报写明教训与要求，判断通报的教育惩戒作用。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 6,
+          "minutes": 50,
+          "prereqs": []
+        },
+        {
+          "chapter": "第5章 请示与报告",
+          "title": "请示与报告的区别",
+          "summary": "能说明请示须事前行文并要求答复、报告无须答复，判断一份文件把请示写成报告的错误所在。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 7.5,
+          "minutes": 50,
+          "prereqs": []
+        },
+        {
+          "chapter": "第5章 请示与报告",
+          "title": "请示的行文结构与用语",
+          "summary": "能说明请示按缘由、事项与请求三段展开并坚持一文一事，指出多头请示造成的办理困难。",
+          "importance": 2,
+          "difficulty": 3,
+          "weight": 6,
+          "minutes": 70,
+          "prereqs": [
+            "请示与报告的区别"
+          ]
+        },
+        {
+          "chapter": "第6章 批复与函",
+          "title": "批复的针对性与写法",
+          "summary": "能说明批复只答复请示事项、须表明同意与否，判断一份批复超出请示范围时的效力问题。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 6,
+          "minutes": 45,
+          "prereqs": []
+        },
+        {
+          "chapter": "第6章 批复与函",
+          "title": "函的商洽与答复用法",
+          "summary": "能区分商洽函、询问函与答复函三类用途，并针对不同的行文对象选用适当的语气与结束用语。",
+          "importance": 1,
+          "difficulty": 2,
+          "weight": 4,
+          "minutes": 45,
+          "prereqs": []
+        },
+        {
+          "chapter": "第7章 会议纪要与决定",
+          "title": "会议纪要的整理要点",
+          "summary": "能说明纪要须如实反映议定事项、略去讨论过程，判断把个人发言原话写入纪要的问题所在。",
+          "importance": 2,
+          "difficulty": 3,
+          "weight": 6.5,
+          "minutes": 70,
+          "prereqs": []
+        },
+        {
+          "chapter": "第7章 会议纪要与决定",
+          "title": "决定的种类与适用情形",
+          "summary": "能区分部署性、奖惩性与变更性决定的适用情形，并判断一项人事任免事项宜用何种文种。",
+          "importance": 1,
+          "difficulty": 3,
+          "weight": 4,
+          "minutes": 65,
+          "prereqs": []
+        },
+        {
+          "chapter": "第8章 意见与通告",
+          "title": "意见的指导性与建议性",
+          "summary": "能说明意见既可上行提出建议也可下行作出指导，判断意见与通知在约束力上的具体差别。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 6,
+          "minutes": 45,
+          "prereqs": []
+        },
+        {
+          "chapter": "第9章 公文语言与表达",
+          "title": "公文语言的基本要求",
+          "summary": "能说明公文语言须准确、简明、庄重与得体，指出口语化与歧义表述在公文中的具体危害。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 7.5,
+          "minutes": 50,
+          "prereqs": []
+        },
+        {
+          "chapter": "第10章 公文处理与归档",
+          "title": "公文处理与立卷归档",
+          "summary": "能说明拟稿、核稿、签发、登记与归档的处理流程，判断缺少核稿环节可能造成的具体差错。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 4.5,
+          "minutes": 35,
+          "prereqs": []
+        }
+      ]
+    }
+  ]
+}

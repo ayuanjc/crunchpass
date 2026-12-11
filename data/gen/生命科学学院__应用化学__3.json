@@ -1,0 +1,572 @@
+{
+  "college": "生命科学学院",
+  "major": "应用化学",
+  "batch": 3,
+  "courses": [
+    {
+      "name": "高分子化学与物理",
+      "points": [
+        {
+          "chapter": "第1章 高分子链结构",
+          "title": "重复单元与聚合度的计算",
+          "summary": "能由单体结构写出重复单元，用数均与重均分子量换算聚合度，判断端基与支化对分子量的影响。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 6.0,
+          "minutes": 50,
+          "prereqs": []
+        },
+        {
+          "chapter": "第1章 高分子链结构",
+          "title": "构型与构象的区分",
+          "summary": "能区分取代基空间排列决定的构型与单键旋转形成的构象，判断两者能否通过旋转相互转化。",
+          "importance": 2,
+          "difficulty": 1,
+          "weight": 5.0,
+          "minutes": 35,
+          "prereqs": []
+        },
+        {
+          "chapter": "第1章 高分子链结构",
+          "title": "线形与网状结构的性能差异",
+          "summary": "能说明热塑性与热固性聚合物在受热行为上的差别，判断交联度升高对溶解与熔融行为的影响。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 4.0,
+          "minutes": 30,
+          "prereqs": []
+        },
+        {
+          "chapter": "第2章 逐步聚合反应",
+          "title": "官能团等活性与逐步聚合",
+          "summary": "能说明官能团等活性假设的内容与适用条件，判断逐步聚合中分子量随反应程度增长的规律。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 6.0,
+          "minutes": 55,
+          "prereqs": []
+        },
+        {
+          "chapter": "第2章 逐步聚合反应",
+          "title": "凝胶点与Carothers方程",
+          "summary": "能用Carothers方程由官能度与反应程度计算凝胶点，判断体系何时出现交联与不溶不熔现象。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 7.0,
+          "minutes": 75,
+          "prereqs": [
+            "官能团等活性与逐步聚合"
+          ]
+        },
+        {
+          "chapter": "第3章 自由基聚合",
+          "title": "自由基聚合的四个基元反应",
+          "summary": "能写出链引发、链增长、链终止与链转移四个基元反应，判断各步对聚合速率与分子量的贡献。",
+          "importance": 2,
+          "difficulty": 1,
+          "weight": 6.0,
+          "minutes": 30,
+          "prereqs": []
+        },
+        {
+          "chapter": "第3章 自由基聚合",
+          "title": "引发剂种类与引发效率",
+          "summary": "能比较过氧化物与偶氮类引发剂的分解温度，判断引发效率偏低时聚合速率与分子量的变化方向。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5.0,
+          "minutes": 45,
+          "prereqs": [
+            "自由基聚合的四个基元反应"
+          ]
+        },
+        {
+          "chapter": "第3章 自由基聚合",
+          "title": "聚合速率与动力学链长",
+          "summary": "能由聚合速率方程与动力学链长公式计算速率与聚合度，判断稳态假设能够成立的前提条件。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 8.0,
+          "minutes": 80,
+          "prereqs": []
+        },
+        {
+          "chapter": "第3章 自由基聚合",
+          "title": "自动加速现象的成因判断",
+          "summary": "能由转化率与体系黏度的变化判断自动加速现象，说明扩散控制终止导致速率骤增的原因。",
+          "importance": 2,
+          "difficulty": 3,
+          "weight": 6.0,
+          "minutes": 65,
+          "prereqs": [
+            "聚合速率与动力学链长"
+          ]
+        },
+        {
+          "chapter": "第3章 自由基聚合",
+          "title": "链转移与分子量控制",
+          "summary": "能说明链转移常数对分子量的调节作用，判断加入调聚剂或溶剂之后聚合度下降的幅度大小。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 7.0,
+          "minutes": 60,
+          "prereqs": []
+        },
+        {
+          "chapter": "第3章 自由基聚合",
+          "title": "共聚组成方程与竞聚率",
+          "summary": "能用共聚组成方程由竞聚率判断共聚物组成随转化率的漂移方向，说明恒比共聚发生的条件。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 8.0,
+          "minutes": 85,
+          "prereqs": [
+            "聚合速率与动力学链长"
+          ]
+        },
+        {
+          "chapter": "第4章 离子与配位聚合",
+          "title": "离子聚合活性中心的特征",
+          "summary": "能比较阳离子、阴离子与自由基聚合的活性中心与终止方式，判断各体系对杂质水分的敏感程度。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 4.0,
+          "minutes": 40,
+          "prereqs": []
+        },
+        {
+          "chapter": "第4章 离子与配位聚合",
+          "title": "配位聚合与立构规整性",
+          "summary": "能说明Ziegler-Natta催化剂的配位插入过程，判断催化剂立构选择性对等规度与结晶性的影响。",
+          "importance": 1,
+          "difficulty": 2,
+          "weight": 5.0,
+          "minutes": 50,
+          "prereqs": []
+        },
+        {
+          "chapter": "第5章 分子运动与转变",
+          "title": "玻璃化转变与自由体积",
+          "summary": "能说明玻璃化转变时链段运动被冻结的过程，用自由体积理论解释增塑与降温对转变温度的作用。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 7.0,
+          "minutes": 70,
+          "prereqs": []
+        },
+        {
+          "chapter": "第5章 分子运动与转变",
+          "title": "结晶度与熔点的影响因素",
+          "summary": "能说明分子链规整性、支化与分子量对结晶度与熔点的影响，判断退火处理后熔点上升的原因。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 7.0,
+          "minutes": 60,
+          "prereqs": [
+            "玻璃化转变与自由体积"
+          ]
+        },
+        {
+          "chapter": "第6章 溶液与分子量",
+          "title": "分子量与分布的测定方法",
+          "summary": "能比较端基分析、渗透压、光散射与黏度法测分子量的适用范围，判断分子量分布宽度的表征方式。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5.0,
+          "minutes": 50,
+          "prereqs": []
+        },
+        {
+          "chapter": "第7章 力学性能与断裂",
+          "title": "应力应变曲线与断裂行为",
+          "summary": "能由应力应变曲线区分脆性断裂、韧性断裂与屈服，判断温度与拉伸速率对断裂行为的影响。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 4.0,
+          "minutes": 35,
+          "prereqs": []
+        }
+      ]
+    },
+    {
+      "name": "工程制图与CAD",
+      "points": [
+        {
+          "chapter": "第1章 制图基本知识与标准",
+          "title": "图纸幅面比例与线型选用",
+          "summary": "能按国家标准选用图纸幅面、比例与线型，判断粗实线与细实线在整套图样中的分工是否正确。",
+          "importance": 2,
+          "difficulty": 1,
+          "weight": 6.0,
+          "minutes": 25,
+          "prereqs": []
+        },
+        {
+          "chapter": "第1章 制图基本知识与标准",
+          "title": "尺寸标注的四要素",
+          "summary": "能按定形尺寸、定位尺寸与总体尺寸的要求标注，判断尺寸链是否封闭或出现重复标注的问题。",
+          "importance": 2,
+          "difficulty": 1,
+          "weight": 6.0,
+          "minutes": 30,
+          "prereqs": []
+        },
+        {
+          "chapter": "第2章 投影法与三视图",
+          "title": "正投影与三视图的对应关系",
+          "summary": "能说明长对正、高平齐、宽相等的对应关系，由已知两个视图补画出第三个视图并检查投影。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 9.0,
+          "minutes": 50,
+          "prereqs": []
+        },
+        {
+          "chapter": "第2章 投影法与三视图",
+          "title": "点的三面投影与坐标",
+          "summary": "能由三组坐标值作出点的三面投影，判断两点之间的相对位置以及各重影点的可见性关系。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5.0,
+          "minutes": 45,
+          "prereqs": [
+            "正投影与三视图的对应关系"
+          ]
+        },
+        {
+          "chapter": "第2章 投影法与三视图",
+          "title": "直线投影与实长求法",
+          "summary": "能用直角三角形法求一般位置直线的实长与倾角，判断该类直线在三个投影面上的投影特点。",
+          "importance": 2,
+          "difficulty": 3,
+          "weight": 5.0,
+          "minutes": 65,
+          "prereqs": [
+            "点的三面投影与坐标"
+          ]
+        },
+        {
+          "chapter": "第2章 投影法与三视图",
+          "title": "平面投影与可见性判断",
+          "summary": "能作出平面的三面投影并判断其对投影面的倾斜状态，用重影点判别平面上点和线的可见性。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 3.0,
+          "minutes": 45,
+          "prereqs": [
+            "点的三面投影与坐标"
+          ]
+        },
+        {
+          "chapter": "第3章 组合体与剖视表达",
+          "title": "基本体截交线的绘制",
+          "summary": "能按截平面位置作出棱柱与圆柱的截交线，并判断截交线形状随截切角度变化而改变的方向。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 7.0,
+          "minutes": 70,
+          "prereqs": [
+            "正投影与三视图的对应关系"
+          ]
+        },
+        {
+          "chapter": "第3章 组合体与剖视表达",
+          "title": "相贯线的近似与简化画法",
+          "summary": "能判断两回转体相贯时相贯线的走向趋势，按简化画法用圆弧代替非圆曲线并检查连接是否光顺。",
+          "importance": 1,
+          "difficulty": 3,
+          "weight": 3.0,
+          "minutes": 65,
+          "prereqs": [
+            "基本体截交线的绘制"
+          ]
+        },
+        {
+          "chapter": "第3章 组合体与剖视表达",
+          "title": "组合体的形体分析与画图",
+          "summary": "能用形体分析法把组合体拆成若干基本体，按先大后小、先实后虚的顺序完成三视图并检查。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 9.0,
+          "minutes": 55,
+          "prereqs": []
+        },
+        {
+          "chapter": "第3章 组合体与剖视表达",
+          "title": "全剖与半剖的适用判断",
+          "summary": "能按内部结构的对称程度与表达需要选择全剖、半剖或局部剖，判断剖切符号的标注是否完整。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 7.0,
+          "minutes": 50,
+          "prereqs": [
+            "组合体的形体分析与画图"
+          ]
+        },
+        {
+          "chapter": "第3章 组合体与剖视表达",
+          "title": "断面图与局部放大图",
+          "summary": "能判别断面图与剖视图的差别，按移出断面与重合断面的规则完成绘制、剖面线与标注要求。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 3.0,
+          "minutes": 30,
+          "prereqs": []
+        },
+        {
+          "chapter": "第4章 零件图与技术要求",
+          "title": "零件图的视图表达方案",
+          "summary": "能按零件的加工与安装位置确定主视图，判断视图数量与表达方案是否够用且不产生重复。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 7.0,
+          "minutes": 55,
+          "prereqs": [
+            "组合体的形体分析与画图"
+          ]
+        },
+        {
+          "chapter": "第4章 零件图与技术要求",
+          "title": "表面粗糙度与公差标注",
+          "summary": "能按表面粗糙度、尺寸公差与形位公差的要求完成标注，判断基准选择与配合性质的合理性。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 8.0,
+          "minutes": 55,
+          "prereqs": [
+            "尺寸标注的四要素"
+          ]
+        },
+        {
+          "chapter": "第5章 装配图与拆画",
+          "title": "装配图序号与明细栏",
+          "summary": "能按制图规则编写装配图的零件序号与明细栏，判断零件序号、数量与图样内容是否一一对应。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 3.0,
+          "minutes": 30,
+          "prereqs": []
+        },
+        {
+          "chapter": "第5章 装配图与拆画",
+          "title": "由装配图拆画零件图",
+          "summary": "能由装配图分离出零件轮廓并补齐被遮挡的投影，判断拆画零件时应如何确定未注尺寸与公差。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 8.0,
+          "minutes": 80,
+          "prereqs": [
+            "零件图的视图表达方案"
+          ]
+        },
+        {
+          "chapter": "第6章 AutoCAD绘图与出图",
+          "title": "CAD图层设置与打印输出",
+          "summary": "能在CAD中设置图层、线型与对象捕捉，判断绘图比例与标注样式是否与图框尺寸相匹配。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 5.0,
+          "minutes": 30,
+          "prereqs": []
+        },
+        {
+          "chapter": "第6章 AutoCAD绘图与出图",
+          "title": "CAD尺寸标注与图框设置",
+          "summary": "能完成CAD中的尺寸标注、文本填写与图框打印，判断出图比例与线宽是否符合制图要求。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 6.0,
+          "minutes": 45,
+          "prereqs": []
+        }
+      ]
+    },
+    {
+      "name": "Python编程",
+      "points": [
+        {
+          "chapter": "第1章 语言基础与数据类型",
+          "title": "变量与动态类型的判断",
+          "summary": "能说明变量名与对象之间的关系，判断赋值、浅拷贝与重新绑定之后两个名字指向是否相同。",
+          "importance": 2,
+          "difficulty": 1,
+          "weight": 4.0,
+          "minutes": 25,
+          "prereqs": []
+        },
+        {
+          "chapter": "第1章 语言基础与数据类型",
+          "title": "数值类型与运算符优先级",
+          "summary": "能判断整数除法、幂运算与比较运算的优先级，说明浮点数比较不宜直接使用等号的原因。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 3.0,
+          "minutes": 25,
+          "prereqs": []
+        },
+        {
+          "chapter": "第1章 语言基础与数据类型",
+          "title": "字符串切片与格式化输出",
+          "summary": "能用切片取子串与步长反转，按格式化语法输出对齐的表格行，判断越界切片会得到什么结果。",
+          "importance": 2,
+          "difficulty": 1,
+          "weight": 6.0,
+          "minutes": 30,
+          "prereqs": []
+        },
+        {
+          "chapter": "第2章 流程控制与函数",
+          "title": "分支结构的条件表达",
+          "summary": "能写多分支与嵌套条件，判断条件表达式的真假走向，说明缩进层次对分支归属的实际影响。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 4.0,
+          "minutes": 25,
+          "prereqs": []
+        },
+        {
+          "chapter": "第2章 流程控制与函数",
+          "title": "for与while循环的选择",
+          "summary": "能按循环次数是否已知选择for或while，判断break与continue对循环体执行的真正影响。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 6.0,
+          "minutes": 45,
+          "prereqs": []
+        },
+        {
+          "chapter": "第2章 流程控制与函数",
+          "title": "函数参数传递与返回值",
+          "summary": "能说明位置参数、关键字参数与默认参数的匹配顺序，判断函数返回多个值时返回的对象类型。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 8.0,
+          "minutes": 55,
+          "prereqs": []
+        },
+        {
+          "chapter": "第2章 流程控制与函数",
+          "title": "作用域与可变默认参数",
+          "summary": "能说明局部与全局作用域的查找顺序，判断可变对象作默认参数时结果被逐次累积的原因。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5.0,
+          "minutes": 50,
+          "prereqs": [
+            "函数参数传递与返回值"
+          ]
+        },
+        {
+          "chapter": "第3章 组合数据类型",
+          "title": "列表与元组的可变性差别",
+          "summary": "能说明列表可变而元组不可变带来的操作差异，判断函数传参后原来的对象是否会被修改。",
+          "importance": 2,
+          "difficulty": 1,
+          "weight": 6.0,
+          "minutes": 30,
+          "prereqs": []
+        },
+        {
+          "chapter": "第3章 组合数据类型",
+          "title": "字典的键值与遍历操作",
+          "summary": "能完成字典的增删改查与键值遍历，判断键不存在时用get与下标访问得到的不同结果。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 8.0,
+          "minutes": 50,
+          "prereqs": []
+        },
+        {
+          "chapter": "第3章 组合数据类型",
+          "title": "集合运算与去重应用",
+          "summary": "能完成集合的交、并、差运算，用集合给列表去掉重复元素，并判断输出顺序为何不可预期。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 4.0,
+          "minutes": 25,
+          "prereqs": []
+        },
+        {
+          "chapter": "第3章 组合数据类型",
+          "title": "列表推导式的等价改写",
+          "summary": "能把循环加append改写成列表推导式，判断带条件与嵌套两种推导式的等价改写方式。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5.0,
+          "minutes": 40,
+          "prereqs": [
+            "for与while循环的选择"
+          ]
+        },
+        {
+          "chapter": "第4章 文件与异常处理",
+          "title": "文件读写与编码处理",
+          "summary": "能用with语句读写文本文件并指定编码，判断读写模式或编码选错时出现的报错类型。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 8.0,
+          "minutes": 55,
+          "prereqs": []
+        },
+        {
+          "chapter": "第4章 文件与异常处理",
+          "title": "异常捕获与自定义异常",
+          "summary": "能用try、except与finally捕获指定异常，判断捕获范围过宽而掩盖真实错误的风险。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5.0,
+          "minutes": 45,
+          "prereqs": [
+            "文件读写与编码处理"
+          ]
+        },
+        {
+          "chapter": "第5章 模块与面向对象",
+          "title": "模块导入与包路径",
+          "summary": "能说明import与from import的差别，判断模块搜索路径以及包内相对导入的正确写法。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 3.0,
+          "minutes": 30,
+          "prereqs": []
+        },
+        {
+          "chapter": "第5章 模块与面向对象",
+          "title": "类的定义与继承重写",
+          "summary": "能定义类与实例属性，重写父类方法并调用super，判断继承链上方法解析的实际查找顺序。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 8.0,
+          "minutes": 80,
+          "prereqs": [
+            "函数参数传递与返回值"
+          ]
+        },
+        {
+          "chapter": "第6章 常用库与数据处理",
+          "title": "NumPy数组的切片与广播",
+          "summary": "能对多维数组做切片、变形与广播运算，判断两个数组形状不匹配时广播规则是否仍然成立。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 8.0,
+          "minutes": 75,
+          "prereqs": [
+            "列表与元组的可变性差别"
+          ]
+        },
+        {
+          "chapter": "第6章 常用库与数据处理",
+          "title": "pandas数据框筛选与聚合",
+          "summary": "能按条件筛选数据框的行列并做分组聚合，判断缺失值参与计算时结果会被如何处理与填充。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 9.0,
+          "minutes": 90,
+          "prereqs": [
+            "字典的键值与遍历操作"
+          ]
+        }
+      ]
+    }
+  ]
+}

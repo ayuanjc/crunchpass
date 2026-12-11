@@ -1,0 +1,805 @@
+{
+  "college": "外国语学院",
+  "major": "朝鲜语",
+  "batch": 1,
+  "courses": [
+    {
+      "name": "初/中/高级韩国语",
+      "points": [
+        {
+          "chapter": "第1章 韩文字母与拼音",
+          "title": "韩文字母的辅音与元音分类",
+          "summary": "能按发音部位与发音方法给辅音分组，说清单元音与双元音的对应，并据字母形状说明制字原理。",
+          "importance": 2,
+          "difficulty": 1,
+          "weight": 5.2,
+          "minutes": 30,
+          "prereqs": []
+        },
+        {
+          "chapter": "第1章 韩文字母与拼音",
+          "title": "韩文的音节结构与收音",
+          "summary": "能把音节拆成初声、中声与终声，指出七种代表音各自收纳哪些收音，并按实际发音拼读。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 6.6,
+          "minutes": 55,
+          "prereqs": [
+            "韩文字母的辅音与元音分类"
+          ]
+        },
+        {
+          "chapter": "第1章 韩文字母与拼音",
+          "title": "连音与紧音化的音变规则",
+          "summary": "能判断词干与词尾相接时触发连音、紧音化或鼻音化的条件，按变化后的读音标注而不照拼写念。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 6.2,
+          "minutes": 50,
+          "prereqs": [
+            "韩文的音节结构与收音"
+          ]
+        },
+        {
+          "chapter": "第2章 体词与助词",
+          "title": "名词与代词的指称与省略",
+          "summary": "能区分人称代词与指示代词的适用对象，说明上下文已知成分在句中省略的条件与复指方式。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 3.5,
+          "minutes": 25,
+          "prereqs": []
+        },
+        {
+          "chapter": "第2章 体词与助词",
+          "title": "主格助词与主题助词的对比",
+          "summary": "能对同一名词分别填入主格助词与主题助词，说明二者在信息新旧、对比焦点与句法位置上的差别。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 7.4,
+          "minutes": 80,
+          "prereqs": [
+            "名词与代词的指称与省略"
+          ]
+        },
+        {
+          "chapter": "第2章 体词与助词",
+          "title": "格助词表示场所与方向的辨析",
+          "summary": "能区分表示存在场所、动作场所与移动方向的格助词，按谓语性质选择正确的助词并改正误用。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5.9,
+          "minutes": 50,
+          "prereqs": [
+            "主格助词与主题助词的对比"
+          ]
+        },
+        {
+          "chapter": "第3章 用言活用与终结词尾",
+          "title": "用言词干与不规则活用",
+          "summary": "能剥离词尾取出词干，判断不规则活用所属类型，并写出接续不同词尾后的正确形态。能按词尾首音判断活用类型。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 7.1,
+          "minutes": 65,
+          "prereqs": []
+        },
+        {
+          "chapter": "第3章 用言活用与终结词尾",
+          "title": "尊敬词尾的构成与搭配",
+          "summary": "能在谓语词干后正确插入尊敬词尾，处理其与过去时、敬语名词的共现顺序，并避免重复敬语。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5.7,
+          "minutes": 50,
+          "prereqs": [
+            "用言词干与不规则活用"
+          ]
+        },
+        {
+          "chapter": "第4章 时制、否定与情态",
+          "title": "过去时制词尾的选用",
+          "summary": "能按动作完成、状态持续与经验有无选择过去时制形式，说明先发生的事实在复句中的时制标记。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 7.1,
+          "minutes": 75,
+          "prereqs": [
+            "用言词干与不规则活用"
+          ]
+        },
+        {
+          "chapter": "第4章 时制、否定与情态",
+          "title": "短否定与长否定表达的区别",
+          "summary": "能区分副词型否定与词尾型否定的搭配限制，按动词类型选择否定形式，并说明其语气强弱差异。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5.2,
+          "minutes": 45,
+          "prereqs": [
+            "用言词干与不规则活用"
+          ]
+        },
+        {
+          "chapter": "第5章 连接词尾与复句",
+          "title": "并列与因果连接词尾的辨析",
+          "summary": "能按前后分句的语义关系选择并列、原因或转折的连接词尾，说明各词尾对时制与敬语阶的限制。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 6.9,
+          "minutes": 60,
+          "prereqs": [
+            "用言词干与不规则活用"
+          ]
+        },
+        {
+          "chapter": "第5章 连接词尾与复句",
+          "title": "引用句的构成与缩略",
+          "summary": "能把陈述、疑问、命令与劝诱转为引用形式，写出缩略后的口语形态，并区分直接引用与间接引用。",
+          "importance": 2,
+          "difficulty": 3,
+          "weight": 6.4,
+          "minutes": 70,
+          "prereqs": [
+            "并列与因果连接词尾的辨析"
+          ]
+        },
+        {
+          "chapter": "第6章 敬语体系与话语礼貌",
+          "title": "敬语阶与终结词尾的选择",
+          "summary": "能按交际对象与场合在正式与非正式敬语阶之间切换，为同一命题写出不同阶称的终结形式。",
+          "importance": 2,
+          "difficulty": 1,
+          "weight": 4.9,
+          "minutes": 35,
+          "prereqs": [
+            "尊敬词尾的构成与搭配"
+          ]
+        },
+        {
+          "chapter": "第7章 惯用表达与语篇阅读",
+          "title": "能力与可能惯用型的用法",
+          "summary": "能用能力惯用型表达能做与不能做，区分其与可能性推测表达的差别，并说明主语人称的限制。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 4.9,
+          "minutes": 40,
+          "prereqs": [
+            "用言词干与不规则活用"
+          ]
+        },
+        {
+          "chapter": "第7章 惯用表达与语篇阅读",
+          "title": "补助用言表进行与存续",
+          "summary": "能用补助用言表达动作正在进行与结果状态的存续，说明其与前接动词的搭配限制以及否定形式。",
+          "importance": 1,
+          "difficulty": 2,
+          "weight": 3.7,
+          "minutes": 35,
+          "prereqs": [
+            "能力与可能惯用型的用法"
+          ]
+        },
+        {
+          "chapter": "第7章 惯用表达与语篇阅读",
+          "title": "长定语的分解与还原",
+          "summary": "能把多层定语拆成若干独立分句，还原被修饰名词与各定语的施受关系，判断时制标记的归属。",
+          "importance": 2,
+          "difficulty": 3,
+          "weight": 5.7,
+          "minutes": 65,
+          "prereqs": [
+            "用言词干与不规则活用"
+          ]
+        },
+        {
+          "chapter": "第8章 主题写作与综合运用",
+          "title": "段落主题句与衔接手段",
+          "summary": "能找出段落的主题句，标出由指代、重复与连接词构成的衔接链，并据此归纳段落的中心主旨。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 4.4,
+          "minutes": 40,
+          "prereqs": [
+            "引用句的构成与缩略"
+          ]
+        },
+        {
+          "chapter": "第8章 主题写作与综合运用",
+          "title": "韩语书面语的写作规范",
+          "summary": "能按分写规则书写句子，区分书面语与口语的终结构式，改正敬语阶混用与标点误用的问题。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 3.2,
+          "minutes": 25,
+          "prereqs": []
+        }
+      ]
+    },
+    {
+      "name": "初/中级韩国语视听说",
+      "points": [
+        {
+          "chapter": "第1章 语音听辨与跟读",
+          "title": "长短元音与送气音的听辨",
+          "summary": "能在连续语流中分辨长短元音、平音与送气音，指出容易混淆的音对，并跟读纠正发音。听写时能区分同音词。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 6.5,
+          "minutes": 50,
+          "prereqs": []
+        },
+        {
+          "chapter": "第1章 语音听辨与跟读",
+          "title": "连音与鼻音化的听辨",
+          "summary": "能听出语流中的连音与鼻音化，把听到的音还原为书写形式，并标出音变发生的位置。能标出音变后的实际读音。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5.9,
+          "minutes": 45,
+          "prereqs": [
+            "长短元音与送气音的听辨"
+          ]
+        },
+        {
+          "chapter": "第2章 问候与自我介绍",
+          "title": "问候语与自我介绍的固定表达",
+          "summary": "能用固定套语完成问候、道谢与自我介绍，按对象选择敬语阶，并补充籍贯与专业等信息。",
+          "importance": 2,
+          "difficulty": 1,
+          "weight": 5.4,
+          "minutes": 30,
+          "prereqs": []
+        },
+        {
+          "chapter": "第3章 数字、时间与购物",
+          "title": "汉字数词与固有数词的听记",
+          "summary": "能判断所听数字应记汉字数词还是固有数词，正确转写价格、楼层与电话号码等数量信息。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 7.7,
+          "minutes": 70,
+          "prereqs": []
+        },
+        {
+          "chapter": "第3章 数字、时间与购物",
+          "title": "时间、价格与数量的听取",
+          "summary": "能从对话中抓取时间点、单价与总量，处理单位量词，并把听到的数字写成阿拉伯数字。遇到单位量词能准确换算。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 6.1,
+          "minutes": 45,
+          "prereqs": [
+            "汉字数词与固有数词的听记"
+          ]
+        },
+        {
+          "chapter": "第3章 数字、时间与购物",
+          "title": "购物场景的询价与还价",
+          "summary": "能用询价、比较与还价的句型和店主交涉，听懂折扣与退换条件的说明并复述要点。能比较两家店的报价。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5.9,
+          "minutes": 45,
+          "prereqs": [
+            "时间、价格与数量的听取"
+          ]
+        },
+        {
+          "chapter": "第4章 方位与交通出行",
+          "title": "方位词与指路表达的复述",
+          "summary": "能听懂方位与移动路径的说明，画出简明路线图并按顺序复述换向点，使用正确的位格助词。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 6.1,
+          "minutes": 50,
+          "prereqs": []
+        },
+        {
+          "chapter": "第4章 方位与交通出行",
+          "title": "交通工具与换乘信息",
+          "summary": "能记录车次、站名与换乘方向，听懂广播中的延误与站台变更提示，并转述给同行的他人。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5.7,
+          "minutes": 45,
+          "prereqs": [
+            "方位词与指路表达的复述"
+          ]
+        },
+        {
+          "chapter": "第5章 校园与职场对话",
+          "title": "校园场景的请求与应答",
+          "summary": "能就选课、借还书与请假提出请求，听懂对方附加的条件，并作出符合身份的得体应答。能说明请求被拒的原因。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 4.7,
+          "minutes": 30,
+          "prereqs": []
+        },
+        {
+          "chapter": "第6章 电话与预约",
+          "title": "职场电话的转接与留言",
+          "summary": "能听懂电话转接、找人与留言的固定说法，记录来电者姓名、事由与回电号码并核对。留言要复述确认一遍。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 6.1,
+          "minutes": 50,
+          "prereqs": []
+        },
+        {
+          "chapter": "第6章 电话与预约",
+          "title": "预约与改约的功能句型",
+          "summary": "能完成预约、确认与改约的完整对话，听懂时间冲突的说明，并复述变更后的时间与地点。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5.7,
+          "minutes": 45,
+          "prereqs": [
+            "职场电话的转接与留言"
+          ]
+        },
+        {
+          "chapter": "第7章 新闻与短讲听力",
+          "title": "新闻导语的关键信息抓取",
+          "summary": "能抓住新闻导语中的主体、事件与结果，按五要素整理要点，忽略修辞性的铺陈与评论。能按时间顺序复述事件。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 7.9,
+          "minutes": 75,
+          "prereqs": [
+            "连音与鼻音化的听辨"
+          ]
+        },
+        {
+          "chapter": "第7章 新闻与短讲听力",
+          "title": "短讲的逻辑标记与结构",
+          "summary": "能识别开场、列举与总结的语篇标记，画出短讲的结构框架，并判断讲者最终给出的结论。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 7.7,
+          "minutes": 70,
+          "prereqs": [
+            "新闻导语的关键信息抓取"
+          ]
+        },
+        {
+          "chapter": "第8章 口语表达与话题陈述",
+          "title": "口语中的省略与填充词",
+          "summary": "能识别口语里的省略成分与填充词，还原完整命题，并说明其在会话中的缓冲与拖延作用。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 4.4,
+          "minutes": 25,
+          "prereqs": []
+        },
+        {
+          "chapter": "第8章 口语表达与话题陈述",
+          "title": "话题陈述的三段式组织",
+          "summary": "能按引入、展开与收束组织两分钟陈述，使用连接标记衔接段落，控制语速与停顿节奏。开场要点明话题与立场。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 8.5,
+          "minutes": 90,
+          "prereqs": [
+            "短讲的逻辑标记与结构"
+          ]
+        },
+        {
+          "chapter": "第8章 口语表达与话题陈述",
+          "title": "交际中的礼貌策略与敬语阶",
+          "summary": "能按听者身份与场合调整敬语阶，用委婉语与缓冲表达提出异议，避免直陈造成的失礼。能判断何时该降低敬语阶。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5.7,
+          "minutes": 45,
+          "prereqs": [
+            "问候语与自我介绍的固定表达"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "经贸韩国语文本阅读理解",
+      "points": [
+        {
+          "chapter": "第1章 经贸文本的语体特征",
+          "title": "经贸文本的书面语体特征",
+          "summary": "能指出经贸文本多用名词化、被动式与汉字词的特点，判断一段文字属于报道、公函还是合同。",
+          "importance": 2,
+          "difficulty": 1,
+          "weight": 4.7,
+          "minutes": 30,
+          "prereqs": []
+        },
+        {
+          "chapter": "第1章 经贸文本的语体特征",
+          "title": "汉字词与经济术语的对应",
+          "summary": "能按汉字词素推断生僻经济术语的含义，列出常用术语的中韩对应，并区分易混的近义术语。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5.4,
+          "minutes": 45,
+          "prereqs": [
+            "经贸文本的书面语体特征"
+          ]
+        },
+        {
+          "chapter": "第2章 企业与产业报道",
+          "title": "企业介绍文本的信息提取",
+          "summary": "能从企业简介中提取成立时间、主营范围与组织规模，按要素表整理并剔除宣传性表述。能核对数字与单位的对应。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5.2,
+          "minutes": 45,
+          "prereqs": []
+        },
+        {
+          "chapter": "第2章 企业与产业报道",
+          "title": "产业报道的因果链梳理",
+          "summary": "能找出报道中的起因、传导环节与结果，画出因果链，区分事实陈述与记者的推测判断。能区分短期波动与长期趋势。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 7.0,
+          "minutes": 75,
+          "prereqs": [
+            "企业介绍文本的信息提取"
+          ]
+        },
+        {
+          "chapter": "第3章 市场与消费数据",
+          "title": "市场调查数据的读解",
+          "summary": "能读懂调查的样本、口径与结论，判断百分比变化对应的基数，指出以偏概全的表述。能指出样本偏差的影响。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 6.7,
+          "minutes": 70,
+          "prereqs": [
+            "产业报道的因果链梳理"
+          ]
+        },
+        {
+          "chapter": "第3章 市场与消费数据",
+          "title": "消费趋势报道的观点识别",
+          "summary": "能区分报道转述的机构观点与作者评论，标出表达立场的词，并归纳趋势判断的依据。能找出支撑判断的数据。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5.4,
+          "minutes": 50,
+          "prereqs": [
+            "市场调查数据的读解"
+          ]
+        },
+        {
+          "chapter": "第4章 贸易合同与单据",
+          "title": "贸易合同的主要条款",
+          "summary": "能识别合同的当事人、标的、价格条件与违约条款，说明各条款之间的引用与制约关系。能指出条款冲突的处理顺序。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 6.9,
+          "minutes": 65,
+          "prereqs": []
+        },
+        {
+          "chapter": "第4章 贸易合同与单据",
+          "title": "信用证与提单的术语",
+          "summary": "能读懂信用证的开证行、金额与装运期，区分提单的收货人与通知方，指出单据的不符点。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 6.7,
+          "minutes": 80,
+          "prereqs": [
+            "贸易合同的主要条款"
+          ]
+        },
+        {
+          "chapter": "第5章 商务函电与通知",
+          "title": "商务询价函的写作要素",
+          "summary": "能拆解询价函的称谓、商品说明与条件询问，判断语气是否得体，并补写缺失的要素。能按对象调整函件的语气。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5.0,
+          "minutes": 45,
+          "prereqs": [
+            "贸易合同的主要条款"
+          ]
+        },
+        {
+          "chapter": "第5章 商务函电与通知",
+          "title": "订单确认与交货通知",
+          "summary": "能读懂订单确认的数量与交期，核对通知中的装运与保险信息，指出前后矛盾或遗漏之处。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5.0,
+          "minutes": 45,
+          "prereqs": [
+            "商务询价函的写作要素"
+          ]
+        },
+        {
+          "chapter": "第5章 商务函电与通知",
+          "title": "索赔与理赔函的语气",
+          "summary": "能识别索赔函的事实陈述、责任主张与索赔要求，判断语气强度，并改写为更克制的表述。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 6.2,
+          "minutes": 65,
+          "prereqs": [
+            "订单确认与交货通知"
+          ]
+        },
+        {
+          "chapter": "第6章 经济政策与评论",
+          "title": "经济政策报道的立场判断",
+          "summary": "能找出报道对政策的评价性词汇，区分官方表述与民间反应，归纳报道隐含的立场倾向。能比较不同媒体的措辞差异。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5.4,
+          "minutes": 50,
+          "prereqs": [
+            "消费趋势报道的观点识别"
+          ]
+        },
+        {
+          "chapter": "第7章 图表与数据说明",
+          "title": "图表标题与注释的读法",
+          "summary": "能读懂图表标题的单位、时间范围与注释，说明图例含义，避免误读坐标轴刻度与基数。能判断图表是否截断纵轴。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 3.9,
+          "minutes": 25,
+          "prereqs": []
+        },
+        {
+          "chapter": "第7章 图表与数据说明",
+          "title": "增长率与占比的转述",
+          "summary": "能把百分点、同比与环比换算成文字表述，纠正把百分点直接当作百分比的常见错误。能说明基数变化带来的影响。",
+          "importance": 2,
+          "difficulty": 3,
+          "weight": 5.9,
+          "minutes": 60,
+          "prereqs": [
+            "图表标题与注释的读法"
+          ]
+        },
+        {
+          "chapter": "第8章 长难句分析与翻译",
+          "title": "长定语从句的切分",
+          "summary": "能把带多层定语的经贸长句切分为主干与修饰成分，还原各成分所修饰的中心语。能标出各修饰成分的边界。",
+          "importance": 2,
+          "difficulty": 3,
+          "weight": 6.0,
+          "minutes": 60,
+          "prereqs": [
+            "经贸文本的书面语体特征"
+          ]
+        },
+        {
+          "chapter": "第8章 长难句分析与翻译",
+          "title": "被动与使动的汉译处理",
+          "summary": "能判断韩语被动与使动句的施受关系，按汉语习惯转换语序，避免生硬的逐字直译。能还原句子隐含的施事者。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5.0,
+          "minutes": 45,
+          "prereqs": [
+            "长定语从句的切分"
+          ]
+        },
+        {
+          "chapter": "第8章 长难句分析与翻译",
+          "title": "经贸缩略语与英文借词",
+          "summary": "能还原常见经贸缩略语的全称，判断英文借词的韩语标记方式，说明其适用的文本场合。能按场合决定是否保留原文。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 3.6,
+          "minutes": 25,
+          "prereqs": []
+        },
+        {
+          "chapter": "第8章 长难句分析与翻译",
+          "title": "摘要写作的信息压缩",
+          "summary": "能按目的、方法与结论压缩长文，保留核心数据与限定条件，删去例证与背景性铺陈。能控制摘要长度并保留结论。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 6.0,
+          "minutes": 50,
+          "prereqs": [
+            "产业报道的因果链梳理"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "AI辅助韩汉互译",
+      "points": [
+        {
+          "chapter": "第1章 机器翻译的工作机制",
+          "title": "神经机器翻译的基本流程",
+          "summary": "能说明分词、编码、解码与重排序在翻译流程中的作用，指出模型输出不确定性的主要来源。",
+          "importance": 2,
+          "difficulty": 1,
+          "weight": 5.2,
+          "minutes": 30,
+          "prereqs": []
+        },
+        {
+          "chapter": "第2章 提示词与译前编辑",
+          "title": "译前编辑的句子简化策略",
+          "summary": "能拆分过长句、补全省略成分、统一指代关系，为机器翻译准备歧义更少的源语句子。能识别需要补全的省略成分。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 6.9,
+          "minutes": 50,
+          "prereqs": [
+            "神经机器翻译的基本流程"
+          ]
+        },
+        {
+          "chapter": "第2章 提示词与译前编辑",
+          "title": "提示词中的约束条件设置",
+          "summary": "能在提示中限定文体、术语与长度，用示例约束译法，并判断约束过多导致的指令失效。能比较不同提示的译法差异。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 7.0,
+          "minutes": 55,
+          "prereqs": [
+            "译前编辑的句子简化策略"
+          ]
+        },
+        {
+          "chapter": "第3章 语序与句子成分转换",
+          "title": "韩汉主宾谓语序的调整",
+          "summary": "能按汉语习惯把韩语的谓语后置结构改写为动宾结构，处理状语与补语在句中的位置。能处理状语与补语的位置。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 6.3,
+          "minutes": 50,
+          "prereqs": [
+            "神经机器翻译的基本流程"
+          ]
+        },
+        {
+          "chapter": "第3章 语序与句子成分转换",
+          "title": "长定语的拆分与重组",
+          "summary": "能把韩语前置长定语转为汉语的定语从句或并列分句，按信息重心调整各成分的先后顺序。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 7.6,
+          "minutes": 70,
+          "prereqs": [
+            "韩汉主宾谓语序的调整"
+          ]
+        },
+        {
+          "chapter": "第3章 语序与句子成分转换",
+          "title": "主题助词的汉语处理",
+          "summary": "能判断主题助词承担的对比与话题功能，在译文中用词序、焦点词或特定句式体现出来。能判断何时需要改变句序。",
+          "importance": 2,
+          "difficulty": 3,
+          "weight": 6.3,
+          "minutes": 60,
+          "prereqs": [
+            "韩汉主宾谓语序的调整"
+          ]
+        },
+        {
+          "chapter": "第4章 词汇空缺与文化专名",
+          "title": "敬语阶在译文中的对应",
+          "summary": "能按原文的听话者关系选择汉语的敬称与谦辞，说明汉语敬语手段有限时的补偿方式。能说明敬语缺失时的补偿手段。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5.9,
+          "minutes": 45,
+          "prereqs": [
+            "主题助词的汉语处理"
+          ]
+        },
+        {
+          "chapter": "第4章 词汇空缺与文化专名",
+          "title": "汉字词与固有词的选词",
+          "summary": "能按语域与搭配判断同义汉字词与固有词的取舍，避免汉字词直译造成的生硬与歧义。能按文体判断用词的雅俗。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5.7,
+          "minutes": 45,
+          "prereqs": []
+        },
+        {
+          "chapter": "第4章 词汇空缺与文化专名",
+          "title": "文化专名与音译规范",
+          "summary": "能对地名、机构名与人名选择音译或意译，说明通行译名的查证途径与全书统一原则。能建立专名对照表并统一。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5.5,
+          "minutes": 45,
+          "prereqs": [
+            "汉字词与固有词的选词"
+          ]
+        },
+        {
+          "chapter": "第5章 术语一致性与译后编辑",
+          "title": "术语表的建立与维护",
+          "summary": "能从原文抽取高频术语，建立双语对照表并标注词性与来源，处理同一术语的多译并存。能标注术语的来源与词性。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 6.7,
+          "minutes": 50,
+          "prereqs": [
+            "文化专名与音译规范"
+          ]
+        },
+        {
+          "chapter": "第5章 术语一致性与译后编辑",
+          "title": "译后编辑的分级标准",
+          "summary": "能按轻度与重度两级判断机器译文的可接受度，说明各级对应的修改范围与验收要求。能给出各级的修改示例。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 7.2,
+          "minutes": 65,
+          "prereqs": [
+            "术语表的建立与维护"
+          ]
+        },
+        {
+          "chapter": "第5章 术语一致性与译后编辑",
+          "title": "机器译文典型错误识别",
+          "summary": "能识别漏译、增译、指代错位与术语不一致四类错误，并在原文中定位其触发的位置。能归纳错误背后的语言差异。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 7.4,
+          "minutes": 70,
+          "prereqs": [
+            "译后编辑的分级标准"
+          ]
+        },
+        {
+          "chapter": "第6章 文体适配与语域控制",
+          "title": "文体与语域的一致性",
+          "summary": "能按公函、新闻与广告分别选择句式与称谓，检查全文中语域跳脱的段落并统一改写。能指出称谓混用的段落。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5.5,
+          "minutes": 45,
+          "prereqs": [
+            "敬语阶在译文中的对应"
+          ]
+        },
+        {
+          "chapter": "第7章 译文质量评估",
+          "title": "译文质量的多维评估",
+          "summary": "能从准确、流畅与风格三个维度给译文打分，说明各维度的观察点与具体扣分依据。能说明各维度权重不同的理由。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 7.0,
+          "minutes": 65,
+          "prereqs": [
+            "机器译文典型错误识别"
+          ]
+        },
+        {
+          "chapter": "第8章 人机协作流程与规范",
+          "title": "人机协作的流程设计",
+          "summary": "能排出预编辑、机译、审校与终检的工序，指定各环节的责任人与交付标准。能画出工序与责任分工图。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5.5,
+          "minutes": 45,
+          "prereqs": [
+            "译后编辑的分级标准"
+          ]
+        },
+        {
+          "chapter": "第8章 人机协作流程与规范",
+          "title": "翻译中的数据与版权规范",
+          "summary": "能说明原文与译文的授权范围、语料留存与隐私处理要求，判断哪些素材不可上传处理。能判断译文的二次使用范围。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 4.3,
+          "minutes": 25,
+          "prereqs": []
+        }
+      ]
+    }
+  ]
+}

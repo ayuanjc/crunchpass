@@ -1,0 +1,417 @@
+{
+  "college": "生命科学学院",
+  "major": "化学工程与工艺",
+  "batch": 3,
+  "courses": [
+    {
+      "name": "化工设备机械基础",
+      "points": [
+        {
+          "chapter": "第1章 工程力学基础",
+          "title": "拉压杆的轴力与应力计算",
+          "summary": "能用截面法求轴力并画轴力图，算横截面正应力与纵向变形，判断杆件的强度与刚度是否满足要求。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 7.9,
+          "minutes": 60,
+          "prereqs": []
+        },
+        {
+          "chapter": "第1章 工程力学基础",
+          "title": "材料的力学性能指标",
+          "summary": "能说明屈服强度、抗拉强度、伸长率与冲击韧性的含义，判断塑性材料与脆性材料的选用差别。",
+          "importance": 2,
+          "difficulty": 1,
+          "weight": 4.5,
+          "minutes": 27,
+          "prereqs": [
+            "拉压杆的轴力与应力计算"
+          ]
+        },
+        {
+          "chapter": "第1章 工程力学基础",
+          "title": "剪切与挤压的实用计算",
+          "summary": "能对铆接、键连接算剪切面与挤压面的应力，判断连接件的强度控制部位与可能出现的破坏形式。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5.2,
+          "minutes": 56,
+          "prereqs": [
+            "拉压杆的轴力与应力计算"
+          ]
+        },
+        {
+          "chapter": "第2章 构件的强度与刚度计算",
+          "title": "圆轴扭转的强度与刚度",
+          "summary": "能画扭矩图，算最大切应力与单位长度扭转角，判断轴径究竟由强度条件还是刚度条件控制，并说明空心轴的受力优点。",
+          "importance": 2,
+          "difficulty": 3,
+          "weight": 5.8,
+          "minutes": 87,
+          "prereqs": []
+        },
+        {
+          "chapter": "第2章 构件的强度与刚度计算",
+          "title": "梁的弯矩图与弯曲强度",
+          "summary": "能求支座反力并画剪力图与弯矩图，算最大弯曲正应力，判断危险截面位置与中性轴处的应力分布。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 8.5,
+          "minutes": 93,
+          "prereqs": []
+        },
+        {
+          "chapter": "第2章 构件的强度与刚度计算",
+          "title": "强度理论的选择与组合变形",
+          "summary": "能按应力状态选用第三或第四强度理论，对拉弯、弯扭组合变形做相当应力校核并判断危险点。",
+          "importance": 2,
+          "difficulty": 3,
+          "weight": 6.5,
+          "minutes": 88,
+          "prereqs": [
+            "梁的弯矩图与弯曲强度"
+          ]
+        },
+        {
+          "chapter": "第3章 压力容器设计基础",
+          "title": "压力容器的分类与设计准则",
+          "summary": "能按设计压力与介质危害性确定容器类别，判断设计压力、设计温度与焊接接头系数的取值依据。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 7.2,
+          "minutes": 59,
+          "prereqs": []
+        },
+        {
+          "chapter": "第3章 压力容器设计基础",
+          "title": "内压薄壁圆筒的壁厚设计",
+          "summary": "能由内压、直径与许用应力算筒体与封头的计算厚度，判断腐蚀裕量与钢板负偏差的叠加方式。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 8.5,
+          "minutes": 93,
+          "prereqs": [
+            "压力容器的分类与设计准则"
+          ]
+        },
+        {
+          "chapter": "第3章 压力容器设计基础",
+          "title": "外压容器与封头的稳定性",
+          "summary": "能算临界压力与许用外压，判断加强圈设置、筒体长径比与壁厚对稳定性的影响程度，并说明常见的失稳形式。",
+          "importance": 2,
+          "difficulty": 3,
+          "weight": 6.5,
+          "minutes": 88,
+          "prereqs": [
+            "压力容器的分类与设计准则"
+          ]
+        },
+        {
+          "chapter": "第4章 容器零部件与密封",
+          "title": "开孔补强与法兰密封结构",
+          "summary": "能判断开孔是否需要补强并算补强面积，说明法兰密封面型式、垫片与螺栓预紧的配合关系。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5.8,
+          "minutes": 57,
+          "prereqs": [
+            "内压薄壁圆筒的壁厚设计"
+          ]
+        },
+        {
+          "chapter": "第4章 容器零部件与密封",
+          "title": "容器支座与安全附件",
+          "summary": "能按立式与卧式容器选支座型式，判断安全阀、爆破片与液位计的设置位置与选用要求，并说明各自的动作顺序。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 3.2,
+          "minutes": 25,
+          "prereqs": []
+        },
+        {
+          "chapter": "第5章 换热器与塔设备结构",
+          "title": "换热器的类型与管束结构",
+          "summary": "能比较固定管板、浮头与U形管换热器的热补偿能力，判断管束、折流板与膨胀节的布置方式。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5.2,
+          "minutes": 56,
+          "prereqs": []
+        },
+        {
+          "chapter": "第5章 换热器与塔设备结构",
+          "title": "塔设备的塔盘与支承结构",
+          "summary": "能说明塔盘的支承、降液与除沫结构，判断塔体在风载与自重作用下的强度与稳定校核要点。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5.2,
+          "minutes": 56,
+          "prereqs": []
+        },
+        {
+          "chapter": "第5章 换热器与塔设备结构",
+          "title": "搅拌反应釜的结构组成",
+          "summary": "能指认釜体、夹套、搅拌器与轴封的组成，判断搅拌型式与轴封选择对工艺要求的匹配程度。",
+          "importance": 2,
+          "difficulty": 1,
+          "weight": 3.9,
+          "minutes": 26,
+          "prereqs": []
+        },
+        {
+          "chapter": "第6章 机械传动与常用机构",
+          "title": "齿轮传动的基本参数",
+          "summary": "能算模数、齿数、分度圆直径与传动比，判断齿轮传动的失效形式与材料、热处理的配对关系。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 4.5,
+          "minutes": 55,
+          "prereqs": []
+        },
+        {
+          "chapter": "第6章 机械传动与常用机构",
+          "title": "轴与轴承的选型校核",
+          "summary": "能按转矩估算轴径并做弯扭合成校核，判断滚动轴承的寿命计算与轴向定位、润滑方式的选取。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5.2,
+          "minutes": 56,
+          "prereqs": [
+            "齿轮传动的基本参数"
+          ]
+        },
+        {
+          "chapter": "第6章 机械传动与常用机构",
+          "title": "连接件与联轴器的选用",
+          "summary": "能按载荷性质选螺栓、键与联轴器型式，判断预紧力、防松措施与两轴对中要求的差别，并说明装配时的检查要点。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 3.2,
+          "minutes": 25,
+          "prereqs": []
+        },
+        {
+          "chapter": "第6章 机械传动与常用机构",
+          "title": "设备图的公差与表面粗糙度",
+          "summary": "能读公差带代号与粗糙度符号，判断配合性质、加工方法与表面质量要求之间是否相互匹配。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 3.2,
+          "minutes": 25,
+          "prereqs": []
+        }
+      ]
+    },
+    {
+      "name": "电工与电子技术",
+      "points": [
+        {
+          "chapter": "第1章 直流电路",
+          "title": "基尔霍夫定律与支路电流法",
+          "summary": "能列节点电流与回路电压方程求解支路电流，判断参考方向选取与方程独立性的处理方式。",
+          "importance": 3,
+          "difficulty": 1,
+          "weight": 7.6,
+          "minutes": 30,
+          "prereqs": []
+        },
+        {
+          "chapter": "第1章 直流电路",
+          "title": "叠加定理与戴维南定理",
+          "summary": "能用叠加定理分解多电源电路，用戴维南等效化简含源二端网络，判断等效参数的正负与适用条件。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 7.5,
+          "minutes": 91,
+          "prereqs": [
+            "基尔霍夫定律与支路电流法"
+          ]
+        },
+        {
+          "chapter": "第1章 直流电路",
+          "title": "电位的计算与电路化简",
+          "summary": "能选参考点算各点电位，用串并联与等效变换化简电路，判断电位与电压的区别及参考点的影响。",
+          "importance": 2,
+          "difficulty": 1,
+          "weight": 4.3,
+          "minutes": 26,
+          "prereqs": [
+            "基尔霍夫定律与支路电流法"
+          ]
+        },
+        {
+          "chapter": "第1章 直流电路",
+          "title": "一阶电路的暂态过程",
+          "summary": "能写出换路后的一阶微分方程与三要素式，判断时间常数与初始值对充放电过程快慢的影响。",
+          "importance": 1,
+          "difficulty": 2,
+          "weight": 4.3,
+          "minutes": 54,
+          "prereqs": [
+            "基尔霍夫定律与支路电流法"
+          ]
+        },
+        {
+          "chapter": "第2章 正弦交流电路",
+          "title": "正弦量的相量表示与阻抗",
+          "summary": "能把正弦量写成相量，算复阻抗与电流相量，判断电路呈感性、容性还是阻性及相位关系。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5,
+          "minutes": 56,
+          "prereqs": []
+        },
+        {
+          "chapter": "第2章 正弦交流电路",
+          "title": "RLC串联电路的功率因数",
+          "summary": "能算有功、无功与视在功率，判断并联电容补偿后线路电流、损耗与功率因数的变化情况。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 6.8,
+          "minutes": 89,
+          "prereqs": [
+            "正弦量的相量表示与阻抗"
+          ]
+        },
+        {
+          "chapter": "第3章 三相电路与安全用电",
+          "title": "三相负载的星三角连接",
+          "summary": "能按星形与三角形连接算相电压、相电流与线量关系，判断中性线断开后各相电压的后果。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 6.2,
+          "minutes": 57,
+          "prereqs": [
+            "正弦量的相量表示与阻抗"
+          ]
+        },
+        {
+          "chapter": "第3章 三相电路与安全用电",
+          "title": "三相功率的计算与测量",
+          "summary": "能算三相有功功率并选用两表法测量，判断负载不对称时各相电流与功率分配的差异，并说明两只功率表读数的含义。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 4.3,
+          "minutes": 54,
+          "prereqs": [
+            "三相负载的星三角连接"
+          ]
+        },
+        {
+          "chapter": "第4章 磁路与变压器",
+          "title": "变压器的工作原理与变比",
+          "summary": "能由变比算二次侧电压与电流，判断铁损、铜损与效率随负载变化的规律及外特性的走向。",
+          "importance": 2,
+          "difficulty": 1,
+          "weight": 5,
+          "minutes": 27,
+          "prereqs": [
+            "正弦量的相量表示与阻抗"
+          ]
+        },
+        {
+          "chapter": "第5章 异步电动机及其控制",
+          "title": "三相异步电动机的转差率",
+          "summary": "能由额定转速与磁极对数算同步转速和转差率，判断电动机处于电动、发电还是制动状态。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 5.6,
+          "minutes": 56,
+          "prereqs": [
+            "变压器的工作原理与变比"
+          ]
+        },
+        {
+          "chapter": "第5章 异步电动机及其控制",
+          "title": "电动机的机械特性与起动",
+          "summary": "能读机械特性曲线找最大转矩与起动转矩，判断降压起动、星三角起动与软起动的适用条件。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5.6,
+          "minutes": 56,
+          "prereqs": [
+            "三相异步电动机的转差率"
+          ]
+        },
+        {
+          "chapter": "第5章 异步电动机及其控制",
+          "title": "继电接触控制的自锁与互锁",
+          "summary": "能读控制电路图并分析自锁、互锁与顺序联锁，判断点动、长动与正反转的动作过程，说明短路与过载保护环节的作用。",
+          "importance": 3,
+          "difficulty": 1,
+          "weight": 6.2,
+          "minutes": 28,
+          "prereqs": [
+            "三相异步电动机的转差率"
+          ]
+        },
+        {
+          "chapter": "第6章 半导体器件与整流电路",
+          "title": "二极管与整流滤波电路",
+          "summary": "能判断二极管的导通状态，算半波与桥式整流的输出电压，说明电容滤波的作用与纹波大小。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 5,
+          "minutes": 56,
+          "prereqs": []
+        },
+        {
+          "chapter": "第6章 半导体器件与整流电路",
+          "title": "稳压电路与集成稳压器",
+          "summary": "能说明稳压管稳压与串联型稳压的调节过程，判断集成稳压器外围元件接法与输出电压设定。",
+          "importance": 2,
+          "difficulty": 1,
+          "weight": 3.7,
+          "minutes": 26,
+          "prereqs": [
+            "二极管与整流滤波电路"
+          ]
+        },
+        {
+          "chapter": "第7章 放大电路与集成运算放大器",
+          "title": "共射放大电路的静态工作点",
+          "summary": "能算静态工作点并画直流通路，判断偏置电阻改变引起的截止失真、饱和失真与波形变化。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 6.8,
+          "minutes": 89,
+          "prereqs": []
+        },
+        {
+          "chapter": "第7章 放大电路与集成运算放大器",
+          "title": "集成运放的线性应用",
+          "summary": "能按虚短虚断分析比例、加法与积分运算电路，判断输出与输入的关系及输出限幅的条件。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 6.8,
+          "minutes": 89,
+          "prereqs": [
+            "共射放大电路的静态工作点"
+          ]
+        },
+        {
+          "chapter": "第8章 数字电路基础",
+          "title": "逻辑代数与门电路",
+          "summary": "能写出逻辑表达式并化简，列真值表判断门电路的输出，说明与或非门之间的等效变换及其在化简中的用法。",
+          "importance": 1,
+          "difficulty": 2,
+          "weight": 3.7,
+          "minutes": 54,
+          "prereqs": []
+        },
+        {
+          "chapter": "第8章 数字电路基础",
+          "title": "组合逻辑电路的设计",
+          "summary": "能由功能要求列真值表、写表达式并化简，画出逻辑图，判断竞争冒险现象与消除办法，并说明设计的完整步骤。",
+          "importance": 2,
+          "difficulty": 3,
+          "weight": 5.6,
+          "minutes": 86,
+          "prereqs": [
+            "逻辑代数与门电路"
+          ]
+        }
+      ]
+    }
+  ]
+}

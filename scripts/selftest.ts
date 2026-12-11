@@ -14,7 +14,7 @@ const chk = (name: string, cond: boolean, detail: string) => {
 const a1 = bktPosterior(0.5, 3, 1);
 chk('答对难题', near(a1, 0.773, 0.01), `0.5 难度3 答对 → ${a1.toFixed(3)}（期望 0.773，难度3 的 slip=0.15）`);
 const a2 = bktPosterior(0.5, 1, 0);
-chk('答错易题', a2 < 0.12, `0.5 难度1 答错 → ${a2.toFixed(3)}（期望 0.118）`);
+chk('答错易题', a2 < 0.12, `0.5 难度1 答错 → ${a2.toFixed(3)}（应 ≤0.12：难度1 的 slip=0.05，比难度2 的 0.118 更低）`);
 const a3 = bktPosterior(0.9, 2, 1);
 chk('高分答对不再上冲', a3 < 0.99 && a3 > 0.9, `0.9 难度2 答对 → ${a3.toFixed(3)}`);
 const a4 = bktPosterior(0.5, 2, 0.5);

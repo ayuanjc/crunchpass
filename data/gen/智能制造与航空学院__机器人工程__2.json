@@ -1,0 +1,961 @@
+{
+  "college": "智能制造与航空学院",
+  "major": "机器人工程",
+  "batch": 2,
+  "courses": [
+    {
+      "name": "机器人学",
+      "points": [
+        {
+          "chapter": "第1章 机器人概述与分类",
+          "title": "机器人的自由度与关节类型",
+          "summary": "能数出开链机构的自由度，分辨转动关节与移动关节的差别，并判断给定构型属于哪种手臂与手腕组合。",
+          "importance": 2,
+          "difficulty": 1,
+          "weight": 4.6,
+          "minutes": 32,
+          "prereqs": []
+        },
+        {
+          "chapter": "第1章 机器人概述与分类",
+          "title": "机器人本体的结构型式",
+          "summary": "能说明直角坐标、圆柱坐标、球坐标与关节型几种本体的工作空间特点，判断给定任务宜采用哪一种。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 3.7,
+          "minutes": 28,
+          "prereqs": [
+            "机器人的自由度与关节类型"
+          ]
+        },
+        {
+          "chapter": "第1章 机器人概述与分类",
+          "title": "末端执行器与手腕构型",
+          "summary": "能说明夹持式与吸附式末端执行器的适用对象，分析三自由度手腕实现姿态调整的方式与局限。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 2.8,
+          "minutes": 26,
+          "prereqs": [
+            "机器人本体的结构型式"
+          ]
+        },
+        {
+          "chapter": "第2章 机器人运动学基础",
+          "title": "齐次坐标变换矩阵的构造",
+          "summary": "能写出平移与旋转的齐次变换矩阵，说明矩阵相乘次序与坐标系变换方向的关系，并验证结果的正交性。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 6.4,
+          "minutes": 50,
+          "prereqs": []
+        },
+        {
+          "chapter": "第2章 机器人运动学基础",
+          "title": "连杆参数与D-H坐标系建立",
+          "summary": "能按连杆长度、扭角、关节角与偏距四个参数建立各连杆坐标系，判断D-H表与简图之间的对应关系。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 7.2,
+          "minutes": 85,
+          "prereqs": [
+            "齐次坐标变换矩阵的构造"
+          ]
+        },
+        {
+          "chapter": "第2章 机器人运动学基础",
+          "title": "正运动学方程的正解推导",
+          "summary": "能把各相邻坐标系的变换矩阵依次相乘，得到末端位姿的表达式，并说明关节变量在其中出现的位置。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 6.4,
+          "minutes": 85,
+          "prereqs": [
+            "连杆参数与D-H坐标系建立"
+          ]
+        },
+        {
+          "chapter": "第2章 机器人运动学基础",
+          "title": "典型机器人的正运动学实例",
+          "summary": "能对平面两连杆与球腕机构完整推导正解，判断给定关节角下末端的位置与姿态是否合理。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 4.6,
+          "minutes": 55,
+          "prereqs": [
+            "正运动学方程的正解推导"
+          ]
+        },
+        {
+          "chapter": "第3章 机器人逆运动学",
+          "title": "逆运动学解的存在与多解",
+          "summary": "能判断给定位姿是否落在工作空间内，说明多解产生的原因以及按关节行程与避障要求选解的原则。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5.5,
+          "minutes": 55,
+          "prereqs": [
+            "正运动学方程的正解推导"
+          ]
+        },
+        {
+          "chapter": "第3章 机器人逆运动学",
+          "title": "代数法求解逆运动学",
+          "summary": "能通过矩阵求逆与三角恒等变形分离关节变量，逐步解出各关节角，并判断求解过程中出现的多值情况。",
+          "importance": 2,
+          "difficulty": 3,
+          "weight": 5.5,
+          "minutes": 72,
+          "prereqs": [
+            "逆运动学解的存在与多解"
+          ]
+        },
+        {
+          "chapter": "第3章 机器人逆运动学",
+          "title": "几何法求解平面机械臂逆解",
+          "summary": "能画出机构简图用余弦定理求关节角，说明几何法依赖构型的特点及其在空间机构中的局限。",
+          "importance": 2,
+          "difficulty": 3,
+          "weight": 4.6,
+          "minutes": 68,
+          "prereqs": [
+            "逆运动学解的存在与多解"
+          ]
+        },
+        {
+          "chapter": "第4章 速度分析与雅可比矩阵",
+          "title": "雅可比矩阵的构造方法",
+          "summary": "能由位置方程对关节变量求偏导写出雅可比矩阵，说明它把关节速度映射为末端线速度与角速度。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 6.4,
+          "minutes": 80,
+          "prereqs": [
+            "正运动学方程的正解推导"
+          ]
+        },
+        {
+          "chapter": "第4章 速度分析与雅可比矩阵",
+          "title": "速度映射与奇异位形判定",
+          "summary": "能由雅可比矩阵的行列式判断是否处于奇异位形，说明奇异点附近关节速度急剧增大的原因。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5.5,
+          "minutes": 58,
+          "prereqs": [
+            "雅可比矩阵的构造方法"
+          ]
+        },
+        {
+          "chapter": "第5章 机器人动力学",
+          "title": "拉格朗日方程的建立",
+          "summary": "能写出动能与势能的表达式，代入拉格朗日方程得到关节力矩与运动之间的关系，并说明各项的物理来源。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 6.4,
+          "minutes": 88,
+          "prereqs": [
+            "雅可比矩阵的构造方法"
+          ]
+        },
+        {
+          "chapter": "第5章 机器人动力学",
+          "title": "动力学方程的物理意义",
+          "summary": "能说明惯性项、科氏与离心项、重力项各自的成因，判断低速运动时哪一项可以近似忽略。",
+          "importance": 1,
+          "difficulty": 2,
+          "weight": 3.7,
+          "minutes": 45,
+          "prereqs": [
+            "拉格朗日方程的建立"
+          ]
+        },
+        {
+          "chapter": "第6章 机器人轨迹规划",
+          "title": "关节空间与笛卡尔空间规划",
+          "summary": "能比较两种规划方式的优缺点，说明关节空间规划不会出现奇异而笛卡尔空间规划便于控制轨迹形状。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 4.6,
+          "minutes": 50,
+          "prereqs": [
+            "逆运动学解的存在与多解"
+          ]
+        },
+        {
+          "chapter": "第6章 机器人轨迹规划",
+          "title": "三次多项式插值轨迹设计",
+          "summary": "能按起点与终点的位置和速度条件列出方程组，解出三次多项式的系数，并判断轨迹是否满足平滑要求。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 5.5,
+          "minutes": 72,
+          "prereqs": [
+            "关节空间与笛卡尔空间规划"
+          ]
+        },
+        {
+          "chapter": "第6章 机器人轨迹规划",
+          "title": "直线与圆弧轨迹的生成",
+          "summary": "能说明笛卡尔空间直线插补与圆弧插补的离散方式，判断插补点密度对轨迹精度与计算量的影响。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 4.6,
+          "minutes": 52,
+          "prereqs": [
+            "三次多项式插值轨迹设计"
+          ]
+        },
+        {
+          "chapter": "第7章 机器人控制基础",
+          "title": "独立关节PID控制结构",
+          "summary": "能画出单关节位置闭环的控制框图，说明比例、积分、微分三项各自改善的性能，并判断参数过大引起的振荡。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 4.6,
+          "minutes": 52,
+          "prereqs": [
+            "雅可比矩阵的构造方法"
+          ]
+        },
+        {
+          "chapter": "第7章 机器人控制基础",
+          "title": "重力补偿与计算力矩控制",
+          "summary": "能说明重力项补偿对稳态误差的作用，写出计算力矩控制律的形式，并判断模型误差带来的跟踪偏差。",
+          "importance": 2,
+          "difficulty": 3,
+          "weight": 4.6,
+          "minutes": 68,
+          "prereqs": [
+            "拉格朗日方程的建立"
+          ]
+        },
+        {
+          "chapter": "第7章 机器人控制基础",
+          "title": "机器人控制系统组成",
+          "summary": "能说出上位机、运动控制器、驱动器与传感器在系统中的分工，说明控制周期对轨迹跟踪质量的影响。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 2.8,
+          "minutes": 26,
+          "prereqs": [
+            "独立关节PID控制结构"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "机器人ROS系统",
+      "points": [
+        {
+          "chapter": "第1章 ROS概述与环境搭建",
+          "title": "ROS的体系结构与版本选择",
+          "summary": "能说清ROS的分层结构与发行版对应关系，判断给定操作系统版本应当搭配哪一个发行版。",
+          "importance": 2,
+          "difficulty": 1,
+          "weight": 4,
+          "minutes": 28,
+          "prereqs": []
+        },
+        {
+          "chapter": "第1章 ROS概述与环境搭建",
+          "title": "工作空间与环境变量配置",
+          "summary": "能说明工作空间的目录层次，写出编译与环境变量加载的命令，并判断找不到功能包时应当检查的位置。",
+          "importance": 2,
+          "difficulty": 1,
+          "weight": 4,
+          "minutes": 32,
+          "prereqs": [
+            "ROS的体系结构与版本选择"
+          ]
+        },
+        {
+          "chapter": "第2章 功能包与节点组织",
+          "title": "功能包与节点概念的区分",
+          "summary": "能分辨功能包、节点与元功能包三者的层次关系，说明一个功能包中可以包含多个节点的情形。",
+          "importance": 3,
+          "difficulty": 1,
+          "weight": 5,
+          "minutes": 35,
+          "prereqs": []
+        },
+        {
+          "chapter": "第2章 功能包与节点组织",
+          "title": "功能包清单与编译配置",
+          "summary": "能写出依赖声明与可执行文件的编译规则，说明安装目标与依赖导出的作用，并判断编译报错的原因。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 6,
+          "minutes": 55,
+          "prereqs": [
+            "功能包与节点概念的区分"
+          ]
+        },
+        {
+          "chapter": "第2章 功能包与节点组织",
+          "title": "消息服务与动作的定义",
+          "summary": "能按字段类型写出消息与服务定义文件，说明动作接口包含目标、反馈与结果三部分的原因。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 6,
+          "minutes": 50,
+          "prereqs": [
+            "功能包与节点概念的区分"
+          ]
+        },
+        {
+          "chapter": "第3章 话题与服务的通信机制",
+          "title": "话题的发布者与订阅者实现",
+          "summary": "能写出发布者与订阅者的初始化、回调与循环处理框架，说明队列长度对消息丢失与延迟的影响。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 6,
+          "minutes": 68,
+          "prereqs": [
+            "消息服务与动作的定义"
+          ]
+        },
+        {
+          "chapter": "第3章 话题与服务的通信机制",
+          "title": "服务的请求与响应过程",
+          "summary": "能说明服务通信的同步等待特点，写出服务端回调与客户端调用，并判断长时间阻塞带来的问题。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5,
+          "minutes": 50,
+          "prereqs": [
+            "消息服务与动作的定义"
+          ]
+        },
+        {
+          "chapter": "第3章 话题与服务的通信机制",
+          "title": "参数服务器与动态参数",
+          "summary": "能通过参数服务器读写配置项，说明动态参数回调的重配置流程，并判断参数未生效的常见原因。",
+          "importance": 1,
+          "difficulty": 2,
+          "weight": 4,
+          "minutes": 45,
+          "prereqs": [
+            "话题的发布者与订阅者实现"
+          ]
+        },
+        {
+          "chapter": "第4章 ROS常用工具与调试",
+          "title": "rqt与命令行工具的使用",
+          "summary": "能用话题查看、节点信息与图形化插件定位通信问题，判断话题名称不匹配或未发布的故障。",
+          "importance": 2,
+          "difficulty": 1,
+          "weight": 4,
+          "minutes": 35,
+          "prereqs": [
+            "功能包与节点概念的区分"
+          ]
+        },
+        {
+          "chapter": "第4章 ROS常用工具与调试",
+          "title": "rosbag数据录制与回放",
+          "summary": "能按话题筛选录制并回放数据包，说明时间戳对回放同步的意义，判断回放后算法失效的原因。",
+          "importance": 1,
+          "difficulty": 2,
+          "weight": 4,
+          "minutes": 48,
+          "prereqs": [
+            "话题的发布者与订阅者实现"
+          ]
+        },
+        {
+          "chapter": "第5章 URDF建模与仿真",
+          "title": "URDF连杆与关节的描述",
+          "summary": "能写出连杆的质量惯量与关节的类型限位，说明连杆坐标系与关节轴线的书写约定，并检查模型是否闭合。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 6,
+          "minutes": 55,
+          "prereqs": [
+            "功能包与节点概念的区分"
+          ]
+        },
+        {
+          "chapter": "第5章 URDF建模与仿真",
+          "title": "xacro宏定义与模型复用",
+          "summary": "能用宏与参数简化重复结构，说明属性与数学运算的写法，并判断展开后的模型与原始描述是否等价。",
+          "importance": 2,
+          "difficulty": 3,
+          "weight": 5,
+          "minutes": 60,
+          "prereqs": [
+            "URDF连杆与关节的描述"
+          ]
+        },
+        {
+          "chapter": "第5章 URDF建模与仿真",
+          "title": "Gazebo仿真与控制器配置",
+          "summary": "能加载模型并配置关节控制器插件，说明控制接口与话题的对应关系，判断模型在仿真中下落的成因。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5,
+          "minutes": 55,
+          "prereqs": [
+            "URDF连杆与关节的描述"
+          ]
+        },
+        {
+          "chapter": "第6章 TF坐标变换",
+          "title": "TF树的广播与监听",
+          "summary": "能广播坐标变换并查询两坐标系之间的关系，说明TF树必须单父节点的约束，判断变换查询失败的环节。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 6,
+          "minutes": 70,
+          "prereqs": [
+            "URDF连杆与关节的描述"
+          ]
+        },
+        {
+          "chapter": "第6章 TF坐标变换",
+          "title": "坐标变换的查询方式",
+          "summary": "能按时间戳查询变换并处理超时异常，说明静态变换与动态变换的适用场合及发布频率的取舍。",
+          "importance": 1,
+          "difficulty": 2,
+          "weight": 4,
+          "minutes": 48,
+          "prereqs": [
+            "TF树的广播与监听"
+          ]
+        },
+        {
+          "chapter": "第7章 导航与SLAM",
+          "title": "代价地图与导航框架结构",
+          "summary": "能说明全局与局部代价地图的分层内容与更新方式，指出定位、规划与控制各模块之间的接口关系与数据流向。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5,
+          "minutes": 55,
+          "prereqs": [
+            "TF树的广播与监听"
+          ]
+        },
+        {
+          "chapter": "第7章 导航与SLAM",
+          "title": "激光SLAM建图流程",
+          "summary": "能说明扫描匹配与位姿图优化的先后关系，判断建图漂移的原因，并说明回环检测对地图一致性的作用。",
+          "importance": 2,
+          "difficulty": 3,
+          "weight": 5,
+          "minutes": 68,
+          "prereqs": [
+            "代价地图与导航框架结构"
+          ]
+        },
+        {
+          "chapter": "第7章 导航与SLAM",
+          "title": "全局与局部路径规划配置",
+          "summary": "能按场景选择全局与局部规划器并调整膨胀半径与路径容差，说明膨胀半径过大会导致无可行路径的原因。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 6,
+          "minutes": 75,
+          "prereqs": [
+            "代价地图与导航框架结构"
+          ]
+        },
+        {
+          "chapter": "第8章 综合项目开发",
+          "title": "launch文件的编写与节点编排",
+          "summary": "能用launch文件一次启动多个节点并传入参数，说明命名空间与重映射的作用，判断节点重名冲突。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 6,
+          "minutes": 58,
+          "prereqs": [
+            "话题的发布者与订阅者实现"
+          ]
+        },
+        {
+          "chapter": "第8章 综合项目开发",
+          "title": "机器人系统的联合调试",
+          "summary": "能按自下而上的顺序逐层验证驱动、感知与决策模块，说明日志分级与录包复现对排障的价值。",
+          "importance": 1,
+          "difficulty": 2,
+          "weight": 4,
+          "minutes": 45,
+          "prereqs": [
+            "launch文件的编写与节点编排"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "机器人传感技术",
+      "points": [
+        {
+          "chapter": "第1章 传感器技术基础",
+          "title": "传感器的静态特性指标",
+          "summary": "能说出量程、灵敏度、分辨力与漂移各自的含义，判断给定指标描述的是哪一项静态特性。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 6.2,
+          "minutes": 50,
+          "prereqs": []
+        },
+        {
+          "chapter": "第1章 传感器技术基础",
+          "title": "灵敏度线性度与迟滞的判别",
+          "summary": "能由校准曲线读出灵敏度与非线性误差，说明迟滞产生的原因，并判断误差应取满量程还是读数基准。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 5.2,
+          "minutes": 50,
+          "prereqs": [
+            "传感器的静态特性指标"
+          ]
+        },
+        {
+          "chapter": "第1章 传感器技术基础",
+          "title": "测量误差的分类与表示",
+          "summary": "能区分系统误差、随机误差与粗大误差，说明绝对误差与相对误差的换算，并判断数据处理该用哪种方法。",
+          "importance": 2,
+          "difficulty": 1,
+          "weight": 4.1,
+          "minutes": 32,
+          "prereqs": [
+            "传感器的静态特性指标"
+          ]
+        },
+        {
+          "chapter": "第1章 传感器技术基础",
+          "title": "电桥测量电路的工作原理",
+          "summary": "能说明单臂、半桥与全桥三种接法的输出关系，判断电桥平衡条件与温度补偿的接入方式。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 5.2,
+          "minutes": 68,
+          "prereqs": []
+        },
+        {
+          "chapter": "第2章 电阻式与电容式传感器",
+          "title": "应变片的工作原理与粘贴",
+          "summary": "能说明应变效应与灵敏系数的含义，指出粘贴方向与温度补偿的要求，并判断接桥方式对输出的影响。",
+          "importance": 2,
+          "difficulty": 1,
+          "weight": 5.2,
+          "minutes": 35,
+          "prereqs": [
+            "电桥测量电路的工作原理"
+          ]
+        },
+        {
+          "chapter": "第2章 电阻式与电容式传感器",
+          "title": "应变式传感器的测量电路",
+          "summary": "能画出测量电桥与放大电路，说明零点调整与非线性补偿的措施，并判断输出漂移的来源。",
+          "importance": 2,
+          "difficulty": 3,
+          "weight": 6.2,
+          "minutes": 72,
+          "prereqs": [
+            "应变片的工作原理与粘贴"
+          ]
+        },
+        {
+          "chapter": "第2章 电阻式与电容式传感器",
+          "title": "电容式传感器的类型与特点",
+          "summary": "能按变极距、变面积与变介电常数三种方式分类，说明各自适合测量什么量以及边缘效应的影响。",
+          "importance": 2,
+          "difficulty": 1,
+          "weight": 4.1,
+          "minutes": 40,
+          "prereqs": [
+            "电桥测量电路的工作原理"
+          ]
+        },
+        {
+          "chapter": "第3章 电感式与磁电式传感器",
+          "title": "自感与互感式传感器工作方式",
+          "summary": "能说明气隙变化引起电感变化的规律，指出差动结构提高灵敏度的原因，并判断衔铁位移与输出的方向。",
+          "importance": 1,
+          "difficulty": 2,
+          "weight": 5.2,
+          "minutes": 50,
+          "prereqs": [
+            "电桥测量电路的工作原理"
+          ]
+        },
+        {
+          "chapter": "第3章 电感式与磁电式传感器",
+          "title": "电涡流传感器的应用条件",
+          "summary": "能说明涡流效应的产生条件与被测材料要求，判断它能否用于绝缘体测距以及量程受什么限制。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 4.1,
+          "minutes": 48,
+          "prereqs": [
+            "自感与互感式传感器工作方式"
+          ]
+        },
+        {
+          "chapter": "第4章 压电式与光电式传感器",
+          "title": "压电效应与等效电路",
+          "summary": "能说明压电效应的方向性与电荷产生机制，画出等效电路，并判断它适合测静态量还是动态量。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5.2,
+          "minutes": 52,
+          "prereqs": []
+        },
+        {
+          "chapter": "第4章 压电式与光电式传感器",
+          "title": "光电元件与光电开关应用",
+          "summary": "能比较光敏电阻、光电二极管与光电池的工作模式，说明亮通与暗通两种输出逻辑的接线差别。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 4.1,
+          "minutes": 30,
+          "prereqs": []
+        },
+        {
+          "chapter": "第4章 压电式与光电式传感器",
+          "title": "光栅与编码器的细分原理",
+          "summary": "能说明莫尔条纹对位移的放大作用与辨向方法，解释增量式编码器依靠两路信号相位差实现四倍频细分的过程。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 6.2,
+          "minutes": 75,
+          "prereqs": [
+            "光电元件与光电开关应用"
+          ]
+        },
+        {
+          "chapter": "第5章 温度与霍尔传感器",
+          "title": "热电偶测温与冷端补偿",
+          "summary": "能说明热电效应的成因与分度表的使用条件，判断冷端温度不为零时应如何按中间温度定律修正测量读数。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 5.2,
+          "minutes": 52,
+          "prereqs": []
+        },
+        {
+          "chapter": "第5章 温度与霍尔传感器",
+          "title": "霍尔传感器的磁感应测量",
+          "summary": "能说明霍尔电势与磁感应强度、控制电流的关系，判断霍尔元件测转速与测位移时的安装方式。",
+          "importance": 1,
+          "difficulty": 2,
+          "weight": 4.1,
+          "minutes": 45,
+          "prereqs": []
+        },
+        {
+          "chapter": "第6章 机器人内部传感器",
+          "title": "增量式编码器的测角与测速",
+          "summary": "能由脉冲数与分辨率换算转角，用固定周期计数法或测周法求转速，并判断方向判别出错与丢脉冲的原因。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 6.9,
+          "minutes": 78,
+          "prereqs": [
+            "光栅与编码器的细分原理"
+          ]
+        },
+        {
+          "chapter": "第6章 机器人内部传感器",
+          "title": "陀螺仪与惯性测量单元",
+          "summary": "能说明角速度积分求姿态的流程与漂移累积问题，判断加速度计与陀螺仪数据融合的必要性。",
+          "importance": 2,
+          "difficulty": 3,
+          "weight": 5.2,
+          "minutes": 65,
+          "prereqs": [
+            "增量式编码器的测角与测速"
+          ]
+        },
+        {
+          "chapter": "第7章 外部传感器与信息融合",
+          "title": "测距传感器的选型比较",
+          "summary": "能比较超声、红外与激光测距在量程、精度与受环境影响方面的差别，按任务要求选择合适方案。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5.2,
+          "minutes": 50,
+          "prereqs": [
+            "增量式编码器的测角与测速"
+          ]
+        },
+        {
+          "chapter": "第7章 外部传感器与信息融合",
+          "title": "力与力矩传感器的标定",
+          "summary": "能说明应变式六维力传感器的解耦思路，写出标定步骤，并判断耦合误差与温漂对测量结果的影响。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5.2,
+          "minutes": 50,
+          "prereqs": []
+        },
+        {
+          "chapter": "第7章 外部传感器与信息融合",
+          "title": "多传感器信息融合的层次",
+          "summary": "能区分数据级、特征级与决策级融合在信息损失与计算量上的差别，判断给定任务适合在哪一层完成融合处理。",
+          "importance": 1,
+          "difficulty": 3,
+          "weight": 3.1,
+          "minutes": 60,
+          "prereqs": [
+            "测距传感器的选型比较"
+          ]
+        },
+        {
+          "chapter": "第7章 外部传感器与信息融合",
+          "title": "信号调理与抗干扰措施",
+          "summary": "能说明放大、滤波与隔离环节的作用，指出屏蔽与接地对抑制干扰的意义，判断噪声来源。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 4.1,
+          "minutes": 48,
+          "prereqs": [
+            "电桥测量电路的工作原理"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "机器视觉技术与应用",
+      "points": [
+        {
+          "chapter": "第1章 机器视觉系统组成",
+          "title": "机器视觉系统的组成与流程",
+          "summary": "能说出光源、镜头、相机、采集卡与处理单元的分工，按检测任务排出从取像到输出的完整流程。",
+          "importance": 2,
+          "difficulty": 1,
+          "weight": 3.8,
+          "minutes": 30,
+          "prereqs": []
+        },
+        {
+          "chapter": "第1章 机器视觉系统组成",
+          "title": "工业相机的选型参数",
+          "summary": "能按视野与精度要求推算分辨率，说明帧率、接口与快门类型对运动拍摄的影响，判断选型是否够用。",
+          "importance": 2,
+          "difficulty": 1,
+          "weight": 3.8,
+          "minutes": 40,
+          "prereqs": [
+            "机器视觉系统的组成与流程"
+          ]
+        },
+        {
+          "chapter": "第2章 图像采集与数字图像基础",
+          "title": "图像的采样量化与表示",
+          "summary": "能说明空间分辨率与灰度级对图像质量的影响，判断采样不足引起的混叠与量化过粗造成的假轮廓。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 4.8,
+          "minutes": 45,
+          "prereqs": []
+        },
+        {
+          "chapter": "第2章 图像采集与数字图像基础",
+          "title": "像素邻域与常用颜色空间",
+          "summary": "能写出四邻域与八邻域的坐标关系，说明灰度、RGB与HSV各分量表达的含义及适用场合。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 3.8,
+          "minutes": 30,
+          "prereqs": [
+            "图像的采样量化与表示"
+          ]
+        },
+        {
+          "chapter": "第2章 图像采集与数字图像基础",
+          "title": "直方图及其均衡化",
+          "summary": "能画出灰度直方图并判断图像偏暗或偏亮，说明均衡化的映射步骤以及它对对比度的改善与局限。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 5.8,
+          "minutes": 65,
+          "prereqs": [
+            "图像的采样量化与表示"
+          ]
+        },
+        {
+          "chapter": "第3章 图像增强与滤波",
+          "title": "均值滤波与中值滤波比较",
+          "summary": "能说明两种滤波的运算方式，判断椒盐噪声与高斯噪声分别适合用哪一种，并分析模板大小的影响。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5.8,
+          "minutes": 55,
+          "prereqs": [
+            "像素邻域与常用颜色空间"
+          ]
+        },
+        {
+          "chapter": "第3章 图像增强与滤波",
+          "title": "高斯滤波与双边滤波场合",
+          "summary": "能说明双边滤波在保边上的机理，判断它在平滑噪声时保留边缘的代价以及对参数选择的敏感性。",
+          "importance": 1,
+          "difficulty": 3,
+          "weight": 4.8,
+          "minutes": 60,
+          "prereqs": [
+            "均值滤波与中值滤波比较"
+          ]
+        },
+        {
+          "chapter": "第3章 图像增强与滤波",
+          "title": "图像锐化与灰度变换",
+          "summary": "能用拉普拉斯算子与梯度算子实现锐化，说明线性拉伸与Gamma变换对暗部细节的作用。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 3.8,
+          "minutes": 40,
+          "prereqs": [
+            "直方图及其均衡化"
+          ]
+        },
+        {
+          "chapter": "第4章 图像分割与边缘检测",
+          "title": "阈值分割方法的选取",
+          "summary": "能说明全局阈值与自适应阈值的适用条件，判断光照不均或背景渐变时固定阈值失效的原因以及改进办法。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 5.8,
+          "minutes": 55,
+          "prereqs": [
+            "直方图及其均衡化"
+          ]
+        },
+        {
+          "chapter": "第4章 图像分割与边缘检测",
+          "title": "Sobel与Roberts边缘算子",
+          "summary": "能写出两种算子的卷积模板，说明它们对水平与垂直边缘的响应差别以及定位精度的取舍。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 4.8,
+          "minutes": 55,
+          "prereqs": [
+            "阈值分割方法的选取"
+          ]
+        },
+        {
+          "chapter": "第4章 图像分割与边缘检测",
+          "title": "Canny边缘检测的实现流程",
+          "summary": "能按高斯平滑、梯度计算、非极大值抑制与双阈值连接的顺序说明各步作用，判断断边的原因。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 6.7,
+          "minutes": 75,
+          "prereqs": [
+            "Sobel与Roberts边缘算子"
+          ]
+        },
+        {
+          "chapter": "第5章 特征提取与匹配",
+          "title": "连通域标记与区域特征",
+          "summary": "能说明四连通与八连通标记的差别，会计算区域面积、周长与重心，并判断粘连目标需要如何分离。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 4.8,
+          "minutes": 55,
+          "prereqs": [
+            "阈值分割方法的选取"
+          ]
+        },
+        {
+          "chapter": "第5章 特征提取与匹配",
+          "title": "形状特征与矩特征计算",
+          "summary": "能说明不变矩对平移旋转缩放的不变性，用长宽比与圆形度描述形状，判断特征是否具备区分度。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 4.8,
+          "minutes": 55,
+          "prereqs": [
+            "连通域标记与区域特征"
+          ]
+        },
+        {
+          "chapter": "第5章 特征提取与匹配",
+          "title": "SIFT特征点与匹配策略",
+          "summary": "能说明尺度空间极值检测与描述子构造的思路，判断误匹配产生的原因以及比值检验的作用。",
+          "importance": 2,
+          "difficulty": 3,
+          "weight": 5.8,
+          "minutes": 75,
+          "prereqs": [
+            "Canny边缘检测的实现流程"
+          ]
+        },
+        {
+          "chapter": "第6章 相机标定与三维视觉",
+          "title": "针孔成像与坐标系转换",
+          "summary": "能写出世界、相机、图像与像素四个坐标系之间的转换关系，说明内参与外参各自描述什么。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 6.7,
+          "minutes": 80,
+          "prereqs": [
+            "图像的采样量化与表示"
+          ]
+        },
+        {
+          "chapter": "第6章 相机标定与三维视觉",
+          "title": "张氏标定法的求解流程",
+          "summary": "能说明用平面靶标求单应矩阵再分解内参的思路，判断标定误差偏大的常见原因与改进办法。",
+          "importance": 2,
+          "difficulty": 3,
+          "weight": 5.8,
+          "minutes": 72,
+          "prereqs": [
+            "针孔成像与坐标系转换"
+          ]
+        },
+        {
+          "chapter": "第6章 相机标定与三维视觉",
+          "title": "双目视觉的视差与深度",
+          "summary": "能由视差与基线关系推算深度，说明极线校正的目的，并判断深度误差随距离增大的趋势。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 4.8,
+          "minutes": 58,
+          "prereqs": [
+            "针孔成像与坐标系转换"
+          ]
+        },
+        {
+          "chapter": "第7章 视觉检测与视觉引导",
+          "title": "模板匹配与缺陷检测流程",
+          "summary": "能说明灰度模板匹配与形状匹配的差别，按取像、定位、比对、判定的顺序设计检测流程。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 5.8,
+          "minutes": 60,
+          "prereqs": [
+            "连通域标记与区域特征"
+          ]
+        },
+        {
+          "chapter": "第7章 视觉检测与视觉引导",
+          "title": "手眼标定与视觉伺服",
+          "summary": "能说明眼在手上与眼在固定两种布置的标定方程差别，判断标定矩阵错误时抓取位置偏移的表现与排查方向。",
+          "importance": 2,
+          "difficulty": 3,
+          "weight": 4.8,
+          "minutes": 68,
+          "prereqs": [
+            "针孔成像与坐标系转换"
+          ]
+        },
+        {
+          "chapter": "第7章 视觉检测与视觉引导",
+          "title": "视觉系统的精度与误差分析",
+          "summary": "能区分像素精度与测量精度，说明镜头畸变、光照与标定误差对结果的影响并给出改进方向。",
+          "importance": 1,
+          "difficulty": 2,
+          "weight": 3,
+          "minutes": 42,
+          "prereqs": [
+            "模板匹配与缺陷检测流程"
+          ]
+        }
+      ]
+    }
+  ]
+}

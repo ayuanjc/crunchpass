@@ -1,0 +1,771 @@
+{
+  "college": "美术设计与建筑学院",
+  "major": "艺术与科技",
+  "batch": 3,
+  "courses": [
+    {
+      "name": "交互原型设计",
+      "points": [
+        {
+          "chapter": "第1章 原型与交互流程",
+          "title": "原型在交互流程中的作用",
+          "summary": "能说明原型在需求确认与方案验证中的位置，判断当前阶段该做低保真还是高保真，说明过早细化带来的返工。",
+          "importance": 2,
+          "difficulty": 1,
+          "weight": 4.7,
+          "minutes": 25,
+          "prereqs": []
+        },
+        {
+          "chapter": "第1章 原型与交互流程",
+          "title": "交互流程与任务路径梳理",
+          "summary": "能把用户目标拆成任务步骤并画出主流程，判断分支与回退是否完整，说明路径断点出现的位置与原因。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 9,
+          "minutes": 45,
+          "prereqs": []
+        },
+        {
+          "chapter": "第1章 原型与交互流程",
+          "title": "信息架构与导航层级",
+          "summary": "能按内容关系建立层级导航并命名栏目，判断层级过深或同级过多的代价，说明导航标签含义是否清晰。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 8.9,
+          "minutes": 50,
+          "prereqs": []
+        },
+        {
+          "chapter": "第2章 低保真原型",
+          "title": "纸面草图与快速验证",
+          "summary": "能用纸面草图快速表达界面结构并邀请他人试用，判断反馈是否指向结构问题，说明草图粗糙度的把握。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 2.8,
+          "minutes": 30,
+          "prereqs": [
+            "原型在交互流程中的作用"
+          ]
+        },
+        {
+          "chapter": "第2章 低保真原型",
+          "title": "线框图的元素与布局",
+          "summary": "能用线框图表达信息区块与控件位置，判断主次关系与阅读顺序是否成立，说明占位内容对判断的干扰。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5.5,
+          "minutes": 55,
+          "prereqs": [
+            "纸面草图与快速验证"
+          ]
+        },
+        {
+          "chapter": "第2章 低保真原型",
+          "title": "组件库与状态设计",
+          "summary": "能建立按钮、输入框等组件并定义默认、悬停与禁用状态，判断状态缺失导致的使用困惑，说明组件复用的一致性。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 8.9,
+          "minutes": 60,
+          "prereqs": [
+            "线框图的元素与布局"
+          ]
+        },
+        {
+          "chapter": "第3章 高保真与动效",
+          "title": "高保真原型的视觉还原",
+          "summary": "能把视觉稿还原为可点击原型并保持间距与字号一致，判断还原度不足的位置，说明还原误差对评审的影响。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5.5,
+          "minutes": 45,
+          "prereqs": [
+            "组件库与状态设计"
+          ]
+        },
+        {
+          "chapter": "第3章 高保真与动效",
+          "title": "页面跳转与交互链接",
+          "summary": "能建立页面之间的跳转链接与返回路径，判断死链与循环跳转的位置，说明链接结构与流程图的对应关系。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5.5,
+          "minutes": 50,
+          "prereqs": [
+            "高保真原型的视觉还原"
+          ]
+        },
+        {
+          "chapter": "第3章 高保真与动效",
+          "title": "转场动效的节奏控制",
+          "summary": "能设置时长与缓动控制转场节奏，判断动效是否干扰内容阅读，说明过慢或过快带来的失控感。",
+          "importance": 2,
+          "difficulty": 3,
+          "weight": 6.9,
+          "minutes": 70,
+          "prereqs": [
+            "高保真原型的视觉还原"
+          ]
+        },
+        {
+          "chapter": "第3章 高保真与动效",
+          "title": "手势与输入方式适配",
+          "summary": "能区分点击、滑动与长按等输入方式并设置命中区域，判断移动端与桌面端的操作差异，说明误触的成因。",
+          "importance": 1,
+          "difficulty": 2,
+          "weight": 3.3,
+          "minutes": 55,
+          "prereqs": [
+            "高保真原型的视觉还原"
+          ]
+        },
+        {
+          "chapter": "第4章 可用性测试",
+          "title": "测试任务与脚本设计",
+          "summary": "能编写不含提示语的任务说明与观察脚本，判断任务难度是否适中，说明引导性提问对结果的污染。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 8.9,
+          "minutes": 60,
+          "prereqs": [
+            "页面跳转与交互链接"
+          ]
+        },
+        {
+          "chapter": "第4章 可用性测试",
+          "title": "观察记录与问题分级",
+          "summary": "能记录用户操作中的停顿与误点并按严重程度分级，判断问题属于理解障碍还是操作障碍，说明修复优先级。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5.5,
+          "minutes": 45,
+          "prereqs": [
+            "测试任务与脚本设计"
+          ]
+        },
+        {
+          "chapter": "第4章 可用性测试",
+          "title": "迭代修改与版本对比",
+          "summary": "能依据测试结论修改原型并保留版本记录，判断修改是否解决了原问题，说明改动引入的新风险。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5.5,
+          "minutes": 50,
+          "prereqs": [
+            "测试任务与脚本设计"
+          ]
+        },
+        {
+          "chapter": "第5章 交付与协作",
+          "title": "交互说明文档的编写",
+          "summary": "能写清交互规则、异常提示与边界情况，判断开发人员能否据此实现，说明遗漏状态描述造成的返工。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 8.9,
+          "minutes": 55,
+          "prereqs": [
+            "观察记录与问题分级"
+          ]
+        },
+        {
+          "chapter": "第5章 交付与协作",
+          "title": "原型与开发交付衔接",
+          "summary": "能整理标注、切图与组件清单交付开发，判断交付物完整度是否达标，说明验收阶段的沟通重点。",
+          "importance": 1,
+          "difficulty": 2,
+          "weight": 3.3,
+          "minutes": 60,
+          "prereqs": [
+            "交互说明文档的编写"
+          ]
+        },
+        {
+          "chapter": "第5章 交付与协作",
+          "title": "多设备尺寸的适配方案",
+          "summary": "能按断点调整布局与字号并检查溢出情况，判断内容在小屏上的可读性，说明栅格与弹性布局的取舍。",
+          "importance": 2,
+          "difficulty": 3,
+          "weight": 6.9,
+          "minutes": 80,
+          "prereqs": [
+            "原型与开发交付衔接"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "人机工程学",
+      "points": [
+        {
+          "chapter": "第1章 人体尺度与测量",
+          "title": "人体测量的数据来源与含义",
+          "summary": "能说明人体尺寸测量中的百分位与立姿坐姿差别，判断设计取用时该选哪一档数据，说明极端人群的覆盖问题。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 8.2,
+          "minutes": 45,
+          "prereqs": []
+        },
+        {
+          "chapter": "第1章 人体尺度与测量",
+          "title": "百分位取值与设计余量",
+          "summary": "能按使用场景选择百分位并预留活动余量，判断取中间值造成的夹挤或够不到，说明可调节范围的设计依据。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 10.3,
+          "minutes": 70,
+          "prereqs": [
+            "人体测量的数据来源与含义"
+          ]
+        },
+        {
+          "chapter": "第1章 人体尺度与测量",
+          "title": "静态尺寸与动态功能尺寸",
+          "summary": "能区分人体静态尺寸与操作时的活动范围，判断作业面高度与伸手距离是否合理，说明动作幅度对空间的影响。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5.1,
+          "minutes": 50,
+          "prereqs": [
+            "百分位取值与设计余量"
+          ]
+        },
+        {
+          "chapter": "第2章 姿势与作业空间",
+          "title": "坐姿与站姿的尺度差异",
+          "summary": "能比较两种姿势下的作业面高度与视线角度，判断长时间维持的疲劳风险，说明坐站交替的布置方式。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5.1,
+          "minutes": 55,
+          "prereqs": [
+            "静态尺寸与动态功能尺寸"
+          ]
+        },
+        {
+          "chapter": "第2章 姿势与作业空间",
+          "title": "作业空间与伸手范围",
+          "summary": "能划分正常与最大伸手范围并摆放常用物件，判断高频操作是否落在舒适区，说明取放路径的优化方向。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 8.2,
+          "minutes": 60,
+          "prereqs": [
+            "坐姿与站姿的尺度差异"
+          ]
+        },
+        {
+          "chapter": "第2章 姿势与作业空间",
+          "title": "座椅支撑与腰椎负荷",
+          "summary": "能说明坐面倾角与腰靠位置对腰椎压力的影响，判断久坐姿势的支撑是否充分，说明扶手高度的匹配关系。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5.1,
+          "minutes": 45,
+          "prereqs": [
+            "坐姿与站姿的尺度差异"
+          ]
+        },
+        {
+          "chapter": "第2章 姿势与作业空间",
+          "title": "搬运与施力的姿态限制",
+          "summary": "能判断弯腰搬抬与扭转施力的伤害风险，说明重物贴近身体与屈膝发力的作用，提出作业姿势的改进建议。",
+          "importance": 1,
+          "difficulty": 2,
+          "weight": 3.1,
+          "minutes": 50,
+          "prereqs": [
+            "坐姿与站姿的尺度差异"
+          ]
+        },
+        {
+          "chapter": "第3章 显示与控制装置",
+          "title": "视觉显示的信息编码",
+          "summary": "能通过位置、颜色与形状编码信息并控制编码数量，判断显示界面是否易读易辨，说明编码过多造成的混淆。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 8.2,
+          "minutes": 55,
+          "prereqs": []
+        },
+        {
+          "chapter": "第3章 显示与控制装置",
+          "title": "表盘与数字显示的选用",
+          "summary": "能比较指针与数字显示在快速读取与精确读数上的差别，判断仪表选型依据，说明刻度间距对误读的影响。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5.1,
+          "minutes": 60,
+          "prereqs": [
+            "视觉显示的信息编码"
+          ]
+        },
+        {
+          "chapter": "第3章 显示与控制装置",
+          "title": "控制器的形状与手感",
+          "summary": "能按操作精度选择旋钮、按键或摇杆并设置阻力，判断控制器能否被盲操作识别，说明形状编码的作用。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5.1,
+          "minutes": 45,
+          "prereqs": [
+            "表盘与数字显示的选用"
+          ]
+        },
+        {
+          "chapter": "第4章 环境因素",
+          "title": "照明强度与眩光控制",
+          "summary": "能按作业精细程度确定照度需求并判断眩光来源，说明亮度对比过大的视觉疲劳表现，提出遮光与扩散措施。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5.1,
+          "minutes": 50,
+          "prereqs": []
+        },
+        {
+          "chapter": "第4章 环境因素",
+          "title": "噪声与温湿度的影响",
+          "summary": "能说明噪声强度对注意力与语音沟通的干扰，判断温湿度对作业效率与舒适度的作用，说明环境参数的可接受范围。",
+          "importance": 1,
+          "difficulty": 2,
+          "weight": 3.1,
+          "minutes": 55,
+          "prereqs": []
+        },
+        {
+          "chapter": "第4章 环境因素",
+          "title": "色彩环境的心理效应",
+          "summary": "能说明作业空间用色对警觉性与疲劳感的影响，判断警示色与安全标识的识别条件，说明背景色与标识的对比关系。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 2.6,
+          "minutes": 25,
+          "prereqs": [
+            "照明强度与眩光控制"
+          ]
+        },
+        {
+          "chapter": "第5章 人机系统评价",
+          "title": "人机界面的匹配原则",
+          "summary": "能判断机器显示与人的感知特性、控制与人的动作特性是否匹配，说明不匹配时的误操作表现与改进方向。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 10.3,
+          "minutes": 80,
+          "prereqs": [
+            "表盘与数字显示的选用"
+          ]
+        },
+        {
+          "chapter": "第5章 人机系统评价",
+          "title": "作业疲劳与工作节律",
+          "summary": "能识别体力与视觉疲劳的早期表现并安排间歇，判断任务节奏是否合理，说明轮换与休息时长的设置依据。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5.1,
+          "minutes": 60,
+          "prereqs": [
+            "人机界面的匹配原则"
+          ]
+        },
+        {
+          "chapter": "第5章 人机系统评价",
+          "title": "人机系统的评价方法",
+          "summary": "能使用观察、访谈与任务分析评价人机系统，判断评价结论的可信度，说明多种方法交叉验证的必要性。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 10.3,
+          "minutes": 95,
+          "prereqs": [
+            "人机界面的匹配原则"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "版式与视觉编排",
+      "points": [
+        {
+          "chapter": "第1章 版面的基本要素",
+          "title": "版面元素与视觉重心",
+          "summary": "能识别标题、正文、图片与留白在版面中的角色，判断视觉重心是否落在预期位置，说明重心偏移的调整办法。",
+          "importance": 2,
+          "difficulty": 1,
+          "weight": 4.8,
+          "minutes": 25,
+          "prereqs": []
+        },
+        {
+          "chapter": "第1章 版面的基本要素",
+          "title": "留白比例与呼吸感",
+          "summary": "能通过边距与间距控制留白比例，判断版面拥挤或松散的具体部位，说明留白对信息分组的作用。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5.6,
+          "minutes": 45,
+          "prereqs": [
+            "版面元素与视觉重心"
+          ]
+        },
+        {
+          "chapter": "第1章 版面的基本要素",
+          "title": "栅格系统的建立与使用",
+          "summary": "能按栏数与基线建立栅格并把元素对齐到网格，判断栅格过密或过松的影响，说明跨栏排布的使用条件。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 9,
+          "minutes": 50,
+          "prereqs": []
+        },
+        {
+          "chapter": "第2章 字体与信息层级",
+          "title": "字体分类与选用依据",
+          "summary": "能区分衬线、无衬线与装饰字体的气质差异，判断字体与内容调性是否相符，说明混用字体的数量限制。",
+          "importance": 2,
+          "difficulty": 1,
+          "weight": 4.8,
+          "minutes": 30,
+          "prereqs": []
+        },
+        {
+          "chapter": "第2章 字体与信息层级",
+          "title": "字号层级与行距设置",
+          "summary": "能按信息层级设定字号与字重并调整行距，判断正文可读性与标题辨识度，说明行距过密造成的阅读疲劳。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 9,
+          "minutes": 55,
+          "prereqs": [
+            "字体分类与选用依据"
+          ]
+        },
+        {
+          "chapter": "第2章 字体与信息层级",
+          "title": "字距与对齐方式的处理",
+          "summary": "能选择左对齐、居中或两端对齐并调整字距，判断长文本的对齐是否影响阅读节奏，说明孤行与寡行的处理。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5.6,
+          "minutes": 60,
+          "prereqs": [
+            "字号层级与行距设置"
+          ]
+        },
+        {
+          "chapter": "第2章 字体与信息层级",
+          "title": "中英混排的间距处理",
+          "summary": "能说明中西文字形与字面率的差异，判断混排时的基线对齐与间距问题，说明标点挤压的必要性。",
+          "importance": 1,
+          "difficulty": 3,
+          "weight": 4.2,
+          "minutes": 70,
+          "prereqs": [
+            "字号层级与行距设置"
+          ]
+        },
+        {
+          "chapter": "第3章 图文关系处理",
+          "title": "图版率与图文比例",
+          "summary": "能通过调整图版率改变版面的信息密度与吸引力，判断图文比例是否符合阅读目的，说明满版图的适用场合。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5.6,
+          "minutes": 45,
+          "prereqs": [
+            "栅格系统的建立与使用"
+          ]
+        },
+        {
+          "chapter": "第3章 图文关系处理",
+          "title": "图片裁切与视觉引导",
+          "summary": "能按主体位置裁切图片并保留必要留白，判断裁切后视觉动线是否顺畅，说明人物视线方向对引导的作用。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5.6,
+          "minutes": 50,
+          "prereqs": [
+            "图版率与图文比例"
+          ]
+        },
+        {
+          "chapter": "第3章 图文关系处理",
+          "title": "图文叠压与可读性",
+          "summary": "能处理文字叠加在图片上的对比问题，判断加蒙版、描边或换位能否恢复可读性，说明背景复杂度的影响。",
+          "importance": 2,
+          "difficulty": 3,
+          "weight": 7,
+          "minutes": 80,
+          "prereqs": [
+            "图片裁切与视觉引导"
+          ]
+        },
+        {
+          "chapter": "第4章 视觉节奏与动线",
+          "title": "视觉动线与阅读顺序",
+          "summary": "能按视线的自然走向安排信息顺序，判断关键信息是否在首视区被看到，说明动线中断造成的跳读。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 11.2,
+          "minutes": 95,
+          "prereqs": [
+            "图文叠压与可读性"
+          ]
+        },
+        {
+          "chapter": "第4章 视觉节奏与动线",
+          "title": "重复与变化建立秩序",
+          "summary": "能通过重复的栏位与色彩建立版面秩序，并用局部变化突出要点，判断变化幅度是否破坏统一感。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5.6,
+          "minutes": 55,
+          "prereqs": [
+            "栅格系统的建立与使用"
+          ]
+        },
+        {
+          "chapter": "第4章 视觉节奏与动线",
+          "title": "色彩面积与版面对比",
+          "summary": "能控制主色面积与点缀色位置形成对比，判断版面色彩的均衡程度，说明大面积高饱和色的使用风险。",
+          "importance": 1,
+          "difficulty": 2,
+          "weight": 3.4,
+          "minutes": 60,
+          "prereqs": [
+            "重复与变化建立秩序"
+          ]
+        },
+        {
+          "chapter": "第5章 风格与输出",
+          "title": "风格统一与系列化设计",
+          "summary": "能提炼版式规则形成系列化模板，判断多页之间的一致性是否成立，说明例外页面的处理理由。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 9,
+          "minutes": 45,
+          "prereqs": [
+            "色彩面积与版面对比"
+          ]
+        },
+        {
+          "chapter": "第5章 风格与输出",
+          "title": "印刷输出与出血设置",
+          "summary": "能设置出血、安全边与色彩模式满足印刷要求，判断文字离裁切线的距离是否安全，说明套印偏差的预防。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 2.6,
+          "minutes": 35,
+          "prereqs": [
+            "风格统一与系列化设计"
+          ]
+        },
+        {
+          "chapter": "第5章 风格与输出",
+          "title": "屏幕阅读与响应式排版",
+          "summary": "能按屏幕宽度调整栏数与字号并保持断行合理，判断长文在移动端的可读性，说明流式排版的限制。",
+          "importance": 2,
+          "difficulty": 3,
+          "weight": 7,
+          "minutes": 110,
+          "prereqs": [
+            "印刷输出与出血设置"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "生成式AI与智能创作",
+      "points": [
+        {
+          "chapter": "第1章 生成模型原理",
+          "title": "生成模型的基本工作原理",
+          "summary": "能说明生成模型通过训练数据学习分布并采样输出的过程，判断输出为何不稳定，说明模型能力边界的来源。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5,
+          "minutes": 45,
+          "prereqs": []
+        },
+        {
+          "chapter": "第1章 生成模型原理",
+          "title": "训练数据与输出风格的关系",
+          "summary": "能说明训练数据分布对生成风格的影响，判断某类题材效果不佳的原因，说明数据偏差在输出中的表现。",
+          "importance": 2,
+          "difficulty": 3,
+          "weight": 6.3,
+          "minutes": 70,
+          "prereqs": [
+            "生成模型的基本工作原理"
+          ]
+        },
+        {
+          "chapter": "第1章 生成模型原理",
+          "title": "扩散与自回归的差异",
+          "summary": "能区分图像生成与文本生成在建模方式上的差别，判断不同任务的适用模型类型，说明生成速度与质量的权衡。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 10.2,
+          "minutes": 80,
+          "prereqs": [
+            "生成模型的基本工作原理"
+          ]
+        },
+        {
+          "chapter": "第2章 提示词与参数控制",
+          "title": "提示词的结构与要素",
+          "summary": "能按主体、风格、构图与画质组织提示词要素，判断描述缺失导致的偏差，说明要素顺序对结果的影响。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 8,
+          "minutes": 50,
+          "prereqs": []
+        },
+        {
+          "chapter": "第2章 提示词与参数控制",
+          "title": "负向提示与排除控制",
+          "summary": "能用负向提示排除不需要的元素，判断排除词是否过度压缩了生成空间，说明负向提示的副作用。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5,
+          "minutes": 55,
+          "prereqs": [
+            "提示词的结构与要素"
+          ]
+        },
+        {
+          "chapter": "第2章 提示词与参数控制",
+          "title": "采样步数与引导强度的调节",
+          "summary": "能调整采样步数与引导强度控制细节与贴合度，判断参数过高造成的僵硬或噪点，说明参数组合的稳定区间。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 10,
+          "minutes": 95,
+          "prereqs": [
+            "负向提示与排除控制"
+          ]
+        },
+        {
+          "chapter": "第2章 提示词与参数控制",
+          "title": "随机种子与结果复现",
+          "summary": "能固定随机种子复现同一结果并微调提示词，判断变化来自种子还是提示词，说明可复现实验的记录方式。",
+          "importance": 1,
+          "difficulty": 2,
+          "weight": 3,
+          "minutes": 60,
+          "prereqs": [
+            "负向提示与排除控制"
+          ]
+        },
+        {
+          "chapter": "第3章 图像生成工作流",
+          "title": "图生图与重绘幅度控制",
+          "summary": "能以参考图为基础控制重绘幅度，判断保留与改造的平衡点，说明幅度过大导致原图特征丢失的表现。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 8,
+          "minutes": 45,
+          "prereqs": [
+            "随机种子与结果复现"
+          ]
+        },
+        {
+          "chapter": "第3章 图像生成工作流",
+          "title": "局部重绘与画面修补",
+          "summary": "能框选区域进行局部重绘并保持周边一致，判断接缝处的光影与质感是否连贯，说明蒙版边界的影响。",
+          "importance": 2,
+          "difficulty": 3,
+          "weight": 6.3,
+          "minutes": 110,
+          "prereqs": [
+            "图生图与重绘幅度控制"
+          ]
+        },
+        {
+          "chapter": "第3章 图像生成工作流",
+          "title": "构图控制与姿态约束",
+          "summary": "能使用构图引导与姿态参考约束输出结构，判断约束强度与画面自然度的关系，说明约束失效的常见原因。",
+          "importance": 2,
+          "difficulty": 3,
+          "weight": 6.3,
+          "minutes": 70,
+          "prereqs": [
+            "局部重绘与画面修补"
+          ]
+        },
+        {
+          "chapter": "第3章 图像生成工作流",
+          "title": "批量生成与结果筛选",
+          "summary": "能批量生成候选并建立筛选标准，判断筛选依据是否明确可复述，说明只看顺眼造成的返工风险。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 2.6,
+          "minutes": 25,
+          "prereqs": [
+            "局部重绘与画面修补"
+          ]
+        },
+        {
+          "chapter": "第4章 文本与多模态创作",
+          "title": "文本生成的上下文控制",
+          "summary": "能通过角色设定、示例与约束条件控制输出风格，判断回答偏离要求的具体位置，说明上下文过长的影响。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5,
+          "minutes": 50,
+          "prereqs": [
+            "生成模型的基本工作原理"
+          ]
+        },
+        {
+          "chapter": "第4章 文本与多模态创作",
+          "title": "多模态输入的输出衔接",
+          "summary": "能把图像、文本与语音组合成完整创作流程，判断各环节的接口是否顺畅，说明模态转换中的信息损失。",
+          "importance": 2,
+          "difficulty": 3,
+          "weight": 6.3,
+          "minutes": 80,
+          "prereqs": [
+            "文本生成的上下文控制"
+          ]
+        },
+        {
+          "chapter": "第4章 文本与多模态创作",
+          "title": "生成结果的评估与改写",
+          "summary": "能按准确性、一致性与可用性评估生成内容，判断需要人工修改的部分，说明直接采信的风险。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 8,
+          "minutes": 55,
+          "prereqs": [
+            "生成模型的基本工作原理"
+          ]
+        },
+        {
+          "chapter": "第5章 版权与责任",
+          "title": "训练数据与版权归属",
+          "summary": "能说明生成内容在著作权认定上的争议焦点，判断商业使用前的核查事项，说明风格模仿与抄袭的界线。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5,
+          "minutes": 60,
+          "prereqs": [
+            "生成结果的评估与改写"
+          ]
+        },
+        {
+          "chapter": "第5章 版权与责任",
+          "title": "深度伪造与标识义务",
+          "summary": "能识别换脸、拟声等合成内容的滥用风险，判断生成内容应标注的范围，说明平台与创作者的责任划分。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5,
+          "minutes": 45,
+          "prereqs": [
+            "训练数据与版权归属"
+          ]
+        }
+      ]
+    }
+  ]
+}

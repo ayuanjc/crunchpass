@@ -1,0 +1,497 @@
+{
+  "college": "智能制造与航空学院",
+  "major": "机械设计制造及其自动化",
+  "batch": 3,
+  "courses": [
+    {
+      "name": "机械制造技术",
+      "points": [
+        {
+          "chapter": "第1章 机械制造工艺的基本概念",
+          "title": "生产纲领与生产类型的划分",
+          "summary": "按年产量与零件重量确定生产纲领，判断单件、成批与大量生产的工艺特征与设备配置差别。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 2.9,
+          "minutes": 25,
+          "prereqs": []
+        },
+        {
+          "chapter": "第1章 机械制造工艺的基本概念",
+          "title": "工艺过程与工序的组成",
+          "summary": "区分工序、安装、工位与工步的划分依据，说明工序是工艺过程的基本单元及其划分原则与作用。",
+          "importance": 2,
+          "difficulty": 1,
+          "weight": 3.8,
+          "minutes": 30,
+          "prereqs": []
+        },
+        {
+          "chapter": "第2章 金属切削原理与刀具",
+          "title": "切削用量三要素与切削层参数",
+          "summary": "说明切削速度、进给量与背吃刀量的含义，计算切削层公称厚度与宽度并分析其对切削过程的影响。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 6.3,
+          "minutes": 50,
+          "prereqs": []
+        },
+        {
+          "chapter": "第2章 金属切削原理与刀具",
+          "title": "刀具几何角度与参考平面",
+          "summary": "在基面、切削平面与正交平面中标注前角、后角与主偏角，判断角度变化对切削力与刀具寿命的影响。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 6.8,
+          "minutes": 80,
+          "prereqs": []
+        },
+        {
+          "chapter": "第2章 金属切削原理与刀具",
+          "title": "切削力与切削温度的影响因素",
+          "summary": "分析工件材料、刀具角度与切削用量对切削力和切削温度的影响，说明降温与减力的工艺措施。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 4.3,
+          "minutes": 50,
+          "prereqs": [
+            "切削用量三要素与切削层参数"
+          ]
+        },
+        {
+          "chapter": "第2章 金属切削原理与刀具",
+          "title": "刀具磨损与刀具寿命",
+          "summary": "区分正常磨损与破损的形态，说明磨损限度与刀具寿命的关系以及合理切削用量的选取方法。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 4.3,
+          "minutes": 50,
+          "prereqs": [
+            "刀具几何角度与参考平面"
+          ]
+        },
+        {
+          "chapter": "第2章 金属切削原理与刀具",
+          "title": "工件材料的切削加工性",
+          "summary": "按硬度、塑性与导热性判断材料的切削加工性，指出改善难加工材料切削条件的常用措施。",
+          "importance": 1,
+          "difficulty": 2,
+          "weight": 2.9,
+          "minutes": 40,
+          "prereqs": []
+        },
+        {
+          "chapter": "第3章 金属切削机床与夹具",
+          "title": "六点定位原理与自由度分析",
+          "summary": "用六个支承点限制工件的六个自由度，判断定位方案属于完全定位、不完全定位还是过定位。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 6.7,
+          "minutes": 80,
+          "prereqs": []
+        },
+        {
+          "chapter": "第3章 金属切削机床与夹具",
+          "title": "常用定位元件与定位误差",
+          "summary": "按基准面形状选择支承板、定位销与心轴，计算基准不重合与基准位移所引起的定位误差。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 6.3,
+          "minutes": 80,
+          "prereqs": [
+            "六点定位原理与自由度分析"
+          ]
+        },
+        {
+          "chapter": "第3章 金属切削机床与夹具",
+          "title": "夹紧力方向与夹紧方案",
+          "summary": "按夹紧力应朝向主要定位面的原则确定方向与作用点，说明夹紧力大小对工件变形的影响。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 4.3,
+          "minutes": 50,
+          "prereqs": [
+            "六点定位原理与自由度分析"
+          ]
+        },
+        {
+          "chapter": "第3章 金属切削机床与夹具",
+          "title": "常见机床的类型与工艺范围",
+          "summary": "区分车、铣、钻、磨等机床的工艺范围与适用场合，按零件表面形状选择合适的加工方法。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 2.9,
+          "minutes": 25,
+          "prereqs": []
+        },
+        {
+          "chapter": "第4章 机械加工工艺规程设计",
+          "title": "加工工艺路线的拟定原则",
+          "summary": "按先粗后精、先面后孔与基准先行的原则安排工序顺序，说明热处理工序在路线中的位置。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 5.8,
+          "minutes": 60,
+          "prereqs": []
+        },
+        {
+          "chapter": "第4章 机械加工工艺规程设计",
+          "title": "加工余量与工序尺寸的确定",
+          "summary": "由各工序的加工余量推算工序尺寸与公差，说明余量过小与过大对加工质量与成本的影响。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 6.3,
+          "minutes": 75,
+          "prereqs": [
+            "加工工艺路线的拟定原则"
+          ]
+        },
+        {
+          "chapter": "第4章 机械加工工艺规程设计",
+          "title": "工艺尺寸链的解算",
+          "summary": "建立尺寸链并判断增环与减环，用极值法求出封闭环的尺寸与公差，完成工序尺寸的换算。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 6.7,
+          "minutes": 80,
+          "prereqs": [
+            "加工余量与工序尺寸的确定"
+          ]
+        },
+        {
+          "chapter": "第5章 机械加工精度",
+          "title": "加工误差的静态因素分析",
+          "summary": "分析原理误差、机床几何误差与刀具磨损对加工精度的影响，判断误差性质并提出减小途径。",
+          "importance": 2,
+          "difficulty": 3,
+          "weight": 4.3,
+          "minutes": 70,
+          "prereqs": [
+            "加工工艺路线的拟定原则"
+          ]
+        },
+        {
+          "chapter": "第5章 机械加工精度",
+          "title": "误差统计分析与点图法",
+          "summary": "用分布曲线与点图判断加工过程是否处于统计受控状态，识别常值系统误差与变值系统误差的表现。",
+          "importance": 1,
+          "difficulty": 3,
+          "weight": 2.9,
+          "minutes": 65,
+          "prereqs": []
+        },
+        {
+          "chapter": "第6章 机械加工表面质量",
+          "title": "表面粗糙度的影响因素",
+          "summary": "说明刀具几何参数、切削用量与积屑瘤对表面粗糙度的影响，提出降低粗糙度的工艺措施。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 4.3,
+          "minutes": 50,
+          "prereqs": [
+            "刀具几何角度与参考平面"
+          ]
+        },
+        {
+          "chapter": "第6章 机械加工表面质量",
+          "title": "表面层残余应力与物理性能",
+          "summary": "说明加工表面冷作硬化与残余应力产生的原因，判断其对零件疲劳强度与使用性能的影响。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 3.8,
+          "minutes": 50,
+          "prereqs": [
+            "表面粗糙度的影响因素"
+          ]
+        },
+        {
+          "chapter": "第7章 典型零件的加工工艺",
+          "title": "轴类零件加工工艺分析",
+          "summary": "按轴类零件的结构特点确定定位基准与加工顺序，说明中心孔、顶尖与热处理工序在工艺路线中的作用。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 4.3,
+          "minutes": 55,
+          "prereqs": [
+            "加工工艺路线的拟定原则"
+          ]
+        },
+        {
+          "chapter": "第7章 典型零件的加工工艺",
+          "title": "箱体零件的孔系加工",
+          "summary": "按孔系精度要求选择找正法或坐标法加工，说明箱体零件安装方式、夹紧方案与孔距测量的办法。",
+          "importance": 1,
+          "difficulty": 2,
+          "weight": 2.9,
+          "minutes": 45,
+          "prereqs": [
+            "六点定位原理与自由度分析"
+          ]
+        },
+        {
+          "chapter": "第8章 装配工艺基础",
+          "title": "装配方法与装配尺寸链",
+          "summary": "比较互换法、选配法与修配法的适用批量，用装配尺寸链求出各组成环的偏差分配并校核封闭环。",
+          "importance": 2,
+          "difficulty": 3,
+          "weight": 4.3,
+          "minutes": 70,
+          "prereqs": [
+            "工艺尺寸链的解算"
+          ]
+        },
+        {
+          "chapter": "第9章 先进制造技术",
+          "title": "数控加工与柔性制造的概念",
+          "summary": "说明数控加工与柔性制造系统的组成特点，指出其在多品种小批量生产中的适用性与投资约束。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 2.9,
+          "minutes": 25,
+          "prereqs": []
+        }
+      ]
+    },
+    {
+      "name": "机电传动控制",
+      "points": [
+        {
+          "chapter": "第1章 机电传动系统概述",
+          "title": "机电传动系统的组成与运动方程式",
+          "summary": "写出系统运动方程式，判断系统处于加速、减速还是稳态，说明飞轮惯量折算到电动机轴的方法。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 4.6,
+          "minutes": 50,
+          "prereqs": []
+        },
+        {
+          "chapter": "第1章 机电传动系统概述",
+          "title": "负载转矩与转速的典型特性",
+          "summary": "区分恒转矩、恒功率与通风机类负载的特性曲线，判断电动机与负载特性配合时的稳定性。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 4.1,
+          "minutes": 45,
+          "prereqs": [
+            "机电传动系统的组成与运动方程式"
+          ]
+        },
+        {
+          "chapter": "第2章 直流电动机的工作原理与特性",
+          "title": "直流电动机的机械特性方程",
+          "summary": "写出他励电动机的机械特性方程，分析电枢电阻与磁通变化对特性斜率与理想空载转速的影响。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 6.6,
+          "minutes": 80,
+          "prereqs": []
+        },
+        {
+          "chapter": "第2章 直流电动机的工作原理与特性",
+          "title": "直流电动机的启动与反转方法",
+          "summary": "说明降压启动与电枢串电阻启动的接线与限流原理，指出改变电动机转向的两种实现方式。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 4.6,
+          "minutes": 50,
+          "prereqs": [
+            "直流电动机的机械特性方程"
+          ]
+        },
+        {
+          "chapter": "第2章 直流电动机的工作原理与特性",
+          "title": "直流电动机的制动方式",
+          "summary": "比较能耗制动、反接制动与回馈制动的接线与能量流向，判断各方式适用的停车与限速场合。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 4.1,
+          "minutes": 50,
+          "prereqs": [
+            "直流电动机的机械特性方程"
+          ]
+        },
+        {
+          "chapter": "第2章 直流电动机的工作原理与特性",
+          "title": "他励直流电动机的调速方法",
+          "summary": "比较电枢串电阻、降压与弱磁三种调速方式的调速范围与稳定性，按负载要求选择调速方案。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 6.6,
+          "minutes": 80,
+          "prereqs": [
+            "直流电动机的机械特性方程"
+          ]
+        },
+        {
+          "chapter": "第3章 三相异步电动机",
+          "title": "三相异步电动机的转差率与转矩",
+          "summary": "由同步转速与实际转速计算转差率，写出转矩表达式并说明最大转矩与启动转矩的出现条件。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 6.6,
+          "minutes": 80,
+          "prereqs": []
+        },
+        {
+          "chapter": "第3章 三相异步电动机",
+          "title": "异步电动机的启动方法",
+          "summary": "比较直接启动、星三角降压与自耦变压器降压的适用条件，说明绕线转子串电阻启动的作用。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 4.6,
+          "minutes": 50,
+          "prereqs": [
+            "三相异步电动机的转差率与转矩"
+          ]
+        },
+        {
+          "chapter": "第3章 三相异步电动机",
+          "title": "异步电动机的制动与反转",
+          "summary": "说明反接制动与能耗制动的实现方法，判断制动过程中转差率与电磁转矩的变化方向及能量流向。",
+          "importance": 1,
+          "difficulty": 2,
+          "weight": 3,
+          "minutes": 40,
+          "prereqs": [
+            "异步电动机的启动方法"
+          ]
+        },
+        {
+          "chapter": "第4章 控制电机",
+          "title": "伺服电动机与步进电动机",
+          "summary": "说明交流伺服电动机的自转现象与控制方式，指出步进电动机的步距角与脉冲频率之间的关系。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 3,
+          "minutes": 30,
+          "prereqs": []
+        },
+        {
+          "chapter": "第4章 控制电机",
+          "title": "步进电动机的驱动与细分",
+          "summary": "比较单电压驱动与高低压驱动电路的特点，说明细分驱动对步距角与运行平稳性的改善作用。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 4.1,
+          "minutes": 45,
+          "prereqs": [
+            "伺服电动机与步进电动机"
+          ]
+        },
+        {
+          "chapter": "第5章 机电传动系统的过渡过程",
+          "title": "过渡过程的机电时间常数",
+          "summary": "写出过渡过程的微分方程，说明机电时间常数与启动时间的估算方法及其对系统快速性的影响。",
+          "importance": 1,
+          "difficulty": 3,
+          "weight": 3,
+          "minutes": 60,
+          "prereqs": []
+        },
+        {
+          "chapter": "第6章 电动机的选择",
+          "title": "电动机的发热与工作制",
+          "summary": "说明电动机发热与冷却过程的特点，区分连续、短时与断续周期三种工作制的选择依据与校验方法。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 2.3,
+          "minutes": 25,
+          "prereqs": []
+        },
+        {
+          "chapter": "第6章 电动机的选择",
+          "title": "电动机容量选择的校验",
+          "summary": "按负载图计算等效转矩或许用功率，校验发热、过载能力与启动能力并确定电动机的容量。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 4.6,
+          "minutes": 50,
+          "prereqs": [
+            "电动机的发热与工作制"
+          ]
+        },
+        {
+          "chapter": "第7章 低压电器与继电器接触器控制",
+          "title": "常用低压电器的功能与符号",
+          "summary": "识别接触器、继电器、熔断器与行程开关的图形符号，说明各自在控制电路中的作用与动作顺序。",
+          "importance": 3,
+          "difficulty": 1,
+          "weight": 5.6,
+          "minutes": 35,
+          "prereqs": []
+        },
+        {
+          "chapter": "第7章 低压电器与继电器接触器控制",
+          "title": "继电器接触器基本控制电路",
+          "summary": "读懂点动、自锁与正反转控制电路，说明自锁触点与互锁触点在电路中的位置与所起的安全作用。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 6.1,
+          "minutes": 60,
+          "prereqs": [
+            "常用低压电器的功能与符号"
+          ]
+        },
+        {
+          "chapter": "第7章 低压电器与继电器接触器控制",
+          "title": "电气原理图的绘制与保护环节",
+          "summary": "按主电路与控制电路分开的原则绘制原理图，配置短路、过载与零压保护环节并标注线号。",
+          "importance": 2,
+          "difficulty": 3,
+          "weight": 4.6,
+          "minutes": 65,
+          "prereqs": [
+            "继电器接触器基本控制电路"
+          ]
+        },
+        {
+          "chapter": "第8章 可编程控制器",
+          "title": "PLC的扫描工作方式与软元件",
+          "summary": "说明PLC循环扫描的三个阶段与输入输出滞后现象，区分输入继电器、定时器与计数器的编号。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 6.1,
+          "minutes": 55,
+          "prereqs": []
+        },
+        {
+          "chapter": "第8章 可编程控制器",
+          "title": "梯形图的编程规则与常用指令",
+          "summary": "按梯形图编程规则写出起保停与定时控制程序，说明触点串并联与输出线圈使用的限制条件。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 6.6,
+          "minutes": 75,
+          "prereqs": [
+            "PLC的扫描工作方式与软元件"
+          ]
+        },
+        {
+          "chapter": "第9章 直流调速系统",
+          "title": "直流调速系统的调速指标",
+          "summary": "计算调速范围、静差率与平滑性指标，判断系统在低速运行时静差率能否满足生产工艺的要求。",
+          "importance": 2,
+          "difficulty": 3,
+          "weight": 4.6,
+          "minutes": 65,
+          "prereqs": [
+            "他励直流电动机的调速方法"
+          ]
+        },
+        {
+          "chapter": "第10章 交流调速系统",
+          "title": "变频调速的原理与实现",
+          "summary": "说明变频调速保持磁通恒定的条件，指出基频以下与基频以上调速时转矩与功率的变化规律。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 4.6,
+          "minutes": 50,
+          "prereqs": [
+            "三相异步电动机的转差率与转矩"
+          ]
+        }
+      ]
+    }
+  ]
+}

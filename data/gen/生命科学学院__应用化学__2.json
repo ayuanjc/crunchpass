@@ -1,0 +1,803 @@
+{
+  "college": "生命科学学院",
+  "major": "应用化学",
+  "batch": 2,
+  "courses": [
+    {
+      "name": "应用电化学",
+      "points": [
+        {
+          "chapter": "第1章 电化学热力学基础",
+          "title": "电极电势与能斯特方程计算",
+          "summary": "能用能斯特方程计算不同离子浓度与pH条件下的电极电势，判断电池反应能否自发进行以及反应方向。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 8.0,
+          "minutes": 75,
+          "prereqs": []
+        },
+        {
+          "chapter": "第1章 电化学热力学基础",
+          "title": "可逆电池与电动势的测定",
+          "summary": "能说明可逆电池的构成条件，判断测定装置中哪一部分造成了不可逆，并说明电动势测量的误差来源。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 4.0,
+          "minutes": 35,
+          "prereqs": []
+        },
+        {
+          "chapter": "第1章 电化学热力学基础",
+          "title": "法拉第定律的电解量计算",
+          "summary": "能用法拉第定律由电量计算析出物的质量与气体体积，判断电流效率低于百分之百的常见原因。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 6.0,
+          "minutes": 50,
+          "prereqs": [
+            "电极电势与能斯特方程计算"
+          ]
+        },
+        {
+          "chapter": "第2章 电极过程动力学",
+          "title": "极化曲线与过电位的判断",
+          "summary": "能读懂极化曲线上的活化极化段与浓差极化段，判断过电位随电流密度增大而发生的变化趋势。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 7.0,
+          "minutes": 55,
+          "prereqs": []
+        },
+        {
+          "chapter": "第2章 电极过程动力学",
+          "title": "塔菲尔方程求交换电流密度",
+          "summary": "能用塔菲尔直线段的斜率与截距求交换电流密度和传递系数，判断电极反应进行的难易程度。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 8.0,
+          "minutes": 80,
+          "prereqs": [
+            "极化曲线与过电位的判断"
+          ]
+        },
+        {
+          "chapter": "第2章 电极过程动力学",
+          "title": "液相传质与极限扩散电流",
+          "summary": "能区分电迁移、对流与扩散三种传质方式，判断极限扩散电流随浓度与搅拌强度变化的方向。",
+          "importance": 2,
+          "difficulty": 3,
+          "weight": 7.0,
+          "minutes": 70,
+          "prereqs": [
+            "极化曲线与过电位的判断"
+          ]
+        },
+        {
+          "chapter": "第2章 电极过程动力学",
+          "title": "电导率与离子迁移数的关系",
+          "summary": "能由电导率求摩尔电导率，用迁移数说明不同离子对导电的贡献，判断温度与浓度的影响。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 3.0,
+          "minutes": 30,
+          "prereqs": []
+        },
+        {
+          "chapter": "第3章 化学电源",
+          "title": "一次电池与二次电池的差别",
+          "summary": "能说明一次电池不可充电与二次电池可逆充放的原因，判断两者在电极反应与结构上的差别。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 3.0,
+          "minutes": 25,
+          "prereqs": []
+        },
+        {
+          "chapter": "第3章 化学电源",
+          "title": "锂离子电池的嵌锂脱锂反应",
+          "summary": "能写出锂离子电池正负极的嵌锂与脱锂反应，判断充放电过程中电极电位与容量变化的关系。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 7.0,
+          "minutes": 60,
+          "prereqs": [
+            "一次电池与二次电池的差别"
+          ]
+        },
+        {
+          "chapter": "第3章 化学电源",
+          "title": "电池容量与比能量的计算",
+          "summary": "能由活性物质质量与电子转移数计算理论容量与比能量，判断实际值低于理论值的主要原因。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 8.0,
+          "minutes": 75,
+          "prereqs": [
+            "法拉第定律的电解量计算"
+          ]
+        },
+        {
+          "chapter": "第4章 电解与电镀",
+          "title": "电镀电流密度与镀层质量",
+          "summary": "能由电流密度与搅拌条件判断镀层是疏松、烧焦还是光亮，说明传质控制对镀层质量的影响。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5.0,
+          "minutes": 50,
+          "prereqs": []
+        },
+        {
+          "chapter": "第4章 电解与电镀",
+          "title": "镀液组成对镀层的影响判断",
+          "summary": "能说明主盐、络合剂与添加剂在镀液中的作用，判断镀层发暗或结合力差所对应的成分问题。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5.0,
+          "minutes": 50,
+          "prereqs": [
+            "电镀电流密度与镀层质量"
+          ]
+        },
+        {
+          "chapter": "第4章 电解与电镀",
+          "title": "电解精炼与电解水的过程",
+          "summary": "能说明电解精炼中阳极溶解与阴极沉积的对应关系，判断杂质在电解液中的积累与去除方式。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 3.0,
+          "minutes": 30,
+          "prereqs": []
+        },
+        {
+          "chapter": "第4章 电解与电镀",
+          "title": "析氢与析氧的竞争判断",
+          "summary": "能比较析氢与析氧的平衡电位与过电位，判断阴极或阳极上哪一个反应会优先发生并放出气体。",
+          "importance": 2,
+          "difficulty": 1,
+          "weight": 4.0,
+          "minutes": 40,
+          "prereqs": [
+            "极化曲线与过电位的判断"
+          ]
+        },
+        {
+          "chapter": "第5章 金属腐蚀与防护",
+          "title": "金属腐蚀的微电池机理",
+          "summary": "能说明微电池中阳极溶解与阴极还原的耦合过程，判断氧去极化与氢去极化腐蚀发生的条件。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 7.0,
+          "minutes": 55,
+          "prereqs": []
+        },
+        {
+          "chapter": "第5章 金属腐蚀与防护",
+          "title": "极化曲线法评价缓蚀效果",
+          "summary": "能由加入缓蚀剂前后极化曲线的移动方向判断缓蚀类型，比较缓蚀效率的高低与适用条件。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5.0,
+          "minutes": 50,
+          "prereqs": [
+            "金属腐蚀的微电池机理"
+          ]
+        },
+        {
+          "chapter": "第6章 电化学测试方法",
+          "title": "循环伏安曲线的特征判读",
+          "summary": "能识别循环伏安曲线上的氧化峰、还原峰与峰电位差，判断电极反应的可逆性与转移电子数。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 7.0,
+          "minutes": 80,
+          "prereqs": []
+        },
+        {
+          "chapter": "第6章 电化学测试方法",
+          "title": "交流阻抗谱的等效电路拟合",
+          "summary": "能说明阻抗谱中高频容抗弧与低频扩散尾的物理含义，判断等效电路中各元件与界面过程的对应关系。",
+          "importance": 1,
+          "difficulty": 3,
+          "weight": 3.0,
+          "minutes": 70,
+          "prereqs": [
+            "循环伏安曲线的特征判读"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "波谱分析",
+      "points": [
+        {
+          "chapter": "第1章 波谱分析总论",
+          "title": "电磁波与分子能级跃迁",
+          "summary": "能按波长与能量把光谱分区，说明紫外、红外与核磁共振分别对应分子中哪一类能级的跃迁。",
+          "importance": 2,
+          "difficulty": 1,
+          "weight": 4.0,
+          "minutes": 30,
+          "prereqs": []
+        },
+        {
+          "chapter": "第2章 紫外可见吸收光谱",
+          "title": "吸收定律与摩尔吸光系数",
+          "summary": "能写出朗伯比尔定律并说明偏离线性的条件，由吸光度求摩尔吸光系数与待测溶液的浓度。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 6.0,
+          "minutes": 50,
+          "prereqs": [
+            "电磁波与分子能级跃迁"
+          ]
+        },
+        {
+          "chapter": "第2章 紫外可见吸收光谱",
+          "title": "紫外吸收带的生色团归属",
+          "summary": "能由共轭体系的长短判断最大吸收波长的移动方向，指认各吸收谱带所对应的生色团与助色团。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5.0,
+          "minutes": 45,
+          "prereqs": [
+            "吸收定律与摩尔吸光系数"
+          ]
+        },
+        {
+          "chapter": "第2章 紫外可见吸收光谱",
+          "title": "溶剂效应对紫外谱的影响",
+          "summary": "能说明极性溶剂使π→π*与n→π*跃迁带向不同方向移动的原因，判断测定时溶剂的选择依据。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 3.0,
+          "minutes": 25,
+          "prereqs": [
+            "紫外吸收带的生色团归属"
+          ]
+        },
+        {
+          "chapter": "第3章 红外与拉曼光谱",
+          "title": "红外特征频率与振动形式",
+          "summary": "能按区段指认官能团的特征吸收峰，说明伸缩振动与弯曲振动在谱图上出现位置与强度的差别。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 7.0,
+          "minutes": 55,
+          "prereqs": []
+        },
+        {
+          "chapter": "第3章 红外与拉曼光谱",
+          "title": "红外谱图的分区解析",
+          "summary": "能按官能团区与指纹区的顺序解析谱图，判断氢键、共轭与诱导效应对吸收峰位置的影响方向。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 7.0,
+          "minutes": 55,
+          "prereqs": [
+            "红外特征频率与振动形式"
+          ]
+        },
+        {
+          "chapter": "第3章 红外与拉曼光谱",
+          "title": "拉曼与红外的互补选择",
+          "summary": "能说明拉曼活性与红外活性的选择定则，判断对称伸缩振动更适合用哪一种手段进行检测。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 3.0,
+          "minutes": 30,
+          "prereqs": [
+            "红外特征频率与振动形式"
+          ]
+        },
+        {
+          "chapter": "第4章 核磁共振氢谱",
+          "title": "氢谱化学位移的影响因素",
+          "summary": "能说明诱导、共轭与各向异性效应对化学位移的影响，判断同类氢在图谱上的相对位置高低。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 6.0,
+          "minutes": 55,
+          "prereqs": []
+        },
+        {
+          "chapter": "第4章 核磁共振氢谱",
+          "title": "自旋裂分的n+1规律",
+          "summary": "能用n+1规律由裂分峰数判断相邻碳上的等价氢数目，说明谱图出现复杂多重峰的原因。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 7.0,
+          "minutes": 70,
+          "prereqs": [
+            "氢谱化学位移的影响因素"
+          ]
+        },
+        {
+          "chapter": "第4章 核磁共振氢谱",
+          "title": "耦合常数与构型判断",
+          "summary": "能由耦合裂分与耦合常数推断相邻氢的数目与位置关系，并区分顺式与反式烯烃的谱图特征差异。",
+          "importance": 2,
+          "difficulty": 3,
+          "weight": 8.0,
+          "minutes": 75,
+          "prereqs": [
+            "自旋裂分的n+1规律"
+          ]
+        },
+        {
+          "chapter": "第5章 核磁共振碳谱与二维谱",
+          "title": "碳谱宽带去耦与偏共振",
+          "summary": "能说明宽带去耦与偏共振去耦谱图的差别，判断碳谱中谱线条数所对应的碳原子数目与类型。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5.0,
+          "minutes": 50,
+          "prereqs": []
+        },
+        {
+          "chapter": "第5章 核磁共振碳谱与二维谱",
+          "title": "DEPT谱的碳类型判别",
+          "summary": "能用DEPT谱判断伯、仲、叔、季碳的类型，说明季碳在图谱上不出现信号的原因与判断依据。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5.0,
+          "minutes": 50,
+          "prereqs": [
+            "碳谱宽带去耦与偏共振"
+          ]
+        },
+        {
+          "chapter": "第5章 核磁共振碳谱与二维谱",
+          "title": "二维谱关联信息的解读",
+          "summary": "能由二维谱的交叉峰判断相邻碳氢的相关关系，把一维谱中重叠的信号拆分开来逐一归属。",
+          "importance": 1,
+          "difficulty": 2,
+          "weight": 3.0,
+          "minutes": 65,
+          "prereqs": [
+            "DEPT谱的碳类型判别"
+          ]
+        },
+        {
+          "chapter": "第6章 质谱",
+          "title": "离子源类型与分子离子峰",
+          "summary": "能比较电子轰击、化学电离与电喷雾离子源的适用对象，判断分子离子峰的强弱与出现位置。",
+          "importance": 2,
+          "difficulty": 1,
+          "weight": 5.0,
+          "minutes": 30,
+          "prereqs": []
+        },
+        {
+          "chapter": "第6章 质谱",
+          "title": "同位素峰与元素组成推断",
+          "summary": "能由同位素峰的相对强度比推断卤素与硫原子的数目，说明高分辨质谱确定分子式的依据。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 7.0,
+          "minutes": 75,
+          "prereqs": [
+            "离子源类型与分子离子峰"
+          ]
+        },
+        {
+          "chapter": "第6章 质谱",
+          "title": "碎片重排与裂解规律",
+          "summary": "能识别分子离子峰与主要碎片峰，按常见重排与裂解途径推测结构，由碎片质量差推断所失去的中性碎片。",
+          "importance": 2,
+          "difficulty": 3,
+          "weight": 7.0,
+          "minutes": 75,
+          "prereqs": [
+            "离子源类型与分子离子峰"
+          ]
+        },
+        {
+          "chapter": "第7章 四谱综合解析",
+          "title": "四谱综合解析确定结构",
+          "summary": "能按分子式、不饱和度、官能团、连接方式的顺序综合四谱信息，给出与全部数据相容的结构。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 9.0,
+          "minutes": 110,
+          "prereqs": [
+            "红外谱图的分区解析",
+            "自旋裂分的n+1规律"
+          ]
+        },
+        {
+          "chapter": "第7章 四谱综合解析",
+          "title": "谱图数据的积分与归一化",
+          "summary": "能对谱图做基线校正、相位调整与积分归一化，判断积分比例偏离简单整数比的常见原因。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 3.0,
+          "minutes": 25,
+          "prereqs": []
+        }
+      ]
+    },
+    {
+      "name": "功能高分子材料",
+      "points": [
+        {
+          "chapter": "第1章 功能高分子导论",
+          "title": "功能高分子的分类与结构特征",
+          "summary": "能按功能基团与作用方式给功能高分子分类，说明功能基密度与链结构对材料性能的影响规律。",
+          "importance": 2,
+          "difficulty": 1,
+          "weight": 4.0,
+          "minutes": 30,
+          "prereqs": []
+        },
+        {
+          "chapter": "第2章 离子交换树脂",
+          "title": "离子交换树脂的交换容量",
+          "summary": "能由交换容量判断树脂可交换离子的总量，说明交联度升高时交换容量与溶胀度变化的方向。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 8.0,
+          "minutes": 55,
+          "prereqs": [
+            "功能高分子的分类与结构特征"
+          ]
+        },
+        {
+          "chapter": "第2章 离子交换树脂",
+          "title": "离子交换平衡与选择性",
+          "summary": "能说明离子交换树脂的选择性顺序，判断高浓度低价离子能否把已交换的高价离子置换下来。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 8.0,
+          "minutes": 75,
+          "prereqs": [
+            "离子交换树脂的交换容量"
+          ]
+        },
+        {
+          "chapter": "第2章 离子交换树脂",
+          "title": "树脂再生工艺的判断",
+          "summary": "能按树脂失效程度选择顺流或逆流再生方式，判断再生剂用量、浓度与再生度之间的关系。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 4.0,
+          "minutes": 45,
+          "prereqs": [
+            "离子交换平衡与选择性"
+          ]
+        },
+        {
+          "chapter": "第3章 吸附与分离功能材料",
+          "title": "吸附树脂孔径与比表面选择",
+          "summary": "能由孔径分布与比表面判断吸附树脂适合吸附小分子还是大分子，说明两者脱附难易的差别。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5.0,
+          "minutes": 50,
+          "prereqs": []
+        },
+        {
+          "chapter": "第3章 吸附与分离功能材料",
+          "title": "螯合树脂对金属离子的选择性",
+          "summary": "能说明螯合树脂与金属离子形成配位环的选择性，判断pH与共存离子对吸附顺序的影响。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 6.0,
+          "minutes": 55,
+          "prereqs": [
+            "吸附树脂孔径与比表面选择"
+          ]
+        },
+        {
+          "chapter": "第4章 导电与光电高分子",
+          "title": "导电高分子的掺杂与导电机理",
+          "summary": "能说明共轭链上的掺杂产生载流子的过程，判断掺杂浓度升高时电导率先升后降的主要原因。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 10.0,
+          "minutes": 85,
+          "prereqs": []
+        },
+        {
+          "chapter": "第4章 导电与光电高分子",
+          "title": "本征导电与复合导电的差别",
+          "summary": "能区分本征导电高分子与填充型复合导电材料在导电机理、渗流阈值与加工性能上的差别。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 3.0,
+          "minutes": 30,
+          "prereqs": [
+            "导电高分子的掺杂与导电机理"
+          ]
+        },
+        {
+          "chapter": "第4章 导电与光电高分子",
+          "title": "光电高分子的能带与发光",
+          "summary": "能说明共轭程度与能带间隙的关系，判断取代基的推拉电子效应对发光颜色与发光效率的影响。",
+          "importance": 2,
+          "difficulty": 3,
+          "weight": 5.0,
+          "minutes": 65,
+          "prereqs": [
+            "导电高分子的掺杂与导电机理"
+          ]
+        },
+        {
+          "chapter": "第5章 高分子膜与智能凝胶",
+          "title": "高分子分离膜的透过机理",
+          "summary": "能区分反渗透、超滤与纳滤的分离尺度，说明溶解扩散机理与筛分机理各自适用的分离对象。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 8.0,
+          "minutes": 60,
+          "prereqs": []
+        },
+        {
+          "chapter": "第5章 高分子膜与智能凝胶",
+          "title": "膜通量与截留率的判断",
+          "summary": "能由通量与截留率随操作压力变化的曲线，判断膜是受压逐步密实还是出现了浓差极化现象。",
+          "importance": 2,
+          "difficulty": 3,
+          "weight": 7.0,
+          "minutes": 65,
+          "prereqs": [
+            "高分子分离膜的透过机理"
+          ]
+        },
+        {
+          "chapter": "第5章 高分子膜与智能凝胶",
+          "title": "智能水凝胶的刺激响应",
+          "summary": "能说明温敏与pH敏凝胶发生体积相变的驱动力，判断临界条件下凝胶的溶胀与收缩行为。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5.0,
+          "minutes": 50,
+          "prereqs": []
+        },
+        {
+          "chapter": "第5章 高分子膜与智能凝胶",
+          "title": "高吸水性树脂的吸水机理",
+          "summary": "能说明高吸水树脂靠离子渗透压与氢键网络吸水的机理，判断盐水条件下吸水倍率下降的原因。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 5.0,
+          "minutes": 30,
+          "prereqs": [
+            "智能水凝胶的刺激响应"
+          ]
+        },
+        {
+          "chapter": "第6章 生物医用功能高分子",
+          "title": "生物可降解高分子的降解方式",
+          "summary": "能区分水解、光降解与生物降解的断链方式，判断某材料在土壤或水体环境中的降解倾向。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 3.0,
+          "minutes": 25,
+          "prereqs": []
+        },
+        {
+          "chapter": "第6章 生物医用功能高分子",
+          "title": "医用高分子的血液相容性",
+          "summary": "能说明材料表面与血液接触时蛋白吸附与血小板黏附的过程，判断抗凝血表面改性的方向。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 4.0,
+          "minutes": 35,
+          "prereqs": []
+        },
+        {
+          "chapter": "第6章 生物医用功能高分子",
+          "title": "高分子载体的药物释放行为",
+          "summary": "能区分扩散控制与溶胀控制的释放行为，由释放曲线判断载体属于降解型还是储库型体系。",
+          "importance": 2,
+          "difficulty": 3,
+          "weight": 7.0,
+          "minutes": 65,
+          "prereqs": []
+        },
+        {
+          "chapter": "第6章 生物医用功能高分子",
+          "title": "功能高分子的制备路线选择",
+          "summary": "能由目标功能反推单体选择、聚合方法与后功能化路线，判断各条路线在纯度与成本上的取舍。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 8.0,
+          "minutes": 90,
+          "prereqs": [
+            "离子交换树脂的交换容量",
+            "高分子分离膜的透过机理"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "涂料化学",
+      "points": [
+        {
+          "chapter": "第1章 涂料组成与成膜",
+          "title": "涂料的四个基本组分",
+          "summary": "能指出成膜物质、颜填料、溶剂与助剂在配方中的分工，说明缺少某一组分之后涂膜的表现。",
+          "importance": 2,
+          "difficulty": 1,
+          "weight": 4.0,
+          "minutes": 25,
+          "prereqs": []
+        },
+        {
+          "chapter": "第1章 涂料组成与成膜",
+          "title": "成膜方式与成膜过程",
+          "summary": "能区分溶剂挥发成膜与化学交联成膜的过程，判断成膜温度与时间对涂膜致密程度的影响。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 7.0,
+          "minutes": 55,
+          "prereqs": [
+            "涂料的四个基本组分"
+          ]
+        },
+        {
+          "chapter": "第2章 树脂与固化反应",
+          "title": "醇酸树脂的合成与固化",
+          "summary": "能说明醇酸树脂的酯化缩聚与氧化交联两步，判断酸值与油度对干燥速度和漆膜硬度的影响。",
+          "importance": 2,
+          "difficulty": 1,
+          "weight": 5.0,
+          "minutes": 35,
+          "prereqs": []
+        },
+        {
+          "chapter": "第2章 树脂与固化反应",
+          "title": "丙烯酸树脂玻璃化温度调节",
+          "summary": "能由单体组成与玻璃化温度的关系调节涂膜软硬，判断最低成膜温度与抗粘连之间的平衡。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 7.0,
+          "minutes": 55,
+          "prereqs": []
+        },
+        {
+          "chapter": "第2章 树脂与固化反应",
+          "title": "环氧树脂固化剂的选择",
+          "summary": "能按固化温度与耐化学性要求选择胺类或酸酐固化剂，说明配比改变对交联密度与漆膜性能的影响。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 6.0,
+          "minutes": 50,
+          "prereqs": [
+            "成膜方式与成膜过程"
+          ]
+        },
+        {
+          "chapter": "第2章 树脂与固化反应",
+          "title": "聚氨酯涂料的固化反应",
+          "summary": "能写出异氰酸酯与羟基生成氨基甲酸酯的反应，判断NCO与OH配比偏离时涂膜发软或不干的原因。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 8.0,
+          "minutes": 70,
+          "prereqs": []
+        },
+        {
+          "chapter": "第2章 树脂与固化反应",
+          "title": "水性涂料的分散稳定机理",
+          "summary": "能说明水性树脂靠中和成盐与剪切分散稳定的机理，判断体系出现絮凝或返粗的主要原因。",
+          "importance": 2,
+          "difficulty": 3,
+          "weight": 5.0,
+          "minutes": 65,
+          "prereqs": [
+            "丙烯酸树脂玻璃化温度调节"
+          ]
+        },
+        {
+          "chapter": "第3章 颜填料与分散",
+          "title": "颜料的遮盖力与着色力",
+          "summary": "能说明遮盖力来自折射率差与光散射，判断颜料粒径与分散程度对着色力和遮盖力的影响。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 4.0,
+          "minutes": 30,
+          "prereqs": []
+        },
+        {
+          "chapter": "第3章 颜填料与分散",
+          "title": "颜填料体积浓度与临界值",
+          "summary": "能由颜基比计算颜填料体积浓度，判断超过临界值后光泽、附着力与耐候性等性能的下降趋势。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 8.0,
+          "minutes": 75,
+          "prereqs": [
+            "颜料的遮盖力与着色力"
+          ]
+        },
+        {
+          "chapter": "第3章 颜填料与分散",
+          "title": "颜料分散的三个阶段",
+          "summary": "能按润湿、解聚与稳定三个阶段安排分散工艺，判断分散不足时出现的浮色、返粗与絮凝现象。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5.0,
+          "minutes": 45,
+          "prereqs": []
+        },
+        {
+          "chapter": "第4章 溶剂与助剂",
+          "title": "溶剂挥发梯度与漆膜缺陷",
+          "summary": "能安排真溶剂、助溶剂与稀释剂的挥发梯度，判断漆膜出现发白、橘皮还是针孔等缺陷的成因。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 8.0,
+          "minutes": 60,
+          "prereqs": [
+            "涂料的四个基本组分"
+          ]
+        },
+        {
+          "chapter": "第4章 溶剂与助剂",
+          "title": "流平剂与消泡剂的作用",
+          "summary": "能说明流平剂降低表面张力与消泡剂破除泡沫的作用，判断用量过量引起的缩孔与附着力下降。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 4.0,
+          "minutes": 30,
+          "prereqs": []
+        },
+        {
+          "chapter": "第4章 溶剂与助剂",
+          "title": "涂装方法的适用性选择",
+          "summary": "能按工件形状与产量选择刷涂、喷涂、电泳或粉末涂装，说明各方法在膜厚与利用率上的差别。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 3.0,
+          "minutes": 30,
+          "prereqs": []
+        },
+        {
+          "chapter": "第5章 涂装工艺与漆膜缺陷",
+          "title": "缩孔与橘皮的成因判断",
+          "summary": "能由缩孔、橘皮与针孔的形态判断成因是基材污染、表面张力梯度还是溶剂挥发过快所致。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 9.0,
+          "minutes": 80,
+          "prereqs": [
+            "溶剂挥发梯度与漆膜缺陷"
+          ]
+        },
+        {
+          "chapter": "第5章 涂装工艺与漆膜缺陷",
+          "title": "附着力与柔韧性的测试判断",
+          "summary": "能按划格试验与弯曲试验判断附着力与柔韧性，说明底材处理与膜厚对测试结果的影响规律。",
+          "importance": 2,
+          "difficulty": 1,
+          "weight": 5.0,
+          "minutes": 30,
+          "prereqs": []
+        },
+        {
+          "chapter": "第6章 性能检测与老化",
+          "title": "漆膜老化与耐候性评价",
+          "summary": "能说明紫外光与水分对涂膜老化的作用，由光泽保持率与色差变化判断耐候性的好坏程度。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5.0,
+          "minutes": 50,
+          "prereqs": []
+        },
+        {
+          "chapter": "第6章 性能检测与老化",
+          "title": "配方PVC与性能的平衡",
+          "summary": "能在临界颜填料体积浓度附近调整配方，判断提高遮盖力与保持耐候性之间应当如何取舍。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 7.0,
+          "minutes": 65,
+          "prereqs": [
+            "颜填料体积浓度与临界值"
+          ]
+        }
+      ]
+    }
+  ]
+}

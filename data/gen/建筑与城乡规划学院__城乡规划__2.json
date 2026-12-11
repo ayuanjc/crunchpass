@@ -1,0 +1,733 @@
+{
+  "college": "建筑与城乡规划学院",
+  "major": "城乡规划",
+  "batch": 2,
+  "courses": [
+    {
+      "name": "城乡规划设计Ⅲ",
+      "points": [
+        {
+          "chapter": "第1章 中心区功能与开发强度",
+          "title": "中心区功能构成与规模判断",
+          "summary": "能识别中心区的商业、办公、文化主导功能，判断各类功能的规模配比关系，说明功能构成对活力的影响。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 2.8,
+          "minutes": 24,
+          "prereqs": []
+        },
+        {
+          "chapter": "第1章 中心区功能与开发强度",
+          "title": "中心区容量与开发强度",
+          "summary": "能测算中心区的建筑容量与开发强度区间，判断容量与交通、市政承载力的匹配关系，说明超量开发的后果。",
+          "importance": 2,
+          "difficulty": 3,
+          "weight": 7.8,
+          "minutes": 78,
+          "prereqs": [
+            "中心区功能构成与规模判断"
+          ]
+        },
+        {
+          "chapter": "第1章 中心区功能与开发强度",
+          "title": "中心区交通可达性评估",
+          "summary": "能评估中心区在区域与城市层面的可达性水平，判断轨道、公交、道路三类条件的支撑能力，说明可达性短板。",
+          "importance": 1,
+          "difficulty": 2,
+          "weight": 3.3,
+          "minutes": 54,
+          "prereqs": [
+            "中心区功能构成与规模判断"
+          ]
+        },
+        {
+          "chapter": "第2章 中心区交通组织与立体衔接",
+          "title": "人车分流与立体交通衔接",
+          "summary": "能组织地上地下人车分流的交通方案，判断连廊、下沉广场与地下车库的衔接关系，说明接驳节点的处理。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 6.6,
+          "minutes": 42,
+          "prereqs": [
+            "中心区交通可达性评估"
+          ]
+        },
+        {
+          "chapter": "第2章 中心区交通组织与立体衔接",
+          "title": "公交优先与站点一体化",
+          "summary": "能布置公交优先道与站点设施，判断轨道站点与周边开发的一体化设计要点，说明换乘距离的控制要求。",
+          "importance": 2,
+          "difficulty": 1,
+          "weight": 5.5,
+          "minutes": 28,
+          "prereqs": [
+            "中心区交通可达性评估"
+          ]
+        },
+        {
+          "chapter": "第3章 公共空间与场所营造",
+          "title": "广场与街道空间营造",
+          "summary": "能确定广场的位置、规模与围合方式，判断街道空间的高宽比与界面处理，说明空间序列的组织方法。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 9.4,
+          "minutes": 54,
+          "prereqs": []
+        },
+        {
+          "chapter": "第3章 公共空间与场所营造",
+          "title": "场所精神与地域特色表达",
+          "summary": "能提取地域文化与自然要素并转化为空间语汇，判断特色表达与商业运营的兼容方式，说明符号使用的分寸。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 2.8,
+          "minutes": 24,
+          "prereqs": [
+            "广场与街道空间营造"
+          ]
+        },
+        {
+          "chapter": "第4章 界面控制与形态导则",
+          "title": "建筑界面与贴线控制导则",
+          "summary": "能编写界面连续性与贴线率控制条文，判断底层退让与骑楼、雨棚的处理要求，说明导则的可执行性。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 9.4,
+          "minutes": 48,
+          "prereqs": []
+        },
+        {
+          "chapter": "第4章 界面控制与形态导则",
+          "title": "高度分区与视廊保护",
+          "summary": "能划定中心区高度分区并识别重要视廊，判断地标建筑位置与高度控制的关系，说明视廊范围内的限制要求。",
+          "importance": 2,
+          "difficulty": 3,
+          "weight": 7.7,
+          "minutes": 90,
+          "prereqs": [
+            "建筑界面与贴线控制导则"
+          ]
+        },
+        {
+          "chapter": "第5章 修建性详细规划编制",
+          "title": "修详规划编制内容与深度",
+          "summary": "能说明修建性详细规划的编制内容与图纸深度，判断总平面、竖向、管线各专业的配合要求，说明成果组成。",
+          "importance": 3,
+          "difficulty": 1,
+          "weight": 8.3,
+          "minutes": 24,
+          "prereqs": []
+        },
+        {
+          "chapter": "第5章 修建性详细规划编制",
+          "title": "总平面与竖向方案深化",
+          "summary": "能深化总平面布置并完成竖向标高设计，判断场地排水方向与土方平衡的合理性，说明道路与场地衔接。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 6.6,
+          "minutes": 48,
+          "prereqs": [
+            "修详规划编制内容与深度"
+          ]
+        },
+        {
+          "chapter": "第6章 景观环境与设施设计",
+          "title": "景观绿化与铺装设计",
+          "summary": "能完成绿地布局、植物配置与铺装划分设计，判断硬质与软质景观的比例关系，说明植物选型的适地要求。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 2.8,
+          "minutes": 32,
+          "prereqs": []
+        },
+        {
+          "chapter": "第6章 景观环境与设施设计",
+          "title": "环境设施与无障碍设计",
+          "summary": "能布置座椅、照明、标识等环境设施，判断无障碍通行与坡道、盲道的连续要求，说明设施间距的确定依据。",
+          "importance": 2,
+          "difficulty": 1,
+          "weight": 5.5,
+          "minutes": 24,
+          "prereqs": []
+        },
+        {
+          "chapter": "第7章 设计导则与成果表达",
+          "title": "设计导则条文编写",
+          "summary": "能将设计意图转写为可执行的控制条文，判断条文表述的刚性与弹性分寸，说明导则与法定图则的衔接。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 10.5,
+          "minutes": 78,
+          "prereqs": [
+            "建筑界面与贴线控制导则"
+          ]
+        },
+        {
+          "chapter": "第7章 设计导则与成果表达",
+          "title": "三维模型与效果表达",
+          "summary": "能用三维模型与效果图表达空间意图，判断表达视角与重点场景的选择，说明模型精度与图纸一致性。",
+          "importance": 1,
+          "difficulty": 2,
+          "weight": 3.3,
+          "minutes": 54,
+          "prereqs": []
+        },
+        {
+          "chapter": "第7章 设计导则与成果表达",
+          "title": "方案论证与成果归档",
+          "summary": "能组织方案论证并汇总各专业意见，判断成果文件的完整性与版本管理要求，说明归档与交付的规范。",
+          "importance": 2,
+          "difficulty": 3,
+          "weight": 7.7,
+          "minutes": 66,
+          "prereqs": [
+            "修详规划编制内容与深度"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "城乡规划设计Ⅳ",
+      "points": [
+        {
+          "chapter": "第1章 产业空间需求与布局",
+          "title": "产业类型与空间需求识别",
+          "summary": "能区分先进制造、研发办公、物流仓储的空间需求特征，判断各类产业的用地强度与配套要求，说明需求调研方法。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 2.8,
+          "minutes": 24,
+          "prereqs": []
+        },
+        {
+          "chapter": "第1章 产业空间需求与布局",
+          "title": "产业链条与用地组织",
+          "summary": "能按产业链环节组织研发、中试、生产的空间序列，判断上下游企业的用地邻近关系，说明共享设施的位置安排。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 2.8,
+          "minutes": 28,
+          "prereqs": [
+            "产业类型与空间需求识别"
+          ]
+        },
+        {
+          "chapter": "第1章 产业空间需求与布局",
+          "title": "产业社区配套标准",
+          "summary": "能确定产业社区的餐饮、宿舍、文体配套规模，判断配套共享与独立设置的取舍，说明职住平衡的实现路径。",
+          "importance": 2,
+          "difficulty": 1,
+          "weight": 5.5,
+          "minutes": 32,
+          "prereqs": [
+            "产业类型与空间需求识别"
+          ]
+        },
+        {
+          "chapter": "第2章 创新街区与混合用地",
+          "title": "创新街区空间特征",
+          "summary": "能说明创新街区小尺度、高混合、强交往的空间特征，判断街区开放性与创新活动的支撑关系，说明空间供给方式。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 2.8,
+          "minutes": 24,
+          "prereqs": []
+        },
+        {
+          "chapter": "第2章 创新街区与混合用地",
+          "title": "混合用地比例与兼容",
+          "summary": "能确定研发、商业、居住的混合比例，判断混合用地的相互干扰与兼容规则，说明混合地块的分期实施策略。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 9.3,
+          "minutes": 48,
+          "prereqs": [
+            "创新街区空间特征"
+          ]
+        },
+        {
+          "chapter": "第3章 新区开发时序与弹性",
+          "title": "新区开发时序安排",
+          "summary": "能按基础设施先行原则安排开发时序，判断启动区选择与滚动开发的衔接关系，说明时序调整的触发条件。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 6.6,
+          "minutes": 54,
+          "prereqs": []
+        },
+        {
+          "chapter": "第3章 新区开发时序与弹性",
+          "title": "弹性预留与分期实施",
+          "summary": "能划定弹性发展单元并预留调整空间，判断分期实施中的设施配套同步要求，说明弹性用地的管控方式。",
+          "importance": 2,
+          "difficulty": 3,
+          "weight": 7.7,
+          "minutes": 66,
+          "prereqs": [
+            "新区开发时序安排"
+          ]
+        },
+        {
+          "chapter": "第4章 生态格局与蓝绿网络",
+          "title": "生态廊道与蓝绿网络",
+          "summary": "能构建以河道绿道为骨架的蓝绿网络，判断廊道宽度与连通性的控制要求，说明生态节点与建设用地的关系。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 9.3,
+          "minutes": 48,
+          "prereqs": []
+        },
+        {
+          "chapter": "第4章 生态格局与蓝绿网络",
+          "title": "海绵设施与雨洪格局",
+          "summary": "能结合汇水分区布置海绵设施，判断年径流控制与调蓄空间的匹配关系，说明低影响开发措施的选型依据。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 6.6,
+          "minutes": 54,
+          "prereqs": [
+            "生态廊道与蓝绿网络"
+          ]
+        },
+        {
+          "chapter": "第5章 综合交通与市政支撑",
+          "title": "综合交通与货运组织",
+          "summary": "能组织客运与货运分离的道路系统，判断货运通道与产业用地的衔接方式，说明公交线网的服务覆盖要求。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 6.6,
+          "minutes": 42,
+          "prereqs": []
+        },
+        {
+          "chapter": "第5章 综合交通与市政支撑",
+          "title": "市政基础设施配套",
+          "summary": "能按用地规模测算给排水、电力、燃气需求量，判断市政场站选址与邻避效应的处理，说明管线综合的敷设要求。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 2.7,
+          "minutes": 28,
+          "prereqs": []
+        },
+        {
+          "chapter": "第6章 实施机制与更新衔接",
+          "title": "更新与新建衔接机制",
+          "summary": "能说明新区扩张与旧区更新的联动关系，判断存量用地再开发的政策适用条件，说明拆建比的合理控制。",
+          "importance": 2,
+          "difficulty": 3,
+          "weight": 7.7,
+          "minutes": 90,
+          "prereqs": []
+        },
+        {
+          "chapter": "第6章 实施机制与更新衔接",
+          "title": "利益统筹与实施主体",
+          "summary": "能识别政府、企业、原权利人的利益诉求，判断统筹开发与自主更新的适用情形，说明实施主体的责权划分。",
+          "importance": 1,
+          "difficulty": 2,
+          "weight": 3.3,
+          "minutes": 42,
+          "prereqs": [
+            "更新与新建衔接机制"
+          ]
+        },
+        {
+          "chapter": "第7章 综合成果与汇报答辩",
+          "title": "综合成果图纸组织",
+          "summary": "能按规划层次组织总图、分图与详图的图序，判断图纸内容的分工与一致性校核要点，说明图例标注规范。",
+          "importance": 3,
+          "difficulty": 1,
+          "weight": 8.2,
+          "minutes": 28,
+          "prereqs": []
+        },
+        {
+          "chapter": "第7章 综合成果与汇报答辩",
+          "title": "汇报表达与答辩应答",
+          "summary": "能提炼方案核心逻辑并组织汇报结构，判断答辩中技术问题的应答次序，说明图纸与口述的配合方式。",
+          "importance": 2,
+          "difficulty": 3,
+          "weight": 7.7,
+          "minutes": 90,
+          "prereqs": [
+            "综合成果图纸组织"
+          ]
+        },
+        {
+          "chapter": "第7章 综合成果与汇报答辩",
+          "title": "成果校核与技术经济指标",
+          "summary": "能校核用地、建筑、投资等技术经济指标，判断指标之间的逻辑一致性与异常值，说明校核记录的整理方式。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 10.4,
+          "minutes": 66,
+          "prereqs": []
+        }
+      ]
+    },
+    {
+      "name": "国土空间总体规划",
+      "points": [
+        {
+          "chapter": "第1章 总规编制内容与成果",
+          "title": "总规编制内容与成果要求",
+          "summary": "能说明总体规划的编制内容与成果构成，判断规划文本、图件、说明书的编制分工，说明报批成果的完整性要求。",
+          "importance": 2,
+          "difficulty": 1,
+          "weight": 5.5,
+          "minutes": 24,
+          "prereqs": []
+        },
+        {
+          "chapter": "第1章 总规编制内容与成果",
+          "title": "现状评估与问题识别",
+          "summary": "能开展国土空间开发保护现状评估，判断资源环境与空间利用的主要问题，说明问题清单向规划任务的转换。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 2.8,
+          "minutes": 28,
+          "prereqs": [
+            "总规编制内容与成果要求"
+          ]
+        },
+        {
+          "chapter": "第1章 总规编制内容与成果",
+          "title": "目标定位与指标体系",
+          "summary": "能提出城市发展目标与空间战略定位，判断约束性与预期性指标的选取依据，说明指标值的论证与校核。",
+          "importance": 2,
+          "difficulty": 1,
+          "weight": 5.5,
+          "minutes": 32,
+          "prereqs": [
+            "现状评估与问题识别"
+          ]
+        },
+        {
+          "chapter": "第2章 国土空间格局划定",
+          "title": "国土空间格局划定",
+          "summary": "能划定生态、农业、城镇三类空间并构建总体格局，判断格局与自然地理本底的对应关系，说明格局方案的比选。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 10.6,
+          "minutes": 66,
+          "prereqs": [
+            "目标定位与指标体系"
+          ]
+        },
+        {
+          "chapter": "第2章 国土空间格局划定",
+          "title": "三区三线在总规落实",
+          "summary": "能将三条控制线落到总体规划图斑，判断线与区的管控规则差异，说明矛盾图斑的协调与处理次序。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 2.8,
+          "minutes": 28,
+          "prereqs": [
+            "国土空间格局划定"
+          ]
+        },
+        {
+          "chapter": "第3章 城镇体系与空间结构",
+          "title": "城镇体系与空间结构",
+          "summary": "能组织中心城区、县城、小城镇的等级规模结构，判断空间结构轴线与节点的选择依据，说明结构演化的趋势判断。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 6.7,
+          "minutes": 54,
+          "prereqs": []
+        },
+        {
+          "chapter": "第3章 城镇体系与空间结构",
+          "title": "人口规模与城镇化预测",
+          "summary": "能运用趋势外推与情景分析预测人口规模，判断城镇化率的合理区间与结构变化，说明预测结果的校核方式。",
+          "importance": 1,
+          "difficulty": 3,
+          "weight": 3.9,
+          "minutes": 66,
+          "prereqs": []
+        },
+        {
+          "chapter": "第3章 城镇体系与空间结构",
+          "title": "产业空间布局引导",
+          "summary": "能根据产业基础提出空间布局引导策略，判断产业园区与城镇空间的耦合关系，说明用地保障的政策工具。",
+          "importance": 1,
+          "difficulty": 2,
+          "weight": 3.3,
+          "minutes": 48,
+          "prereqs": [
+            "城镇体系与空间结构"
+          ]
+        },
+        {
+          "chapter": "第4章 交通与公共服务布局",
+          "title": "综合交通体系布局",
+          "summary": "能布局铁路、公路、航空与水运的区域交通骨架，判断枢纽选址与城市空间结构的互动关系，说明通道预留要求。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 6.7,
+          "minutes": 54,
+          "prereqs": []
+        },
+        {
+          "chapter": "第4章 交通与公共服务布局",
+          "title": "公共服务设施配置",
+          "summary": "能按服务半径与人口规模配置教育、医疗、文化设施，判断市县乡村四级设施的配置差异，说明设施均等化路径。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 9.4,
+          "minutes": 42,
+          "prereqs": []
+        },
+        {
+          "chapter": "第4章 交通与公共服务布局",
+          "title": "历史文化与特色保护",
+          "summary": "能划定历史文化保护线与特色风貌区，判断保护与发展的协调原则，说明保护名录与管控措施的对应关系。",
+          "importance": 2,
+          "difficulty": 1,
+          "weight": 5.5,
+          "minutes": 28,
+          "prereqs": [
+            "公共服务设施配置"
+          ]
+        },
+        {
+          "chapter": "第5章 生态修复与中心城区",
+          "title": "生态修复与国土整治",
+          "summary": "能识别生态受损区域并提出修复任务，判断国土综合整治的重点区域与工程类型，说明修复项目的时序安排。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 6.7,
+          "minutes": 54,
+          "prereqs": []
+        },
+        {
+          "chapter": "第5章 生态修复与中心城区",
+          "title": "中心城区布局与密度分区",
+          "summary": "能组织中心城区的功能分区与密度分区，判断开发强度分级的控制依据，说明中心体系与交通骨架的耦合。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 10.6,
+          "minutes": 66,
+          "prereqs": [
+            "国土空间格局划定"
+          ]
+        },
+        {
+          "chapter": "第6章 市政基础与综合防灾",
+          "title": "市政基础设施与综合防灾",
+          "summary": "能统筹区域给排水、能源、环卫设施布局，判断防洪排涝与抗震避险的空间安排，说明生命线系统的保障要求。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 6.7,
+          "minutes": 48,
+          "prereqs": []
+        },
+        {
+          "chapter": "第7章 规划传导与成果入库",
+          "title": "规划传导与实施机制",
+          "summary": "能将总体规划指标分解到下级规划与年度计划，判断传导内容的刚性与弹性边界，说明实施监督的考核方式。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 10.5,
+          "minutes": 90,
+          "prereqs": [
+            "公共服务设施配置"
+          ]
+        },
+        {
+          "chapter": "第7章 规划传导与成果入库",
+          "title": "成果图件与数据库建设",
+          "summary": "能按标准编制规划图件并建立空间数据库，判断图数一致性与图层属性的对应关系，说明数据汇交的质量要求。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 2.8,
+          "minutes": 24,
+          "prereqs": []
+        }
+      ]
+    },
+    {
+      "name": "城市控制性详细规划",
+      "points": [
+        {
+          "chapter": "第1章 控规法定地位与编制范围",
+          "title": "控规法定地位与作用",
+          "summary": "能说明控制性详细规划作为规划许可依据的法定地位，判断其对用地与建设的约束效力，说明与上位规划的关系。",
+          "importance": 2,
+          "difficulty": 1,
+          "weight": 5.6,
+          "minutes": 24,
+          "prereqs": []
+        },
+        {
+          "chapter": "第1章 控规法定地位与编制范围",
+          "title": "控规编制范围与深度",
+          "summary": "能确定控规的编制范围与覆盖深度，判断旧城更新区与新建区的编制差异，说明分区编制的适用情形。",
+          "importance": 2,
+          "difficulty": 1,
+          "weight": 5.6,
+          "minutes": 28,
+          "prereqs": [
+            "控规法定地位与作用"
+          ]
+        },
+        {
+          "chapter": "第1章 控规法定地位与编制范围",
+          "title": "地块划分与编号规则",
+          "summary": "能按道路与用地边界划分地块并编号，判断地块规模与开发实施的匹配关系，说明地块合并与细分的处理。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 2.8,
+          "minutes": 32,
+          "prereqs": [
+            "控规编制范围与深度"
+          ]
+        },
+        {
+          "chapter": "第2章 地块划分与强度控制",
+          "title": "用地性质确定与兼容",
+          "summary": "能确定地块主导用地性质并列出兼容范围，判断性质变更的适用条件与程序，说明混合用地的表达方式。",
+          "importance": 2,
+          "difficulty": 1,
+          "weight": 5.6,
+          "minutes": 24,
+          "prereqs": [
+            "地块划分与编号规则"
+          ]
+        },
+        {
+          "chapter": "第2章 地块划分与强度控制",
+          "title": "容积率确定与分区管控",
+          "summary": "能按区位、交通与设施条件确定容积率区间，判断强度分区与奖励机制的关系，说明容积率上浮的论证要求。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 10.6,
+          "minutes": 78,
+          "prereqs": [
+            "用地性质确定与兼容"
+          ]
+        },
+        {
+          "chapter": "第2章 地块划分与强度控制",
+          "title": "建筑密度与高度控制",
+          "summary": "能确定建筑密度与高度控制值，判断密度、高度与日照通风条件的制约关系，说明控制值组合的可行性校核。",
+          "importance": 1,
+          "difficulty": 2,
+          "weight": 3.4,
+          "minutes": 54,
+          "prereqs": [
+            "容积率确定与分区管控"
+          ]
+        },
+        {
+          "chapter": "第3章 绿地与设施配置",
+          "title": "绿地率与公共空间控制",
+          "summary": "能规定地块绿地率下限并落实公共绿地位置，判断绿地占补与立体绿化的计算口径，说明开放空间的管控要求。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 2.8,
+          "minutes": 24,
+          "prereqs": []
+        },
+        {
+          "chapter": "第3章 绿地与设施配置",
+          "title": "配套设施配置要求",
+          "summary": "能按人口与用地规模配置公共设施与市政设施，判断独立占地与附设设施的选取依据，说明设施移交的要求。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 9.5,
+          "minutes": 48,
+          "prereqs": [
+            "绿地率与公共空间控制"
+          ]
+        },
+        {
+          "chapter": "第4章 交通市政与竖向控制",
+          "title": "道路交通与出入口控制",
+          "summary": "能控制支路网密度与地块出入口位置，判断交叉口展宽与公交站点的设置要求，说明停车配建的落实方式。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 6.7,
+          "minutes": 54,
+          "prereqs": []
+        },
+        {
+          "chapter": "第4章 交通市政与竖向控制",
+          "title": "竖向与地下空间控制",
+          "summary": "能规定场地竖向标高与地下空间开发边界，判断地下连通与覆土深度的控制要求，说明与市政管线的避让关系。",
+          "importance": 1,
+          "difficulty": 3,
+          "weight": 3.9,
+          "minutes": 66,
+          "prereqs": []
+        },
+        {
+          "chapter": "第5章 城市设计与图则表达",
+          "title": "城市设计引导要求",
+          "summary": "能将城市设计意图转化为控规引导条款，判断刚性控制与弹性引导的内容划分，说明重点地区的附加图则。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 6.7,
+          "minutes": 48,
+          "prereqs": []
+        },
+        {
+          "chapter": "第5章 城市设计与图则表达",
+          "title": "图则编制与表达规范",
+          "summary": "能编制地块图则并规范表达控制指标，判断图则要素的完整性与图例统一要求，说明图则与文本的对应关系。",
+          "importance": 3,
+          "difficulty": 1,
+          "weight": 8.4,
+          "minutes": 32,
+          "prereqs": []
+        },
+        {
+          "chapter": "第6章 指标调整与规划衔接",
+          "title": "指标调整与论证程序",
+          "summary": "能说明控规指标调整的申请、论证与报批程序，判断调整的适用情形与禁止情形，说明论证报告的技术要点。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 10.6,
+          "minutes": 66,
+          "prereqs": [
+            "容积率确定与分区管控"
+          ]
+        },
+        {
+          "chapter": "第6章 指标调整与规划衔接",
+          "title": "控规与修详规划衔接",
+          "summary": "能说明控规对修建性详细规划的指导与约束，判断修详方案突破控规时的处理路径，说明衔接审查的重点。",
+          "importance": 2,
+          "difficulty": 3,
+          "weight": 7.8,
+          "minutes": 78,
+          "prereqs": [
+            "指标调整与论证程序"
+          ]
+        },
+        {
+          "chapter": "第7章 实施评估与成果校核",
+          "title": "实施评估与动态维护",
+          "summary": "能开展控规实施评估并识别失效条款，判断动态维护的更新周期与调整方式，说明评估结论的应用途径。",
+          "importance": 1,
+          "difficulty": 2,
+          "weight": 3.3,
+          "minutes": 54,
+          "prereqs": []
+        },
+        {
+          "chapter": "第7章 实施评估与成果校核",
+          "title": "控规成果校核要点",
+          "summary": "能校核控规成果的图数一致与指标闭合，判断常见错漏的排查顺序，说明成果入库前的检查清单。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 6.7,
+          "minutes": 42,
+          "prereqs": [
+            "图则编制与表达规范"
+          ]
+        }
+      ]
+    }
+  ]
+}

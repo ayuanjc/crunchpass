@@ -1,0 +1,686 @@
+{
+  "college": "智能制造与航空学院",
+  "major": "工业工程",
+  "batch": 3,
+  "courses": [
+    {
+      "name": "管理学基础",
+      "points": [
+        {
+          "chapter": "第1章 管理与管理者",
+          "title": "管理的四项基本职能",
+          "summary": "能说明计划、组织、领导与控制四项职能在管理循环中的先后关系，判断具体活动应当归入哪一项职能。",
+          "importance": 3,
+          "difficulty": 1,
+          "weight": 5.3,
+          "minutes": 25,
+          "prereqs": []
+        },
+        {
+          "chapter": "第1章 管理与管理者",
+          "title": "管理者的角色与技能",
+          "summary": "能按人际、信息与决策三类角色描述管理者行为，判断不同管理层级所需要的技能结构有何差别。",
+          "importance": 2,
+          "difficulty": 1,
+          "weight": 4.8,
+          "minutes": 30,
+          "prereqs": [
+            "管理的四项基本职能"
+          ]
+        },
+        {
+          "chapter": "第2章 管理思想的演变",
+          "title": "古典管理理论的代表主张",
+          "summary": "能比较科学管理与一般管理理论在分工依据上的主张，判断其对现代组织制度与职能划分的影响。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 4.8,
+          "minutes": 55,
+          "prereqs": []
+        },
+        {
+          "chapter": "第2章 管理思想的演变",
+          "title": "行为科学理论的贡献",
+          "summary": "能说明霍桑试验结论对人性假设的改变，判断管理方式应朝参与式还是指令式方向调整及原因。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 4.3,
+          "minutes": 25,
+          "prereqs": []
+        },
+        {
+          "chapter": "第2章 管理思想的演变",
+          "title": "现代管理理论的流派",
+          "summary": "能区分系统学派、权变学派与经验学派的核心观点，判断各理论在什么条件下更具解释力。",
+          "importance": 1,
+          "difficulty": 2,
+          "weight": 3.8,
+          "minutes": 50,
+          "prereqs": []
+        },
+        {
+          "chapter": "第3章 计划与决策",
+          "title": "计划的层次体系构成",
+          "summary": "能按使命、目标、战略、政策与程序的顺序说明计划层次，判断某份管理文件应当属于哪一层次。",
+          "importance": 2,
+          "difficulty": 1,
+          "weight": 4.8,
+          "minutes": 35,
+          "prereqs": []
+        },
+        {
+          "chapter": "第3章 计划与决策",
+          "title": "目标管理的实施过程",
+          "summary": "能按目标设定、参与协商、过程检查与绩效评价组织目标管理，判断目标管理失效的常见原因。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 4.3,
+          "minutes": 45,
+          "prereqs": []
+        },
+        {
+          "chapter": "第3章 计划与决策",
+          "title": "决策的理性与有限理性",
+          "summary": "能说明完全理性假设的三个前提局限，判断满意准则在信息不完全与时间受限条件下为何更合理。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 5.3,
+          "minutes": 50,
+          "prereqs": []
+        },
+        {
+          "chapter": "第3章 计划与决策",
+          "title": "不确定型决策的常用准则",
+          "summary": "能按乐观、悲观与后悔值准则对同一方案集排序，解释三种结论差异的来源与各自适用场合。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 5.9,
+          "minutes": 90,
+          "prereqs": [
+            "决策的理性与有限理性"
+          ]
+        },
+        {
+          "chapter": "第4章 组织设计与组织结构",
+          "title": "管理幅度与管理层次",
+          "summary": "能说明管理幅度与管理层次此消彼长的关系，判断组织结构趋向扁平或高耸的驱动因素与后果。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 5.3,
+          "minutes": 45,
+          "prereqs": []
+        },
+        {
+          "chapter": "第4章 组织设计与组织结构",
+          "title": "部门化的划分方式",
+          "summary": "能按职能、产品、地区与顾客划分部门，判断多重部门化带来的协调成本与职责重叠风险。",
+          "importance": 1,
+          "difficulty": 2,
+          "weight": 4.8,
+          "minutes": 50,
+          "prereqs": []
+        },
+        {
+          "chapter": "第4章 组织设计与组织结构",
+          "title": "直线制与事业部制的比较",
+          "summary": "能比较直线制与事业部制在决策权、责任中心与资源共享上的差别并给出各自的适用场合。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5.3,
+          "minutes": 55,
+          "prereqs": [
+            "部门化的划分方式"
+          ]
+        },
+        {
+          "chapter": "第4章 组织设计与组织结构",
+          "title": "集权与分权的权衡",
+          "summary": "能判断决策权配置对响应速度与控制力的影响，说明有效授权需要具备的前提条件与配套机制。",
+          "importance": 2,
+          "difficulty": 3,
+          "weight": 4.8,
+          "minutes": 70,
+          "prereqs": []
+        },
+        {
+          "chapter": "第5章 领导与激励",
+          "title": "领导方式的权变观点",
+          "summary": "能按任务结构、职位权力与上下级关系判断领导风格的适配性，说明权变思想的核心主张。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 5.3,
+          "minutes": 50,
+          "prereqs": []
+        },
+        {
+          "chapter": "第5章 领导与激励",
+          "title": "需要层次与双因素理论",
+          "summary": "能区分保健因素与激励因素，判断薪酬调整与工作内容丰富化在效果上的差别及相互转化关系。",
+          "importance": 3,
+          "difficulty": 1,
+          "weight": 5.3,
+          "minutes": 35,
+          "prereqs": []
+        },
+        {
+          "chapter": "第5章 领导与激励",
+          "title": "期望理论与公平理论",
+          "summary": "能说明效价、期望值与公平比较对努力程度的影响，判断激励失效通常发生在哪一个环节。",
+          "importance": 2,
+          "difficulty": 3,
+          "weight": 4.8,
+          "minutes": 70,
+          "prereqs": [
+            "需要层次与双因素理论"
+          ]
+        },
+        {
+          "chapter": "第6章 沟通与控制",
+          "title": "沟通障碍的识别与改善",
+          "summary": "能识别语义、组织与个人三类沟通障碍，判断正式与非正式沟通渠道在不同场合应如何取舍。",
+          "importance": 2,
+          "difficulty": 1,
+          "weight": 4.8,
+          "minutes": 30,
+          "prereqs": []
+        },
+        {
+          "chapter": "第6章 沟通与控制",
+          "title": "控制过程与关键控制点",
+          "summary": "能按确立标准、衡量绩效与纠正偏差的步骤设计控制，判断前馈控制与反馈控制的适用差别。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 5.3,
+          "minutes": 55,
+          "prereqs": []
+        },
+        {
+          "chapter": "第6章 沟通与控制",
+          "title": "预算控制与绩效考评",
+          "summary": "能说明预算编制与差异分析的用途，判断考评指标过于单一可能引发的短期行为及指标组合改进方向。",
+          "importance": 2,
+          "difficulty": 3,
+          "weight": 4.3,
+          "minutes": 70,
+          "prereqs": [
+            "控制过程与关键控制点"
+          ]
+        },
+        {
+          "chapter": "第7章 创新与责任",
+          "title": "组织变革的动力与阻力",
+          "summary": "能识别组织变革的外部动力与内部阻力，判断推进变革可以采用的策略、节奏与阻力化解办法。",
+          "importance": 1,
+          "difficulty": 2,
+          "weight": 3.8,
+          "minutes": 50,
+          "prereqs": []
+        },
+        {
+          "chapter": "第7章 创新与责任",
+          "title": "企业社会责任的对象",
+          "summary": "能按利益相关者说明企业社会责任的范围，判断经营决策中经济目标与社会目标的权衡依据。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 2.9,
+          "minutes": 35,
+          "prereqs": []
+        }
+      ]
+    },
+    {
+      "name": "智能工厂规划与设计",
+      "points": [
+        {
+          "chapter": "第1章 智能工厂概述",
+          "title": "智能工厂的层级架构",
+          "summary": "能按设备、控制、执行、管理与协同五个层级划分功能，判断规划任务应当归属到哪一层。",
+          "importance": 3,
+          "difficulty": 1,
+          "weight": 5.2,
+          "minutes": 25,
+          "prereqs": []
+        },
+        {
+          "chapter": "第1章 智能工厂概述",
+          "title": "工厂规划的目标与约束",
+          "summary": "能说明产能、投资、柔性与合规之间的权衡关系，判断方案取舍时应遵循的优先顺序与约束表达。",
+          "importance": 2,
+          "difficulty": 1,
+          "weight": 4.7,
+          "minutes": 30,
+          "prereqs": []
+        },
+        {
+          "chapter": "第2章 选址与总平面布置",
+          "title": "选址的因素评分与重心法",
+          "summary": "能对候选厂址按因素权重打分排序，判断权重变化对选址结论的敏感性，并给出推荐顺序与适用范围。",
+          "importance": 2,
+          "difficulty": 3,
+          "weight": 4.7,
+          "minutes": 90,
+          "prereqs": []
+        },
+        {
+          "chapter": "第2章 选址与总平面布置",
+          "title": "总平面布置的功能分区",
+          "summary": "能按生产、仓储、动力与办公划分功能区域，判断人流物流交叉与消防通道之间冲突的解决方向。",
+          "importance": 1,
+          "difficulty": 3,
+          "weight": 4.7,
+          "minutes": 70,
+          "prereqs": [
+            "选址的因素评分与重心法"
+          ]
+        },
+        {
+          "chapter": "第2章 选址与总平面布置",
+          "title": "物流重心与运输成本",
+          "summary": "能按运量与坐标计算物流重心位置，判断运输费率差异导致最优点偏移的方向与幅度及适用前提。",
+          "importance": 3,
+          "difficulty": 1,
+          "weight": 4.7,
+          "minutes": 30,
+          "prereqs": []
+        },
+        {
+          "chapter": "第3章 车间布局与物流规划",
+          "title": "系统布置设计的程序",
+          "summary": "能按物流与关系分析、面积确定、方案评价的顺序开展布置设计，说明各阶段的主要输出。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 5.2,
+          "minutes": 55,
+          "prereqs": []
+        },
+        {
+          "chapter": "第3章 车间布局与物流规划",
+          "title": "物流强度与相互关系图",
+          "summary": "能按运量等级绘制相互关系图，判断高物流强度单位应相邻布置的依据，并说明等级划分方法。",
+          "importance": 2,
+          "difficulty": 3,
+          "weight": 5.7,
+          "minutes": 70,
+          "prereqs": [
+            "系统布置设计的程序"
+          ]
+        },
+        {
+          "chapter": "第3章 车间布局与物流规划",
+          "title": "设备布置的三种基本形式",
+          "summary": "能比较工艺、对象与成组布置在柔性与物流成本上的差别，说明三者各自适用的生产类型与场合。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 4.7,
+          "minutes": 30,
+          "prereqs": []
+        },
+        {
+          "chapter": "第3章 车间布局与物流规划",
+          "title": "成组技术与单元化生产",
+          "summary": "能按相似性归并零件族并组建生产单元，判断单元之间负荷不平衡带来的产能风险与实施步骤。",
+          "importance": 1,
+          "difficulty": 2,
+          "weight": 3.8,
+          "minutes": 55,
+          "prereqs": [
+            "设备布置的三种基本形式"
+          ]
+        },
+        {
+          "chapter": "第4章 智能产线设计",
+          "title": "产线节拍与工序同期化",
+          "summary": "能由计划产量与有效工时算出节拍，判断工序时间不均衡时的调整方向与同期化常用手段。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 5.7,
+          "minutes": 70,
+          "prereqs": []
+        },
+        {
+          "chapter": "第4章 智能产线设计",
+          "title": "装配线平衡的启发式分配",
+          "summary": "能按作业顺序与节拍把工序分配到工位，计算平衡率并判断瓶颈工位，比较不同分配规则的差异。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 5.7,
+          "minutes": 80,
+          "prereqs": [
+            "产线节拍与工序同期化"
+          ]
+        },
+        {
+          "chapter": "第4章 智能产线设计",
+          "title": "人机协作工位的配置",
+          "summary": "能按机器人能力与人工柔性分配工序，判断协作工位在安全与节拍两方面提出的约束条件。",
+          "importance": 1,
+          "difficulty": 2,
+          "weight": 3.8,
+          "minutes": 55,
+          "prereqs": []
+        },
+        {
+          "chapter": "第5章 信息系统与数据架构",
+          "title": "制造执行系统的数据流",
+          "summary": "能说明工单、物料、设备与质量数据在系统之间的流向，判断数据断点通常出现在哪个环节。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 4.7,
+          "minutes": 45,
+          "prereqs": []
+        },
+        {
+          "chapter": "第5章 信息系统与数据架构",
+          "title": "工业网络的层级与协议",
+          "summary": "能区分现场总线、工业以太网与上层网络的分工，判断实时性与带宽要求如何匹配及协议选型依据。",
+          "importance": 2,
+          "difficulty": 1,
+          "weight": 4.2,
+          "minutes": 30,
+          "prereqs": []
+        },
+        {
+          "chapter": "第6章 仓储与配送系统设计",
+          "title": "立体仓库的货位与出入库",
+          "summary": "能说明货位分配与出入库调度规则，判断存取效率与库容利用率之间的权衡关系及盘点差异处理。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 4.7,
+          "minutes": 55,
+          "prereqs": []
+        },
+        {
+          "chapter": "第6章 仓储与配送系统设计",
+          "title": "AGV调度与路径设计",
+          "summary": "能说明任务分配、路径规划与交通管制之间的关系，判断配送能力是否匹配产线节拍要求。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 4.2,
+          "minutes": 25,
+          "prereqs": []
+        },
+        {
+          "chapter": "第7章 仿真优化与方案评价",
+          "title": "离散事件仿真的建模步骤",
+          "summary": "能按实体、属性、事件与活动建立仿真模型，判断模型边界与随机分布参数应如何设定才可信。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 5.2,
+          "minutes": 50,
+          "prereqs": []
+        },
+        {
+          "chapter": "第7章 仿真优化与方案评价",
+          "title": "仿真结果的瓶颈识别",
+          "summary": "能读取设备利用率与排队长度等指标判断系统瓶颈，并说明仿真结果的验证方法与改善优先次序。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5.2,
+          "minutes": 55,
+          "prereqs": [
+            "离散事件仿真的建模步骤"
+          ]
+        },
+        {
+          "chapter": "第7章 仿真优化与方案评价",
+          "title": "方案的技术经济评价",
+          "summary": "能用投资回收期与净现值比较多个方案，判断比选时各项口径是否一致并处理不确定性因素。",
+          "importance": 2,
+          "difficulty": 3,
+          "weight": 4.7,
+          "minutes": 70,
+          "prereqs": []
+        },
+        {
+          "chapter": "第8章 项目实施与运营管理",
+          "title": "项目实施的关键路径",
+          "summary": "能绘制网络计划图找出关键路径，判断压缩工期时应优先调整哪一项作业以及如何处理资源冲突。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 4.7,
+          "minutes": 50,
+          "prereqs": []
+        },
+        {
+          "chapter": "第8章 项目实施与运营管理",
+          "title": "智能工厂的评价指标",
+          "summary": "能按效率、质量、柔性与绿色构建评价指标，判断指标提升与投资之间应当如何平衡取舍。",
+          "importance": 1,
+          "difficulty": 2,
+          "weight": 3.8,
+          "minutes": 55,
+          "prereqs": []
+        }
+      ]
+    },
+    {
+      "name": "精益生产",
+      "points": [
+        {
+          "chapter": "第1章 精益生产的理念",
+          "title": "精益生产的五大原则",
+          "summary": "能按价值、价值流、流动、拉动与尽善尽美说明精益推进逻辑，判断改善工作应从何处切入。",
+          "importance": 3,
+          "difficulty": 1,
+          "weight": 5.1,
+          "minutes": 25,
+          "prereqs": []
+        },
+        {
+          "chapter": "第1章 精益生产的理念",
+          "title": "丰田生产系统的两大支柱",
+          "summary": "能说明准时化与自働化两大支柱的分工与相互支撑关系，判断现场问题应当归入哪一支柱。",
+          "importance": 3,
+          "difficulty": 1,
+          "weight": 5.1,
+          "minutes": 30,
+          "prereqs": []
+        },
+        {
+          "chapter": "第2章 价值流与浪费识别",
+          "title": "增值与非增值的判定",
+          "summary": "能按顾客是否愿意付费判断活动性质，区分必要非增值活动与纯浪费的界线及常见判定误区。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 5.1,
+          "minutes": 55,
+          "prereqs": []
+        },
+        {
+          "chapter": "第2章 价值流与浪费识别",
+          "title": "生产现场七大浪费识别",
+          "summary": "能在生产现场识别过量生产、等待、搬运与库存等浪费，判断各类浪费的根源环节与相互因果链。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5.6,
+          "minutes": 45,
+          "prereqs": [
+            "增值与非增值的判定"
+          ]
+        },
+        {
+          "chapter": "第2章 价值流与浪费识别",
+          "title": "价值流图的现状绘制",
+          "summary": "能按门到门流程记录物流与信息流，计算增值时间比并标出流程中的停滞点与数据采集口径。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5.6,
+          "minutes": 50,
+          "prereqs": []
+        },
+        {
+          "chapter": "第2章 价值流与浪费识别",
+          "title": "价值流图的未来设计",
+          "summary": "能针对价值流图中的爆炸点提出流动与拉动方案，判断各项改善措施的优先次序与预期效果。",
+          "importance": 2,
+          "difficulty": 3,
+          "weight": 5.1,
+          "minutes": 90,
+          "prereqs": [
+            "价值流图的现状绘制"
+          ]
+        },
+        {
+          "chapter": "第3章 准时化与拉动系统",
+          "title": "节拍时间与生产周期",
+          "summary": "能由需求节拍判断产线能力是否匹配，说明制造周期与在制品数量的对应关系及节拍失衡的调整方向。",
+          "importance": 3,
+          "difficulty": 1,
+          "weight": 5.1,
+          "minutes": 25,
+          "prereqs": []
+        },
+        {
+          "chapter": "第3章 准时化与拉动系统",
+          "title": "单件流与连续流的条件",
+          "summary": "能说明单件流动成立所需的条件与收益，判断由批量转移改为单件转移后制造周期如何变化。",
+          "importance": 1,
+          "difficulty": 2,
+          "weight": 4.6,
+          "minutes": 50,
+          "prereqs": [
+            "节拍时间与生产周期"
+          ]
+        },
+        {
+          "chapter": "第3章 准时化与拉动系统",
+          "title": "推动式与拉动式的区别",
+          "summary": "能比较推动式与拉动式在库存、响应速度与计划驱动方式上的差别，并判断两者各自的适用场景。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 4.6,
+          "minutes": 55,
+          "prereqs": []
+        },
+        {
+          "chapter": "第4章 看板与生产均衡",
+          "title": "看板的功能与种类",
+          "summary": "能区分取货看板与生产看板的作用，判断看板在生产链中的流转路径、回收规则与信息系统关系。",
+          "importance": 2,
+          "difficulty": 1,
+          "weight": 5.1,
+          "minutes": 25,
+          "prereqs": []
+        },
+        {
+          "chapter": "第4章 看板与生产均衡",
+          "title": "看板数量的确定思路",
+          "summary": "能按需求量、补充周期与安全库存估算看板张数，判断看板过多或过少的现场征兆与参数修正时机。",
+          "importance": 2,
+          "difficulty": 3,
+          "weight": 4.6,
+          "minutes": 80,
+          "prereqs": [
+            "看板的功能与种类"
+          ]
+        },
+        {
+          "chapter": "第4章 看板与生产均衡",
+          "title": "生产均衡化与批量缩小",
+          "summary": "能说明产量均衡与品种均衡的具体做法，判断批量缩小对换模次数与物流频率形成的压力。",
+          "importance": 1,
+          "difficulty": 3,
+          "weight": 4.6,
+          "minutes": 90,
+          "prereqs": []
+        },
+        {
+          "chapter": "第5章 流程改善与快速换模",
+          "title": "快速换模的四步法",
+          "summary": "能按区分内外作业、转化内为外、缩短作业时间与消除调整的步骤改善换模，并说明衡量指标。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5.6,
+          "minutes": 45,
+          "prereqs": []
+        },
+        {
+          "chapter": "第5章 流程改善与快速换模",
+          "title": "U型布置与多能工",
+          "summary": "能说明U型线出入口一致与走动式作业的特点，判断多能工培养对产线柔性与人员配置的作用。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 4.6,
+          "minutes": 50,
+          "prereqs": []
+        },
+        {
+          "chapter": "第5章 流程改善与快速换模",
+          "title": "标准作业组合票的应用",
+          "summary": "能按节拍分配手工作业与设备作业并绘制组合票，判断作业组合是否超出节拍或造成等待。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 4.6,
+          "minutes": 55,
+          "prereqs": [
+            "节拍时间与生产周期"
+          ]
+        },
+        {
+          "chapter": "第6章 自働化与质量管理",
+          "title": "自働化的异常停止机制",
+          "summary": "能说明异常即停、呼叫与复位的自働化机制，判断防错装置与自动化投入的优先次序及停线权限。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5.1,
+          "minutes": 45,
+          "prereqs": []
+        },
+        {
+          "chapter": "第6章 自働化与质量管理",
+          "title": "防错法的实现思路",
+          "summary": "能按断根、保险、自动、相符与顺序等思路设计防错装置，判断措施是否可靠且难以被绕过。",
+          "importance": 3,
+          "difficulty": 1,
+          "weight": 5.1,
+          "minutes": 30,
+          "prereqs": [
+            "自働化的异常停止机制"
+          ]
+        },
+        {
+          "chapter": "第7章 标准作业与现场管理",
+          "title": "5S与现场目视化管理",
+          "summary": "能按整理到素养的顺序推进5S并落实目视化，判断目视化工具真正落地所需的条件与点检方式。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 4.2,
+          "minutes": 35,
+          "prereqs": []
+        },
+        {
+          "chapter": "第7章 标准作业与现场管理",
+          "title": "全员生产维护的指标",
+          "summary": "能说明设备综合效率与平均故障间隔时间的含义，判断自主保全活动应当如何分阶段推进落实。",
+          "importance": 1,
+          "difficulty": 2,
+          "weight": 3.7,
+          "minutes": 45,
+          "prereqs": []
+        },
+        {
+          "chapter": "第8章 精益推广与数字化",
+          "title": "A3报告与改善课题",
+          "summary": "能按背景、现状、目标、原因、对策与计划组织A3报告，判断报告中的逻辑断点与遗漏之处。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 3.7,
+          "minutes": 30,
+          "prereqs": []
+        },
+        {
+          "chapter": "第8章 精益推广与数字化",
+          "title": "精益与数字化的结合",
+          "summary": "能说明信息系统对拉动生产与现场可视化的支撑方式，判断先精益后自动化的理由与采集重点。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 3.2,
+          "minutes": 35,
+          "prereqs": [
+            "丰田生产系统的两大支柱"
+          ]
+        }
+      ]
+    }
+  ]
+}

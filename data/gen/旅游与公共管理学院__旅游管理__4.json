@@ -1,0 +1,210 @@
+{
+  "college": "旅游与公共管理学院",
+  "major": "旅游管理",
+  "batch": 4,
+  "courses": [
+    {
+      "name": "旅游法规",
+      "points": [
+        {
+          "chapter": "第1章 旅游法规概述",
+          "title": "旅游法规的调整对象与体系",
+          "summary": "能说明旅游法规调整旅游经营者、旅游者与管理部门之间的权利义务关系，判断其与民法典、消费者权益保护法的衔接。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 4,
+          "minutes": 30,
+          "prereqs": []
+        },
+        {
+          "chapter": "第1章 旅游法规概述",
+          "title": "旅游法的立法宗旨与适用范围",
+          "summary": "能说明旅游法在保护旅游者权益、规范市场秩序与促进产业发展上的宗旨，判断某类行为是否落入其调整范围。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5.5,
+          "minutes": 50,
+          "prereqs": []
+        },
+        {
+          "chapter": "第2章 旅游经营者与旅游者权利义务",
+          "title": "旅游者的基本权利",
+          "summary": "能列举知情权、自主选择权、公平交易权、受尊重权与求偿权，判断具体纠纷情形侵犯了其中哪一项权利。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 6.5,
+          "minutes": 55,
+          "prereqs": [
+            "旅游法的立法宗旨与适用范围"
+          ]
+        },
+        {
+          "chapter": "第2章 旅游经营者与旅游者权利义务",
+          "title": "旅游者的义务与文明旅游要求",
+          "summary": "能说明旅游者应遵守法律、尊重当地风俗、爱护旅游资源的义务，判断不文明行为可能承担的责任形式。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 4,
+          "minutes": 35,
+          "prereqs": []
+        },
+        {
+          "chapter": "第2章 旅游经营者与旅游者权利义务",
+          "title": "旅游经营者的义务与禁止行为",
+          "summary": "能说明真实告知、安全保障与不得虚假宣传的义务，判断低价揽客、指定购物、强迫消费等行为的违法性质。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 6.5,
+          "minutes": 60,
+          "prereqs": [
+            "旅游法的立法宗旨与适用范围"
+          ]
+        },
+        {
+          "chapter": "第3章 旅行社管理制度",
+          "title": "旅行社的设立与经营范围",
+          "summary": "能说明旅行社设立的条件以及分社、服务网点的经营范围限制，判断超范围经营与挂靠经营的具体表现形式。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5.5,
+          "minutes": 50,
+          "prereqs": []
+        },
+        {
+          "chapter": "第3章 旅行社管理制度",
+          "title": "旅游服务质量保证金制度",
+          "summary": "能说明保证金的缴存用途与动用情形，判断旅行社侵害旅游者权益后先行赔付的适用条件与追偿关系。",
+          "importance": 2,
+          "difficulty": 3,
+          "weight": 6,
+          "minutes": 70,
+          "prereqs": [
+            "旅行社的设立与经营范围"
+          ]
+        },
+        {
+          "chapter": "第3章 旅行社管理制度",
+          "title": "包价旅游合同的订立要求",
+          "summary": "能列举合同应载明的行程安排、服务标准、费用项目与违约责任，判断条款缺失或约定不明时的责任分配。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 6.5,
+          "minutes": 80,
+          "prereqs": [
+            "旅游经营者的义务与禁止行为"
+          ]
+        },
+        {
+          "chapter": "第4章 导游与领队管理制度",
+          "title": "导游执业许可与导游证管理",
+          "summary": "能说明导游资格取得与导游证申领的条件，判断未取得导游证从事导游活动的违法性及相应处罚种类。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5.5,
+          "minutes": 50,
+          "prereqs": []
+        },
+        {
+          "chapter": "第4章 导游与领队管理制度",
+          "title": "导游执业中的禁止行为",
+          "summary": "能判断擅自变更行程、诱导或强迫购物、索取小费与擅自中止服务等行为的违法性，说明旅行社应承担的责任。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 6,
+          "minutes": 60,
+          "prereqs": [
+            "导游执业许可与导游证管理"
+          ]
+        },
+        {
+          "chapter": "第5章 旅游住宿与餐饮管理",
+          "title": "住宿业治安与登记要求",
+          "summary": "能说明住宿登记、旅客财物保管与治安情况报告的义务，判断旅馆在旅客财物失窃情形下的责任边界。",
+          "importance": 1,
+          "difficulty": 2,
+          "weight": 4.5,
+          "minutes": 45,
+          "prereqs": []
+        },
+        {
+          "chapter": "第5章 旅游住宿与餐饮管理",
+          "title": "食品安全与餐饮经营责任",
+          "summary": "能说明食品经营许可、原料采购查验与留样要求，判断发生食物中毒时餐饮经营者应承担的赔偿责任。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5,
+          "minutes": 50,
+          "prereqs": []
+        },
+        {
+          "chapter": "第6章 旅游安全管理",
+          "title": "旅游安全管理制度",
+          "summary": "能说明安全警示、风险评估与应急预案的法定要求，判断景区未履行安全保障义务时应承担的责任类型。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 6.5,
+          "minutes": 75,
+          "prereqs": []
+        },
+        {
+          "chapter": "第6章 旅游安全管理",
+          "title": "旅游突发事件的报告与处置",
+          "summary": "能按报告、救援、安置与信息发布描述处置流程，判断旅行社与景区在同一事件中的分工与责任划分。",
+          "importance": 2,
+          "difficulty": 3,
+          "weight": 5,
+          "minutes": 65,
+          "prereqs": [
+            "旅游安全管理制度"
+          ]
+        },
+        {
+          "chapter": "第7章 旅游合同与纠纷处理",
+          "title": "旅游合同的变更与解除",
+          "summary": "能判断不可抗力、旅游者解除与旅行社解除各自的条件与费用退还规则，说明违约责任在双方之间的分担。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 6.5,
+          "minutes": 80,
+          "prereqs": [
+            "包价旅游合同的订立要求"
+          ]
+        },
+        {
+          "chapter": "第7章 旅游合同与纠纷处理",
+          "title": "旅游投诉与纠纷解决途径",
+          "summary": "能区分投诉、调解、仲裁与诉讼的适用条件与时效限制，判断旅游者选择救济途径时的先后顺序与取舍。",
+          "importance": 1,
+          "difficulty": 2,
+          "weight": 5,
+          "minutes": 50,
+          "prereqs": [
+            "旅游合同的变更与解除"
+          ]
+        },
+        {
+          "chapter": "第8章 旅游资源保护法规",
+          "title": "旅游资源保护与利用规范",
+          "summary": "能说明资源保护范围与开发审批要求，判断在保护区域内建设旅游设施应履行的程序与禁止性规定。",
+          "importance": 1,
+          "difficulty": 2,
+          "weight": 5,
+          "minutes": 50,
+          "prereqs": []
+        },
+        {
+          "chapter": "第9章 旅游市场监管与法律责任",
+          "title": "旅游市场秩序监管与法律责任",
+          "summary": "能说明监督检查措施与处罚种类，判断无证经营、虚假宣传与强迫购物各自应适用的法律责任形式。",
+          "importance": 2,
+          "difficulty": 3,
+          "weight": 6.5,
+          "minutes": 75,
+          "prereqs": [
+            "旅游经营者的义务与禁止行为"
+          ]
+        }
+      ]
+    }
+  ]
+}

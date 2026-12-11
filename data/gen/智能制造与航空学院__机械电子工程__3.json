@@ -1,0 +1,399 @@
+{
+  "college": "智能制造与航空学院",
+  "major": "机械电子工程",
+  "batch": 3,
+  "courses": [
+    {
+      "name": "人工智能计算方法",
+      "points": [
+        {
+          "chapter": "第1章 人工智能与计算方法概述",
+          "title": "人工智能的三种研究学派",
+          "summary": "能区分符号主义、连接主义与行为主义的基本主张，判断某类方法属于哪个学派及其适用的问题。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 4,
+          "minutes": 25,
+          "prereqs": []
+        },
+        {
+          "chapter": "第1章 人工智能与计算方法概述",
+          "title": "知识、数据与算法的关系",
+          "summary": "能说明知识表示、数据驱动与算法求解在智能系统中的作用，判断一个应用问题需要哪类支撑条件。",
+          "importance": 2,
+          "difficulty": 1,
+          "weight": 5,
+          "minutes": 25,
+          "prereqs": [
+            "人工智能的三种研究学派"
+          ]
+        },
+        {
+          "chapter": "第2章 知识的表示方法",
+          "title": "状态空间表示法与问题归约",
+          "summary": "能把实际问题抽象为状态、算子与目标条件，画出状态空间图，用与或图表示问题的归约过程。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 8,
+          "minutes": 60,
+          "prereqs": []
+        },
+        {
+          "chapter": "第2章 知识的表示方法",
+          "title": "产生式规则与语义网络表示",
+          "summary": "能写出产生式系统的规则形式与推理链，用语义网络表示概念及其联系，判断两种表示方式的优缺点。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5,
+          "minutes": 50,
+          "prereqs": [
+            "状态空间表示法与问题归约"
+          ]
+        },
+        {
+          "chapter": "第3章 搜索策略",
+          "title": "盲目搜索的广度与深度优先",
+          "summary": "能画出搜索树并写出节点的扩展顺序，判断两种策略在时间与空间开销上的差异及其适用规模。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 7,
+          "minutes": 75,
+          "prereqs": [
+            "状态空间表示法与问题归约"
+          ]
+        },
+        {
+          "chapter": "第3章 搜索策略",
+          "title": "启发式搜索与估价函数设计",
+          "summary": "能写出估价函数并判断其是否可采纳，比较不同启发函数对搜索效率的影响，说明启发信息的来源。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 8,
+          "minutes": 80,
+          "prereqs": [
+            "盲目搜索的广度与深度优先"
+          ]
+        },
+        {
+          "chapter": "第3章 搜索策略",
+          "title": "A星算法的可采纳性条件",
+          "summary": "能说明A星算法取得最优解的条件，判断给定启发函数是否满足单调性，分析搜索中的节点重复扩展。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5,
+          "minutes": 45,
+          "prereqs": [
+            "启发式搜索与估价函数设计"
+          ]
+        },
+        {
+          "chapter": "第4章 推理与不确定性",
+          "title": "确定性推理与归结原理",
+          "summary": "能把谓词公式化为子句集，用归结反演证明结论，判断置换与合一过程是否成功及失败的原因。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 4,
+          "minutes": 30,
+          "prereqs": []
+        },
+        {
+          "chapter": "第4章 推理与不确定性",
+          "title": "可信度的计算与合成",
+          "summary": "能按可信度传播规则计算结论的可信度，判断多条规则结论冲突时的合成结果与不确定性的来源。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 4,
+          "minutes": 40,
+          "prereqs": [
+            "确定性推理与归结原理"
+          ]
+        },
+        {
+          "chapter": "第5章 机器学习基础",
+          "title": "监督学习与无监督学习的区别",
+          "summary": "能按样本是否带标签区分学习类型，判断分类、回归与聚类任务应选用的方法及相应的评价指标。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 8,
+          "minutes": 45,
+          "prereqs": []
+        },
+        {
+          "chapter": "第5章 机器学习基础",
+          "title": "过拟合与正则化的处理",
+          "summary": "能由训练误差与验证误差的差距判断是否过拟合，选择正则化、增加样本或简化模型等处理手段。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5,
+          "minutes": 50,
+          "prereqs": [
+            "监督学习与无监督学习的区别"
+          ]
+        },
+        {
+          "chapter": "第6章 神经网络与深度学习",
+          "title": "感知机的模型与学习规则",
+          "summary": "能写出感知机的输出表达式与权值更新规则，判断样本的线性可分性，解释异或问题无法求解的原因。",
+          "importance": 2,
+          "difficulty": 1,
+          "weight": 5,
+          "minutes": 30,
+          "prereqs": []
+        },
+        {
+          "chapter": "第6章 神经网络与深度学习",
+          "title": "反向传播算法的推导",
+          "summary": "能按链式法则推导输出层与隐层的误差项，判断权值更新的方向，说明学习率对收敛速度的影响。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 8,
+          "minutes": 90,
+          "prereqs": [
+            "感知机的模型与学习规则"
+          ]
+        },
+        {
+          "chapter": "第7章 计算智能与优化算法",
+          "title": "遗传算法的编码与算子",
+          "summary": "能设计染色体编码与适应度函数，判断选择、交叉与变异算子的作用及参数设置对搜索过程的影响。",
+          "importance": 2,
+          "difficulty": 1,
+          "weight": 6,
+          "minutes": 25,
+          "prereqs": []
+        },
+        {
+          "chapter": "第7章 计算智能与优化算法",
+          "title": "粒子群算法的位置与速度更新",
+          "summary": "能写出速度与位置的更新公式，判断惯性权重与学习因子对收敛性的影响，说明早熟收敛的成因。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 6,
+          "minutes": 60,
+          "prereqs": [
+            "遗传算法的编码与算子"
+          ]
+        },
+        {
+          "chapter": "第8章 智能计算在机电系统中的应用",
+          "title": "智能算法在故障诊断中的应用",
+          "summary": "能说明特征提取、模型训练与在线判别三个环节的衔接，判断算法用于故障分类时的输入输出设计。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 8,
+          "minutes": 50,
+          "prereqs": [
+            "反向传播算法的推导"
+          ]
+        },
+        {
+          "chapter": "第8章 智能计算在机电系统中的应用",
+          "title": "算法选型与实验设计方法",
+          "summary": "能按问题规模与数据条件选择合适算法，设计对比实验与评价指标，判断实验结果是否支持所得结论。",
+          "importance": 1,
+          "difficulty": 2,
+          "weight": 4,
+          "minutes": 45,
+          "prereqs": [
+            "智能算法在故障诊断中的应用"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "液压与气压传动",
+      "points": [
+        {
+          "chapter": "第1章 液压传动的工作原理与组成",
+          "title": "液压传动的组成与能量传递",
+          "summary": "能说出动力元件、执行元件、控制元件与辅助元件的作用，判断系统工作时压力与流量的传递关系。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 5,
+          "minutes": 25,
+          "prereqs": []
+        },
+        {
+          "chapter": "第1章 液压传动的工作原理与组成",
+          "title": "液压系统的压力形成原理",
+          "summary": "能说明压力取决于负载、速度取决于流量的道理，判断负载变化时的压力变化与溢流阀的动作过程。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 6,
+          "minutes": 50,
+          "prereqs": [
+            "液压传动的组成与能量传递"
+          ]
+        },
+        {
+          "chapter": "第2章 液压油与流体力学基础",
+          "title": "液体的黏度与压力温度关系",
+          "summary": "能说明黏度的物理意义与牌号含义，判断温度升高对黏度与泄漏量的影响，据此选择合适的油液。",
+          "importance": 2,
+          "difficulty": 1,
+          "weight": 5,
+          "minutes": 30,
+          "prereqs": []
+        },
+        {
+          "chapter": "第2章 液压油与流体力学基础",
+          "title": "连续性方程与伯努利方程",
+          "summary": "能写出两个方程并用于分析管径变化处的流速与压力，判断存在能量损失时的修正方法与适用前提。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 8,
+          "minutes": 65,
+          "prereqs": [
+            "液体的黏度与压力温度关系"
+          ]
+        },
+        {
+          "chapter": "第2章 液压油与流体力学基础",
+          "title": "管路压力损失的两种形式",
+          "summary": "能区分沿程损失与局部损失，判断层流与紊流的判别依据，说明管径与流速对压力损失的影响。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5,
+          "minutes": 45,
+          "prereqs": [
+            "连续性方程与伯努利方程"
+          ]
+        },
+        {
+          "chapter": "第3章 液压泵与液压马达",
+          "title": "齿轮泵的困油与径向力问题",
+          "summary": "能说明困油现象产生的原因与卸荷措施，判断径向力不平衡的后果及改善结构的常用方法。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 8,
+          "minutes": 80,
+          "prereqs": []
+        },
+        {
+          "chapter": "第3章 液压泵与液压马达",
+          "title": "叶片泵与柱塞泵的结构特点",
+          "summary": "能比较双作用叶片泵与柱塞泵的流量特性，判断各自适用的压力等级与变量调节方式，说明结构差别。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5,
+          "minutes": 50,
+          "prereqs": [
+            "齿轮泵的困油与径向力问题"
+          ]
+        },
+        {
+          "chapter": "第4章 液压缸",
+          "title": "液压缸的推力与速度计算",
+          "summary": "能由缸径、活塞杆直径与流量计算推力和速度，判断差动连接时的速度变化，说明机械效率的影响。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 6,
+          "minutes": 50,
+          "prereqs": [
+            "液压系统的压力形成原理"
+          ]
+        },
+        {
+          "chapter": "第4章 液压缸",
+          "title": "液压缸的缓冲与排气结构",
+          "summary": "能说明缓冲装置减小液压冲击的原理，判断排气塞的安装位置，解释液压缸低速爬行现象的成因。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 4,
+          "minutes": 20,
+          "prereqs": [
+            "液压缸的推力与速度计算"
+          ]
+        },
+        {
+          "chapter": "第5章 液压控制阀",
+          "title": "溢流阀与减压阀的功能区别",
+          "summary": "能比较两种阀的进出口压力控制方式与常态位置，判断回路中应选用哪一种阀实现稳压或限压。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 6,
+          "minutes": 45,
+          "prereqs": []
+        },
+        {
+          "chapter": "第5章 液压控制阀",
+          "title": "节流阀与调速阀的流量特性",
+          "summary": "能画出流量与压差的关系曲线，判断负载变化时速度的稳定性，说明调速阀保持流量恒定的原因。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 8,
+          "minutes": 70,
+          "prereqs": [
+            "溢流阀与减压阀的功能区别"
+          ]
+        },
+        {
+          "chapter": "第5章 液压控制阀",
+          "title": "换向阀的中位机能判别",
+          "summary": "能由图形符号判断中位时各油口的通断关系，结合实际回路选择合适的中位机能并说明卸荷与锁紧作用。",
+          "importance": 2,
+          "difficulty": 1,
+          "weight": 5,
+          "minutes": 25,
+          "prereqs": []
+        },
+        {
+          "chapter": "第6章 液压辅件与管路",
+          "title": "蓄能器的功用与容量选择",
+          "summary": "能说明蓄能器储能、保压与吸收脉动的用途，判断其安装位置与充气压力的选择原则及注意事项。",
+          "importance": 1,
+          "difficulty": 2,
+          "weight": 5,
+          "minutes": 45,
+          "prereqs": []
+        },
+        {
+          "chapter": "第7章 液压基本回路",
+          "title": "调速回路的三种形式对比",
+          "summary": "能比较进油节流、回油节流与旁路节流的低速稳定性与承载能力，判断各回路适用于什么工况。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 8,
+          "minutes": 75,
+          "prereqs": [
+            "节流阀与调速阀的流量特性"
+          ]
+        },
+        {
+          "chapter": "第7章 液压基本回路",
+          "title": "压力控制回路与平衡回路",
+          "summary": "能分析调压、减压、卸荷与平衡回路的工作过程，判断回路中各阀的调定压力关系与动作顺序。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 6,
+          "minutes": 50,
+          "prereqs": [
+            "溢流阀与减压阀的功能区别"
+          ]
+        },
+        {
+          "chapter": "第8章 典型液压系统分析",
+          "title": "典型液压系统图的阅读步骤",
+          "summary": "能按执行元件划分支路并写出油路走向，判断各阀在动作循环中的作用，说明系统实现的连锁要求。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 5,
+          "minutes": 60,
+          "prereqs": [
+            "调速回路的三种形式对比"
+          ]
+        },
+        {
+          "chapter": "第9章 气压传动系统",
+          "title": "气动系统的组成与气源装置",
+          "summary": "能说出气源、净化、控制与执行部分的组成，判断三联件中各元件的作用与安装顺序及压力设定。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 5,
+          "minutes": 25,
+          "prereqs": []
+        }
+      ]
+    }
+  ]
+}

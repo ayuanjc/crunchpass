@@ -1,0 +1,929 @@
+{
+  "college": "大数据学院",
+  "major": "数据科学与大数据技术",
+  "batch": 2,
+  "courses": [
+    {
+      "name": "数据分析可视化",
+      "points": [
+        {
+          "chapter": "第1章 数据分析与可视化概述",
+          "title": "数据分析的基本流程",
+          "summary": "能按明确问题、获取数据、清洗、分析、可视化的顺序描述流程，并判断某一步缺失会让结论出现何种偏差。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 3.3,
+          "minutes": 25,
+          "prereqs": []
+        },
+        {
+          "chapter": "第1章 数据分析与可视化概述",
+          "title": "数据类型与度量尺度",
+          "summary": "能判断字段属于定类、定序、定距还是定比尺度，说明不同尺度分别允许使用哪些统计量与图表。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 4.2,
+          "minutes": 40,
+          "prereqs": []
+        },
+        {
+          "chapter": "第2章 数据获取与数据清洗",
+          "title": "数据缺失与异常值的识别",
+          "summary": "能统计各字段缺失比例并判断缺失机制，用箱线图与三倍标准差法标出异常值并说明可选的处理方式。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5.6,
+          "minutes": 45,
+          "prereqs": []
+        },
+        {
+          "chapter": "第2章 数据获取与数据清洗",
+          "title": "重复值与噪声数据的清洗",
+          "summary": "能按主键或全字段比对识别重复记录，用分组聚合与规则替换处理格式不一致与录入噪声并说明保留依据。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 4.7,
+          "minutes": 40,
+          "prereqs": [
+            "数据缺失与异常值的识别"
+          ]
+        },
+        {
+          "chapter": "第3章 数据变换与特征构造",
+          "title": "数据规范化与标准化",
+          "summary": "能写出最小最大规范化与零均值标准化的公式，说明量纲消除后对距离类分析与聚类结果的直接影响。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 5.6,
+          "minutes": 50,
+          "prereqs": []
+        },
+        {
+          "chapter": "第3章 数据变换与特征构造",
+          "title": "分箱与离散化处理",
+          "summary": "能按等宽与等频两种策略把连续变量分成区间，说明分箱对异常值稳健性与信息损失之间的取舍。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 4.2,
+          "minutes": 30,
+          "prereqs": [
+            "数据规范化与标准化"
+          ]
+        },
+        {
+          "chapter": "第3章 数据变换与特征构造",
+          "title": "类别变量的编码方式",
+          "summary": "能对类别字段做独热编码与标签编码，判断高基数编码后的维度膨胀与顺序误导，并说明替代做法。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 4.7,
+          "minutes": 40,
+          "prereqs": [
+            "数据类型与度量尺度"
+          ]
+        },
+        {
+          "chapter": "第4章 描述性统计与探索性分析",
+          "title": "集中趋势与离散程度的度量",
+          "summary": "能算出均值、中位数与众数并比较其稳健性，用方差、标准差与四分位距说明数据的离散情况。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 5.6,
+          "minutes": 50,
+          "prereqs": []
+        },
+        {
+          "chapter": "第4章 描述性统计与探索性分析",
+          "title": "分布形态与相关分析",
+          "summary": "能由偏度与峰度判断分布对称与尖峭程度，用散点图与相关系数判断两变量的相关方向与强度。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 6.1,
+          "minutes": 60,
+          "prereqs": [
+            "集中趋势与离散程度的度量"
+          ]
+        },
+        {
+          "chapter": "第4章 描述性统计与探索性分析",
+          "title": "分组聚合与透视分析",
+          "summary": "能按维度分组计算计数、求和与均值，用透视表交叉汇总，并判断分组结论整体反转现象出现的条件。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 5.6,
+          "minutes": 55,
+          "prereqs": [
+            "集中趋势与离散程度的度量"
+          ]
+        },
+        {
+          "chapter": "第5章 统计图表的类型与选择",
+          "title": "折线图与柱状图的适用场景",
+          "summary": "能按时间趋势与类别比较的需求选择折线或柱状图，判断纵轴不从零起始对读者结论造成的误导。",
+          "importance": 3,
+          "difficulty": 1,
+          "weight": 5.2,
+          "minutes": 35,
+          "prereqs": []
+        },
+        {
+          "chapter": "第5章 统计图表的类型与选择",
+          "title": "散点图与气泡图的信息编码",
+          "summary": "能用位置、大小与颜色三个通道编码三个变量，说明通道可辨性差异与过度编码造成的信息过载。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 4.7,
+          "minutes": 40,
+          "prereqs": [
+            "折线图与柱状图的适用场景"
+          ]
+        },
+        {
+          "chapter": "第5章 统计图表的类型与选择",
+          "title": "直方图与核密度图的分布展示",
+          "summary": "能选择合适组距画直方图并判断分布偏态，说明核密度估计中带宽过大过小分别带来的平滑与毛刺。",
+          "importance": 1,
+          "difficulty": 2,
+          "weight": 4.7,
+          "minutes": 40,
+          "prereqs": [
+            "折线图与柱状图的适用场景"
+          ]
+        },
+        {
+          "chapter": "第5章 统计图表的类型与选择",
+          "title": "箱线图与分位数解读",
+          "summary": "能由四分位数画出箱线图并读出中位数与离群点，比较不同分组的分布差异而不被极端值误导。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 5.2,
+          "minutes": 45,
+          "prereqs": [
+            "集中趋势与离散程度的度量"
+          ]
+        },
+        {
+          "chapter": "第6章 可视化工具与绘图实现",
+          "title": "绘图库的图形语法层次",
+          "summary": "能按数据、映射、几何对象、统计变换与坐标系分层描述一张图，判断同一数据换几何对象后的效果。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5.2,
+          "minutes": 45,
+          "prereqs": []
+        },
+        {
+          "chapter": "第6章 可视化工具与绘图实现",
+          "title": "配色方案与色觉友好",
+          "summary": "能区分连续型与分类型变量的取色方式，判断彩虹色阶在定量比较中的误导并选出色觉友好的方案。",
+          "importance": 2,
+          "difficulty": 1,
+          "weight": 4.7,
+          "minutes": 30,
+          "prereqs": [
+            "绘图库的图形语法层次"
+          ]
+        },
+        {
+          "chapter": "第7章 交互式可视化与仪表板",
+          "title": "交互式图表的下钻与联动",
+          "summary": "能设计筛选、下钻与联动的交互路径，说明交互图在探索阶段替代静态图的理由与响应性能代价。",
+          "importance": 2,
+          "difficulty": 3,
+          "weight": 5.2,
+          "minutes": 55,
+          "prereqs": [
+            "配色方案与色觉友好"
+          ]
+        },
+        {
+          "chapter": "第7章 交互式可视化与仪表板",
+          "title": "仪表板布局与指标卡片",
+          "summary": "能按总览到明细的层次排布仪表板，选出核心指标做成卡片，判断信息密度过高时的阅读顺序问题。",
+          "importance": 2,
+          "difficulty": 3,
+          "weight": 5.2,
+          "minutes": 55,
+          "prereqs": [
+            "交互式图表的下钻与联动"
+          ]
+        },
+        {
+          "chapter": "第8章 可视化设计原则与叙事",
+          "title": "图表选择与误导性设计辨识",
+          "summary": "能针对比较、分布、构成与关系四类任务选图，识别截断纵轴、双轴缩放与三维饼图造成的误读。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 5.6,
+          "minutes": 55,
+          "prereqs": [
+            "折线图与柱状图的适用场景"
+          ]
+        },
+        {
+          "chapter": "第8章 可视化设计原则与叙事",
+          "title": "可视化叙事与结论表达",
+          "summary": "能为一张图写出点明结论的标题与注释，用标注引导读者关注关键区间，避免只描述图形外观。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 4.7,
+          "minutes": 45,
+          "prereqs": [
+            "图表选择与误导性设计辨识"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "开源大数据",
+      "points": [
+        {
+          "chapter": "第1章 大数据技术概览",
+          "title": "大数据的分层技术栈",
+          "summary": "能按存储、计算、资源管理与应用四层归位常见组件，判断某组件在数据链路中承担的具体角色。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 3.3,
+          "minutes": 25,
+          "prereqs": []
+        },
+        {
+          "chapter": "第1章 大数据技术概览",
+          "title": "集群部署模式与守护进程",
+          "summary": "能区分单机、伪分布式与完全分布式部署的差别，说明各守护进程在节点上的分布与启动先后顺序。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 4.2,
+          "minutes": 30,
+          "prereqs": [
+            "大数据的分层技术栈"
+          ]
+        },
+        {
+          "chapter": "第2章 分布式文件系统HDFS",
+          "title": "HDFS的体系结构与副本机制",
+          "summary": "能说明名称节点与数据节点的分工，写出文件分块与多副本放置策略并判断单点故障的影响范围。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 6.1,
+          "minutes": 50,
+          "prereqs": []
+        },
+        {
+          "chapter": "第2章 分布式文件系统HDFS",
+          "title": "HDFS的读写流程",
+          "summary": "能按客户端请求逐段写出写入流水线与读取就近选择的过程，说明确认机制与故障重试发生在哪一步。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 6.6,
+          "minutes": 65,
+          "prereqs": [
+            "HDFS的体系结构与副本机制"
+          ]
+        },
+        {
+          "chapter": "第2章 分布式文件系统HDFS",
+          "title": "HDFS的命令行操作",
+          "summary": "能用命令行完成上传下载、查看目录、修改副本数与权限，判断本地文件系统与分布式路径的区别。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 4.7,
+          "minutes": 30,
+          "prereqs": [
+            "HDFS的体系结构与副本机制"
+          ]
+        },
+        {
+          "chapter": "第3章 分布式计算模型MapReduce",
+          "title": "MapReduce的编程模型",
+          "summary": "能写出映射与归约两个阶段的输入输出键值对类型，说明一个作业从分片到输出文件的完整数据流。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 6.1,
+          "minutes": 50,
+          "prereqs": []
+        },
+        {
+          "chapter": "第3章 分布式计算模型MapReduce",
+          "title": "Shuffle与分区排序机制",
+          "summary": "能描述溢写、合并、拉取与归并的排序过程，说明分区函数与合并器对网络传输量的影响。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 6.6,
+          "minutes": 65,
+          "prereqs": [
+            "MapReduce的编程模型"
+          ]
+        },
+        {
+          "chapter": "第3章 分布式计算模型MapReduce",
+          "title": "MapReduce作业的调优手段",
+          "summary": "能根据数据倾斜与小文件现象选择调整分片大小、加合并器或改分区键的措施并说明各自的代价。",
+          "importance": 2,
+          "difficulty": 3,
+          "weight": 5.2,
+          "minutes": 55,
+          "prereqs": [
+            "Shuffle与分区排序机制"
+          ]
+        },
+        {
+          "chapter": "第4章 资源管理与调度YARN",
+          "title": "YARN的组件与作业提交流程",
+          "summary": "能说明资源管理器、节点管理器与容器的作用，按序写出应用从提交到分配容器执行的调度步骤。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 5.6,
+          "minutes": 50,
+          "prereqs": []
+        },
+        {
+          "chapter": "第4章 资源管理与调度YARN",
+          "title": "YARN的调度器类型",
+          "summary": "能比较容量调度器与公平调度器在队列资源分配上的差别，判断多队列场景下作业排队等待的原因。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 4.2,
+          "minutes": 40,
+          "prereqs": [
+            "YARN的组件与作业提交流程"
+          ]
+        },
+        {
+          "chapter": "第5章 数据仓库Hive",
+          "title": "Hive的架构与内外表",
+          "summary": "能说明内部表与外部表在数据位置和删除行为上的差别，解释元数据服务在查询解析与执行中的作用。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5.6,
+          "minutes": 45,
+          "prereqs": []
+        },
+        {
+          "chapter": "第5章 数据仓库Hive",
+          "title": "Hive的分区与分桶表",
+          "summary": "能按业务字段建分区表并写出触发分区裁剪的查询条件，说明分桶对连接与抽样查询带来的加速。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 5.6,
+          "minutes": 55,
+          "prereqs": [
+            "Hive的架构与内外表"
+          ]
+        },
+        {
+          "chapter": "第5章 数据仓库Hive",
+          "title": "HiveQL的聚合与连接查询",
+          "summary": "能写出分组聚合、多表连接与窗口函数的语句，判断连接键类型不一致或空值导致的丢行问题。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 4.7,
+          "minutes": 45,
+          "prereqs": [
+            "Hive的架构与内外表"
+          ]
+        },
+        {
+          "chapter": "第6章 列式数据库HBase",
+          "title": "HBase的数据模型",
+          "summary": "能说明行键、列族、时间戳与单元格的组织方式，判断列族数量与行键设计对读写性能的影响。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 4.7,
+          "minutes": 45,
+          "prereqs": []
+        },
+        {
+          "chapter": "第6章 列式数据库HBase",
+          "title": "HBase的读写路径与Region切分",
+          "summary": "能描述写入先落内存再刷盘与读取经定位到分区服务器的路径，说明行键单调递增造成写入热点的成因。",
+          "importance": 2,
+          "difficulty": 3,
+          "weight": 5.2,
+          "minutes": 55,
+          "prereqs": [
+            "HBase的数据模型"
+          ]
+        },
+        {
+          "chapter": "第7章 内存计算框架Spark",
+          "title": "Spark的运行架构与弹性数据集",
+          "summary": "能说明驱动器、执行器与集群管理器的关系，写出弹性数据集的不可变分区特性与血缘在容错中的作用。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 6.1,
+          "minutes": 50,
+          "prereqs": []
+        },
+        {
+          "chapter": "第7章 内存计算框架Spark",
+          "title": "转换算子与行动算子的区别",
+          "summary": "能区分惰性转换与触发计算的行动算子，判断窄依赖与宽依赖在是否产生跨节点数据传输上的差别。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 5.6,
+          "minutes": 50,
+          "prereqs": [
+            "Spark的运行架构与弹性数据集"
+          ]
+        },
+        {
+          "chapter": "第7章 内存计算框架Spark",
+          "title": "缓存机制与广播变量",
+          "summary": "能按复用次数选择缓存级别，说明广播变量避免大表重复传输的原理以及持久化级别选择的权衡。",
+          "importance": 2,
+          "difficulty": 3,
+          "weight": 4.7,
+          "minutes": 55,
+          "prereqs": [
+            "转换算子与行动算子的区别"
+          ]
+        },
+        {
+          "chapter": "第8章 流式处理与生态组件",
+          "title": "结构化流的水位线与状态",
+          "summary": "能说明流处理的微批执行方式，用水位线处理乱序数据并判断有状态聚合的结果输出时机与延迟代价。",
+          "importance": 2,
+          "difficulty": 3,
+          "weight": 5.2,
+          "minutes": 55,
+          "prereqs": [
+            "转换算子与行动算子的区别"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "机器学习",
+      "points": [
+        {
+          "chapter": "第1章 机器学习概述",
+          "title": "监督学习与无监督学习的区别",
+          "summary": "能按是否有标签区分学习范式，判断给定任务属于分类、回归还是聚类并说明评价方式为何不同。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 3.3,
+          "minutes": 25,
+          "prereqs": []
+        },
+        {
+          "chapter": "第1章 机器学习概述",
+          "title": "经验风险与泛化误差",
+          "summary": "能说明训练误差与泛化误差的差距来源，判断模型处于欠拟合还是过拟合并指出对应的改进方向。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5.7,
+          "minutes": 50,
+          "prereqs": []
+        },
+        {
+          "chapter": "第2章 线性模型",
+          "title": "线性回归的最小二乘解",
+          "summary": "能写出平方损失并对参数求导得到闭式解，说明特征共线性导致解不稳定时应改用何种处理办法。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 6.2,
+          "minutes": 60,
+          "prereqs": []
+        },
+        {
+          "chapter": "第2章 线性模型",
+          "title": "逻辑回归与概率映射",
+          "summary": "能把线性输出经压缩函数映射为概率，写出对数损失并判断阈值调整对查准率与查全率的影响。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 5.7,
+          "minutes": 50,
+          "prereqs": [
+            "线性回归的最小二乘解"
+          ]
+        },
+        {
+          "chapter": "第2章 线性模型",
+          "title": "梯度下降与学习率选择",
+          "summary": "能写出批量与随机梯度下降的参数更新式，说明学习率过大会发散而过小收敛缓慢的判断依据。",
+          "importance": 2,
+          "difficulty": 3,
+          "weight": 5.7,
+          "minutes": 55,
+          "prereqs": [
+            "线性回归的最小二乘解"
+          ]
+        },
+        {
+          "chapter": "第3章 决策树与集成学习",
+          "title": "决策树的信息增益与划分",
+          "summary": "能算出熵与信息增益并选出划分属性，比较信息增益率与基尼指数在选择偏好上的差别与适用条件。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 6.2,
+          "minutes": 65,
+          "prereqs": []
+        },
+        {
+          "chapter": "第3章 决策树与集成学习",
+          "title": "决策树的剪枝与过拟合",
+          "summary": "能区分预剪枝与后剪枝的时机，用验证集误差判断剪枝后泛化能力是提升还是下降，并说明其代价。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 4.7,
+          "minutes": 50,
+          "prereqs": [
+            "决策树的信息增益与划分"
+          ]
+        },
+        {
+          "chapter": "第3章 决策树与集成学习",
+          "title": "随机森林与自助聚合",
+          "summary": "能说明自助采样与随机特征子集如何降低方差，判断基学习器之间的相关性对集成效果的影响。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5.7,
+          "minutes": 50,
+          "prereqs": [
+            "决策树的信息增益与划分"
+          ]
+        },
+        {
+          "chapter": "第3章 决策树与集成学习",
+          "title": "提升树与残差拟合",
+          "summary": "能按残差拟合的思路写出提升树的迭代过程，说明学习率与树数量之间此消彼长的权衡关系。",
+          "importance": 2,
+          "difficulty": 3,
+          "weight": 5.2,
+          "minutes": 55,
+          "prereqs": [
+            "随机森林与自助聚合"
+          ]
+        },
+        {
+          "chapter": "第4章 支持向量机",
+          "title": "支持向量机的最大间隔",
+          "summary": "能写出间隔与约束条件，说明支持向量决定分类面的原因并判断间隔大小与泛化能力的关系。",
+          "importance": 2,
+          "difficulty": 3,
+          "weight": 5.2,
+          "minutes": 60,
+          "prereqs": []
+        },
+        {
+          "chapter": "第4章 支持向量机",
+          "title": "核函数与软间隔的取舍",
+          "summary": "能说明核函数把样本映射到高维空间的作用，判断线性不可分时用软间隔与核技巧各自付出的代价。",
+          "importance": 1,
+          "difficulty": 2,
+          "weight": 4.7,
+          "minutes": 55,
+          "prereqs": [
+            "支持向量机的最大间隔"
+          ]
+        },
+        {
+          "chapter": "第5章 贝叶斯分类",
+          "title": "朴素贝叶斯的条件独立假设",
+          "summary": "能写出后验概率的连乘形式并取对数计算，说明属性条件独立假设不成立时概率估计出现的偏差。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 5.7,
+          "minutes": 50,
+          "prereqs": []
+        },
+        {
+          "chapter": "第6章 聚类与降维",
+          "title": "K均值聚类的迭代过程",
+          "summary": "能写出分配样本与更新中心的迭代步骤，说明初值敏感、需预先指定簇数以及对球形簇的偏好。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 5.7,
+          "minutes": 60,
+          "prereqs": []
+        },
+        {
+          "chapter": "第6章 聚类与降维",
+          "title": "层次聚类与距离度量",
+          "summary": "能按最短距离与最长距离画出聚类树并切出簇，说明不同距离度量对合并顺序与结果的影响。",
+          "importance": 1,
+          "difficulty": 2,
+          "weight": 4.3,
+          "minutes": 40,
+          "prereqs": [
+            "K均值聚类的迭代过程"
+          ]
+        },
+        {
+          "chapter": "第6章 聚类与降维",
+          "title": "主成分分析与方差贡献",
+          "summary": "能对中心化数据求协方差矩阵特征值，按累计方差贡献率选主成分个数并说明降维带来的信息损失。",
+          "importance": 2,
+          "difficulty": 3,
+          "weight": 5.2,
+          "minutes": 55,
+          "prereqs": []
+        },
+        {
+          "chapter": "第7章 模型评估与选择",
+          "title": "交叉验证与数据划分",
+          "summary": "能写出k折交叉验证的划分与轮换训练过程，说明留出法与交叉验证在小样本下的取舍与偏差来源。",
+          "importance": 3,
+          "difficulty": 1,
+          "weight": 5.2,
+          "minutes": 40,
+          "prereqs": []
+        },
+        {
+          "chapter": "第7章 模型评估与选择",
+          "title": "查准率查全率与F1值",
+          "summary": "能由混淆矩阵算出查准率、查全率与F1，说明类别不平衡时准确率失效而需看P-R曲线的理由。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 5.7,
+          "minutes": 50,
+          "prereqs": [
+            "交叉验证与数据划分"
+          ]
+        },
+        {
+          "chapter": "第7章 模型评估与选择",
+          "title": "ROC曲线与AUC",
+          "summary": "能按阈值移动画出ROC曲线并读出AUC含义，说明正负样本极不平衡时该曲线为何会高估模型效果。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 4.7,
+          "minutes": 50,
+          "prereqs": [
+            "查准率查全率与F1值"
+          ]
+        },
+        {
+          "chapter": "第8章 特征工程与正则化",
+          "title": "L1与L2正则化的作用",
+          "summary": "能写出带惩罚项的损失函数，说明L1产生稀疏解而L2收缩参数的原因以及正则强度的调节方式。",
+          "importance": 2,
+          "difficulty": 3,
+          "weight": 5.2,
+          "minutes": 55,
+          "prereqs": [
+            "经验风险与泛化误差"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "深度学习",
+      "points": [
+        {
+          "chapter": "第1章 深度学习基础",
+          "title": "神经元模型与激活函数",
+          "summary": "能写出加权求和加偏置再经激活的输出式，比较两类常用激活函数在梯度消失与稀疏性上的差别。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 5.1,
+          "minutes": 45,
+          "prereqs": []
+        },
+        {
+          "chapter": "第1章 深度学习基础",
+          "title": "多层网络与非线性表达",
+          "summary": "能说明隐藏层如何组合出非线性决策边界，判断加深网络与加宽网络在表达能力和参数量上的差异。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 3.8,
+          "minutes": 40,
+          "prereqs": [
+            "神经元模型与激活函数"
+          ]
+        },
+        {
+          "chapter": "第2章 前向传播与反向传播",
+          "title": "前向传播的张量维度推演",
+          "summary": "能按批量、特征数与隐藏单元数写出每层输出形状，判断矩阵乘法维度不匹配时的错误来源。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 4.7,
+          "minutes": 45,
+          "prereqs": []
+        },
+        {
+          "chapter": "第2章 前向传播与反向传播",
+          "title": "损失函数与交叉熵",
+          "summary": "能写出均方误差与交叉熵损失，说明分类任务用交叉熵时梯度更稳定的原因并处理标签平滑。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5.1,
+          "minutes": 45,
+          "prereqs": [
+            "前向传播的张量维度推演"
+          ]
+        },
+        {
+          "chapter": "第2章 前向传播与反向传播",
+          "title": "反向传播的链式求导",
+          "summary": "能对两层网络逐层写出误差项与参数梯度，说明梯度在深网络中随层数衰减的推导依据与前提条件。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 5.6,
+          "minutes": 70,
+          "prereqs": [
+            "损失函数与交叉熵"
+          ]
+        },
+        {
+          "chapter": "第3章 优化算法与训练技巧",
+          "title": "梯度消失与梯度爆炸的成因",
+          "summary": "能从激活函数导数与权重连乘判断梯度量级，说出初始化、归一化与残差连接各自缓解的机制。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 5.1,
+          "minutes": 55,
+          "prereqs": [
+            "反向传播的链式求导"
+          ]
+        },
+        {
+          "chapter": "第3章 优化算法与训练技巧",
+          "title": "批归一化与层归一化",
+          "summary": "能写出按批统计均值方差再缩放的变换，说明训练与推理阶段统计量来源不同及对收敛的加速作用。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 4.7,
+          "minutes": 50,
+          "prereqs": [
+            "梯度消失与梯度爆炸的成因"
+          ]
+        },
+        {
+          "chapter": "第3章 优化算法与训练技巧",
+          "title": "Adam优化器的更新规则",
+          "summary": "能写出一阶与二阶矩估计及偏差修正的更新式，说明自适应学习率在稀疏梯度上的优势与局限。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5.1,
+          "minutes": 50,
+          "prereqs": [
+            "反向传播的链式求导"
+          ]
+        },
+        {
+          "chapter": "第3章 优化算法与训练技巧",
+          "title": "Dropout与权重衰减",
+          "summary": "能说明训练时随机置零与推理时缩放的做法，判断正则强度过大导致欠拟合而需要通过验证集调整。",
+          "importance": 1,
+          "difficulty": 2,
+          "weight": 4.3,
+          "minutes": 40,
+          "prereqs": [
+            "损失函数与交叉熵"
+          ]
+        },
+        {
+          "chapter": "第4章 卷积神经网络",
+          "title": "卷积运算与感受野",
+          "summary": "能按卷积核大小、步长与填充算出输出尺寸，逐层推出感受野大小并说明权值共享对参数量的影响。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 5.5,
+          "minutes": 60,
+          "prereqs": []
+        },
+        {
+          "chapter": "第4章 卷积神经网络",
+          "title": "池化层与特征图变化",
+          "summary": "能算出最大池化与平均池化后的特征图尺寸，说明池化带来的平移不变性与空间信息丢失。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 4.3,
+          "minutes": 40,
+          "prereqs": [
+            "卷积运算与感受野"
+          ]
+        },
+        {
+          "chapter": "第4章 卷积神经网络",
+          "title": "经典卷积网络的堆叠结构",
+          "summary": "能说出典型网络的卷积堆叠、下采样与残差支路设计，判断深层网络为何需要跳跃连接才能训练。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 4.7,
+          "minutes": 55,
+          "prereqs": [
+            "卷积运算与感受野"
+          ]
+        },
+        {
+          "chapter": "第4章 卷积神经网络",
+          "title": "目标检测的锚框与位置回归",
+          "summary": "能说明锚框与真实框的交并比计算，写出分类分支与位置回归分支联合损失的构成与各自作用。",
+          "importance": 1,
+          "difficulty": 2,
+          "weight": 4.3,
+          "minutes": 55,
+          "prereqs": [
+            "经典卷积网络的堆叠结构"
+          ]
+        },
+        {
+          "chapter": "第5章 循环神经网络与序列建模",
+          "title": "循环网络的状态传递",
+          "summary": "能写出隐状态按时间步递推的公式，说明参数在时间上共享带来的长序列建模能力与训练困难。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 4.7,
+          "minutes": 55,
+          "prereqs": []
+        },
+        {
+          "chapter": "第5章 循环神经网络与序列建模",
+          "title": "长短期记忆网络的门控",
+          "summary": "能说明遗忘门、输入门与输出门各自控制的信息流，判断门控如何缓解长程依赖中的梯度衰减。",
+          "importance": 2,
+          "difficulty": 3,
+          "weight": 4.3,
+          "minutes": 55,
+          "prereqs": [
+            "循环网络的状态传递"
+          ]
+        },
+        {
+          "chapter": "第6章 注意力机制与Transformer",
+          "title": "注意力机制与加权求和",
+          "summary": "能由查询与键算相似度并经归一化得到权重，对值加权求和，说明注意力相对固定权重的优势。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 5.1,
+          "minutes": 55,
+          "prereqs": [
+            "循环网络的状态传递"
+          ]
+        },
+        {
+          "chapter": "第6章 注意力机制与Transformer",
+          "title": "自注意力与位置编码",
+          "summary": "能写出缩放点积注意力的计算步骤与复杂度，说明为何需要位置编码弥补并行计算丢失的顺序信息。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 5.1,
+          "minutes": 55,
+          "prereqs": [
+            "注意力机制与加权求和"
+          ]
+        },
+        {
+          "chapter": "第6章 注意力机制与Transformer",
+          "title": "Transformer的编码层结构",
+          "summary": "能按多头注意力、残差连接与前馈网络的顺序描述一个编码层，说明层归一化放置位置的影响。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 4.7,
+          "minutes": 50,
+          "prereqs": [
+            "自注意力与位置编码"
+          ]
+        },
+        {
+          "chapter": "第7章 生成模型",
+          "title": "自编码器与变分自编码器",
+          "summary": "能说明编码解码的重构目标，比较普通自编码器与变分模型在隐空间连续性和采样能力上的差别。",
+          "importance": 1,
+          "difficulty": 3,
+          "weight": 4.3,
+          "minutes": 55,
+          "prereqs": []
+        },
+        {
+          "chapter": "第7章 生成模型",
+          "title": "生成对抗网络的博弈训练",
+          "summary": "能写出生成器与判别器的交替优化目标，说明训练中模式崩塌与判别器过强分别导致的现象。",
+          "importance": 2,
+          "difficulty": 3,
+          "weight": 4.3,
+          "minutes": 55,
+          "prereqs": [
+            "自编码器与变分自编码器"
+          ]
+        },
+        {
+          "chapter": "第8章 框架与部署",
+          "title": "深度学习框架的计算图",
+          "summary": "能区分静态图与动态图的构建时机，说明自动求导依赖计算图记录运算过程的基本原理与相应代价。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 2.6,
+          "minutes": 25,
+          "prereqs": []
+        },
+        {
+          "chapter": "第8章 框架与部署",
+          "title": "模型训练与推理部署",
+          "summary": "能说出训练脚本到导出模型再到服务化推理的流程，判断显存不足与推理延迟偏高各自的调整方向。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 2.6,
+          "minutes": 30,
+          "prereqs": [
+            "深度学习框架的计算图"
+          ]
+        }
+      ]
+    }
+  ]
+}

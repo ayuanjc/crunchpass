@@ -1,0 +1,746 @@
+{
+  "college": "建筑与城乡规划学院",
+  "major": "城乡规划",
+  "batch": 3,
+  "courses": [
+    {
+      "name": "乡村振兴与规划",
+      "points": [
+        {
+          "chapter": "第1章 乡村振兴战略与政策",
+          "title": "乡村振兴总要求内涵",
+          "summary": "能解释产业兴旺、生态宜居、乡风文明、治理有效、生活富裕的总要求，判断各项要求之间的支撑关系，说明阶段性目标。",
+          "importance": 3,
+          "difficulty": 1,
+          "weight": 8.4,
+          "minutes": 24,
+          "prereqs": []
+        },
+        {
+          "chapter": "第1章 乡村振兴战略与政策",
+          "title": "乡村与城市空间特征差别",
+          "summary": "能对比乡村在密度、尺度、用地构成上的特征差异，判断乡村空间演化的影响因素，说明规划手法的差别。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 2.8,
+          "minutes": 28,
+          "prereqs": []
+        },
+        {
+          "chapter": "第1章 乡村振兴战略与政策",
+          "title": "乡村规划政策工具",
+          "summary": "能列举宅基地管理、设施农用地、点状供地等政策工具，判断各类工具的适用对象与约束条件，说明政策组合的用法。",
+          "importance": 3,
+          "difficulty": 1,
+          "weight": 8.4,
+          "minutes": 32,
+          "prereqs": [
+            "乡村振兴总要求内涵"
+          ]
+        },
+        {
+          "chapter": "第2章 村庄分类与人口趋势",
+          "title": "村庄分类与布局引导",
+          "summary": "能按集聚提升、城郊融合、特色保护、搬迁撤并分类村庄，判断各类村庄的规划引导重点，说明分类结果的动态调整。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 6.8,
+          "minutes": 42,
+          "prereqs": []
+        },
+        {
+          "chapter": "第2章 村庄分类与人口趋势",
+          "title": "乡村人口流动与空心化",
+          "summary": "能分析乡村人口外流与老龄化的成因，判断空心化对设施配置与用地布局的影响，说明应对策略的适用条件。",
+          "importance": 1,
+          "difficulty": 2,
+          "weight": 3.4,
+          "minutes": 48,
+          "prereqs": [
+            "村庄分类与布局引导"
+          ]
+        },
+        {
+          "chapter": "第3章 乡村产业与农业空间",
+          "title": "乡村产业结构与融合",
+          "summary": "能识别种植、养殖、加工、文旅的产业构成，判断一二三产融合的空间需求，说明产业项目选址的基本要求。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 6.8,
+          "minutes": 54,
+          "prereqs": []
+        },
+        {
+          "chapter": "第3章 乡村产业与农业空间",
+          "title": "农业空间与设施布局",
+          "summary": "能划定农业生产空间并布置农田水利设施，判断设施农用地的选址与规模控制，说明与永久基本农田的避让关系。",
+          "importance": 2,
+          "difficulty": 3,
+          "weight": 7.9,
+          "minutes": 66,
+          "prereqs": [
+            "乡村产业结构与融合"
+          ]
+        },
+        {
+          "chapter": "第4章 村庄规划编制",
+          "title": "村庄规划编制内容",
+          "summary": "能说明村庄规划的目标、用地布局、设施配置与风貌指引内容，判断规划深度与村民使用的匹配关系，说明编制组织方式。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 9.6,
+          "minutes": 48,
+          "prereqs": [
+            "村庄分类与布局引导"
+          ]
+        },
+        {
+          "chapter": "第4章 村庄规划编制",
+          "title": "村庄用地分类与边界划定",
+          "summary": "能按村庄用地分类标注宅基地、公共设施与产业用地，判断村庄建设用地边界的划定口径，说明边界调整的论证要求。",
+          "importance": 2,
+          "difficulty": 3,
+          "weight": 7.9,
+          "minutes": 90,
+          "prereqs": [
+            "村庄规划编制内容"
+          ]
+        },
+        {
+          "chapter": "第5章 人居环境与农房建设",
+          "title": "人居环境整治三大任务",
+          "summary": "能说明垃圾治理、污水治理、厕所革命的任务要求，判断整治标准与运维能力的匹配关系，说明整治时序的安排。",
+          "importance": 3,
+          "difficulty": 1,
+          "weight": 8.4,
+          "minutes": 24,
+          "prereqs": []
+        },
+        {
+          "chapter": "第5章 人居环境与农房建设",
+          "title": "农房建设与风貌管控",
+          "summary": "能提出农房层数、退距与风貌的控制要求，判断新建与改造农房的管理路径，说明风貌引导图集的使用方式。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 6.7,
+          "minutes": 48,
+          "prereqs": [
+            "人居环境整治三大任务"
+          ]
+        },
+        {
+          "chapter": "第5章 人居环境与农房建设",
+          "title": "乡村公共服务与设施配置",
+          "summary": "能按人口与服务半径配置教育、医疗、养老设施，判断设施共建共享与流动服务的适用情形，说明配置标准的调整依据。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 6.7,
+          "minutes": 54,
+          "prereqs": []
+        },
+        {
+          "chapter": "第6章 乡村治理与共同缔造",
+          "title": "乡村治理与村民主体作用",
+          "summary": "能说明村规民约、村民议事在规划实施中的作用，判断村民主体地位与政府引导的边界，说明协商组织的常见形式。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 2.8,
+          "minutes": 24,
+          "prereqs": []
+        },
+        {
+          "chapter": "第6章 乡村治理与共同缔造",
+          "title": "驻村规划师与共同缔造",
+          "summary": "能说明驻村规划师的服务内容与工作方式，判断共同缔造活动中意见征集与方案迭代的组织方法，说明成果确认程序。",
+          "importance": 1,
+          "difficulty": 3,
+          "weight": 3.9,
+          "minutes": 78,
+          "prereqs": [
+            "乡村治理与村民主体作用"
+          ]
+        },
+        {
+          "chapter": "第7章 成果表达与项目落地",
+          "title": "规划成果表达与村民版图则",
+          "summary": "能编制面向管理者的技术图则与面向村民的简明图则，判断两类成果的内容取舍，说明图例与表述的通俗化处理。",
+          "importance": 2,
+          "difficulty": 1,
+          "weight": 5.6,
+          "minutes": 32,
+          "prereqs": [
+            "村庄规划编制内容"
+          ]
+        },
+        {
+          "chapter": "第7章 成果表达与项目落地",
+          "title": "涉农资金与项目落地",
+          "summary": "能对接涉农资金与规划项目库，判断项目排序与资金拼盘的匹配关系，说明项目实施的监督与验收环节。",
+          "importance": 1,
+          "difficulty": 3,
+          "weight": 3.9,
+          "minutes": 66,
+          "prereqs": [
+            "规划成果表达与村民版图则"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "城市道路与交通",
+      "points": [
+        {
+          "chapter": "第1章 交通体系与出行特征",
+          "title": "城市出行方式与结构",
+          "summary": "能说明步行、自行车、公交、小汽车的出行特征，判断出行结构的演变趋势与政策导向，说明方式分担的统计口径。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 2.8,
+          "minutes": 24,
+          "prereqs": []
+        },
+        {
+          "chapter": "第1章 交通体系与出行特征",
+          "title": "交通调查与流量分析",
+          "summary": "能组织居民出行、路段流量与车速调查，判断高峰小时系数的取值依据，说明流量分析图表的判读方法。",
+          "importance": 2,
+          "difficulty": 1,
+          "weight": 5.6,
+          "minutes": 28,
+          "prereqs": [
+            "城市出行方式与结构"
+          ]
+        },
+        {
+          "chapter": "第1章 交通体系与出行特征",
+          "title": "交通需求管理措施",
+          "summary": "能说明拥挤收费、限行、错峰等措施的作用机理，判断措施实施的配套条件与公平性影响，说明效果评估的指标。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 2.8,
+          "minutes": 32,
+          "prereqs": [
+            "城市出行方式与结构"
+          ]
+        },
+        {
+          "chapter": "第2章 道路网规划与竖向衔接",
+          "title": "道路网密度与等级配置",
+          "summary": "能按快速路、主干路、次干路、支路配置路网等级，判断路网密度与街区尺度的匹配关系，说明等级结构失衡的识别。",
+          "importance": 3,
+          "difficulty": 1,
+          "weight": 8.4,
+          "minutes": 24,
+          "prereqs": []
+        },
+        {
+          "chapter": "第2章 道路网规划与竖向衔接",
+          "title": "道路竖向与排水衔接",
+          "summary": "能确定道路纵坡与竖曲线要素，判断路面排水方向与雨水口布置的关系，说明与两侧用地标高的衔接处理。",
+          "importance": 2,
+          "difficulty": 1,
+          "weight": 5.6,
+          "minutes": 28,
+          "prereqs": [
+            "道路网密度与等级配置"
+          ]
+        },
+        {
+          "chapter": "第3章 道路横断面设计",
+          "title": "道路横断面组成与宽度",
+          "summary": "能划分机动车道、非机动车道、人行道与绿化带，判断各组成部分宽度的确定依据，说明断面形式的选择条件。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 9.6,
+          "minutes": 54,
+          "prereqs": []
+        },
+        {
+          "chapter": "第3章 道路横断面设计",
+          "title": "机动车道与车道数确定",
+          "summary": "能按设计通行能力推算车道数，判断车道宽度与设计车速的对应关系，说明拓宽与渠化方案的取舍。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 6.8,
+          "minutes": 42,
+          "prereqs": [
+            "道路横断面组成与宽度"
+          ]
+        },
+        {
+          "chapter": "第3章 道路横断面设计",
+          "title": "非机动车道与人行道设置",
+          "summary": "能确定非机动车道与人行道的最小宽度，判断机非分离与隔离设施的设置要求，说明人行道净空与无障碍处理。",
+          "importance": 2,
+          "difficulty": 1,
+          "weight": 5.6,
+          "minutes": 28,
+          "prereqs": [
+            "道路横断面组成与宽度"
+          ]
+        },
+        {
+          "chapter": "第4章 交叉口与节点设计",
+          "title": "平面交叉口渠化设计",
+          "summary": "能布置进口道展宽、导流岛与转弯车道，判断渠化方案对通行能力与安全的影响，说明信号配时的配合要求。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 10.7,
+          "minutes": 90,
+          "prereqs": []
+        },
+        {
+          "chapter": "第4章 交叉口与节点设计",
+          "title": "立体交叉与出入口控制",
+          "summary": "能判断立交选型与用地条件的关系，说明路段开口间距与出入口接入管理的控制要求，判断开口设置的可行性。",
+          "importance": 1,
+          "difficulty": 3,
+          "weight": 3.9,
+          "minutes": 66,
+          "prereqs": [
+            "平面交叉口渠化设计"
+          ]
+        },
+        {
+          "chapter": "第5章 公共交通与轨道接驳",
+          "title": "公交线网与场站布局",
+          "summary": "能组织快线、干线、支线的公交线网层级，判断首末站与保养场的用地需求，说明站点覆盖率与服务标准的对应。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 6.7,
+          "minutes": 48,
+          "prereqs": []
+        },
+        {
+          "chapter": "第5章 公共交通与轨道接驳",
+          "title": "轨道站点接驳与一体化",
+          "summary": "能布置轨道站点的步行、公交、非机动车接驳设施，判断站点周边开发强度与接驳容量的匹配，说明一体化设计要点。",
+          "importance": 2,
+          "difficulty": 3,
+          "weight": 7.9,
+          "minutes": 90,
+          "prereqs": [
+            "公交线网与场站布局"
+          ]
+        },
+        {
+          "chapter": "第6章 停车与慢行系统",
+          "title": "停车需求预测与配建",
+          "summary": "能按用地性质预测停车需求并确定配建指标，判断路内停车与公共停车场的布局关系，说明泊位共享的适用条件。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 9.6,
+          "minutes": 42,
+          "prereqs": []
+        },
+        {
+          "chapter": "第6章 停车与慢行系统",
+          "title": "慢行交通与绿道衔接",
+          "summary": "能组织步行与非机动车网络并衔接绿道系统，判断慢行过街设施的间距要求，说明慢行环境品质的提升措施。",
+          "importance": 1,
+          "difficulty": 2,
+          "weight": 3.4,
+          "minutes": 48,
+          "prereqs": [
+            "非机动车道与人行道设置"
+          ]
+        },
+        {
+          "chapter": "第7章 交通评价与方案比选",
+          "title": "交通影响评价要点",
+          "summary": "能确定建设项目交通影响评价的范围与年限，判断评价中的饱和度与延误指标，说明改善措施的编制要求。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 6.7,
+          "minutes": 54,
+          "prereqs": [
+            "交通调查与流量分析"
+          ]
+        },
+        {
+          "chapter": "第7章 交通评价与方案比选",
+          "title": "交通仿真与方案比选",
+          "summary": "能建立路段与交叉口的仿真模型，判断仿真参数的标定与结果校验方式，说明多方案比选的评价维度。",
+          "importance": 1,
+          "difficulty": 3,
+          "weight": 3.9,
+          "minutes": 66,
+          "prereqs": [
+            "交通影响评价要点"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "智慧城市基础设施规划",
+      "points": [
+        {
+          "chapter": "第1章 智慧城市与新型基础设施",
+          "title": "智慧城市基本内涵",
+          "summary": "能说明智慧城市在感知、传输、计算、应用四层的基本架构，判断各层的功能分工与依赖关系，说明建设误区。",
+          "importance": 3,
+          "difficulty": 1,
+          "weight": 8.4,
+          "minutes": 24,
+          "prereqs": []
+        },
+        {
+          "chapter": "第1章 智慧城市与新型基础设施",
+          "title": "新型基础设施构成",
+          "summary": "能区分信息基础设施、融合基础设施与创新基础设施，判断各类设施的规划对象与建设主体，说明与市政设施的衔接。",
+          "importance": 2,
+          "difficulty": 1,
+          "weight": 5.6,
+          "minutes": 28,
+          "prereqs": []
+        },
+        {
+          "chapter": "第1章 智慧城市与新型基础设施",
+          "title": "设施智慧化规划目标",
+          "summary": "能提出设施智慧化的阶段性目标与实施路径，判断目标与城市规模的匹配关系，说明目标分解到项目的做法。",
+          "importance": 3,
+          "difficulty": 1,
+          "weight": 8.4,
+          "minutes": 32,
+          "prereqs": [
+            "智慧城市基本内涵"
+          ]
+        },
+        {
+          "chapter": "第2章 感知设施与物联网",
+          "title": "感知终端布点原则",
+          "summary": "能按监测对象确定感知终端的布点密度，判断供电、通信与维护条件对布点的影响，说明点位复用的可行方式。",
+          "importance": 2,
+          "difficulty": 1,
+          "weight": 5.6,
+          "minutes": 24,
+          "prereqs": [
+            "新型基础设施构成"
+          ]
+        },
+        {
+          "chapter": "第2章 感知设施与物联网",
+          "title": "物联网通信技术选型",
+          "summary": "能对比低功耗广域、蜂窝与短距通信的适用场景，判断传输距离、功耗与带宽的权衡关系，说明选型的验证方法。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 2.8,
+          "minutes": 28,
+          "prereqs": [
+            "新型基础设施构成"
+          ]
+        },
+        {
+          "chapter": "第3章 通信与算力设施布局",
+          "title": "通信管网与基站布局",
+          "summary": "能规划通信管道与基站站址，判断站间距与覆盖、容量的对应关系，说明与道路和公共设施的合建要求。",
+          "importance": 2,
+          "difficulty": 3,
+          "weight": 7.9,
+          "minutes": 90,
+          "prereqs": [
+            "物联网通信技术选型"
+          ]
+        },
+        {
+          "chapter": "第3章 通信与算力设施布局",
+          "title": "数据中心与算力布局",
+          "summary": "能判断数据中心选址对电力、网络与时延的要求，说明边缘算力节点的分级部署方式，判断集约化建设的路径。",
+          "importance": 1,
+          "difficulty": 3,
+          "weight": 3.9,
+          "minutes": 66,
+          "prereqs": []
+        },
+        {
+          "chapter": "第4章 智慧市政与综合管廊",
+          "title": "智慧市政设施监测",
+          "summary": "能布置供水、排水、燃气的在线监测点，判断漏损与内涝预警的监测指标，说明监测数据的联动处置流程。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 6.8,
+          "minutes": 48,
+          "prereqs": [
+            "感知终端布点原则"
+          ]
+        },
+        {
+          "chapter": "第4章 智慧市政与综合管廊",
+          "title": "综合管廊智能化设计",
+          "summary": "能说明管廊的消防、通风、监控系统配置，判断入廊管线选择与舱室划分的依据，说明运维平台的接口要求。",
+          "importance": 2,
+          "difficulty": 3,
+          "weight": 7.9,
+          "minutes": 90,
+          "prereqs": [
+            "智慧市政设施监测"
+          ]
+        },
+        {
+          "chapter": "第5章 智慧交通与能源设施",
+          "title": "智慧交通设施布局",
+          "summary": "能布置信号控制、电子警察与诱导屏设施，判断设施布点与路口、路段交通特征的关系，说明数据接入的要求。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 6.7,
+          "minutes": 42,
+          "prereqs": []
+        },
+        {
+          "chapter": "第5章 智慧交通与能源设施",
+          "title": "智慧能源与充电设施",
+          "summary": "能按车辆保有量测算充电设施规模并布点，判断快慢充配比与电网容量的匹配关系，说明光储充一体的适用条件。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 6.7,
+          "minutes": 48,
+          "prereqs": [
+            "设施智慧化规划目标"
+          ]
+        },
+        {
+          "chapter": "第6章 平台架构与数据治理",
+          "title": "城市信息模型平台",
+          "summary": "能说明城市信息模型平台的数据分层与功能模块，判断平台与业务系统的对接方式，说明模型精度分级的要求。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 9.6,
+          "minutes": 54,
+          "prereqs": []
+        },
+        {
+          "chapter": "第6章 平台架构与数据治理",
+          "title": "数据治理与共享机制",
+          "summary": "能建立数据目录、责任与更新机制，判断共享开放与安全保护的边界，说明数据质量控制的环节设置。",
+          "importance": 1,
+          "difficulty": 2,
+          "weight": 3.4,
+          "minutes": 42,
+          "prereqs": [
+            "城市信息模型平台"
+          ]
+        },
+        {
+          "chapter": "第7章 实施运维与评价",
+          "title": "设施建设时序与投资",
+          "summary": "能安排智慧设施与主体工程的同步建设时序，判断投资分摊与运营模式的匹配关系，说明分期投入的决策依据。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 2.8,
+          "minutes": 28,
+          "prereqs": []
+        },
+        {
+          "chapter": "第7章 实施运维与评价",
+          "title": "运维模式与安全防护",
+          "summary": "能确定设施的运维主体与响应机制，判断网络安全等级保护与数据备份的要求，说明应急处置的预案编制。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 9.6,
+          "minutes": 54,
+          "prereqs": [
+            "设施建设时序与投资"
+          ]
+        },
+        {
+          "chapter": "第7章 实施运维与评价",
+          "title": "智慧设施评价指标",
+          "summary": "能建立覆盖率、在线率、响应时长等评价指标，判断指标取值的合理区间，说明评价结果对规划的反馈作用。",
+          "importance": 1,
+          "difficulty": 3,
+          "weight": 3.9,
+          "minutes": 66,
+          "prereqs": [
+            "设施智慧化规划目标"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "智慧城市GIS应用",
+      "points": [
+        {
+          "chapter": "第1章 GIS基础与空间参考",
+          "title": "矢量与栅格数据模型",
+          "summary": "能区分矢量点线面与栅格像元的数据组织方式，判断两类模型在表达精度与运算效率上的差异，说明选用依据。",
+          "importance": 3,
+          "difficulty": 1,
+          "weight": 8.3,
+          "minutes": 24,
+          "prereqs": []
+        },
+        {
+          "chapter": "第1章 GIS基础与空间参考",
+          "title": "坐标系与投影转换",
+          "summary": "能说明地理坐标系与投影坐标系的差别，判断投影变形对面积与距离量算的影响，说明坐标转换的参数设置。",
+          "importance": 1,
+          "difficulty": 2,
+          "weight": 3.3,
+          "minutes": 48,
+          "prereqs": [
+            "矢量与栅格数据模型"
+          ]
+        },
+        {
+          "chapter": "第1章 GIS基础与空间参考",
+          "title": "属性表与图形关联",
+          "summary": "能说明属性字段与图形要素的一一对应关系，判断关联失败的常见原因，说明要素属性编辑的基本规则。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 2.8,
+          "minutes": 32,
+          "prereqs": [
+            "矢量与栅格数据模型"
+          ]
+        },
+        {
+          "chapter": "第2章 空间数据采集与建库",
+          "title": "空间数据采集与编辑",
+          "summary": "能通过测绘成果、影像与 CAD 数据采集空间要素，判断数据精度与成图比例的关系，说明编辑中的捕捉与容差设置。",
+          "importance": 2,
+          "difficulty": 1,
+          "weight": 5.5,
+          "minutes": 24,
+          "prereqs": []
+        },
+        {
+          "chapter": "第2章 空间数据采集与建库",
+          "title": "拓扑关系与拓扑检查",
+          "summary": "能定义邻接、包含与不重叠等拓扑规则，判断拓扑错误的成因与修复路径，说明检查结果的批量处理方式。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 10.5,
+          "minutes": 78,
+          "prereqs": [
+            "空间数据采集与编辑"
+          ]
+        },
+        {
+          "chapter": "第2章 空间数据采集与建库",
+          "title": "空间数据库建库流程",
+          "summary": "能按要素集、要素类组织空间数据库，判断字段设计与编码标准的对应关系，说明数据入库与权限管理环节。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 6.6,
+          "minutes": 54,
+          "prereqs": [
+            "空间数据采集与编辑"
+          ]
+        },
+        {
+          "chapter": "第3章 空间分析方法",
+          "title": "缓冲区与叠置分析",
+          "summary": "能对要素建立缓冲区并完成相交、擦除等叠置运算，判断分析结果的图斑破碎问题，说明结果聚合的处理方法。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 9.4,
+          "minutes": 42,
+          "prereqs": []
+        },
+        {
+          "chapter": "第3章 空间分析方法",
+          "title": "网络分析与路径求解",
+          "summary": "能构建路网拓扑并求解最短路径与服务区，判断单行、禁转等约束的设置方式，说明分析结果的解读边界。",
+          "importance": 2,
+          "difficulty": 3,
+          "weight": 7.8,
+          "minutes": 78,
+          "prereqs": [
+            "缓冲区与叠置分析"
+          ]
+        },
+        {
+          "chapter": "第3章 空间分析方法",
+          "title": "地形与坡度坡向分析",
+          "summary": "能由高程数据生成坡度、坡向与汇流分析结果，判断分辨率对分析精度的影响，说明分级阈值的选择依据。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 6.6,
+          "minutes": 54,
+          "prereqs": []
+        },
+        {
+          "chapter": "第4章 规划专题与适宜性评价",
+          "title": "用地适宜性评价建模",
+          "summary": "能选取因子并赋权完成适宜性评价，判断权重与归一化方法的合理性，说明评价结果的分级与校核方式。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 10.5,
+          "minutes": 66,
+          "prereqs": [
+            "缓冲区与叠置分析",
+            "地形与坡度坡向分析"
+          ]
+        },
+        {
+          "chapter": "第4章 规划专题与适宜性评价",
+          "title": "规划专题地图制作",
+          "summary": "能组织用地、设施、管制类专题地图的图层结构，判断专题表达的重点与配色逻辑，说明图面要素的取舍要求。",
+          "importance": 2,
+          "difficulty": 1,
+          "weight": 5.5,
+          "minutes": 28,
+          "prereqs": []
+        },
+        {
+          "chapter": "第5章 地图制图与三维展示",
+          "title": "地图符号与版式设计",
+          "summary": "能设计符号系统并编排图名、图例与比例尺版式，判断符号大小与视觉层次的对应关系，说明出图分辨率的设置。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 2.8,
+          "minutes": 32,
+          "prereqs": [
+            "规划专题地图制作"
+          ]
+        },
+        {
+          "chapter": "第5章 地图制图与三维展示",
+          "title": "三维场景构建与展示",
+          "summary": "能由二维要素与高程构建三维场景，判断建筑高度拉伸与纹理贴图的关系，说明场景漫游与视角设置方法。",
+          "importance": 1,
+          "difficulty": 2,
+          "weight": 3.3,
+          "minutes": 42,
+          "prereqs": []
+        },
+        {
+          "chapter": "第6章 数据质量与成果输出",
+          "title": "数据格式转换与入库",
+          "summary": "能完成 shp、gdb 与 CAD 之间的格式转换，判断转换中的字段丢失与编码错乱问题，说明入库前的规范化步骤。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 6.6,
+          "minutes": 48,
+          "prereqs": [
+            "空间数据库建库流程"
+          ]
+        },
+        {
+          "chapter": "第6章 数据质量与成果输出",
+          "title": "数据质量检查与拓扑修复",
+          "summary": "能按完整性、位置精度与逻辑一致性检查数据，判断质量问题的影响范围，说明修复与复核的记录方式。",
+          "importance": 2,
+          "difficulty": 3,
+          "weight": 7.7,
+          "minutes": 90,
+          "prereqs": [
+            "拓扑关系与拓扑检查"
+          ]
+        },
+        {
+          "chapter": "第6章 数据质量与成果输出",
+          "title": "分析结果输出与报告",
+          "summary": "能将分析图层与统计结果输出为图表与报告，判断图数对应关系的核对要点，说明成果交付的文件组织方式。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 2.8,
+          "minutes": 24,
+          "prereqs": [
+            "用地适宜性评价建模"
+          ]
+        }
+      ]
+    }
+  ]
+}

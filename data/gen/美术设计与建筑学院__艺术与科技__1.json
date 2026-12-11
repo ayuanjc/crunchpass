@@ -1,0 +1,875 @@
+{
+  "college": "美术设计与建筑学院",
+  "major": "艺术与科技",
+  "batch": 1,
+  "courses": [
+    {
+      "name": "设计概论",
+      "points": [
+        {
+          "chapter": "第1章 设计的本质与范畴",
+          "title": "设计的定义与基本特征",
+          "summary": "能说明设计是有目的的造物活动，概括功能性、审美性与经济性三项基本特征，并据此判断日常用品是否属于设计范畴。",
+          "importance": 2,
+          "difficulty": 1,
+          "weight": 4,
+          "minutes": 25,
+          "prereqs": []
+        },
+        {
+          "chapter": "第1章 设计的本质与范畴",
+          "title": "设计与艺术的区别与联系",
+          "summary": "能区分艺术表达与设计解决问题的取向，从材料、形式与受众三方面说明两者的交集，判断作品以表达为主还是以解决问题为主。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 4.7,
+          "minutes": 45,
+          "prereqs": [
+            "设计的定义与基本特征"
+          ]
+        },
+        {
+          "chapter": "第1章 设计的本质与范畴",
+          "title": "功能与形式的辩证关系",
+          "summary": "能判断功能决定形式、形式反作用于功能的具体表现，说明形式追随功能主张的适用边界，分析过度装饰带来的使用代价。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 9.4,
+          "minutes": 70,
+          "prereqs": [
+            "设计的定义与基本特征"
+          ]
+        },
+        {
+          "chapter": "第1章 设计的本质与范畴",
+          "title": "设计门类的划分依据",
+          "summary": "能按对象、媒介与目的三种依据划分视觉传达、产品、环境与数字媒体等门类，并判断跨界项目应归入哪一类。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 2.2,
+          "minutes": 30,
+          "prereqs": []
+        },
+        {
+          "chapter": "第2章 设计的历史演进",
+          "title": "手工艺向工业设计的转型过程",
+          "summary": "能说明机械化生产对造物方式的影响，判断批量化与标准化给设计职业带来的分工变化，解释手工艺经验如何转化为可复制规范。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 4.7,
+          "minutes": 50,
+          "prereqs": []
+        },
+        {
+          "chapter": "第2章 设计的历史演进",
+          "title": "现代主义设计的形式主张",
+          "summary": "能概括现代主义反对多余装饰、强调功能与几何秩序的主张，结合具体作品判断其形式特征与适用范围。",
+          "importance": 3,
+          "difficulty": 1,
+          "weight": 6.4,
+          "minutes": 35,
+          "prereqs": [
+            "手工艺向工业设计的转型过程"
+          ]
+        },
+        {
+          "chapter": "第2章 设计的历史演进",
+          "title": "战后设计风格的地域差异",
+          "summary": "能比较不同地区在功能主义基础上的风格取向差异，说明经济水平与市场需求如何影响设计面貌与产品策略。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 2.4,
+          "minutes": 40,
+          "prereqs": [
+            "现代主义设计的形式主张"
+          ]
+        },
+        {
+          "chapter": "第2章 设计的历史演进",
+          "title": "后现代设计的多元取向",
+          "summary": "能说明后现代设计对统一风格的质疑，判断历史符号拼贴与大众文化取向在作品中的具体表现。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 4.7,
+          "minutes": 55,
+          "prereqs": [
+            "现代主义设计的形式主张"
+          ]
+        },
+        {
+          "chapter": "第3章 设计与文化",
+          "title": "设计中的文化符号表达",
+          "summary": "能识别设计作品中的文化符号，说明符号的能指与所指如何转化为可读的视觉语言，并判断跨文化传播中的误读风险。",
+          "importance": 2,
+          "difficulty": 3,
+          "weight": 5.9,
+          "minutes": 80,
+          "prereqs": [
+            "设计与艺术的区别与联系"
+          ]
+        },
+        {
+          "chapter": "第3章 设计与文化",
+          "title": "生活方式对设计的影响",
+          "summary": "能从居住、出行与消费方式的变化出发，推断设计需求、产品形态与使用场景的调整方向，说明两者的互动关系。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 2.4,
+          "minutes": 25,
+          "prereqs": []
+        },
+        {
+          "chapter": "第3章 设计与文化",
+          "title": "地域性设计与全球化",
+          "summary": "能分析地域材料与工艺在设计中的价值，判断全球化语境下本土表达的可能路径，说明符号挪用与原创转化的界线。",
+          "importance": 2,
+          "difficulty": 3,
+          "weight": 5.9,
+          "minutes": 95,
+          "prereqs": [
+            "设计中的文化符号表达"
+          ]
+        },
+        {
+          "chapter": "第3章 设计与文化",
+          "title": "可持续设计的基本主张",
+          "summary": "能说明减量、循环与延长寿命三条可持续路径，判断设计方案在材料选择与生命周期各阶段的取舍依据。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 7.5,
+          "minutes": 60,
+          "prereqs": [
+            "功能与形式的辩证关系"
+          ]
+        },
+        {
+          "chapter": "第4章 设计程序与方法",
+          "title": "设计问题的界定与调研",
+          "summary": "能把模糊需求转化为可研究的设计问题，选择访谈、观察与案头资料等调研方式，并判断材料是否足以支撑结论。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 7.5,
+          "minutes": 45,
+          "prereqs": []
+        },
+        {
+          "chapter": "第4章 设计程序与方法",
+          "title": "设计定位与概念生成",
+          "summary": "能依据调研结论确定目标人群与价值主张，用联想、类比等方法生成多个概念方向，并说明各方向的差异所在。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 9.4,
+          "minutes": 110,
+          "prereqs": [
+            "设计问题的界定与调研"
+          ]
+        },
+        {
+          "chapter": "第4章 设计程序与方法",
+          "title": "设计方案的比较与优选",
+          "summary": "能建立功能、成本与体验等多维评价标准，对多个方案排序并说明取舍理由，判断优选结论是否经得起追问。",
+          "importance": 2,
+          "difficulty": 3,
+          "weight": 5.9,
+          "minutes": 70,
+          "prereqs": [
+            "设计定位与概念生成"
+          ]
+        },
+        {
+          "chapter": "第4章 设计程序与方法",
+          "title": "设计表达的媒介选择",
+          "summary": "能根据沟通对象选择草图、模型、效果图或原型等表达方式，判断不同媒介在信息传递效率与说服力上的差别。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 2.4,
+          "minutes": 30,
+          "prereqs": []
+        },
+        {
+          "chapter": "第5章 设计师的职业素养",
+          "title": "设计伦理与社会责任",
+          "summary": "能识别设计中涉及安全、公平与隐私的伦理议题，判断方案对老人、儿童等使用群体的潜在影响与改进方向。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 7.5,
+          "minutes": 50,
+          "prereqs": []
+        },
+        {
+          "chapter": "第5章 设计师的职业素养",
+          "title": "设计团队中的协作分工",
+          "summary": "能说明设计师与工程师、市场人员在项目中的协作界面，判断各角色的决策权限与交付物，梳理跨专业沟通的要点。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 2.4,
+          "minutes": 35,
+          "prereqs": []
+        },
+        {
+          "chapter": "第5章 设计师的职业素养",
+          "title": "设计成果的知识产权意识",
+          "summary": "能区分原创、借鉴与抄袭的界线，说明署名、授权与素材使用中应遵守的基本规范，判断项目中的潜在权利风险。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 4.7,
+          "minutes": 55,
+          "prereqs": []
+        }
+      ]
+    },
+    {
+      "name": "设计心理学",
+      "points": [
+        {
+          "chapter": "第1章 设计心理学的对象",
+          "title": "设计心理学的研究对象",
+          "summary": "能说明设计心理学研究人与物、人与环境交互中的心理规律，界定它与普通心理学的差别，判断研究结论的适用范围。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 2.1,
+          "minutes": 25,
+          "prereqs": []
+        },
+        {
+          "chapter": "第1章 设计心理学的对象",
+          "title": "心理现象与设计行为的关系",
+          "summary": "能举例说明感知、情绪与行为习惯如何影响使用过程，并据此判断设计干预的切入点与实际效果。",
+          "importance": 2,
+          "difficulty": 1,
+          "weight": 3.5,
+          "minutes": 30,
+          "prereqs": [
+            "设计心理学的研究对象"
+          ]
+        },
+        {
+          "chapter": "第1章 设计心理学的对象",
+          "title": "设计心理学的基本研究方法",
+          "summary": "能区分观察法、访谈法与实验法各自的适用条件，说明量表与行为记录的基本用途，判断结论的证据强度。",
+          "importance": 2,
+          "difficulty": 1,
+          "weight": 3.5,
+          "minutes": 35,
+          "prereqs": []
+        },
+        {
+          "chapter": "第2章 感知与注意",
+          "title": "视觉感知的基本特性",
+          "summary": "能说明亮度适应、色彩恒常与视错觉的成因，并判断界面元素可辨识的基本条件与常见误区。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 6.7,
+          "minutes": 45,
+          "prereqs": [
+            "设计心理学的研究对象"
+          ]
+        },
+        {
+          "chapter": "第2章 感知与注意",
+          "title": "知觉整体性的组织规律",
+          "summary": "能运用接近、相似、连续与闭合等组织规律，解释图形被自动归组与补全的知觉结果，判断分组是否清晰。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 6.7,
+          "minutes": 50,
+          "prereqs": [
+            "视觉感知的基本特性"
+          ]
+        },
+        {
+          "chapter": "第2章 感知与注意",
+          "title": "注意的选择与分配",
+          "summary": "能区分有意注意与无意注意，判断信息层级、色彩与动效对注意资源的占用方式与干扰风险。",
+          "importance": 2,
+          "difficulty": 1,
+          "weight": 3.5,
+          "minutes": 40,
+          "prereqs": [
+            "视觉感知的基本特性"
+          ]
+        },
+        {
+          "chapter": "第2章 感知与注意",
+          "title": "感觉阈限与差别感受性",
+          "summary": "能说明绝对阈限与差别阈限的含义，并判断刺激强度的小幅变化能否被使用者察觉与区分。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 2.1,
+          "minutes": 25,
+          "prereqs": []
+        },
+        {
+          "chapter": "第3章 认知与记忆",
+          "title": "工作记忆的容量限制",
+          "summary": "能说明工作记忆容量有限带来的分心风险，判断界面同时呈现信息的合理数量与分组方式。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 6.7,
+          "minutes": 55,
+          "prereqs": [
+            "视觉感知的基本特性"
+          ]
+        },
+        {
+          "chapter": "第3章 认知与记忆",
+          "title": "长时记忆的编码与提取",
+          "summary": "能说明重复、意义化与情境线索对记忆提取的作用，判断信息组织方式与提示设计的有效性。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 4.2,
+          "minutes": 60,
+          "prereqs": [
+            "感觉阈限与差别感受性"
+          ]
+        },
+        {
+          "chapter": "第3章 认知与记忆",
+          "title": "心智模型与用户预期",
+          "summary": "能通过用户表述推断其心智模型，判断界面隐喻与操作结果是否与预期一致，指出需要提示的位置。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 8.5,
+          "minutes": 70,
+          "prereqs": [
+            "视觉感知的基本特性",
+            "工作记忆的容量限制"
+          ]
+        },
+        {
+          "chapter": "第3章 认知与记忆",
+          "title": "认知负荷的来源与调节",
+          "summary": "能区分内在、外在与相关认知负荷，提出减少无关信息、分步呈现的调节策略，判断策略的落地成本。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 8.3,
+          "minutes": 80,
+          "prereqs": [
+            "工作记忆的容量限制",
+            "长时记忆的编码与提取"
+          ]
+        },
+        {
+          "chapter": "第4章 情绪与体验",
+          "title": "情绪的维度与唤醒水平",
+          "summary": "能从事价与唤醒两个维度描述情绪状态，判断色彩、音乐与动效引起的情绪倾向与强度，说明唤醒过高的干扰风险。",
+          "importance": 2,
+          "difficulty": 1,
+          "weight": 3.5,
+          "minutes": 30,
+          "prereqs": [
+            "心理现象与设计行为的关系"
+          ]
+        },
+        {
+          "chapter": "第4章 情绪与体验",
+          "title": "情感化设计的层次划分",
+          "summary": "能区分本能层、行为层与反思层的设计着力点，判断产品打动使用者的具体环节与薄弱之处。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 4.2,
+          "minutes": 45,
+          "prereqs": [
+            "情绪的维度与唤醒水平"
+          ]
+        },
+        {
+          "chapter": "第4章 情绪与体验",
+          "title": "用户体验中的愉悦来源",
+          "summary": "能说明功能可用、操作顺畅与意义认同带来的愉悦差别，判断体验短板所处的层次与改进方向。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 2.1,
+          "minutes": 35,
+          "prereqs": [
+            "情绪的维度与唤醒水平"
+          ]
+        },
+        {
+          "chapter": "第4章 情绪与体验",
+          "title": "审美体验的心理机制",
+          "summary": "能说明熟悉性与新奇性平衡对审美偏好的影响，解释简约形式的加工流畅效应及其适用条件。",
+          "importance": 1,
+          "difficulty": 3,
+          "weight": 3.1,
+          "minutes": 95,
+          "prereqs": [
+            "视觉感知的基本特性"
+          ]
+        },
+        {
+          "chapter": "第5章 行为与决策",
+          "title": "可供性的知觉线索",
+          "summary": "能判断物体外观是否提示正确的操作方式，说明形状、材质与位置如何传达可供性并减少误用。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 4.2,
+          "minutes": 50,
+          "prereqs": [
+            "视觉感知的基本特性"
+          ]
+        },
+        {
+          "chapter": "第5章 行为与决策",
+          "title": "操作习惯与失误分析",
+          "summary": "能区分执行失误与意图失误，从习惯与注意力两方面分析误操作成因，提出预防与容错措施。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 4.2,
+          "minutes": 55,
+          "prereqs": [
+            "长时记忆的编码与提取"
+          ]
+        },
+        {
+          "chapter": "第5章 行为与决策",
+          "title": "决策中的启发式偏差",
+          "summary": "能识别锚定、可得性与默认选项对选择的影响，判断界面预设对用户决策的引导是否合理。",
+          "importance": 1,
+          "difficulty": 3,
+          "weight": 3.1,
+          "minutes": 110,
+          "prereqs": [
+            "可供性的知觉线索"
+          ]
+        },
+        {
+          "chapter": "第5章 行为与决策",
+          "title": "社会情境对使用行为的影响",
+          "summary": "能说明他人在场与群体规范对使用和分享行为的影响，判断社交功能设计的前提条件，说明公开与私密场景的差别。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 2.1,
+          "minutes": 40,
+          "prereqs": [
+            "心理现象与设计行为的关系"
+          ]
+        },
+        {
+          "chapter": "第6章 设计应用",
+          "title": "用户研究中的访谈与观察",
+          "summary": "能设计半结构化访谈提纲与观察记录表，从原始材料中提炼可验证的需求陈述，判断证据的充分程度。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 4.2,
+          "minutes": 60,
+          "prereqs": [
+            "心理现象与设计行为的关系"
+          ]
+        },
+        {
+          "chapter": "第6章 设计应用",
+          "title": "可用性测试的指标设计",
+          "summary": "能设定任务完成率、出错次数与主观评分等指标，判断测试结果能否支撑改进结论与优先级排序。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 8.3,
+          "minutes": 70,
+          "prereqs": [
+            "用户研究中的访谈与观察"
+          ]
+        },
+        {
+          "chapter": "第6章 设计应用",
+          "title": "心理规律在界面中的应用",
+          "summary": "能把分组、及时反馈与一致性等心理规律转化为具体界面规则，并说明各自的适用条件与边界。",
+          "importance": 2,
+          "difficulty": 3,
+          "weight": 5.2,
+          "minutes": 80,
+          "prereqs": [
+            "可供性的知觉线索",
+            "用户研究中的访谈与观察"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "设计形态构成Ⅰ",
+      "points": [
+        {
+          "chapter": "第1章 形态与构成基础",
+          "title": "形态的分类与基本要素",
+          "summary": "能区分自然形态与人工形态、具象形态与抽象形态，说明形态构成的基本要素与相互关系。",
+          "importance": 2,
+          "difficulty": 1,
+          "weight": 4.8,
+          "minutes": 25,
+          "prereqs": []
+        },
+        {
+          "chapter": "第1章 形态与构成基础",
+          "title": "构成练习的工具与材料",
+          "summary": "能说明笔、纸、尺规与拓印材料在构成练习中的表现差异，并选择适合表现意图的手段，判断材料对效果的限制。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 2.8,
+          "minutes": 30,
+          "prereqs": []
+        },
+        {
+          "chapter": "第2章 点线面的组织",
+          "title": "点在构成中的作用",
+          "summary": "能通过点的疏密、大小与位置变化控制视觉重心，判断点群形成的节奏与张力是否成立，说明点的聚集如何引导视线。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5.7,
+          "minutes": 45,
+          "prereqs": [
+            "形态的分类与基本要素"
+          ]
+        },
+        {
+          "chapter": "第2章 点线面的组织",
+          "title": "线的性格与组织方式",
+          "summary": "能说明直线与曲线的性格差异，运用线的粗细、方向与排列形成秩序或动势，判断线条的主次。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5.7,
+          "minutes": 50,
+          "prereqs": [
+            "点在构成中的作用"
+          ]
+        },
+        {
+          "chapter": "第2章 点线面的组织",
+          "title": "面的分割与图底关系",
+          "summary": "能运用分割改变面的比例与主次关系，判断图与底互相转换的视觉条件与边界，说明正负形在画面中的互补作用。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 11.4,
+          "minutes": 70,
+          "prereqs": [
+            "线的性格与组织方式"
+          ]
+        },
+        {
+          "chapter": "第2章 点线面的组织",
+          "title": "点线面的组合与主次",
+          "summary": "能把点、线、面按主次关系组合成完整画面，说明层次、密度与方向的协调方法，判断画面是否出现拥挤或散乱。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 11.4,
+          "minutes": 80,
+          "prereqs": [
+            "点在构成中的作用",
+            "线的性格与组织方式"
+          ]
+        },
+        {
+          "chapter": "第3章 形式美法则",
+          "title": "对称与均衡的构成",
+          "summary": "能判断画面在视觉重量上是否平衡，并用位置、面积与明度调整非对称的均衡关系，说明均衡与对称的差别。",
+          "importance": 1,
+          "difficulty": 2,
+          "weight": 3.4,
+          "minutes": 55,
+          "prereqs": [
+            "线的性格与组织方式"
+          ]
+        },
+        {
+          "chapter": "第3章 形式美法则",
+          "title": "重复与渐变的节奏",
+          "summary": "能通过基本形的重复、错位与渐变形成节奏，判断节奏过密或过疏带来的视觉问题，并提出疏密调整的方案。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5.7,
+          "minutes": 60,
+          "prereqs": [
+            "对称与均衡的构成"
+          ]
+        },
+        {
+          "chapter": "第3章 形式美法则",
+          "title": "对比与调和的尺度",
+          "summary": "能说明大小、明暗与曲直的对比强度差异，判断画面冲突是否需要调和手段介入，说明过强对比的负面影响。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5.7,
+          "minutes": 45,
+          "prereqs": [
+            "线的性格与组织方式"
+          ]
+        },
+        {
+          "chapter": "第3章 形式美法则",
+          "title": "比例与分割的关系",
+          "summary": "能说明等比、等差与黄金分割在画面分割中的差别，判断分割产生的视觉舒适度与秩序感。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 2.9,
+          "minutes": 35,
+          "prereqs": [
+            "面的分割与图底关系"
+          ]
+        },
+        {
+          "chapter": "第4章 构成的组织方式",
+          "title": "骨骼与基本形的组织",
+          "summary": "能区分规律性与非规律性骨骼，说明骨骼对基本形位置、方向与数量的约束作用，判断骨骼变化带来的画面秩序。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 11.4,
+          "minutes": 95,
+          "prereqs": [
+            "点线面的组合与主次"
+          ]
+        },
+        {
+          "chapter": "第4章 构成的组织方式",
+          "title": "密集与发射的构成",
+          "summary": "能运用密集形成焦点、运用发射形成中心扩散，判断两者在视觉引导上的差别，说明焦点位置的选择依据。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5.7,
+          "minutes": 50,
+          "prereqs": [
+            "重复与渐变的节奏"
+          ]
+        },
+        {
+          "chapter": "第4章 构成的组织方式",
+          "title": "空间的错觉与层次",
+          "summary": "能通过重叠、透视与明度差制造前后层次，解释平面画面产生深度感的视觉依据，判断层次是否清晰可辨。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 2.9,
+          "minutes": 40,
+          "prereqs": [
+            "面的分割与图底关系"
+          ]
+        },
+        {
+          "chapter": "第5章 肌理与表现",
+          "title": "黑白灰的层次控制",
+          "summary": "能按明度阶划分画面层次，判断主体、次体与背景的黑白灰配置是否清晰合理，说明灰层次在过渡中的作用。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 11.4,
+          "minutes": 110,
+          "prereqs": [
+            "骨骼与基本形的组织"
+          ]
+        },
+        {
+          "chapter": "第5章 肌理与表现",
+          "title": "肌理的表现与转印",
+          "summary": "能运用拓印、刮擦与拼贴获得不同肌理，判断肌理强度与画面主题的匹配关系，说明肌理对比的疏密控制。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5.7,
+          "minutes": 55,
+          "prereqs": [
+            "构成练习的工具与材料"
+          ]
+        },
+        {
+          "chapter": "第5章 肌理与表现",
+          "title": "材料属性的视觉转换",
+          "summary": "能说明不同材料的表面特征如何转化为视觉语言，判断材质表现在构成中的取舍，说明仿真与抽象之间的选择。",
+          "importance": 1,
+          "difficulty": 2,
+          "weight": 3.4,
+          "minutes": 60,
+          "prereqs": [
+            "空间的错觉与层次"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "设计形态构成Ⅱ",
+      "points": [
+        {
+          "chapter": "第1章 色彩的基本属性",
+          "title": "色彩的三属性及其关系",
+          "summary": "能说明色相、明度与纯度各自的含义，判断改变其中一个属性时色彩整体的变化方向，说明三属性的相互制约。",
+          "importance": 3,
+          "difficulty": 1,
+          "weight": 7.8,
+          "minutes": 25,
+          "prereqs": []
+        },
+        {
+          "chapter": "第1章 色彩的基本属性",
+          "title": "色彩的分类与命名方式",
+          "summary": "能区分无彩色与有彩色的差别，说明惯用色名与系统色名在设计交流中各自的优劣，判断跨专业沟通时的表述方式。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 2.7,
+          "minutes": 30,
+          "prereqs": [
+            "色彩的三属性及其关系"
+          ]
+        },
+        {
+          "chapter": "第1章 色彩的基本属性",
+          "title": "色立体的组织逻辑",
+          "summary": "能说明色立体以明度、色相与纯度三轴排列色彩的方式，判断某一色在体系中的位置，说明色立体在配色查找中的用途。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5.8,
+          "minutes": 45,
+          "prereqs": [
+            "色彩的三属性及其关系"
+          ]
+        },
+        {
+          "chapter": "第2章 色彩混合与体系",
+          "title": "加色法与减色法混合",
+          "summary": "能区分光的三原色与颜料三原色的混合结果，判断屏幕显色与印刷呈色的差别与限制，说明偏色问题的排查方向。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 9.2,
+          "minutes": 50,
+          "prereqs": [
+            "色彩的三属性及其关系"
+          ]
+        },
+        {
+          "chapter": "第2章 色彩混合与体系",
+          "title": "色彩混合的常见方式",
+          "summary": "能说明并置混合、旋转混合与透叠混合的效果差别，判断画面混色方式的选择依据，说明远距离观看时的混色变化。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5.8,
+          "minutes": 55,
+          "prereqs": [
+            "加色法与减色法混合"
+          ]
+        },
+        {
+          "chapter": "第2章 色彩混合与体系",
+          "title": "色相对比的四种类型",
+          "summary": "能区分同类、邻近、对比与互补色相的强度差别，并判断配色冲突的具体来源，说明主色与点缀色的搭配顺序。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5.8,
+          "minutes": 60,
+          "prereqs": [
+            "色彩的三属性及其关系"
+          ]
+        },
+        {
+          "chapter": "第3章 色彩对比",
+          "title": "明度对比的基调划分",
+          "summary": "能按长短调划分明度对比，判断不同基调带来的清晰或沉闷感受与适用场合，说明主体与背景的明度差控制。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 9.2,
+          "minutes": 45,
+          "prereqs": [
+            "色相对比的四种类型"
+          ]
+        },
+        {
+          "chapter": "第3章 色彩对比",
+          "title": "纯度对比的鲜灰效果",
+          "summary": "能说明高低纯度并置产生的鲜艳感与灰浊感，判断主体色的突出程度与画面气质，说明降低纯度的柔化作用。",
+          "importance": 1,
+          "difficulty": 2,
+          "weight": 3.5,
+          "minutes": 50,
+          "prereqs": [
+            "色相对比的四种类型"
+          ]
+        },
+        {
+          "chapter": "第3章 色彩对比",
+          "title": "同时对比与继时对比",
+          "summary": "能解释相邻色相互增强、注视后产生补色残像的现象，判断色彩判断失准的原因，说明设计中对同时对比的规避办法。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5.8,
+          "minutes": 55,
+          "prereqs": [
+            "色相对比的四种类型"
+          ]
+        },
+        {
+          "chapter": "第3章 色彩对比",
+          "title": "面积变化与色彩平衡",
+          "summary": "能说明面积改变对色彩强度的影响，并通过调整面积与位置取得画面的色彩平衡，判断偏重量感的失衡表现。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 11.5,
+          "minutes": 70,
+          "prereqs": [
+            "色相对比的四种类型"
+          ]
+        },
+        {
+          "chapter": "第4章 色彩调和",
+          "title": "色彩调和的基本方法",
+          "summary": "能运用同一、类似与对比调和等手段统一画面，说明加入共同色相在调和中的作用，判断调和是否削弱了对比效果。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 9.2,
+          "minutes": 60,
+          "prereqs": [
+            "同时对比与继时对比"
+          ]
+        },
+        {
+          "chapter": "第4章 色彩调和",
+          "title": "色调的组织与统一",
+          "summary": "能按主色、辅助色与点缀色的层级组织配色，判断画面色调是否统一且主次分明，说明色调与主题情绪的对应关系。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 2.9,
+          "minutes": 35,
+          "prereqs": [
+            "面积变化与色彩平衡"
+          ]
+        },
+        {
+          "chapter": "第5章 色彩心理与应用",
+          "title": "色彩的情感与联想",
+          "summary": "能说明冷暖、轻重与软硬等感觉同色彩属性的对应，判断配色引发的一般联想，说明联想结论需要验证的原因。",
+          "importance": 1,
+          "difficulty": 2,
+          "weight": 3.5,
+          "minutes": 45,
+          "prereqs": [
+            "色彩的三属性及其关系"
+          ]
+        },
+        {
+          "chapter": "第5章 色彩心理与应用",
+          "title": "色彩的地域文化差异",
+          "summary": "能举例说明同一色彩在不同文化中的褒贬差异，判断跨文化配色需要注意的禁忌，说明符号含义可能发生的偏移。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 2.9,
+          "minutes": 40,
+          "prereqs": []
+        },
+        {
+          "chapter": "第5章 色彩心理与应用",
+          "title": "配色方案的提取与重构",
+          "summary": "能从图片中提取主色比例并重建配色，判断提取结果是否保留原图的色调关系，说明比例失真时的修正方式。",
+          "importance": 2,
+          "difficulty": 3,
+          "weight": 7.2,
+          "minutes": 80,
+          "prereqs": [
+            "色彩调和的基本方法"
+          ]
+        },
+        {
+          "chapter": "第5章 色彩心理与应用",
+          "title": "色彩在空间中的调节",
+          "summary": "能运用前进色与后退色、明度差调节空间感，并判断界面层次与虚实关系的处理是否得当，说明远近感的营造依据。",
+          "importance": 2,
+          "difficulty": 3,
+          "weight": 7.2,
+          "minutes": 95,
+          "prereqs": [
+            "同时对比与继时对比"
+          ]
+        }
+      ]
+    }
+  ]
+}

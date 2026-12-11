@@ -1,0 +1,201 @@
+{
+  "college": "健康学院",
+  "major": "健康服务与管理",
+  "batch": 4,
+  "courses": [
+    {
+      "name": "功能医学",
+      "points": [
+        {
+          "chapter": "第1章 功能医学概论",
+          "title": "功能医学的核心理念",
+          "summary": "能说明功能医学以系统平衡与个体差异为核心的理念，判断其与常规医学在诊疗思路上的主要区别。",
+          "importance": 3,
+          "difficulty": 1,
+          "weight": 7.9,
+          "minutes": 35,
+          "prereqs": []
+        },
+        {
+          "chapter": "第1章 功能医学概论",
+          "title": "功能医学的矩阵式评估",
+          "summary": "能说明基质、诱因、介质与症状四层结构的评估逻辑，判断其在梳理慢性问题成因时的具体用途。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 6.3,
+          "minutes": 60,
+          "prereqs": [
+            "功能医学的核心理念"
+          ]
+        },
+        {
+          "chapter": "第2章 功能医学评估方法",
+          "title": "病史与生活方式调查",
+          "summary": "能按饮食、睡眠、压力与暴露史组织调查内容，判断关键信息采集的先后顺序与记录要求。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 4,
+          "minutes": 30,
+          "prereqs": []
+        },
+        {
+          "chapter": "第2章 功能医学评估方法",
+          "title": "功能医学常用检测项目",
+          "summary": "能列举代谢、营养与炎症相关检测的用途，判断检测结果的解释限度与复查时机安排原则。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 4,
+          "minutes": 35,
+          "prereqs": [
+            "病史与生活方式调查"
+          ]
+        },
+        {
+          "chapter": "第2章 功能医学评估方法",
+          "title": "症状问卷与关联分析",
+          "summary": "能按系统归类整理症状问卷结果，判断多系统症状之间可能存在的共同诱因线索与排查方向。",
+          "importance": 1,
+          "difficulty": 2,
+          "weight": 4,
+          "minutes": 45,
+          "prereqs": [
+            "功能医学常用检测项目"
+          ]
+        },
+        {
+          "chapter": "第3章 消化吸收与肠道菌群",
+          "title": "肠道屏障与通透性",
+          "summary": "能说明紧密连接与黏液层构成的屏障功能，判断通透性升高与食物敏感之间的关联机制与干预方向。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 8,
+          "minutes": 65,
+          "prereqs": [
+            "症状问卷与关联分析"
+          ]
+        },
+        {
+          "chapter": "第3章 消化吸收与肠道菌群",
+          "title": "肠道菌群的组成与作用",
+          "summary": "能说明菌群对短链脂肪酸产生与免疫成熟的作用，判断菌群失衡的常见诱因、典型表现与调理方向。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 6.3,
+          "minutes": 60,
+          "prereqs": [
+            "肠道屏障与通透性"
+          ]
+        },
+        {
+          "chapter": "第3章 消化吸收与肠道菌群",
+          "title": "消化吸收不良的识别",
+          "summary": "能按胃酸、胰酶与胆汁三个环节分析消化不足，判断腹胀、脂肪泻等表现对应的可能环节。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 6.3,
+          "minutes": 55,
+          "prereqs": [
+            "肠道屏障与通透性"
+          ]
+        },
+        {
+          "chapter": "第4章 免疫与炎症",
+          "title": "慢性低度炎症的特征",
+          "summary": "能说明炎症标志物持续轻度升高的表现，判断饮食、睡眠与压力对炎症水平的调节作用与评估方式。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 8,
+          "minutes": 70,
+          "prereqs": [
+            "肠道菌群的组成与作用"
+          ]
+        },
+        {
+          "chapter": "第4章 免疫与炎症",
+          "title": "食物敏感与免疫反应",
+          "summary": "能区分速发型过敏与迟发敏感的反应特点，判断排除饮食试验的实施步骤与结果判读要点。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 6.3,
+          "minutes": 60,
+          "prereqs": [
+            "肠道菌群的组成与作用"
+          ]
+        },
+        {
+          "chapter": "第4章 免疫与炎症",
+          "title": "自身免疫的触发因素",
+          "summary": "能说明遗传易感与环境触发在自身免疫中的作用，判断感染、压力与肠通透性改变的贡献。",
+          "importance": 1,
+          "difficulty": 3,
+          "weight": 4,
+          "minutes": 70,
+          "prereqs": [
+            "慢性低度炎症的特征",
+            "食物敏感与免疫反应"
+          ]
+        },
+        {
+          "chapter": "第5章 能量代谢与线粒体",
+          "title": "线粒体功能与能量代谢",
+          "summary": "能说明三羧酸循环与氧化磷酸化的供能过程，判断疲劳、畏寒等表现与能量代谢之间的联系。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 6.3,
+          "minutes": 65,
+          "prereqs": [
+            "自身免疫的触发因素"
+          ]
+        },
+        {
+          "chapter": "第5章 能量代谢与线粒体",
+          "title": "氧化应激与抗氧化防御",
+          "summary": "能说明自由基产生与抗氧化系统的平衡关系，判断氧化应激标志物升高时的营养干预方向。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 6.3,
+          "minutes": 60,
+          "prereqs": [
+            "线粒体功能与能量代谢"
+          ]
+        },
+        {
+          "chapter": "第6章 内分泌与激素平衡",
+          "title": "下丘脑—垂体—肾上腺轴",
+          "summary": "能说明皮质醇分泌的昼夜节律与反馈调节，判断长期压力下节律紊乱的典型表现与评估方式。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 8,
+          "minutes": 75,
+          "prereqs": [
+            "慢性低度炎症的特征"
+          ]
+        },
+        {
+          "chapter": "第7章 解毒与生物转化",
+          "title": "肝脏解毒的两个阶段",
+          "summary": "能说明一相反应与二相结合反应的先后关系，判断营养支持不足对解毒效率的影响方向与代偿空间。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 8,
+          "minutes": 75,
+          "prereqs": [
+            "线粒体功能与能量代谢"
+          ]
+        },
+        {
+          "chapter": "第8章 营养与生活方式干预",
+          "title": "功能医学的干预层级",
+          "summary": "能按饮食、营养补充、生活方式与随访调整安排干预，判断干预强度与依从性之间的平衡方式。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 6.3,
+          "minutes": 60,
+          "prereqs": [
+            "下丘脑—垂体—肾上腺轴"
+          ]
+        }
+      ]
+    }
+  ]
+}

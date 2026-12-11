@@ -1,0 +1,804 @@
+{
+  "college": "大数据学院",
+  "major": "数据计算及应用",
+  "batch": 1,
+  "courses": [
+    {
+      "name": "数学分析",
+      "points": [
+        {
+          "chapter": "第1章 实数与函数",
+          "title": "实数完备性与确界原理的运用",
+          "summary": "会用确界原理判定数集上下确界的存在性，写出上确界的验证过程与取等条件，并能写出完整步骤。",
+          "importance": 2,
+          "difficulty": 3,
+          "weight": 5,
+          "minutes": 65,
+          "prereqs": []
+        },
+        {
+          "chapter": "第1章 实数与函数",
+          "title": "函数基本性质的判定与证明",
+          "summary": "判断复合函数与分段函数的有界性、单调性，说明定义域与值域确定的依据，并能写出完整步骤。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 3.5,
+          "minutes": 29,
+          "prereqs": [
+            "实数完备性与确界原理的运用"
+          ]
+        },
+        {
+          "chapter": "第2章 数列极限",
+          "title": "数列极限的ε-N定义与证明",
+          "summary": "能用ε-N语言写出极限证明，估计满足条件的N并说明放缩的每一步理由，并能写出完整步骤。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 6.4,
+          "minutes": 71,
+          "prereqs": []
+        },
+        {
+          "chapter": "第2章 数列极限",
+          "title": "单调有界准则与递推数列极限",
+          "summary": "用单调有界准则判定递推数列收敛，先证有界再证单调，求出极限值，并能写出完整步骤，并说明判断依据。",
+          "importance": 2,
+          "difficulty": 3,
+          "weight": 5,
+          "minutes": 65,
+          "prereqs": []
+        },
+        {
+          "chapter": "第2章 数列极限",
+          "title": "夹逼准则求复杂和式极限",
+          "summary": "对n项和式构造上下界数列，用夹逼准则给出极限并说明放缩的合理性，并能写出完整步骤，并说明判断依据。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5,
+          "minutes": 45,
+          "prereqs": [
+            "单调有界准则与递推数列极限"
+          ]
+        },
+        {
+          "chapter": "第3章 函数极限与连续",
+          "title": "函数极限的ε-δ语言与单侧极限",
+          "summary": "写出ε-δ定义下的极限证明，区分左右极限并判断极限是否存在，并能写出完整步骤，并说明判断依据。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 5.4,
+          "minutes": 67,
+          "prereqs": []
+        },
+        {
+          "chapter": "第3章 函数极限与连续",
+          "title": "无穷小比较与等价替换条件",
+          "summary": "比较无穷小的阶，判断何时可作等价替换，指出替换失效的反例情形，并能写出完整步骤，并说明判断依据。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 4.5,
+          "minutes": 33,
+          "prereqs": []
+        },
+        {
+          "chapter": "第3章 函数极限与连续",
+          "title": "间断点类型的判别与分类",
+          "summary": "对给定函数找出间断点，按左右极限存在情形判定其类型并作图验证，并能写出完整步骤，并说明判断依据。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 4,
+          "minutes": 31,
+          "prereqs": [
+            "无穷小比较与等价替换条件"
+          ]
+        },
+        {
+          "chapter": "第3章 函数极限与连续",
+          "title": "闭区间连续函数四大定理应用",
+          "summary": "用最值定理、介值定理判断方程根的存在与个数，写出完整的论证链，并能写出完整步骤，并说明判断依据。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 4.5,
+          "minutes": 43,
+          "prereqs": [
+            "间断点类型的判别与分类",
+            "函数极限的ε-δ语言与单侧极限"
+          ]
+        },
+        {
+          "chapter": "第4章 导数与微分",
+          "title": "导数定义与分段函数可导性",
+          "summary": "用定义判断分段点处可导性，比较左右导数并说明可导与连续的关系，并能写出完整步骤，并说明判断依据。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5.4,
+          "minutes": 47,
+          "prereqs": []
+        },
+        {
+          "chapter": "第4章 导数与微分",
+          "title": "复合函数与隐函数求导法则",
+          "summary": "对复合、隐式、参数式函数求导，写出变量替换与链式展开的完整步骤，并能写出完整步骤，并说明判断依据。",
+          "importance": 2,
+          "difficulty": 1,
+          "weight": 5,
+          "minutes": 35,
+          "prereqs": [
+            "导数定义与分段函数可导性"
+          ]
+        },
+        {
+          "chapter": "第4章 导数与微分",
+          "title": "高阶导数与莱布尼茨公式",
+          "summary": "求乘积函数的高阶导数，选择恰当的公式展开并化简到最简形式，并能写出完整步骤，并说明判断依据。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 4,
+          "minutes": 31,
+          "prereqs": []
+        },
+        {
+          "chapter": "第5章 微分中值定理",
+          "title": "罗尔定理与辅助函数构造",
+          "summary": "根据待证等式构造辅助函数，验证罗尔定理三个条件并给出结论，并能写出完整步骤，并说明判断依据。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 5.9,
+          "minutes": 69,
+          "prereqs": []
+        },
+        {
+          "chapter": "第5章 微分中值定理",
+          "title": "拉格朗日与柯西中值定理应用",
+          "summary": "识别可用中值定理证明的不等式，选定区间与函数并写出证明过程，并能写出完整步骤，并说明判断依据。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 5.5,
+          "minutes": 67,
+          "prereqs": [
+            "罗尔定理与辅助函数构造",
+            "复合函数与隐函数求导法则"
+          ]
+        },
+        {
+          "chapter": "第5章 微分中值定理",
+          "title": "洛必达法则与未定式极限",
+          "summary": "判断未定式类型，验证法则使用条件，对失效情形改用等价替换或泰勒展开，并能写出完整步骤。",
+          "importance": 2,
+          "difficulty": 1,
+          "weight": 5,
+          "minutes": 35,
+          "prereqs": []
+        },
+        {
+          "chapter": "第5章 微分中值定理",
+          "title": "函数单调性极值与最值问题",
+          "summary": "用导数符号表确定单调区间与极值点，比较端点值给出闭区间上的最值，并能写出完整步骤，并说明判断依据。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5.5,
+          "minutes": 47,
+          "prereqs": []
+        },
+        {
+          "chapter": "第6章 不定积分",
+          "title": "不定积分换元法与分部积分法",
+          "summary": "识别积分结构选择换元或分部，写出代换式并回代得到原变量的结果，并能写出完整步骤，并说明判断依据。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 5.9,
+          "minutes": 49,
+          "prereqs": [
+            "函数单调性极值与最值问题"
+          ]
+        },
+        {
+          "chapter": "第6章 不定积分",
+          "title": "有理函数积分与部分分式分解",
+          "summary": "把真分式拆成部分分式，逐项积分并处理重因式与不可约二次因式，并能写出完整步骤，并说明判断依据。",
+          "importance": 1,
+          "difficulty": 2,
+          "weight": 4.5,
+          "minutes": 43,
+          "prereqs": []
+        },
+        {
+          "chapter": "第7章 定积分及其应用",
+          "title": "定积分性质与变限积分求导",
+          "summary": "用性质估计积分值，对变限积分函数求导并讨论其连续与可导性，并能写出完整步骤，并说明判断依据。",
+          "importance": 2,
+          "difficulty": 1,
+          "weight": 5,
+          "minutes": 35,
+          "prereqs": [
+            "有理函数积分与部分分式分解",
+            "函数单调性极值与最值问题"
+          ]
+        },
+        {
+          "chapter": "第7章 定积分及其应用",
+          "title": "定积分在面积体积上的应用",
+          "summary": "建立平面图形面积与旋转体体积的积分表达式，确定积分上下限并计算结果，并能写出完整步骤。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5,
+          "minutes": 45,
+          "prereqs": [
+            "定积分性质与变限积分求导"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "高等代数与解析几何",
+      "points": [
+        {
+          "chapter": "第1章 多项式",
+          "title": "多项式带余除法与整除判定",
+          "summary": "对多项式作带余除法，用余式判断整除关系并求出商式与余式，并能写出完整步骤，并说明判断依据。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 5.2,
+          "minutes": 36,
+          "prereqs": []
+        },
+        {
+          "chapter": "第1章 多项式",
+          "title": "最大公因式与辗转相除法",
+          "summary": "用辗转相除法求最大公因式，并表成两个多项式的组合形式，并能写出完整步骤，并说明判断依据。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 5.2,
+          "minutes": 36,
+          "prereqs": [
+            "多项式带余除法与整除判定"
+          ]
+        },
+        {
+          "chapter": "第2章 行列式",
+          "title": "行列式性质与降阶计算",
+          "summary": "选择恰当的行列变换制造零元素，按行或列展开降到低阶再计算，并能写出完整步骤，并说明判断依据。",
+          "importance": 2,
+          "difficulty": 1,
+          "weight": 6.4,
+          "minutes": 40,
+          "prereqs": []
+        },
+        {
+          "chapter": "第2章 行列式",
+          "title": "范德蒙德行列式与特殊结构",
+          "summary": "识别行列式的特殊结构，用范德蒙德公式或递推关系直接写出结果，并能写出完整步骤，并说明判断依据。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5.2,
+          "minutes": 46,
+          "prereqs": []
+        },
+        {
+          "chapter": "第3章 线性方程组",
+          "title": "高斯消元与方程组解的结构",
+          "summary": "化阶梯形判断解的存在性，写出通解并说明自由未知量的取法，并能写出完整步骤，并说明判断依据。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 7.1,
+          "minutes": 53,
+          "prereqs": [
+            "范德蒙德行列式与特殊结构"
+          ]
+        },
+        {
+          "chapter": "第3章 线性方程组",
+          "title": "齐次方程组基础解系的求法",
+          "summary": "由系数矩阵的秩确定基础解系所含向量个数，写出互相独立的解向量，并能写出完整步骤，并说明判断依据。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 6.4,
+          "minutes": 71,
+          "prereqs": []
+        },
+        {
+          "chapter": "第4章 矩阵",
+          "title": "矩阵乘法与可逆矩阵判定",
+          "summary": "判断矩阵可逆性，用伴随矩阵或初等变换求逆并验算乘积为单位阵，并能写出完整步骤，并说明判断依据。",
+          "importance": 2,
+          "difficulty": 1,
+          "weight": 6.4,
+          "minutes": 40,
+          "prereqs": []
+        },
+        {
+          "chapter": "第4章 矩阵",
+          "title": "初等变换与矩阵秩的计算",
+          "summary": "用初等行变换化标准形，确定矩阵的秩并说明变换对秩的影响，并能写出完整步骤，并说明判断依据。",
+          "importance": 2,
+          "difficulty": 1,
+          "weight": 5.8,
+          "minutes": 38,
+          "prereqs": [
+            "矩阵乘法与可逆矩阵判定"
+          ]
+        },
+        {
+          "chapter": "第5章 向量空间",
+          "title": "向量组线性相关性的判定",
+          "summary": "用秩与行列式两种方法判断线性相关性，指出极大无关组与秩的关系，并能写出完整步骤，并说明判断依据。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 6.4,
+          "minutes": 71,
+          "prereqs": [
+            "初等变换与矩阵秩的计算",
+            "齐次方程组基础解系的求法"
+          ]
+        },
+        {
+          "chapter": "第5章 向量空间",
+          "title": "向量空间基与维数的确定",
+          "summary": "验证一组向量构成基，写出坐标表达式并完成不同基之间的过渡，并能写出完整步骤，并说明判断依据。",
+          "importance": 2,
+          "difficulty": 3,
+          "weight": 5.8,
+          "minutes": 68,
+          "prereqs": []
+        },
+        {
+          "chapter": "第6章 线性变换",
+          "title": "线性变换的矩阵表示",
+          "summary": "选定基求线性变换的矩阵，说明基变换下矩阵的相似变化关系，并能写出完整步骤，并说明判断依据。",
+          "importance": 2,
+          "difficulty": 3,
+          "weight": 5.8,
+          "minutes": 68,
+          "prereqs": [
+            "向量空间基与维数的确定"
+          ]
+        },
+        {
+          "chapter": "第6章 线性变换",
+          "title": "线性变换的核与像",
+          "summary": "求核空间与像空间的基和维数，用维数公式验证结果的正确性，并能写出完整步骤，并说明判断依据。",
+          "importance": 1,
+          "difficulty": 2,
+          "weight": 5.2,
+          "minutes": 46,
+          "prereqs": []
+        },
+        {
+          "chapter": "第7章 特征值与二次型",
+          "title": "特征值与特征向量的计算",
+          "summary": "由特征方程求特征值，回代求特征向量并检验线性无关性，并能写出完整步骤，并说明判断依据。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 7,
+          "minutes": 53,
+          "prereqs": []
+        },
+        {
+          "chapter": "第7章 特征值与二次型",
+          "title": "矩阵可对角化的判定条件",
+          "summary": "判断矩阵能否对角化，求可逆矩阵使之为对角阵并说明几何重数的作用，并能写出完整步骤，并说明判断依据。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 6.4,
+          "minutes": 71,
+          "prereqs": [
+            "特征值与特征向量的计算",
+            "线性变换的矩阵表示"
+          ]
+        },
+        {
+          "chapter": "第7章 特征值与二次型",
+          "title": "实对称矩阵的正交对角化",
+          "summary": "对实对称矩阵正交化特征向量，构造正交矩阵完成对角化并验证，并能写出完整步骤，并说明判断依据。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5.8,
+          "minutes": 48,
+          "prereqs": []
+        },
+        {
+          "chapter": "第8章 空间解析几何",
+          "title": "空间中平面与直线方程建立",
+          "summary": "由点法式与对称式写出平面与直线方程，求交点、夹角与距离，并能写出完整步骤，并说明判断依据。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 5.2,
+          "minutes": 36,
+          "prereqs": []
+        },
+        {
+          "chapter": "第8章 空间解析几何",
+          "title": "二次曲面方程的化简与判定",
+          "summary": "用正交变换化二次型为标准形，据标准形判断曲面类型并画出示意，并能写出完整步骤，并说明判断依据。",
+          "importance": 1,
+          "difficulty": 2,
+          "weight": 4.7,
+          "minutes": 44,
+          "prereqs": [
+            "空间中平面与直线方程建立"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "概率论与数理统计",
+      "points": [
+        {
+          "chapter": "第1章 随机事件与概率",
+          "title": "古典概型与样本空间的构造",
+          "summary": "正确设定样本空间与事件，用排列组合计数求概率并说明等可能性依据，并能写出完整步骤，并说明判断依据。",
+          "importance": 2,
+          "difficulty": 1,
+          "weight": 5.4,
+          "minutes": 37,
+          "prereqs": []
+        },
+        {
+          "chapter": "第1章 随机事件与概率",
+          "title": "概率加法乘法公式与条件概率",
+          "summary": "把复杂事件分解为互斥或独立情形，套用加法与乘法公式逐步求值，并能写出完整步骤，并说明判断依据。",
+          "importance": 2,
+          "difficulty": 1,
+          "weight": 5.4,
+          "minutes": 37,
+          "prereqs": [
+            "古典概型与样本空间的构造"
+          ]
+        },
+        {
+          "chapter": "第1章 随机事件与概率",
+          "title": "全概率公式与贝叶斯公式",
+          "summary": "按原因划分完备事件组，用全概率公式求结果概率再反推后验概率，并能写出完整步骤，并说明判断依据。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 5.9,
+          "minutes": 69,
+          "prereqs": []
+        },
+        {
+          "chapter": "第1章 随机事件与概率",
+          "title": "事件独立性的判定与运用",
+          "summary": "用定义或乘法公式验证独立性，处理两两独立与相互独立的差别，并能写出完整步骤，并说明判断依据。",
+          "importance": 1,
+          "difficulty": 2,
+          "weight": 4.9,
+          "minutes": 45,
+          "prereqs": []
+        },
+        {
+          "chapter": "第2章 随机变量及其分布",
+          "title": "离散型随机变量的分布律",
+          "summary": "写出分布律并验证归一性，由分布律求分布函数与指定区间概率，并能写出完整步骤，并说明判断依据。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5.9,
+          "minutes": 49,
+          "prereqs": [
+            "事件独立性的判定与运用"
+          ]
+        },
+        {
+          "chapter": "第2章 随机变量及其分布",
+          "title": "连续型随机变量与概率密度",
+          "summary": "由密度函数归一性定参数，求分布函数与区间概率并画出密度曲线，并能写出完整步骤，并说明判断依据。",
+          "importance": 2,
+          "difficulty": 1,
+          "weight": 5.9,
+          "minutes": 39,
+          "prereqs": []
+        },
+        {
+          "chapter": "第2章 随机变量及其分布",
+          "title": "随机变量函数的分布",
+          "summary": "用分布函数法或公式法求函数的分布，注意单调性与取值范围的划分，并能写出完整步骤，并说明判断依据。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 5.9,
+          "minutes": 69,
+          "prereqs": []
+        },
+        {
+          "chapter": "第3章 多维随机变量",
+          "title": "二维随机变量的联合分布",
+          "summary": "由联合分布求边缘分布，判断随机变量是否独立并给出理由，并能写出完整步骤，并说明判断依据。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 5.9,
+          "minutes": 69,
+          "prereqs": [
+            "随机变量函数的分布"
+          ]
+        },
+        {
+          "chapter": "第3章 多维随机变量",
+          "title": "条件分布与条件密度",
+          "summary": "在给定取值下写出条件分布，计算条件期望并解释其统计含义，并能写出完整步骤，并说明判断依据。",
+          "importance": 1,
+          "difficulty": 2,
+          "weight": 4.9,
+          "minutes": 45,
+          "prereqs": [
+            "二维随机变量的联合分布",
+            "连续型随机变量与概率密度"
+          ]
+        },
+        {
+          "chapter": "第3章 多维随机变量",
+          "title": "二维变量函数的分布",
+          "summary": "求两个随机变量和、商或极值的分布，确定积分区域并完成卷积计算，并能写出完整步骤，并说明判断依据。",
+          "importance": 1,
+          "difficulty": 2,
+          "weight": 4.9,
+          "minutes": 45,
+          "prereqs": []
+        },
+        {
+          "chapter": "第4章 数字特征",
+          "title": "数学期望与方差的计算",
+          "summary": "用定义或性质求期望与方差，处理独立和的情形并检查量纲合理性，并能写出完整步骤，并说明判断依据。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 6.6,
+          "minutes": 51,
+          "prereqs": [
+            "二维变量函数的分布"
+          ]
+        },
+        {
+          "chapter": "第4章 数字特征",
+          "title": "协方差与相关系数",
+          "summary": "计算协方差与相关系数，由独立性推不相关并指出逆命题失效的条件，并能写出完整步骤，并说明判断依据。",
+          "importance": 2,
+          "difficulty": 1,
+          "weight": 5.4,
+          "minutes": 37,
+          "prereqs": []
+        },
+        {
+          "chapter": "第5章 大数定律与极限定理",
+          "title": "切比雪夫不等式与大数定律",
+          "summary": "用切比雪夫不等式估计概率上界，说明大数定律成立的条件与结论，并能写出完整步骤，并说明判断依据。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 4.3,
+          "minutes": 32,
+          "prereqs": []
+        },
+        {
+          "chapter": "第5章 大数定律与极限定理",
+          "title": "中心极限定理的近似计算",
+          "summary": "判断是否满足中心极限定理条件，标准化后查表求近似概率，并能写出完整步骤，并说明判断依据。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5.9,
+          "minutes": 49,
+          "prereqs": [
+            "切比雪夫不等式与大数定律",
+            "数学期望与方差的计算"
+          ]
+        },
+        {
+          "chapter": "第6章 数理统计基础",
+          "title": "统计量与样本分布",
+          "summary": "由样本构造统计量，确定其分布类型并查表求分位点数值，并能写出完整步骤，并说明判断依据。",
+          "importance": 2,
+          "difficulty": 1,
+          "weight": 5.4,
+          "minutes": 37,
+          "prereqs": []
+        },
+        {
+          "chapter": "第7章 参数估计",
+          "title": "矩估计与最大似然估计",
+          "summary": "写出似然函数取对数求导，解出估计量并验证其为最大值点，并能写出完整步骤，并说明判断依据。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 6.6,
+          "minutes": 71,
+          "prereqs": []
+        },
+        {
+          "chapter": "第7章 参数估计",
+          "title": "估计量评价与区间估计",
+          "summary": "判断估计的无偏性与有效性，构造置信区间并解释置信度的含义，并能写出完整步骤，并说明判断依据。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5.4,
+          "minutes": 47,
+          "prereqs": [
+            "矩估计与最大似然估计"
+          ]
+        },
+        {
+          "chapter": "第8章 假设检验",
+          "title": "假设检验的步骤与两类错误",
+          "summary": "提出原假设与备择假设，选统计量定拒绝域，说明两类错误的控制方式，并能写出完整步骤，并说明判断依据。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 5.4,
+          "minutes": 37,
+          "prereqs": []
+        }
+      ]
+    },
+    {
+      "name": "数据科学概论",
+      "points": [
+        {
+          "chapter": "第1章 数据科学概述",
+          "title": "数据科学的学科边界与流程",
+          "summary": "说明数据科学与统计学、计算机的差别，画出一次完整分析的问题到结论链条，并能写出完整步骤。",
+          "importance": 2,
+          "difficulty": 1,
+          "weight": 6.1,
+          "minutes": 39,
+          "prereqs": []
+        },
+        {
+          "chapter": "第1章 数据科学概述",
+          "title": "数据分析问题的形式化表述",
+          "summary": "把业务问题转成可计算的目标与评价指标，指出目标与指标不一致的风险，并能写出完整步骤。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 6.8,
+          "minutes": 72,
+          "prereqs": [
+            "数据科学的学科边界与流程"
+          ]
+        },
+        {
+          "chapter": "第2章 数据生命周期",
+          "title": "数据生命周期的阶段划分",
+          "summary": "按采集、存储、处理、分析、应用划分阶段，说明各阶段的输入输出与责任人，并能写出完整步骤。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 5.5,
+          "minutes": 37,
+          "prereqs": []
+        },
+        {
+          "chapter": "第2章 数据生命周期",
+          "title": "结构化与非结构化数据辨识",
+          "summary": "判断数据属于哪一类，据类型选择存储格式与解析方式并说明理由，并能写出完整步骤，并说明判断依据。",
+          "importance": 1,
+          "difficulty": 2,
+          "weight": 5.5,
+          "minutes": 47,
+          "prereqs": []
+        },
+        {
+          "chapter": "第3章 数据采集与清洗",
+          "title": "数据采集方式与抽样偏差",
+          "summary": "比较爬取、接口、日志等采集方式，识别抽样偏差对结论的影响，并能写出完整步骤，并说明判断依据。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 6.8,
+          "minutes": 72,
+          "prereqs": [
+            "结构化与非结构化数据辨识"
+          ]
+        },
+        {
+          "chapter": "第3章 数据采集与清洗",
+          "title": "缺失值与异常值处理策略",
+          "summary": "判断缺失机制，选择删除、插补或标记方案并评估对分布的影响，并能写出完整步骤，并说明判断依据。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 7.5,
+          "minutes": 75,
+          "prereqs": []
+        },
+        {
+          "chapter": "第3章 数据采集与清洗",
+          "title": "数据清洗与一致性校验",
+          "summary": "设计去重、格式统一与交叉校验规则，写出校验失败后的处理路径，并能写出完整步骤，并说明判断依据。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 6.8,
+          "minutes": 52,
+          "prereqs": []
+        },
+        {
+          "chapter": "第4章 数据分析方法",
+          "title": "描述统计与分布特征刻画",
+          "summary": "选恰当的集中与离散指标描述数据，说明指标选择受分布形态影响，并能写出完整步骤，并说明判断依据。",
+          "importance": 2,
+          "difficulty": 1,
+          "weight": 6.1,
+          "minutes": 39,
+          "prereqs": [
+            "数据清洗与一致性校验"
+          ]
+        },
+        {
+          "chapter": "第4章 数据分析方法",
+          "title": "相关分析与因果推断的界限",
+          "summary": "计算相关系数并解释其局限，指出相关成立不能推出因果的典型情形，并能写出完整步骤，并说明判断依据。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 6.8,
+          "minutes": 72,
+          "prereqs": [
+            "描述统计与分布特征刻画",
+            "缺失值与异常值处理策略"
+          ]
+        },
+        {
+          "chapter": "第4章 数据分析方法",
+          "title": "监督与无监督学习任务区分",
+          "summary": "按有无标签区分任务类型，为给定问题选择合适的学习范式并说明依据，并能写出完整步骤，并说明判断依据。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 6.1,
+          "minutes": 49,
+          "prereqs": []
+        },
+        {
+          "chapter": "第5章 数据可视化",
+          "title": "可视化图表类型的选择依据",
+          "summary": "按变量类型与比较目的选择图表，指出误用饼图与双轴图导致的误读，并能写出完整步骤，并说明判断依据。",
+          "importance": 2,
+          "difficulty": 1,
+          "weight": 6.1,
+          "minutes": 39,
+          "prereqs": [
+            "监督与无监督学习任务区分"
+          ]
+        },
+        {
+          "chapter": "第5章 数据可视化",
+          "title": "可视化中的误导性设计识别",
+          "summary": "识别截断坐标轴、面积夸张等误导手法，说明改进后的呈现方式，并能写出完整步骤，并说明判断依据。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 5.5,
+          "minutes": 37,
+          "prereqs": []
+        },
+        {
+          "chapter": "第6章 大数据技术生态",
+          "title": "大数据技术栈的层次结构",
+          "summary": "说明采集、存储、计算、调度各组件的分工，画出组件间的数据流向，并能写出完整步骤，并说明判断依据。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 6.1,
+          "minutes": 49,
+          "prereqs": []
+        },
+        {
+          "chapter": "第6章 大数据技术生态",
+          "title": "批处理与流处理的适用场景",
+          "summary": "比较批处理与流处理的时延与成本，为给定业务选择处理模式并说明理由，并能写出完整步骤。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 6.1,
+          "minutes": 49,
+          "prereqs": [
+            "大数据技术栈的层次结构",
+            "可视化图表类型的选择依据"
+          ]
+        },
+        {
+          "chapter": "第7章 数据伦理与隐私",
+          "title": "数据隐私保护的基本手段",
+          "summary": "说明脱敏、匿名化与访问控制的差别，评估重识别风险并提出改进，并能写出完整步骤，并说明判断依据。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 6.7,
+          "minutes": 52,
+          "prereqs": []
+        },
+        {
+          "chapter": "第7章 数据伦理与隐私",
+          "title": "数据伦理与合规责任判断",
+          "summary": "针对采集与使用场景判断伦理风险，写出告知同意与最小必要的落实要点，并能写出完整步骤。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 5.5,
+          "minutes": 37,
+          "prereqs": []
+        }
+      ]
+    }
+  ]
+}

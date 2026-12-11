@@ -1,0 +1,606 @@
+{
+  "college": "生命科学学院",
+  "major": "中药学",
+  "batch": 3,
+  "courses": [
+    {
+      "name": "中药药理学",
+      "points": [
+        {
+          "chapter": "第1章 药理作用与药效学基础",
+          "title": "药效学基本概念与量效关系",
+          "summary": "能说明量效关系曲线中半数有效量的含义，判断剂量变化时药效增强与出现毒性的分界，为临床用量提供依据。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 6,
+          "minutes": 45,
+          "prereqs": []
+        },
+        {
+          "chapter": "第1章 药理作用与药效学基础",
+          "title": "中药作用的双向调节现象",
+          "summary": "能举例说明中药在不同剂量或不同机体状态下呈现相反作用的现象，判断双向调节与用药剂量、炮制方式的关系。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5,
+          "minutes": 40,
+          "prereqs": [
+            "药效学基本概念与量效关系"
+          ]
+        },
+        {
+          "chapter": "第1章 药理作用与药效学基础",
+          "title": "中药复方配伍的药效变化",
+          "summary": "能说明复方配伍后药效增强、减弱或毒性改变的表现，判断相须相使与相畏相杀在药效学上的具体差别。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 6,
+          "minutes": 60,
+          "prereqs": [
+            "药效学基本概念与量效关系",
+            "中药作用的双向调节现象"
+          ]
+        },
+        {
+          "chapter": "第2章 中药药性与药理效应",
+          "title": "四气五味与药理效应的对应",
+          "summary": "能把寒热温凉的药性与机体机能的抑制或兴奋联系起来，判断某一药性在药理实验指标上的预期变化方向。",
+          "importance": 2,
+          "difficulty": 1,
+          "weight": 4.5,
+          "minutes": 30,
+          "prereqs": []
+        },
+        {
+          "chapter": "第2章 中药药性与药理效应",
+          "title": "归经与靶器官选择性的联系",
+          "summary": "能说明归经与现代药理中靶器官作用选择性的对应关系，判断同一成分对不同脏腑作用的强弱差异来源。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5.5,
+          "minutes": 45,
+          "prereqs": [
+            "四气五味与药理效应的对应"
+          ]
+        },
+        {
+          "chapter": "第3章 解表与清热类中药药理",
+          "title": "解表药的发汗与解热作用",
+          "summary": "能说明解表药通过发汗与扩张体表血管降低体温的途径，判断其退热效果与出汗量、环境温度的关系。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5.5,
+          "minutes": 45,
+          "prereqs": []
+        },
+        {
+          "chapter": "第3章 解表与清热类中药药理",
+          "title": "清热药的抗炎与抗菌作用",
+          "summary": "能说明清热药抑制炎症介质释放与抑制病原体的双重途径，判断其在感染早期与后期的应用侧重。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 6,
+          "minutes": 60,
+          "prereqs": [
+            "解表药的发汗与解热作用"
+          ]
+        },
+        {
+          "chapter": "第3章 解表与清热类中药药理",
+          "title": "清热药对体温调节的影响",
+          "summary": "能说明清热药对体温调节中枢与产热环节的影响，判断内热证候下体温与心率同步变化的表现。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 4,
+          "minutes": 30,
+          "prereqs": [
+            "解表药的发汗与解热作用"
+          ]
+        },
+        {
+          "chapter": "第4章 泻下祛湿与温里理气类药理",
+          "title": "泻下药对肠道运动的影响",
+          "summary": "能说明泻下成分对肠道水分吸收与蠕动的影响，判断不同强度泻下药在排便时间与性状上的差别。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5,
+          "minutes": 45,
+          "prereqs": []
+        },
+        {
+          "chapter": "第4章 泻下祛湿与温里理气类药理",
+          "title": "温里药的强心与改善循环作用",
+          "summary": "能说明温里药强心、扩张血管与改善末梢循环的作用，判断寒证患者服药后四肢温度与脉象的变化。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 4,
+          "minutes": 35,
+          "prereqs": []
+        },
+        {
+          "chapter": "第5章 活血化瘀与止血类药理",
+          "title": "活血化瘀药的抗血栓作用",
+          "summary": "能说明活血化瘀药抑制血小板聚集、促进纤溶的作用环节，判断其抗血栓效果与用药时程的关系。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 5.5,
+          "minutes": 50,
+          "prereqs": []
+        },
+        {
+          "chapter": "第5章 活血化瘀与止血类药理",
+          "title": "止血药的促凝与止血环节",
+          "summary": "能说明止血药通过收缩血管、促进凝血因子生成等环节起效，判断不同出血部位应选择哪一类止血药。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 4.5,
+          "minutes": 40,
+          "prereqs": []
+        },
+        {
+          "chapter": "第5章 活血化瘀与止血类药理",
+          "title": "活血药对微循环的改善",
+          "summary": "能说明活血药改善血液流变学与微循环的机理，判断血液黏度、红细胞聚集等指标在用药后的变化方向。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 7.5,
+          "minutes": 65,
+          "prereqs": [
+            "活血化瘀药的抗血栓作用"
+          ]
+        },
+        {
+          "chapter": "第6章 补虚类中药药理",
+          "title": "补气药的免疫与代谢调节",
+          "summary": "能说明补气药增强免疫功能与调节能量代谢的途径，判断气虚模型动物在耐疲劳试验中的表现改善。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 6,
+          "minutes": 50,
+          "prereqs": []
+        },
+        {
+          "chapter": "第6章 补虚类中药药理",
+          "title": "补血与补阴药的造血影响",
+          "summary": "能说明补血药促进造血与补阴药调节内分泌的作用，判断血虚模型在外周血象与脏器重量上的恢复指标。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 8,
+          "minutes": 55,
+          "prereqs": [
+            "补气药的免疫与代谢调节"
+          ]
+        },
+        {
+          "chapter": "第7章 安神与平肝息风类药理",
+          "title": "安神药的镇静催眠作用",
+          "summary": "能说明安神药缩短入睡时间、延长睡眠时相的作用，判断其与镇静催眠药在副作用上的主要区别。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5.5,
+          "minutes": 45,
+          "prereqs": []
+        },
+        {
+          "chapter": "第8章 药理研究方法与评价",
+          "title": "中药药理实验的指标选择",
+          "summary": "能按实验目的选择在体或离体、形态或功能指标，判断指标特异性不足时会出现的假阳性结果。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 4,
+          "minutes": 35,
+          "prereqs": []
+        },
+        {
+          "chapter": "第8章 药理研究方法与评价",
+          "title": "药效评价与剂量折算方法",
+          "summary": "能说明人与动物剂量折算的体表面积法要点，判断药效评价实验中给药剂量与疗程的设置依据。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 7.5,
+          "minutes": 65,
+          "prereqs": [
+            "中药药理实验的指标选择"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "中药分析",
+      "points": [
+        {
+          "chapter": "第1章 分析工作的基本程序",
+          "title": "中药分析的任务与检验流程",
+          "summary": "能按检验目的确定取样、鉴别、检查与含量测定的顺序，判断一份报告应包含哪些可追溯的原始记录。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 6,
+          "minutes": 45,
+          "prereqs": []
+        },
+        {
+          "chapter": "第1章 分析工作的基本程序",
+          "title": "取样与样品制备的规范",
+          "summary": "能按批号与部位设计取样方案，判断取样量不足或样品不具代表性时对结论可靠性的影响。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5.5,
+          "minutes": 45,
+          "prereqs": [
+            "中药分析的任务与检验流程"
+          ]
+        },
+        {
+          "chapter": "第2章 样品的采集与前处理",
+          "title": "样品前处理的提取与净化",
+          "summary": "能按成分极性选择提取溶剂与净化方式，判断基质干扰过强时回收率偏低的原因，并说明内标法的适用场合。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 7.5,
+          "minutes": 65,
+          "prereqs": [
+            "取样与样品制备的规范"
+          ]
+        },
+        {
+          "chapter": "第2章 样品的采集与前处理",
+          "title": "供试品溶液的配制要点",
+          "summary": "能按测定方法的要求配制浓度与溶剂体系，判断溶液浑浊或浓度偏差会给结果带来什么后果。",
+          "importance": 2,
+          "difficulty": 1,
+          "weight": 4,
+          "minutes": 35,
+          "prereqs": [
+            "样品前处理的提取与净化"
+          ]
+        },
+        {
+          "chapter": "第3章 色谱分析方法",
+          "title": "薄层色谱的鉴别与判断",
+          "summary": "能按斑点位置、颜色与分离度判断薄层色谱结果，说明比移值受展开剂与薄层板质量影响的方式。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 7,
+          "minutes": 50,
+          "prereqs": [
+            "供试品溶液的配制要点"
+          ]
+        },
+        {
+          "chapter": "第3章 色谱分析方法",
+          "title": "高效液相色谱条件的选择",
+          "summary": "能按被测成分性质选择固定相、流动相与检测波长，判断保留时间漂移与峰形拖尾的调整方向。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 7.5,
+          "minutes": 65,
+          "prereqs": [
+            "薄层色谱的鉴别与判断"
+          ]
+        },
+        {
+          "chapter": "第3章 色谱分析方法",
+          "title": "气相色谱测定挥发性成分",
+          "summary": "能说明气相色谱对挥发性与热稳定性成分的适用条件，判断进样口温度设置不当造成的损失。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 4.5,
+          "minutes": 40,
+          "prereqs": [
+            "薄层色谱的鉴别与判断"
+          ]
+        },
+        {
+          "chapter": "第4章 光谱与联用技术",
+          "title": "紫外可见光谱的定量依据",
+          "summary": "能说明吸光度与浓度成正比的前提条件，判断偏离线性时该从波长、溶剂还是仪器状态查找原因。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 6,
+          "minutes": 45,
+          "prereqs": []
+        },
+        {
+          "chapter": "第4章 光谱与联用技术",
+          "title": "质谱联用技术的定性作用",
+          "summary": "能说明质谱提供分子量与碎片信息的定性价值，判断保留时间与碎片特征同时匹配才能确认成分。",
+          "importance": 2,
+          "difficulty": 3,
+          "weight": 4.5,
+          "minutes": 60,
+          "prereqs": [
+            "高效液相色谱条件的选择"
+          ]
+        },
+        {
+          "chapter": "第5章 方法学验证",
+          "title": "线性与范围的验证方法",
+          "summary": "能按标准曲线设计浓度点并判断线性相关系数是否合格，说明验证范围应覆盖标示量的哪一区间。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 4.5,
+          "minutes": 30,
+          "prereqs": []
+        },
+        {
+          "chapter": "第5章 方法学验证",
+          "title": "精密度与重复性的区别",
+          "summary": "能区分重复性、中间精密度与重现性三者考察的对象，判断同一批样品多次测定结果的离散来源。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5,
+          "minutes": 45,
+          "prereqs": [
+            "线性与范围的验证方法"
+          ]
+        },
+        {
+          "chapter": "第5章 方法学验证",
+          "title": "回收率试验与准确度评价",
+          "summary": "能按加样回收试验设计高、中、低三个浓度水平，判断回收率偏低提示的提取不完全或基质效应。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5,
+          "minutes": 45,
+          "prereqs": [
+            "线性与范围的验证方法"
+          ]
+        },
+        {
+          "chapter": "第6章 指纹图谱与特征图谱",
+          "title": "指纹图谱的建立与相似度",
+          "summary": "能按共有峰选取与相似度计算判断指纹图谱的相似程度，说明不同批次样品比对时的合理判据。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 8.5,
+          "minutes": 60,
+          "prereqs": [
+            "高效液相色谱条件的选择"
+          ]
+        },
+        {
+          "chapter": "第6章 指纹图谱与特征图谱",
+          "title": "特征图谱与共有峰的判断",
+          "summary": "能说明特征图谱中指定峰与参照峰的对应关系，判断共有峰缺失时属于质量波动还是掺伪。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5,
+          "minutes": 45,
+          "prereqs": [
+            "指纹图谱的建立与相似度"
+          ]
+        },
+        {
+          "chapter": "第7章 限量检查项目",
+          "title": "重金属与有害元素的检查",
+          "summary": "能说明有害元素限度检查的样品消解与前处理要求，判断结果超标时应追溯的原料与工艺环节。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 5,
+          "minutes": 35,
+          "prereqs": []
+        },
+        {
+          "chapter": "第7章 限量检查项目",
+          "title": "农药残留与真菌毒素检查",
+          "summary": "能说明农药残留与真菌毒素检查各自适用的样品类型，判断前处理净化不足造成的假阳性。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 7.5,
+          "minutes": 45,
+          "prereqs": [
+            "重金属与有害元素的检查"
+          ]
+        },
+        {
+          "chapter": "第8章 结果判定与质量评价",
+          "title": "检验结果判定与不合格处理",
+          "summary": "能按检验项目逐项判定并说明不合格结论的出具条件，判断复检申请在什么情形下可以受理。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 7,
+          "minutes": 55,
+          "prereqs": [
+            "中药分析的任务与检验流程",
+            "高效液相色谱条件的选择"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "药事管理与法规",
+      "points": [
+        {
+          "chapter": "第1章 药品管理法规框架",
+          "title": "药事管理的范围与法规体系",
+          "summary": "能说明药品管理法规对研制、生产、经营与使用各环节的总体要求，判断某一行为属于哪一环节的管理范围。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 7.5,
+          "minutes": 45,
+          "prereqs": []
+        },
+        {
+          "chapter": "第1章 药品管理法规框架",
+          "title": "药品的定义与分类管理",
+          "summary": "能按处方药与非处方药、特殊管理药品划分药品类别，判断某一品种在销售与使用上受到的限制。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 6,
+          "minutes": 45,
+          "prereqs": [
+            "药事管理的范围与法规体系"
+          ]
+        },
+        {
+          "chapter": "第2章 药品注册与上市管理",
+          "title": "药品注册的分类与申报流程",
+          "summary": "能按注册分类判断申报资料的重点，说明从受理、技术审评到审批各阶段的先后次序与时限要求。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 7.5,
+          "minutes": 60,
+          "prereqs": [
+            "药品的定义与分类管理"
+          ]
+        },
+        {
+          "chapter": "第2章 药品注册与上市管理",
+          "title": "上市许可与再注册的要求",
+          "summary": "能说明上市许可持有人对全生命周期质量负责的要求，判断许可证到期与变更事项应履行的手续。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 6,
+          "minutes": 45,
+          "prereqs": [
+            "药品注册的分类与申报流程"
+          ]
+        },
+        {
+          "chapter": "第3章 药品生产质量管理",
+          "title": "生产质量管理的基本要求",
+          "summary": "能说明生产质量管理对人员、厂房、设备与文件的基本要求，判断生产过程中哪些偏差必须记录。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5.5,
+          "minutes": 45,
+          "prereqs": []
+        },
+        {
+          "chapter": "第3章 药品生产质量管理",
+          "title": "批记录与生产过程控制",
+          "summary": "能说明批记录与工艺规程的对应关系，判断生产过程出现超趋势数据时应启动的调查程序。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 7,
+          "minutes": 55,
+          "prereqs": [
+            "生产质量管理的基本要求"
+          ]
+        },
+        {
+          "chapter": "第4章 药品经营与流通管理",
+          "title": "经营许可与购销管理",
+          "summary": "能按经营许可范围判断企业可否购销某类药品，说明采购验收与销售记录应当保留的内容。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5,
+          "minutes": 45,
+          "prereqs": []
+        },
+        {
+          "chapter": "第4章 药品经营与流通管理",
+          "title": "处方药与非处方药的销售",
+          "summary": "能说明处方药凭处方销售、非处方药可自行选购的差别，判断违规销售行为的认定要点，并说明含特殊管理药品成分时的处理。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 5.5,
+          "minutes": 30,
+          "prereqs": [
+            "经营许可与购销管理"
+          ]
+        },
+        {
+          "chapter": "第5章 医疗机构药事管理",
+          "title": "医疗机构药事组织与职责",
+          "summary": "能说明医疗机构药事管理与药物治疗学组织的职责分工，判断处方点评与用药监测由谁负责。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 5,
+          "minutes": 30,
+          "prereqs": []
+        },
+        {
+          "chapter": "第5章 医疗机构药事管理",
+          "title": "处方审核与调剂操作要求",
+          "summary": "能按处方审核的合法性、规范性与适宜性逐项核对，判断发现配伍禁忌时应采取的处理步骤。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 4.5,
+          "minutes": 45,
+          "prereqs": [
+            "医疗机构药事组织与职责"
+          ]
+        },
+        {
+          "chapter": "第6章 中药品种与饮片管理",
+          "title": "中药饮片的质量与购销管理",
+          "summary": "能说明中药饮片在采购、验收与储存环节的质量要求，判断饮片出现虫蛀霉变时的处置方式。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 4.5,
+          "minutes": 45,
+          "prereqs": []
+        },
+        {
+          "chapter": "第6章 中药品种与饮片管理",
+          "title": "中药材与中药品种保护制度",
+          "summary": "能说明中药材资源保护与品种保护制度的目的，判断某一品种能否作为原料合法使用与管理要求。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5.5,
+          "minutes": 45,
+          "prereqs": [
+            "中药饮片的质量与购销管理"
+          ]
+        },
+        {
+          "chapter": "第6章 中药品种与饮片管理",
+          "title": "医疗机构中药煎煮与使用管理",
+          "summary": "能说明医疗机构中药煎煮的操作规范与煎药室管理要求，判断煎煮质量不合格的常见原因。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 5,
+          "minutes": 35,
+          "prereqs": [
+            "中药材与中药品种保护制度"
+          ]
+        },
+        {
+          "chapter": "第7章 药品不良反应监测",
+          "title": "不良反应的报告与监测",
+          "summary": "能说明不良反应报告的主体、时限与报告范围，判断严重不良反应与群体事件应如何上报处置。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 7,
+          "minutes": 45,
+          "prereqs": []
+        },
+        {
+          "chapter": "第7章 药品不良反应监测",
+          "title": "药品召回的等级与处理",
+          "summary": "能按风险程度判断召回等级与召回时限，说明召回计划、通知与后续处理应包含的内容，并判断使用环节应配合的工作。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5.5,
+          "minutes": 45,
+          "prereqs": [
+            "不良反应的报告与监测"
+          ]
+        },
+        {
+          "chapter": "第8章 药品包装标签与监督",
+          "title": "说明书与标签的标注内容",
+          "summary": "能按说明书与标签的标注项目判断其内容是否完整，说明适应症、用法用量与警示语的必备要素。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 5,
+          "minutes": 35,
+          "prereqs": []
+        },
+        {
+          "chapter": "第8章 药品包装标签与监督",
+          "title": "监督检查与法律责任判断",
+          "summary": "能按监督检查发现的违法情形判断对应的法律责任种类，说明行政处罚与刑事责任的界限所在。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 8,
+          "minutes": 65,
+          "prereqs": [
+            "药事管理的范围与法规体系"
+          ]
+        }
+      ]
+    }
+  ]
+}

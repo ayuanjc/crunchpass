@@ -1,0 +1,853 @@
+{
+  "college": "健康学院",
+  "major": "护理学",
+  "batch": 2,
+  "courses": [
+    {
+      "name": "护理技能训练",
+      "points": [
+        {
+          "chapter": "第1章 无菌技术操作",
+          "title": "无菌持物钳的使用方法",
+          "summary": "能说出无菌持物钳的取放方式与可用范围，判断钳端始终向下、不可触及非无菌区的原因。",
+          "importance": 2,
+          "difficulty": 1,
+          "weight": 3.5,
+          "minutes": 30,
+          "prereqs": []
+        },
+        {
+          "chapter": "第1章 无菌技术操作",
+          "title": "无菌包的打开与无菌盘铺设",
+          "summary": "能按开包顺序取出物品并记录启用时间，判断无菌盘在铺好后有效期内保持无菌的条件，说明无菌盘使用时限的判定。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5,
+          "minutes": 50,
+          "prereqs": [
+            "无菌持物钳的使用方法"
+          ]
+        },
+        {
+          "chapter": "第1章 无菌技术操作",
+          "title": "戴无菌手套的操作要点",
+          "summary": "能说明戴干手套与湿手套的先后步骤，判断手套外面被污染后需要重新更换的情形，说明污染后立即更换的处理。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 2.5,
+          "minutes": 35,
+          "prereqs": [
+            "无菌持物钳的使用方法"
+          ]
+        },
+        {
+          "chapter": "第2章 消毒隔离技术",
+          "title": "洗手指征与七步洗手法",
+          "summary": "能说出接触病人前后必须洗手的时机，按七步法完成揉搓并判断每一步覆盖的手部区域，说明每步揉搓时间的要求。",
+          "importance": 3,
+          "difficulty": 1,
+          "weight": 7,
+          "minutes": 30,
+          "prereqs": []
+        },
+        {
+          "chapter": "第2章 消毒隔离技术",
+          "title": "隔离衣的穿脱顺序",
+          "summary": "能按穿隔离衣的顺序说明衣领、袖口与腰带的要求，判断脱衣时清洁面与污染面的处理，说明清洁面始终朝外的道理。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5,
+          "minutes": 50,
+          "prereqs": [
+            "洗手指征与七步洗手法"
+          ]
+        },
+        {
+          "chapter": "第2章 消毒隔离技术",
+          "title": "常用消毒液的浓度与用途",
+          "summary": "能说出含氯消毒剂与戊二醛的常用浓度与适用对象，判断不同物品应当选择的消毒方法，说明浓度过高或过低的影响。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 2.5,
+          "minutes": 30,
+          "prereqs": []
+        },
+        {
+          "chapter": "第3章 注射技术",
+          "title": "药液抽吸与排气操作",
+          "summary": "能按安瓿与密封瓶的不同说明抽吸步骤，判断抽药后排气、保持针尖斜面朝下的原因，说明抽吸过程的无菌要求。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5,
+          "minutes": 55,
+          "prereqs": []
+        },
+        {
+          "chapter": "第3章 注射技术",
+          "title": "肌内注射的体位与定位",
+          "summary": "能说明臀大肌十字法与连线法的定位，判断侧卧位、俯卧位与坐位时注射部位的暴露要点。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 7.5,
+          "minutes": 60,
+          "prereqs": [
+            "药液抽吸与排气操作"
+          ]
+        },
+        {
+          "chapter": "第3章 注射技术",
+          "title": "皮内与皮下注射的进针角度",
+          "summary": "能比较皮内、皮下与肌内注射的进针角度与深度，判断药液注入层次不同带来的临床用途。",
+          "importance": 2,
+          "difficulty": 1,
+          "weight": 5,
+          "minutes": 35,
+          "prereqs": [
+            "肌内注射的体位与定位"
+          ]
+        },
+        {
+          "chapter": "第4章 静脉输液与输血",
+          "title": "静脉留置针的穿刺与固定",
+          "summary": "能按选择血管、进针与送管的顺序说明留置针穿刺要点，判断封管与固定对延长留置的意义。",
+          "importance": 2,
+          "difficulty": 3,
+          "weight": 6,
+          "minutes": 90,
+          "prereqs": []
+        },
+        {
+          "chapter": "第4章 静脉输液与输血",
+          "title": "输液速度的计算与调节",
+          "summary": "能按滴系数与输液总量换算每分钟滴数，判断老年与心肺功能不全病人滴速应调慢的依据。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 8.5,
+          "minutes": 85,
+          "prereqs": [
+            "静脉留置针的穿刺与固定"
+          ]
+        },
+        {
+          "chapter": "第4章 静脉输液与输血",
+          "title": "输血前的核对与输注",
+          "summary": "能说明输血前双人核对的项目与血液取回后的输注时限，判断输血反应最早的观察指标，说明出现寒战时的处理顺序。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 9,
+          "minutes": 95,
+          "prereqs": [
+            "输液速度的计算与调节"
+          ]
+        },
+        {
+          "chapter": "第5章 导尿与灌肠技术",
+          "title": "女病人导尿的消毒顺序",
+          "summary": "能按由外向内、自上而下的顺序说明消毒步骤，判断导尿管插入深度与见尿后再进的条件。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 8.5,
+          "minutes": 100,
+          "prereqs": []
+        },
+        {
+          "chapter": "第5章 导尿与灌肠技术",
+          "title": "大量不保留灌肠的操作",
+          "summary": "能说明灌肠液量、温度与液面高度的要求，判断灌肠中病人出现腹痛、面色苍白时的处理。",
+          "importance": 1,
+          "difficulty": 2,
+          "weight": 3,
+          "minutes": 60,
+          "prereqs": [
+            "女病人导尿的消毒顺序"
+          ]
+        },
+        {
+          "chapter": "第6章 氧疗与吸痰技术",
+          "title": "氧气吸入的流量与湿化",
+          "summary": "能按缺氧程度说明氧流量与给氧方式的选择，判断慢性阻塞性肺疾病病人需低流量吸氧的原因。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5,
+          "minutes": 55,
+          "prereqs": []
+        },
+        {
+          "chapter": "第6章 氧疗与吸痰技术",
+          "title": "吸痰的操作与负压选择",
+          "summary": "能说明吸痰前后的给氧与负压范围，判断每次吸引时间、插管深度与无菌操作的具体要求。",
+          "importance": 2,
+          "difficulty": 3,
+          "weight": 6,
+          "minutes": 85,
+          "prereqs": [
+            "氧气吸入的流量与湿化"
+          ]
+        },
+        {
+          "chapter": "第7章 心肺复苏与抢救配合",
+          "title": "成人心肺复苏的按压要点",
+          "summary": "能说明按压部位、深度与频率的要求，判断按压与通气比例以及中断时间对复苏效果的影响。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 9,
+          "minutes": 110,
+          "prereqs": []
+        },
+        {
+          "chapter": "第7章 心肺复苏与抢救配合",
+          "title": "抢救配合与用药核对",
+          "summary": "能说出抢救时口头医嘱的执行与补记要求，判断抢救车药品与器械班班交接时的核对内容。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 2,
+          "minutes": 25,
+          "prereqs": [
+            "成人心肺复苏的按压要点"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "健康评估",
+      "points": [
+        {
+          "chapter": "第1章 健康史采集",
+          "title": "健康史的内容与问诊技巧",
+          "summary": "能按现病史、既往史与家族史列出问诊条目，判断主诉书写应包含的起病时间与主要症状。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5,
+          "minutes": 55,
+          "prereqs": []
+        },
+        {
+          "chapter": "第1章 健康史采集",
+          "title": "主诉与现病史的记录要点",
+          "summary": "能按时间顺序归纳现病史的发生与演变，判断主诉应控制在主要症状与持续时间的范围，说明记录中避免使用诊断术语的原因。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 3,
+          "minutes": 30,
+          "prereqs": [
+            "健康史的内容与问诊技巧"
+          ]
+        },
+        {
+          "chapter": "第2章 常见症状评估",
+          "title": "发热的热型与伴随症状",
+          "summary": "能按体温曲线区分稽留热、弛张热与间歇热，判断发热伴随的寒战、皮疹所提示的病因方向。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 8,
+          "minutes": 55,
+          "prereqs": []
+        },
+        {
+          "chapter": "第2章 常见症状评估",
+          "title": "疼痛的部位与性质评估",
+          "summary": "能按部位、性质、程度与诱因描述疼痛，判断心绞痛与急腹症疼痛在放射与缓解方式上的差别。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5,
+          "minutes": 60,
+          "prereqs": []
+        },
+        {
+          "chapter": "第2章 常见症状评估",
+          "title": "水肿与呼吸困难的评估",
+          "summary": "能按凹陷性与非凹陷性区分水肿性质，判断端坐呼吸与夜间阵发性呼吸困难所提示的机制。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5,
+          "minutes": 55,
+          "prereqs": []
+        },
+        {
+          "chapter": "第2章 常见症状评估",
+          "title": "咳嗽咳痰与咯血的鉴别",
+          "summary": "能按痰液性状与出血方式区分咯血与呕血，判断大咯血时窒息先兆的识别与体位要求，说明咯血量的分级依据。",
+          "importance": 1,
+          "difficulty": 2,
+          "weight": 3.5,
+          "minutes": 50,
+          "prereqs": []
+        },
+        {
+          "chapter": "第3章 基本检查方法",
+          "title": "视触叩听的基本方法",
+          "summary": "能按顺序说明视诊、触诊、叩诊与听诊的操作要求，判断各方法适用部位与病人的体位配合。",
+          "importance": 2,
+          "difficulty": 1,
+          "weight": 4,
+          "minutes": 35,
+          "prereqs": []
+        },
+        {
+          "chapter": "第3章 基本检查方法",
+          "title": "浅表淋巴结的触诊",
+          "summary": "能按耳前、颌下、锁骨上与腹股沟的顺序触诊，判断淋巴结大小、质地与活动度的记录内容。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 3,
+          "minutes": 30,
+          "prereqs": [
+            "视触叩听的基本方法"
+          ]
+        },
+        {
+          "chapter": "第4章 胸部评估",
+          "title": "胸廓与肺部的叩诊",
+          "summary": "能说明清音、浊音与实音的叩诊部位与手法，判断肺气肿与胸腔积液时叩诊音的改变，说明叩诊顺序与体位配合。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 8,
+          "minutes": 85,
+          "prereqs": [
+            "视触叩听的基本方法"
+          ]
+        },
+        {
+          "chapter": "第4章 胸部评估",
+          "title": "心脏的听诊区与瓣膜",
+          "summary": "能指出二尖瓣、肺动脉瓣、主动脉瓣与三尖瓣听诊区的位置，判断各瓣膜病变的听诊部位。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 8.5,
+          "minutes": 95,
+          "prereqs": [
+            "视触叩听的基本方法"
+          ]
+        },
+        {
+          "chapter": "第4章 胸部评估",
+          "title": "正常心音与杂音听诊",
+          "summary": "能区分第一心音与第二心音的形成与听诊特点，判断收缩期杂音与舒张期杂音的临床意义。",
+          "importance": 2,
+          "difficulty": 3,
+          "weight": 6,
+          "minutes": 80,
+          "prereqs": [
+            "心脏的听诊区与瓣膜"
+          ]
+        },
+        {
+          "chapter": "第5章 腹部评估",
+          "title": "腹部的分区与触诊",
+          "summary": "能按四区法与九区法说明腹部脏器位置，判断腹肌紧张、压痛与反跳痛的检查手法，说明触诊先浅后深的顺序。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 7.5,
+          "minutes": 60,
+          "prereqs": [
+            "视触叩听的基本方法"
+          ]
+        },
+        {
+          "chapter": "第5章 腹部评估",
+          "title": "肝脾触诊与腹水检查",
+          "summary": "能说明双手触诊与冲击触诊的手法，判断移动性浊音的检查方法与腹水量的估计，说明触诊时病人屈膝的意义。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 8,
+          "minutes": 90,
+          "prereqs": [
+            "腹部的分区与触诊"
+          ]
+        },
+        {
+          "chapter": "第6章 神经系统评估",
+          "title": "神经反射的检查方法",
+          "summary": "能按肱二头肌、膝腱与跟腱反射说明检查手法，判断反射减弱与亢进对应部位的定位，说明检查时的体位与放松要求。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 3,
+          "minutes": 35,
+          "prereqs": []
+        },
+        {
+          "chapter": "第6章 神经系统评估",
+          "title": "病理反射与脑膜刺激征",
+          "summary": "能说明巴宾斯基征与克氏征的检查方法，判断阳性结果所提示的锥体束与脑膜病变，说明避免误判的检查要点。",
+          "importance": 2,
+          "difficulty": 3,
+          "weight": 6,
+          "minutes": 85,
+          "prereqs": [
+            "神经反射的检查方法"
+          ]
+        },
+        {
+          "chapter": "第7章 实验室检查",
+          "title": "血常规的结果判读",
+          "summary": "能说明血红蛋白、白细胞与血小板的参考区间，判断感染、贫血与出血倾向的结果组合，说明标本溶血对结果的影响。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5,
+          "minutes": 55,
+          "prereqs": []
+        },
+        {
+          "chapter": "第7章 实验室检查",
+          "title": "尿液与粪便检查的意义",
+          "summary": "能说明尿蛋白、尿糖与粪隐血的标本要求，判断标本污染与送检时间对结果的影响，说明留取标本的容器与送检时间。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 3,
+          "minutes": 35,
+          "prereqs": [
+            "血常规的结果判读"
+          ]
+        },
+        {
+          "chapter": "第8章 心电图检查",
+          "title": "心电图各波段的测量",
+          "summary": "能按定标电压测量各波振幅与间期，判断窦性心律的判定条件与心率换算的方法，说明定标电压与走纸速度的影响。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 8.5,
+          "minutes": 100,
+          "prereqs": []
+        }
+      ]
+    },
+    {
+      "name": "内科护理学",
+      "points": [
+        {
+          "chapter": "第1章 呼吸系统疾病病人的护理",
+          "title": "慢性阻塞性肺疾病的护理",
+          "summary": "能说明持续低流量吸氧与缩唇呼吸的要点，判断急性加重期痰液引流与呼吸功能锻炼的安排。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 6.5,
+          "minutes": 65,
+          "prereqs": []
+        },
+        {
+          "chapter": "第1章 呼吸系统疾病病人的护理",
+          "title": "支气管哮喘急性发作的护理",
+          "summary": "能识别哮喘发作的先兆与呼吸困难程度，判断体位、氧疗与雾化给药在急性发作期的配合。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 4.5,
+          "minutes": 60,
+          "prereqs": [
+            "慢性阻塞性肺疾病的护理"
+          ]
+        },
+        {
+          "chapter": "第1章 呼吸系统疾病病人的护理",
+          "title": "肺炎病人的病情观察",
+          "summary": "能按体温、痰液性状与呼吸频率判断肺部感染变化，说明留取痰培养标本的时机与要求，说明高热时的降温护理要点。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 2.5,
+          "minutes": 35,
+          "prereqs": []
+        },
+        {
+          "chapter": "第2章 循环系统疾病病人的护理",
+          "title": "心力衰竭的分级与护理",
+          "summary": "能按活动耐力划分心功能分级，判断端坐位、限盐与液体入量控制在中重度心衰中的应用。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 4.5,
+          "minutes": 65,
+          "prereqs": []
+        },
+        {
+          "chapter": "第3章 消化系统疾病病人的护理",
+          "title": "急性心肌梗死的护理配合",
+          "summary": "能说明胸痛发作时的卧床、镇痛与吸氧要求，判断心律失常与心源性休克早期的监测指标。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 8.5,
+          "minutes": 100,
+          "prereqs": [
+            "心力衰竭的分级与护理"
+          ]
+        },
+        {
+          "chapter": "第2章 循环系统疾病病人的护理",
+          "title": "高血压病人的用药指导",
+          "summary": "能说明降压药服用时间与不可突然停药的原因，判断血压测量与家庭自测记录的规范要求。",
+          "importance": 2,
+          "difficulty": 1,
+          "weight": 4,
+          "minutes": 40,
+          "prereqs": []
+        },
+        {
+          "chapter": "第3章 消化系统疾病病人的护理",
+          "title": "消化性溃疡的饮食护理",
+          "summary": "能说明溃疡病少食多餐与避免刺激食物的理由，判断呕血黑便时应观察的出血量指标，说明出血期的禁食要求。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 2.5,
+          "minutes": 35,
+          "prereqs": []
+        },
+        {
+          "chapter": "第3章 消化系统疾病病人的护理",
+          "title": "上消化道出血的急救护理",
+          "summary": "能按卧位、禁食与建立静脉通路的顺序说明急救配合，判断呕血时防止窒息的体位要求，说明估计出血量的观察指标。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 8,
+          "minutes": 95,
+          "prereqs": [
+            "消化性溃疡的饮食护理"
+          ]
+        },
+        {
+          "chapter": "第3章 消化系统疾病病人的护理",
+          "title": "肝硬化腹水的护理",
+          "summary": "能说明限钠限水与每日测量体重的意义，判断大量腹水病人放腹水后需要观察的并发症，说明放腹水速度与液量的限制。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 4.5,
+          "minutes": 65,
+          "prereqs": [
+            "消化性溃疡的饮食护理"
+          ]
+        },
+        {
+          "chapter": "第4章 泌尿系统疾病病人的护理",
+          "title": "急性肾小球肾炎的护理",
+          "summary": "能说明急性期卧床与限盐限水的依据，判断水肿、血尿与血压变化之间的观察要点，说明尿量与血压的记录要求。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 2.5,
+          "minutes": 35,
+          "prereqs": []
+        },
+        {
+          "chapter": "第4章 泌尿系统疾病病人的护理",
+          "title": "慢性肾衰竭的饮食护理",
+          "summary": "能按肾功能分期说明优质低蛋白与限钾限磷的原则，判断透析病人体重与出入量的记录要求。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 8,
+          "minutes": 90,
+          "prereqs": [
+            "急性肾小球肾炎的护理"
+          ]
+        },
+        {
+          "chapter": "第5章 血液系统疾病病人的护理",
+          "title": "缺铁性贫血的护理",
+          "summary": "能说明铁剂空腹服用与同服维生素丙的意义，判断服用铁剂后大便变黑与牙齿染色的处理。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 2.5,
+          "minutes": 30,
+          "prereqs": []
+        },
+        {
+          "chapter": "第5章 血液系统疾病病人的护理",
+          "title": "化疗病人的骨髓抑制护理",
+          "summary": "能说明化疗后白细胞下降的时间规律，判断保护性隔离、口腔护理与感染征象的观察要点。",
+          "importance": 2,
+          "difficulty": 3,
+          "weight": 5,
+          "minutes": 95,
+          "prereqs": []
+        },
+        {
+          "chapter": "第6章 内分泌与代谢性疾病病人的护理",
+          "title": "糖尿病的饮食与运动指导",
+          "summary": "能按体重与活动量计算总热量并分配三餐，判断运动时间、强度与低血糖预防的对应关系。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 6.5,
+          "minutes": 65,
+          "prereqs": []
+        },
+        {
+          "chapter": "第6章 内分泌与代谢性疾病病人的护理",
+          "title": "胰岛素注射与低血糖处理",
+          "summary": "能说明胰岛素保存、注射部位轮换与起效时间，判断低血糖先兆表现与口服糖类的处理顺序。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 8,
+          "minutes": 90,
+          "prereqs": [
+            "糖尿病的饮食与运动指导"
+          ]
+        },
+        {
+          "chapter": "第6章 内分泌与代谢性疾病病人的护理",
+          "title": "甲状腺功能亢进的护理",
+          "summary": "能说明甲亢病人高热量高蛋白饮食的依据，判断突眼护理与心率、体重变化的观察重点，说明基础代谢率测定的条件。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 4.5,
+          "minutes": 60,
+          "prereqs": []
+        },
+        {
+          "chapter": "第7章 风湿性疾病病人的护理",
+          "title": "系统性红斑狼疮的护理",
+          "summary": "能说明避免日晒与感染对控制病情的作用，判断激素治疗期间需观察的副作用与服药依从性。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 2.5,
+          "minutes": 35,
+          "prereqs": []
+        },
+        {
+          "chapter": "第8章 神经系统疾病病人的护理",
+          "title": "脑卒中急性期的体位护理",
+          "summary": "能说明急性期头肩抬高的目的与翻身间隔，判断吞咽障碍病人进食体位与误吸预防的要点。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 4.5,
+          "minutes": 65,
+          "prereqs": []
+        },
+        {
+          "chapter": "第8章 神经系统疾病病人的护理",
+          "title": "脑出血病人的病情观察",
+          "summary": "能按意识、瞳孔与血压判断颅内压变化，说明脱水治疗期间需要监测的尿量与电解质指标。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 8,
+          "minutes": 100,
+          "prereqs": [
+            "脑卒中急性期的体位护理"
+          ]
+        },
+        {
+          "chapter": "第8章 神经系统疾病病人的护理",
+          "title": "癫痫发作的现场护理",
+          "summary": "能说明发作时保护头部与防止舌咬伤的措施，判断发作后意识恢复期需观察的内容与禁忌。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 2.5,
+          "minutes": 35,
+          "prereqs": [
+            "脑卒中急性期的体位护理"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "外科护理学",
+      "points": [
+        {
+          "chapter": "第1章 水电解质与酸碱失衡病人的护理",
+          "title": "等渗性缺水的补液护理",
+          "summary": "能按失水程度估算补液量并安排先盐后糖的顺序，判断尿量、皮肤弹性与中心静脉压的意义。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 7,
+          "minutes": 65,
+          "prereqs": []
+        },
+        {
+          "chapter": "第1章 水电解质与酸碱失衡病人的护理",
+          "title": "低钾血症的表现与补钾",
+          "summary": "能说明低钾时肌无力与心律改变的特点，判断补钾浓度、速度与见尿补钾的具体限制，说明心电图改变的观察意义。",
+          "importance": 2,
+          "difficulty": 3,
+          "weight": 5,
+          "minutes": 85,
+          "prereqs": [
+            "等渗性缺水的补液护理"
+          ]
+        },
+        {
+          "chapter": "第2章 外科休克病人的护理",
+          "title": "外科休克的血流动力学监测",
+          "summary": "能说明中心静脉压与血压组合所提示的容量状态，判断休克病人补液试验的做法与判断标准。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 7.5,
+          "minutes": 95,
+          "prereqs": []
+        },
+        {
+          "chapter": "第2章 外科休克病人的护理",
+          "title": "休克病人的体位与保温",
+          "summary": "能说明休克体位抬高下肢的目的，判断保温、吸氧与限制搬动在抢救过程中的先后次序，说明不宜局部加温的原因。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 2.5,
+          "minutes": 35,
+          "prereqs": []
+        },
+        {
+          "chapter": "第3章 手术室管理与麻醉护理",
+          "title": "手术区皮肤消毒与铺巾",
+          "summary": "能按由内向外、自上而下的顺序说明消毒范围，判断铺巾顺序与手术区无菌屏障的维持，说明消毒范围超出切口的距离。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 4.5,
+          "minutes": 60,
+          "prereqs": []
+        },
+        {
+          "chapter": "第3章 手术室管理与麻醉护理",
+          "title": "全身麻醉的配合与观察",
+          "summary": "能说明全麻诱导与苏醒期的体位与呼吸道管理，判断呕吐、舌后坠与喉痉挛的识别与处理。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 2.5,
+          "minutes": 35,
+          "prereqs": []
+        },
+        {
+          "chapter": "第4章 围手术期病人的护理",
+          "title": "术前准备与禁食要求",
+          "summary": "能说明术前禁食禁饮的时间与皮肤、肠道准备，判断戒烟、口腔清洁与心理准备的作用，说明术前置胃管与导尿的指征。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 6,
+          "minutes": 65,
+          "prereqs": []
+        },
+        {
+          "chapter": "第4章 围手术期病人的护理",
+          "title": "术后体位与早期活动",
+          "summary": "能按手术部位选择术后体位，判断早期下床活动对肺部并发症与下肢血栓的预防意义，说明活动中需要停止的情形。",
+          "importance": 2,
+          "difficulty": 1,
+          "weight": 4,
+          "minutes": 40,
+          "prereqs": [
+            "术前准备与禁食要求"
+          ]
+        },
+        {
+          "chapter": "第4章 围手术期病人的护理",
+          "title": "术后并发症的观察",
+          "summary": "能说明术后出血、切口感染与肺不张的早期表现，判断腹胀、尿潴留与深静脉血栓的预防。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 8,
+          "minutes": 95,
+          "prereqs": [
+            "术前准备与禁食要求"
+          ]
+        },
+        {
+          "chapter": "第5章 外科营养支持护理",
+          "title": "肠内营养支持的护理",
+          "summary": "能说明鼻饲管的固定与营养液的温度、速度，判断喂养后腹胀腹泻与误吸的预防措施，说明冲管与体位保持的时间。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 2.5,
+          "minutes": 35,
+          "prereqs": []
+        },
+        {
+          "chapter": "第5章 外科营养支持护理",
+          "title": "肠外营养的输注护理",
+          "summary": "能说明中心静脉导管的维护与输注速度的控制，判断高血糖、导管感染与空气栓塞的观察要点。",
+          "importance": 2,
+          "difficulty": 3,
+          "weight": 5,
+          "minutes": 85,
+          "prereqs": []
+        },
+        {
+          "chapter": "第6章 外科感染病人的护理",
+          "title": "外科感染的局部处理",
+          "summary": "能说明患部制动、抬高与局部热敷的作用，判断脓肿切开引流的指征与引流管护理要求，说明引流通畅的观察内容。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 2.5,
+          "minutes": 30,
+          "prereqs": []
+        },
+        {
+          "chapter": "第6章 外科感染病人的护理",
+          "title": "破伤风病人的护理与隔离",
+          "summary": "能说明病室遮光安静与减少刺激的原因，判断抽搐发作时的保护措施与呼吸道管理要点，说明病室环境的具体要求。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 4.5,
+          "minutes": 60,
+          "prereqs": []
+        },
+        {
+          "chapter": "第7章 损伤与烧伤病人的护理",
+          "title": "烧伤面积与深度的估计",
+          "summary": "能按中国新九分法与手掌法估算面积，判断一度、浅二度与三度烧伤在创面表现上的区别。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 8,
+          "minutes": 100,
+          "prereqs": []
+        },
+        {
+          "chapter": "第7章 损伤与烧伤病人的护理",
+          "title": "烧伤创面的护理要点",
+          "summary": "能说明包扎疗法与暴露疗法的选择依据，判断创面感染与受压部位换药的观察要求，说明换药时的无菌操作顺序。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 4.5,
+          "minutes": 65,
+          "prereqs": [
+            "烧伤面积与深度的估计"
+          ]
+        },
+        {
+          "chapter": "第7章 损伤与烧伤病人的护理",
+          "title": "烧伤病人补液的安排",
+          "summary": "能按体重与烧伤面积计算补液总量，判断前八小时输入量与尿量、心率监测的调整依据，说明以尿量调整滴速的依据。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 7.5,
+          "minutes": 95,
+          "prereqs": [
+            "烧伤面积与深度的估计"
+          ]
+        },
+        {
+          "chapter": "第8章 普外科疾病病人的护理",
+          "title": "急性阑尾炎的术前观察",
+          "summary": "能说明转移性右下腹痛与麦氏点压痛的观察要点，判断禁用止痛剂与灌肠的原因，说明观察期间禁用止痛剂的原因。",
+          "importance": 2,
+          "difficulty": 1,
+          "weight": 4,
+          "minutes": 35,
+          "prereqs": []
+        },
+        {
+          "chapter": "第8章 普外科疾病病人的护理",
+          "title": "胆道引流管的护理",
+          "summary": "能说明引流袋位置与引流液性状的观察，判断胆汁引流量突然减少时需排查的管道问题，说明引流液颜色异常的提示。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 4.5,
+          "minutes": 55,
+          "prereqs": []
+        },
+        {
+          "chapter": "第9章 骨科疾病病人的护理",
+          "title": "骨折病人的固定与搬运",
+          "summary": "能说明患肢制动与夹板固定的要求，判断脊柱骨折病人搬运时保持躯干平直的原因，说明固定后观察末梢循环的内容。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 6,
+          "minutes": 65,
+          "prereqs": []
+        },
+        {
+          "chapter": "第9章 骨科疾病病人的护理",
+          "title": "石膏固定后的观察",
+          "summary": "能说明石膏边缘皮肤与末梢循环的观察内容，判断肢体肿胀、疼痛加剧时切开减压的指征。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 4,
+          "minutes": 55,
+          "prereqs": [
+            "骨折病人的固定与搬运"
+          ]
+        }
+      ]
+    }
+  ]
+}

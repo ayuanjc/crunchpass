@@ -1,0 +1,873 @@
+{
+ "college": "外国语学院",
+ "major": "商务英语",
+ "batch": 3,
+ "courses": [
+  {
+   "name": "商务笔译",
+   "points": [
+    {
+     "chapter": "第1章 笔译规范与流程",
+     "title": "商务笔译的流程与交付规范",
+     "summary": "能说出接稿、分析、翻译、审校、交付的完整流程，判断某一步缺失会造成哪类译文缺陷。",
+     "importance": 1,
+     "difficulty": 1,
+     "weight": 4,
+     "minutes": 28,
+     "prereqs": []
+    },
+    {
+     "chapter": "第1章 笔译规范与流程",
+     "title": "平行文本的检索与使用",
+     "summary": "能按文体与主题检索双语平行文本，提取可复用的句式和术语，并判断所找材料是否具有权威性。",
+     "importance": 3,
+     "difficulty": 2,
+     "weight": 6.9,
+     "minutes": 54,
+     "prereqs": [
+      "商务笔译的流程与交付规范"
+     ]
+    },
+    {
+     "chapter": "第2章 平行文本与术语管理",
+     "title": "术语库与翻译记忆库的建立",
+     "summary": "能说明术语条目应包含的字段，区分术语库与记忆库的功能，判断哪些表述适合收进术语库。",
+     "importance": 1,
+     "difficulty": 1,
+     "weight": 4.7,
+     "minutes": 36,
+     "prereqs": [
+      "平行文本的检索与使用"
+     ]
+    },
+    {
+     "chapter": "第3章 合同与协议笔译",
+     "title": "合同首部与定义的翻译",
+     "summary": "能翻译合同主体、鉴于条款与定义部分，保持定义词的一致性，避免同名不同义造成歧义。",
+     "importance": 3,
+     "difficulty": 2,
+     "weight": 6.7,
+     "minutes": 49,
+     "prereqs": [
+      "商务笔译的流程与交付规范"
+     ]
+    },
+    {
+     "chapter": "第3章 合同与协议笔译",
+     "title": "权利义务条款的翻译",
+     "summary": "能翻译含条件、时限与例外条款的句子，保持权利义务主体对应，不遗漏限定语与假设情形。",
+     "importance": 3,
+     "difficulty": 3,
+     "weight": 7.1,
+     "minutes": 74,
+     "prereqs": [
+      "合同首部与定义的翻译"
+     ]
+    },
+    {
+     "chapter": "第3章 合同与协议笔译",
+     "title": "违约责任与争议解决条款",
+     "summary": "能翻译违约金、不可抗力与仲裁条款，判断译文是否保留了原条款的适用顺序与排他效力。",
+     "importance": 2,
+     "difficulty": 3,
+     "weight": 4.7,
+     "minutes": 78,
+     "prereqs": [
+      "权利义务条款的翻译"
+     ]
+    },
+    {
+     "chapter": "第4章 招投标文件笔译",
+     "title": "招标公告的文体与译法",
+     "summary": "能识别招标公告的程式化表达，翻译资格要求与投标截止安排，保持公告的正式语气与信息完整。",
+     "importance": 2,
+     "difficulty": 2,
+     "weight": 4.7,
+     "minutes": 46,
+     "prereqs": [
+      "商务笔译的流程与交付规范"
+     ]
+    },
+    {
+     "chapter": "第4章 招投标文件笔译",
+     "title": "投标文件的资质表述",
+     "summary": "能翻译营业执照、业绩证明与财务资质表述，核对数字单位与主体名称，避免资质信息失真。",
+     "importance": 1,
+     "difficulty": 1,
+     "weight": 2.8,
+     "minutes": 29,
+     "prereqs": [
+      "招标公告的文体与译法"
+     ]
+    },
+    {
+     "chapter": "第5章 企业与宣传文本笔译",
+     "title": "企业简介的中译英改写",
+     "summary": "能按英文读者习惯重组信息，压缩荣誉罗列，把资质与业绩前置，同时保留对外宣传的正面语气。",
+     "importance": 2,
+     "difficulty": 3,
+     "weight": 7.1,
+     "minutes": 80,
+     "prereqs": [
+      "商务笔译的流程与交付规范"
+     ]
+    },
+    {
+     "chapter": "第5章 企业与宣传文本笔译",
+     "title": "年报中的财务表述翻译",
+     "summary": "能翻译营收、毛利率与现金流相关表述，核对口径与期间，判断译文中的同比与占比是否表述准确。",
+     "importance": 3,
+     "difficulty": 3,
+     "weight": 7.4,
+     "minutes": 68,
+     "prereqs": [
+      "企业简介的中译英改写"
+     ]
+    },
+    {
+     "chapter": "第5章 企业与宣传文本笔译",
+     "title": "宣传口号的本地化改写",
+     "summary": "能判断口号中双关与节奏的可译性，在保留核心诉求的前提下重写，避免直译造成的生硬与歧义。",
+     "importance": 2,
+     "difficulty": 2,
+     "weight": 4.4,
+     "minutes": 51,
+     "prereqs": [
+      "企业简介的中译英改写"
+     ]
+    },
+    {
+     "chapter": "第6章 外贸单证笔译",
+     "title": "信用证条款的翻译",
+     "summary": "能翻译信用证的当事人、单据要求与有效期条款，保持术语与单证名称统一，不改变付款条件的效力。",
+     "importance": 3,
+     "difficulty": 3,
+     "weight": 7.2,
+     "minutes": 80,
+     "prereqs": [
+      "权利义务条款的翻译"
+     ]
+    },
+    {
+     "chapter": "第6章 外贸单证笔译",
+     "title": "发票与提单的字段翻译",
+     "summary": "能对应翻译发票与提单的字段名称，处理港口、包装与唛头信息，保证字段位置与含义一致。",
+     "importance": 1,
+     "difficulty": 1,
+     "weight": 4.7,
+     "minutes": 28,
+     "prereqs": [
+      "信用证条款的翻译"
+     ]
+    },
+    {
+     "chapter": "第7章 技术说明文本笔译",
+     "title": "产品说明书的句式处理",
+     "summary": "能翻译操作步骤与警示语，改用短句和祈使句，保持警告等级与安全提示的强度不被削弱。",
+     "importance": 2,
+     "difficulty": 2,
+     "weight": 4.5,
+     "minutes": 51,
+     "prereqs": [
+      "商务笔译的流程与交付规范"
+     ]
+    },
+    {
+     "chapter": "第7章 技术说明文本笔译",
+     "title": "数字、单位与规格的转换",
+     "summary": "能完成计量单位换算与公差表述转换，核对小数位与进位规则，判断换算后的数值是否仍在合同允许范围。",
+     "importance": 3,
+     "difficulty": 2,
+     "weight": 7.1,
+     "minutes": 59,
+     "prereqs": [
+      "产品说明书的句式处理"
+     ]
+    },
+    {
+     "chapter": "第8章 机辅翻译与译后编辑",
+     "title": "机器译文错误的识别类型",
+     "summary": "能归类机译常见错误为漏译、术语错配与逻辑颠倒，标注错误位置并说明判定依据，给出可接受的改译表达。",
+     "importance": 2,
+     "difficulty": 3,
+     "weight": 6.9,
+     "minutes": 68,
+     "prereqs": [
+      "平行文本的检索与使用"
+     ]
+    },
+    {
+     "chapter": "第8章 机辅翻译与译后编辑",
+     "title": "译后编辑的操作规范",
+     "summary": "能按轻度与深度编辑的差别设定修改幅度，保留原文术语，记录修改理由以便复核与追溯。",
+     "importance": 2,
+     "difficulty": 1,
+     "weight": 4.4,
+     "minutes": 32,
+     "prereqs": [
+      "机器译文错误的识别类型"
+     ]
+    },
+    {
+     "chapter": "第9章 译文质量评估",
+     "title": "译文质量评估的维度",
+     "summary": "能按准确、术语一致、流畅与格式四项打分，给出扣分理由，据此判断译稿能否交付，并写明退回返修的条件。",
+     "importance": 1,
+     "difficulty": 1,
+     "weight": 4.7,
+     "minutes": 36,
+     "prereqs": [
+      "译后编辑的操作规范"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "商学导论",
+   "points": [
+    {
+     "chapter": "第1章 企业与商业环境",
+     "title": "企业的类型与法律形式",
+     "summary": "能区分独资、合伙与公司制在责任承担和融资方式上的差别，判断某企业适合采用哪种法律形式。",
+     "importance": 2,
+     "difficulty": 1,
+     "weight": 4.4,
+     "minutes": 28,
+     "prereqs": []
+    },
+    {
+     "chapter": "第1章 企业与商业环境",
+     "title": "商业环境的构成要素",
+     "summary": "能用政治、经济、社会、技术四个维度分析行业环境，判断某一变化对企业经营的具体影响路径。",
+     "importance": 2,
+     "difficulty": 2,
+     "weight": 5.1,
+     "minutes": 51,
+     "prereqs": [
+      "企业的类型与法律形式"
+     ]
+    },
+    {
+     "chapter": "第1章 企业与商业环境",
+     "title": "利益相关者与公司治理",
+     "summary": "能列出股东、员工、客户与社区等利益相关者，说明代理问题成因与董事会、监事会的制衡作用。",
+     "importance": 2,
+     "difficulty": 2,
+     "weight": 5.5,
+     "minutes": 56,
+     "prereqs": [
+      "商业环境的构成要素"
+     ]
+    },
+    {
+     "chapter": "第2章 管理的基本职能",
+     "title": "计划与决策的基本步骤",
+     "summary": "能按目标设定、方案拟订、评估选择的顺序完成一次决策，说明有限理性与满意决策的含义。",
+     "importance": 3,
+     "difficulty": 2,
+     "weight": 7.4,
+     "minutes": 49,
+     "prereqs": [
+      "企业的类型与法律形式"
+     ]
+    },
+    {
+     "chapter": "第2章 管理的基本职能",
+     "title": "组织设计与授权的原则",
+     "summary": "能说明管理幅度、集权与分权对组织效率的影响，判断某公司的部门划分属于职能型还是事业部型。",
+     "importance": 2,
+     "difficulty": 2,
+     "weight": 5.3,
+     "minutes": 51,
+     "prereqs": [
+      "计划与决策的基本步骤"
+     ]
+    },
+    {
+     "chapter": "第2章 管理的基本职能",
+     "title": "领导理论与激励理论",
+     "summary": "能比较特质理论、行为理论与权变理论的差别，用需求层次与双因素理论解释员工激励失效的原因。",
+     "importance": 3,
+     "difficulty": 3,
+     "weight": 7.6,
+     "minutes": 80,
+     "prereqs": [
+      "组织设计与授权的原则"
+     ]
+    },
+    {
+     "chapter": "第2章 管理的基本职能",
+     "title": "控制过程与绩效衡量",
+     "summary": "能按设定标准、衡量偏差、纠正措施的步骤实施控制，区分前馈、同期与反馈控制的适用场合。",
+     "importance": 2,
+     "difficulty": 2,
+     "weight": 5.1,
+     "minutes": 46,
+     "prereqs": [
+      "计划与决策的基本步骤"
+     ]
+    },
+    {
+     "chapter": "第3章 人力资源与组织行为",
+     "title": "招聘与甄选的完整流程",
+     "summary": "能说明职位分析、招募、筛选与录用的先后顺序，判断某次招聘失败可能出在哪个环节，并提出改进建议。",
+     "importance": 1,
+     "difficulty": 1,
+     "weight": 3,
+     "minutes": 29,
+     "prereqs": []
+    },
+    {
+     "chapter": "第3章 人力资源与组织行为",
+     "title": "培训与绩效评估方法",
+     "summary": "能区分在岗培训与脱产培训的适用对象，说明关键绩效指标的设定要满足可衡量与可实现的要求。",
+     "importance": 1,
+     "difficulty": 1,
+     "weight": 2.5,
+     "minutes": 33,
+     "prereqs": [
+      "招聘与甄选的完整流程"
+     ]
+    },
+    {
+     "chapter": "第4章 市场营销基础",
+     "title": "市场细分与市场定位",
+     "summary": "能按人口、地理与行为变量细分市场，用差异化优势确定定位，判断某品牌定位表述是否可被感知。",
+     "importance": 3,
+     "difficulty": 3,
+     "weight": 8.3,
+     "minutes": 68,
+     "prereqs": [
+      "企业的类型与法律形式"
+     ]
+    },
+    {
+     "chapter": "第4章 市场营销基础",
+     "title": "产品生命周期与营销组合",
+     "summary": "能判断产品处于导入、成长、成熟还是衰退期，据此调整价格、渠道与促销的组合方式，说明各阶段策略差别。",
+     "importance": 3,
+     "difficulty": 3,
+     "weight": 7.2,
+     "minutes": 74,
+     "prereqs": [
+      "市场细分与市场定位"
+     ]
+    },
+    {
+     "chapter": "第4章 市场营销基础",
+     "title": "渠道设计与促销决策",
+     "summary": "能比较直销与分销渠道在控制力与成本上的差别，说明推式与拉式促销的适用条件与预算投向。",
+     "importance": 2,
+     "difficulty": 2,
+     "weight": 5.1,
+     "minutes": 56,
+     "prereqs": [
+      "产品生命周期与营销组合"
+     ]
+    },
+    {
+     "chapter": "第5章 财务管理基础",
+     "title": "三大财务报表的作用",
+     "summary": "能说出资产负债表、利润表与现金流量表各自回答的问题，判断某项交易会同时影响哪几张报表。",
+     "importance": 3,
+     "difficulty": 3,
+     "weight": 7.9,
+     "minutes": 68,
+     "prereqs": []
+    },
+    {
+     "chapter": "第5章 财务管理基础",
+     "title": "成本、利润与盈亏平衡",
+     "summary": "能区分固定成本与变动成本，计算盈亏平衡点，并判断销量变化对利润的放大效应来自何处。",
+     "importance": 3,
+     "difficulty": 3,
+     "weight": 7.7,
+     "minutes": 74,
+     "prereqs": [
+      "三大财务报表的作用"
+     ]
+    },
+    {
+     "chapter": "第6章 运营与供应链管理",
+     "title": "生产运作类型与质量管理",
+     "summary": "能区分流程型与离散型生产的组织方式，说明全面质量管理与质量成本之间的关系，并判断质量问题的主要来源。",
+     "importance": 2,
+     "difficulty": 1,
+     "weight": 5,
+     "minutes": 36,
+     "prereqs": []
+    },
+    {
+     "chapter": "第6章 运营与供应链管理",
+     "title": "供应链与库存管理",
+     "summary": "能说明牛鞭效应的成因，比较准时制与安全库存策略在缺货风险和资金占用上的取舍，并说明适用规模差异。",
+     "importance": 1,
+     "difficulty": 1,
+     "weight": 2.3,
+     "minutes": 25,
+     "prereqs": [
+      "生产运作类型与质量管理"
+     ]
+    },
+    {
+     "chapter": "第7章 企业伦理与创业",
+     "title": "企业社会责任与商业伦理",
+     "summary": "能区分法律责任与自愿责任，用利益相关者视角判断某项经营决策在伦理上是否站得住，并给出改进措施。",
+     "importance": 2,
+     "difficulty": 2,
+     "weight": 5.1,
+     "minutes": 51,
+     "prereqs": []
+    },
+    {
+     "chapter": "第7章 企业伦理与创业",
+     "title": "商业模式与创业过程",
+     "summary": "能拆解价值主张、收入来源与成本结构，判断一个创业构想是否具备可行性与可复制性，并指出最脆弱的环节。",
+     "importance": 2,
+     "difficulty": 2,
+     "weight": 5.5,
+     "minutes": 56,
+     "prereqs": [
+      "企业社会责任与商业伦理"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "国际贸易实务与实训",
+   "points": [
+    {
+     "chapter": "第1章 贸易术语与出口报价",
+     "title": "贸易术语的选择与风险划分",
+     "summary": "能按运输方式与风险承受意愿选择贸易术语，说明交货地点与风险转移点是否一致，并判断费用由谁承担。",
+     "importance": 3,
+     "difficulty": 2,
+     "weight": 6,
+     "minutes": 49,
+     "prereqs": []
+    },
+    {
+     "chapter": "第1章 贸易术语与出口报价",
+     "title": "出口报价的成本构成",
+     "summary": "能拆出采购成本、国内费用、运费与预期利润，判断报价中是否漏算佣金、保险或银行费用。",
+     "importance": 3,
+     "difficulty": 2,
+     "weight": 6.3,
+     "minutes": 54,
+     "prereqs": [
+      "贸易术语的选择与风险划分"
+     ]
+    },
+    {
+     "chapter": "第1章 贸易术语与出口报价",
+     "title": "佣金与折扣的计算",
+     "summary": "能按含佣价与净价互换公式计算佣金，判断折扣以报价为基数还是以成交额为基数，并核对报价口径。",
+     "importance": 3,
+     "difficulty": 3,
+     "weight": 6.9,
+     "minutes": 80,
+     "prereqs": [
+      "出口报价的成本构成"
+     ]
+    },
+    {
+     "chapter": "第2章 出口成本与盈亏核算",
+     "title": "出口换汇成本与盈亏率",
+     "summary": "能计算换汇成本与出口盈亏率，判断一笔业务是否达到企业设定的盈亏临界值，并说明影响结果的主要因素。",
+     "importance": 3,
+     "difficulty": 3,
+     "weight": 6.4,
+     "minutes": 68,
+     "prereqs": [
+      "出口报价的成本构成"
+     ]
+    },
+    {
+     "chapter": "第2章 出口成本与盈亏核算",
+     "title": "出口退税的计算与申报",
+     "summary": "能按退税率与计税依据计算应退税额，判断征退税率差如何处理，核对退税金额是否已计入报价。",
+     "importance": 2,
+     "difficulty": 3,
+     "weight": 4.7,
+     "minutes": 72,
+     "prereqs": [
+      "出口报价的成本构成"
+     ]
+    },
+    {
+     "chapter": "第3章 合同条款拟定",
+     "title": "品质、数量与包装条款",
+     "summary": "能写出品质机动幅度与数量溢短装条款，判断包装条款是否明确了唛头、材料与运输标识要求。",
+     "importance": 2,
+     "difficulty": 1,
+     "weight": 3.7,
+     "minutes": 36,
+     "prereqs": []
+    },
+    {
+     "chapter": "第3章 合同条款拟定",
+     "title": "装运条款与装卸费负担",
+     "summary": "能约定装运期、装运港与分批装运，判断装卸费与滞期费由哪一方承担，并核对与术语是否矛盾。",
+     "importance": 1,
+     "difficulty": 1,
+     "weight": 4,
+     "minutes": 28,
+     "prereqs": [
+      "贸易术语的选择与风险划分"
+     ]
+    },
+    {
+     "chapter": "第3章 合同条款拟定",
+     "title": "保险条款与险别选择",
+     "summary": "能根据货物特性与运输路线选择险别，确定保险金额与加成比例，判断条款是否覆盖约定的风险范围。",
+     "importance": 2,
+     "difficulty": 2,
+     "weight": 6.6,
+     "minutes": 54,
+     "prereqs": [
+      "装运条款与装卸费负担"
+     ]
+    },
+    {
+     "chapter": "第4章 信用证审核与修改",
+     "title": "信用证的种类与流转",
+     "summary": "能区分即期、远期与可转让信用证，说明开证、通知、交单、议付的流转顺序与各方责任。",
+     "importance": 3,
+     "difficulty": 2,
+     "weight": 6.1,
+     "minutes": 59,
+     "prereqs": []
+    },
+    {
+     "chapter": "第4章 信用证审核与修改",
+     "title": "信用证条款的审核要点",
+     "summary": "能逐项核对信用证与合同在金额、装运期与单据要求上的一致性，标出不能接受或需要修改的条款。",
+     "importance": 3,
+     "difficulty": 3,
+     "weight": 6.7,
+     "minutes": 68,
+     "prereqs": [
+      "信用证的种类与流转"
+     ]
+    },
+    {
+     "chapter": "第4章 信用证审核与修改",
+     "title": "改证流程与常见不符点",
+     "summary": "能说明改证申请与接受的时间限制，列举迟装、单据不符与金额超支等常见不符点及其后果。",
+     "importance": 2,
+     "difficulty": 2,
+     "weight": 4,
+     "minutes": 51,
+     "prereqs": [
+      "信用证条款的审核要点"
+     ]
+    },
+    {
+     "chapter": "第5章 商业单据制作",
+     "title": "商业发票与装箱单制作",
+     "summary": "能按信用证要求填写发票抬头、货描与金额，制作装箱单并核对件数、毛净重与体积的对应关系。",
+     "importance": 3,
+     "difficulty": 2,
+     "weight": 6.3,
+     "minutes": 59,
+     "prereqs": []
+    },
+    {
+     "chapter": "第5章 商业单据制作",
+     "title": "提单的填制与背书",
+     "summary": "能填写托运人、收货人与通知方，判断记名提单与指示提单的流转差别，完成空白背书或记名背书。",
+     "importance": 2,
+     "difficulty": 2,
+     "weight": 4.6,
+     "minutes": 46,
+     "prereqs": [
+      "商业发票与装箱单制作"
+     ]
+    },
+    {
+     "chapter": "第5章 商业单据制作",
+     "title": "原产地证与保险单填制",
+     "summary": "能按进口国要求申请原产地证，填写保险单的险别、保额与赔付地点，核对与信用证条款的一致性。",
+     "importance": 1,
+     "difficulty": 1,
+     "weight": 3.8,
+     "minutes": 32,
+     "prereqs": [
+      "商业发票与装箱单制作"
+     ]
+    },
+    {
+     "chapter": "第6章 报关与报检实训",
+     "title": "报关单的填制规范",
+     "summary": "能填写经营单位、运输方式与成交方式等栏目，判断申报要素是否齐全，避免因归类或价格申报错误被退单。",
+     "importance": 2,
+     "difficulty": 2,
+     "weight": 4.4,
+     "minutes": 56,
+     "prereqs": []
+    },
+    {
+     "chapter": "第6章 报关与报检实训",
+     "title": "商品检验与报检流程",
+     "summary": "能说明出口报检的申请、抽样与出证环节，判断哪些商品属于法定检验范围并需在装运前完成。",
+     "importance": 1,
+     "difficulty": 1,
+     "weight": 1.9,
+     "minutes": 25,
+     "prereqs": []
+    },
+    {
+     "chapter": "第7章 货运订舱与投保",
+     "title": "出口业务流程的环节衔接",
+     "summary": "能按报价、签约、备货、订舱、报关、投保、装运、结汇的顺序串起业务，指出某环节延误的连带影响。",
+     "importance": 2,
+     "difficulty": 3,
+     "weight": 6.6,
+     "minutes": 74,
+     "prereqs": [
+      "出口报价的成本构成",
+      "信用证的种类与流转"
+     ]
+    },
+    {
+     "chapter": "第7章 货运订舱与投保",
+     "title": "进口业务流程与开证申请",
+     "summary": "能说明进口开证、租船订舱、投保与付汇的顺序，判断单证到达后应在多长时间内付款或承兑。",
+     "importance": 1,
+     "difficulty": 2,
+     "weight": 4.6,
+     "minutes": 56,
+     "prereqs": [
+      "出口业务流程的环节衔接"
+     ]
+    },
+    {
+     "chapter": "第7章 货运订舱与投保",
+     "title": "单证不符的补救与交单",
+     "summary": "能针对不符点选择改单、出具保函或电提，判断在交单期内完成补救的可行性与风险大小。",
+     "importance": 3,
+     "difficulty": 3,
+     "weight": 6.4,
+     "minutes": 68,
+     "prereqs": [
+      "改证流程与常见不符点",
+      "提单的填制与背书"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "跨境电商实务",
+   "points": [
+    {
+     "chapter": "第1章 平台选择与开店准备",
+     "title": "主流跨境平台的规则差异",
+     "summary": "能比较主流平台在佣金结构、物流要求与评价机制上的差别，为不同品类选择匹配的平台与站点。",
+     "importance": 2,
+     "difficulty": 2,
+     "weight": 4.6,
+     "minutes": 46,
+     "prereqs": []
+    },
+    {
+     "chapter": "第1章 平台选择与开店准备",
+     "title": "开店资质与账户安全",
+     "summary": "能列出注册所需的营业执照、收款账户与品牌资料，说明账户关联风险的成因与规避要点。",
+     "importance": 2,
+     "difficulty": 1,
+     "weight": 4.6,
+     "minutes": 32,
+     "prereqs": [
+      "主流跨境平台的规则差异"
+     ]
+    },
+    {
+     "chapter": "第2章 选品与市场调研",
+     "title": "选品的需求与竞争分析",
+     "summary": "能结合搜索量、竞争度与利润空间评估品类，判断某产品是否存在季节性风险或侵权风险。",
+     "importance": 3,
+     "difficulty": 3,
+     "weight": 8.1,
+     "minutes": 80,
+     "prereqs": [
+      "主流跨境平台的规则差异"
+     ]
+    },
+    {
+     "chapter": "第2章 选品与市场调研",
+     "title": "关键词工具与搜索趋势",
+     "summary": "能用关键词工具导出词表，按搜索量与竞争度分层，判断哪些词适合做核心词或长尾词，并说明长尾词的投放价值。",
+     "importance": 1,
+     "difficulty": 2,
+     "weight": 2.7,
+     "minutes": 43,
+     "prereqs": [
+      "选品的需求与竞争分析"
+     ]
+    },
+    {
+     "chapter": "第2章 选品与市场调研",
+     "title": "竞品Listing的拆解方法",
+     "summary": "能从标题、图片、评价与价格四方面拆解竞品，找出可复制的卖点结构与需要规避的差评问题。",
+     "importance": 2,
+     "difficulty": 2,
+     "weight": 5.1,
+     "minutes": 51,
+     "prereqs": [
+      "关键词工具与搜索趋势"
+     ]
+    },
+    {
+     "chapter": "第3章 Listing优化与转化",
+     "title": "标题的关键词布局",
+     "summary": "能按核心词加属性词加场景词的顺序写出合规标题，控制字符长度，判断是否存在关键词堆砌。",
+     "importance": 3,
+     "difficulty": 3,
+     "weight": 7.3,
+     "minutes": 80,
+     "prereqs": [
+      "关键词工具与搜索趋势"
+     ]
+    },
+    {
+     "chapter": "第3章 Listing优化与转化",
+     "title": "主图与详情页的转化设计",
+     "summary": "能安排主图的信息层级，用场景图与对比图回应买家疑虑，判断详情页是否存在信息缺口。",
+     "importance": 2,
+     "difficulty": 2,
+     "weight": 5,
+     "minutes": 46,
+     "prereqs": [
+      "标题的关键词布局"
+     ]
+    },
+    {
+     "chapter": "第3章 Listing优化与转化",
+     "title": "变体设置与属性填写",
+     "summary": "能按颜色、尺寸建立变体关系，判断属性填写是否符合类目要求，避免因属性错误导致流量错配。",
+     "importance": 1,
+     "difficulty": 1,
+     "weight": 2.9,
+     "minutes": 29,
+     "prereqs": []
+    },
+    {
+     "chapter": "第4章 跨境物流与仓储",
+     "title": "直发与海外仓的选择",
+     "summary": "能按重量、时效与退货率比较直发与海外仓的适用条件，判断某类商品备货海外仓的资金风险。",
+     "importance": 3,
+     "difficulty": 3,
+     "weight": 7.5,
+     "minutes": 80,
+     "prereqs": [
+      "变体设置与属性填写"
+     ]
+    },
+    {
+     "chapter": "第4章 跨境物流与仓储",
+     "title": "头程与尾程成本核算",
+     "summary": "能拆出头程运费、清关税费与尾程派送费，核算单件物流成本，判断定价是否能覆盖全链路费用。",
+     "importance": 3,
+     "difficulty": 3,
+     "weight": 7.8,
+     "minutes": 68,
+     "prereqs": [
+      "直发与海外仓的选择"
+     ]
+    },
+    {
+     "chapter": "第4章 跨境物流与仓储",
+     "title": "库存周转与补货计划",
+     "summary": "能按日均销量与在途时间计算安全库存，判断断货风险与滞销风险哪一端更紧迫并调整补货量。",
+     "importance": 2,
+     "difficulty": 3,
+     "weight": 5,
+     "minutes": 72,
+     "prereqs": [
+      "头程与尾程成本核算"
+     ]
+    },
+    {
+     "chapter": "第5章 跨境支付与结算",
+     "title": "收款账户与结汇流程",
+     "summary": "能说明平台放款、第三方收款与银行结汇的到账路径，判断结汇时点选择对回款速度的影响。",
+     "importance": 2,
+     "difficulty": 1,
+     "weight": 4.6,
+     "minutes": 36,
+     "prereqs": []
+    },
+    {
+     "chapter": "第5章 跨境支付与结算",
+     "title": "平台费用与利润测算",
+     "summary": "能汇总佣金、配送费与广告费，测算单品毛利与净利，判断某次促销后是否仍处于盈利区间。",
+     "importance": 3,
+     "difficulty": 3,
+     "weight": 8,
+     "minutes": 68,
+     "prereqs": [
+      "头程与尾程成本核算"
+     ]
+    },
+    {
+     "chapter": "第6章 站内广告投放",
+     "title": "站内广告的结构与竞价",
+     "summary": "能区分自动与手动广告的匹配方式，设定预算与竞价，判断某关键词的曝光高但点击低的原因。",
+     "importance": 3,
+     "difficulty": 2,
+     "weight": 7.1,
+     "minutes": 54,
+     "prereqs": [
+      "标题的关键词布局"
+     ]
+    },
+    {
+     "chapter": "第6章 站内广告投放",
+     "title": "广告数据指标与优化",
+     "summary": "能读懂曝光、点击率、转化率与acos的关系，判断应调价、否词还是优化Listing来改善投产比。",
+     "importance": 3,
+     "difficulty": 2,
+     "weight": 7.5,
+     "minutes": 59,
+     "prereqs": [
+      "站内广告的结构与竞价"
+     ]
+    },
+    {
+     "chapter": "第7章 数据运营与店铺诊断",
+     "title": "转化率与流量结构分析",
+     "summary": "能拆分自然流量与广告流量的占比，定位转化下滑出在流量端还是详情页端，并提出验证方案。",
+     "importance": 2,
+     "difficulty": 2,
+     "weight": 4.6,
+     "minutes": 46,
+     "prereqs": [
+      "广告数据指标与优化"
+     ]
+    },
+    {
+     "chapter": "第7章 数据运营与店铺诊断",
+     "title": "店铺健康度指标诊断",
+     "summary": "能读出账号绩效中的迟发率、取消率与差评率，判断哪些指标已接近平台警戒线并优先整改。",
+     "importance": 1,
+     "difficulty": 1,
+     "weight": 2.6,
+     "minutes": 29,
+     "prereqs": [
+      "转化率与流量结构分析"
+     ]
+    },
+    {
+     "chapter": "第8章 合规与风险控制",
+     "title": "知识产权与侵权申诉",
+     "summary": "能识别商标、专利与版权侵权的常见情形，准备授权文件与申诉说明，判断申诉成功的可能性。",
+     "importance": 2,
+     "difficulty": 1,
+     "weight": 5,
+     "minutes": 36,
+     "prereqs": []
+    }
+   ]
+  }
+ ]
+}

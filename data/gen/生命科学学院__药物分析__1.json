@@ -1,0 +1,791 @@
+{
+  "college": "生命科学学院",
+  "major": "药物分析",
+  "batch": 1,
+  "courses": [
+    {
+      "name": "药物分析",
+      "points": [
+        {
+          "chapter": "第1章 绪论",
+          "title": "药物分析的任务与质量标准",
+          "summary": "能说明药物分析在药品研发、生产、流通与使用环节承担的任务，判断给定指标属于哪一类检验项目。",
+          "importance": 3,
+          "difficulty": 1,
+          "weight": 6.9,
+          "minutes": 25,
+          "prereqs": []
+        },
+        {
+          "chapter": "第1章 绪论",
+          "title": "中国药典的组成与凡例",
+          "summary": "能说出药典正文、凡例、附录与索引的分工，判断凡例中关于溶解度、计量单位与精确度的统一规定。",
+          "importance": 2,
+          "difficulty": 1,
+          "weight": 5,
+          "minutes": 30,
+          "prereqs": [
+            "药物分析的任务与质量标准"
+          ]
+        },
+        {
+          "chapter": "第2章 药物的鉴别试验",
+          "title": "鉴别试验的专属性与灵敏度",
+          "summary": "能区分一般鉴别试验与专属鉴别试验的适用场合，判断某鉴别反应能否用于同类药物之间的区分与确证。",
+          "importance": 2,
+          "difficulty": 1,
+          "weight": 5,
+          "minutes": 35,
+          "prereqs": []
+        },
+        {
+          "chapter": "第2章 药物的鉴别试验",
+          "title": "化学鉴别法的反应条件控制",
+          "summary": "能说明鉴别反应对温度、酸碱度与试剂浓度的要求，判断条件改变后原有现象是否仍然成立。",
+          "importance": 1,
+          "difficulty": 2,
+          "weight": 4,
+          "minutes": 45,
+          "prereqs": [
+            "鉴别试验的专属性与灵敏度"
+          ]
+        },
+        {
+          "chapter": "第3章 药物的杂质检查",
+          "title": "杂质限量与限量计算",
+          "summary": "能由供试品量与杂质最大允许量算出限量，判断计算结果与药典规定限度之间的大小关系。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 8.9,
+          "minutes": 75,
+          "prereqs": []
+        },
+        {
+          "chapter": "第3章 药物的杂质检查",
+          "title": "一般杂质的检查项目与原理",
+          "summary": "能列举氯化物、硫酸盐、重金属与砷盐检查的原理和现象，判断共存离子应如何掩蔽，说明比色操作的顺序。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5.9,
+          "minutes": 55,
+          "prereqs": [
+            "杂质限量与限量计算"
+          ]
+        },
+        {
+          "chapter": "第3章 药物的杂质检查",
+          "title": "特殊杂质检查的方法选择",
+          "summary": "能针对特定药物选择有关物质、残留溶剂或异构体的检查方法，判断采用自身对照法的理由。",
+          "importance": 1,
+          "difficulty": 2,
+          "weight": 4,
+          "minutes": 65,
+          "prereqs": [
+            "一般杂质的检查项目与原理"
+          ]
+        },
+        {
+          "chapter": "第4章 药物定量分析方法",
+          "title": "滴定度与含量计算公式",
+          "summary": "能由滴定度换算供试品的百分含量，判断取样量或浓度校正因子改变后计算结果的变化方向。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 8.9,
+          "minutes": 90,
+          "prereqs": []
+        },
+        {
+          "chapter": "第4章 药物定量分析方法",
+          "title": "紫外吸收系数法测定含量",
+          "summary": "能用药典给出的百分吸收系数计算含量，判断吸收度超出线性范围时应如何调整供试液浓度。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5.9,
+          "minutes": 45,
+          "prereqs": [
+            "滴定度与含量计算公式"
+          ]
+        },
+        {
+          "chapter": "第4章 药物定量分析方法",
+          "title": "色谱系统适用性试验参数",
+          "summary": "能计算理论板数、分离度、拖尾因子与重复性，判断系统适用性各项是否达到规定要求，说明不合格时的调整方向。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 8.9,
+          "minutes": 75,
+          "prereqs": [
+            "紫外吸收系数法测定含量"
+          ]
+        },
+        {
+          "chapter": "第5章 芳酸及其酯类药物分析",
+          "title": "阿司匹林的水解与剩余碱量法",
+          "summary": "能说明阿司匹林在中性乙醇中水解后剩余碱量法的原理，判断制剂中游离水杨酸检查的意义。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5.9,
+          "minutes": 55,
+          "prereqs": [
+            "滴定度与含量计算公式"
+          ]
+        },
+        {
+          "chapter": "第6章 芳胺及芳烃胺类药物分析",
+          "title": "亚硝酸钠滴定法的反应条件",
+          "summary": "能说明重氮化反应对酸度、温度、滴定速度与催化剂的要求，判断为何采用永停法指示终点。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 8.9,
+          "minutes": 90,
+          "prereqs": []
+        },
+        {
+          "chapter": "第7章 杂环类药物分析",
+          "title": "杂环类药物的非水溶液滴定",
+          "summary": "能说明非水溶剂提高弱碱性药物强度的原理，判断用高氯酸滴定吡啶类时结晶紫指示剂的变化。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5.9,
+          "minutes": 65,
+          "prereqs": [
+            "阿司匹林的水解与剩余碱量法"
+          ]
+        },
+        {
+          "chapter": "第8章 维生素类药物分析",
+          "title": "维生素C的碘量法测定",
+          "summary": "能写出维生素C与碘的计量关系并算出含量，判断制剂中抗氧剂与辅料对测定结果的干扰方式及排除办法。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 3,
+          "minutes": 25,
+          "prereqs": [
+            "滴定度与含量计算公式"
+          ]
+        },
+        {
+          "chapter": "第9章 甾体激素类药物分析",
+          "title": "甾体激素的呈色反应鉴别",
+          "summary": "能说明甾体母核与C17侧链呈色反应的类型，判断不同取代基应选用的鉴别反应与现象。",
+          "importance": 1,
+          "difficulty": 2,
+          "weight": 4,
+          "minutes": 45,
+          "prereqs": [
+            "鉴别试验的专属性与灵敏度"
+          ]
+        },
+        {
+          "chapter": "第10章 抗生素类药物分析",
+          "title": "抗生素效价测定与浊度法",
+          "summary": "能比较管碟法与浊度法测定效价的原理和适用对象，判断设置标准品对照与随机化排布平板的必要性。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 3,
+          "minutes": 30,
+          "prereqs": []
+        },
+        {
+          "chapter": "第11章 药物制剂分析",
+          "title": "制剂含量测定中辅料干扰的排除",
+          "summary": "能针对片剂与注射剂中的辅料和溶剂选择排除干扰的手段，判断是否需提取后再测定并说明糖衣片的处理步骤。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5.9,
+          "minutes": 55,
+          "prereqs": [
+            "色谱系统适用性试验参数"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "体内药物分析",
+      "points": [
+        {
+          "chapter": "第1章 绪论",
+          "title": "体内药物分析的对象与特点",
+          "summary": "能说明体内分析面对浓度低、干扰多、样品量少三重困难，判断不同生物基质应采用的应对策略。",
+          "importance": 3,
+          "difficulty": 1,
+          "weight": 6.7,
+          "minutes": 25,
+          "prereqs": []
+        },
+        {
+          "chapter": "第1章 绪论",
+          "title": "游离药物与血浆蛋白结合",
+          "summary": "能说明蛋白结合对游离药物浓度的影响，判断超滤法与平衡透析法各自适用的浓度范围与条件。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5.8,
+          "minutes": 45,
+          "prereqs": [
+            "体内药物分析的对象与特点"
+          ]
+        },
+        {
+          "chapter": "第2章 生物样品的采集与贮存",
+          "title": "血样的采集与抗凝剂选择",
+          "summary": "能按测定目的选择血浆、血清或全血，判断肝素与EDTA对后续色谱测定可能造成的干扰。",
+          "importance": 2,
+          "difficulty": 1,
+          "weight": 4.8,
+          "minutes": 30,
+          "prereqs": []
+        },
+        {
+          "chapter": "第2章 生物样品的采集与贮存",
+          "title": "尿样与唾液样品的采集",
+          "summary": "能说明尿药浓度测定的时段划分依据，判断用唾液代替血浆测定游离药物所需的前提条件。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 2.9,
+          "minutes": 35,
+          "prereqs": [
+            "血样的采集与抗凝剂选择"
+          ]
+        },
+        {
+          "chapter": "第2章 生物样品的采集与贮存",
+          "title": "生物样品的贮存与稳定性",
+          "summary": "能判断反复冻融、光照与室温放置对样品的影响，说明加入稳定剂、调节酸碱度与分装保存的理由。",
+          "importance": 2,
+          "difficulty": 1,
+          "weight": 4.8,
+          "minutes": 25,
+          "prereqs": [
+            "血样的采集与抗凝剂选择"
+          ]
+        },
+        {
+          "chapter": "第3章 生物样品的预处理",
+          "title": "蛋白沉淀法的操作与评价",
+          "summary": "能按样品性质选择沉淀剂并判断沉淀是否完全，说明稀释效应对定量结果的影响方式与校正办法。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5.8,
+          "minutes": 55,
+          "prereqs": [
+            "生物样品的贮存与稳定性"
+          ]
+        },
+        {
+          "chapter": "第3章 生物样品的预处理",
+          "title": "液液萃取的影响因素",
+          "summary": "能根据药物解离常数选择萃取溶剂与酸碱度，判断离子对试剂提高萃取回收率的原理与适用范围。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 8.5,
+          "minutes": 75,
+          "prereqs": [
+            "蛋白沉淀法的操作与评价"
+          ]
+        },
+        {
+          "chapter": "第3章 生物样品的预处理",
+          "title": "固相萃取的活化与洗脱",
+          "summary": "能按固定相类型安排活化、上样、淋洗与洗脱四步，判断回收率偏低时应当调整的具体环节。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 8.7,
+          "minutes": 90,
+          "prereqs": [
+            "蛋白沉淀法的操作与评价"
+          ]
+        },
+        {
+          "chapter": "第4章 分析方法的建立与验证",
+          "title": "标准曲线与定量限的确定",
+          "summary": "能用加权最小二乘法拟合标准曲线，判断相关系数与最低定量限是否满足方法学要求，说明加权的原因。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 8.7,
+          "minutes": 75,
+          "prereqs": []
+        },
+        {
+          "chapter": "第4章 分析方法的建立与验证",
+          "title": "方法验证的准确度与精密度",
+          "summary": "能设计回收率与日内日间精密度试验，判断质控样品测定值是否落在允许偏差范围内，说明超标时的处理。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5.8,
+          "minutes": 65,
+          "prereqs": [
+            "标准曲线与定量限的确定"
+          ]
+        },
+        {
+          "chapter": "第4章 分析方法的建立与验证",
+          "title": "基质效应的评价与消除",
+          "summary": "能用空白基质加标比较响应判断基质效应，说明同位素内标与替代基质校正方式的差别与适用情形。",
+          "importance": 2,
+          "difficulty": 3,
+          "weight": 6.7,
+          "minutes": 90,
+          "prereqs": [
+            "标准曲线与定量限的确定"
+          ]
+        },
+        {
+          "chapter": "第5章 高效液相色谱法在体内分析中的应用",
+          "title": "内标法在体内分析中的使用",
+          "summary": "能说明内标应具备的结构与行为条件，判断内标峰面积异常波动时定量结果是否仍然可靠。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5.8,
+          "minutes": 45,
+          "prereqs": [
+            "标准曲线与定量限的确定"
+          ]
+        },
+        {
+          "chapter": "第6章 气相色谱与质谱联用技术",
+          "title": "毛细管气相色谱的进样方式",
+          "summary": "能比较分流与不分流进样各自适用的浓度范围，判断程序升温对宽沸程样品分离度的改善。",
+          "importance": 1,
+          "difficulty": 2,
+          "weight": 3.8,
+          "minutes": 55,
+          "prereqs": []
+        },
+        {
+          "chapter": "第6章 气相色谱与质谱联用技术",
+          "title": "液质联用的离子源与监测模式",
+          "summary": "能说明电喷雾与大气压化学电离适合的化合物类型，判断选择离子监测提高选择性的原因。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5.8,
+          "minutes": 65,
+          "prereqs": [
+            "毛细管气相色谱的进样方式"
+          ]
+        },
+        {
+          "chapter": "第7章 免疫分析法",
+          "title": "免疫分析的竞争与夹心模式",
+          "summary": "能区分竞争法与夹心法各自测定的对象，判断交叉反应与钩状效应对测定结果的影响方向。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 2.9,
+          "minutes": 30,
+          "prereqs": [
+            "液质联用的离子源与监测模式"
+          ]
+        },
+        {
+          "chapter": "第9章 临床治疗药物监测",
+          "title": "治疗药物监测的采血时点",
+          "summary": "能按给药方案确定谷浓度的采血时间，判断未达稳态时测定结果能否用于调整剂量，说明采血时点的选择依据。",
+          "importance": 3,
+          "difficulty": 1,
+          "weight": 6.7,
+          "minutes": 35,
+          "prereqs": [
+            "标准曲线与定量限的确定"
+          ]
+        },
+        {
+          "chapter": "第8章 药物代谢物分析",
+          "title": "代谢物与母体药物的同时测定",
+          "summary": "能说明代谢物与母体药物极性差异对提取与色谱条件的影响，判断是否需要分别建立标准曲线。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5.8,
+          "minutes": 45,
+          "prereqs": [
+            "液液萃取的影响因素"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "药物光谱分析",
+      "points": [
+        {
+          "chapter": "第1章 光谱分析概论",
+          "title": "电磁波谱与能级跃迁",
+          "summary": "能按波长区间区分紫外、可见、红外与射频区，判断各区对应的分子能级跃迁类型与所需能量大小。",
+          "importance": 2,
+          "difficulty": 1,
+          "weight": 5,
+          "minutes": 25,
+          "prereqs": []
+        },
+        {
+          "chapter": "第1章 光谱分析概论",
+          "title": "吸收定律与偏离线性的原因",
+          "summary": "能写出朗伯比尔定律的表达式，判断浓度过高或单色光不纯时吸光度偏离线性的具体原因。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 8,
+          "minutes": 45,
+          "prereqs": [
+            "电磁波谱与能级跃迁"
+          ]
+        },
+        {
+          "chapter": "第2章 紫外可见分光光度法",
+          "title": "电子跃迁类型与吸收带",
+          "summary": "能区分σ→σ*、π→π*与n→π*跃迁，判断共轭体系延长后最大吸收波长的移动方向。",
+          "importance": 2,
+          "difficulty": 1,
+          "weight": 5,
+          "minutes": 30,
+          "prereqs": [
+            "电磁波谱与能级跃迁"
+          ]
+        },
+        {
+          "chapter": "第2章 紫外可见分光光度法",
+          "title": "生色团与助色团的作用",
+          "summary": "能识别分子中的生色团与助色团，判断取代基引入后吸收强度与红移现象的变化规律，说明共轭的影响。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 3,
+          "minutes": 35,
+          "prereqs": [
+            "电子跃迁类型与吸收带"
+          ]
+        },
+        {
+          "chapter": "第2章 紫外可见分光光度法",
+          "title": "紫外光谱的溶剂效应",
+          "summary": "能说明极性溶剂对π→π*与n→π*跃迁的不同影响，判断谱图位移来自溶剂还是结构改变。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 6,
+          "minutes": 55,
+          "prereqs": [
+            "电子跃迁类型与吸收带"
+          ]
+        },
+        {
+          "chapter": "第2章 紫外可见分光光度法",
+          "title": "紫外分光光度计的结构与校正",
+          "summary": "能说出光源、单色器、吸收池与检测器的功能，判断波长准确度与吸光度准确度如何校验。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 3,
+          "minutes": 25,
+          "prereqs": []
+        },
+        {
+          "chapter": "第2章 紫外可见分光光度法",
+          "title": "单组分定量与多组分同时测定",
+          "summary": "能选择吸收系数法或对照品比较法，判断双波长法与导数光谱法消除干扰的适用条件与局限。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 9,
+          "minutes": 75,
+          "prereqs": [
+            "吸收定律与偏离线性的原因"
+          ]
+        },
+        {
+          "chapter": "第3章 红外分光光度法",
+          "title": "红外光谱的振动形式",
+          "summary": "能区分伸缩振动与弯曲振动，判断基频峰位置与化学键力常数、折合质量之间的关系，说明峰位移动方向。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 8,
+          "minutes": 65,
+          "prereqs": []
+        },
+        {
+          "chapter": "第3章 红外分光光度法",
+          "title": "红外峰位与峰强的影响因素",
+          "summary": "能说明偶极矩变化、氢键与诱导效应对峰位峰强的影响，判断谱图中峰形变宽与峰位偏移的原因。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 6,
+          "minutes": 45,
+          "prereqs": [
+            "红外光谱的振动形式"
+          ]
+        },
+        {
+          "chapter": "第3章 红外分光光度法",
+          "title": "红外制样方法与谱图缺陷",
+          "summary": "能按样品性质选择压片、糊法或液膜法，判断水峰、散射与厚度不均造成的谱图异常及避免办法。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 3,
+          "minutes": 30,
+          "prereqs": [
+            "红外峰位与峰强的影响因素"
+          ]
+        },
+        {
+          "chapter": "第3章 红外分光光度法",
+          "title": "特征区与指纹区的解析",
+          "summary": "能按官能团区峰位归属基团，判断指纹区整体相似性用于确证同一物质的意义与限度，说明辅证的必要。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 9,
+          "minutes": 90,
+          "prereqs": [
+            "红外光谱的振动形式"
+          ]
+        },
+        {
+          "chapter": "第4章 荧光分析法",
+          "title": "荧光产生的过程与条件",
+          "summary": "能说明吸收、振动弛豫与发射的能级过程，判断分子刚性增强后荧光量子产率的变化及其结构原因。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 3,
+          "minutes": 35,
+          "prereqs": [
+            "电磁波谱与能级跃迁"
+          ]
+        },
+        {
+          "chapter": "第4章 荧光分析法",
+          "title": "荧光强度的影响因素",
+          "summary": "能分析温度、酸碱度、溶解氧与重原子效应对荧光强度的影响，判断荧光猝灭现象的产生原因。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 6,
+          "minutes": 55,
+          "prereqs": [
+            "荧光产生的过程与条件"
+          ]
+        },
+        {
+          "chapter": "第5章 原子吸收分光光度法",
+          "title": "原子吸收的锐线光源与原子化",
+          "summary": "能说明空心阴极灯发射锐线光谱的原因，判断火焰与石墨炉原子化在灵敏度、基体干扰上的差异。",
+          "importance": 1,
+          "difficulty": 2,
+          "weight": 4,
+          "minutes": 65,
+          "prereqs": []
+        },
+        {
+          "chapter": "第6章 核磁共振波谱法",
+          "title": "化学位移与自旋耦合裂分",
+          "summary": "能按氢的化学环境判断化学位移大小，用n+1规律推断相邻碳上氢的峰裂分数目，说明积分面积的用途。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 9,
+          "minutes": 75,
+          "prereqs": []
+        },
+        {
+          "chapter": "第7章 质谱法",
+          "title": "质谱的离子化与碎片峰解析",
+          "summary": "能说明电子轰击与电喷雾离子化的适用对象，判断分子离子峰与碎片峰给出的结构信息，说明碎片峰的归属思路。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 6,
+          "minutes": 45,
+          "prereqs": [
+            "化学位移与自旋耦合裂分"
+          ]
+        },
+        {
+          "chapter": "第8章 光谱综合解析",
+          "title": "多谱联合的结构确证",
+          "summary": "能联合紫外、红外、核磁与质谱信息推断官能团与骨架，判断各谱给出的结构约束并排出候选结构。",
+          "importance": 2,
+          "difficulty": 3,
+          "weight": 7,
+          "minutes": 90,
+          "prereqs": [
+            "化学位移与自旋耦合裂分"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "药物色谱分析",
+      "points": [
+        {
+          "chapter": "第1章 色谱法总论",
+          "title": "分配系数与容量因子",
+          "summary": "能说明分配系数与容量因子的定量关系，判断容量因子增大时保留时间与峰宽的变化趋势。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 8.5,
+          "minutes": 45,
+          "prereqs": []
+        },
+        {
+          "chapter": "第1章 色谱法总论",
+          "title": "塔板理论与速率理论",
+          "summary": "能用塔板数评价柱效，判断流速、填料粒径与传质阻力对板高方程各项的贡献大小及优化方向。",
+          "importance": 2,
+          "difficulty": 3,
+          "weight": 7.4,
+          "minutes": 75,
+          "prereqs": [
+            "分配系数与容量因子"
+          ]
+        },
+        {
+          "chapter": "第1章 色谱法总论",
+          "title": "分离度方程与条件优化",
+          "summary": "能写出分离度与选择性、柱效、容量因子的关系，判断提高分离度应优先改动的参数与调整幅度。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 9.6,
+          "minutes": 90,
+          "prereqs": [
+            "塔板理论与速率理论"
+          ]
+        },
+        {
+          "chapter": "第2章 薄层色谱法",
+          "title": "薄层色谱的吸附剂选择",
+          "summary": "能按化合物极性选择硅胶或氧化铝，判断展开剂极性调整后比移值的变化方向，说明吸附剂活度的影响。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 3.2,
+          "minutes": 25,
+          "prereqs": []
+        },
+        {
+          "chapter": "第2章 薄层色谱法",
+          "title": "比移值的测定与斑点显色",
+          "summary": "能测定并计算比移值，判断斑点拖尾与边缘效应产生的原因及可以采取的改善办法与操作要点。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 3.2,
+          "minutes": 30,
+          "prereqs": [
+            "薄层色谱的吸附剂选择"
+          ]
+        },
+        {
+          "chapter": "第3章 气相色谱法",
+          "title": "气相色谱的载气与检测器",
+          "summary": "能比较热导检测器与氢焰检测器的适用对象，判断载气流速改变对柱效和灵敏度的影响方向。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 3.2,
+          "minutes": 35,
+          "prereqs": []
+        },
+        {
+          "chapter": "第3章 气相色谱法",
+          "title": "气相色谱柱温与程序升温",
+          "summary": "能按样品沸点差异设定恒温或程序升温，判断程序升温改善宽沸程样品分离的原因与初温选择。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 3.2,
+          "minutes": 25,
+          "prereqs": [
+            "气相色谱的载气与检测器"
+          ]
+        },
+        {
+          "chapter": "第4章 高效液相色谱法",
+          "title": "反相色谱的保留规律",
+          "summary": "能说明反相色谱中流动相极性变化对保留的影响，判断同系物在柱上的洗脱先后顺序与保留强弱。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 8.5,
+          "minutes": 55,
+          "prereqs": [
+            "分配系数与容量因子"
+          ]
+        },
+        {
+          "chapter": "第4章 高效液相色谱法",
+          "title": "流动相pH与离子抑制",
+          "summary": "能按药物解离常数选择流动相酸碱度，判断离子抑制后峰形改善与保留增强的原因及适用条件。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 6.4,
+          "minutes": 65,
+          "prereqs": [
+            "反相色谱的保留规律"
+          ]
+        },
+        {
+          "chapter": "第5章 色谱固定相与流动相",
+          "title": "键合固定相的性质与选择",
+          "summary": "能区分C18、C8、氨基与氰基柱的适用场合，判断封尾处理对碱性药物峰形与保留的影响。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 6.4,
+          "minutes": 45,
+          "prereqs": [
+            "流动相pH与离子抑制"
+          ]
+        },
+        {
+          "chapter": "第5章 色谱固定相与流动相",
+          "title": "梯度洗脱的建立与柱平衡",
+          "summary": "能说明梯度洗脱适合复杂样品的原因，判断柱平衡时间不足造成的保留时间漂移与基线不稳。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 6.4,
+          "minutes": 55,
+          "prereqs": [
+            "键合固定相的性质与选择"
+          ]
+        },
+        {
+          "chapter": "第6章 色谱定性定量方法",
+          "title": "内标法与外标法定量",
+          "summary": "能按内标与待测物性质相近的原则选择内标，判断内标峰面积异常时定量结果的可靠性及原因。",
+          "importance": 3,
+          "difficulty": 1,
+          "weight": 7.4,
+          "minutes": 30,
+          "prereqs": []
+        },
+        {
+          "chapter": "第6章 色谱定性定量方法",
+          "title": "标准曲线与含量计算",
+          "summary": "能绘制峰面积对浓度的标准曲线并换算含量，判断单点校正与多点校正各自的适用条件与误差来源。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 6.4,
+          "minutes": 65,
+          "prereqs": [
+            "内标法与外标法定量"
+          ]
+        },
+        {
+          "chapter": "第6章 色谱定性定量方法",
+          "title": "面积归一化法的适用条件",
+          "summary": "能说明归一化法要求全部组分出峰且响应一致，判断响应因子不同带来的定量误差方向与修正思路。",
+          "importance": 2,
+          "difficulty": 1,
+          "weight": 5.3,
+          "minutes": 35,
+          "prereqs": [
+            "标准曲线与含量计算"
+          ]
+        },
+        {
+          "chapter": "第7章 毛细管电泳法",
+          "title": "毛细管电泳的分离机理",
+          "summary": "能说明电泳淌度与电渗流叠加的关系，判断电压与缓冲液酸碱度改变后迁移时间的变化趋势。",
+          "importance": 1,
+          "difficulty": 3,
+          "weight": 5.3,
+          "minutes": 75,
+          "prereqs": []
+        },
+        {
+          "chapter": "第8章 色谱方法验证",
+          "title": "色谱系统适用性试验",
+          "summary": "能测定理论板数、分离度、重复性与拖尾因子，判断各项指标是否达到药典规定的限度与放行要求。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 9.6,
+          "minutes": 90,
+          "prereqs": [
+            "分离度方程与条件优化"
+          ]
+        }
+      ]
+    }
+  ]
+}

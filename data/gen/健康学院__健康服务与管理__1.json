@@ -1,0 +1,750 @@
+{
+  "college": "健康学院",
+  "major": "健康服务与管理",
+  "batch": 1,
+  "courses": [
+    {
+      "name": "公共管理学",
+      "points": [
+        {
+          "chapter": "第1章 公共管理导论",
+          "title": "公共管理的内涵与研究对象",
+          "summary": "能界定公共管理与私人管理的边界，说明公共管理的研究对象、学科属性以及与企业管理的区别。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 3.9,
+          "minutes": 30,
+          "prereqs": []
+        },
+        {
+          "chapter": "第1章 公共管理导论",
+          "title": "新公共管理运动的核心主张",
+          "summary": "能说明新公共管理运动产生的背景，概括市场化、结果导向与分权化三项主张的基本做法。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 8.3,
+          "minutes": 50,
+          "prereqs": [
+            "公共管理的内涵与研究对象"
+          ]
+        },
+        {
+          "chapter": "第2章 公共管理的理论发展",
+          "title": "公共选择理论的基本假设",
+          "summary": "能说明理性经济人假设与交换范式，运用公共选择理论解释政府规模膨胀与政策低效的成因。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 6.1,
+          "minutes": 50,
+          "prereqs": [
+            "公共管理的内涵与研究对象"
+          ]
+        },
+        {
+          "chapter": "第2章 公共管理的理论发展",
+          "title": "治理理论与多中心治理",
+          "summary": "能区分统治与治理的差别，说明多中心治理的主体构成、网络化协调机制以及其发挥作用的条件。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 7.8,
+          "minutes": 75,
+          "prereqs": [
+            "新公共管理运动的核心主张"
+          ]
+        },
+        {
+          "chapter": "第3章 公共组织",
+          "title": "公共组织的结构与类型",
+          "summary": "能识别直线制、职能制与矩阵制的结构特征，判断不同公共组织类型在任务环境中的适用场景。",
+          "importance": 2,
+          "difficulty": 1,
+          "weight": 6.1,
+          "minutes": 35,
+          "prereqs": []
+        },
+        {
+          "chapter": "第3章 公共组织",
+          "title": "组织变革的阻力与化解",
+          "summary": "能分析公共组织变革中来自利益格局、组织惯性与认知惯性的阻力，提出化解与推进的策略。",
+          "importance": 2,
+          "difficulty": 3,
+          "weight": 6.1,
+          "minutes": 70,
+          "prereqs": [
+            "公共组织的结构与类型"
+          ]
+        },
+        {
+          "chapter": "第4章 公共领导",
+          "title": "公共领导者的角色与能力",
+          "summary": "能说明公共领导者在政治回应与专业管理之间的双重角色，列举三类角色对应的核心能力要求。",
+          "importance": 2,
+          "difficulty": 1,
+          "weight": 6.1,
+          "minutes": 30,
+          "prereqs": [
+            "组织变革的阻力与化解"
+          ]
+        },
+        {
+          "chapter": "第4章 公共领导",
+          "title": "领导风格与情境匹配",
+          "summary": "能区分变革型、交易型与服务型领导风格的特征，判断不同组织情境下较为匹配的领导方式。",
+          "importance": 1,
+          "difficulty": 2,
+          "weight": 3.9,
+          "minutes": 40,
+          "prereqs": [
+            "公共领导者的角色与能力"
+          ]
+        },
+        {
+          "chapter": "第5章 公共政策",
+          "title": "公共政策的类型与功能",
+          "summary": "能按分配、再分配与规制三类划分公共政策，说明各类政策在资源与利益调整中的功能差别。",
+          "importance": 2,
+          "difficulty": 1,
+          "weight": 6.1,
+          "minutes": 30,
+          "prereqs": []
+        },
+        {
+          "chapter": "第5章 公共政策",
+          "title": "政策执行的影响因素",
+          "summary": "能分析政策执行中的目标群体、执行机构与资源条件，判断政策走样与执行偏差的主要成因。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 7.8,
+          "minutes": 65,
+          "prereqs": [
+            "公共政策的类型与功能"
+          ]
+        },
+        {
+          "chapter": "第6章 公共人力资源管理",
+          "title": "公务员制度的基本框架",
+          "summary": "能说明公务员职位分类、录用与考核环节的基本安排，判断其与私人部门用人制度的差别。",
+          "importance": 2,
+          "difficulty": 1,
+          "weight": 6.1,
+          "minutes": 30,
+          "prereqs": [
+            "公共组织的结构与类型"
+          ]
+        },
+        {
+          "chapter": "第6章 公共人力资源管理",
+          "title": "公共部门绩效薪酬设计",
+          "summary": "能说明绩效工资的构成与考核结果的挂钩方式，判断其在公共部门推行时遇到的主要技术难题与改进方向。",
+          "importance": 1,
+          "difficulty": 2,
+          "weight": 3.9,
+          "minutes": 45,
+          "prereqs": [
+            "公务员制度的基本框架"
+          ]
+        },
+        {
+          "chapter": "第7章 公共预算与财政管理",
+          "title": "公共预算的原则与过程",
+          "summary": "能说明预算的完整性、公开性与年度性原则，梳理编制、审批、执行与决算四个阶段的衔接。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 7.8,
+          "minutes": 60,
+          "prereqs": []
+        },
+        {
+          "chapter": "第7章 公共预算与财政管理",
+          "title": "财政支出绩效评价",
+          "summary": "能设计财政支出绩效评价的投入、产出与效果指标，判断评价结果在预算安排中的使用方式。",
+          "importance": 2,
+          "difficulty": 3,
+          "weight": 6.1,
+          "minutes": 70,
+          "prereqs": [
+            "公共预算的原则与过程"
+          ]
+        },
+        {
+          "chapter": "第8章 公共部门绩效评估",
+          "title": "绩效指标的选取与平衡",
+          "summary": "能区分效率、效果与公平三类绩效指标，说明指标选取中数量与质量、短期与长期的平衡。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 7.8,
+          "minutes": 75,
+          "prereqs": []
+        },
+        {
+          "chapter": "第8章 公共部门绩效评估",
+          "title": "绩效评估结果的运用",
+          "summary": "能说明评估结果用于问责、激励与改进的三条路径，判断运用中可能出现的指标扭曲现象。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 6.1,
+          "minutes": 45,
+          "prereqs": [
+            "绩效指标的选取与平衡"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "健康经济学",
+      "points": [
+        {
+          "chapter": "第1章 健康经济学导论",
+          "title": "健康与卫生服务的经济特征",
+          "summary": "能说明健康作为人力资本的属性，指出卫生服务在信息不对称、外部性与不确定性上的特点。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 6.1,
+          "minutes": 55,
+          "prereqs": []
+        },
+        {
+          "chapter": "第1章 健康经济学导论",
+          "title": "健康经济学的分析框架",
+          "summary": "能说明需求、供给、筹资与规制四个分析维度，判断各维度关注的核心经济问题与相互关系。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 3.9,
+          "minutes": 30,
+          "prereqs": [
+            "健康与卫生服务的经济特征"
+          ]
+        },
+        {
+          "chapter": "第2章 健康与人力资本",
+          "title": "健康人力资本的形成机制",
+          "summary": "能说明健康投资如何通过延长劳动时间与提高工作效率影响收入，判断其与教育投资的替代关系。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 8.3,
+          "minutes": 60,
+          "prereqs": [
+            "健康经济学的分析框架"
+          ]
+        },
+        {
+          "chapter": "第3章 健康需求",
+          "title": "健康需求模型的基本思路",
+          "summary": "能说明健康存量与健康投资的关系，推导年龄增长对健康投资边际收益与最优存量的影响方向。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 7.8,
+          "minutes": 80,
+          "prereqs": [
+            "健康人力资本的形成机制"
+          ]
+        },
+        {
+          "chapter": "第3章 健康需求",
+          "title": "健康需求的价格与收入弹性",
+          "summary": "能说明医疗服务价格变化对需求量的影响方向，判断不同服务需求弹性差异带来的政策含义。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 6.1,
+          "minutes": 60,
+          "prereqs": [
+            "健康需求模型的基本思路"
+          ]
+        },
+        {
+          "chapter": "第4章 卫生服务供给",
+          "title": "卫生服务供给的特殊性",
+          "summary": "能列举供给者诱导需求与供给创造需求等现象，判断其在卫生服务市场中的表现与识别条件。",
+          "importance": 2,
+          "difficulty": 1,
+          "weight": 6.1,
+          "minutes": 35,
+          "prereqs": []
+        },
+        {
+          "chapter": "第4章 卫生服务供给",
+          "title": "医生行为与诱导需求",
+          "summary": "能说明医生兼具服务提供者与代理人双重角色的决策逻辑，判断信息不对称下诱导需求的识别难点。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 6.1,
+          "minutes": 65,
+          "prereqs": [
+            "卫生服务供给的特殊性"
+          ]
+        },
+        {
+          "chapter": "第5章 卫生服务市场",
+          "title": "卫生服务市场失灵的表现",
+          "summary": "能从公共物品、外部性与信息不对称三方面说明卫生服务市场失灵，判断政府干预的对应理由。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 7.8,
+          "minutes": 60,
+          "prereqs": [
+            "卫生服务供给的特殊性",
+            "医生行为与诱导需求"
+          ]
+        },
+        {
+          "chapter": "第5章 卫生服务市场",
+          "title": "政府干预的方式与限度",
+          "summary": "能比较规制、补贴与公共提供三种干预方式的效果，判断干预过度带来的效率损失与寻租风险。",
+          "importance": 2,
+          "difficulty": 3,
+          "weight": 6.1,
+          "minutes": 70,
+          "prereqs": [
+            "卫生服务市场失灵的表现"
+          ]
+        },
+        {
+          "chapter": "第6章 医疗保险市场",
+          "title": "道德风险与逆选择",
+          "summary": "能区分事前与事后道德风险，说明逆选择的形成链条，判断免赔额与共付比例对费用的抑制作用。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 7.8,
+          "minutes": 85,
+          "prereqs": [
+            "政府干预的方式与限度"
+          ]
+        },
+        {
+          "chapter": "第6章 医疗保险市场",
+          "title": "医疗保险的筹资与支付方式",
+          "summary": "能比较按项目、按病种与按人头付费的激励差别，判断各类支付方式对费用控制与服务质量的影响。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 6.1,
+          "minutes": 55,
+          "prereqs": [
+            "道德风险与逆选择"
+          ]
+        },
+        {
+          "chapter": "第7章 卫生费用与筹资",
+          "title": "卫生总费用的核算口径",
+          "summary": "能说明卫生总费用的来源法与机构法口径，判断不同口径数据在跨地区比较时的可比性问题。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 3.9,
+          "minutes": 30,
+          "prereqs": []
+        },
+        {
+          "chapter": "第7章 卫生费用与筹资",
+          "title": "卫生筹资的公平性评价",
+          "summary": "能说明垂直公平与水平公平的含义，判断筹资累进性与家庭灾难性卫生支出的评价思路与限度。",
+          "importance": 2,
+          "difficulty": 3,
+          "weight": 6.1,
+          "minutes": 70,
+          "prereqs": [
+            "卫生总费用的核算口径"
+          ]
+        },
+        {
+          "chapter": "第8章 卫生资源配置与公平",
+          "title": "卫生资源配置的效率与公平",
+          "summary": "能说明配置效率与公平目标之间的冲突，判断按需要、按需求与按支付能力分配的不同后果。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 6.1,
+          "minutes": 55,
+          "prereqs": [
+            "卫生筹资的公平性评价"
+          ]
+        },
+        {
+          "chapter": "第9章 卫生政策经济评价",
+          "title": "成本效果与成本效益分析",
+          "summary": "能区分成本效果、成本效益与成本效用分析，判断增量成本效果比的解释方式与使用边界。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 7.8,
+          "minutes": 60,
+          "prereqs": [
+            "卫生资源配置的效率与公平"
+          ]
+        },
+        {
+          "chapter": "第9章 卫生政策经济评价",
+          "title": "药物经济学评价的基本步骤",
+          "summary": "能按确定研究视角、界定成本、测量产出与敏感性分析四步梳理评价流程，判断结论的适用条件。",
+          "importance": 1,
+          "difficulty": 2,
+          "weight": 3.9,
+          "minutes": 45,
+          "prereqs": [
+            "成本效果与成本效益分析"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "基础医学概论",
+      "points": [
+        {
+          "chapter": "第1章 人体结构与功能概述",
+          "title": "人体的组成与功能调节",
+          "summary": "能说明细胞、组织、器官与系统之间的层次关系，判断神经调节与体液调节在速度上的差别。",
+          "importance": 2,
+          "difficulty": 1,
+          "weight": 6.1,
+          "minutes": 30,
+          "prereqs": []
+        },
+        {
+          "chapter": "第1章 人体结构与功能概述",
+          "title": "内环境与稳态的维持",
+          "summary": "能解释内环境稳态的含义，说明负反馈调节在维持稳态中的主导作用以及正反馈调节的少见情形。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 8.3,
+          "minutes": 55,
+          "prereqs": [
+            "人体的组成与功能调节"
+          ]
+        },
+        {
+          "chapter": "第2章 细胞与组织",
+          "title": "细胞膜的物质转运方式",
+          "summary": "能区分单纯扩散、易化扩散与主动转运三种方式，判断钠钾泵的转运方向、耗能特点与生理意义。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 6.1,
+          "minutes": 65,
+          "prereqs": []
+        },
+        {
+          "chapter": "第2章 细胞与组织",
+          "title": "四种基本组织的结构特点",
+          "summary": "能识别上皮、结缔、肌与神经组织的形态特征，判断其在器官中的分布位置与承担的主要功能。",
+          "importance": 2,
+          "difficulty": 1,
+          "weight": 6.1,
+          "minutes": 35,
+          "prereqs": [
+            "人体的组成与功能调节"
+          ]
+        },
+        {
+          "chapter": "第3章 运动系统",
+          "title": "骨与关节的基本结构",
+          "summary": "能说明骨的基本构造与关节的基本组成，判断关节运动幅度与其结构稳定性之间的制约关系。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 3.9,
+          "minutes": 25,
+          "prereqs": []
+        },
+        {
+          "chapter": "第3章 运动系统",
+          "title": "骨骼肌的收缩机制",
+          "summary": "能说明肌丝滑行过程与兴奋收缩耦联，判断钙离子在骨骼肌收缩与舒张中的关键作用环节。",
+          "importance": 2,
+          "difficulty": 3,
+          "weight": 6.1,
+          "minutes": 70,
+          "prereqs": [
+            "骨与关节的基本结构"
+          ]
+        },
+        {
+          "chapter": "第4章 血液与循环",
+          "title": "血液的组成与凝血过程",
+          "summary": "能列举血浆与各种血细胞的成分，说明凝血的内源与外源途径以及纤维蛋白溶解的基本过程。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 7.8,
+          "minutes": 60,
+          "prereqs": []
+        },
+        {
+          "chapter": "第4章 血液与循环",
+          "title": "心脏泵血与血压调节",
+          "summary": "能说明心动周期中压力与容积的变化，判断每搏输出量与外周阻力对动脉血压的影响方向。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 7.8,
+          "minutes": 80,
+          "prereqs": [
+            "血液的组成与凝血过程"
+          ]
+        },
+        {
+          "chapter": "第5章 呼吸系统",
+          "title": "肺通气的动力与阻力",
+          "summary": "能说明呼吸肌收缩引起的胸内压周期性变化，判断弹性阻力与气道阻力对肺通气量的不同影响。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 6.1,
+          "minutes": 60,
+          "prereqs": []
+        },
+        {
+          "chapter": "第5章 呼吸系统",
+          "title": "气体交换与运输形式",
+          "summary": "能说明氧与二氧化碳在血液中的主要运输形式，判断影响氧解离曲线左右移动的五类因素。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 6.1,
+          "minutes": 55,
+          "prereqs": [
+            "肺通气的动力与阻力"
+          ]
+        },
+        {
+          "chapter": "第6章 消化与营养",
+          "title": "消化液的成分与作用",
+          "summary": "能列举胃液、胰液与胆汁的主要成分，判断各类消化酶作用的底物以及所需的适宜酸碱环境。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 3.9,
+          "minutes": 35,
+          "prereqs": []
+        },
+        {
+          "chapter": "第6章 消化与营养",
+          "title": "营养物质的吸收部位",
+          "summary": "能说明糖、蛋白质与脂肪的主要吸收部位与吸收方式，判断吸收障碍可能引起的营养后果。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 3.9,
+          "minutes": 25,
+          "prereqs": [
+            "消化液的成分与作用"
+          ]
+        },
+        {
+          "chapter": "第7章 泌尿与体液调节",
+          "title": "尿生成的基本过程",
+          "summary": "能按滤过、重吸收与分泌三个环节说明尿生成过程，判断肾小球滤过率变化对尿量的影响。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 7.8,
+          "minutes": 85,
+          "prereqs": []
+        },
+        {
+          "chapter": "第7章 泌尿与体液调节",
+          "title": "体液平衡的调节机制",
+          "summary": "能说明抗利尿激素与醛固酮对水钠代谢的调节作用，判断脱水与水肿时机体的主要代偿反应。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 6.1,
+          "minutes": 60,
+          "prereqs": [
+            "尿生成的基本过程"
+          ]
+        },
+        {
+          "chapter": "第8章 神经与内分泌",
+          "title": "突触传递与反射弧",
+          "summary": "能说明突触传递的化学过程与反射弧的五个基本环节，判断反射时延与兴奋单向传递的原因。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 7.8,
+          "minutes": 65,
+          "prereqs": []
+        },
+        {
+          "chapter": "第8章 神经与内分泌",
+          "title": "激素的作用特点与调节轴",
+          "summary": "能说明激素的作用特点与分泌调节方式，判断下丘脑—腺垂体—靶腺轴反馈调节的运作方向。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 6.1,
+          "minutes": 55,
+          "prereqs": [
+            "突触传递与反射弧"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "临床医学概论",
+      "points": [
+        {
+          "chapter": "第1章 临床诊断的基本方法",
+          "title": "问诊的内容与技巧",
+          "summary": "能按主诉、现病史与既往史组织问诊内容，判断症状描述中时间、诱因与演变过程的采集要点。",
+          "importance": 2,
+          "difficulty": 1,
+          "weight": 6.1,
+          "minutes": 35,
+          "prereqs": []
+        },
+        {
+          "chapter": "第1章 临床诊断的基本方法",
+          "title": "体格检查的基本方法",
+          "summary": "能说明视触叩听四法的操作要点，判断啰音、杂音等常见异常体征的出现条件与临床意义。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 6.1,
+          "minutes": 60,
+          "prereqs": [
+            "问诊的内容与技巧"
+          ]
+        },
+        {
+          "chapter": "第1章 临床诊断的基本方法",
+          "title": "常用实验室与影像检查",
+          "summary": "能列举血常规、生化与X线检查的适用场景，判断检查结果必须结合临床资料解释的原因。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 3.9,
+          "minutes": 30,
+          "prereqs": [
+            "问诊的内容与技巧"
+          ]
+        },
+        {
+          "chapter": "第2章 常见症状",
+          "title": "发热的分度与热型",
+          "summary": "能按温度高低划分发热程度，判断稽留热、弛张热与间歇热的体温曲线特征及其常见提示意义。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 3.9,
+          "minutes": 35,
+          "prereqs": []
+        },
+        {
+          "chapter": "第2章 常见症状",
+          "title": "水肿与呼吸困难的鉴别",
+          "summary": "能按发生机制区分心源性、肾源性与肝源性水肿，判断呼吸困难的类型与相应的常见伴随表现。",
+          "importance": 2,
+          "difficulty": 3,
+          "weight": 6.1,
+          "minutes": 70,
+          "prereqs": [
+            "发热的分度与热型"
+          ]
+        },
+        {
+          "chapter": "第3章 呼吸系统疾病",
+          "title": "慢性阻塞性肺疾病的特征",
+          "summary": "能说明持续气流受限与肺气肿的病理基础，判断其诊断所需的功能检查指标与主要临床表现。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 8.3,
+          "minutes": 60,
+          "prereqs": []
+        },
+        {
+          "chapter": "第3章 呼吸系统疾病",
+          "title": "肺炎的临床表现与处理原则",
+          "summary": "能概括肺炎的发热、咳嗽与肺部体征，判断抗感染治疗与支持治疗之间的先后与配合关系。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 7.8,
+          "minutes": 60,
+          "prereqs": [
+            "体格检查的基本方法"
+          ]
+        },
+        {
+          "chapter": "第4章 循环系统疾病",
+          "title": "高血压的诊断与分级",
+          "summary": "能说明血压测量的规范要求与分级标准，判断靶器官损害评估在心血管危险分层中的作用。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 7.8,
+          "minutes": 55,
+          "prereqs": []
+        },
+        {
+          "chapter": "第4章 循环系统疾病",
+          "title": "冠心病的心肌缺血表现",
+          "summary": "能说明心绞痛的诱因与缓解特点，判断急性心肌梗死时心电图与心肌损伤标志物的变化规律。",
+          "importance": 2,
+          "difficulty": 3,
+          "weight": 6.1,
+          "minutes": 75,
+          "prereqs": [
+            "高血压的诊断与分级"
+          ]
+        },
+        {
+          "chapter": "第4章 循环系统疾病",
+          "title": "心力衰竭的代偿与表现",
+          "summary": "能说明心输出量下降后神经内分泌的代偿机制，判断左心衰与右心衰在淤血部位与表现上的差别。",
+          "importance": 2,
+          "difficulty": 3,
+          "weight": 6.1,
+          "minutes": 75,
+          "prereqs": [
+            "高血压的诊断与分级"
+          ]
+        },
+        {
+          "chapter": "第5章 消化系统疾病",
+          "title": "消化性溃疡的临床特点",
+          "summary": "能说明上腹痛的节律性及其与进食之间的对应关系，判断幽门螺杆菌检测与规范抑酸治疗的意义。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 6.1,
+          "minutes": 55,
+          "prereqs": []
+        },
+        {
+          "chapter": "第5章 消化系统疾病",
+          "title": "肝硬化与门脉高压表现",
+          "summary": "能说明门脉高压时侧支循环的主要途径，判断腹水、脾大与食管静脉曲张的临床意义与风险。",
+          "importance": 1,
+          "difficulty": 2,
+          "weight": 3.9,
+          "minutes": 50,
+          "prereqs": [
+            "消化性溃疡的临床特点"
+          ]
+        },
+        {
+          "chapter": "第6章 内分泌与代谢疾病",
+          "title": "糖尿病的诊断与并发症",
+          "summary": "能说明血糖诊断切点与糖尿病的分型依据，判断各类急慢性并发症的识别要点与常用监测指标。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 7.8,
+          "minutes": 65,
+          "prereqs": []
+        },
+        {
+          "chapter": "第6章 内分泌与代谢疾病",
+          "title": "甲状腺功能异常的典型表现",
+          "summary": "能对比甲亢与甲减在代谢率、心率与体重上的相反表现，判断甲状腺功能检查项目的选择。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 6.1,
+          "minutes": 55,
+          "prereqs": [
+            "糖尿病的诊断与并发症"
+          ]
+        },
+        {
+          "chapter": "第7章 神经与精神疾病",
+          "title": "脑血管意外的识别与处理",
+          "summary": "能识别偏瘫、失语与意识障碍等定位表现，判断急性脑血管病在急救与处理中的时间窗要求。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 7.8,
+          "minutes": 60,
+          "prereqs": [
+            "常用实验室与影像检查"
+          ]
+        },
+        {
+          "chapter": "第8章 感染性疾病",
+          "title": "传染病的基本特征与预防",
+          "summary": "能说明病原体、传染源与传播途径三者之间的关系，判断隔离、消毒与免疫预防的对应措施。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 6.1,
+          "minutes": 55,
+          "prereqs": []
+        }
+      ]
+    }
+  ]
+}

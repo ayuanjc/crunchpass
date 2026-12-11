@@ -1,0 +1,889 @@
+{
+  "college": "商学院",
+  "major": "财务管理",
+  "batch": 1,
+  "courses": [
+    {
+      "name": "高等数学CⅠ",
+      "points": [
+        {
+          "chapter": "第1章 函数与极限",
+          "title": "函数的定义域与复合分解",
+          "summary": "能求复合函数与初等函数的定义域，把复杂函数分解为基本初等函数的复合，判断奇偶性与周期性。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 2.6,
+          "minutes": 26,
+          "prereqs": []
+        },
+        {
+          "chapter": "第1章 函数与极限",
+          "title": "数列极限与函数极限的定义",
+          "summary": "能用ε-N与ε-δ语言叙述极限的定义，判断给定数列或函数在指定点处的极限是否存在。",
+          "importance": 2,
+          "difficulty": 3,
+          "weight": 6,
+          "minutes": 80,
+          "prereqs": []
+        },
+        {
+          "chapter": "第1章 函数与极限",
+          "title": "极限的四则运算与夹逼准则",
+          "summary": "能用法则拆分和差积商的极限，用夹逼准则求含n项和的数列极限，并说明准则成立的条件。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5.2,
+          "minutes": 55,
+          "prereqs": [
+            "数列极限与函数极限的定义"
+          ]
+        },
+        {
+          "chapter": "第1章 函数与极限",
+          "title": "两个重要极限与等价无穷小替换",
+          "summary": "能识别sinx/x与(1+1/x)^x两类结构，在乘除式中用等价无穷小替换简化极限计算并说明适用范围。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 6.9,
+          "minutes": 60,
+          "prereqs": [
+            "极限的四则运算与夹逼准则"
+          ]
+        },
+        {
+          "chapter": "第1章 函数与极限",
+          "title": "无穷小的比较与阶的判定",
+          "summary": "能判定两个无穷小是同阶、高阶还是等价，写出常用的等价无穷小关系并用于近似估算与误差估计。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 2.6,
+          "minutes": 30,
+          "prereqs": [
+            "函数的定义域与复合分解"
+          ]
+        },
+        {
+          "chapter": "第1章 函数与极限",
+          "title": "函数连续性与间断点分类",
+          "summary": "能判断分段函数在分界点处的连续性，把间断点归为可去、跳跃、无穷或振荡四种类型并给出依据。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5.2,
+          "minutes": 55,
+          "prereqs": [
+            "极限的四则运算与夹逼准则"
+          ]
+        },
+        {
+          "chapter": "第1章 函数与极限",
+          "title": "闭区间上连续函数的性质",
+          "summary": "能说明有界性、最值定理与零点定理成立的条件，用零点定理判断方程在给定区间内根的个数。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5.2,
+          "minutes": 45,
+          "prereqs": [
+            "函数连续性与间断点分类"
+          ]
+        },
+        {
+          "chapter": "第2章 导数与微分",
+          "title": "导数的定义与可导性判定",
+          "summary": "能用导数定义式求分段点处的导数，判断函数在一点可导与连续的关系，并用反例说明二者不等价。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5.2,
+          "minutes": 55,
+          "prereqs": [
+            "函数连续性与间断点分类"
+          ]
+        },
+        {
+          "chapter": "第2章 导数与微分",
+          "title": "复合函数与隐函数的求导法则",
+          "summary": "能熟练运用链式法则逐层求导，对隐函数方程两边求导后解出dy/dx，并处理幂指函数的求导。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 6.9,
+          "minutes": 60,
+          "prereqs": [
+            "导数的定义与可导性判定"
+          ]
+        },
+        {
+          "chapter": "第2章 导数与微分",
+          "title": "高阶导数与参数方程求导",
+          "summary": "能求二阶及以上的导数，对参数方程用dy/dx=(dy/dt)/(dx/dt)求一阶与二阶导数。",
+          "importance": 2,
+          "difficulty": 3,
+          "weight": 6,
+          "minutes": 75,
+          "prereqs": [
+            "复合函数与隐函数的求导法则"
+          ]
+        },
+        {
+          "chapter": "第2章 导数与微分",
+          "title": "微分的概念与近似计算",
+          "summary": "能写出微分形式不变性，用微分代替函数增量做线性近似，并估计近似结果的误差量级与适用条件。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 2.6,
+          "minutes": 26,
+          "prereqs": [
+            "导数的定义与可导性判定"
+          ]
+        },
+        {
+          "chapter": "第3章 微分中值定理与导数的应用",
+          "title": "罗尔定理与拉格朗日中值定理",
+          "summary": "能验证罗尔定理与拉格朗日中值定理的三个条件，构造辅助函数证明含导数的等式或不等式。",
+          "importance": 2,
+          "difficulty": 3,
+          "weight": 6,
+          "minutes": 90,
+          "prereqs": [
+            "复合函数与隐函数的求导法则"
+          ]
+        },
+        {
+          "chapter": "第3章 微分中值定理与导数的应用",
+          "title": "洛必达法则求未定式极限",
+          "summary": "能判断0/0与无穷比无穷型未定式，连续使用洛必达法则化简，把其他类型化为这两类后求解。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 7.7,
+          "minutes": 70,
+          "prereqs": [
+            "两个重要极限与等价无穷小替换"
+          ]
+        },
+        {
+          "chapter": "第3章 微分中值定理与导数的应用",
+          "title": "函数单调性与极值的判定",
+          "summary": "能用一阶导数的符号确定单调区间，由驻点与不可导点判断极大值、极小值并求闭区间最值。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5.2,
+          "minutes": 55,
+          "prereqs": [
+            "罗尔定理与拉格朗日中值定理"
+          ]
+        },
+        {
+          "chapter": "第3章 微分中值定理与导数的应用",
+          "title": "曲线凹凸性与拐点的判定",
+          "summary": "能用二阶导数的符号判断曲线的凹凸区间，找出凹凸性改变的拐点并说明判定所用的依据。",
+          "importance": 1,
+          "difficulty": 2,
+          "weight": 3.4,
+          "minutes": 45,
+          "prereqs": [
+            "函数单调性与极值的判定"
+          ]
+        },
+        {
+          "chapter": "第4章 不定积分",
+          "title": "原函数与不定积分的概念",
+          "summary": "能区分原函数与不定积分，用基本积分表求简单函数的积分，并通过求导检验结果是否正确。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 2.6,
+          "minutes": 22,
+          "prereqs": [
+            "微分的概念与近似计算"
+          ]
+        },
+        {
+          "chapter": "第4章 不定积分",
+          "title": "换元积分法与分部积分法",
+          "summary": "能对根式与三角结构选择合适的变量代换，用分部积分处理乘积型被积函数并写出积分常数。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 7.8,
+          "minutes": 100,
+          "prereqs": [
+            "原函数与不定积分的概念"
+          ]
+        },
+        {
+          "chapter": "第5章 定积分及其应用",
+          "title": "定积分的性质与牛顿-莱布尼茨公式",
+          "summary": "能用定积分的线性性质与区间可加性化简，通过原函数计算定积分，处理换元后改变的上下限。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 6.9,
+          "minutes": 60,
+          "prereqs": [
+            "换元积分法与分部积分法"
+          ]
+        },
+        {
+          "chapter": "第5章 定积分及其应用",
+          "title": "定积分在面积与收益中的应用",
+          "summary": "能把平面图形面积、总量与平均收益写成定积分，正确确定积分限与被积函数并算出结果。",
+          "importance": 2,
+          "difficulty": 3,
+          "weight": 6,
+          "minutes": 75,
+          "prereqs": [
+            "定积分的性质与牛顿-莱布尼茨公式"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "高等数学CⅡ",
+      "points": [
+        {
+          "chapter": "第1章 多元函数微分学",
+          "title": "二元函数的定义域与极限",
+          "summary": "能写出二元初等函数的定义域并画出示意区域，判断动点沿不同路径趋近时二重极限是否存在。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 2.9,
+          "minutes": 38,
+          "prereqs": []
+        },
+        {
+          "chapter": "第1章 多元函数微分学",
+          "title": "偏导数与全微分的计算",
+          "summary": "能求一阶与二阶偏导数，判断函数在一点是否可微，写出全微分表达式并说明可微的充分条件。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5.8,
+          "minutes": 55,
+          "prereqs": [
+            "二元函数的定义域与极限"
+          ]
+        },
+        {
+          "chapter": "第1章 多元函数微分学",
+          "title": "复合函数与隐函数的偏导法则",
+          "summary": "能画出变量之间的依赖关系写出链式求导公式，对隐函数方程两边求偏导后解出所需的偏导数。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 8.4,
+          "minutes": 85,
+          "prereqs": [
+            "偏导数与全微分的计算"
+          ]
+        },
+        {
+          "chapter": "第1章 多元函数微分学",
+          "title": "二元函数的极值与条件极值",
+          "summary": "能求驻点并用二阶偏导数的判别式判断极值，用拉格朗日乘数法求解带约束条件的极值问题。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 8.7,
+          "minutes": 90,
+          "prereqs": [
+            "复合函数与隐函数的偏导法则"
+          ]
+        },
+        {
+          "chapter": "第2章 二重积分",
+          "title": "二重积分的概念与性质",
+          "summary": "能说明二重积分的几何意义与可加性、比较性质，用估值性质判断积分值所在的大致范围。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 2.9,
+          "minutes": 26,
+          "prereqs": []
+        },
+        {
+          "chapter": "第2章 二重积分",
+          "title": "直角坐标下二重积分的计算",
+          "summary": "能把二重积分化为两次单积分，按区域形状选择先对x还是先对y积分并正确写出积分限。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 8.7,
+          "minutes": 80,
+          "prereqs": [
+            "二重积分的概念与性质"
+          ]
+        },
+        {
+          "chapter": "第2章 二重积分",
+          "title": "交换二次积分的积分次序",
+          "summary": "能由已给的二次积分限还原积分区域，重画草图后交换积分次序并写出新的上下限与积分变量。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5.8,
+          "minutes": 55,
+          "prereqs": [
+            "直角坐标下二重积分的计算"
+          ]
+        },
+        {
+          "chapter": "第2章 二重积分",
+          "title": "极坐标下二重积分的计算",
+          "summary": "能把圆域或扇形域上的二重积分化为极坐标形式，写出面积元素rdrdθ并按角度分段定限。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5.8,
+          "minutes": 55,
+          "prereqs": [
+            "直角坐标下二重积分的计算"
+          ]
+        },
+        {
+          "chapter": "第3章 常微分方程",
+          "title": "微分方程的基本概念与可分离变量方程",
+          "summary": "能判断微分方程的阶与线性性，分离变量后两边积分，再代入初始条件确定解中的任意常数。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 2.9,
+          "minutes": 30,
+          "prereqs": []
+        },
+        {
+          "chapter": "第3章 常微分方程",
+          "title": "一阶线性微分方程的求解",
+          "summary": "能把方程化为标准形并求出积分因子，套用一阶线性方程的通解公式，由初始条件确定特解。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 7.7,
+          "minutes": 60,
+          "prereqs": [
+            "微分方程的基本概念与可分离变量方程"
+          ]
+        },
+        {
+          "chapter": "第3章 常微分方程",
+          "title": "二阶常系数齐次线性微分方程",
+          "summary": "能写出二阶常系数齐次方程的特征方程，按相异实根、重根与共轭复根三种情形写出通解。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 8.7,
+          "minutes": 80,
+          "prereqs": [
+            "一阶线性微分方程的求解"
+          ]
+        },
+        {
+          "chapter": "第3章 常微分方程",
+          "title": "二阶常系数非齐次方程的特解形式",
+          "summary": "能按自由项的类型设出待定特解的形式，处理自由项与齐次解重复时乘以x的修正规则并回代定系数。",
+          "importance": 2,
+          "difficulty": 3,
+          "weight": 6.7,
+          "minutes": 75,
+          "prereqs": [
+            "二阶常系数齐次线性微分方程"
+          ]
+        },
+        {
+          "chapter": "第4章 无穷级数",
+          "title": "常数项级数的收敛与发散",
+          "summary": "能写出部分和数列并据其极限判断级数收敛，求几何级数的和并说明调和级数发散的结论。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 2.9,
+          "minutes": 30,
+          "prereqs": []
+        },
+        {
+          "chapter": "第4章 无穷级数",
+          "title": "正项级数的比较与比值审敛法",
+          "summary": "能选择合适的参照级数做比较判别，用比值审敛法判断含阶乘或指数因子的级数是否收敛。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5.8,
+          "minutes": 60,
+          "prereqs": [
+            "常数项级数的收敛与发散"
+          ]
+        },
+        {
+          "chapter": "第4章 无穷级数",
+          "title": "交错级数与绝对收敛",
+          "summary": "能用莱布尼茨判别法判断交错级数收敛，区分绝对收敛与条件收敛并说明对重排结论的影响。",
+          "importance": 1,
+          "difficulty": 2,
+          "weight": 3.8,
+          "minutes": 50,
+          "prereqs": [
+            "正项级数的比较与比值审敛法"
+          ]
+        },
+        {
+          "chapter": "第4章 无穷级数",
+          "title": "幂级数的收敛半径与收敛域",
+          "summary": "能用比值法求出幂级数的收敛半径，单独检验区间两个端点后写出完整的收敛域并说明理由。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5.8,
+          "minutes": 60,
+          "prereqs": [
+            "正项级数的比较与比值审敛法"
+          ]
+        },
+        {
+          "chapter": "第4章 无穷级数",
+          "title": "初等函数的幂级数展开",
+          "summary": "能由已知展开式通过逐项求导或逐项积分得到新函数的幂级数展开，并注明展开式成立的区间。",
+          "importance": 2,
+          "difficulty": 3,
+          "weight": 6.7,
+          "minutes": 75,
+          "prereqs": [
+            "幂级数的收敛半径与收敛域"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "线性代数B",
+      "points": [
+        {
+          "chapter": "第1章 行列式",
+          "title": "行列式的性质与展开计算",
+          "summary": "能用交换、倍加与提取公因子化简行列式，按行或列展开降阶求值并处理含零较多的情形。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5.5,
+          "minutes": 55,
+          "prereqs": []
+        },
+        {
+          "chapter": "第1章 行列式",
+          "title": "特殊行列式与范德蒙德行列式",
+          "summary": "能识别上三角、范德蒙德等特殊行列式，直接写出其值并说明所用公式的适用条件与推导思路。",
+          "importance": 2,
+          "difficulty": 1,
+          "weight": 4.5,
+          "minutes": 38,
+          "prereqs": [
+            "行列式的性质与展开计算"
+          ]
+        },
+        {
+          "chapter": "第2章 矩阵及其运算",
+          "title": "矩阵的线性运算与乘法",
+          "summary": "能判断矩阵乘法是否有意义，按行乘列求出乘积，并说明矩阵乘法不满足交换律与消去律。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 2.7,
+          "minutes": 26,
+          "prereqs": []
+        },
+        {
+          "chapter": "第2章 矩阵及其运算",
+          "title": "逆矩阵的求法与可逆判定",
+          "summary": "能用伴随矩阵法与初等行变换求逆矩阵，列出一组方阵可逆的等价条件并据此判断是否可逆。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 7.3,
+          "minutes": 60,
+          "prereqs": [
+            "矩阵的线性运算与乘法"
+          ]
+        },
+        {
+          "chapter": "第2章 矩阵及其运算",
+          "title": "矩阵的初等变换与矩阵的秩",
+          "summary": "能用初等行变换把矩阵化为阶梯形，由非零行的个数确定矩阵的秩，并写出其等价标准形。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 7.3,
+          "minutes": 55,
+          "prereqs": [
+            "矩阵的线性运算与乘法"
+          ]
+        },
+        {
+          "chapter": "第2章 矩阵及其运算",
+          "title": "分块矩阵的运算与分块求逆",
+          "summary": "能对分块对角阵与分块三角阵做乘法与求逆，把高阶矩阵的问题拆成低阶子块分别处理再合成。",
+          "importance": 1,
+          "difficulty": 2,
+          "weight": 3.6,
+          "minutes": 40,
+          "prereqs": [
+            "逆矩阵的求法与可逆判定"
+          ]
+        },
+        {
+          "chapter": "第3章 向量组的线性相关性",
+          "title": "向量组的线性相关与线性无关",
+          "summary": "能用定义与秩判断向量组的线性相关性，写出线性组合关系并说明线性表示唯一性的条件。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 8,
+          "minutes": 85,
+          "prereqs": []
+        },
+        {
+          "chapter": "第3章 向量组的线性相关性",
+          "title": "极大无关组与向量组的秩",
+          "summary": "能从向量组中挑出极大无关组，用其中向量个数确定秩，并把其余向量用极大无关组表示。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5.5,
+          "minutes": 60,
+          "prereqs": [
+            "向量组的线性相关与线性无关"
+          ]
+        },
+        {
+          "chapter": "第3章 向量组的线性相关性",
+          "title": "向量空间的基与坐标变换",
+          "summary": "能验证一组向量构成向量空间的基，求出向量在该基下的坐标并做两组基之间的坐标变换。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 2.7,
+          "minutes": 32,
+          "prereqs": [
+            "极大无关组与向量组的秩"
+          ]
+        },
+        {
+          "chapter": "第4章 线性方程组",
+          "title": "齐次线性方程组解的结构",
+          "summary": "能写出齐次线性方程组的基础解系，说明其通解由n减r个自由未知量的线性组合构成，并给出秩的判定。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 8.2,
+          "minutes": 80,
+          "prereqs": [
+            "矩阵的初等变换与矩阵的秩"
+          ]
+        },
+        {
+          "chapter": "第4章 线性方程组",
+          "title": "非齐次线性方程组解的结构",
+          "summary": "能判断非齐次方程组有唯一解、无穷多解或无解，用特解加齐次通解写出方程组的全部解。",
+          "importance": 2,
+          "difficulty": 3,
+          "weight": 6.4,
+          "minutes": 80,
+          "prereqs": [
+            "齐次线性方程组解的结构"
+          ]
+        },
+        {
+          "chapter": "第4章 线性方程组",
+          "title": "含参数方程组的解的讨论",
+          "summary": "能对含参数的系数矩阵做初等变换，按参数的取值讨论方程组解的存在性与解的具体个数。",
+          "importance": 1,
+          "difficulty": 2,
+          "weight": 3.6,
+          "minutes": 45,
+          "prereqs": [
+            "非齐次线性方程组解的结构"
+          ]
+        },
+        {
+          "chapter": "第5章 矩阵的特征值与特征向量",
+          "title": "特征值与特征向量的计算",
+          "summary": "能由特征方程求特征值，解相应的齐次方程组求特征向量，并处理特征值为重根时的多重情形。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5.5,
+          "minutes": 65,
+          "prereqs": []
+        },
+        {
+          "chapter": "第5章 矩阵的特征值与特征向量",
+          "title": "相似矩阵与可对角化条件",
+          "summary": "能判断矩阵能否相似对角化，写出相似变换矩阵，说明重根时几何重数不足则不可对角化。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 8.2,
+          "minutes": 85,
+          "prereqs": [
+            "特征值与特征向量的计算"
+          ]
+        },
+        {
+          "chapter": "第5章 矩阵的特征值与特征向量",
+          "title": "实对称矩阵的正交对角化",
+          "summary": "能把实对称矩阵不同特征值对应的特征向量正交化、单位化，写出正交矩阵完成对角化的全过程。",
+          "importance": 2,
+          "difficulty": 3,
+          "weight": 6.4,
+          "minutes": 80,
+          "prereqs": [
+            "相似矩阵与可对角化条件"
+          ]
+        },
+        {
+          "chapter": "第6章 二次型",
+          "title": "二次型的矩阵表示与标准形",
+          "summary": "能写出二次型对应的对称矩阵，用正交变换或配方法化为标准形，并读出正、负惯性指数。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5.5,
+          "minutes": 60,
+          "prereqs": [
+            "实对称矩阵的正交对角化"
+          ]
+        },
+        {
+          "chapter": "第6章 二次型",
+          "title": "正定二次型与正定矩阵的判定",
+          "summary": "能用顺序主子式或特征值符号判断二次型正定性，说明正定与合同标准形之间的对应关系。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5.5,
+          "minutes": 50,
+          "prereqs": [
+            "二次型的矩阵表示与标准形"
+          ]
+        },
+        {
+          "chapter": "第6章 二次型",
+          "title": "合同变换与二次型的规范形",
+          "summary": "能区分矩阵的合同与相似，用可逆线性变换把二次型化为规范形，并写出所用的变换矩阵。",
+          "importance": 1,
+          "difficulty": 2,
+          "weight": 3.6,
+          "minutes": 45,
+          "prereqs": [
+            "二次型的矩阵表示与标准形"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "概率论与数理统计",
+      "points": [
+        {
+          "chapter": "第1章 随机事件与概率",
+          "title": "样本空间与事件的运算",
+          "summary": "能写出随机试验的样本空间，用集合运算表示事件的并、交与差，判断事件互斥与对立关系。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 2.4,
+          "minutes": 24,
+          "prereqs": []
+        },
+        {
+          "chapter": "第1章 随机事件与概率",
+          "title": "古典概型与几何概型的概率计算",
+          "summary": "能识别古典概型与几何概型，用排列组合数或长度、面积之比计算所给事件的概率并说明假设。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 4.7,
+          "minutes": 50,
+          "prereqs": [
+            "样本空间与事件的运算"
+          ]
+        },
+        {
+          "chapter": "第1章 随机事件与概率",
+          "title": "条件概率与乘法公式",
+          "summary": "能写出条件概率的定义式，用乘法公式计算积事件的概率并判断条件概率与无条件概率的差别。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 6.3,
+          "minutes": 55,
+          "prereqs": [
+            "古典概型与几何概型的概率计算"
+          ]
+        },
+        {
+          "chapter": "第1章 随机事件与概率",
+          "title": "全概率公式与贝叶斯公式",
+          "summary": "能按完备事件组分解样本空间，用全概率公式求复杂事件概率，用贝叶斯公式反求后验概率。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 7.2,
+          "minutes": 85,
+          "prereqs": [
+            "条件概率与乘法公式"
+          ]
+        },
+        {
+          "chapter": "第1章 随机事件与概率",
+          "title": "事件的独立性与伯努利概型",
+          "summary": "能判断事件两两独立与相互独立的差别，用伯努利概型计算n重试验中恰有k次成功的概率。",
+          "importance": 1,
+          "difficulty": 2,
+          "weight": 3.1,
+          "minutes": 45,
+          "prereqs": [
+            "古典概型与几何概型的概率计算"
+          ]
+        },
+        {
+          "chapter": "第2章 随机变量及其分布",
+          "title": "离散型随机变量及其分布律",
+          "summary": "能求离散型随机变量的分布律与分布函数，由分布律计算区间概率与随机变量函数的取值。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 4.7,
+          "minutes": 50,
+          "prereqs": []
+        },
+        {
+          "chapter": "第2章 随机变量及其分布",
+          "title": "连续型随机变量与概率密度",
+          "summary": "能由概率密度求分布函数与区间概率，判断密度函数的规范性并解释单点概率为零的原因。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 4.7,
+          "minutes": 55,
+          "prereqs": [
+            "离散型随机变量及其分布律"
+          ]
+        },
+        {
+          "chapter": "第2章 随机变量及其分布",
+          "title": "正态分布与标准化查表",
+          "summary": "能把一般正态变量标准化后查表求区间概率，并处理分位点与线性变换后分布参数的变化。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 6.3,
+          "minutes": 55,
+          "prereqs": [
+            "连续型随机变量与概率密度"
+          ]
+        },
+        {
+          "chapter": "第2章 随机变量及其分布",
+          "title": "随机变量函数的分布",
+          "summary": "能用分布函数法求随机变量函数的分布，对单调变换用反函数公式直接写出对应的密度函数。",
+          "importance": 2,
+          "difficulty": 3,
+          "weight": 5.5,
+          "minutes": 75,
+          "prereqs": [
+            "连续型随机变量与概率密度"
+          ]
+        },
+        {
+          "chapter": "第3章 多维随机变量",
+          "title": "二维随机变量的联合分布与边缘分布",
+          "summary": "能写出二维随机变量的联合分布与边缘分布，由联合分布求边缘分布并判断两者是否可分离。",
+          "importance": 2,
+          "difficulty": 3,
+          "weight": 5.5,
+          "minutes": 70,
+          "prereqs": [
+            "离散型随机变量及其分布律"
+          ]
+        },
+        {
+          "chapter": "第3章 多维随机变量",
+          "title": "随机变量的独立性与条件分布",
+          "summary": "能判断两个随机变量是否独立，写出条件分布并说明独立与不相关这两个概念之间的区别。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 4.7,
+          "minutes": 50,
+          "prereqs": [
+            "二维随机变量的联合分布与边缘分布"
+          ]
+        },
+        {
+          "chapter": "第4章 随机变量的数字特征",
+          "title": "数学期望与方差的计算",
+          "summary": "能用定义与性质计算期望与方差，套用常见分布的期望方差公式并处理随机变量线性组合。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 6.3,
+          "minutes": 65,
+          "prereqs": [
+            "离散型随机变量及其分布律"
+          ]
+        },
+        {
+          "chapter": "第4章 随机变量的数字特征",
+          "title": "协方差与相关系数",
+          "summary": "能计算协方差与相关系数，判断相关性的强弱与方向，并说明相关系数为零的确切含义与前提。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 4.7,
+          "minutes": 55,
+          "prereqs": [
+            "数学期望与方差的计算"
+          ]
+        },
+        {
+          "chapter": "第5章 大数定律与中心极限定理",
+          "title": "切比雪夫不等式与大数定律",
+          "summary": "能叙述切比雪夫不等式并用它估计概率的上界，说明大数定律成立的条件与所得到的结论。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 2.4,
+          "minutes": 35,
+          "prereqs": [
+            "数学期望与方差的计算"
+          ]
+        },
+        {
+          "chapter": "第5章 大数定律与中心极限定理",
+          "title": "中心极限定理的近似计算",
+          "summary": "能用中心极限定理把独立同分布随机变量之和近似为正态，计算样本和与样本均值的概率。",
+          "importance": 2,
+          "difficulty": 3,
+          "weight": 5.5,
+          "minutes": 75,
+          "prereqs": [
+            "数学期望与方差的计算"
+          ]
+        },
+        {
+          "chapter": "第6章 数理统计的基本概念",
+          "title": "总体、样本与三大抽样分布",
+          "summary": "能写出总体、样本与统计量的概念，说出卡方、t与F三大抽样分布的构造方式与适用场合。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 2.4,
+          "minutes": 35,
+          "prereqs": []
+        },
+        {
+          "chapter": "第7章 参数估计",
+          "title": "矩估计与最大似然估计",
+          "summary": "能写出似然函数并求最大似然估计，用矩法建立方程求参数估计并比较两种方法所得的结果。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 7.1,
+          "minutes": 90,
+          "prereqs": [
+            "总体、样本与三大抽样分布"
+          ]
+        },
+        {
+          "chapter": "第7章 参数估计",
+          "title": "区间估计与置信区间",
+          "summary": "能构造总体均值的置信区间，解释置信度的含义并说明样本量与区间长度之间的关系变化。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 4.7,
+          "minutes": 60,
+          "prereqs": [
+            "矩估计与最大似然估计"
+          ]
+        },
+        {
+          "chapter": "第8章 假设检验",
+          "title": "假设检验的基本思想与两类错误",
+          "summary": "能写出原假设与备择假设，说明两类错误的含义，并指出控制第一类错误水平的具体做法。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 4.7,
+          "minutes": 55,
+          "prereqs": [
+            "区间估计与置信区间"
+          ]
+        },
+        {
+          "chapter": "第8章 假设检验",
+          "title": "单正态总体的均值与方差检验",
+          "summary": "能对单正态总体的均值与方差选择检验统计量，写出拒绝域并根据样本值作出统计上的判断。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 7.1,
+          "minutes": 80,
+          "prereqs": [
+            "假设检验的基本思想与两类错误"
+          ]
+        }
+      ]
+    }
+  ]
+}

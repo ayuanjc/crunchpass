@@ -1,0 +1,923 @@
+{
+  "college": "智能制造与航空学院",
+  "major": "飞行器设计与工程",
+  "batch": 1,
+  "courses": [
+    {
+      "name": "计算机程序设计",
+      "points": [
+        {
+          "chapter": "第1章 程序设计与C语言入门",
+          "title": "C程序的编译与链接过程",
+          "summary": "能说明源程序经预处理、编译、汇编、链接生成可执行文件的过程，判断各阶段报错大致出在哪一步。",
+          "importance": 1,
+          "difficulty": 2,
+          "weight": 5.8,
+          "minutes": 50,
+          "prereqs": []
+        },
+        {
+          "chapter": "第2章 数据类型与运算符",
+          "title": "基本数据类型的存储长度",
+          "summary": "能写出整型、实型、字符型的关键字与表示范围，判断不同类型混合运算时的自动类型提升方向。",
+          "importance": 2,
+          "difficulty": 1,
+          "weight": 3.9,
+          "minutes": 30,
+          "prereqs": []
+        },
+        {
+          "chapter": "第2章 数据类型与运算符",
+          "title": "运算符优先级与结合方向",
+          "summary": "能按优先级和结合方向给表达式加括号，判断自增自减、赋值与逗号表达式的求值次序与最终结果。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 6.7,
+          "minutes": 55,
+          "prereqs": [
+            "基本数据类型的存储长度"
+          ]
+        },
+        {
+          "chapter": "第3章 顺序结构与输入输出",
+          "title": "格式化输入输出格式控制",
+          "summary": "能正确书写 scanf 与 printf 的格式串，判断漏写取地址符、宽度与精度不匹配时输出的具体偏差。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5.8,
+          "minutes": 50,
+          "prereqs": [
+            "基本数据类型的存储长度"
+          ]
+        },
+        {
+          "chapter": "第4章 选择结构",
+          "title": "if语句的多分支嵌套",
+          "summary": "能把分段函数改写成 if-else 嵌套，判断条件覆盖是否完整、else 与哪个 if 配对并写出等价写法。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 2.9,
+          "minutes": 25,
+          "prereqs": [
+            "运算符优先级与结合方向"
+          ]
+        },
+        {
+          "chapter": "第4章 选择结构",
+          "title": "switch语句与break的作用",
+          "summary": "能把多分支判断改写成 switch，判断漏写 break 引起的贯穿执行结果，说明 case 后常量表达式的限制。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 4.9,
+          "minutes": 45,
+          "prereqs": [
+            "if语句的多分支嵌套"
+          ]
+        },
+        {
+          "chapter": "第5章 循环结构",
+          "title": "for循环的执行流程",
+          "summary": "能写出 for 语句三个表达式的执行次序，由循环变量终值推算循环次数，判断边界取等号对次数的影响。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 6.8,
+          "minutes": 55,
+          "prereqs": []
+        },
+        {
+          "chapter": "第5章 循环结构",
+          "title": "break与continue的区别",
+          "summary": "能说明 break 跳出整个循环、continue 只结束本次迭代的差别，判断二者对循环变量与累加结果的影响。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 2.9,
+          "minutes": 25,
+          "prereqs": [
+            "for循环的执行流程"
+          ]
+        },
+        {
+          "chapter": "第5章 循环结构",
+          "title": "循环嵌套与穷举算法",
+          "summary": "能用双重循环实现穷举与累加，判断内外层循环变量的取值范围，估算语句执行次数并减少重复计算。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 6.8,
+          "minutes": 85,
+          "prereqs": [
+            "for循环的执行流程"
+          ]
+        },
+        {
+          "chapter": "第6章 数组",
+          "title": "一维数组的定义与遍历",
+          "summary": "能定义定长数组并用下标遍历，判断下标越界与未初始化元素的取值，说明数组名与首地址的对应关系。",
+          "importance": 2,
+          "difficulty": 1,
+          "weight": 3.9,
+          "minutes": 30,
+          "prereqs": []
+        },
+        {
+          "chapter": "第6章 数组",
+          "title": "数组的排序与查找实现",
+          "summary": "能手写冒泡排序与折半查找，说明折半查找对有序性的要求，判断循环终止条件写错时的漏查情况。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 6.8,
+          "minutes": 80,
+          "prereqs": [
+            "一维数组的定义与遍历"
+          ]
+        },
+        {
+          "chapter": "第6章 数组",
+          "title": "字符数组与字符串函数",
+          "summary": "能用字符数组存放字符串并说明结束符的作用，判断 strlen 与 sizeof 的差别及拷贝越界后的实际后果。",
+          "importance": 1,
+          "difficulty": 2,
+          "weight": 4.9,
+          "minutes": 45,
+          "prereqs": [
+            "一维数组的定义与遍历"
+          ]
+        },
+        {
+          "chapter": "第7章 函数",
+          "title": "函数的定义与调用约定",
+          "summary": "能声明并调用带返回值的函数，判断形参与实参的个数类型是否匹配，说明缺少函数原型时的隐式声明问题。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 4.9,
+          "minutes": 50,
+          "prereqs": []
+        },
+        {
+          "chapter": "第7章 函数",
+          "title": "值传递与地址传递的差别",
+          "summary": "能区分值传递与地址传递对实参的影响，判断函数内修改形参能否改变调用方变量，写出交换两数的函数。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 5.8,
+          "minutes": 55,
+          "prereqs": [
+            "函数的定义与调用约定"
+          ]
+        },
+        {
+          "chapter": "第7章 函数",
+          "title": "递归函数的执行过程",
+          "summary": "能写出递归函数的终止条件与递推关系，画出调用栈的展开与回退过程，判断缺终止条件时的栈溢出。",
+          "importance": 2,
+          "difficulty": 3,
+          "weight": 4.9,
+          "minutes": 75,
+          "prereqs": [
+            "函数的定义与调用约定"
+          ]
+        },
+        {
+          "chapter": "第8章 指针",
+          "title": "指针与数组的等价访问",
+          "summary": "能用指针遍历数组，说明指针算术与下标运算的等价写法，判断指针越界与野指针访问后的具体表现。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 6.8,
+          "minutes": 80,
+          "prereqs": [
+            "一维数组的定义与遍历"
+          ]
+        },
+        {
+          "chapter": "第8章 指针",
+          "title": "指针作函数参数改写实参",
+          "summary": "能把指针作为函数参数返回多个结果，判断二级指针的使用场合，说明被调函数改变调用方变量的条件。",
+          "importance": 2,
+          "difficulty": 3,
+          "weight": 5.8,
+          "minutes": 75,
+          "prereqs": [
+            "值传递与地址传递的差别"
+          ]
+        },
+        {
+          "chapter": "第8章 指针",
+          "title": "动态内存的申请与释放",
+          "summary": "能用 malloc 与 free 管理堆内存，判断申请失败与重复释放的后果，说明数组长度在运行期确定的做法。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 4.9,
+          "minutes": 50,
+          "prereqs": [
+            "指针与数组的等价访问"
+          ]
+        },
+        {
+          "chapter": "第9章 结构体与共用体",
+          "title": "结构体类型的定义与引用",
+          "summary": "能定义结构体类型并访问成员，比较整体赋值与逐成员赋值的差别，判断嵌套结构体与结构体指针的引用写法。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 2.9,
+          "minutes": 30,
+          "prereqs": []
+        },
+        {
+          "chapter": "第10章 文件",
+          "title": "文件读写与关闭操作",
+          "summary": "能按打开、读写、关闭三步操作文本文件，判断打开方式选错时的读写结果，说明为何要检查打开是否成功。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 1.9,
+          "minutes": 20,
+          "prereqs": []
+        }
+      ]
+    },
+    {
+      "name": "机械原理",
+      "points": [
+        {
+          "chapter": "第1章 绪论",
+          "title": "机器与机构的组成要素",
+          "summary": "能区分机器与机构，指出构件与零件的差别，说明机构由机架、原动件与从动件系统组成的判断依据。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 2.1,
+          "minutes": 25,
+          "prereqs": []
+        },
+        {
+          "chapter": "第2章 平面机构的结构分析",
+          "title": "运动副的类型与约束数目",
+          "summary": "能按接触形式区分低副与高副，数出各类运动副引入的约束数，判断运动副级别与高副低代的做法。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 3.1,
+          "minutes": 30,
+          "prereqs": []
+        },
+        {
+          "chapter": "第2章 平面机构的结构分析",
+          "title": "平面机构自由度的计算",
+          "summary": "能写出平面机构自由度公式并代入活动构件数、低副数与高副数，判断机构是否具备确定运动的条件。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 6.9,
+          "minutes": 85,
+          "prereqs": [
+            "运动副的类型与约束数目"
+          ]
+        },
+        {
+          "chapter": "第2章 平面机构的结构分析",
+          "title": "复合铰链与局部自由度",
+          "summary": "能在机构简图中识别复合铰链、局部自由度与虚约束，判断自由度计算中应如何合并或扣除相应项。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 6.3,
+          "minutes": 60,
+          "prereqs": [
+            "平面机构自由度的计算"
+          ]
+        },
+        {
+          "chapter": "第3章 平面机构的运动分析",
+          "title": "速度瞬心法的作图求解",
+          "summary": "能确定两构件的瞬心位置，用瞬心法求指定点的速度与构件角速度，判断瞬心在无穷远时的处理方式。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 6.3,
+          "minutes": 80,
+          "prereqs": []
+        },
+        {
+          "chapter": "第3章 平面机构的运动分析",
+          "title": "机构速度与加速度多边形",
+          "summary": "能列速度与加速度矢量方程并作出多边形图，判断哥氏加速度的方向，由图量出角速度与角加速度。",
+          "importance": 2,
+          "difficulty": 3,
+          "weight": 5.2,
+          "minutes": 75,
+          "prereqs": [
+            "速度瞬心法的作图求解"
+          ]
+        },
+        {
+          "chapter": "第4章 平面机构的力分析",
+          "title": "构件惯性力的确定方法",
+          "summary": "能把构件惯性力系简化到质心或转动副中心，判断作平面运动构件惯性力与惯性力偶的合成结果。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 3.1,
+          "minutes": 30,
+          "prereqs": []
+        },
+        {
+          "chapter": "第5章 机械效率与自锁",
+          "title": "机械效率与自锁的判断",
+          "summary": "能由输入功与输出功之比计算机械效率，判断螺旋、斜面等机构在给定摩擦条件下是否发生自锁。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5.2,
+          "minutes": 50,
+          "prereqs": [
+            "构件惯性力的确定方法"
+          ]
+        },
+        {
+          "chapter": "第6章 平面连杆机构",
+          "title": "铰链四杆机构的类型判别",
+          "summary": "能按最短杆位置与杆长关系判别曲柄摇杆、双曲柄与双摇杆机构，说明机架选择对机构类型的影响。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 6.3,
+          "minutes": 55,
+          "prereqs": []
+        },
+        {
+          "chapter": "第6章 平面连杆机构",
+          "title": "曲柄存在的杆长条件",
+          "summary": "能写出曲柄存在的最短杆与邻杆条件，判断给定四杆尺寸能否构成曲柄摇杆机构并指出装配的两种位置。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 6.3,
+          "minutes": 80,
+          "prereqs": [
+            "铰链四杆机构的类型判别"
+          ]
+        },
+        {
+          "chapter": "第6章 平面连杆机构",
+          "title": "急回特性与行程速比系数",
+          "summary": "能由极位夹角判断机构是否具有急回特性，说明行程速比系数与极位夹角的对应关系及对效率的影响。",
+          "importance": 2,
+          "difficulty": 1,
+          "weight": 5.2,
+          "minutes": 35,
+          "prereqs": [
+            "曲柄存在的杆长条件"
+          ]
+        },
+        {
+          "chapter": "第6章 平面连杆机构",
+          "title": "按两连架杆位置设计四杆机构",
+          "summary": "能按给定的两连架杆对应位置用图解法确定各杆长度，判断设计结果是否满足传力角与杆长比例要求。",
+          "importance": 1,
+          "difficulty": 3,
+          "weight": 4.2,
+          "minutes": 75,
+          "prereqs": [
+            "铰链四杆机构的类型判别"
+          ]
+        },
+        {
+          "chapter": "第7章 凸轮机构",
+          "title": "凸轮从动件的运动规律",
+          "summary": "能画出等速、等加速等减速与简谐运动规律的位移线图，比较各自在刚性冲击与柔性冲击上的差别。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5.2,
+          "minutes": 55,
+          "prereqs": []
+        },
+        {
+          "chapter": "第7章 凸轮机构",
+          "title": "盘形凸轮轮廓的图解法设计",
+          "summary": "能按反转法原理作出盘形凸轮轮廓，判断偏距与滚子半径对轮廓形状及实际廓线相交的影响。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 6.3,
+          "minutes": 85,
+          "prereqs": [
+            "凸轮从动件的运动规律"
+          ]
+        },
+        {
+          "chapter": "第8章 齿轮机构",
+          "title": "渐开线齿廓的啮合特性",
+          "summary": "能说明渐开线齿廓满足定传动比的原因，判断啮合线与啮合角的变化，解释中心距可分性的来源。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5.2,
+          "minutes": 55,
+          "prereqs": []
+        },
+        {
+          "chapter": "第8章 齿轮机构",
+          "title": "标准直齿轮几何尺寸计算",
+          "summary": "能由模数、齿数与压力角算出分度圆、齿顶圆与齿根圆尺寸，判断一对齿轮正确啮合与连续传动的条件。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 6.3,
+          "minutes": 65,
+          "prereqs": [
+            "渐开线齿廓的啮合特性"
+          ]
+        },
+        {
+          "chapter": "第9章 轮系",
+          "title": "定轴轮系传动比的计算",
+          "summary": "能写出定轴系传动比表达式，判断惰轮对传动比与转向的影响，由各轮齿数算出末端转速与方向。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 6.3,
+          "minutes": 55,
+          "prereqs": [
+            "标准直齿轮几何尺寸计算"
+          ]
+        },
+        {
+          "chapter": "第9章 轮系",
+          "title": "周转轮系转化机构求传动比",
+          "summary": "能通过转化机构把周转轮系化为定轴轮系，列转速关系式求传动比，判断行星架与各轮转向的符号关系。",
+          "importance": 2,
+          "difficulty": 3,
+          "weight": 6.3,
+          "minutes": 90,
+          "prereqs": [
+            "定轴轮系传动比的计算"
+          ]
+        },
+        {
+          "chapter": "第10章 机械的运转与调速",
+          "title": "周期性速度波动与飞轮调节",
+          "summary": "能由最大盈亏功与许用不均匀系数估算飞轮转动惯量，判断飞轮装在高速轴上的理由与调节原理。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 4.2,
+          "minutes": 30,
+          "prereqs": []
+        }
+      ]
+    },
+    {
+      "name": "空气动力学",
+      "points": [
+        {
+          "chapter": "第1章 绪论",
+          "title": "空气动力学的研究对象与分支",
+          "summary": "能说明空气动力学研究飞行器与空气相对运动规律的任务，区分低速与高速、粘性与无粘等分支的范围。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 2.1,
+          "minutes": 25,
+          "prereqs": []
+        },
+        {
+          "chapter": "第2章 流体属性与流体静力学",
+          "title": "连续介质假设与气体粘性",
+          "summary": "能说明连续介质假设成立的条件，写出牛顿内摩擦定律并判断温度变化对气体粘性的影响方向。",
+          "importance": 2,
+          "difficulty": 1,
+          "weight": 3.1,
+          "minutes": 30,
+          "prereqs": []
+        },
+        {
+          "chapter": "第2章 流体属性与流体静力学",
+          "title": "标准大气的温度分层规律",
+          "summary": "能说明大气分层与各层温度随高度变化的趋势，判断密度、压强随高度衰减的原因及对飞行性能的影响。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 3.1,
+          "minutes": 35,
+          "prereqs": [
+            "连续介质假设与气体粘性"
+          ]
+        },
+        {
+          "chapter": "第3章 流体运动学与连续性方程",
+          "title": "定常流与不定常流的判据",
+          "summary": "能由流场参数是否随时间变化判断定常与不定常流动，说明同一流场在不同坐标系下定常性的差异。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 4.2,
+          "minutes": 45,
+          "prereqs": []
+        },
+        {
+          "chapter": "第3章 流体运动学与连续性方程",
+          "title": "流线与迹线的区别与绘制",
+          "summary": "能在给定流场中画出流线与迹线，说明定常流动时两者重合的条件，判断非定常时二者的偏离方向。",
+          "importance": 1,
+          "difficulty": 2,
+          "weight": 3.1,
+          "minutes": 40,
+          "prereqs": [
+            "定常流与不定常流的判据"
+          ]
+        },
+        {
+          "chapter": "第3章 流体运动学与连续性方程",
+          "title": "一维定常流的连续性方程",
+          "summary": "能由质量守恒写出一维定常流动的连续性方程，判断截面积变化时速度与密度的变化趋势及适用范围。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 5.2,
+          "minutes": 55,
+          "prereqs": []
+        },
+        {
+          "chapter": "第4章 理想流体动力学基本方程",
+          "title": "伯努利方程的适用条件",
+          "summary": "能写出不可压理想流体的伯努利方程，说明沿流线成立、无粘无外功等前提，判断流速与静压的转换。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 6.0,
+          "minutes": 70,
+          "prereqs": [
+            "一维定常流的连续性方程"
+          ]
+        },
+        {
+          "chapter": "第4章 理想流体动力学基本方程",
+          "title": "动量方程求流体作用力",
+          "summary": "能取控制体列出动量方程，由进出口动量通量之差求流体对物体的作用力，判断控制体选取的影响。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 6.3,
+          "minutes": 85,
+          "prereqs": [
+            "伯努利方程的适用条件"
+          ]
+        },
+        {
+          "chapter": "第4章 理想流体动力学基本方程",
+          "title": "流函数与势函数的对应关系",
+          "summary": "能由速度分量写出流函数与速度势，判断流动有无旋及二者存在的条件，说明等流函数线与等势线正交。",
+          "importance": 2,
+          "difficulty": 3,
+          "weight": 5.2,
+          "minutes": 75,
+          "prereqs": [
+            "一维定常流的连续性方程"
+          ]
+        },
+        {
+          "chapter": "第5章 旋涡理论基础",
+          "title": "涡强与速度环量的定义",
+          "summary": "能计算沿封闭曲线的速度环量与涡通量，说明斯托克斯定理的联系，判断涡管强度沿程保持不变的结论。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 4.2,
+          "minutes": 50,
+          "prereqs": [
+            "流函数与势函数的对应关系"
+          ]
+        },
+        {
+          "chapter": "第5章 旋涡理论基础",
+          "title": "库塔-儒可夫斯基升力定理",
+          "summary": "能写出升力与密度、来流速度、环量之间的关系式，判断环量正负对应的升力方向及定理的适用前提。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 6.3,
+          "minutes": 75,
+          "prereqs": [
+            "涡强与速度环量的定义"
+          ]
+        },
+        {
+          "chapter": "第6章 低速翼型的气动特性",
+          "title": "翼型几何参数与气动系数",
+          "summary": "能指出翼型的相对弯度、相对厚度与安装角，由升力阻力换算出无量纲系数并判断参考量的选取。",
+          "importance": 2,
+          "difficulty": 1,
+          "weight": 5.2,
+          "minutes": 35,
+          "prereqs": []
+        },
+        {
+          "chapter": "第6章 低速翼型的气动特性",
+          "title": "启动涡与翼型环量的形成",
+          "summary": "能说明翼型启动时后缘启动涡与附着涡的生成过程，用开尔文定理判断环量大小与后缘条件的关系。",
+          "importance": 2,
+          "difficulty": 3,
+          "weight": 5.2,
+          "minutes": 70,
+          "prereqs": [
+            "库塔-儒可夫斯基升力定理"
+          ]
+        },
+        {
+          "chapter": "第6章 低速翼型的气动特性",
+          "title": "薄翼理论求升力与力矩",
+          "summary": "能由薄翼理论的涡分布积分求升力系数与俯仰力矩系数，判断弯度与迎角对焦点位置的影响趋势。",
+          "importance": 2,
+          "difficulty": 3,
+          "weight": 5.2,
+          "minutes": 85,
+          "prereqs": [
+            "翼型几何参数与气动系数"
+          ]
+        },
+        {
+          "chapter": "第7章 有限翼展机翼理论",
+          "title": "下洗速度与诱导阻力",
+          "summary": "能说明有限翼展机翼后方下洗的产生原因，判断升力矢量倾斜后诱导阻力随升力系数的变化趋势。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5.2,
+          "minutes": 55,
+          "prereqs": []
+        },
+        {
+          "chapter": "第7章 有限翼展机翼理论",
+          "title": "有限翼展机翼升力线理论",
+          "summary": "能写出椭圆环量分布的诱导下洗与诱导阻力关系，判断展弦比对诱导阻力与升力线斜率的影响方向。",
+          "importance": 1,
+          "difficulty": 3,
+          "weight": 4.2,
+          "minutes": 75,
+          "prereqs": [
+            "下洗速度与诱导阻力"
+          ]
+        },
+        {
+          "chapter": "第8章 粘性流体与边界层",
+          "title": "边界层分离与失速的成因",
+          "summary": "能说明逆压梯度下边界层分离的过程，判断迎角增大后分离点前移、升力骤降与阻力剧增的机理。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 6.3,
+          "minutes": 60,
+          "prereqs": [
+            "伯努利方程的适用条件"
+          ]
+        },
+        {
+          "chapter": "第8章 粘性流体与边界层",
+          "title": "层流与湍流边界层判别",
+          "summary": "能用雷诺数判断边界层流态，说明转捩位置对摩擦阻力与分离特性的影响，比较两种流态的速度剖面。",
+          "importance": 2,
+          "difficulty": 1,
+          "weight": 4.2,
+          "minutes": 30,
+          "prereqs": []
+        },
+        {
+          "chapter": "第9章 可压缩流动与激波",
+          "title": "马赫数与当地声速的关系",
+          "summary": "能由温度算出当地声速并求马赫数，判断可压缩性显著增强的范围及马赫数对气动系数的影响。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5.2,
+          "minutes": 55,
+          "prereqs": []
+        },
+        {
+          "chapter": "第9章 可压缩流动与激波",
+          "title": "正激波前后参数关系式",
+          "summary": "能用正激波关系式由波前马赫数求波后参数比，判断总压损失随马赫数增强的趋势及熵增的必然性。",
+          "importance": 2,
+          "difficulty": 3,
+          "weight": 6.3,
+          "minutes": 90,
+          "prereqs": [
+            "马赫数与当地声速的关系"
+          ]
+        },
+        {
+          "chapter": "第10章 高速翼型与临界马赫数",
+          "title": "临界马赫数与阻力发散",
+          "summary": "能说明翼面局部超音速区出现时临界马赫数的含义，判断阻力发散马赫数与翼型厚度、升力系数的关系。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 4.2,
+          "minutes": 50,
+          "prereqs": [
+            "马赫数与当地声速的关系"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "飞行器总体与结构设计",
+      "points": [
+        {
+          "chapter": "第1章 总体设计概述",
+          "title": "飞机总体设计的阶段划分",
+          "summary": "能说明概念设计、初步设计与详细设计各阶段的任务与输出，判断设计冻结前各轮迭代要解决的问题。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 1.9,
+          "minutes": 25,
+          "prereqs": []
+        },
+        {
+          "chapter": "第2章 设计要求与任务分析",
+          "title": "设计要求的指标分解",
+          "summary": "能把使用方的航程、载荷、场地等要求分解为总体参数约束，判断指标相互冲突时的取舍顺序。",
+          "importance": 1,
+          "difficulty": 2,
+          "weight": 3.9,
+          "minutes": 45,
+          "prereqs": []
+        },
+        {
+          "chapter": "第2章 设计要求与任务分析",
+          "title": "典型飞行剖面的任务分析",
+          "summary": "能划分滑跑、爬升、巡航、盘旋与着陆各段任务，估算各段所需时间与耗油，判断剖面选择对航程的影响。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 4.9,
+          "minutes": 50,
+          "prereqs": []
+        },
+        {
+          "chapter": "第3章 气动布局与总体参数选择",
+          "title": "机翼平面形状的选择依据",
+          "summary": "能比较矩形、梯形与后掠翼在升阻特性与结构重量上的差别，判断巡航速度与航程要求下的选型倾向。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5.8,
+          "minutes": 55,
+          "prereqs": []
+        },
+        {
+          "chapter": "第3章 气动布局与总体参数选择",
+          "title": "翼载与推重比的初步确定",
+          "summary": "能由巡航、起飞与着陆约束在翼载与推重比图上圈出可行域，判断取点位置对机动性与经济性的影响。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 6.6,
+          "minutes": 85,
+          "prereqs": []
+        },
+        {
+          "chapter": "第3章 气动布局与总体参数选择",
+          "title": "尾翼容积与尾力臂匹配",
+          "summary": "能由尾容量系数估算平尾与垂尾面积，判断尾力臂加长后尾翼面积与配平损失的相互变化趋势。",
+          "importance": 2,
+          "difficulty": 3,
+          "weight": 4.9,
+          "minutes": 70,
+          "prereqs": [
+            "翼载与推重比的初步确定"
+          ]
+        },
+        {
+          "chapter": "第4章 重量与重心估算",
+          "title": "部件重量的分类与估算",
+          "summary": "能按结构、动力、设备与燃油分类统计重量，用统计公式估算各部件重量并判断估算偏差的主要来源。",
+          "importance": 2,
+          "difficulty": 1,
+          "weight": 4.9,
+          "minutes": 40,
+          "prereqs": [
+            "设计要求的指标分解"
+          ]
+        },
+        {
+          "chapter": "第4章 重量与重心估算",
+          "title": "重心前后限的确定方法",
+          "summary": "能由各部件重心位置合成全机重心，判断装载与燃油消耗引起重心移动的方向及前后限的约束意义。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 5.8,
+          "minutes": 55,
+          "prereqs": [
+            "部件重量的分类与估算"
+          ]
+        },
+        {
+          "chapter": "第5章 动力装置与性能匹配",
+          "title": "动力装置选型与安装要求",
+          "summary": "能比较活塞、涡桨与涡扇的适用速度与高度范围，判断进排气布置对安装损失与机翼干扰的影响。",
+          "importance": 2,
+          "difficulty": 1,
+          "weight": 4.9,
+          "minutes": 40,
+          "prereqs": []
+        },
+        {
+          "chapter": "第6章 载荷与结构受力分析",
+          "title": "飞行载荷与过载系数",
+          "summary": "能画出机动与突风载荷下的过载包线，判断限制载荷与极限载荷的倍数关系及安全系数的作用。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 5.8,
+          "minutes": 55,
+          "prereqs": []
+        },
+        {
+          "chapter": "第6章 载荷与结构受力分析",
+          "title": "机翼弯矩与剪力分布",
+          "summary": "能由升力沿展向分布积分求剪力与弯矩，判断翼根受力最大位置及集中载荷对接头内力的影响。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 6.8,
+          "minutes": 85,
+          "prereqs": [
+            "飞行载荷与过载系数"
+          ]
+        },
+        {
+          "chapter": "第7章 机翼与机身结构设计",
+          "title": "翼梁与长桁的受力分工",
+          "summary": "能说明梁式、单块式与半硬壳结构的传力路径，判断翼梁缘条与腹板分别承担弯矩与剪力的分工。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 4.9,
+          "minutes": 50,
+          "prereqs": [
+            "机翼弯矩与剪力分布"
+          ]
+        },
+        {
+          "chapter": "第7章 机翼与机身结构设计",
+          "title": "蒙皮与壁板的稳定性设计",
+          "summary": "能说明蒙皮在剪流与压缩下的失稳形式，判断长桁间距、板厚与铆接质量对临界应力的影响趋势。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 5.8,
+          "minutes": 75,
+          "prereqs": [
+            "翼梁与长桁的受力分工"
+          ]
+        },
+        {
+          "chapter": "第7章 机翼与机身结构设计",
+          "title": "机身开口与加强结构",
+          "summary": "能指出舱门与窗口开口引起的应力集中部位，判断口框、加强环与蒙皮补强的布置原则，说明开口区传力路径的变化。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 2.9,
+          "minutes": 35,
+          "prereqs": []
+        },
+        {
+          "chapter": "第8章 强度刚度与稳定性校核",
+          "title": "结构强度与刚度校核准则",
+          "summary": "能说明静强度、刚度与稳定性三类校核的判据，判断剩余强度系数不足时应调整的截面参数。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5.8,
+          "minutes": 55,
+          "prereqs": [
+            "机翼弯矩与剪力分布"
+          ]
+        },
+        {
+          "chapter": "第8章 强度刚度与稳定性校核",
+          "title": "疲劳寿命与损伤容限设计",
+          "summary": "能说明疲劳裂纹萌生与扩展的影响因素，判断安全寿命设计与损伤容限设计在检查要求上的差别。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 4.9,
+          "minutes": 50,
+          "prereqs": [
+            "结构强度与刚度校核准则"
+          ]
+        },
+        {
+          "chapter": "第9章 操纵性与稳定性初步",
+          "title": "纵向静稳定性的判据",
+          "summary": "能由俯仰力矩系数对升力系数的导数判断纵向静稳定性，说明重心前移与平尾面积变化的影响方向。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 6.8,
+          "minutes": 80,
+          "prereqs": [
+            "重心前后限的确定方法"
+          ]
+        },
+        {
+          "chapter": "第9章 操纵性与稳定性初步",
+          "title": "操纵面效能与铰链力矩",
+          "summary": "能说明升降舵与副翼偏转产生操纵力矩的来源，判断速度增大后铰链力矩与杆力的变化方向。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 4.9,
+          "minutes": 55,
+          "prereqs": [
+            "纵向静稳定性的判据"
+          ]
+        },
+        {
+          "chapter": "第10章 总体方案迭代与评价",
+          "title": "总体参数的迭代收敛过程",
+          "summary": "能按起飞重量方程迭代求解空重与燃油，判断迭代不收敛时应检查的初值、约束与重量关系式。",
+          "importance": 2,
+          "difficulty": 3,
+          "weight": 4.9,
+          "minutes": 75,
+          "prereqs": [
+            "部件重量的分类与估算"
+          ]
+        },
+        {
+          "chapter": "第10章 总体方案迭代与评价",
+          "title": "方案权衡与评价指标",
+          "summary": "能列出载重、航程与直接使用成本等评价指标，用加权比较判断多个总体方案的优劣与取舍理由。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 2.9,
+          "minutes": 30,
+          "prereqs": []
+        }
+      ]
+    }
+  ]
+}

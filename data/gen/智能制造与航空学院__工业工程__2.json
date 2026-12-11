@@ -1,0 +1,893 @@
+{
+  "college": "智能制造与航空学院",
+  "major": "工业工程",
+  "batch": 2,
+  "courses": [
+    {
+      "name": "基础工业工程",
+      "points": [
+        {
+          "chapter": "第1章 基础工业工程导论",
+          "title": "方法研究与作业测定的关系",
+          "summary": "能说明方法研究先改善作业方法、作业测定后确定时间标准的先后逻辑，判断改善项目应按什么顺序推进。",
+          "importance": 3,
+          "difficulty": 1,
+          "weight": 4.7,
+          "minutes": 25,
+          "prereqs": []
+        },
+        {
+          "chapter": "第1章 基础工业工程导论",
+          "title": "生产过程的要素构成",
+          "summary": "能识别加工、检验、搬运、储存与等待五类活动在生产过程中的比重，判断哪一类活动最具有改善价值。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 4.2,
+          "minutes": 30,
+          "prereqs": []
+        },
+        {
+          "chapter": "第2章 程序分析",
+          "title": "工艺程序图的绘制规则",
+          "summary": "能按加工与检验两类符号画出产品工艺程序图，判断工序先后顺序与并行支路在图上应当如何表达。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 5.1,
+          "minutes": 55,
+          "prereqs": []
+        },
+        {
+          "chapter": "第2章 程序分析",
+          "title": "流程程序图的五种符号",
+          "summary": "能用操作、检验、搬运、储存与等待五种符号记录物料流程，统计各类活动的次数、时间与搬运距离。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5.3,
+          "minutes": 45,
+          "prereqs": []
+        },
+        {
+          "chapter": "第2章 程序分析",
+          "title": "线路图与物流强度分析",
+          "summary": "能在车间平面图上标注物流线路与流量，判断交叉往返与迂回搬运的改善优先顺序与调整方向。",
+          "importance": 1,
+          "difficulty": 2,
+          "weight": 4.7,
+          "minutes": 50,
+          "prereqs": []
+        },
+        {
+          "chapter": "第2章 程序分析",
+          "title": "程序分析的检查表改善",
+          "summary": "能按5W1H逐项提问并用ECRS提出取消或合并方案，说明改善效果的评价口径与现场验证方法。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 5.1,
+          "minutes": 55,
+          "prereqs": [
+            "工艺程序图的绘制规则"
+          ]
+        },
+        {
+          "chapter": "第3章 操作分析",
+          "title": "人机操作分析图的绘制",
+          "summary": "能画出人机联合循环图并计算干涉时间，判断设备与作业者的负荷是否匹配以及改善应从哪一侧入手。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 5.6,
+          "minutes": 70,
+          "prereqs": []
+        },
+        {
+          "chapter": "第3章 操作分析",
+          "title": "联合操作分析的时间平衡",
+          "summary": "能分析多人多机的协作过程并列出各作业者与设备的等待时间，判断时间损失主要来自哪个环节。",
+          "importance": 2,
+          "difficulty": 3,
+          "weight": 5.1,
+          "minutes": 80,
+          "prereqs": [
+            "人机操作分析图的绘制"
+          ]
+        },
+        {
+          "chapter": "第3章 操作分析",
+          "title": "双手操作分析的原则",
+          "summary": "能记录左右手动作并检查是否同时、对称与连续，提出双手负荷均衡与动作简化的具体方案。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 4.7,
+          "minutes": 55,
+          "prereqs": []
+        },
+        {
+          "chapter": "第4章 动作分析",
+          "title": "动作经济原则的三类要点",
+          "summary": "能按人体运用、工作地布置与工具设备三类归纳改善要点，并用于具体工位的动作分析与方案设计。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5.6,
+          "minutes": 45,
+          "prereqs": []
+        },
+        {
+          "chapter": "第4章 动作分析",
+          "title": "动素的划分与性质",
+          "summary": "能区分有效动素、辅助动素与无效动素，判断某一具体动作应被消除、简化还是保留，并说明分析顺序。",
+          "importance": 2,
+          "difficulty": 1,
+          "weight": 4.7,
+          "minutes": 30,
+          "prereqs": []
+        },
+        {
+          "chapter": "第4章 动作分析",
+          "title": "动作影像分析的实施",
+          "summary": "能按拍摄、逐帧记录与动作分解的步骤分析作业过程，判断微动作分析适用于哪一类作业。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 3.7,
+          "minutes": 35,
+          "prereqs": []
+        },
+        {
+          "chapter": "第5章 作业测定",
+          "title": "秒表测时的连续法与归零法",
+          "summary": "能按单元记录读数并处理异常值，判断两种测时方法在读数误差与操作便利性上的差别，并说明测时次数依据。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5.1,
+          "minutes": 45,
+          "prereqs": []
+        },
+        {
+          "chapter": "第5章 作业测定",
+          "title": "作业评定系数的确定",
+          "summary": "能按速度与努力程度评定作业者水平，判断评定偏差对正常时间的影响方向与修正方式，说明评定训练的作用。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 5.6,
+          "minutes": 80,
+          "prereqs": [
+            "秒表测时的连续法与归零法"
+          ]
+        },
+        {
+          "chapter": "第5章 作业测定",
+          "title": "宽放时间与宽放率的分类",
+          "summary": "能区分私事宽放、疲劳宽放、作业宽放与政策宽放，判断宽放率加入后标准时间的变化幅度。",
+          "importance": 2,
+          "difficulty": 1,
+          "weight": 4.2,
+          "minutes": 35,
+          "prereqs": []
+        },
+        {
+          "chapter": "第5章 作业测定",
+          "title": "标准时间的计算程序",
+          "summary": "能按观测时间、评定与宽放三步算出标准时间，检查各步骤的单位与统计口径是否前后一致。",
+          "importance": 2,
+          "difficulty": 3,
+          "weight": 5.6,
+          "minutes": 70,
+          "prereqs": [
+            "作业评定系数的确定"
+          ]
+        },
+        {
+          "chapter": "第6章 工作抽样与预定时间",
+          "title": "工作抽样的原理与精度",
+          "summary": "能由置信水平与绝对精度反算所需观测次数，判断抽样结果能否代表整体状态并支撑改善结论。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 5.1,
+          "minutes": 80,
+          "prereqs": []
+        },
+        {
+          "chapter": "第6章 工作抽样与预定时间",
+          "title": "工作抽样的实施步骤",
+          "summary": "能设计观测路线与随机时刻表并记录瞬时状态，判断异常数据的剔除规则与记录口径是否合理。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 4.7,
+          "minutes": 55,
+          "prereqs": [
+            "工作抽样的原理与精度"
+          ]
+        },
+        {
+          "chapter": "第6章 工作抽样与预定时间",
+          "title": "MOD法的动作单元",
+          "summary": "能说明移动、抓取与放置等基本动作的时间单元表示，判断其与秒表测时法在适用场合上的差别。",
+          "importance": 1,
+          "difficulty": 3,
+          "weight": 3.7,
+          "minutes": 70,
+          "prereqs": []
+        },
+        {
+          "chapter": "第7章 劳动定额与现场改善",
+          "title": "劳动定额的制定方法",
+          "summary": "能比较经验估计、统计分析与技术定额三种方法，判断定额水平偏高或偏低在现场的具体表现。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 4.2,
+          "minutes": 50,
+          "prereqs": []
+        },
+        {
+          "chapter": "第7章 劳动定额与现场改善",
+          "title": "5S与目视化管理",
+          "summary": "能按整理、整顿、清扫、清洁与素养的顺序组织现场改善，判断目视化工具落地所需的前置条件。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 3.3,
+          "minutes": 35,
+          "prereqs": []
+        }
+      ]
+    },
+    {
+      "name": "质量管理工程",
+      "points": [
+        {
+          "chapter": "第1章 质量与质量管理",
+          "title": "质量特性的类型与分类",
+          "summary": "能区分关键、重要与次要质量特性，判断顾客要求如何转化为可测量的技术指标与验收标准。",
+          "importance": 2,
+          "difficulty": 1,
+          "weight": 4.3,
+          "minutes": 25,
+          "prereqs": []
+        },
+        {
+          "chapter": "第1章 质量与质量管理",
+          "title": "质量管理发展的三个阶段",
+          "summary": "能说明质量检验、统计质量控制与全面质量管理三个阶段的主要差别与各自的标志性方法。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 4.3,
+          "minutes": 30,
+          "prereqs": []
+        },
+        {
+          "chapter": "第2章 全面质量管理与体系",
+          "title": "全面质量管理的核心思想",
+          "summary": "能说明全员参与、全过程控制与全面质量三者的含义，判断企业的具体活动是否真正满足三全要求。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 4.8,
+          "minutes": 55,
+          "prereqs": []
+        },
+        {
+          "chapter": "第2章 全面质量管理与体系",
+          "title": "ISO 9001的过程方法",
+          "summary": "能识别过程的输入、输出、资源与监视测量点，判断过程接口处的风险与责任归属是否清晰。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 4.3,
+          "minutes": 45,
+          "prereqs": []
+        },
+        {
+          "chapter": "第2章 全面质量管理与体系",
+          "title": "质量方针与质量目标的分解",
+          "summary": "能把质量目标逐层分解到部门与工序，判断分解后的目标是否可测量、可考核并能够追溯到责任人。",
+          "importance": 1,
+          "difficulty": 2,
+          "weight": 3.8,
+          "minutes": 50,
+          "prereqs": []
+        },
+        {
+          "chapter": "第3章 质量数据与统计基础",
+          "title": "质量数据的类型与分布",
+          "summary": "能区分计量值与计数值数据，判断在不同分布假设下适用的统计分析方法与常用图表类型。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 4.3,
+          "minutes": 35,
+          "prereqs": []
+        },
+        {
+          "chapter": "第3章 质量数据与统计基础",
+          "title": "直方图的绘制与判读",
+          "summary": "能确定组数与组距并绘制直方图，判断偏态、孤岛与平顶等异常形状对应的过程原因，并与公差限对照。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5.3,
+          "minutes": 45,
+          "prereqs": [
+            "质量数据的类型与分布"
+          ]
+        },
+        {
+          "chapter": "第3章 质量数据与统计基础",
+          "title": "排列图与因果图的用法",
+          "summary": "能按累计频率划分主要与次要因素，并用因果图从人机料法环五个方面逐层展开原因分析。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 5.3,
+          "minutes": 50,
+          "prereqs": []
+        },
+        {
+          "chapter": "第3章 质量数据与统计基础",
+          "title": "散布图与相关性判断",
+          "summary": "能绘制散布图判断两变量的相关方向与强弱，说明相关关系不等于因果关系并据此决定是否做回归。",
+          "importance": 1,
+          "difficulty": 2,
+          "weight": 4.3,
+          "minutes": 55,
+          "prereqs": []
+        },
+        {
+          "chapter": "第4章 统计过程控制",
+          "title": "控制图的统计原理",
+          "summary": "能说明控制限与公差限的区别，判断两类错误与样本容量、控制限宽度之间的关系并说明3σ原则由来。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5.3,
+          "minutes": 45,
+          "prereqs": []
+        },
+        {
+          "chapter": "第4章 统计过程控制",
+          "title": "均值-极差控制图的控制限",
+          "summary": "能按子组均值与极差计算中心线与上下控制限，判断过程是否处于统计受控状态并说明子组大小要求。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 6.2,
+          "minutes": 80,
+          "prereqs": [
+            "控制图的统计原理"
+          ]
+        },
+        {
+          "chapter": "第4章 统计过程控制",
+          "title": "控制图的判异准则",
+          "summary": "能按点出界、连续链、倾向与周期等模式判断异常，说明各类异常模式对应的原因方向与后续处置流程。",
+          "importance": 2,
+          "difficulty": 3,
+          "weight": 5.7,
+          "minutes": 90,
+          "prereqs": [
+            "均值-极差控制图的控制限"
+          ]
+        },
+        {
+          "chapter": "第4章 统计过程控制",
+          "title": "p控制图与不合格品率",
+          "summary": "能按子组大小是否变化选择p图或np图，判断控制限随样本量变化的原因并说明数据的适用条件。",
+          "importance": 1,
+          "difficulty": 2,
+          "weight": 3.8,
+          "minutes": 45,
+          "prereqs": []
+        },
+        {
+          "chapter": "第5章 过程能力分析",
+          "title": "过程能力指数的计算",
+          "summary": "能由公差与过程标准差算出Cp与Cpk，判断过程中心偏移对能力指数的影响并说明单侧公差的处理方式。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 6.2,
+          "minutes": 80,
+          "prereqs": []
+        },
+        {
+          "chapter": "第5章 过程能力分析",
+          "title": "过程能力与不合格品率",
+          "summary": "能由能力指数估计预期不合格品率，判断改善应优先减小过程波动还是调整过程中心位置。",
+          "importance": 2,
+          "difficulty": 3,
+          "weight": 5.3,
+          "minutes": 90,
+          "prereqs": [
+            "过程能力指数的计算"
+          ]
+        },
+        {
+          "chapter": "第6章 抽样检验",
+          "title": "计数抽样方案的接收概率",
+          "summary": "能按批量、样本量与合格判定数计算接收概率，判断抽样方案的严宽程度以及适用的批量范围。",
+          "importance": 2,
+          "difficulty": 3,
+          "weight": 4.8,
+          "minutes": 70,
+          "prereqs": []
+        },
+        {
+          "chapter": "第6章 抽样检验",
+          "title": "OC曲线与两类风险",
+          "summary": "能说明生产者风险与使用者风险在OC曲线上的位置，判断抽样方案对供需双方的保护程度。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 4.8,
+          "minutes": 50,
+          "prereqs": [
+            "计数抽样方案的接收概率"
+          ]
+        },
+        {
+          "chapter": "第6章 抽样检验",
+          "title": "调整型抽样的转移规则",
+          "summary": "能说明正常、加严与放宽检验之间的转移条件，判断批次质量历史对检验强度与成本的影响。",
+          "importance": 1,
+          "difficulty": 2,
+          "weight": 3.3,
+          "minutes": 55,
+          "prereqs": []
+        },
+        {
+          "chapter": "第7章 质量改进与可靠性",
+          "title": "DMAIC流程与工具匹配",
+          "summary": "能按定义、测量、分析、改善与控制的阶段选择适用工具，判断项目卡点实际处在哪一个阶段。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 4.8,
+          "minutes": 45,
+          "prereqs": []
+        },
+        {
+          "chapter": "第7章 质量改进与可靠性",
+          "title": "FMEA的严重度与检测度",
+          "summary": "能按严重度、频度与检测度打分计算风险顺序数，判断高风险失效模式的改善优先次序与措施类型。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 4.8,
+          "minutes": 50,
+          "prereqs": []
+        },
+        {
+          "chapter": "第7章 质量改进与可靠性",
+          "title": "质量成本的构成与优化",
+          "summary": "能区分预防、鉴定、内部损失与外部损失成本，判断成本结构与质量改善投入方向之间的关系。",
+          "importance": 2,
+          "difficulty": 1,
+          "weight": 4.3,
+          "minutes": 35,
+          "prereqs": []
+        }
+      ]
+    },
+    {
+      "name": "人因工程",
+      "points": [
+        {
+          "chapter": "第1章 人因工程概述",
+          "title": "人因工程的研究对象",
+          "summary": "能说明人、机、环境三要素之间的交互关系，判断设计中应以人的能力限度作为约束条件的依据。",
+          "importance": 2,
+          "difficulty": 1,
+          "weight": 4.5,
+          "minutes": 25,
+          "prereqs": []
+        },
+        {
+          "chapter": "第1章 人因工程概述",
+          "title": "人机系统的功能分配",
+          "summary": "能按比较、判断、记忆与操作等环节分配人与机的功能，说明功能分配应遵循的四类方式与原则。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 5.1,
+          "minutes": 50,
+          "prereqs": []
+        },
+        {
+          "chapter": "第2章 人体测量与作业空间",
+          "title": "人体尺寸的百分位选用",
+          "summary": "能按设计目标需要满足的人群比例选择百分位，判断间隙设计与可及设计在取值方向上的差别。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 5.4,
+          "minutes": 55,
+          "prereqs": []
+        },
+        {
+          "chapter": "第2章 人体测量与作业空间",
+          "title": "立姿与坐姿作业空间尺寸",
+          "summary": "能说明作业面高度与视距的确定依据，判断作业姿势不当会引起哪些部位的累积负荷与不适。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5,
+          "minutes": 45,
+          "prereqs": [
+            "人体尺寸的百分位选用"
+          ]
+        },
+        {
+          "chapter": "第2章 人体测量与作业空间",
+          "title": "座椅设计的支撑要点",
+          "summary": "能说明座高、座深与腰靠之间的匹配关系，判断座椅与作业面高度不协调时会出现什么问题。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 4,
+          "minutes": 30,
+          "prereqs": []
+        },
+        {
+          "chapter": "第3章 人的信息加工",
+          "title": "感觉阈与知觉特性",
+          "summary": "能说明绝对阈与差别阈的含义，判断知觉的整体性、恒常性对显示界面设计提出的具体要求。",
+          "importance": 2,
+          "difficulty": 1,
+          "weight": 4.5,
+          "minutes": 35,
+          "prereqs": []
+        },
+        {
+          "chapter": "第3章 人的信息加工",
+          "title": "注意与信息处理容量",
+          "summary": "能说明注意的选择性与分配限制，判断多任务界面中信息过载可能带来的漏读与误操作风险。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5,
+          "minutes": 45,
+          "prereqs": []
+        },
+        {
+          "chapter": "第3章 人的信息加工",
+          "title": "反应时间的影响因素",
+          "summary": "能说明刺激通道、刺激数量与练习程度对反应时间的作用，判断紧急操作对界面设计与培训的要求。",
+          "importance": 2,
+          "difficulty": 3,
+          "weight": 5.4,
+          "minutes": 80,
+          "prereqs": []
+        },
+        {
+          "chapter": "第4章 人机界面设计",
+          "title": "视觉显示器的设计原则",
+          "summary": "能按刻度、字符与指针的可读性要求设计仪表，判断显示精度与读取误差之间的关系并说明刻度间距依据。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 5.4,
+          "minutes": 55,
+          "prereqs": []
+        },
+        {
+          "chapter": "第4章 人机界面设计",
+          "title": "控制器与显示器的相合性",
+          "summary": "能判断空间相合性、运动相合性与概念相合性的匹配情况，说明不匹配导致误操作的机理与改进方向。",
+          "importance": 1,
+          "difficulty": 3,
+          "weight": 5.4,
+          "minutes": 70,
+          "prereqs": [
+            "视觉显示器的设计原则"
+          ]
+        },
+        {
+          "chapter": "第4章 人机界面设计",
+          "title": "控制器的形状与尺寸编码",
+          "summary": "能按操作方式选择旋钮与手柄的尺寸并设置编码，判断误触与辨识困难通常由哪些设计缺陷引起。",
+          "importance": 2,
+          "difficulty": 1,
+          "weight": 4,
+          "minutes": 30,
+          "prereqs": []
+        },
+        {
+          "chapter": "第5章 作业环境",
+          "title": "照明条件与视觉作业",
+          "summary": "能说明照度、亮度对比与眩光对辨识速度的影响，判断作业面照明方案是否满足视觉作业要求。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5,
+          "minutes": 55,
+          "prereqs": []
+        },
+        {
+          "chapter": "第5章 作业环境",
+          "title": "噪声的评价与防护",
+          "summary": "能说明声压级与等效声级的含义，判断噪声控制应优先从声源还是从传播途径与接收者入手。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 4.5,
+          "minutes": 45,
+          "prereqs": []
+        },
+        {
+          "chapter": "第5章 作业环境",
+          "title": "微气候条件与热舒适",
+          "summary": "能说明气温、湿度、风速与热辐射的综合作用，判断高温作业与低温作业各自的防护重点与安排。",
+          "importance": 1,
+          "difficulty": 2,
+          "weight": 4,
+          "minutes": 50,
+          "prereqs": []
+        },
+        {
+          "chapter": "第6章 体力工作与疲劳",
+          "title": "能量代谢与劳动强度",
+          "summary": "能按耗氧量与能量消耗判断劳动强度等级，说明强度分级对工时安排与休息制度的意义与依据。",
+          "importance": 2,
+          "difficulty": 3,
+          "weight": 5,
+          "minutes": 90,
+          "prereqs": []
+        },
+        {
+          "chapter": "第6章 体力工作与疲劳",
+          "title": "作业疲劳的测定方法",
+          "summary": "能说明主观询问、生理指标与绩效指标三类测定方法，判断疲劳累积在现场的识别信号与判读方式。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5,
+          "minutes": 45,
+          "prereqs": []
+        },
+        {
+          "chapter": "第6章 体力工作与疲劳",
+          "title": "手动搬运的负荷控制",
+          "summary": "能说明搬运姿势、频率与距离对腰部负荷的影响，判断改善应优先调整哪个变量并选择辅助工具。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 5.4,
+          "minutes": 50,
+          "prereqs": []
+        },
+        {
+          "chapter": "第7章 安全人机与事故预防",
+          "title": "人失误的分类与成因",
+          "summary": "能区分疏忽、遗忘与错误三类失误，判断其与技能型、规则型与知识型作业层级之间的对应关系。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 5.4,
+          "minutes": 90,
+          "prereqs": []
+        },
+        {
+          "chapter": "第7章 安全人机与事故预防",
+          "title": "安全防护装置的设计",
+          "summary": "能说明互锁、光幕与双手控制的作用机理，判断防护装置是否可能被绕过以及应如何与流程配合。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5,
+          "minutes": 45,
+          "prereqs": []
+        },
+        {
+          "chapter": "第8章 人因评价与应用",
+          "title": "可用性评价的方法",
+          "summary": "能说明用户测试、启发式评估与问卷量表三类方法，判断评价结果的可信度来源与适用阶段。",
+          "importance": 1,
+          "difficulty": 2,
+          "weight": 3.5,
+          "minutes": 50,
+          "prereqs": []
+        },
+        {
+          "chapter": "第8章 人因评价与应用",
+          "title": "人因工程的综合评价指标",
+          "summary": "能按舒适性、效率与安全性构建评价指标，判断指标之间发生冲突时的权衡原则与权重确定方法。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 3.5,
+          "minutes": 35,
+          "prereqs": []
+        }
+      ]
+    },
+    {
+      "name": "工业机器人基础",
+      "points": [
+        {
+          "chapter": "第1章 工业机器人概述",
+          "title": "工业机器人的定义与分类",
+          "summary": "能按结构、驱动与应用方式对工业机器人分类，判断某一构型适合承担哪一类作业任务与典型应用。",
+          "importance": 2,
+          "difficulty": 1,
+          "weight": 4.4,
+          "minutes": 25,
+          "prereqs": []
+        },
+        {
+          "chapter": "第1章 工业机器人概述",
+          "title": "自由度与工作空间",
+          "summary": "能数出串联机构的自由度并说明工作空间的形状，判断关节限位对目标点可达性的影响与冗余自由度用途。",
+          "importance": 3,
+          "difficulty": 1,
+          "weight": 5.4,
+          "minutes": 30,
+          "prereqs": []
+        },
+        {
+          "chapter": "第1章 工业机器人概述",
+          "title": "常见构型与腕部配置",
+          "summary": "能说明关节型、SCARA与直角坐标构型的特点，判断三轴腕部与非三轴腕部在姿态能力上的差别。",
+          "importance": 1,
+          "difficulty": 2,
+          "weight": 4.4,
+          "minutes": 55,
+          "prereqs": [
+            "自由度与工作空间"
+          ]
+        },
+        {
+          "chapter": "第2章 运动学基础",
+          "title": "齐次变换矩阵的构建",
+          "summary": "能写出平移与旋转的齐次变换矩阵并按序相乘，判断坐标系变换方向写反时结果会出现什么偏差。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 5.9,
+          "minutes": 70,
+          "prereqs": []
+        },
+        {
+          "chapter": "第2章 运动学基础",
+          "title": "D-H参数表的建立",
+          "summary": "能按连杆长度、扭角、关节角与偏距建立参数表，判断相邻连杆坐标系配置是否满足一致性要求。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 6.9,
+          "minutes": 80,
+          "prereqs": [
+            "齐次变换矩阵的构建"
+          ]
+        },
+        {
+          "chapter": "第2章 运动学基础",
+          "title": "正运动学的矩阵求解",
+          "summary": "能由关节变量代入变换矩阵求出末端位姿，判断计算结果与仿真姿态是否吻合以及错误出在哪一环节。",
+          "importance": 2,
+          "difficulty": 3,
+          "weight": 5.9,
+          "minutes": 90,
+          "prereqs": [
+            "D-H参数表的建立"
+          ]
+        },
+        {
+          "chapter": "第2章 运动学基础",
+          "title": "逆运动学的多解与存在性",
+          "summary": "能判断目标位姿是否落在工作空间内，说明多解情况下依据关节限位与避障条件选择解的方法。",
+          "importance": 2,
+          "difficulty": 3,
+          "weight": 5.4,
+          "minutes": 70,
+          "prereqs": [
+            "正运动学的矩阵求解"
+          ]
+        },
+        {
+          "chapter": "第2章 运动学基础",
+          "title": "雅可比矩阵与奇异位形",
+          "summary": "能说明奇异位形处速度映射失效的现象，判断轨迹规划中应当回避哪些区域以及如何验证奇异性。",
+          "importance": 1,
+          "difficulty": 3,
+          "weight": 3.9,
+          "minutes": 80,
+          "prereqs": []
+        },
+        {
+          "chapter": "第3章 驱动与轨迹规划",
+          "title": "伺服电机与减速器传动",
+          "summary": "能说明减速比与额定转矩之间的匹配关系，判断关节选型是否满足负载与加减速要求并校核惯量匹配。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 4.9,
+          "minutes": 55,
+          "prereqs": []
+        },
+        {
+          "chapter": "第3章 驱动与轨迹规划",
+          "title": "关节空间与笛卡尔空间轨迹",
+          "summary": "能区分两种规划方式所插补的对象，判断路径形状与姿态连续性在不同空间中的不同表现。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5.4,
+          "minutes": 45,
+          "prereqs": []
+        },
+        {
+          "chapter": "第4章 传感与视觉",
+          "title": "编码器与力传感器的作用",
+          "summary": "能说明增量式与绝对式编码器的差别，判断力控作业中传感器安装位置与信号接入方式提出的要求。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 4.4,
+          "minutes": 30,
+          "prereqs": []
+        },
+        {
+          "chapter": "第4章 传感与视觉",
+          "title": "机器视觉的标定与定位",
+          "summary": "能说明相机标定、手眼标定与坐标转换的流程，判断定位偏差主要来自标定误差还是成像误差。",
+          "importance": 2,
+          "difficulty": 3,
+          "weight": 5.4,
+          "minutes": 90,
+          "prereqs": []
+        },
+        {
+          "chapter": "第5章 控制系统",
+          "title": "机器人控制系统的结构",
+          "summary": "能说明示教器、控制器与伺服驱动之间的层次关系，判断闭环反馈信号在系统中的实际通路。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 4.9,
+          "minutes": 45,
+          "prereqs": []
+        },
+        {
+          "chapter": "第5章 控制系统",
+          "title": "位置控制与PID整定",
+          "summary": "能说明比例、积分与微分环节对响应的影响，判断出现超调或抖动时应向哪个方向整定参数。",
+          "importance": 1,
+          "difficulty": 3,
+          "weight": 4.9,
+          "minutes": 80,
+          "prereqs": [
+            "机器人控制系统的结构"
+          ]
+        },
+        {
+          "chapter": "第6章 编程与示教",
+          "title": "示教编程的操作流程",
+          "summary": "能按建立点位、记录位姿与插入指令的步骤编写程序，判断点位精度与节拍之间如何取舍。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 5.4,
+          "minutes": 55,
+          "prereqs": []
+        },
+        {
+          "chapter": "第6章 编程与示教",
+          "title": "离线编程与仿真校验",
+          "summary": "能说明模型导入、路径生成与碰撞检查的步骤，判断虚拟仿真结果与现场实际偏差的来源。",
+          "importance": 1,
+          "difficulty": 2,
+          "weight": 3.9,
+          "minutes": 45,
+          "prereqs": [
+            "示教编程的操作流程"
+          ]
+        },
+        {
+          "chapter": "第7章 工作站集成",
+          "title": "末端执行器的选型",
+          "summary": "能按工件形状与作业力要求选择夹爪或吸盘，判断夹持力不足与工件变形之间的矛盾如何平衡。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 4.9,
+          "minutes": 50,
+          "prereqs": []
+        },
+        {
+          "chapter": "第7章 工作站集成",
+          "title": "机器人与机床的上下料集成",
+          "summary": "能说明料仓、输送线与机器人的节拍匹配关系，判断整套上下料系统的产能瓶颈出现在哪一环。",
+          "importance": 1,
+          "difficulty": 2,
+          "weight": 4.4,
+          "minutes": 55,
+          "prereqs": []
+        },
+        {
+          "chapter": "第8章 应用与安全",
+          "title": "焊接与喷涂的工艺参数",
+          "summary": "能说明焊接速度、电流与喷涂流量对质量的影响，判断轨迹姿态与参数需要朝哪个方向调整。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 4.9,
+          "minutes": 45,
+          "prereqs": []
+        },
+        {
+          "chapter": "第8章 应用与安全",
+          "title": "机器人安全与协作",
+          "summary": "能说明安全围栏、急停回路与协作力限制三者的差别，判断人机协作工位存在的主要风险点。",
+          "importance": 2,
+          "difficulty": 1,
+          "weight": 4.4,
+          "minutes": 30,
+          "prereqs": []
+        }
+      ]
+    }
+  ]
+}

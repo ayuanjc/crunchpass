@@ -1,0 +1,753 @@
+{
+  "college": "旅游与公共管理学院",
+  "major": "行政管理",
+  "batch": 1,
+  "courses": [
+    {
+      "name": "政治学原理",
+      "points": [
+        {
+          "chapter": "第1章 政治与政治学",
+          "title": "政治含义的四种界定",
+          "summary": "能比较价值分配说、管理说、权力说与冲突说四种界定的差别，判断一段表述属于哪一种，并说明各说忽略的方面。",
+          "importance": 2,
+          "difficulty": 1,
+          "weight": 5,
+          "minutes": 30,
+          "prereqs": []
+        },
+        {
+          "chapter": "第1章 政治与政治学",
+          "title": "政治学的研究对象与学科边界",
+          "summary": "能说明政治学以政治关系与政治规律为研究对象，区分它与法学、社会学在关注问题上的分工。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 3,
+          "minutes": 25,
+          "prereqs": []
+        },
+        {
+          "chapter": "第2章 政治权力",
+          "title": "政治权力的构成要素",
+          "summary": "能列出权力主体、客体、手段与结果四项要素，判断一则案例中的权力关系是否成立及其依据。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 7,
+          "minutes": 50,
+          "prereqs": []
+        },
+        {
+          "chapter": "第2章 政治权力",
+          "title": "政治权力合法性的三种类型",
+          "summary": "能区分传统型、魅力型与法理型合法性，对具体统治现象判断其合法性基础及可能发生的类型转换。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 9,
+          "minutes": 70,
+          "prereqs": [
+            "政治权力的构成要素"
+          ]
+        },
+        {
+          "chapter": "第3章 国家",
+          "title": "国家起源的若干学说",
+          "summary": "能比较神权说、契约说、暴力说与阶级说的解释逻辑，指出每种学说难以解释的历史现象。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 6.5,
+          "minutes": 45,
+          "prereqs": []
+        },
+        {
+          "chapter": "第3章 国家",
+          "title": "国家的本质与基本职能",
+          "summary": "能从阶级性与公共性两方面说明国家本质，并区分政治职能、经济职能与社会管理职能的范围。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 7,
+          "minutes": 50,
+          "prereqs": []
+        },
+        {
+          "chapter": "第4章 国家形式",
+          "title": "国体与政体的区别与联系",
+          "summary": "能辨别国体回答政权归属、政体回答政权组织形式，并用实例说明同一国体可以有不同政体。",
+          "importance": 3,
+          "difficulty": 1,
+          "weight": 7.5,
+          "minutes": 35,
+          "prereqs": []
+        },
+        {
+          "chapter": "第4章 国家形式",
+          "title": "单一制与联邦制的主要差别",
+          "summary": "能按权力来源、权限划分与地方单位地位三方面比较两种国家结构，判断某一国家属于哪种类型。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5.5,
+          "minutes": 50,
+          "prereqs": [
+            "国体与政体的区别与联系"
+          ]
+        },
+        {
+          "chapter": "第5章 政党与政党制度",
+          "title": "政党的基本特征与功能",
+          "summary": "能说出政党区别于利益集团的组织特征，列举政党在利益表达、政治录用与组织选举中的作用。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 3,
+          "minutes": 30,
+          "prereqs": []
+        },
+        {
+          "chapter": "第5章 政党与政党制度",
+          "title": "竞争性与非竞争性政党体制",
+          "summary": "能按政党数量与竞争方式划分政党体制类型，分析不同体制对政府稳定性、政策连续性与代表性的影响。",
+          "importance": 2,
+          "difficulty": 3,
+          "weight": 7.5,
+          "minutes": 80,
+          "prereqs": [
+            "政党的基本特征与功能"
+          ]
+        },
+        {
+          "chapter": "第6章 利益集团",
+          "title": "利益集团影响政策的途径",
+          "summary": "能列举游说、政治捐款、舆论施压与人员流动等途径，说明其与政党在活动方式上的区别。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 2.5,
+          "minutes": 35,
+          "prereqs": []
+        },
+        {
+          "chapter": "第7章 政治文化",
+          "title": "政治文化的构成与类型",
+          "summary": "能区分政治认知、政治情感与政治评价三个层面，判断地域型、臣属型与参与型文化各自的取向。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 7,
+          "minutes": 55,
+          "prereqs": []
+        },
+        {
+          "chapter": "第8章 政治社会化",
+          "title": "政治社会化的主要媒介",
+          "summary": "能列举家庭、学校、同辈群体与大众传媒等媒介，说明各自在政治人格形成过程中承担的作用。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 2.5,
+          "minutes": 30,
+          "prereqs": [
+            "政治文化的构成与类型"
+          ]
+        },
+        {
+          "chapter": "第9章 政治参与",
+          "title": "政治参与的形式与影响因素",
+          "summary": "能区分制度化参与与非制度化参与，从社会经济地位与制度供给两方面解释参与水平的差异。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 6,
+          "minutes": 50,
+          "prereqs": []
+        },
+        {
+          "chapter": "第10章 民主政治",
+          "title": "民主的实质与程序之争",
+          "summary": "能梳理人民主权与程序规则两种理解的分歧，评析多数决定原则可能造成的多数人专断问题。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 10,
+          "minutes": 95,
+          "prereqs": []
+        },
+        {
+          "chapter": "第11章 政治发展",
+          "title": "政治发展的动力与路径",
+          "summary": "能说明经济发展、阶级结构与外部环境推动政治变迁的机制，比较渐进与激进路径各自的代价。",
+          "importance": 2,
+          "difficulty": 3,
+          "weight": 7,
+          "minutes": 80,
+          "prereqs": []
+        },
+        {
+          "chapter": "第12章 国际政治",
+          "title": "国家利益的界定与层次",
+          "summary": "能区分生存利益、发展利益与威望利益三个层次，判断一段外交表态指向哪一层次的国家利益。",
+          "importance": 1,
+          "difficulty": 2,
+          "weight": 4,
+          "minutes": 45,
+          "prereqs": []
+        }
+      ]
+    },
+    {
+      "name": "法学概论",
+      "points": [
+        {
+          "chapter": "第1章 法的本质与特征",
+          "title": "法的本质与基本特征",
+          "summary": "能说明法由国家制定或认可、以权利义务为内容并由国家强制力保证实施，判断某类规则是否属于法。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 4,
+          "minutes": 30,
+          "prereqs": []
+        },
+        {
+          "chapter": "第1章 法的本质与特征",
+          "title": "法律规范的三要素结构",
+          "summary": "能把一条法律规范拆成假定、处理与制裁三部分，识别条文中被省略的假定或处理要素并还原。",
+          "importance": 2,
+          "difficulty": 1,
+          "weight": 5,
+          "minutes": 35,
+          "prereqs": [
+            "法的本质与基本特征"
+          ]
+        },
+        {
+          "chapter": "第2章 法的渊源与效力",
+          "title": "法的渊源的正式与非正式分类",
+          "summary": "能列举宪法、法律、行政法规与地方性法规等正式渊源，说明习惯与判例在渊源体系中的地位。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 7,
+          "minutes": 50,
+          "prereqs": []
+        },
+        {
+          "chapter": "第2章 法的渊源与效力",
+          "title": "法的效力层级与冲突规则",
+          "summary": "能按上位法优于下位法、特别法优于一般法、新法优于旧法处理规范冲突，并说明适用的先后顺序。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 8,
+          "minutes": 80,
+          "prereqs": [
+            "法的渊源的正式与非正式分类"
+          ]
+        },
+        {
+          "chapter": "第3章 法律关系",
+          "title": "法律关系的构成要素",
+          "summary": "能指出主体、客体与权利义务内容三项要素，判断一个具体社会关系是否构成法律关系及其理由。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 6.5,
+          "minutes": 50,
+          "prereqs": []
+        },
+        {
+          "chapter": "第3章 法律关系",
+          "title": "法律事实的分类与后果",
+          "summary": "能区分事件与行为、合法行为与违法行为，说明不同法律事实引起的权利义务变动的具体后果。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5.5,
+          "minutes": 45,
+          "prereqs": [
+            "法律关系的构成要素"
+          ]
+        },
+        {
+          "chapter": "第4章 法的制定与实施",
+          "title": "法的制定权限与程序",
+          "summary": "能复述提出议案、审议、表决与公布四个环节，说明不同立法主体的权限差别，判断是否构成越权立法。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 3.5,
+          "minutes": 30,
+          "prereqs": []
+        },
+        {
+          "chapter": "第4章 法的制定与实施",
+          "title": "法的适用的基本要求",
+          "summary": "能说明正确、合法、及时三项要求，判断一则裁判在适用法律上是否符合要求及其具体瑕疵。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 3,
+          "minutes": 30,
+          "prereqs": []
+        },
+        {
+          "chapter": "第5章 宪法",
+          "title": "宪法的最高法律效力",
+          "summary": "能说明宪法作为根本法具有最高效力并是立法依据，解释为何需要建立违宪审查制度来保障。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 7.5,
+          "minutes": 55,
+          "prereqs": [
+            "法的效力层级与冲突规则"
+          ]
+        },
+        {
+          "chapter": "第5章 宪法",
+          "title": "公民基本权利的类型",
+          "summary": "能按平等权、政治权利、人身自由与经济社会权利归类，指出具体情形侵犯了哪一类基本权利。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 5,
+          "minutes": 35,
+          "prereqs": []
+        },
+        {
+          "chapter": "第6章 行政法",
+          "title": "行政行为的合法要件",
+          "summary": "能从事权、主体、内容与程序四方面审查行政行为，判断越权、滥用职权或违反法定程序的情形。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 8,
+          "minutes": 75,
+          "prereqs": []
+        },
+        {
+          "chapter": "第7章 民法",
+          "title": "民事法律行为的有效条件",
+          "summary": "能从行为能力、意思表示真实与内容合法三方面判断行为效力，区分无效、可撤销与效力待定。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 7.5,
+          "minutes": 75,
+          "prereqs": [
+            "法律关系的构成要素"
+          ]
+        },
+        {
+          "chapter": "第7章 民法",
+          "title": "合同订立的要约与承诺",
+          "summary": "能区分要约与要约邀请，判断承诺是否在期限内到达，并据此确定合同成立的时间与履行地点。",
+          "importance": 2,
+          "difficulty": 3,
+          "weight": 6.5,
+          "minutes": 70,
+          "prereqs": [
+            "民事法律行为的有效条件"
+          ]
+        },
+        {
+          "chapter": "第8章 刑法",
+          "title": "犯罪构成的四个要件",
+          "summary": "能按主体、主观方面、客体与客观方面分析案件，判断是否缺少某一要件而不构成犯罪，以及有无正当化事由。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 8,
+          "minutes": 55,
+          "prereqs": []
+        },
+        {
+          "chapter": "第8章 刑法",
+          "title": "正当防卫的成立条件",
+          "summary": "能就起因、时间、对象与限度逐项审查，区分正当防卫、防卫过当与故意伤害在责任上的界限。",
+          "importance": 2,
+          "difficulty": 3,
+          "weight": 6.5,
+          "minutes": 70,
+          "prereqs": [
+            "犯罪构成的四个要件"
+          ]
+        },
+        {
+          "chapter": "第9章 诉讼法",
+          "title": "民事诉讼的管辖与举证责任",
+          "summary": "能按地域与级别确定管辖法院，说明谁主张谁举证的含义，以及举证责任倒置在哪些情形下适用。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 6,
+          "minutes": 50,
+          "prereqs": []
+        },
+        {
+          "chapter": "第10章 国际法",
+          "title": "国际法上的国家主权原则",
+          "summary": "能说明主权对内最高、对外独立的两重含义，判断干涉他国内政的行为违反了哪项国际法原则。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 2.5,
+          "minutes": 30,
+          "prereqs": []
+        }
+      ]
+    },
+    {
+      "name": "管理学原理",
+      "points": [
+        {
+          "chapter": "第1章 管理与管理学",
+          "title": "管理的四项基本职能",
+          "summary": "能说出计划、组织、领导与控制四项职能的内涵，判断一项具体管理活动属于哪一职能范畴。",
+          "importance": 3,
+          "difficulty": 1,
+          "weight": 7,
+          "minutes": 35,
+          "prereqs": []
+        },
+        {
+          "chapter": "第1章 管理与管理学",
+          "title": "管理者的角色与技能结构",
+          "summary": "能按卡茨的观点区分技术技能、人际技能与概念技能，说明不同层级管理者在技能比重上的差别。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 4.5,
+          "minutes": 30,
+          "prereqs": [
+            "管理的四项基本职能"
+          ]
+        },
+        {
+          "chapter": "第2章 管理思想的演进",
+          "title": "泰罗科学管理的主要内容",
+          "summary": "能概括定额管理、作业标准化与差别计件工资制，评析其提高效率与忽视人的社会性两方面。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 6,
+          "minutes": 35,
+          "prereqs": []
+        },
+        {
+          "chapter": "第2章 管理思想的演进",
+          "title": "法约尔的十四项管理原则",
+          "summary": "能列举分工、权责对等、统一指挥等原则，用实例说明违反统一指挥原则造成的管理混乱。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 4,
+          "minutes": 30,
+          "prereqs": []
+        },
+        {
+          "chapter": "第2章 管理思想的演进",
+          "title": "梅奥人际关系学说的结论",
+          "summary": "能说明社会人假设与非正式群体的作用，解释霍桑试验结论对古典管理理论作出的修正及其局限。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 9,
+          "minutes": 55,
+          "prereqs": [
+            "泰罗科学管理的主要内容"
+          ]
+        },
+        {
+          "chapter": "第3章 计划与决策",
+          "title": "决策的理性模型与有限理性",
+          "summary": "能比较完全理性与有限理性两种假设的前提，说明满意原则取代最优原则的条件及其决策后果。",
+          "importance": 2,
+          "difficulty": 3,
+          "weight": 5.5,
+          "minutes": 75,
+          "prereqs": []
+        },
+        {
+          "chapter": "第3章 计划与决策",
+          "title": "决策树法的计算步骤",
+          "summary": "能画出决策点与状态枝、计算各方案期望收益并逆序剪枝，最终选出期望收益最大的方案。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 9,
+          "minutes": 95,
+          "prereqs": [
+            "决策的理性模型与有限理性"
+          ]
+        },
+        {
+          "chapter": "第4章 目标与战略",
+          "title": "目标管理的实施环节",
+          "summary": "能复述目标设定、下属参与、进度反馈与绩效评价四个环节，指出目标须具体可衡量的原因。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5.5,
+          "minutes": 50,
+          "prereqs": []
+        },
+        {
+          "chapter": "第4章 目标与战略",
+          "title": "SWOT 分析与策略组合",
+          "summary": "能匹配优势劣势与机会威胁，推出增长、扭转、多元与防御四类策略并判断各自的适用情形。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5,
+          "minutes": 50,
+          "prereqs": []
+        },
+        {
+          "chapter": "第5章 组织设计与结构",
+          "title": "管理幅度与管理层次的关系",
+          "summary": "能推导管理幅度与管理层次的倒比关系，比较扁平结构与高耸结构在信息传递效率与控制成本上的得失。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 8.5,
+          "minutes": 80,
+          "prereqs": []
+        },
+        {
+          "chapter": "第5章 组织设计与结构",
+          "title": "直线制与事业部制的适用",
+          "summary": "能比较两种组织结构在命令链与责任中心上的差异，判断企业规模与多元化程度下的选择。",
+          "importance": 2,
+          "difficulty": 3,
+          "weight": 5.5,
+          "minutes": 70,
+          "prereqs": [
+            "管理幅度与管理层次的关系"
+          ]
+        },
+        {
+          "chapter": "第6章 人力资源管理",
+          "title": "人员选聘的内部与外部渠道",
+          "summary": "能列举内部提升与外部招聘的优缺点，针对具体岗位空缺判断宜采用哪一种渠道并说明理由。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 3,
+          "minutes": 30,
+          "prereqs": []
+        },
+        {
+          "chapter": "第7章 领导",
+          "title": "领导特质的三种理论取向",
+          "summary": "能区分特质论、行为论与权变论的关注点，说明权变理论为何强调领导方式与情境的匹配。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5,
+          "minutes": 50,
+          "prereqs": []
+        },
+        {
+          "chapter": "第7章 领导",
+          "title": "管理方格理论的五种领导风格",
+          "summary": "能按关心人与关心生产两个维度定位五种领导风格，指出团队型管理在方格上的得分特征。",
+          "importance": 2,
+          "difficulty": 3,
+          "weight": 5.5,
+          "minutes": 70,
+          "prereqs": [
+            "领导特质的三种理论取向"
+          ]
+        },
+        {
+          "chapter": "第8章 激励",
+          "title": "需要层次理论的层次与顺序",
+          "summary": "能按生理、安全、社交、尊重与自我实现排列五个层次，说明优势需要对当前行为的支配作用。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 8,
+          "minutes": 55,
+          "prereqs": []
+        },
+        {
+          "chapter": "第9章 沟通",
+          "title": "沟通障碍的类型与克服",
+          "summary": "能区分语义、组织与个人三类沟通障碍，针对下行沟通失真提出反馈与缩短链路的改进措施。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5.5,
+          "minutes": 50,
+          "prereqs": []
+        },
+        {
+          "chapter": "第10章 控制",
+          "title": "控制过程的三个环节",
+          "summary": "能说明确立标准、衡量绩效与纠正偏差三者的衔接关系，判断反馈控制应在什么时点介入。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 3.5,
+          "minutes": 30,
+          "prereqs": []
+        }
+      ]
+    },
+    {
+      "name": "公共管理学",
+      "points": [
+        {
+          "chapter": "第1章 公共管理的基本范畴",
+          "title": "公共管理与私人管理的区别",
+          "summary": "能从目标、约束与责任三方面比较两者差异，判断一项管理活动是否具有公共性并说明依据。",
+          "importance": 3,
+          "difficulty": 1,
+          "weight": 7,
+          "minutes": 35,
+          "prereqs": []
+        },
+        {
+          "chapter": "第1章 公共管理的基本范畴",
+          "title": "公共物品的非竞争性与非排他性",
+          "summary": "能用非竞争性与非排他性两个属性判别纯公共物品、准公共物品与私人物品，说明搭便车的成因。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 8.5,
+          "minutes": 50,
+          "prereqs": []
+        },
+        {
+          "chapter": "第2章 公共管理理论的发展",
+          "title": "政治与行政二分的基本主张",
+          "summary": "能说明政治与行政二分把行政限定为执行国家意志的主张，指出其后来被批评为脱离现实的原因。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 4.5,
+          "minutes": 30,
+          "prereqs": []
+        },
+        {
+          "chapter": "第2章 公共管理理论的发展",
+          "title": "官僚制组织的理想型特征",
+          "summary": "能列举层级节制、分工专业化与规则化管理等特征，分析官僚制对效率与创新的双重影响。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 5,
+          "minutes": 35,
+          "prereqs": [
+            "政治与行政二分的基本主张"
+          ]
+        },
+        {
+          "chapter": "第2章 公共管理理论的发展",
+          "title": "新公共管理运动的核心主张",
+          "summary": "能概括市场化取向、结果导向与顾客导向三项主张，说明其借用私营部门管理办法的具体表现。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 8,
+          "minutes": 55,
+          "prereqs": [
+            "官僚制组织的理想型特征"
+          ]
+        },
+        {
+          "chapter": "第3章 公共组织",
+          "title": "公共组织的结构与运行特征",
+          "summary": "能说明公共组织目标多重、受外部监督约束的特点，分析这些特点对决策速度与自主性的影响。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5.5,
+          "minutes": 50,
+          "prereqs": []
+        },
+        {
+          "chapter": "第4章 政府职能与角色",
+          "title": "政府职能的边界与失灵",
+          "summary": "能区分政府与市场的分工边界，列举公共物品供给不足等市场失灵与政府干预失效的典型表现。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 8,
+          "minutes": 80,
+          "prereqs": [
+            "公共物品的非竞争性与非排他性"
+          ]
+        },
+        {
+          "chapter": "第5章 公共部门战略管理",
+          "title": "公共部门战略管理的过程",
+          "summary": "能按环境分析、使命确定、目标分解与实施评估推进战略管理，判断战略失效发生在哪个环节。",
+          "importance": 2,
+          "difficulty": 3,
+          "weight": 6.5,
+          "minutes": 80,
+          "prereqs": []
+        },
+        {
+          "chapter": "第6章 公共财政与预算",
+          "title": "公共预算的编制原则",
+          "summary": "能说出完整性、统一性、年度性与公开性等原则，指出一份预算安排违反了其中哪项原则。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 3.5,
+          "minutes": 35,
+          "prereqs": []
+        },
+        {
+          "chapter": "第6章 公共财政与预算",
+          "title": "零基预算与增量预算的差别",
+          "summary": "能从基期依赖、审查方式与工作量三方面比较两种预算方法，判断何种情形宜采用零基预算。",
+          "importance": 2,
+          "difficulty": 3,
+          "weight": 6.5,
+          "minutes": 75,
+          "prereqs": [
+            "公共预算的编制原则"
+          ]
+        },
+        {
+          "chapter": "第7章 公共服务供给",
+          "title": "公共服务供给的多元主体",
+          "summary": "能区分政府、市场与社会组织在服务供给中的角色分工，说明合同外包与凭单制的适用条件。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 7.5,
+          "minutes": 50,
+          "prereqs": []
+        },
+        {
+          "chapter": "第8章 公共部门绩效管理",
+          "title": "绩效指标设计的五项要求",
+          "summary": "能按具体、可测量、可达成、相关与有时限五项要求检查指标，把一条含糊的绩效指标改写清楚。",
+          "importance": 2,
+          "difficulty": 3,
+          "weight": 6,
+          "minutes": 75,
+          "prereqs": [
+            "公共组织的结构与运行特征"
+          ]
+        },
+        {
+          "chapter": "第9章 公共管理的市场化工具",
+          "title": "民营化与合同外包的区别",
+          "summary": "能从产权转移与责任保留两方面区分民营化与合同外包，判断某项改革属于哪一类制度安排。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5.5,
+          "minutes": 50,
+          "prereqs": [
+            "公共服务供给的多元主体"
+          ]
+        },
+        {
+          "chapter": "第10章 公共治理与多元主体",
+          "title": "网络治理中的多元协同",
+          "summary": "能说明政府、企业与公民在网络治理中的资源互补，分析信任缺失导致协调失败的作用机制。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5,
+          "minutes": 50,
+          "prereqs": []
+        },
+        {
+          "chapter": "第11章 数字政府与电子政务",
+          "title": "电子政务的三个发展阶段",
+          "summary": "能按信息发布、单向交互与在线办事排列电子政务的发展阶段，判断某政府网站处于哪一阶段。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 3,
+          "minutes": 30,
+          "prereqs": []
+        },
+        {
+          "chapter": "第12章 公共管理改革",
+          "title": "新公共服务的回应性主张",
+          "summary": "能说明服务而非掌舵、公民而非顾客两项主张，比较其与新公共管理在价值取向上的根本差异。",
+          "importance": 2,
+          "difficulty": 3,
+          "weight": 5.5,
+          "minutes": 75,
+          "prereqs": [
+            "新公共管理运动的核心主张"
+          ]
+        },
+        {
+          "chapter": "第12章 公共管理改革",
+          "title": "公共管理改革阻力的来源",
+          "summary": "能识别利益受损、路径依赖与组织惯性等改革阻力，说明渐进式推进改革所具有的现实理由。",
+          "importance": 1,
+          "difficulty": 2,
+          "weight": 4.5,
+          "minutes": 40,
+          "prereqs": []
+        }
+      ]
+    }
+  ]
+}

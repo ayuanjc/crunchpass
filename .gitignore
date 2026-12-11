@@ -7,3 +7,4 @@ public/pdfjs
 .exp
 .probe*
 .selftest
+.rostertest

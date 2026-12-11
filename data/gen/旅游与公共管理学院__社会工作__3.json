@@ -1,0 +1,419 @@
+{
+  "college": "旅游与公共管理学院",
+  "major": "社会工作",
+  "batch": 3,
+  "courses": [
+    {
+      "name": "小组工作",
+      "points": [
+        {
+          "chapter": "第1章 小组工作的基础",
+          "title": "小组工作的基本特征",
+          "summary": "能说出小组工作以群体互动为改变媒介的特征，判断一项活动是否属于小组工作而非集体授课。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 8,
+          "minutes": 45,
+          "prereqs": []
+        },
+        {
+          "chapter": "第1章 小组工作的基础",
+          "title": "小组的类型与功能",
+          "summary": "能按目标区分教育、成长、治疗与互助小组，判断某类小组成员的需求更适合哪种类型，并指出其中的关键条件。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 3,
+          "minutes": 25,
+          "prereqs": [
+            "小组工作的基本特征"
+          ]
+        },
+        {
+          "chapter": "第1章 小组工作的基础",
+          "title": "小组动力的构成要素",
+          "summary": "能说明沟通、规范、角色与凝聚力如何相互作用，判断一个小组当前动力的主要问题所在。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 8,
+          "minutes": 70,
+          "prereqs": []
+        },
+        {
+          "chapter": "第1章 小组工作的基础",
+          "title": "小组规范的建立方式",
+          "summary": "能说明规范由带领者提出、成员协商与自然形成的差别，判断一条规范是否被成员真正接受。",
+          "importance": 2,
+          "difficulty": 1,
+          "weight": 5.6,
+          "minutes": 30,
+          "prereqs": [
+            "小组动力的构成要素"
+          ]
+        },
+        {
+          "chapter": "第2章 小组的发展阶段",
+          "title": "小组初期的凝聚策略",
+          "summary": "能按破冰、澄清期待与建立契约的顺序开展工作，判断初期成员疏离与观望的具体原因，据此提出可操作的处理方向。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5.6,
+          "minutes": 55,
+          "prereqs": [
+            "小组规范的建立方式"
+          ]
+        },
+        {
+          "chapter": "第2章 小组的发展阶段",
+          "title": "小组冲突期的处理",
+          "summary": "能识别权力争夺与意见对立的信号，判断何时需要介入调停、何时应让成员自行协商解决。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 8,
+          "minutes": 90,
+          "prereqs": [
+            "小组初期的凝聚策略"
+          ]
+        },
+        {
+          "chapter": "第2章 小组的发展阶段",
+          "title": "小组成熟期的深化",
+          "summary": "能说明成熟期成员互助与自我表露的特点，判断一次分享停留在表面还是触及真实困扰，并指出其中的关键条件。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 3,
+          "minutes": 35,
+          "prereqs": [
+            "小组冲突期的处理"
+          ]
+        },
+        {
+          "chapter": "第2章 小组的发展阶段",
+          "title": "小组结束期的离别处理",
+          "summary": "能说明提前告知、回顾收获与处理离别情绪的做法，判断结案仓促可能带来的退化风险，并说明理由与适用条件。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5.6,
+          "minutes": 65,
+          "prereqs": [
+            "小组成熟期的深化"
+          ]
+        },
+        {
+          "chapter": "第3章 小组工作的模式",
+          "title": "社会目标模式的假设",
+          "summary": "能说明该模式对成员社会责任与参与能力的假设，判断它在社区议题中适用的前提条件，并结合具体情形说明。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5.6,
+          "minutes": 45,
+          "prereqs": [
+            "小组的类型与功能"
+          ]
+        },
+        {
+          "chapter": "第3章 小组工作的模式",
+          "title": "治疗模式的运作要点",
+          "summary": "能说明治疗模式对个别改变与专业诊断的强调，判断小组规模与成员同质性是否合适，据此提出可操作的处理方向。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 8.1,
+          "minutes": 110,
+          "prereqs": []
+        },
+        {
+          "chapter": "第3章 小组工作的模式",
+          "title": "互动模式的实践原则",
+          "summary": "能说明互动模式对成员互助与此时此地的重视，判断带领者的介入是否过度主导了讨论，并说明这样判断的依据。",
+          "importance": 2,
+          "difficulty": 3,
+          "weight": 5.6,
+          "minutes": 70,
+          "prereqs": [
+            "社会目标模式的假设"
+          ]
+        },
+        {
+          "chapter": "第3章 小组工作的模式",
+          "title": "小组程序的编制方法",
+          "summary": "能按目标、环节与时间分配编排一次小组活动，判断程序安排与成员注意力特点是否匹配。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 3,
+          "minutes": 25,
+          "prereqs": []
+        },
+        {
+          "chapter": "第4章 带领技术与评估",
+          "title": "小组带领者的角色",
+          "summary": "能区分组织者、引导者与示范者的角色转换，判断带领者在冲突现场应当承担哪种角色，并说明理由与适用条件。",
+          "importance": 3,
+          "difficulty": 1,
+          "weight": 8.1,
+          "minutes": 30,
+          "prereqs": [
+            "小组程序的编制方法"
+          ]
+        },
+        {
+          "chapter": "第4章 带领技术与评估",
+          "title": "提问与引导的技术",
+          "summary": "能运用开放式提问与聚焦技术推动讨论，判断一句提问是否把成员的表达限制在预设答案内。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5.6,
+          "minutes": 55,
+          "prereqs": [
+            "小组带领者的角色"
+          ]
+        },
+        {
+          "chapter": "第4章 带领技术与评估",
+          "title": "小组中沉默的处理",
+          "summary": "能区分思考性沉默与抗拒性沉默的表现，判断带领者应当等待、追问还是调整活动安排，据此提出可操作的处理方向。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5.6,
+          "minutes": 65,
+          "prereqs": []
+        },
+        {
+          "chapter": "第4章 带领技术与评估",
+          "title": "冲突与攻击的应对",
+          "summary": "能说明降温、重述与设定界限的应对顺序，判断成员间攻击行为需要立即制止的具体界限。",
+          "importance": 2,
+          "difficulty": 3,
+          "weight": 5.6,
+          "minutes": 90,
+          "prereqs": [
+            "小组冲突期的处理"
+          ]
+        },
+        {
+          "chapter": "第4章 带领技术与评估",
+          "title": "小组评估的常用指标",
+          "summary": "能按目标达成、成员变化与小组动力三方面选择指标，判断一次成效评估缺少哪些证据，并指出其中的关键条件。",
+          "importance": 1,
+          "difficulty": 3,
+          "weight": 3,
+          "minutes": 110,
+          "prereqs": []
+        },
+        {
+          "chapter": "第4章 带领技术与评估",
+          "title": "小组记录的撰写要点",
+          "summary": "能按过程、动力与带领者反思分层记录小组过程，判断记录中哪些判断缺少观察依据，并说明理由与适用条件。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 3,
+          "minutes": 35,
+          "prereqs": []
+        }
+      ]
+    },
+    {
+      "name": "社区工作",
+      "points": [
+        {
+          "chapter": "第1章 社区工作的基础",
+          "title": "社区的基本类型划分",
+          "summary": "能按地域、功能与人群特征区分社区类型，判断一个社区的服务需求受哪种属性影响更大。",
+          "importance": 2,
+          "difficulty": 1,
+          "weight": 5.6,
+          "minutes": 25,
+          "prereqs": []
+        },
+        {
+          "chapter": "第1章 社区工作的基础",
+          "title": "社区工作的目标层次",
+          "summary": "能区分任务目标与过程目标的差别，判断一次社区行动在完成事务之外带来了哪些改变，并指出其中的关键条件。",
+          "importance": 2,
+          "difficulty": 1,
+          "weight": 5.6,
+          "minutes": 30,
+          "prereqs": []
+        },
+        {
+          "chapter": "第1章 社区工作的基础",
+          "title": "社区需求评估的方法",
+          "summary": "能运用走访、座谈与问卷收集需求信息，判断一份需求清单是否夹带了机构预设的偏好，并说明理由与适用条件。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 8,
+          "minutes": 45,
+          "prereqs": [
+            "社区工作的目标层次"
+          ]
+        },
+        {
+          "chapter": "第1章 社区工作的基础",
+          "title": "社区资源地图的绘制",
+          "summary": "能梳理社区内的人力、组织与场地资源并标出缺口，判断资源分布不均造成的服务盲区，并结合具体情形说明。",
+          "importance": 1,
+          "difficulty": 3,
+          "weight": 3,
+          "minutes": 70,
+          "prereqs": [
+            "社区需求评估的方法"
+          ]
+        },
+        {
+          "chapter": "第2章 工作模式",
+          "title": "地区发展模式的策略",
+          "summary": "能说明该模式依靠居民合作与自助解决共同问题的路径，判断它在共识较强的社区中的适用性。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 8,
+          "minutes": 55,
+          "prereqs": [
+            "社区需求评估的方法"
+          ]
+        },
+        {
+          "chapter": "第2章 工作模式",
+          "title": "社会策划模式的步骤",
+          "summary": "能按界定问题、设定方案与执行评估推进项目，判断该模式对专业判断与效率的依赖程度。",
+          "importance": 2,
+          "difficulty": 3,
+          "weight": 5.6,
+          "minutes": 90,
+          "prereqs": []
+        },
+        {
+          "chapter": "第2章 工作模式",
+          "title": "社会行动模式的适用",
+          "summary": "能说明该模式通过集体施压争取权益的做法，判断使用它的前提条件与可能付出的关系代价。",
+          "importance": 1,
+          "difficulty": 3,
+          "weight": 3,
+          "minutes": 110,
+          "prereqs": [
+            "社会策划模式的步骤"
+          ]
+        },
+        {
+          "chapter": "第2章 工作模式",
+          "title": "社区照顾模式的内容",
+          "summary": "能说明由社区照顾与在社区照顾的区别，判断一项照护安排需要哪些正式与非正式支持，并说明理由与适用条件。",
+          "importance": 2,
+          "difficulty": 1,
+          "weight": 5.6,
+          "minutes": 35,
+          "prereqs": []
+        },
+        {
+          "chapter": "第3章 组织与动员",
+          "title": "居民参与的层次划分",
+          "summary": "能按告知、咨询、协商与共同决策区分参与深度，判断一次议事会是否只是形式上的征询。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 8,
+          "minutes": 65,
+          "prereqs": [
+            "社区工作的目标层次"
+          ]
+        },
+        {
+          "chapter": "第3章 组织与动员",
+          "title": "社区组织的培育过程",
+          "summary": "能按发起、成型与自主运作说明组织成长阶段，判断一个居民团体当前的自主程度与依赖。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5.6,
+          "minutes": 45,
+          "prereqs": [
+            "居民参与的层次划分"
+          ]
+        },
+        {
+          "chapter": "第3章 组织与动员",
+          "title": "社区领袖的发掘培养",
+          "summary": "能说明从活跃居民中识别潜在领袖的观察要点，判断一次授权是否会造成领袖负担过重，并说明这样判断的依据。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 3,
+          "minutes": 25,
+          "prereqs": []
+        },
+        {
+          "chapter": "第3章 组织与动员",
+          "title": "志愿者管理与激励",
+          "summary": "能说明招募、培训与激励的基本环节，判断一种激励方式是否与志愿者的参与动机相匹配。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 3,
+          "minutes": 30,
+          "prereqs": []
+        },
+        {
+          "chapter": "第3章 组织与动员",
+          "title": "社区协商的议事规则",
+          "summary": "能说明发言顺序、时限与表决方式的作用，判断一场协商是否给了少数意见充分表达的机会。",
+          "importance": 2,
+          "difficulty": 1,
+          "weight": 5.6,
+          "minutes": 35,
+          "prereqs": [
+            "居民参与的层次划分"
+          ]
+        },
+        {
+          "chapter": "第4章 实务推进与评估",
+          "title": "社区项目的设计逻辑",
+          "summary": "能按问题、目标、活动与指标建立对应关系，判断一份项目书的逻辑链条在哪里出现断裂。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 8.1,
+          "minutes": 70,
+          "prereqs": [
+            "社区资源地图的绘制"
+          ]
+        },
+        {
+          "chapter": "第4章 实务推进与评估",
+          "title": "社区矛盾的调解路径",
+          "summary": "能说明分别倾听、寻找共同利益与达成约定的步骤，判断一次调解是否需要引入第三方见证。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5.6,
+          "minutes": 55,
+          "prereqs": [
+            "社区协商的议事规则"
+          ]
+        },
+        {
+          "chapter": "第4章 实务推进与评估",
+          "title": "社区营造的本土实践",
+          "summary": "能说明以在地文化与空间改造带动参与的做法，判断一次营造活动能否留下可持续的组织基础。",
+          "importance": 1,
+          "difficulty": 3,
+          "weight": 3,
+          "minutes": 90,
+          "prereqs": []
+        },
+        {
+          "chapter": "第4章 实务推进与评估",
+          "title": "社区服务的成效评估",
+          "summary": "能按投入、产出与结果三个层面选择评估指标，判断一份评估报告是否只统计了活动场次。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 8.1,
+          "minutes": 110,
+          "prereqs": [
+            "社区项目的设计逻辑"
+          ]
+        },
+        {
+          "chapter": "第4章 实务推进与评估",
+          "title": "社区工作者的角色定位",
+          "summary": "能区分使能者、中介者与倡导者的角色边界，判断工作者在具体事件中应当退到哪个位置。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5.6,
+          "minutes": 65,
+          "prereqs": []
+        }
+      ]
+    }
+  ]
+}

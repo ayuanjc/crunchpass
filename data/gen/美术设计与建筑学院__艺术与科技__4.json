@@ -1,0 +1,781 @@
+{
+  "college": "美术设计与建筑学院",
+  "major": "艺术与科技",
+  "batch": 4,
+  "courses": [
+    {
+      "name": "界面交互设计",
+      "points": [
+        {
+          "chapter": "第1章 界面布局与一致性",
+          "title": "界面设计的一致性规则",
+          "summary": "能说明视觉与交互一致性的作用，判断同类操作在不同页面的表现是否统一，说明不一致造成的学习成本。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 8.9,
+          "minutes": 45,
+          "prereqs": []
+        },
+        {
+          "chapter": "第1章 界面布局与一致性",
+          "title": "布局结构与视觉层级",
+          "summary": "能按视线顺序安排区块层级并控制对比，判断用户能否在首屏找到主要入口，说明层级混乱的表现。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5.6,
+          "minutes": 50,
+          "prereqs": [
+            "界面设计的一致性规则"
+          ]
+        },
+        {
+          "chapter": "第1章 界面布局与一致性",
+          "title": "导航模式与当前位置提示",
+          "summary": "能按内容规模选择底部、侧边或顶部导航，判断当前位置提示是否明确，说明深层页面迷路的原因。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 8.9,
+          "minutes": 55,
+          "prereqs": []
+        },
+        {
+          "chapter": "第2章 控件与表单",
+          "title": "控件选型与操作成本",
+          "summary": "能按选项数量与操作频率选择开关、单选或下拉，判断控件是否增加了额外步骤，说明误操作的预防方式。",
+          "importance": 1,
+          "difficulty": 2,
+          "weight": 3.3,
+          "minutes": 60,
+          "prereqs": [
+            "界面设计的一致性规则"
+          ]
+        },
+        {
+          "chapter": "第2章 控件与表单",
+          "title": "表单结构与填写引导",
+          "summary": "能把表单按逻辑分组并给出示例与校验提示，判断字段必要性，说明校验时机过早造成的挫败感。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 8.9,
+          "minutes": 45,
+          "prereqs": [
+            "控件选型与操作成本"
+          ]
+        },
+        {
+          "chapter": "第2章 控件与表单",
+          "title": "输入错误与容错处理",
+          "summary": "能设计明确的错误提示并保留已填内容，判断提示是否指向具体字段，说明报错位置不当造成的重复劳动。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5.6,
+          "minutes": 50,
+          "prereqs": [
+            "表单结构与填写引导"
+          ]
+        },
+        {
+          "chapter": "第3章 反馈与状态",
+          "title": "系统状态的可见性设计",
+          "summary": "能在加载、处理与完成阶段给出可见反馈，判断等待时长与提示形式的匹配关系，说明无反馈造成的重复提交。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 8.9,
+          "minutes": 55,
+          "prereqs": [
+            "布局结构与视觉层级"
+          ]
+        },
+        {
+          "chapter": "第3章 反馈与状态",
+          "title": "空状态与异常状态处理",
+          "summary": "能为无数据、无权限与断网设计说明性页面，判断文案是否给出下一步动作，说明空白页造成的困惑。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5.6,
+          "minutes": 60,
+          "prereqs": [
+            "系统状态的可见性设计"
+          ]
+        },
+        {
+          "chapter": "第3章 反馈与状态",
+          "title": "确认与撤销的取舍",
+          "summary": "能判断操作该用二次确认还是提供撤销，说明确认过频带来的操作摩擦，评估危险操作的保护强度。",
+          "importance": 2,
+          "difficulty": 3,
+          "weight": 7,
+          "minutes": 70,
+          "prereqs": [
+            "系统状态的可见性设计"
+          ]
+        },
+        {
+          "chapter": "第4章 跨端与适配",
+          "title": "移动端与桌面端交互差异",
+          "summary": "能说明触控与鼠标在精度、悬停与手势上的差别，判断同一功能在两端的信息密度安排，说明直接移植的问题。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 8.9,
+          "minutes": 45,
+          "prereqs": [
+            "导航模式与当前位置提示"
+          ]
+        },
+        {
+          "chapter": "第4章 跨端与适配",
+          "title": "响应式布局与断点设置",
+          "summary": "能按内容断点调整栅格与组件排列，判断页面在窄屏是否出现错位或截断，说明断点数量过多的维护成本。",
+          "importance": 2,
+          "difficulty": 3,
+          "weight": 7,
+          "minutes": 80,
+          "prereqs": [
+            "移动端与桌面端交互差异"
+          ]
+        },
+        {
+          "chapter": "第4章 跨端与适配",
+          "title": "深色模式的对比与配色",
+          "summary": "能说明深色背景下明度与饱和度的调整原则，判断文字与背景对比是否达标，说明直接反色导致的刺眼问题。",
+          "importance": 1,
+          "difficulty": 2,
+          "weight": 3.3,
+          "minutes": 50,
+          "prereqs": [
+            "响应式布局与断点设置"
+          ]
+        },
+        {
+          "chapter": "第5章 无障碍与规范",
+          "title": "无障碍访问的基本要求",
+          "summary": "能说明对比度、可点击区域与文字缩放的无障碍要求，判断界面是否可被辅助技术读取，说明忽略群体的代价。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5.6,
+          "minutes": 55,
+          "prereqs": [
+            "响应式布局与断点设置"
+          ]
+        },
+        {
+          "chapter": "第5章 无障碍与规范",
+          "title": "设计规范与组件文档",
+          "summary": "能把界面规则整理成规范与组件说明，判断新增页面能否直接复用，说明规范滞后造成的风格漂移。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5.6,
+          "minutes": 60,
+          "prereqs": [
+            "无障碍访问的基本要求"
+          ]
+        },
+        {
+          "chapter": "第5章 无障碍与规范",
+          "title": "界面走查与问题清单",
+          "summary": "能按清单逐项走查界面并记录偏差，判断问题属于规范缺失还是执行走样，说明走查结论的复现方式。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 2.7,
+          "minutes": 25,
+          "prereqs": [
+            "设计规范与组件文档"
+          ]
+        },
+        {
+          "chapter": "第5章 无障碍与规范",
+          "title": "交互细节的打磨与验证",
+          "summary": "能通过微调间距、动效与文案改善操作手感，判断改动是否可被用户感知，说明过度打磨与收益的关系。",
+          "importance": 1,
+          "difficulty": 3,
+          "weight": 4.2,
+          "minutes": 95,
+          "prereqs": [
+            "界面走查与问题清单"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "概念设计与创意方法",
+      "points": [
+        {
+          "chapter": "第1章 概念的起点与限制",
+          "title": "概念设计的问题起点",
+          "summary": "能从现象与需求中提炼可设计的问题陈述，判断问题范围是否过宽或过窄，说明问题定义对方案方向的影响。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 8.3,
+          "minutes": 45,
+          "prereqs": []
+        },
+        {
+          "chapter": "第1章 概念的起点与限制",
+          "title": "设计简报的解读与改写",
+          "summary": "能读懂简报中的目标、限制与交付要求，判断隐含条件是否需要澄清，说明误读简报造成的方向偏离。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5.2,
+          "minutes": 50,
+          "prereqs": [
+            "概念设计的问题起点"
+          ]
+        },
+        {
+          "chapter": "第1章 概念的起点与限制",
+          "title": "限制条件与创新空间",
+          "summary": "能列出成本、工艺与时间等限制并寻找可突破的缝隙，判断哪些限制是硬约束，说明无限制设想难以落地。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5.2,
+          "minutes": 55,
+          "prereqs": [
+            "概念设计的问题起点"
+          ]
+        },
+        {
+          "chapter": "第2章 调研与洞察",
+          "title": "用户访谈的问题设计",
+          "summary": "能设计开放式问题追问真实行为而非意愿，判断回答中的假设与事实，说明引导性提问带来的偏差。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 8.3,
+          "minutes": 60,
+          "prereqs": [
+            "设计简报的解读与改写"
+          ]
+        },
+        {
+          "chapter": "第2章 调研与洞察",
+          "title": "观察法与情境记录",
+          "summary": "能在真实场景中记录使用行为与环境干扰，判断记录是否漏掉关键动作，说明观察者介入对行为的影响。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5.2,
+          "minutes": 45,
+          "prereqs": [
+            "用户访谈的问题设计"
+          ]
+        },
+        {
+          "chapter": "第2章 调研与洞察",
+          "title": "竞品分析与差异定位",
+          "summary": "能拆解竞品的功能与体验并找出空档，判断差异点是否具备价值，说明仅凭功能罗列得出的错误结论。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5.2,
+          "minutes": 50,
+          "prereqs": [
+            "用户访谈的问题设计"
+          ]
+        },
+        {
+          "chapter": "第3章 创意发想方法",
+          "title": "头脑风暴的组织规则",
+          "summary": "能按延迟评判、鼓励数量与搭便车的规则组织发想，判断讨论是否被少数意见主导，说明会议节奏的控制。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 2.3,
+          "minutes": 25,
+          "prereqs": []
+        },
+        {
+          "chapter": "第3章 创意发想方法",
+          "title": "类比与联想的迁移方法",
+          "summary": "能把其他领域的结构迁移到本问题并检验可行性，判断类比是否停留在表面形式，说明迁移失败的常见原因。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 10.3,
+          "minutes": 70,
+          "prereqs": [
+            "头脑风暴的组织规则"
+          ]
+        },
+        {
+          "chapter": "第3章 创意发想方法",
+          "title": "逆向思考与重新设问",
+          "summary": "能把问题反向陈述以获得新视角，判断反转后是否仍服务于原目标，说明为反而反造成的偏离。",
+          "importance": 2,
+          "difficulty": 3,
+          "weight": 6.5,
+          "minutes": 80,
+          "prereqs": [
+            "类比与联想的迁移方法"
+          ]
+        },
+        {
+          "chapter": "第3章 创意发想方法",
+          "title": "概念草图与快速表达",
+          "summary": "能用草图快速记录多个概念方向并标注要点，判断草图能否传达结构关系，说明过度修饰对判断的干扰。",
+          "importance": 1,
+          "difficulty": 2,
+          "weight": 3.1,
+          "minutes": 55,
+          "prereqs": [
+            "头脑风暴的组织规则"
+          ]
+        },
+        {
+          "chapter": "第4章 概念表达与叙事",
+          "title": "概念故事的讲述结构",
+          "summary": "能按情境、冲突与解决组织概念叙事，判断讲述是否让人理解使用场景，说明术语堆砌造成的理解障碍。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 8.3,
+          "minutes": 60,
+          "prereqs": [
+            "概念草图与快速表达"
+          ]
+        },
+        {
+          "chapter": "第4章 概念表达与叙事",
+          "title": "场景图与使用情境呈现",
+          "summary": "能用场景图呈现人、物与环境的配合关系，判断画面是否说明了使用方式，说明摆拍失真带来的误导。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5.2,
+          "minutes": 45,
+          "prereqs": [
+            "概念故事的讲述结构"
+          ]
+        },
+        {
+          "chapter": "第4章 概念表达与叙事",
+          "title": "方案比较与决策依据",
+          "summary": "能建立评价维度对多个概念打分并说明取舍，判断评分标准是否与目标一致，说明主观偏好混入的风险。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 8.3,
+          "minutes": 50,
+          "prereqs": [
+            "概念故事的讲述结构"
+          ]
+        },
+        {
+          "chapter": "第5章 评估与落地",
+          "title": "概念筛选与可行性验证",
+          "summary": "能从技术、成本与体验三方面检验概念可行性，判断风险最高的环节，说明跳过验证直接推进的后果。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 10.3,
+          "minutes": 95,
+          "prereqs": [
+            "方案比较与决策依据"
+          ]
+        },
+        {
+          "chapter": "第5章 评估与落地",
+          "title": "原型验证与迭代节奏",
+          "summary": "能用低成本原型验证核心假设并安排迭代，判断验证结果是否支持继续投入，说明一次验证多个变量的干扰。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5.2,
+          "minutes": 55,
+          "prereqs": [
+            "概念筛选与可行性验证"
+          ]
+        },
+        {
+          "chapter": "第5章 评估与落地",
+          "title": "概念到落地的推进路径",
+          "summary": "能把概念拆成可执行阶段并明确交付节点，判断资源与时间是否匹配，说明落地过程中的常见妥协。",
+          "importance": 1,
+          "difficulty": 2,
+          "weight": 3.1,
+          "minutes": 60,
+          "prereqs": [
+            "原型验证与迭代节奏"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "创意开发与IP运营",
+      "points": [
+        {
+          "chapter": "第1章 创意内容与定位",
+          "title": "创意内容的来源与筛选",
+          "summary": "能从生活观察与文化素材中积累创意并筛选可延展的方向，判断题材是否具备持续开发的潜力。",
+          "importance": 1,
+          "difficulty": 2,
+          "weight": 3.4,
+          "minutes": 45,
+          "prereqs": []
+        },
+        {
+          "chapter": "第1章 创意内容与定位",
+          "title": "原创性与流行元素的平衡",
+          "summary": "能判断跟风元素与原创表达的比例关系，说明短期热度与长期识别的冲突，提出保持差异的调整方式。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 9.1,
+          "minutes": 50,
+          "prereqs": [
+            "创意内容的来源与筛选"
+          ]
+        },
+        {
+          "chapter": "第1章 创意内容与定位",
+          "title": "内容定位与目标人群",
+          "summary": "能根据人群偏好确定内容调性与更新节奏，判断定位是否过于宽泛，说明受众模糊导致的传播失效。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5.7,
+          "minutes": 55,
+          "prereqs": [
+            "创意内容的来源与筛选"
+          ]
+        },
+        {
+          "chapter": "第2章 IP形象与世界观",
+          "title": "IP形象的性格与识别特征",
+          "summary": "能为形象设定性格、外形记忆点与配色规则，判断形象在不同场景下是否仍可辨认，说明特征过多的稀释效应。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 9.1,
+          "minutes": 60,
+          "prereqs": []
+        },
+        {
+          "chapter": "第2章 IP形象与世界观",
+          "title": "世界观设定与故事土壤",
+          "summary": "能搭建支撑长期内容的世界观框架，判断设定能否持续产出情节，说明设定过密造成的创作负担。",
+          "importance": 2,
+          "difficulty": 3,
+          "weight": 7.1,
+          "minutes": 70,
+          "prereqs": [
+            "IP形象的性格与识别特征"
+          ]
+        },
+        {
+          "chapter": "第2章 IP形象与世界观",
+          "title": "形象延展与衍生形态",
+          "summary": "能由主形象延展出表情、道具与变体形态，判断延展是否保持识别一致，说明变形过大引起的认知断裂。",
+          "importance": 1,
+          "difficulty": 2,
+          "weight": 3.4,
+          "minutes": 45,
+          "prereqs": [
+            "IP形象的性格与识别特征"
+          ]
+        },
+        {
+          "chapter": "第3章 内容生产与分发",
+          "title": "内容生产流程与排期",
+          "summary": "能把选题、制作与发布串成稳定流程并排期，判断产能与更新频率是否匹配，说明断更对账号的影响。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5.7,
+          "minutes": 50,
+          "prereqs": [
+            "形象延展与衍生形态"
+          ]
+        },
+        {
+          "chapter": "第3章 内容生产与分发",
+          "title": "多平台分发的适配改编",
+          "summary": "能按平台特性调整时长、比例与标题，判断改编是否保留核心信息，说明一稿多投造成的效果衰减。",
+          "importance": 1,
+          "difficulty": 2,
+          "weight": 3.4,
+          "minutes": 55,
+          "prereqs": [
+            "内容生产流程与排期"
+          ]
+        },
+        {
+          "chapter": "第3章 内容生产与分发",
+          "title": "内容质量与数据反馈",
+          "summary": "能结合播放完成率与互动数据判断内容问题，说明数据好看但口碑差的成因，提出针对性改进方向。",
+          "importance": 2,
+          "difficulty": 3,
+          "weight": 7.1,
+          "minutes": 80,
+          "prereqs": [
+            "多平台分发的适配改编"
+          ]
+        },
+        {
+          "chapter": "第4章 社群与用户共创",
+          "title": "粉丝社群的建立与维护",
+          "summary": "能设计入群门槛与日常互动机制，判断社群活跃度是否依赖单一内容，说明只发广告造成的流失。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5.7,
+          "minutes": 60,
+          "prereqs": [
+            "内容生产流程与排期"
+          ]
+        },
+        {
+          "chapter": "第4章 社群与用户共创",
+          "title": "用户共创与二次创作",
+          "summary": "能开放素材与规则鼓励用户二次创作，判断共创内容是否偏离形象设定，说明版权边界的管理方式。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 11.6,
+          "minutes": 95,
+          "prereqs": [
+            "粉丝社群的建立与维护"
+          ]
+        },
+        {
+          "chapter": "第4章 社群与用户共创",
+          "title": "危机舆情与回应策略",
+          "summary": "能识别争议内容的扩散路径并选择回应时机，判断沉默与解释的适用情形，说明回应失当加剧对立的机制。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5.7,
+          "minutes": 45,
+          "prereqs": [
+            "粉丝社群的建立与维护"
+          ]
+        },
+        {
+          "chapter": "第5章 授权与商业化",
+          "title": "IP授权的模式与条件",
+          "summary": "能区分商品授权、内容授权与联名合作的差别，判断授权范围与品控条款，说明授权失控对形象的损害。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 9.1,
+          "minutes": 50,
+          "prereqs": [
+            "内容质量与数据反馈"
+          ]
+        },
+        {
+          "chapter": "第5章 授权与商业化",
+          "title": "衍生品开发与品类选择",
+          "summary": "能依据人群消费能力选择衍生品类与价格带，判断产品是否符合形象调性，说明品类过多的资源分散。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5.7,
+          "minutes": 55,
+          "prereqs": [
+            "IP授权的模式与条件"
+          ]
+        },
+        {
+          "chapter": "第5章 授权与商业化",
+          "title": "商业合作与品牌联名",
+          "summary": "能评估合作品牌的调性契合度与权益分配，判断联名是否稀释自身识别，说明合作条款的关键风险点。",
+          "importance": 1,
+          "difficulty": 2,
+          "weight": 3.4,
+          "minutes": 60,
+          "prereqs": [
+            "衍生品开发与品类选择"
+          ]
+        },
+        {
+          "chapter": "第5章 授权与商业化",
+          "title": "IP资产的长期维护",
+          "summary": "能建立形象规范、版权登记与内容档案，判断资产在团队更替后能否延续，说明缺乏规范造成的风格崩坏。",
+          "importance": 2,
+          "difficulty": 1,
+          "weight": 4.8,
+          "minutes": 25,
+          "prereqs": [
+            "衍生品开发与品类选择"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "艺术创新与竞赛实践",
+      "points": [
+        {
+          "chapter": "第1章 选题与赛事研判",
+          "title": "赛事类型与评审偏好",
+          "summary": "能区分学科竞赛与行业赛事的评审侧重，判断作品应突出的能力维度，说明选题与赛道错配的后果。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5.3,
+          "minutes": 45,
+          "prereqs": []
+        },
+        {
+          "chapter": "第1章 选题与赛事研判",
+          "title": "赛事规则与提交要求",
+          "summary": "能逐条核对尺寸、格式与截止时间等硬性要求，判断哪些条件影响方案设计，说明违规被取消资格的风险。",
+          "importance": 2,
+          "difficulty": 1,
+          "weight": 4.5,
+          "minutes": 25,
+          "prereqs": [
+            "赛事类型与评审偏好"
+          ]
+        },
+        {
+          "chapter": "第1章 选题与赛事研判",
+          "title": "选题方向与个人优势匹配",
+          "summary": "能结合自身技能与资源选择可完成的选题，判断选题规模是否超出制作能力，说明贪大求全导致的半成品。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 10.8,
+          "minutes": 70,
+          "prereqs": [
+            "赛事类型与评审偏好"
+          ]
+        },
+        {
+          "chapter": "第2章 作品构思与结构",
+          "title": "创意概念与主题表达",
+          "summary": "能把个人关注转化为可被理解的主题，判断表达是否停留在口号层面，说明概念与形式脱节的表现。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5.3,
+          "minutes": 50,
+          "prereqs": [
+            "选题方向与个人优势匹配"
+          ]
+        },
+        {
+          "chapter": "第2章 作品构思与结构",
+          "title": "作品结构与叙事线索",
+          "summary": "能安排作品的起承转合与信息暴露顺序，判断观众能否在有限时间内抓住重点，说明信息过载的干扰。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 8.5,
+          "minutes": 55,
+          "prereqs": [
+            "创意概念与主题表达"
+          ]
+        },
+        {
+          "chapter": "第2章 作品构思与结构",
+          "title": "材料工艺与制作可行性",
+          "summary": "能评估材料、设备与工期的可行性并留出余量，判断关键工序的失败风险，说明低估工期的连锁影响。",
+          "importance": 2,
+          "difficulty": 3,
+          "weight": 6.7,
+          "minutes": 80,
+          "prereqs": [
+            "作品结构与叙事线索"
+          ]
+        },
+        {
+          "chapter": "第3章 制作与团队协作",
+          "title": "制作流程与节点把控",
+          "summary": "能把制作拆成阶段并设定检查节点，判断进度偏差出现的位置，说明缺乏节点导致的末期赶工。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 8.5,
+          "minutes": 60,
+          "prereqs": [
+            "材料工艺与制作可行性"
+          ]
+        },
+        {
+          "chapter": "第3章 制作与团队协作",
+          "title": "团队分工与协作机制",
+          "summary": "能按能力分配任务并约定交付格式与时间，判断接口不一致造成的返工，说明沟通频次对效率的影响。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5.3,
+          "minutes": 45,
+          "prereqs": [
+            "制作流程与节点把控"
+          ]
+        },
+        {
+          "chapter": "第3章 制作与团队协作",
+          "title": "版本管理与素材归档",
+          "summary": "能对文件版本编号并集中归档素材，判断交付时能否快速定位最终版，说明版本混乱导致的误交。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 2.7,
+          "minutes": 30,
+          "prereqs": [
+            "团队分工与协作机制"
+          ]
+        },
+        {
+          "chapter": "第4章 展示与答辩",
+          "title": "展板与作品集编排",
+          "summary": "能按评审阅读顺序组织展板信息与图版比例，判断核心创意是否在前三秒被看到，说明文字过多的稀释。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 8.5,
+          "minutes": 50,
+          "prereqs": [
+            "版本管理与素材归档"
+          ]
+        },
+        {
+          "chapter": "第4章 展示与答辩",
+          "title": "实物展示与现场布置",
+          "summary": "能根据场地光线与动线布置作品并检查安全，判断观众能否顺利观看与互动，说明布置疏漏造成的损伤。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5.3,
+          "minutes": 55,
+          "prereqs": [
+            "展板与作品集编排"
+          ]
+        },
+        {
+          "chapter": "第4章 展示与答辩",
+          "title": "答辩陈述与问题回应",
+          "summary": "能组织限时陈述并预判评委追问，判断回答是否回到设计依据，说明临场辩解代替论证的失分点。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 10.7,
+          "minutes": 95,
+          "prereqs": [
+            "展板与作品集编排"
+          ]
+        },
+        {
+          "chapter": "第5章 复盘与成果转化",
+          "title": "评审意见的整理与分析",
+          "summary": "能归类评委意见并区分共性问题和个别偏好，判断哪些意见需要修改，说明逐条照改造成的方向摇摆。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5.3,
+          "minutes": 60,
+          "prereqs": [
+            "答辩陈述与问题回应"
+          ]
+        },
+        {
+          "chapter": "第5章 复盘与成果转化",
+          "title": "作品迭代与再投稿策略",
+          "summary": "能根据反馈确定修改幅度并选择后续赛事，判断投入产出是否合理，说明同一作品反复投稿的收益递减。",
+          "importance": 2,
+          "difficulty": 3,
+          "weight": 6.7,
+          "minutes": 110,
+          "prereqs": [
+            "评审意见的整理与分析"
+          ]
+        },
+        {
+          "chapter": "第5章 复盘与成果转化",
+          "title": "竞赛成果的作品集转化",
+          "summary": "能把参赛作品整理成作品集条目并说明个人贡献，判断呈现是否突出思考过程，说明只放效果图的不足。",
+          "importance": 1,
+          "difficulty": 2,
+          "weight": 3.2,
+          "minutes": 45,
+          "prereqs": [
+            "作品迭代与再投稿策略"
+          ]
+        },
+        {
+          "chapter": "第5章 复盘与成果转化",
+          "title": "创新能力的持续训练",
+          "summary": "能建立日常观察、速写与拆解练习的固定习惯，判断训练是否针对薄弱环节，说明只做完整项目带来的局限。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 2.7,
+          "minutes": 35,
+          "prereqs": [
+            "竞赛成果的作品集转化"
+          ]
+        }
+      ]
+    }
+  ]
+}

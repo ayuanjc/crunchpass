@@ -1,0 +1,943 @@
+{
+  "college": "生命科学学院",
+  "major": "药物制剂",
+  "batch": 1,
+  "courses": [
+    {
+      "name": "有机化学",
+      "points": [
+        {
+          "chapter": "第1章 有机化合物的结构与性质",
+          "title": "共价键的杂化轨道与键参数",
+          "summary": "能写出碳的三种杂化方式并说明其空间取向，会依据键长、键角与极性判断简单分子的构型与反应活性。",
+          "importance": 2,
+          "difficulty": 1,
+          "weight": 4.5,
+          "minutes": 30,
+          "prereqs": []
+        },
+        {
+          "chapter": "第1章 有机化合物的结构与性质",
+          "title": "官能团识别与反应类型归类",
+          "summary": "能按官能团把常见有机物归类并写出其通式，判断该化合物可发生取代、加成、消除还是氧化还原反应。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 3.6,
+          "minutes": 30,
+          "prereqs": []
+        },
+        {
+          "chapter": "第2章 烷烃与环烷烃",
+          "title": "烷烃构象与纽曼投影式分析",
+          "summary": "会画乙烷与丁烷的纽曼投影式并标出二面角，比较交叉式与重叠式的能量高低，说明大基团的空间位阻。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 4.1,
+          "minutes": 65,
+          "prereqs": [
+            "共价键的杂化轨道与键参数"
+          ]
+        },
+        {
+          "chapter": "第2章 烷烃与环烷烃",
+          "title": "自由基取代反应机理与活性",
+          "summary": "能写出甲烷氯代的三步机理，比较卤素与不同位置氢原子的活性并解释产物比例差异，说明链引发与链终止的判断依据。",
+          "importance": 2,
+          "difficulty": 3,
+          "weight": 5,
+          "minutes": 85,
+          "prereqs": [
+            "烷烃构象与纽曼投影式分析"
+          ]
+        },
+        {
+          "chapter": "第3章 烯烃与炔烃",
+          "title": "烯烃亲电加成与马氏规则",
+          "summary": "会判断不对称烯烃加成的主要产物，说明碳正离子稳定性与重排对加成取向的影响，并判断产物是否外消旋。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 6.4,
+          "minutes": 70,
+          "prereqs": [
+            "共价键的杂化轨道与键参数"
+          ]
+        },
+        {
+          "chapter": "第3章 烯烃与炔烃",
+          "title": "炔烃加成与端基炔氢的酸性",
+          "summary": "能说明炔烃加成的选择性并比较与烯烃加成的差别，判断端基炔与银氨、亚铜氨试剂生成沉淀的现象。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 3.6,
+          "minutes": 35,
+          "prereqs": [
+            "烯烃亲电加成与马氏规则"
+          ]
+        },
+        {
+          "chapter": "第3章 烯烃与炔烃",
+          "title": "共轭二烯的1,4-加成判断",
+          "summary": "会比较1,2-加成与1,4-加成的产物，说明温度对动力学控制与热力学控制产物的影响，判断低温与高温下的主产物。",
+          "importance": 1,
+          "difficulty": 3,
+          "weight": 4.1,
+          "minutes": 80,
+          "prereqs": [
+            "烯烃亲电加成与马氏规则"
+          ]
+        },
+        {
+          "chapter": "第4章 芳香烃",
+          "title": "芳烃亲电取代与定位效应",
+          "summary": "能判断取代基属邻对位还是间位定位，推断多取代苯进一步亲电取代的主要产物，说明定位规律在合成路线中的应用。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 6.4,
+          "minutes": 70,
+          "prereqs": [
+            "烯烃亲电加成与马氏规则"
+          ]
+        },
+        {
+          "chapter": "第4章 芳香烃",
+          "title": "休克尔规则与芳香性判别",
+          "summary": "会用4n+2规则判断环状共轭体系的芳香性，说明杂环与环状离子芳香性的差别，会判断环丙烯正离子的稳定性。",
+          "importance": 2,
+          "difficulty": 3,
+          "weight": 5.5,
+          "minutes": 95,
+          "prereqs": [
+            "芳烃亲电取代与定位效应"
+          ]
+        },
+        {
+          "chapter": "第5章 卤代烃",
+          "title": "卤代烃SN1与SN2机理辨析",
+          "summary": "会比较两种亲核取代机理的速率方程、立体化学与底物要求，判断给定反应走哪条路径，说明溶剂极性的影响。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 7.3,
+          "minutes": 95,
+          "prereqs": [
+            "烷烃构象与纽曼投影式分析"
+          ]
+        },
+        {
+          "chapter": "第5章 卤代烃",
+          "title": "消除反应取向与扎伊采夫规则",
+          "summary": "会判断卤代烃消除的主产物，说明碱性、温度与位阻对取代和消除竞争的影响，并区分E1与E2机理。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 4.5,
+          "minutes": 60,
+          "prereqs": [
+            "卤代烃SN1与SN2机理辨析"
+          ]
+        },
+        {
+          "chapter": "第6章 醇、酚、醚",
+          "title": "醇的脱水、氧化与酸性比较",
+          "summary": "能写出醇的分子内脱水与氧化产物，比较不同结构醇的酸性及与金属钠反应的现象，说明卢卡斯试剂的鉴别现象。",
+          "importance": 2,
+          "difficulty": 1,
+          "weight": 4.5,
+          "minutes": 40,
+          "prereqs": [
+            "烯烃亲电加成与马氏规则"
+          ]
+        },
+        {
+          "chapter": "第6章 醇、酚、醚",
+          "title": "酚的酸性与环上取代活性",
+          "summary": "会解释酚的酸性来源与取代基影响，判断酚与溴水、三氯化铁显色或沉淀的现象，说明酚与醇在酸性上的差别。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 3.6,
+          "minutes": 25,
+          "prereqs": [
+            "醇的脱水、氧化与酸性比较"
+          ]
+        },
+        {
+          "chapter": "第7章 醛、酮、醌",
+          "title": "醛酮亲核加成与羰基活性",
+          "summary": "会比较醛与酮羰基的活性顺序，判断与醇、氨衍生物的加成及与托伦试剂的银镜现象，说明位阻对加成的影响。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 6.4,
+          "minutes": 100,
+          "prereqs": [
+            "烯烃亲电加成与马氏规则"
+          ]
+        },
+        {
+          "chapter": "第7章 醛、酮、醌",
+          "title": "羟醛缩合与碘仿反应判别",
+          "summary": "能写出含α氢醛酮的缩合产物，判断哪些结构可发生碘仿反应并说明黄色沉淀现象，会判断交叉缩合的主产物。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5,
+          "minutes": 65,
+          "prereqs": [
+            "醛酮亲核加成与羰基活性"
+          ]
+        },
+        {
+          "chapter": "第8章 羧酸及其衍生物",
+          "title": "羧酸酸性强弱的影响因素",
+          "summary": "会按诱导效应与共轭效应比较取代羧酸的酸性，判断其与碳酸氢钠反应放出气体的现象，说明二元羧酸受热产物。",
+          "importance": 2,
+          "difficulty": 1,
+          "weight": 4.1,
+          "minutes": 30,
+          "prereqs": [
+            "共价键的杂化轨道与键参数"
+          ]
+        },
+        {
+          "chapter": "第8章 羧酸及其衍生物",
+          "title": "羧酸衍生物的亲核酰基取代",
+          "summary": "能比较酰卤、酸酐、酯与酰胺的水解活性，写出氨解、醇解的主要产物与反应条件，说明酯化反应的可逆控制。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 5.5,
+          "minutes": 70,
+          "prereqs": [
+            "羧酸酸性强弱的影响因素"
+          ]
+        },
+        {
+          "chapter": "第9章 含氮有机化合物",
+          "title": "胺的碱性与重氮化反应",
+          "summary": "会比较脂肪胺与芳香胺的碱性，写出重氮盐的制备过程及其偶合产物的颜色变化，说明芳香胺的乙酰化保护。",
+          "importance": 2,
+          "difficulty": 1,
+          "weight": 4.5,
+          "minutes": 40,
+          "prereqs": [
+            "共价键的杂化轨道与键参数"
+          ]
+        },
+        {
+          "chapter": "第10章 立体化学与波谱解析",
+          "title": "手性碳构型与R/S标记",
+          "summary": "会找手性碳并判断分子有无对称面，按次序规则标记R或S构型并区分对映体与非对映体，判断分子的旋光性。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 5.5,
+          "minutes": 65,
+          "prereqs": [
+            "共价键的杂化轨道与键参数"
+          ]
+        },
+        {
+          "chapter": "第10章 立体化学与波谱解析",
+          "title": "红外与核磁谱图官能团判读",
+          "summary": "能依据特征吸收峰位置与化学位移、积分面积推断官能团种类并归属各类氢原子，结合不饱和度推断苯环存在。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 5.9,
+          "minutes": 70,
+          "prereqs": [
+            "手性碳构型与R/S标记"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "药剂学",
+      "points": [
+        {
+          "chapter": "第1章 绪论与剂型分类",
+          "title": "剂型的分类与选择依据",
+          "summary": "能按给药途径与分散系统给剂型分类，说明选择剂型时对药物性质与临床要求的考虑，并说出新剂型开发的基本流程。",
+          "importance": 2,
+          "difficulty": 1,
+          "weight": 3.8,
+          "minutes": 30,
+          "prereqs": []
+        },
+        {
+          "chapter": "第1章 绪论与剂型分类",
+          "title": "药典与药品质量标准的内容",
+          "summary": "能说出药典的组成与常见质量项，判断性状、鉴别、检查、含量测定各项分别起什么作用及结果如何判定。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 2.8,
+          "minutes": 30,
+          "prereqs": []
+        },
+        {
+          "chapter": "第2章 液体制剂",
+          "title": "液体制剂的溶剂与附加剂",
+          "summary": "会按溶解性能与介电常数选择溶剂，说明助悬、防腐、矫味等附加剂的作用与加入先后顺序。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 4.7,
+          "minutes": 65,
+          "prereqs": [
+            "剂型的分类与选择依据"
+          ]
+        },
+        {
+          "chapter": "第2章 液体制剂",
+          "title": "溶液剂的制备与质量检查",
+          "summary": "能按溶解、过滤、定容的步骤配制溶液剂，判断外观、酸碱度与装量是否合格，说明滤材选择与初滤液弃去的理由。",
+          "importance": 2,
+          "difficulty": 1,
+          "weight": 4.7,
+          "minutes": 30,
+          "prereqs": [
+            "液体制剂的溶剂与附加剂"
+          ]
+        },
+        {
+          "chapter": "第3章 表面活性剂与乳化",
+          "title": "表面活性剂性质与HLB值",
+          "summary": "能判断表面活性剂的类型与HLB的适用范围，说明增溶、润湿与起泡现象的成因，并区分增溶与助溶。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 5.7,
+          "minutes": 70,
+          "prereqs": []
+        },
+        {
+          "chapter": "第3章 表面活性剂与乳化",
+          "title": "乳剂类型判断与稳定性",
+          "summary": "会用稀释法与染色法判断乳剂类型，识别分层、絮凝、转相与破乳现象并说明原因，判断乳化剂的选择是否合适。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 5.7,
+          "minutes": 105,
+          "prereqs": [
+            "表面活性剂性质与HLB值"
+          ]
+        },
+        {
+          "chapter": "第4章 灭菌制剂与无菌制剂",
+          "title": "热压灭菌的条件与验证",
+          "summary": "能说明灭菌温度、时间与压力的对应关系，判断灭菌是否合格并分析影响效果的因素，说明F0值与生物指示剂的意义。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 5.7,
+          "minutes": 65,
+          "prereqs": []
+        },
+        {
+          "chapter": "第4章 灭菌制剂与无菌制剂",
+          "title": "注射剂的处方组成与制备",
+          "summary": "会按处方配制注射剂，说明溶剂与附加剂的作用及滤过、灌封、灭菌的操作顺序，判断热原的可能来源与去除方法。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 5.7,
+          "minutes": 70,
+          "prereqs": [
+            "热压灭菌的条件与验证"
+          ]
+        },
+        {
+          "chapter": "第4章 灭菌制剂与无菌制剂",
+          "title": "输液与滴眼剂的质量要求",
+          "summary": "能判断输液与滴眼剂在渗透压、酸碱度、可见异物与无菌方面的要求与检查方法，说明等渗与等张的差别。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 4.7,
+          "minutes": 65,
+          "prereqs": [
+            "注射剂的处方组成与制备"
+          ]
+        },
+        {
+          "chapter": "第5章 固体制剂",
+          "title": "片剂的常用辅料与作用",
+          "summary": "能按稀释、黏合、崩解、润滑的用途选择辅料，判断辅料对成型与溶出的影响，说明崩解剂加入方法的差别。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 5.7,
+          "minutes": 65,
+          "prereqs": []
+        },
+        {
+          "chapter": "第5章 固体制剂",
+          "title": "湿法制粒压片的工艺流程",
+          "summary": "能按配料、制软材、制粒、干燥、整粒、压片的顺序操作，判断颗粒质量与片重差异，说明制粒终点与含水量控制。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 6.4,
+          "minutes": 100,
+          "prereqs": [
+            "片剂的常用辅料与作用"
+          ]
+        },
+        {
+          "chapter": "第5章 固体制剂",
+          "title": "片剂的质量检查项目",
+          "summary": "会测定硬度、崩解时限、脆碎度与溶出度，判断结果是否符合片剂通则的要求，说明溶出度测定条件的选择。",
+          "importance": 2,
+          "difficulty": 1,
+          "weight": 5.7,
+          "minutes": 40,
+          "prereqs": [
+            "湿法制粒压片的工艺流程"
+          ]
+        },
+        {
+          "chapter": "第5章 固体制剂",
+          "title": "胶囊剂与颗粒剂的特点",
+          "summary": "能比较硬胶囊、软胶囊与颗粒剂在制备与贮存上的要求，判断吸湿、粘连等问题的原因，说明不宜充填胶囊的药物类型。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 3.8,
+          "minutes": 25,
+          "prereqs": [
+            "片剂的常用辅料与作用"
+          ]
+        },
+        {
+          "chapter": "第6章 半固体制剂与栓剂",
+          "title": "软膏剂基质的选择与制备",
+          "summary": "会按油脂性、乳剂型与水溶性分类选择基质，用研和法与熔和法制备并判断稠度与涂展性是否合格。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 4.7,
+          "minutes": 60,
+          "prereqs": [
+            "液体制剂的溶剂与附加剂"
+          ]
+        },
+        {
+          "chapter": "第6章 半固体制剂与栓剂",
+          "title": "栓剂的基质与置换价计算",
+          "summary": "能用置换价计算药物置换基质的用量，按热熔法制备并判断融变时限是否合格，说明置换价的测定步骤。",
+          "importance": 2,
+          "difficulty": 3,
+          "weight": 4.7,
+          "minutes": 95,
+          "prereqs": [
+            "软膏剂基质的选择与制备"
+          ]
+        },
+        {
+          "chapter": "第7章 气雾剂与粉雾剂",
+          "title": "气雾剂的组成与抛射剂",
+          "summary": "能说出耐压容器、阀门、药物与抛射剂各自的作用，判断雾滴大小与泄漏问题的成因，说明阀门与容器的检查项目。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 2.8,
+          "minutes": 25,
+          "prereqs": []
+        },
+        {
+          "chapter": "第8章 药物制剂的稳定性",
+          "title": "制剂稳定性的影响因素与试验",
+          "summary": "会设计影响因素试验、加速试验与长期试验，判断温度、湿度、光照对降解产物的影响，说明有效期的确定方法。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 5.7,
+          "minutes": 100,
+          "prereqs": []
+        },
+        {
+          "chapter": "第8章 药物制剂的稳定性",
+          "title": "提高药物制剂稳定性的措施",
+          "summary": "能按处方与工艺两方面提出稳定化措施，判断包合、微囊化与抗氧剂的适用场合，说明络合剂与抗氧剂的配伍。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 4.7,
+          "minutes": 65,
+          "prereqs": [
+            "制剂稳定性的影响因素与试验"
+          ]
+        },
+        {
+          "chapter": "第9章 缓控释与靶向制剂",
+          "title": "缓控释制剂的释药原理",
+          "summary": "能区分骨架型、膜控型与渗透泵型的释药过程，判断释药曲线是否符合设计目标，并判别零级与一级释药特征。",
+          "importance": 2,
+          "difficulty": 3,
+          "weight": 5.7,
+          "minutes": 85,
+          "prereqs": [
+            "湿法制粒压片的工艺流程"
+          ]
+        },
+        {
+          "chapter": "第9章 缓控释与靶向制剂",
+          "title": "靶向制剂的类型与载体",
+          "summary": "能说明被动、主动与物理化学靶向的区别，判断脂质体、微球等载体的适用场合，说明靶向效率的评价指标。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 2.8,
+          "minutes": 30,
+          "prereqs": [
+            "缓控释制剂的释药原理"
+          ]
+        },
+        {
+          "chapter": "第10章 药物制剂的配伍变化",
+          "title": "药物制剂的配伍变化",
+          "summary": "能判断物理、化学与药理配伍变化的表现现象，说明输液配伍时的处理原则与顺序，并说出配伍禁忌的检索方法。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 3.8,
+          "minutes": 65,
+          "prereqs": [
+            "制剂稳定性的影响因素与试验"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "工业制剂学",
+      "points": [
+        {
+          "chapter": "第1章 制剂生产与GMP管理",
+          "title": "GMP对生产区划分与人流物流的要求",
+          "summary": "能按洁净级别划分生产区，判断人流与物流走向是否交叉，说明防止污染与交叉污染的具体措施。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 7,
+          "minutes": 65,
+          "prereqs": []
+        },
+        {
+          "chapter": "第1章 制剂生产与GMP管理",
+          "title": "批号、批记录与偏差处理流程",
+          "summary": "会按生产指令核对批号与物料，判断批记录填写是否完整可追溯，说明偏差上报与处理的先后顺序。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 5,
+          "minutes": 30,
+          "prereqs": []
+        },
+        {
+          "chapter": "第2章 制药用水与洁净技术",
+          "title": "制药用水的制备与质量监控",
+          "summary": "能按预处理、脱盐、蒸馏或超滤的顺序制备制药用水，判断电导率与微生物限度是否合格，说明管路循环的要求。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 6,
+          "minutes": 70,
+          "prereqs": [
+            "GMP对生产区划分与人流物流的要求"
+          ]
+        },
+        {
+          "chapter": "第2章 制药用水与洁净技术",
+          "title": "洁净区级别与悬浮粒子监测",
+          "summary": "会按洁净级别布置采样点与确定采样量，判断悬浮粒子与沉降菌结果是否超限并说明超标时的处理办法。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 6,
+          "minutes": 55,
+          "prereqs": [
+            "制药用水的制备与质量监控"
+          ]
+        },
+        {
+          "chapter": "第3章 粉碎、筛分与混合",
+          "title": "粉碎与筛分的操作要点",
+          "summary": "能按物料性质选择粉碎方式与筛网，判断粒度分布与过筛效率，说明粉尘与热敏物料在粉碎中的控制办法。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 4,
+          "minutes": 30,
+          "prereqs": []
+        },
+        {
+          "chapter": "第3章 粉碎、筛分与混合",
+          "title": "混合均匀度的影响因素判断",
+          "summary": "会按等量递加法混合，判断粒度、密度与混合时间对均匀度的影响并取样验证，说明混合终点的判断方法。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5,
+          "minutes": 65,
+          "prereqs": [
+            "粉碎与筛分的操作要点"
+          ]
+        },
+        {
+          "chapter": "第4章 制粒与压片",
+          "title": "湿法制粒的软材判断与操作",
+          "summary": "能按握之成团、轻压即散判断软材干湿，控制加浆量与搅拌时间，判断颗粒成型情况与细粉比例是否合适。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 7,
+          "minutes": 95,
+          "prereqs": [
+            "混合均匀度的影响因素判断"
+          ]
+        },
+        {
+          "chapter": "第4章 制粒与压片",
+          "title": "压片操作与片重差异调整",
+          "summary": "会调试片重与压力，判断松片、粘冲、裂片的现象并调整处方或工艺参数，说明冲头与冲模磨损的判别。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 7,
+          "minutes": 100,
+          "prereqs": [
+            "湿法制粒的软材判断与操作"
+          ]
+        },
+        {
+          "chapter": "第4章 制粒与压片",
+          "title": "片剂硬度与崩解的现场判断",
+          "summary": "会抽样测硬度与崩解时限，判断结果是否合格并分析硬度与崩解呈相反变化的原因，说明崩解迟缓的处方因素。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5,
+          "minutes": 65,
+          "prereqs": [
+            "压片操作与片重差异调整"
+          ]
+        },
+        {
+          "chapter": "第5章 包衣与包装",
+          "title": "薄膜包衣的喷雾操作控制",
+          "summary": "能按预热、喷雾、干燥、固化的顺序操作，判断雾化压力与进风温度对衣膜质量的影响，说明增重与膜厚的关系。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 6,
+          "minutes": 55,
+          "prereqs": [
+            "片剂硬度与崩解的现场判断"
+          ]
+        },
+        {
+          "chapter": "第5章 包衣与包装",
+          "title": "包衣常见缺陷的识别与处理",
+          "summary": "会判断起泡、皱皮、色斑与片面磨损的成因，从处方与操作两方面提出处理办法，并说明粘锅与架桥现象。",
+          "importance": 2,
+          "difficulty": 3,
+          "weight": 5,
+          "minutes": 90,
+          "prereqs": [
+            "薄膜包衣的喷雾操作控制"
+          ]
+        },
+        {
+          "chapter": "第5章 包衣与包装",
+          "title": "铝塑包装的密封性检查",
+          "summary": "能按成型、充填、热封的顺序操作，判断热封温度与压力是否合适并用负压法检漏，说明包装材料的阻隔要求。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 4,
+          "minutes": 35,
+          "prereqs": []
+        },
+        {
+          "chapter": "第6章 胶囊剂与颗粒剂生产",
+          "title": "硬胶囊充填的操作与装量控制",
+          "summary": "能按空胶囊选择、药物充填、套合、抛光的顺序操作，判断装量差异与锁口是否合格，说明粉末流动性的影响。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5,
+          "minutes": 55,
+          "prereqs": [
+            "湿法制粒的软材判断与操作"
+          ]
+        },
+        {
+          "chapter": "第6章 胶囊剂与颗粒剂生产",
+          "title": "颗粒剂干燥与整粒的工艺控制",
+          "summary": "会设定干燥温度与时间，判断含水量是否合格，按整粒筛网控制粒度并处理细粉，说明含水量对压片的影响。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5,
+          "minutes": 60,
+          "prereqs": [
+            "湿法制粒的软材判断与操作"
+          ]
+        },
+        {
+          "chapter": "第7章 注射剂生产与灭菌",
+          "title": "注射剂配液与滤过操作",
+          "summary": "能按浓配、稀配、脱炭、滤过的顺序操作，判断可见异物与澄明度是否合格，说明配液罐清洗与灭菌要求。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 7,
+          "minutes": 105,
+          "prereqs": [
+            "制药用水的制备与质量监控"
+          ]
+        },
+        {
+          "chapter": "第7章 注射剂生产与灭菌",
+          "title": "灭菌柜装载与灭菌效果确认",
+          "summary": "会按装载方式摆放物品，判断灭菌温度、时间与指示剂结果，说明不合格时的处理办法与湿热干热的适用对象。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 6,
+          "minutes": 95,
+          "prereqs": [
+            "注射剂配液与滤过操作"
+          ]
+        },
+        {
+          "chapter": "第8章 生产验证与质量控制",
+          "title": "工艺验证的三批数据判断",
+          "summary": "能按验证方案判断连续三批的关键参数与质量数据是否稳定，说明偏差处理与再验证的触发条件。",
+          "importance": 2,
+          "difficulty": 3,
+          "weight": 6,
+          "minutes": 90,
+          "prereqs": [
+            "灭菌柜装载与灭菌效果确认"
+          ]
+        },
+        {
+          "chapter": "第8章 生产验证与质量控制",
+          "title": "中间产品与成品取样检验流程",
+          "summary": "会按取样规则取中间产品与成品，判断检验项目是否齐全并说明不合格品的处置流程与取样量的确定依据。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 4,
+          "minutes": 35,
+          "prereqs": [
+            "批号、批记录与偏差处理流程"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "生物化学与分子生物学",
+      "points": [
+        {
+          "chapter": "第1章 蛋白质的结构与功能",
+          "title": "蛋白质的一级结构与高级结构",
+          "summary": "能说明氨基酸序列如何决定二级、三级与四级结构，判断肽键、氢键与二硫键的作用位置及结构稳定因素。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 5.4,
+          "minutes": 65,
+          "prereqs": []
+        },
+        {
+          "chapter": "第1章 蛋白质的结构与功能",
+          "title": "蛋白质变性的现象与复性条件",
+          "summary": "会判断加热、强酸碱与重金属引起的变性现象，说明变性后溶解度、黏度与活性的变化及复性所需条件。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 4.5,
+          "minutes": 30,
+          "prereqs": [
+            "蛋白质的一级结构与高级结构"
+          ]
+        },
+        {
+          "chapter": "第1章 蛋白质的结构与功能",
+          "title": "蛋白质分离纯化的方法选择",
+          "summary": "能按分子大小、电荷与亲和力选择沉淀、层析与电泳方法，判断纯化效果与回收率，说明盐析与透析的操作顺序。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 4.5,
+          "minutes": 35,
+          "prereqs": [
+            "蛋白质的一级结构与高级结构"
+          ]
+        },
+        {
+          "chapter": "第2章 核酸的结构与功能",
+          "title": "DNA双螺旋结构与碱基配对",
+          "summary": "能说明双螺旋的骨架与碱基配对规则，判断变性、复性与分子杂交的发生条件，说明解链温度与碱基组成的关系。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 5.4,
+          "minutes": 65,
+          "prereqs": []
+        },
+        {
+          "chapter": "第2章 核酸的结构与功能",
+          "title": "RNA的种类与功能分工",
+          "summary": "会区分信使RNA、转运RNA与核糖体RNA在信息传递与翻译中的作用，判断各类RNA的加工特点与细胞内分布。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 3.6,
+          "minutes": 30,
+          "prereqs": [
+            "DNA双螺旋结构与碱基配对"
+          ]
+        },
+        {
+          "chapter": "第3章 酶与酶促反应",
+          "title": "酶的催化特点与活性中心",
+          "summary": "能说明酶的高效性与专一性来源，判断活性中心必需基团与辅酶在催化中的作用方式，区分必需基团与辅因子。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5.4,
+          "minutes": 65,
+          "prereqs": [
+            "蛋白质的一级结构与高级结构"
+          ]
+        },
+        {
+          "chapter": "第3章 酶与酶促反应",
+          "title": "米氏常数与抑制作用判断",
+          "summary": "会用米氏方程判断最大反应速度与米氏常数的变化，区分竞争性、非竞争性与反竞争性抑制，并判读双倒数图。",
+          "importance": 2,
+          "difficulty": 3,
+          "weight": 5.4,
+          "minutes": 85,
+          "prereqs": [
+            "酶的催化特点与活性中心"
+          ]
+        },
+        {
+          "chapter": "第4章 糖代谢",
+          "title": "糖酵解途径的关键步骤",
+          "summary": "能写出糖酵解的三个限速反应及其催化酶，判断底物水平磷酸化与还原当量生成的位置及无氧下的去向。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 6.4,
+          "minutes": 70,
+          "prereqs": [
+            "酶的催化特点与活性中心"
+          ]
+        },
+        {
+          "chapter": "第4章 糖代谢",
+          "title": "三羧酸循环的产物与能量计算",
+          "summary": "会按一轮循环判断二氧化碳、还原当量与高能磷酸化合物的生成量，说明循环的调节位点与呼吸链的偶联关系。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 6.3,
+          "minutes": 105,
+          "prereqs": [
+            "糖酵解途径的关键步骤"
+          ]
+        },
+        {
+          "chapter": "第4章 糖代谢",
+          "title": "糖异生与糖原代谢的调节",
+          "summary": "能指出糖异生的四个关键酶与绕过能障的步骤，判断血糖调节激素的作用方向及与糖酵解的相互调节。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 4.5,
+          "minutes": 55,
+          "prereqs": [
+            "糖酵解途径的关键步骤"
+          ]
+        },
+        {
+          "chapter": "第5章 脂类代谢",
+          "title": "脂肪酸β氧化的过程与能量",
+          "summary": "会按活化、转运、脱氢、水化、硫解的顺序推算能量收支，判断肉碱转运的意义及不饱和脂肪酸的额外步骤。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 5.4,
+          "minutes": 100,
+          "prereqs": []
+        },
+        {
+          "chapter": "第5章 脂类代谢",
+          "title": "酮体生成与利用的生理意义",
+          "summary": "能说明酮体在肝内生成而肝外利用的原因，判断饥饿与糖代谢障碍时酮体的变化及酮血症与酸中毒的成因。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 4.5,
+          "minutes": 65,
+          "prereqs": [
+            "脂肪酸β氧化的过程与能量"
+          ]
+        },
+        {
+          "chapter": "第6章 生物氧化与能量代谢",
+          "title": "氧化磷酸化与ATP生成机制",
+          "summary": "会按呼吸链顺序判断电子传递方向与质子泵出部位，说明化学渗透学说的要点及电子传递与磷酸化的偶联。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 6.3,
+          "minutes": 95,
+          "prereqs": [
+            "脂肪酸β氧化的过程与能量"
+          ]
+        },
+        {
+          "chapter": "第6章 生物氧化与能量代谢",
+          "title": "呼吸链抑制剂与解偶联剂作用点",
+          "summary": "能判断各类抑制剂阻断的传递环节，区分解偶联与抑制对耗氧量和ATP生成的不同影响及典型代表物质。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 4.5,
+          "minutes": 60,
+          "prereqs": [
+            "氧化磷酸化与ATP生成机制"
+          ]
+        },
+        {
+          "chapter": "第7章 氨基酸代谢",
+          "title": "氨基酸脱氨基与尿素循环",
+          "summary": "能说明转氨基与氧化脱氨基的联合过程，判断尿素循环的限速步骤与氨的运输形式，说明高血氨与肝功能的关系。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 4.5,
+          "minutes": 65,
+          "prereqs": [
+            "三羧酸循环的产物与能量计算"
+          ]
+        },
+        {
+          "chapter": "第7章 氨基酸代谢",
+          "title": "一碳单位代谢与核苷酸合成",
+          "summary": "会判断一碳单位的来源、载体与互变关系，说明其与嘌呤嘧啶合成及巨幼细胞贫血发生的联系。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 3.6,
+          "minutes": 25,
+          "prereqs": [
+            "氨基酸脱氨基与尿素循环"
+          ]
+        },
+        {
+          "chapter": "第8章 核酸与蛋白质的生物合成",
+          "title": "DNA复制的过程与保真机制",
+          "summary": "能按解旋、引发、延伸、连接的顺序说明复制，判断校对与错配修复对保真的作用，说明冈崎片段的生成与连接。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 6.3,
+          "minutes": 100,
+          "prereqs": [
+            "DNA双螺旋结构与碱基配对"
+          ]
+        },
+        {
+          "chapter": "第8章 核酸与蛋白质的生物合成",
+          "title": "转录与逆转录的基本过程",
+          "summary": "会区分模板、酶与产物的差异，判断启动子、终止子与转录后加工各自的作用，说明逆转录酶与端粒酶的异同。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 4.5,
+          "minutes": 65,
+          "prereqs": [
+            "DNA复制的过程与保真机制"
+          ]
+        },
+        {
+          "chapter": "第9章 基因表达调控",
+          "title": "操纵子模型与基因表达调控",
+          "summary": "能说明乳糖操纵子的诱导作用与葡萄糖效应，判断阻遏蛋白与分解代谢基因激活蛋白的结合条件及调控层次。",
+          "importance": 2,
+          "difficulty": 3,
+          "weight": 4.5,
+          "minutes": 85,
+          "prereqs": [
+            "转录与逆转录的基本过程"
+          ]
+        },
+        {
+          "chapter": "第10章 分子生物学常用技术",
+          "title": "PCR原理与引物设计要点",
+          "summary": "会按变性、退火、延伸的循环判断扩增产物，说明引物长度、退火温度与特异性对结果的影响及产物检测方法。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 4.5,
+          "minutes": 60,
+          "prereqs": [
+            "DNA复制的过程与保真机制"
+          ]
+        }
+      ]
+    }
+  ]
+}

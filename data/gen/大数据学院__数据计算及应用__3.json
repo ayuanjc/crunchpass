@@ -1,0 +1,806 @@
+{
+  "college": "大数据学院",
+  "major": "数据计算及应用",
+  "batch": 3,
+  "courses": [
+    {
+      "name": "数值分析",
+      "points": [
+        {
+          "chapter": "第1章 误差与数值稳定性",
+          "title": "绝对误差与相对误差的传播",
+          "summary": "估计四则运算后的误差上界，判断相减相消导致的有效数字损失，并能写出完整步骤，并说明判断依据。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 5.6,
+          "minutes": 37,
+          "prereqs": []
+        },
+        {
+          "chapter": "第1章 误差与数值稳定性",
+          "title": "算法稳定性与病态问题辨识",
+          "summary": "区分问题病态与算法不稳定，指出改善数值稳定性的改写方式，并能写出完整步骤，并说明判断依据。",
+          "importance": 2,
+          "difficulty": 3,
+          "weight": 5.6,
+          "minutes": 67,
+          "prereqs": [
+            "绝对误差与相对误差的传播"
+          ]
+        },
+        {
+          "chapter": "第2章 插值与拟合",
+          "title": "拉格朗日插值与余项估计",
+          "summary": "构造插值多项式并写出余项，用余项估计给定点上的插值误差，并能写出完整步骤，并说明判断依据。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 6.6,
+          "minutes": 51,
+          "prereqs": []
+        },
+        {
+          "chapter": "第2章 插值与拟合",
+          "title": "牛顿插值与差商表计算",
+          "summary": "用差商表逐步构造牛顿插值式，说明新增节点时只需追加一项，并能写出完整步骤，并说明判断依据。",
+          "importance": 2,
+          "difficulty": 1,
+          "weight": 6.1,
+          "minutes": 39,
+          "prereqs": []
+        },
+        {
+          "chapter": "第2章 插值与拟合",
+          "title": "三次样条插值的边界条件",
+          "summary": "写出样条的三弯矩方程并代入边界条件，说明不同边界对曲线的影响，并能写出完整步骤，并说明判断依据。",
+          "importance": 2,
+          "difficulty": 3,
+          "weight": 5.6,
+          "minutes": 67,
+          "prereqs": [
+            "牛顿插值与差商表计算"
+          ]
+        },
+        {
+          "chapter": "第2章 插值与拟合",
+          "title": "最小二乘拟合与正规方程",
+          "summary": "由数据建立正规方程求拟合系数，解释残差平方和最小的几何含义，并能写出完整步骤，并说明判断依据。",
+          "importance": 2,
+          "difficulty": 1,
+          "weight": 6.1,
+          "minutes": 39,
+          "prereqs": []
+        },
+        {
+          "chapter": "第3章 数值积分与微分",
+          "title": "梯形公式与辛普森公式",
+          "summary": "用复合梯形与辛普森公式计算积分，比较代数精度与截断误差阶，并能写出完整步骤，并说明判断依据。",
+          "importance": 2,
+          "difficulty": 1,
+          "weight": 6.1,
+          "minutes": 39,
+          "prereqs": []
+        },
+        {
+          "chapter": "第3章 数值积分与微分",
+          "title": "龙贝格积分与自适应策略",
+          "summary": "由龙贝格外推表逐步加密分点，说明加速收敛的原理与停止准则，并能写出完整步骤，并说明判断依据。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5.6,
+          "minutes": 47,
+          "prereqs": [
+            "梯形公式与辛普森公式"
+          ]
+        },
+        {
+          "chapter": "第3章 数值积分与微分",
+          "title": "高斯型求积公式的构造",
+          "summary": "由正交多项式确定节点与权重，说明n点高斯公式的代数精度，并能写出完整步骤，并说明判断依据。",
+          "importance": 1,
+          "difficulty": 2,
+          "weight": 5,
+          "minutes": 45,
+          "prereqs": [
+            "龙贝格积分与自适应策略",
+            "最小二乘拟合与正规方程"
+          ]
+        },
+        {
+          "chapter": "第4章 线性方程组数值解法",
+          "title": "高斯消去法与列主元策略",
+          "summary": "按列主元消去求解方程组，说明不选主元导致舍入误差放大的原因，并能写出完整步骤，并说明判断依据。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 6.6,
+          "minutes": 51,
+          "prereqs": []
+        },
+        {
+          "chapter": "第4章 线性方程组数值解法",
+          "title": "矩阵分解与追赶法",
+          "summary": "作LU与Cholesky分解求解方程组，对三对角矩阵写出追赶法递推，并能写出完整步骤。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 6.1,
+          "minutes": 69,
+          "prereqs": [
+            "高斯消去法与列主元策略"
+          ]
+        },
+        {
+          "chapter": "第4章 线性方程组数值解法",
+          "title": "雅可比与高斯赛德尔迭代",
+          "summary": "写出迭代格式并判断收敛性，说明谱半径与收敛速度的关系，并能写出完整步骤，并说明判断依据。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 6.1,
+          "minutes": 69,
+          "prereqs": []
+        },
+        {
+          "chapter": "第5章 非线性方程求根",
+          "title": "二分法与不动点迭代",
+          "summary": "确定根的隔离区间，构造收敛的不动点迭代并估计达到精度所需步数，并能写出完整步骤，并说明判断依据。",
+          "importance": 2,
+          "difficulty": 1,
+          "weight": 6.1,
+          "minutes": 39,
+          "prereqs": []
+        },
+        {
+          "chapter": "第5章 非线性方程求根",
+          "title": "牛顿法与割线法收敛性",
+          "summary": "写出牛顿迭代式并分析收敛阶，指出初值选取导致发散的情形，并能写出完整步骤，并说明判断依据。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 6.6,
+          "minutes": 71,
+          "prereqs": [
+            "二分法与不动点迭代",
+            "矩阵分解与追赶法"
+          ]
+        },
+        {
+          "chapter": "第6章 常微分方程数值解",
+          "title": "欧拉法与改进欧拉法",
+          "summary": "用两种方法逐步求解初值问题，比较局部截断误差与整体精度，并能写出完整步骤，并说明判断依据。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 5.6,
+          "minutes": 37,
+          "prereqs": []
+        },
+        {
+          "chapter": "第6章 常微分方程数值解",
+          "title": "龙格库塔法与稳定性分析",
+          "summary": "写出四阶龙格库塔公式并实现一步计算，说明步长与稳定域的关系，并能写出完整步骤，并说明判断依据。",
+          "importance": 1,
+          "difficulty": 2,
+          "weight": 5.6,
+          "minutes": 47,
+          "prereqs": []
+        },
+        {
+          "chapter": "第7章 矩阵特征值计算",
+          "title": "幂法与反幂法求特征值",
+          "summary": "用幂法迭代求主特征值，说明加速措施与收敛速度受特征值比值影响，并能写出完整步骤，并说明判断依据。",
+          "importance": 1,
+          "difficulty": 2,
+          "weight": 5,
+          "minutes": 45,
+          "prereqs": [
+            "龙格库塔法与稳定性分析"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "数据结构与算法",
+      "points": [
+        {
+          "chapter": "第1章 绪论与复杂度分析",
+          "title": "时间复杂度与空间复杂度分析",
+          "summary": "对给定代码统计基本操作次数，写出最坏与平均复杂度并说明推导依据，并能写出完整步骤，并说明判断依据。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 5.8,
+          "minutes": 48,
+          "prereqs": []
+        },
+        {
+          "chapter": "第1章 绪论与复杂度分析",
+          "title": "抽象数据类型与存储结构",
+          "summary": "为给定问题定义抽象数据类型，选择顺序或链式存储并说明理由，并能写出完整步骤，并说明判断依据。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 4.3,
+          "minutes": 32,
+          "prereqs": [
+            "时间复杂度与空间复杂度分析"
+          ]
+        },
+        {
+          "chapter": "第2章 线性表",
+          "title": "顺序表插入删除的操作代价",
+          "summary": "实现顺序表插入删除，分析平均移动次数与表长之间的关系，并能写出完整步骤，并说明判断依据。",
+          "importance": 2,
+          "difficulty": 1,
+          "weight": 4.7,
+          "minutes": 34,
+          "prereqs": []
+        },
+        {
+          "chapter": "第2章 线性表",
+          "title": "单链表逆置与环检测",
+          "summary": "用三指针完成链表逆置，用快慢指针判断成环并定位入环点，并能写出完整步骤，并说明判断依据。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 5.2,
+          "minutes": 66,
+          "prereqs": []
+        },
+        {
+          "chapter": "第2章 线性表",
+          "title": "双链表与循环链表操作",
+          "summary": "在双链表上完成插入删除，说明循环链表判尾条件与头结点的作用，并能写出完整步骤，并说明判断依据。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 4.3,
+          "minutes": 32,
+          "prereqs": [
+            "单链表逆置与环检测"
+          ]
+        },
+        {
+          "chapter": "第3章 栈与队列",
+          "title": "栈的应用与表达式求值",
+          "summary": "用栈完成括号匹配与后缀表达式求值，写出运算符出入栈规则，并能写出完整步骤，并说明判断依据。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5.2,
+          "minutes": 46,
+          "prereqs": []
+        },
+        {
+          "chapter": "第3章 栈与队列",
+          "title": "队列与循环队列判空判满",
+          "summary": "设计循环队列的判空判满条件，说明牺牲一个单元做法的原因，并能写出完整步骤，并说明判断依据。",
+          "importance": 2,
+          "difficulty": 1,
+          "weight": 4.7,
+          "minutes": 34,
+          "prereqs": []
+        },
+        {
+          "chapter": "第4章 树与二叉树",
+          "title": "二叉树的遍历与递归实现",
+          "summary": "写出前中后序与层序遍历，由两种序列还原唯一二叉树，并能写出完整步骤，并说明判断依据。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 5.8,
+          "minutes": 48,
+          "prereqs": [
+            "队列与循环队列判空判满"
+          ]
+        },
+        {
+          "chapter": "第4章 树与二叉树",
+          "title": "线索二叉树与遍历线索化",
+          "summary": "构造中序线索二叉树，说明线索标志位的设置与遍历时的转向规则，并能写出完整步骤，并说明判断依据。",
+          "importance": 1,
+          "difficulty": 2,
+          "weight": 4.3,
+          "minutes": 42,
+          "prereqs": [
+            "二叉树的遍历与递归实现",
+            "栈的应用与表达式求值"
+          ]
+        },
+        {
+          "chapter": "第4章 树与二叉树",
+          "title": "哈夫曼树与编码构造",
+          "summary": "按权值构造哈夫曼树，给出编码并计算带权路径长度，并能写出完整步骤，并说明判断依据，需能独立完成计算。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 4.7,
+          "minutes": 34,
+          "prereqs": []
+        },
+        {
+          "chapter": "第5章 图",
+          "title": "图的邻接矩阵与邻接表表示",
+          "summary": "为给定图选择存储结构，分析两种表示在空间与遍历效率上的差别，并能写出完整步骤，并说明判断依据。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 4.7,
+          "minutes": 34,
+          "prereqs": [
+            "哈夫曼树与编码构造"
+          ]
+        },
+        {
+          "chapter": "第5章 图",
+          "title": "图的遍历与连通分量",
+          "summary": "用深度优先与广度优先遍历图，写出遍历序列并求连通分量个数，并能写出完整步骤，并说明判断依据。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5.2,
+          "minutes": 46,
+          "prereqs": []
+        },
+        {
+          "chapter": "第5章 图",
+          "title": "最小生成树与最短路径算法",
+          "summary": "用普里姆与克鲁斯卡尔求生成树，用迪杰斯特拉求单源最短路并写出过程，并能写出完整步骤。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 5.7,
+          "minutes": 68,
+          "prereqs": []
+        },
+        {
+          "chapter": "第5章 图",
+          "title": "拓扑排序与关键路径",
+          "summary": "对有向无环图作拓扑排序，计算关键路径并指出工期压缩的着力点，并能写出完整步骤，并说明判断依据。",
+          "importance": 2,
+          "difficulty": 3,
+          "weight": 4.7,
+          "minutes": 64,
+          "prereqs": [
+            "最小生成树与最短路径算法",
+            "图的邻接矩阵与邻接表表示"
+          ]
+        },
+        {
+          "chapter": "第6章 查找",
+          "title": "二叉排序树的插入与删除",
+          "summary": "构造二叉排序树并删除指定结点，说明不同删除策略对树高的影响，并能写出完整步骤，并说明判断依据。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5.2,
+          "minutes": 46,
+          "prereqs": []
+        },
+        {
+          "chapter": "第6章 查找",
+          "title": "平衡二叉树旋转与哈希查找",
+          "summary": "对失衡结点作四种旋转，设计哈希函数并分析冲突处理下的查找长度，并能写出完整步骤，并说明判断依据。",
+          "importance": 2,
+          "difficulty": 3,
+          "weight": 4.7,
+          "minutes": 64,
+          "prereqs": []
+        },
+        {
+          "chapter": "第7章 排序",
+          "title": "插入排序与交换排序比较",
+          "summary": "实现直接插入与快速排序，分析有序与逆序输入下的比较次数差异，并能写出完整步骤，并说明判断依据。",
+          "importance": 2,
+          "difficulty": 1,
+          "weight": 5.2,
+          "minutes": 36,
+          "prereqs": [
+            "平衡二叉树旋转与哈希查找"
+          ]
+        },
+        {
+          "chapter": "第7章 排序",
+          "title": "堆排序与归并排序实现",
+          "summary": "建堆后逐步调整完成堆排序，写出归并过程并分析空间开销，并能写出完整步骤，并说明判断依据。",
+          "importance": 2,
+          "difficulty": 3,
+          "weight": 5.2,
+          "minutes": 66,
+          "prereqs": []
+        },
+        {
+          "chapter": "第8章 算法设计策略",
+          "title": "分治与动态规划设计",
+          "summary": "把问题分解为子问题写出递推式，用表格填法求最优值与方案，并能写出完整步骤，并说明判断依据。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 5.7,
+          "minutes": 68,
+          "prereqs": [
+            "堆排序与归并排序实现",
+            "平衡二叉树旋转与哈希查找"
+          ]
+        },
+        {
+          "chapter": "第8章 算法设计策略",
+          "title": "贪心与回溯的策略选择",
+          "summary": "判断问题是否满足贪心选择性质，写出回溯的状态与剪枝条件，并能写出完整步骤，并说明判断依据。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 4.7,
+          "minutes": 44,
+          "prereqs": [
+            "分治与动态规划设计"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "应用多元统计分析",
+      "points": [
+        {
+          "chapter": "第1章 多元数据描述",
+          "title": "多元数据的均值向量与协方差阵",
+          "summary": "计算均值向量与协方差矩阵，解释变量间协方差符号的实际含义，并能写出完整步骤，并说明判断依据。",
+          "importance": 2,
+          "difficulty": 1,
+          "weight": 6.2,
+          "minutes": 40,
+          "prereqs": []
+        },
+        {
+          "chapter": "第1章 多元数据描述",
+          "title": "标准化与距离的度量选择",
+          "summary": "比较欧氏距离与马氏距离，说明量纲不一致时为何需要标准化，并能写出完整步骤，并说明判断依据。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 6.2,
+          "minutes": 70,
+          "prereqs": [
+            "多元数据的均值向量与协方差阵"
+          ]
+        },
+        {
+          "chapter": "第1章 多元数据描述",
+          "title": "多元数据的图形展示方法",
+          "summary": "选择散点矩阵或雷达图展示多维数据，说明图形在异常点识别上的作用，并能写出完整步骤，并说明判断依据。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 5.1,
+          "minutes": 35,
+          "prereqs": []
+        },
+        {
+          "chapter": "第2章 多元正态分布",
+          "title": "多元正态分布的性质与检验",
+          "summary": "判断数据是否服从多元正态，说明边缘分布正态不能推出联合正态，并能写出完整步骤，并说明判断依据。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 6.2,
+          "minutes": 70,
+          "prereqs": []
+        },
+        {
+          "chapter": "第2章 多元正态分布",
+          "title": "均值向量的假设检验",
+          "summary": "建立均值向量的检验假设，选用统计量并解释拒绝原假设的含义，并能写出完整步骤，并说明判断依据。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5.6,
+          "minutes": 47,
+          "prereqs": [
+            "多元正态分布的性质与检验"
+          ]
+        },
+        {
+          "chapter": "第3章 判别分析",
+          "title": "距离判别与贝叶斯判别",
+          "summary": "由训练样本估计判别函数，对新样本归类并说明误判率的估计方式，并能写出完整步骤，并说明判断依据。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 6.6,
+          "minutes": 71,
+          "prereqs": []
+        },
+        {
+          "chapter": "第3章 判别分析",
+          "title": "费希尔判别与判别效果评价",
+          "summary": "求费希尔判别函数的投影方向，用回代与交叉验证评估判别效果，并能写出完整步骤，并说明判断依据。",
+          "importance": 2,
+          "difficulty": 3,
+          "weight": 6.2,
+          "minutes": 70,
+          "prereqs": []
+        },
+        {
+          "chapter": "第4章 聚类分析",
+          "title": "系统聚类的距离与并类准则",
+          "summary": "选择类间距离定义作谱系聚类，画出树状图并确定合理的分类个数，并能写出完整步骤，并说明判断依据。",
+          "importance": 3,
+          "difficulty": 1,
+          "weight": 6.6,
+          "minutes": 40,
+          "prereqs": [
+            "费希尔判别与判别效果评价"
+          ]
+        },
+        {
+          "chapter": "第4章 聚类分析",
+          "title": "K均值聚类与初始中心影响",
+          "summary": "执行K均值迭代直至中心稳定，说明初始中心与K的选取对结果的影响，并能写出完整步骤，并说明判断依据。",
+          "importance": 2,
+          "difficulty": 1,
+          "weight": 6.2,
+          "minutes": 40,
+          "prereqs": [
+            "系统聚类的距离与并类准则",
+            "距离判别与贝叶斯判别"
+          ]
+        },
+        {
+          "chapter": "第4章 聚类分析",
+          "title": "聚类结果的稳定性与验证",
+          "summary": "改变方法或样本重抽样后比较分类结果，判断类别划分是否稳定可靠，并能写出完整步骤，并说明判断依据。",
+          "importance": 1,
+          "difficulty": 2,
+          "weight": 5.1,
+          "minutes": 45,
+          "prereqs": []
+        },
+        {
+          "chapter": "第5章 主成分分析",
+          "title": "主成分的方差贡献与个数选取",
+          "summary": "由协方差阵求特征值，按累计贡献率确定主成分个数并写出表达式，并能写出完整步骤，并说明判断依据。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 6.7,
+          "minutes": 72,
+          "prereqs": [
+            "聚类结果的稳定性与验证"
+          ]
+        },
+        {
+          "chapter": "第5章 主成分分析",
+          "title": "主成分的载荷解释与得分计算",
+          "summary": "解释主成分载荷的实际意义，计算样本得分并用于排序或降维作图，并能写出完整步骤，并说明判断依据。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 6.2,
+          "minutes": 50,
+          "prereqs": []
+        },
+        {
+          "chapter": "第5章 主成分分析",
+          "title": "主成分分析与因子分析的差别",
+          "summary": "对比两种降维方法的模型假设与结果解释，说明选择其中之一的依据，并能写出完整步骤，并说明判断依据。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 5.1,
+          "minutes": 35,
+          "prereqs": []
+        },
+        {
+          "chapter": "第6章 因子分析",
+          "title": "因子模型的建立与载荷估计",
+          "summary": "写出因子模型并估计载荷矩阵，说明因子旋转对解释性的改善，并能写出完整步骤，并说明判断依据。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 6.2,
+          "minutes": 50,
+          "prereqs": [
+            "主成分分析与因子分析的差别",
+            "主成分的方差贡献与个数选取"
+          ]
+        },
+        {
+          "chapter": "第6章 因子分析",
+          "title": "因子得分与共同度分析",
+          "summary": "计算因子得分与共同度，判断哪些变量被公因子解释得较充分，并能写出完整步骤，并说明判断依据。",
+          "importance": 1,
+          "difficulty": 2,
+          "weight": 5.1,
+          "minutes": 45,
+          "prereqs": []
+        },
+        {
+          "chapter": "第7章 典型相关分析",
+          "title": "典型相关变量的提取",
+          "summary": "求两组变量的典型相关系数，解释第一对典型变量的线性组合含义，并能写出完整步骤，并说明判断依据。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5.6,
+          "minutes": 47,
+          "prereqs": []
+        },
+        {
+          "chapter": "第7章 典型相关分析",
+          "title": "典型载荷与冗余度分析",
+          "summary": "计算典型载荷与冗余度，判断一组变量对另一组变异的解释能力，并能写出完整步骤，并说明判断依据。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 5.1,
+          "minutes": 35,
+          "prereqs": [
+            "典型相关变量的提取"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "最优化方法",
+      "points": [
+        {
+          "chapter": "第1章 最优化问题建模",
+          "title": "最优化模型的三要素表述",
+          "summary": "把实际问题写成目标函数与约束条件，判断可行域是否为空并说明依据，并能写出完整步骤，并说明判断依据。",
+          "importance": 2,
+          "difficulty": 1,
+          "weight": 6,
+          "minutes": 39,
+          "prereqs": []
+        },
+        {
+          "chapter": "第1章 最优化问题建模",
+          "title": "问题类型的识别与转化",
+          "summary": "判断属于线性、整数或非线性规划，把极大化问题转化为标准极小形式，并能写出完整步骤，并说明判断依据。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 5.5,
+          "minutes": 37,
+          "prereqs": [
+            "最优化模型的三要素表述"
+          ]
+        },
+        {
+          "chapter": "第2章 凸集与凸函数",
+          "title": "凸集与凸函数的判定",
+          "summary": "用定义或二阶条件判定凸性，说明凸性对局部最优即全局最优的意义，并能写出完整步骤，并说明判断依据。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 6.7,
+          "minutes": 72,
+          "prereqs": []
+        },
+        {
+          "chapter": "第2章 凸集与凸函数",
+          "title": "凸规划的最优性条件",
+          "summary": "写出凸规划的一阶最优性条件，验证给定点是否为全局最优解，并能写出完整步骤，并说明判断依据。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5.5,
+          "minutes": 47,
+          "prereqs": []
+        },
+        {
+          "chapter": "第3章 线性规划与单纯形法",
+          "title": "线性规划的图解法与顶点性质",
+          "summary": "画出可行域求最优解，说明最优解必在顶点取得的条件，并能写出完整步骤，并说明判断依据。",
+          "importance": 2,
+          "difficulty": 1,
+          "weight": 6,
+          "minutes": 39,
+          "prereqs": [
+            "凸规划的最优性条件"
+          ]
+        },
+        {
+          "chapter": "第3章 线性规划与单纯形法",
+          "title": "单纯形法的表格迭代",
+          "summary": "建立初始单纯形表，按检验数选入基变量迭代至最优并写出最优解，并能写出完整步骤，并说明判断依据。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 7.2,
+          "minutes": 74,
+          "prereqs": []
+        },
+        {
+          "chapter": "第3章 线性规划与单纯形法",
+          "title": "人工变量与大M法",
+          "summary": "对无初始可行基的问题引入人工变量，用大M法或两阶段法求得初始基，并能写出完整步骤，并说明判断依据。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5.5,
+          "minutes": 47,
+          "prereqs": []
+        },
+        {
+          "chapter": "第4章 对偶理论与灵敏度分析",
+          "title": "对偶问题的构造与性质",
+          "summary": "写出原问题的对偶形式，用弱对偶与强对偶说明最优值之间的关系，并能写出完整步骤，并说明判断依据。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 6,
+          "minutes": 69,
+          "prereqs": [
+            "人工变量与大M法"
+          ]
+        },
+        {
+          "chapter": "第4章 对偶理论与灵敏度分析",
+          "title": "影子价格与经济解释",
+          "summary": "由对偶最优解读出影子价格，解释资源增加一个单位带来的目标增量，并能写出完整步骤，并说明判断依据。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5.5,
+          "minutes": 47,
+          "prereqs": [
+            "对偶问题的构造与性质",
+            "单纯形法的表格迭代"
+          ]
+        },
+        {
+          "chapter": "第4章 对偶理论与灵敏度分析",
+          "title": "灵敏度分析与参数变化范围",
+          "summary": "计算目标系数与右端项的允许变化范围，判断最优基是否保持不变，并能写出完整步骤，并说明判断依据。",
+          "importance": 1,
+          "difficulty": 2,
+          "weight": 5.5,
+          "minutes": 47,
+          "prereqs": []
+        },
+        {
+          "chapter": "第5章 无约束优化方法",
+          "title": "梯度下降法与步长选择",
+          "summary": "写出迭代格式并选择步长，说明步长过大发散与过小收敛慢的原因，并能写出完整步骤，并说明判断依据。",
+          "importance": 3,
+          "difficulty": 1,
+          "weight": 6.7,
+          "minutes": 40,
+          "prereqs": [
+            "灵敏度分析与参数变化范围"
+          ]
+        },
+        {
+          "chapter": "第5章 无约束优化方法",
+          "title": "牛顿法与拟牛顿方法",
+          "summary": "用牛顿法迭代求极小点，说明海森矩阵正定性与拟牛顿校正的作用，并能写出完整步骤，并说明判断依据。",
+          "importance": 2,
+          "difficulty": 3,
+          "weight": 6,
+          "minutes": 69,
+          "prereqs": []
+        },
+        {
+          "chapter": "第5章 无约束优化方法",
+          "title": "共轭梯度法与一维搜索",
+          "summary": "用精确一维搜索确定步长，说明共轭方向相比负梯度方向的收敛优势，并能写出完整步骤，并说明判断依据。",
+          "importance": 1,
+          "difficulty": 2,
+          "weight": 4.9,
+          "minutes": 45,
+          "prereqs": []
+        },
+        {
+          "chapter": "第6章 约束优化与KKT条件",
+          "title": "拉格朗日乘子与等式约束",
+          "summary": "构造拉格朗日函数求解等式约束问题，验证驻点满足约束与最优性，并能写出完整步骤，并说明判断依据。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 6,
+          "minutes": 49,
+          "prereqs": [
+            "共轭梯度法与一维搜索",
+            "梯度下降法与步长选择"
+          ]
+        },
+        {
+          "chapter": "第6章 约束优化与KKT条件",
+          "title": "KKT条件与互补松弛",
+          "summary": "写出不等式约束问题的KKT条件，用互补松弛判断约束是否起作用，并能写出完整步骤，并说明判断依据。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 6.6,
+          "minutes": 71,
+          "prereqs": []
+        },
+        {
+          "chapter": "第7章 现代智能优化算法",
+          "title": "遗传算法的编码与算子",
+          "summary": "设计编码方案与选择交叉变异算子，说明适应度函数设置对收敛的影响，并能写出完整步骤，并说明判断依据。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 5.5,
+          "minutes": 37,
+          "prereqs": []
+        },
+        {
+          "chapter": "第7章 现代智能优化算法",
+          "title": "模拟退火与粒子群算法",
+          "summary": "写出降温策略与速度更新式，比较两种算法在跳出局部最优上的机制，并能写出完整步骤，并说明判断依据。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 4.9,
+          "minutes": 35,
+          "prereqs": [
+            "遗传算法的编码与算子"
+          ]
+        }
+      ]
+    }
+  ]
+}

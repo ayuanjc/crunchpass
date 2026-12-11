@@ -1,0 +1,777 @@
+{
+  "college": "美术设计与建筑学院",
+  "major": "艺术与科技",
+  "batch": 2,
+  "courses": [
+    {
+      "name": "设计形态构成Ⅲ",
+      "points": [
+        {
+          "chapter": "第1章 从平面到立体",
+          "title": "二维图形向立体形态的转换",
+          "summary": "能由平面图形推导出对应的立体形态，判断厚度、转折与投影关系是否成立，说明转换中丢失与新增的视觉信息。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5.5,
+          "minutes": 45,
+          "prereqs": []
+        },
+        {
+          "chapter": "第1章 从平面到立体",
+          "title": "立体形态的观察与记录",
+          "summary": "能从多个视点观察同一形体并用速写记录轮廓与转折，判断记录是否遗漏关键结构，说明视点选择对认知的影响。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 2.8,
+          "minutes": 25,
+          "prereqs": []
+        },
+        {
+          "chapter": "第1章 从平面到立体",
+          "title": "体量感与重量感的建立",
+          "summary": "能通过比例、接触面与底部收分建立体量感，判断形体是否显得轻飘或笨重，说明重心位置对重量感的作用。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 8.8,
+          "minutes": 50,
+          "prereqs": [
+            "二维图形向立体形态的转换"
+          ]
+        },
+        {
+          "chapter": "第2章 立体形态的要素",
+          "title": "块材线材与面材的区分",
+          "summary": "能按受力方式与视觉特征区分类别，判断作业中材料形态的选择是否匹配功能，说明不同材类的加工限制。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5.5,
+          "minutes": 55,
+          "prereqs": [
+            "二维图形向立体形态的转换"
+          ]
+        },
+        {
+          "chapter": "第2章 立体形态的要素",
+          "title": "立体的加法与减法造型",
+          "summary": "能运用叠加与切削两种方式改变形体，判断加减操作形成的转折与过渡是否连贯，说明加工顺序对结果的影响。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5.5,
+          "minutes": 60,
+          "prereqs": [
+            "块材线材与面材的区分"
+          ]
+        },
+        {
+          "chapter": "第2章 立体形态的要素",
+          "title": "正负空间的相互转换",
+          "summary": "能说明实体与空腔的互补关系，判断挖空与围合形成的空间节奏，说明负空间对整体视觉重心的影响。",
+          "importance": 2,
+          "difficulty": 3,
+          "weight": 6.9,
+          "minutes": 70,
+          "prereqs": [
+            "立体的加法与减法造型"
+          ]
+        },
+        {
+          "chapter": "第2章 立体形态的要素",
+          "title": "单体与群组的构成关系",
+          "summary": "能通过重复、错位与聚散组织多个单体，判断群组的秩序与张力，说明主次体量在组合中的分配方式。",
+          "importance": 1,
+          "difficulty": 2,
+          "weight": 3.3,
+          "minutes": 45,
+          "prereqs": [
+            "立体的加法与减法造型"
+          ]
+        },
+        {
+          "chapter": "第3章 结构稳定性",
+          "title": "结构稳定性与支撑方式",
+          "summary": "能判断悬挑、拱与框架三种支撑方式的受力路径，说明节点位置对稳定性的影响，识别模型易失稳的部位。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 8.8,
+          "minutes": 50,
+          "prereqs": []
+        },
+        {
+          "chapter": "第3章 结构稳定性",
+          "title": "连接节点的处理方式",
+          "summary": "能选择插接、粘接与绑扎等连接手段，判断接缝强度与外观是否兼顾，说明节点外露时的视觉处理办法。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5.5,
+          "minutes": 55,
+          "prereqs": [
+            "结构稳定性与支撑方式"
+          ]
+        },
+        {
+          "chapter": "第3章 结构稳定性",
+          "title": "模数与重复单元的组织",
+          "summary": "能按模数排布重复单元并控制接缝误差，判断单元尺度变化对整体强度的影响，说明批量加工的累积偏差。",
+          "importance": 1,
+          "difficulty": 2,
+          "weight": 3.3,
+          "minutes": 60,
+          "prereqs": [
+            "结构稳定性与支撑方式"
+          ]
+        },
+        {
+          "chapter": "第3章 结构稳定性",
+          "title": "壳体与张拉形态的表现",
+          "summary": "能说明壳体依靠曲面受压、张拉依靠受拉成形的原理，判断曲面过渡是否顺畅，说明材料厚度与形态的关系。",
+          "importance": 2,
+          "difficulty": 3,
+          "weight": 6.9,
+          "minutes": 80,
+          "prereqs": [
+            "结构稳定性与支撑方式"
+          ]
+        },
+        {
+          "chapter": "第4章 材料与工艺表现",
+          "title": "材料特性与加工方法匹配",
+          "summary": "能根据木材、纸板与金属的硬度与韧性选择加工方法，判断切口与折边是否可行，说明材料浪费的控制方式。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 8.8,
+          "minutes": 45,
+          "prereqs": [
+            "块材线材与面材的区分"
+          ]
+        },
+        {
+          "chapter": "第4章 材料与工艺表现",
+          "title": "表面处理与质感表达",
+          "summary": "能运用打磨、喷涂与贴覆改变表面质感，判断处理后的光泽与肌理是否符合预期，说明处理顺序造成的差异。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 2.8,
+          "minutes": 30,
+          "prereqs": [
+            "材料特性与加工方法匹配"
+          ]
+        },
+        {
+          "chapter": "第4章 材料与工艺表现",
+          "title": "比例尺度与人体参照",
+          "summary": "能以手部尺寸与视线高度为参照检验模型尺度，判断放大缩小后比例关系是否仍然成立，说明参照物缺失的后果。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 8.8,
+          "minutes": 50,
+          "prereqs": [
+            "二维图形向立体形态的转换"
+          ]
+        },
+        {
+          "chapter": "第5章 光与空间构成",
+          "title": "光照方向对形体塑造的影响",
+          "summary": "能通过主光与补光的方向控制明暗交界，判断形体转折是否被如实呈现，说明光位造成的误读风险。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5.5,
+          "minutes": 55,
+          "prereqs": [
+            "表面处理与质感表达"
+          ]
+        },
+        {
+          "chapter": "第5章 光与空间构成",
+          "title": "空间序列与观览动线",
+          "summary": "能按起承转合安排展陈的空间序列并规划观览动线，判断视觉焦点出现的位置是否恰当，说明停留时长的分配。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 11.3,
+          "minutes": 95,
+          "prereqs": [
+            "光照方向对形体塑造的影响"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "三维造型与建模基础",
+      "points": [
+        {
+          "chapter": "第1章 建模环境与视图操作",
+          "title": "建模坐标系与视图操作",
+          "summary": "能说明世界坐标与局部坐标的区别，用正交视图与透视视图切换观察模型，判断视图错位导致的建模偏差。",
+          "importance": 2,
+          "difficulty": 1,
+          "weight": 4.8,
+          "minutes": 25,
+          "prereqs": []
+        },
+        {
+          "chapter": "第1章 建模环境与视图操作",
+          "title": "参照图导入与比例对位",
+          "summary": "能把三视图导入作为建模参照并统一比例，判断各视图中轮廓是否对齐，说明参照误差造成的形变问题。",
+          "importance": 1,
+          "difficulty": 2,
+          "weight": 3.4,
+          "minutes": 45,
+          "prereqs": [
+            "建模坐标系与视图操作"
+          ]
+        },
+        {
+          "chapter": "第1章 建模环境与视图操作",
+          "title": "对象层级与变换操作",
+          "summary": "能区分移动、旋转与缩放的轴向约束，判断父级变换对子对象的影响，说明未清理变换值带来的贴图错乱。",
+          "importance": 2,
+          "difficulty": 1,
+          "weight": 4.8,
+          "minutes": 30,
+          "prereqs": [
+            "建模坐标系与视图操作"
+          ]
+        },
+        {
+          "chapter": "第2章 基础几何体建模",
+          "title": "基本几何体的参数化调整",
+          "summary": "能通过长宽高与分段数修改基本几何体，判断分段密度对后续变形的影响，说明分段过低造成的棱角问题。",
+          "importance": 2,
+          "difficulty": 1,
+          "weight": 4.8,
+          "minutes": 35,
+          "prereqs": []
+        },
+        {
+          "chapter": "第2章 基础几何体建模",
+          "title": "布尔运算与形体组合",
+          "summary": "能运用并集、差集与交集得到组合形体，判断运算后出现的多余边与破面，说明清理拓扑的处理顺序。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5.6,
+          "minutes": 50,
+          "prereqs": [
+            "基本几何体的参数化调整"
+          ]
+        },
+        {
+          "chapter": "第2章 基础几何体建模",
+          "title": "挤出与倒角的建模应用",
+          "summary": "能通过挤出增加厚度、通过倒角软化转折，判断边缘宽度与整体比例是否协调，说明倒角分段对光影的作用。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 9,
+          "minutes": 55,
+          "prereqs": [
+            "基本几何体的参数化调整"
+          ]
+        },
+        {
+          "chapter": "第3章 多边形建模技术",
+          "title": "多边形拓扑的合理布线",
+          "summary": "能沿形体转折走向布置环形与纵向边，判断布线是否支持后续变形，说明三角面过多引起的表面问题。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 11.2,
+          "minutes": 70,
+          "prereqs": [
+            "挤出与倒角的建模应用"
+          ]
+        },
+        {
+          "chapter": "第3章 多边形建模技术",
+          "title": "细分曲面的平滑控制",
+          "summary": "能通过加线与卡边约束细分后的轮廓，判断平滑结果是否保持设计意图，说明边距过宽造成的形状收缩。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 11.2,
+          "minutes": 80,
+          "prereqs": [
+            "多边形拓扑的合理布线"
+          ]
+        },
+        {
+          "chapter": "第3章 多边形建模技术",
+          "title": "对称建模与镜像修改",
+          "summary": "能使用镜像完成对称形体并保证接缝连续，判断中缝是否出现裂缝或重叠，说明镜像轴位置错误的表现。",
+          "importance": 1,
+          "difficulty": 2,
+          "weight": 3.4,
+          "minutes": 60,
+          "prereqs": [
+            "多边形拓扑的合理布线"
+          ]
+        },
+        {
+          "chapter": "第3章 多边形建模技术",
+          "title": "凹凸细节的建模方式",
+          "summary": "能选择雕刻或多边形挤出制作表面细节，判断细节密度与整体尺度的匹配关系，说明细节过多造成的渲染负担。",
+          "importance": 2,
+          "difficulty": 3,
+          "weight": 7,
+          "minutes": 95,
+          "prereqs": [
+            "细分曲面的平滑控制"
+          ]
+        },
+        {
+          "chapter": "第4章 曲面与贴图展开",
+          "title": "曲面连续性的等级判断",
+          "summary": "能区分位置连续、切线连续与曲率连续的外观差别，判断曲面接缝处是否出现高光断裂，说明补面的调整方向。",
+          "importance": 2,
+          "difficulty": 3,
+          "weight": 7,
+          "minutes": 110,
+          "prereqs": [
+            "细分曲面的平滑控制"
+          ]
+        },
+        {
+          "chapter": "第4章 曲面与贴图展开",
+          "title": "UV展开与贴图对应",
+          "summary": "能展开UV并检查是否重叠与拉伸，判断贴图在曲面上的形变程度，说明接缝位置选择对观感的影响。",
+          "importance": 2,
+          "difficulty": 3,
+          "weight": 7,
+          "minutes": 70,
+          "prereqs": [
+            "多边形拓扑的合理布线"
+          ]
+        },
+        {
+          "chapter": "第5章 材质与渲染表现",
+          "title": "材质参数的设置依据",
+          "summary": "能按高光、粗糙与透明等参数描述材质表现，判断金属与塑料的差别设置是否可信，说明参数失衡造成的假感。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5.6,
+          "minutes": 45,
+          "prereqs": [
+            "UV展开与贴图对应"
+          ]
+        },
+        {
+          "chapter": "第5章 材质与渲染表现",
+          "title": "布光与渲染画面控制",
+          "summary": "能布置主光、辅光与轮廓光并调整曝光，判断画面明暗层次与主体突出程度，说明渲染噪点的来源。",
+          "importance": 1,
+          "difficulty": 2,
+          "weight": 3.4,
+          "minutes": 50,
+          "prereqs": [
+            "材质参数的设置依据"
+          ]
+        },
+        {
+          "chapter": "第6章 模型输出与交付",
+          "title": "模型减面与导出设置",
+          "summary": "能按用途控制面数并选择导出格式与单位，判断减面后轮廓是否保真，说明法线方向错误导致的显示异常。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 9,
+          "minutes": 55,
+          "prereqs": [
+            "凹凸细节的建模方式"
+          ]
+        },
+        {
+          "chapter": "第6章 模型输出与交付",
+          "title": "建模文件的组织与交付",
+          "summary": "能规范命名图层、整理材质与打包贴图，判断交付文件在他人环境中能否正常打开，说明缺失资源的排查步骤。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 2.8,
+          "minutes": 40,
+          "prereqs": [
+            "模型减面与导出设置"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "数字媒体技术基础",
+      "points": [
+        {
+          "chapter": "第1章 数字媒体的类型与特征",
+          "title": "数字媒体的基本特征",
+          "summary": "能区分文本、图像、音频与视频在数字环境中的载体形式，判断不同媒介在传播中的适配场合与信息衰减。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 3,
+          "minutes": 25,
+          "prereqs": []
+        },
+        {
+          "chapter": "第1章 数字媒体的类型与特征",
+          "title": "模拟信号与数字信号的转换",
+          "summary": "能说明采样与量化把连续信号转为离散数值的过程，判断转换造成的失真来源，说明提高采样精度的代价。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 9.5,
+          "minutes": 45,
+          "prereqs": []
+        },
+        {
+          "chapter": "第1章 数字媒体的类型与特征",
+          "title": "分辨率与像素密度的关系",
+          "summary": "能计算给定尺寸下的像素需求并判断输出媒介的合适精度，说明屏幕显示与印刷输出对分辨率的不同要求。",
+          "importance": 3,
+          "difficulty": 1,
+          "weight": 8.1,
+          "minutes": 30,
+          "prereqs": []
+        },
+        {
+          "chapter": "第2章 数字图像基础",
+          "title": "位图与矢量图的适用选择",
+          "summary": "能说明位图放大失真与矢量缩放无损的成因，判断标志与插画应采用的格式，说明转换后信息丢失的情况。",
+          "importance": 2,
+          "difficulty": 1,
+          "weight": 5,
+          "minutes": 35,
+          "prereqs": [
+            "数字媒体的基本特征"
+          ]
+        },
+        {
+          "chapter": "第2章 数字图像基础",
+          "title": "色彩模式与位深设置",
+          "summary": "能区分RGB与CMYK以及不同位深的色阶表现，判断文件在印刷或网页输出时的色彩偏差，说明转档的注意事项。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5.9,
+          "minutes": 50,
+          "prereqs": [
+            "位图与矢量图的适用选择"
+          ]
+        },
+        {
+          "chapter": "第2章 数字图像基础",
+          "title": "图像压缩与格式选择",
+          "summary": "能比较有损与无损压缩的画质与体积差异，依据用途选择常见图像格式，判断透明通道与动画支持是否满足需求。",
+          "importance": 2,
+          "difficulty": 3,
+          "weight": 7.4,
+          "minutes": 70,
+          "prereqs": [
+            "色彩模式与位深设置"
+          ]
+        },
+        {
+          "chapter": "第3章 音频处理基础",
+          "title": "采样率与位深对音质的影响",
+          "summary": "能说明采样率决定频率上限、位深决定动态范围，判断素材参数是否满足后期需要，说明参数不匹配的听感表现。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 11.8,
+          "minutes": 80,
+          "prereqs": [
+            "模拟信号与数字信号的转换"
+          ]
+        },
+        {
+          "chapter": "第3章 音频处理基础",
+          "title": "音频剪辑与增益调整",
+          "summary": "能完成裁切、淡入淡出与音量归一化，判断削波与底噪的来源，说明响度不统一造成的听感落差。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5.9,
+          "minutes": 55,
+          "prereqs": [
+            "采样率与位深对音质的影响"
+          ]
+        },
+        {
+          "chapter": "第3章 音频处理基础",
+          "title": "常见音频格式与编码",
+          "summary": "能比较无压缩与有损编码的适用场景，判断交付格式与码率的选择依据，说明多轨混音文件的保留方式。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 3,
+          "minutes": 40,
+          "prereqs": [
+            "采样率与位深对音质的影响"
+          ]
+        },
+        {
+          "chapter": "第4章 视频处理基础",
+          "title": "帧率与时间基的概念",
+          "summary": "能说明帧率决定运动流畅度、时间基决定剪辑精度，判断素材与序列设置不一致时的播放问题。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5.9,
+          "minutes": 60,
+          "prereqs": [
+            "模拟信号与数字信号的转换"
+          ]
+        },
+        {
+          "chapter": "第4章 视频处理基础",
+          "title": "视频编码与封装格式",
+          "summary": "能区分编码算法与封装容器的职责，判断导出文件在不同播放环境的兼容性，说明码率与画质的权衡关系。",
+          "importance": 2,
+          "difficulty": 3,
+          "weight": 7.4,
+          "minutes": 95,
+          "prereqs": [
+            "帧率与时间基的概念"
+          ]
+        },
+        {
+          "chapter": "第4章 视频处理基础",
+          "title": "剪辑流程与时间线组织",
+          "summary": "能按粗剪、精剪与输出的顺序完成剪辑，判断轨道层级与转场使用是否克制，说明素材命名混乱带来的返工。",
+          "importance": 1,
+          "difficulty": 2,
+          "weight": 3.6,
+          "minutes": 45,
+          "prereqs": [
+            "帧率与时间基的概念"
+          ]
+        },
+        {
+          "chapter": "第5章 动效与交互媒体",
+          "title": "关键帧与缓动曲线设置",
+          "summary": "能通过关键帧与缓动曲线控制速度变化，判断动画的加减速是否符合物理直觉，说明线性运动造成的生硬感。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 9.5,
+          "minutes": 50,
+          "prereqs": [
+            "剪辑流程与时间线组织"
+          ]
+        },
+        {
+          "chapter": "第5章 动效与交互媒体",
+          "title": "图层合成与混合模式",
+          "summary": "能使用图层叠加与混合模式合成画面，判断透明叠加后的色彩与对比变化，说明预合成对渲染顺序的影响。",
+          "importance": 1,
+          "difficulty": 2,
+          "weight": 3.6,
+          "minutes": 55,
+          "prereqs": [
+            "关键帧与缓动曲线设置"
+          ]
+        },
+        {
+          "chapter": "第5章 动效与交互媒体",
+          "title": "网页媒体的加载与播放",
+          "summary": "能说明媒体在网页中的加载与播放机制，判断自动播放受限与体积过大造成的卡顿，说明替代方案的取舍。",
+          "importance": 2,
+          "difficulty": 3,
+          "weight": 7.4,
+          "minutes": 110,
+          "prereqs": [
+            "图层合成与混合模式"
+          ]
+        },
+        {
+          "chapter": "第6章 媒体文件与工作流",
+          "title": "项目文件的整理与交付",
+          "summary": "能规范目录结构、命名素材并打包工程，判断交付文件在他人设备上能否复现，说明缺失字体与插件的处理。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 3,
+          "minutes": 25,
+          "prereqs": [
+            "剪辑流程与时间线组织"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Python创意编程",
+      "points": [
+        {
+          "chapter": "第1章 语法基础与数据类型",
+          "title": "变量与数据类型的判断",
+          "summary": "能创建变量并用类型判断语句确认数据类型，说明整数与浮点运算结果的差异，判断类型错误引发的异常信息。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 2.6,
+          "minutes": 25,
+          "prereqs": []
+        },
+        {
+          "chapter": "第1章 语法基础与数据类型",
+          "title": "字符串的拼接与格式化",
+          "summary": "能使用拼接与格式化方法生成带数值的文本，判断引号与转义处理的正确写法，说明格式化占位符错配的报错。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5.5,
+          "minutes": 45,
+          "prereqs": [
+            "变量与数据类型的判断"
+          ]
+        },
+        {
+          "chapter": "第2章 序列与映射结构",
+          "title": "列表的增删与切片",
+          "summary": "能对列表完成追加、删除与切片截取，判断下标越界的边界情况，说明切片步长为负时元素的取用顺序。",
+          "importance": 1,
+          "difficulty": 2,
+          "weight": 3.3,
+          "minutes": 50,
+          "prereqs": [
+            "变量与数据类型的判断"
+          ]
+        },
+        {
+          "chapter": "第2章 序列与映射结构",
+          "title": "字典的键值读取与更新",
+          "summary": "能建立字典并按键读取与更新数据，判断键不存在时的取值风险，说明用默认值兜底的写法与适用场合。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5.5,
+          "minutes": 55,
+          "prereqs": [
+            "列表的增删与切片"
+          ]
+        },
+        {
+          "chapter": "第2章 序列与映射结构",
+          "title": "循环中的条件筛选",
+          "summary": "能在遍历中按条件筛选元素并累积结果，判断缩进层级造成的逻辑偏差，说明提前结束循环的适用场景。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 8.7,
+          "minutes": 60,
+          "prereqs": [
+            "列表的增删与切片"
+          ]
+        },
+        {
+          "chapter": "第3章 流程控制与函数",
+          "title": "条件分支的写法与边界",
+          "summary": "能用多重条件分支处理不同取值范围，判断条件顺序造成的分支遗漏，说明边界值应归入哪一支的判断依据。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5.5,
+          "minutes": 45,
+          "prereqs": [
+            "循环中的条件筛选"
+          ]
+        },
+        {
+          "chapter": "第3章 流程控制与函数",
+          "title": "函数封装与参数传递",
+          "summary": "能把重复逻辑封装为带参数的函数并返回结果，判断可变参数被修改带来的副作用，说明默认参数的常见陷阱。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 10.9,
+          "minutes": 70,
+          "prereqs": [
+            "条件分支的写法与边界"
+          ]
+        },
+        {
+          "chapter": "第3章 流程控制与函数",
+          "title": "模块导入与库的使用",
+          "summary": "能导入标准库与第三方库并调用其中函数，判断安装失败与导入报错的处理顺序，说明命名冲突的排查方法。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5.5,
+          "minutes": 50,
+          "prereqs": [
+            "函数封装与参数传递"
+          ]
+        },
+        {
+          "chapter": "第4章 图形绘制基础",
+          "title": "画布与坐标系统设置",
+          "summary": "能建立绘图画布并设置坐标系与背景，判断图形出现位置与预期不符的原因，说明坐标系原点位置的影响。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 2.8,
+          "minutes": 30,
+          "prereqs": [
+            "函数封装与参数传递"
+          ]
+        },
+        {
+          "chapter": "第4章 图形绘制基础",
+          "title": "图形绘制与颜色填充",
+          "summary": "能绘制基本图形并设置描边与填充颜色，判断闭合路径与开放路径的显示差异，说明图层叠加的绘制顺序。",
+          "importance": 1,
+          "difficulty": 2,
+          "weight": 3.3,
+          "minutes": 55,
+          "prereqs": [
+            "画布与坐标系统设置"
+          ]
+        },
+        {
+          "chapter": "第4章 图形绘制基础",
+          "title": "随机数驱动的生成造型",
+          "summary": "能设置随机种子生成可复现的随机图形，判断分布范围与密度对画面效果的影响，说明种子固定对调参的意义。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 10.9,
+          "minutes": 80,
+          "prereqs": [
+            "图形绘制与颜色填充"
+          ]
+        },
+        {
+          "chapter": "第5章 生成艺术与算法",
+          "title": "循环变量驱动的图形阵列",
+          "summary": "能用循环变量计算位置与尺寸生成阵列，判断间距与缩放参数的组合效果，说明嵌套循环生成的重复结构。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5.5,
+          "minutes": 60,
+          "prereqs": [
+            "随机数驱动的生成造型"
+          ]
+        },
+        {
+          "chapter": "第5章 生成艺术与算法",
+          "title": "噪声函数与自然形态模拟",
+          "summary": "能调用噪声函数生成渐变扰动并模拟自然纹理，判断频率与振幅调整对形态的影响，说明纯随机与噪声的差别。",
+          "importance": 2,
+          "difficulty": 3,
+          "weight": 6.8,
+          "minutes": 95,
+          "prereqs": [
+            "循环变量驱动的图形阵列"
+          ]
+        },
+        {
+          "chapter": "第5章 生成艺术与算法",
+          "title": "递归与分形的结构生成",
+          "summary": "能设置递归终止条件生成分形结构，判断层级增加后的复杂度与绘制耗时，说明缺少终止条件的溢出风险。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 10.9,
+          "minutes": 110,
+          "prereqs": [
+            "噪声函数与自然形态模拟"
+          ]
+        },
+        {
+          "chapter": "第6章 交互与数据接入",
+          "title": "鼠标键盘事件响应",
+          "summary": "能编写事件回调响应鼠标位置与按键，判断事件触发频率对帧率的影响，说明状态变量记录交互过程的必要性。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5.5,
+          "minutes": 45,
+          "prereqs": [
+            "随机数驱动的生成造型"
+          ]
+        },
+        {
+          "chapter": "第6章 交互与数据接入",
+          "title": "数据文件读取与可视化",
+          "summary": "能读取表格或文本数据并映射为图形属性，判断字段类型错误导致的计算异常，说明映射归一化的处理方式。",
+          "importance": 2,
+          "difficulty": 3,
+          "weight": 6.8,
+          "minutes": 70,
+          "prereqs": [
+            "鼠标键盘事件响应"
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,866 @@
+{
+  "college": "文学院",
+  "major": "汉语国际教育",
+  "batch": 1,
+  "courses": [
+    {
+      "name": "现代汉语",
+      "points": [
+        {
+          "chapter": "第1章 语音",
+          "title": "声母的发音部位与发音方法",
+          "summary": "能按发音部位和发音方法给21个辅音声母分类，判断送气与清浊的差别，并说明n与l、z与zh的发音区别。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 4.9,
+          "minutes": 50,
+          "prereqs": []
+        },
+        {
+          "chapter": "第1章 语音",
+          "title": "韵母的结构与四呼分类",
+          "summary": "能把韵母拆成韵头、韵腹、韵尾三部分，判断四呼归属，说明iou、uei与声母拼合时的省写规则。",
+          "importance": 1,
+          "difficulty": 2,
+          "weight": 3.3,
+          "minutes": 40,
+          "prereqs": [
+            "声母的发音部位与发音方法"
+          ]
+        },
+        {
+          "chapter": "第1章 语音",
+          "title": "声调的调值与调类",
+          "summary": "能写出阴平、阳平、上声、去声的调值，说明调值与调类的区别，判断方言区学习者常见的调类混淆。",
+          "importance": 3,
+          "difficulty": 1,
+          "weight": 5.7,
+          "minutes": 30,
+          "prereqs": []
+        },
+        {
+          "chapter": "第1章 语音",
+          "title": "音节结构与声韵配合规律",
+          "summary": "能按声母、韵母、声调切分普通话音节，判断声韵配合表允许与不允许的组合，说明拼写规则的限制。",
+          "importance": 2,
+          "difficulty": 3,
+          "weight": 5.7,
+          "minutes": 85,
+          "prereqs": [
+            "声母的发音部位与发音方法",
+            "韵母的结构与四呼分类"
+          ]
+        },
+        {
+          "chapter": "第1章 语音",
+          "title": "上声变调与一不变的读音",
+          "summary": "能标注连读中的实际调值，判断哪些上声字在语流中读成阳平，说明“一”“不”在四种位置上的变调结果。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 4.9,
+          "minutes": 50,
+          "prereqs": [
+            "声调的调值与调类"
+          ]
+        },
+        {
+          "chapter": "第1章 语音",
+          "title": "儿化与轻声的表义作用",
+          "summary": "能说明儿化在区别词义、区分词性上的作用，判断轻声词的读音变化及其对词义和词性的区分。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 2.4,
+          "minutes": 20,
+          "prereqs": []
+        },
+        {
+          "chapter": "第2章 汉字",
+          "title": "汉字的结构单位与笔顺规则",
+          "summary": "能区分笔画与部件，按先横后竖、先撇后点的规则书写常用字，判断独体字与合体字的结构方式。",
+          "importance": 2,
+          "difficulty": 1,
+          "weight": 4.1,
+          "minutes": 25,
+          "prereqs": []
+        },
+        {
+          "chapter": "第2章 汉字",
+          "title": "形声字的形旁与声旁",
+          "summary": "能辨认形声字中形旁、声旁的位置关系，判断形旁表义的局限与声旁表音的实际偏差，并说明形声字占汉字多数的原因。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 4.9,
+          "minutes": 50,
+          "prereqs": [
+            "汉字的结构单位与笔顺规则"
+          ]
+        },
+        {
+          "chapter": "第2章 汉字",
+          "title": "错别字的成因与纠正",
+          "summary": "能把错字与别字分开归类，从音近、形近、义近三个角度说明成因，判断常见词语的正确写法。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 2.4,
+          "minutes": 20,
+          "prereqs": [
+            "汉字的结构单位与笔顺规则"
+          ]
+        },
+        {
+          "chapter": "第3章 词汇",
+          "title": "语素的确定与词短语的区分",
+          "summary": "能用替代法确定语素，判断一个语言单位是语素、词还是短语，说明词与短语在扩展上的差别。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 6.5,
+          "minutes": 60,
+          "prereqs": []
+        },
+        {
+          "chapter": "第3章 词汇",
+          "title": "合成词的构造方式",
+          "summary": "能辨认联合式、偏正式、动宾式、主谓式、补充式五类合成词，判断重叠式与附加式的构造类型。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 4.9,
+          "minutes": 50,
+          "prereqs": [
+            "语素的确定与词短语的区分"
+          ]
+        },
+        {
+          "chapter": "第3章 词汇",
+          "title": "词义的义项与色彩义",
+          "summary": "能划分多义词的义项，判断本义、引申义与比喻义，辨析褒贬色彩和语体色彩造成的用法差异。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 4.9,
+          "minutes": 50,
+          "prereqs": []
+        },
+        {
+          "chapter": "第3章 词汇",
+          "title": "同义词的辨析角度",
+          "summary": "能从意义轻重、范围大小、感情色彩、搭配对象、词性五个角度辨析同义词，并判断替换后是否成立。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 7.2,
+          "minutes": 100,
+          "prereqs": [
+            "词义的义项与色彩义"
+          ]
+        },
+        {
+          "chapter": "第3章 词汇",
+          "title": "基本词汇与一般词汇",
+          "summary": "能说明基本词汇的稳固性、能产性和全民性，判断新词、古语词、方言词、外来词在词汇系统中的归属。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 2.4,
+          "minutes": 20,
+          "prereqs": []
+        },
+        {
+          "chapter": "第4章 语法",
+          "title": "词类划分的依据与标准",
+          "summary": "能按语法功能区分实词与虚词，判断名词、动词、形容词在能否受“很”修饰、能否带宾语上的差别。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 6.5,
+          "minutes": 60,
+          "prereqs": []
+        },
+        {
+          "chapter": "第4章 语法",
+          "title": "短语的结构类型与功能类型",
+          "summary": "能判断短语属联合、偏正、动宾、主谓、补充中的哪一类，同时说明它的名词性、动词性或形容词性功能。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 4.9,
+          "minutes": 50,
+          "prereqs": [
+            "词类划分的依据与标准"
+          ]
+        },
+        {
+          "chapter": "第4章 语法",
+          "title": "层次分析法与句法成分",
+          "summary": "能用层次分析法切分复杂短语，标出主语、谓语、宾语、定语、状语、补语六种成分之间的配对关系。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 7.3,
+          "minutes": 100,
+          "prereqs": [
+            "短语的结构类型与功能类型"
+          ]
+        },
+        {
+          "chapter": "第4章 语法",
+          "title": "句型与常见句式的变换",
+          "summary": "能区分主谓句与非主谓句，判断把字句、被字句、连动句、兼语句的构成条件以及变换时的限制。",
+          "importance": 2,
+          "difficulty": 3,
+          "weight": 5.7,
+          "minutes": 85,
+          "prereqs": [
+            "短语的结构类型与功能类型"
+          ]
+        },
+        {
+          "chapter": "第4章 语法",
+          "title": "复句类型与关联词语",
+          "summary": "能按联合与偏正两大类判断并列、递进、转折、因果、条件等复句，说明关联词语必须配对使用的情况。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 7.3,
+          "minutes": 100,
+          "prereqs": []
+        },
+        {
+          "chapter": "第5章 修辞",
+          "title": "常用修辞格的辨析",
+          "summary": "能辨析比喻、比拟、借代、夸张在构成上的差别，判断对偶、排比、反复在结构和表达效果上的不同。",
+          "importance": 2,
+          "difficulty": 1,
+          "weight": 4.1,
+          "minutes": 25,
+          "prereqs": []
+        }
+      ]
+    },
+    {
+      "name": "古代汉语",
+      "points": [
+        {
+          "chapter": "第1章 汉字的形体演变",
+          "title": "甲骨文金文小篆的形体特征",
+          "summary": "能按时代顺序排列甲骨文、金文、小篆与隶书，判断隶变把圆转线条改为平直笔画后部件发生的变化。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 2.6,
+          "minutes": 20,
+          "prereqs": []
+        },
+        {
+          "chapter": "第1章 汉字的形体演变",
+          "title": "六书的分类与判断",
+          "summary": "能用象形、指事、会意、形声、转注、假借六类判断常用古字的造字方式，说明形声最能产的原因。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 7,
+          "minutes": 60,
+          "prereqs": [
+            "甲骨文金文小篆的形体特征"
+          ]
+        },
+        {
+          "chapter": "第1章 汉字的形体演变",
+          "title": "古今字异体字通假字的区别",
+          "summary": "能按时代先后区分古今字，按音义全同区分异体字，按音同借用区分通假字，并判断例句属于哪一类。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 7,
+          "minutes": 60,
+          "prereqs": [
+            "六书的分类与判断"
+          ]
+        },
+        {
+          "chapter": "第1章 汉字的形体演变",
+          "title": "隶变对汉字结构的影响",
+          "summary": "能说明隶变把篆书的圆转笔画改成平直笔画的过程，判断部件合并、变形与讹混造成的字形差异。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 2.6,
+          "minutes": 20,
+          "prereqs": [
+            "甲骨文金文小篆的形体特征"
+          ]
+        },
+        {
+          "chapter": "第2章 古汉语词汇与词义",
+          "title": "古汉语以单音词为主的特点",
+          "summary": "能说明古汉语以单音词为主、一词多义普遍的现象，判断一个双音短语被误认成双音词的具体情况。",
+          "importance": 2,
+          "difficulty": 1,
+          "weight": 4.3,
+          "minutes": 25,
+          "prereqs": []
+        },
+        {
+          "chapter": "第2章 古汉语词汇与词义",
+          "title": "词的本义与引申义",
+          "summary": "能借助字形和文献用例确定本义，说明引申的链条方式，判断一个义项处于本义还是引申的位置。",
+          "importance": 2,
+          "difficulty": 3,
+          "weight": 6.1,
+          "minutes": 85,
+          "prereqs": []
+        },
+        {
+          "chapter": "第2章 古汉语词汇与词义",
+          "title": "古今词义的差异类型",
+          "summary": "能区分词义扩大、缩小、转移和感情色彩变化四类，判断“去”“妻子”“行李”等词的古今差别。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5.2,
+          "minutes": 50,
+          "prereqs": [
+            "词的本义与引申义"
+          ]
+        },
+        {
+          "chapter": "第2章 古汉语词汇与词义",
+          "title": "偏义复词与同义复词",
+          "summary": "能判断并列结构中的偏义复词只取一个语素义，说明它与同义复词在释义和翻译上的处理差别。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5.2,
+          "minutes": 50,
+          "prereqs": [
+            "古今词义的差异类型"
+          ]
+        },
+        {
+          "chapter": "第3章 古汉语语法",
+          "title": "名词用作动词与使动用法",
+          "summary": "能判断名词活用为动词的条件，说明使动“使宾语怎么样”与意动“认为宾语怎么样”的区别。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 7,
+          "minutes": 60,
+          "prereqs": []
+        },
+        {
+          "chapter": "第3章 古汉语语法",
+          "title": "形容词与名词的意动用法",
+          "summary": "能辨认意动用法并译成“以……为……”，判断同一句中使动与意动两解并存时的取舍依据。",
+          "importance": 2,
+          "difficulty": 3,
+          "weight": 6.1,
+          "minutes": 85,
+          "prereqs": [
+            "名词用作动词与使动用法"
+          ]
+        },
+        {
+          "chapter": "第3章 古汉语语法",
+          "title": "宾语前置的三种条件",
+          "summary": "能说明疑问代词作宾语、否定句代词作宾语、用“之”“是”提宾三种前置条件，并把句子还原为常式。",
+          "importance": 2,
+          "difficulty": 3,
+          "weight": 6.1,
+          "minutes": 85,
+          "prereqs": []
+        },
+        {
+          "chapter": "第3章 古汉语语法",
+          "title": "判断句与被动句的常见格式",
+          "summary": "能辨认“者……也”判断句和“为……所”“见”“被”被动句，说明它们与现代汉语表达的对应关系。",
+          "importance": 1,
+          "difficulty": 2,
+          "weight": 3.5,
+          "minutes": 40,
+          "prereqs": []
+        },
+        {
+          "chapter": "第3章 古汉语语法",
+          "title": "虚词之其而以的用法",
+          "summary": "能按结构助词、代词、连词、介词分别归纳“之”“其”“而”“以”的常见用法，判断句中的词性。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 7.8,
+          "minutes": 100,
+          "prereqs": []
+        },
+        {
+          "chapter": "第3章 古汉语语法",
+          "title": "副词与语气词的表意功能",
+          "summary": "能说明“乃”“遂”“曾”“但”等副词与“也”“矣”“乎”“哉”等语气词的基本语气，判断句子的陈述或反问。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 2.6,
+          "minutes": 20,
+          "prereqs": []
+        },
+        {
+          "chapter": "第4章 音韵与诗律",
+          "title": "中古四声与平仄的对应",
+          "summary": "能说明平上去入四声与平仄两类的对应，判断入声字在普通话里派入阴平、阳平、上声、去声的情况。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5.2,
+          "minutes": 50,
+          "prereqs": []
+        },
+        {
+          "chapter": "第4章 音韵与诗律",
+          "title": "近体诗的押韵与对仗",
+          "summary": "能判断律诗绝句的韵脚与首句是否入韵，说明颔联、颈联必须对仗的要求以及失对的常见情形。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5.2,
+          "minutes": 50,
+          "prereqs": [
+            "中古四声与平仄的对应"
+          ]
+        },
+        {
+          "chapter": "第4章 音韵与诗律",
+          "title": "律诗的平仄格式与拗救",
+          "summary": "能排出五言、七言各四种基本平仄格式，判断“拗”出现的位置以及“救”的方式是否成立。",
+          "importance": 2,
+          "difficulty": 3,
+          "weight": 6.1,
+          "minutes": 85,
+          "prereqs": [
+            "近体诗的押韵与对仗"
+          ]
+        },
+        {
+          "chapter": "第5章 古书注解与今译",
+          "title": "古书注解的体例与术语",
+          "summary": "能辨认传、注、疏、章句的体例差别，说明“曰”“为”“犹”“读为”等术语在释义中的具体作用。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 2.6,
+          "minutes": 20,
+          "prereqs": []
+        },
+        {
+          "chapter": "第5章 古书注解与今译",
+          "title": "句读与古文今译的方法",
+          "summary": "能按语法结构和语气给白文断句，用留、换、补、删、调五法把句子译成通顺的现代汉语。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 7.8,
+          "minutes": 100,
+          "prereqs": []
+        }
+      ]
+    },
+    {
+      "name": "语言学概论",
+      "points": [
+        {
+          "chapter": "第1章 语言的本质与功能",
+          "title": "语言与言语的区别",
+          "summary": "能说明语言是社会的符号系统、言语是个人对这一系统的运用，判断具体话语属于言语行为还是语言事实。",
+          "importance": 2,
+          "difficulty": 1,
+          "weight": 4.5,
+          "minutes": 25,
+          "prereqs": []
+        },
+        {
+          "chapter": "第1章 语言的本质与功能",
+          "title": "语言符号的任意性与线条性",
+          "summary": "能说明能指与所指结合的任意性、符号在线性上展开的线条性，判断拟声词和感叹词为何算例外。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 7.3,
+          "minutes": 60,
+          "prereqs": []
+        },
+        {
+          "chapter": "第1章 语言的本质与功能",
+          "title": "语言的社会功能与思维功能",
+          "summary": "能说明语言既是交际工具又是思维工具，判断“语言决定思维”一类说法在什么范围内不能成立。",
+          "importance": 1,
+          "difficulty": 2,
+          "weight": 3.6,
+          "minutes": 40,
+          "prereqs": []
+        },
+        {
+          "chapter": "第1章 语言的本质与功能",
+          "title": "组合关系与聚合关系",
+          "summary": "能在具体语言单位中区分横向的组合关系与纵向的聚合关系，说明两套关系互为条件、缺一不可。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 7.3,
+          "minutes": 60,
+          "prereqs": []
+        },
+        {
+          "chapter": "第2章 语音与音系",
+          "title": "音素音位与音节的区别",
+          "summary": "能区分音素的具体发音、音位的辨义功能与音节的组合单位，判断同一音素在不同语言中的音位地位。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5.5,
+          "minutes": 50,
+          "prereqs": []
+        },
+        {
+          "chapter": "第2章 语音与音系",
+          "title": "音位的对立与互补分布",
+          "summary": "能用最小对立对判断两个音是否构成音位对立，说明互补分布与语音相似是归并变体的前提条件。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 8,
+          "minutes": 100,
+          "prereqs": [
+            "音素音位与音节的区别"
+          ]
+        },
+        {
+          "chapter": "第2章 语音与音系",
+          "title": "区别特征与音位系统",
+          "summary": "能用二分法给一组音位建立区别特征矩阵，判断两个音位在矩阵中相差的特征数目与系统性。",
+          "importance": 2,
+          "difficulty": 3,
+          "weight": 6.4,
+          "minutes": 85,
+          "prereqs": [
+            "音素音位与音节的区别"
+          ]
+        },
+        {
+          "chapter": "第2章 语音与音系",
+          "title": "语流音变的常见类型",
+          "summary": "能说明同化、异化、弱化、脱落四种语流音变的表现，判断具体例子属于哪一类以及变化的方向。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 2.7,
+          "minutes": 20,
+          "prereqs": []
+        },
+        {
+          "chapter": "第3章 语义与词汇系统",
+          "title": "语素词与固定短语的层级",
+          "summary": "能按能否独立运用划分语素与词，判断词与固定短语在结构凝固性和意义整体性上的差别。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 2.7,
+          "minutes": 20,
+          "prereqs": []
+        },
+        {
+          "chapter": "第3章 语义与词汇系统",
+          "title": "词义的构成与义素分析",
+          "summary": "能用义素分析法分解一组相关词的语义特征，判断义素矩阵中起区别作用的关键特征，并说明义素分析法的局限。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 8.2,
+          "minutes": 100,
+          "prereqs": [
+            "语素词与固定短语的层级"
+          ]
+        },
+        {
+          "chapter": "第3章 语义与词汇系统",
+          "title": "语义场与上下义关系",
+          "summary": "能判断同义场、反义场、上下义场的成员关系，说明语义场如何约束一个词的意义边界，并说明语义场划分的相对性。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5.5,
+          "minutes": 50,
+          "prereqs": [
+            "词义的构成与义素分析"
+          ]
+        },
+        {
+          "chapter": "第3章 语义与词汇系统",
+          "title": "词义演变的三种方式",
+          "summary": "能说明词义扩大、缩小、转移三种演变结果，判断具体词例的演变方向以及推动演变的社会原因。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 2.7,
+          "minutes": 20,
+          "prereqs": []
+        },
+        {
+          "chapter": "第4章 语法结构与语言类型",
+          "title": "语法的组合规则与聚合规则",
+          "summary": "能说明语法规则是组合规则与聚合规则的统一，判断一个句子合法与否所依据的规则，并能举出违反规则的例子。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5.5,
+          "minutes": 50,
+          "prereqs": []
+        },
+        {
+          "chapter": "第4章 语法结构与语言类型",
+          "title": "语法范畴的常见类型",
+          "summary": "能说明性、数、格、时、体、态等语法范畴的共性，判断汉语是否用形态手段表达这些范畴。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5.5,
+          "minutes": 50,
+          "prereqs": [
+            "语法的组合规则与聚合规则"
+          ]
+        },
+        {
+          "chapter": "第4章 语法结构与语言类型",
+          "title": "句法结构的层次与递归性",
+          "summary": "能用树形图表示句法结构的层次，说明递归性使有限的规则能够生成无限多的句子，并能对歧义结构作层次分化。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 8.2,
+          "minutes": 100,
+          "prereqs": [
+            "语法的组合规则与聚合规则"
+          ]
+        },
+        {
+          "chapter": "第4章 语法结构与语言类型",
+          "title": "语言的形态类型分类",
+          "summary": "能按形态把语言分为孤立语、黏着语、屈折语、复综语，判断汉语在类型上的归属与理由。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 2.7,
+          "minutes": 20,
+          "prereqs": []
+        },
+        {
+          "chapter": "第5章 语言演变与文字",
+          "title": "语言接触与借词现象",
+          "summary": "能说明借词、意译词与混合语的区别，判断语言接触中词汇借用的层次和语音改造的方式。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5.5,
+          "minutes": 50,
+          "prereqs": []
+        },
+        {
+          "chapter": "第5章 语言演变与文字",
+          "title": "语言的分化与统一",
+          "summary": "能说明方言、共同语与民族共同语的形成条件，判断语言分化与社会分化之间的对应关系。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 2.7,
+          "minutes": 20,
+          "prereqs": []
+        },
+        {
+          "chapter": "第5章 语言演变与文字",
+          "title": "文字的类型与文字记录语言",
+          "summary": "能区分表意文字与表音文字，说明文字是记录语言的二次符号系统，判断文字与语言的不同。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5.5,
+          "minutes": 50,
+          "prereqs": []
+        }
+      ]
+    },
+    {
+      "name": "中国古代文学",
+      "points": [
+        {
+          "chapter": "第1章 先秦文学",
+          "title": "诗经的赋比兴与重章叠句",
+          "summary": "能判断诗句用的是赋、比、兴哪一种表现手法，说明重章叠句在抒情和叙事上的推进作用。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5,
+          "minutes": 50,
+          "prereqs": []
+        },
+        {
+          "chapter": "第1章 先秦文学",
+          "title": "楚辞的文体特征与香草美人",
+          "summary": "能说明楚辞的句式、兮字用法与地方色彩，判断香草美人手法在政治寄托上的表达功能，并说明其与诗经在句式上的差别。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5,
+          "minutes": 50,
+          "prereqs": []
+        },
+        {
+          "chapter": "第1章 先秦文学",
+          "title": "先秦历史散文的记言与记事",
+          "summary": "能区分尚书、春秋、左传、战国策在记言与记事上的侧重，判断一部作品的编纂体例，并举例说明记言与记事的区别。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 2.5,
+          "minutes": 20,
+          "prereqs": []
+        },
+        {
+          "chapter": "第1章 先秦文学",
+          "title": "诸子散文的说理方式",
+          "summary": "能比较语录体、对话体与专题论文体的说理结构，判断孟子、庄子、荀子、韩非子的论证风格。",
+          "importance": 2,
+          "difficulty": 3,
+          "weight": 5.8,
+          "minutes": 85,
+          "prereqs": []
+        },
+        {
+          "chapter": "第2章 秦汉魏晋南北朝文学",
+          "title": "汉赋的铺陈与体式",
+          "summary": "能说明骚体赋、大赋、抒情小赋的体式差别，判断铺陈排比、主客问答在赋中的结构作用。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 2.5,
+          "minutes": 20,
+          "prereqs": []
+        },
+        {
+          "chapter": "第2章 秦汉魏晋南北朝文学",
+          "title": "史记的纪传体与互见法",
+          "summary": "能说明本纪、世家、列传的体例分工，判断同一人物事迹分散于不同篇目时的互见写法，并说明互见法带来的叙事效果。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 6.6,
+          "minutes": 60,
+          "prereqs": []
+        },
+        {
+          "chapter": "第2章 秦汉魏晋南北朝文学",
+          "title": "汉乐府与古诗十九首的抒情",
+          "summary": "能说明乐府叙事性与古诗十九首抒情性的差别，判断比兴和叠字在两类作品中的用法，并各举一例说明其抒情方式。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5,
+          "minutes": 50,
+          "prereqs": [
+            "史记的纪传体与互见法"
+          ]
+        },
+        {
+          "chapter": "第2章 秦汉魏晋南北朝文学",
+          "title": "建安风骨与正始之音",
+          "summary": "能概括建安文学慷慨悲凉的风格特征，判断正始时期玄言色彩加重以后诗风发生的转变，并能举例说明风骨的具体表现。",
+          "importance": 2,
+          "difficulty": 1,
+          "weight": 4.1,
+          "minutes": 25,
+          "prereqs": []
+        },
+        {
+          "chapter": "第2章 秦汉魏晋南北朝文学",
+          "title": "陶渊明田园诗的语言风格",
+          "summary": "能说明陶诗平淡自然、以口语入诗的特点，判断其诗中景、事、理三者融合的写法，并能举例说明其平淡中的醇厚。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5,
+          "minutes": 50,
+          "prereqs": []
+        },
+        {
+          "chapter": "第2章 秦汉魏晋南北朝文学",
+          "title": "南北朝乐府民歌的差异",
+          "summary": "能比较南朝民歌的清丽婉转与北朝民歌的粗犷刚健，判断题材、句式与情感表达上的不同。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 2.5,
+          "minutes": 20,
+          "prereqs": [
+            "陶渊明田园诗的语言风格"
+          ]
+        },
+        {
+          "chapter": "第3章 隋唐五代文学",
+          "title": "唐诗的分期与初唐四杰",
+          "summary": "能按初、盛、中、晚四期说明唐诗的演变，判断初唐四杰在题材与格律上的开拓作用，并说明四期划分所依据的标准。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5,
+          "minutes": 50,
+          "prereqs": []
+        },
+        {
+          "chapter": "第3章 隋唐五代文学",
+          "title": "李白诗歌的浪漫特征",
+          "summary": "能说明李白诗想象奇特、夸张大胆、句式自由的特点，判断其乐府与歌行中的抒情方式，并能结合具体诗篇加以说明。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 7.2,
+          "minutes": 100,
+          "prereqs": [
+            "唐诗的分期与初唐四杰"
+          ]
+        },
+        {
+          "chapter": "第3章 隋唐五代文学",
+          "title": "杜甫诗歌的沉郁顿挫与诗史",
+          "summary": "能说明杜诗沉郁顿挫的风格成因，判断其叙事诗以个人遭遇反映时代变乱的诗史价值，并能举例说明其叙事手法。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 7.4,
+          "minutes": 100,
+          "prereqs": [
+            "李白诗歌的浪漫特征"
+          ]
+        },
+        {
+          "chapter": "第3章 隋唐五代文学",
+          "title": "白居易新乐府的讽喻主张",
+          "summary": "能说明“文章合为时而著”的主张与讽喻诗的写作目的，判断新乐府在题材和语言上的要求。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5,
+          "minutes": 50,
+          "prereqs": []
+        },
+        {
+          "chapter": "第3章 隋唐五代文学",
+          "title": "词的体制与婉约豪放",
+          "summary": "能说明词牌、词调、上下片与小令长调的体制，判断一首词在婉约与豪放之间的风格归属。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 7.4,
+          "minutes": 100,
+          "prereqs": []
+        },
+        {
+          "chapter": "第4章 宋元文学",
+          "title": "宋诗以文为诗的特点",
+          "summary": "能说明宋诗议论化、散文化、重理趣的倾向，判断其与唐诗在取材和表达上的具体差别，并能举例说明理趣的具体写法。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 2.5,
+          "minutes": 20,
+          "prereqs": []
+        },
+        {
+          "chapter": "第4章 宋元文学",
+          "title": "元杂剧的体制与四大家",
+          "summary": "能说明四折一楔子、一人主唱、曲白科结合的体制，判断关汉卿、王实甫等作家作品的归属。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 6.6,
+          "minutes": 60,
+          "prereqs": []
+        },
+        {
+          "chapter": "第5章 明清文学",
+          "title": "明清小说的章回体与世情题材",
+          "summary": "能说明章回体分回标目、缀段成篇的结构，判断历史演义、英雄传奇、世情小说在题材上的分工。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5,
+          "minutes": 50,
+          "prereqs": []
+        },
+        {
+          "chapter": "第5章 明清文学",
+          "title": "红楼梦的人物塑造与叙事结构",
+          "summary": "能说明以日常生活写人物、草蛇灰线的伏笔结构，判断人物性格在对照与映衬中展开的写法。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 7.4,
+          "minutes": 100,
+          "prereqs": [
+            "明清小说的章回体与世情题材"
+          ]
+        },
+        {
+          "chapter": "第5章 明清文学",
+          "title": "桐城派的义理考据辞章",
+          "summary": "能说明桐城派义理、考据、辞章三者统一的主张，判断其古文理论对文章法度的具体要求。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 2.5,
+          "minutes": 20,
+          "prereqs": []
+        }
+      ]
+    }
+  ]
+}

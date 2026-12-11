@@ -1,0 +1,724 @@
+{
+  "college": "计算机学院",
+  "major": "信息管理与信息系统",
+  "batch": 3,
+  "courses": [
+    {
+      "name": "面向对象程序设计",
+      "points": [
+        {
+          "chapter": "第1章 面向对象概述与语言基础",
+          "title": "面向对象与面向过程的差别",
+          "summary": "能按封装、复用与可维护性比较两种范式的组织方式，判断给定问题更适合用对象建模还是过程分解。",
+          "importance": 2,
+          "difficulty": 1,
+          "minutes": 30,
+          "weight": 4.3,
+          "prereqs": []
+        },
+        {
+          "chapter": "第2章 类与对象",
+          "title": "类与对象的关系及实例化",
+          "summary": "能说明类是模板、对象是实例，写出成员变量与成员方法并判断一段代码创建了几个独立的对象。",
+          "importance": 3,
+          "difficulty": 1,
+          "minutes": 30,
+          "weight": 5.2,
+          "prereqs": [
+            "面向对象与面向过程的差别"
+          ]
+        },
+        {
+          "chapter": "第2章 类与对象",
+          "title": "构造方法与重载的调用规则",
+          "summary": "能说明构造方法在实例化时的执行顺序与重载匹配规则，判断带参构造与默认构造的调用结果。",
+          "importance": 3,
+          "difficulty": 2,
+          "minutes": 50,
+          "weight": 5.7,
+          "prereqs": [
+            "类与对象的关系及实例化"
+          ]
+        },
+        {
+          "chapter": "第2章 类与对象",
+          "title": "访问控制修饰符的作用范围",
+          "summary": "能按本类、同包、子类与其他包四个范围比较四种修饰符的可见性，判断给定成员能否被访问。",
+          "importance": 2,
+          "difficulty": 1,
+          "minutes": 25,
+          "weight": 4.3,
+          "prereqs": [
+            "类与对象的关系及实例化"
+          ]
+        },
+        {
+          "chapter": "第2章 类与对象",
+          "title": "静态成员与实例成员的区别",
+          "summary": "能说明静态成员属于类、实例成员属于对象，判断静态方法为何不能直接访问实例变量与非静态方法。",
+          "importance": 1,
+          "difficulty": 2,
+          "minutes": 45,
+          "weight": 4.8,
+          "prereqs": [
+            "类与对象的关系及实例化"
+          ]
+        },
+        {
+          "chapter": "第2章 类与对象",
+          "title": "封装的实现与访问器方法",
+          "summary": "能说明私有字段加公有访问器的封装做法，判断把字段直接暴露与提供读写方法在维护上的差别。",
+          "importance": 1,
+          "difficulty": 1,
+          "minutes": 30,
+          "weight": 3.8,
+          "prereqs": [
+            "访问控制修饰符的作用范围"
+          ]
+        },
+        {
+          "chapter": "第3章 继承与多态",
+          "title": "继承的语法与父类构造调用",
+          "summary": "能写出继承关系并说明子类构造中父类构造的隐式或显式调用，判断成员初始化与方法查找的顺序。",
+          "importance": 3,
+          "difficulty": 2,
+          "minutes": 55,
+          "weight": 5.7,
+          "prereqs": [
+            "构造方法与重载的调用规则"
+          ]
+        },
+        {
+          "chapter": "第3章 继承与多态",
+          "title": "方法重写与动态绑定",
+          "summary": "能按参数列表、返回类型与访问权限判断是否构成重写，说明运行时按对象实际类型选择方法的机制。",
+          "importance": 3,
+          "difficulty": 3,
+          "minutes": 80,
+          "weight": 6.7,
+          "prereqs": [
+            "继承的语法与父类构造调用"
+          ]
+        },
+        {
+          "chapter": "第3章 继承与多态",
+          "title": "向上转型与向下转型的安全性",
+          "summary": "能说明向上转型自动完成而向下转型需要类型检查，判断一次强制转换在运行期是否会抛出异常。",
+          "importance": 2,
+          "difficulty": 3,
+          "minutes": 70,
+          "weight": 4.8,
+          "prereqs": [
+            "方法重写与动态绑定"
+          ]
+        },
+        {
+          "chapter": "第4章 抽象类与接口",
+          "title": "抽象类与接口的选择",
+          "summary": "能比较抽象类承载状态与接口规定能力的差别，按是否需要共享代码实现与多重能力约定选择其一。",
+          "importance": 3,
+          "difficulty": 2,
+          "minutes": 55,
+          "weight": 5.7,
+          "prereqs": [
+            "向上转型与向下转型的安全性"
+          ]
+        },
+        {
+          "chapter": "第4章 抽象类与接口",
+          "title": "接口回调与多态的应用",
+          "summary": "能把接口作为参数类型接收实现类对象，说明回调如何替代分支判断并判断调用实际落到哪个实现。",
+          "importance": 2,
+          "difficulty": 3,
+          "minutes": 75,
+          "weight": 5.2,
+          "prereqs": [
+            "抽象类与接口的选择"
+          ]
+        },
+        {
+          "chapter": "第5章 异常处理",
+          "title": "异常的分类与捕获顺序",
+          "summary": "能区分受检异常与运行期异常，按从具体到笼统的顺序书写多个捕获块并判断能否通过编译。",
+          "importance": 3,
+          "difficulty": 2,
+          "minutes": 50,
+          "weight": 5.2,
+          "prereqs": [
+            "继承的语法与父类构造调用"
+          ]
+        },
+        {
+          "chapter": "第5章 异常处理",
+          "title": "finally 与异常传播规则",
+          "summary": "能说明 finally 的执行时机与方法签名上的异常声明，判断异常沿调用栈传播时资源释放是否发生。",
+          "importance": 2,
+          "difficulty": 3,
+          "minutes": 70,
+          "weight": 4.8,
+          "prereqs": [
+            "异常的分类与捕获顺序"
+          ]
+        },
+        {
+          "chapter": "第5章 异常处理",
+          "title": "自定义异常的设计",
+          "summary": "能通过继承异常基类定义业务异常，说明在什么位置抛出、在哪一层捕获以保持调用方职责清晰。",
+          "importance": 1,
+          "difficulty": 1,
+          "minutes": 25,
+          "weight": 3.3,
+          "prereqs": [
+            "异常的分类与捕获顺序"
+          ]
+        },
+        {
+          "chapter": "第6章 集合与泛型",
+          "title": "集合类的分类与选用",
+          "summary": "能按有序性、去重与键值映射区分列表、集合与映射，判断给定存取需求应选用哪一种容器类型。",
+          "importance": 2,
+          "difficulty": 2,
+          "minutes": 45,
+          "weight": 4.3,
+          "prereqs": [
+            "抽象类与接口的选择"
+          ]
+        },
+        {
+          "chapter": "第6章 集合与泛型",
+          "title": "泛型的类型参数与通配符",
+          "summary": "能写出带类型参数的类与方法，说明通配符在读写上的限制并判断类型擦除后运行时还剩哪些信息。",
+          "importance": 2,
+          "difficulty": 3,
+          "minutes": 70,
+          "weight": 4.8,
+          "prereqs": [
+            "集合类的分类与选用"
+          ]
+        },
+        {
+          "chapter": "第6章 集合与泛型",
+          "title": "迭代器遍历与并发修改",
+          "summary": "能说明迭代器的遍历协议与并发修改检查，判断遍历过程中增删元素为何触发运行期异常。",
+          "importance": 1,
+          "difficulty": 2,
+          "minutes": 40,
+          "weight": 3.3,
+          "prereqs": [
+            "集合类的分类与选用"
+          ]
+        },
+        {
+          "chapter": "第7章 文件与输入输出",
+          "title": "字节流与字符流的区别",
+          "summary": "能按处理单位与编码方式区分字节流与字符流，判断读写文本文件时应当选择哪一类流对象。",
+          "importance": 2,
+          "difficulty": 2,
+          "minutes": 45,
+          "weight": 4.3,
+          "prereqs": [
+            "面向对象与面向过程的差别"
+          ]
+        },
+        {
+          "chapter": "第7章 文件与输入输出",
+          "title": "文件读写的缓冲与关闭",
+          "summary": "能说明缓冲流提升效率的原理与自动关闭的写法，判断一次读写中资源未释放会造成什么后果。",
+          "importance": 2,
+          "difficulty": 2,
+          "minutes": 50,
+          "weight": 4.3,
+          "prereqs": [
+            "字节流与字符流的区别"
+          ]
+        },
+        {
+          "chapter": "第8章 多线程与事件驱动",
+          "title": "线程的创建与生命周期",
+          "summary": "能比较继承线程类与实现接口两种创建方式，说明新建、就绪、运行、阻塞与终止的转换条件。",
+          "importance": 3,
+          "difficulty": 2,
+          "minutes": 55,
+          "weight": 5.2,
+          "prereqs": [
+            "面向对象与面向过程的差别"
+          ]
+        },
+        {
+          "chapter": "第8章 多线程与事件驱动",
+          "title": "同步与线程安全的实现",
+          "summary": "能说明同步方法与同步代码块的作用范围，判断共享可变状态在并发访问下可能出现的不一致。",
+          "importance": 2,
+          "difficulty": 3,
+          "minutes": 75,
+          "weight": 4.3,
+          "prereqs": [
+            "线程的创建与生命周期"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "运筹学",
+      "points": [
+        {
+          "chapter": "第1章 线性规划模型与图解法",
+          "title": "线性规划模型的建立",
+          "summary": "能把生产、运输或配料问题写成决策变量、目标函数与约束条件，判断模型是否遗漏隐含限制。",
+          "importance": 3,
+          "difficulty": 2,
+          "minutes": 55,
+          "weight": 6.1,
+          "prereqs": []
+        },
+        {
+          "chapter": "第1章 线性规划模型与图解法",
+          "title": "图解法与可行域的判定",
+          "summary": "能在平面上画出约束直线与可行域，判断最优解落在顶点、边还是无界区域以及是否存在可行解。",
+          "importance": 1,
+          "difficulty": 1,
+          "minutes": 35,
+          "weight": 5.2,
+          "prereqs": [
+            "线性规划模型的建立"
+          ]
+        },
+        {
+          "chapter": "第2章 单纯形法与对偶理论",
+          "title": "单纯形法的表格迭代",
+          "summary": "能写出初始单纯形表，按检验数确定换入变量、按比值确定换出变量并判断是否已经达到最优。",
+          "importance": 3,
+          "difficulty": 3,
+          "minutes": 90,
+          "weight": 7.6,
+          "prereqs": [
+            "图解法与可行域的判定"
+          ]
+        },
+        {
+          "chapter": "第2章 单纯形法与对偶理论",
+          "title": "人工变量与大 M 法",
+          "summary": "能识别约束中出现等式或大于等于时的初始基缺失，说明人工变量在什么条件下退出基变量。",
+          "importance": 2,
+          "difficulty": 3,
+          "minutes": 80,
+          "weight": 5.6,
+          "prereqs": [
+            "单纯形法的表格迭代"
+          ]
+        },
+        {
+          "chapter": "第3章 运输问题",
+          "title": "对偶问题的写出与性质",
+          "summary": "能按原问题的系数矩阵与约束类型写出对偶模型，说明弱对偶性与互补松弛条件反映的模型关系。",
+          "importance": 3,
+          "difficulty": 2,
+          "minutes": 60,
+          "weight": 6.1,
+          "prereqs": [
+            "单纯形法的表格迭代"
+          ]
+        },
+        {
+          "chapter": "第3章 运输问题",
+          "title": "影子价格的经济含义",
+          "summary": "能说明对偶变量作为资源边际贡献的含义，判断增加某种资源投入是否还能改善目标函数值。",
+          "importance": 3,
+          "difficulty": 2,
+          "minutes": 55,
+          "weight": 5.6,
+          "prereqs": [
+            "对偶问题的写出与性质"
+          ]
+        },
+        {
+          "chapter": "第3章 运输问题",
+          "title": "灵敏度分析的范围计算",
+          "summary": "能计算目标系数与右端项的允许变化区间，判断参数变动到什么程度时最优基与最优解保持不变。",
+          "importance": 2,
+          "difficulty": 3,
+          "minutes": 85,
+          "weight": 5.6,
+          "prereqs": [
+            "对偶问题的写出与性质"
+          ]
+        },
+        {
+          "chapter": "第3章 运输问题",
+          "title": "运输问题的表上作业法",
+          "summary": "能用最小元素法或伏格尔法求初始方案，再以位势法检验并判断是否需要用闭回路调整方案。",
+          "importance": 3,
+          "difficulty": 3,
+          "minutes": 90,
+          "weight": 7.1,
+          "prereqs": [
+            "单纯形法的表格迭代"
+          ]
+        },
+        {
+          "chapter": "第3章 运输问题",
+          "title": "产销不平衡问题的处理",
+          "summary": "能判断总产量与总销量的大小关系，通过增设虚拟产地或虚拟销地并补零运价化为平衡问题。",
+          "importance": 1,
+          "difficulty": 1,
+          "minutes": 35,
+          "weight": 4.7,
+          "prereqs": [
+            "运输问题的表上作业法"
+          ]
+        },
+        {
+          "chapter": "第4章 整数规划",
+          "title": "分枝定界法求解整数规划",
+          "summary": "能说明松弛、分枝与剪枝的搜索过程，按界值判断一个分支在什么条件下可以停止继续细分。",
+          "importance": 2,
+          "difficulty": 3,
+          "minutes": 80,
+          "weight": 5.2,
+          "prereqs": [
+            "单纯形法的表格迭代"
+          ]
+        },
+        {
+          "chapter": "第4章 整数规划",
+          "title": "0-1 规划与指派问题",
+          "summary": "能把选与不选用零一变量表达，写出指派问题的约束矩阵并说明匈牙利法适用的前提条件。",
+          "importance": 2,
+          "difficulty": 2,
+          "minutes": 60,
+          "weight": 5.6,
+          "prereqs": [
+            "分枝定界法求解整数规划"
+          ]
+        },
+        {
+          "chapter": "第5章 目标规划",
+          "title": "目标规划的优先级与偏差",
+          "summary": "能写出正负偏差变量与优先级目标，说明逐级满足的顺序并判断某方案在哪一级出现未达标。",
+          "importance": 1,
+          "difficulty": 2,
+          "minutes": 55,
+          "weight": 3.7,
+          "prereqs": [
+            "对偶问题的写出与性质"
+          ]
+        },
+        {
+          "chapter": "第6章 图与网络分析",
+          "title": "最小树与最短路问题",
+          "summary": "能区分连通所有点的最小生成树与两点间的最短路径，按避圈法或标号法给出具体的求解步骤与顺序。",
+          "importance": 3,
+          "difficulty": 2,
+          "minutes": 55,
+          "weight": 5.6,
+          "prereqs": [
+            "线性规划模型的建立"
+          ]
+        },
+        {
+          "chapter": "第6章 图与网络分析",
+          "title": "网络最大流与最小割",
+          "summary": "能按增广链逐步改进流量，说明最大流等于最小割的含义并判断当前流是否已经达到流量上限。",
+          "importance": 2,
+          "difficulty": 3,
+          "minutes": 85,
+          "weight": 6.1,
+          "prereqs": [
+            "最小树与最短路问题"
+          ]
+        },
+        {
+          "chapter": "第6章 图与网络分析",
+          "title": "网络计划的关键路线",
+          "summary": "能计算作业的最早与最迟时间、时差，确定关键路线并判断压缩某项作业能否缩短总工期。",
+          "importance": 2,
+          "difficulty": 2,
+          "minutes": 60,
+          "weight": 5.2,
+          "prereqs": [
+            "最小树与最短路问题"
+          ]
+        },
+        {
+          "chapter": "第7章 动态规划",
+          "title": "动态规划的状态与递推",
+          "summary": "能划分阶段、确定状态与决策变量，写出状态转移方程与递推关系并判断是否满足最优化原理。",
+          "importance": 3,
+          "difficulty": 3,
+          "minutes": 90,
+          "weight": 6.6,
+          "prereqs": [
+            "线性规划模型的建立"
+          ]
+        },
+        {
+          "chapter": "第7章 动态规划",
+          "title": "资源分配问题的动态规划求解",
+          "summary": "能把资源分配写成多阶段决策过程，逐级计算最优值函数并判断总收益最大的资源分配方案。",
+          "importance": 2,
+          "difficulty": 2,
+          "minutes": 60,
+          "weight": 5.2,
+          "prereqs": [
+            "动态规划的状态与递推"
+          ]
+        },
+        {
+          "chapter": "第8章 排队论与存储论",
+          "title": "排队系统的组成与指标",
+          "summary": "能说明输入过程、排队规则与服务机构的组成，判断平均队长、等待时间与利用率的变化方向。",
+          "importance": 1,
+          "difficulty": 1,
+          "minutes": 35,
+          "weight": 3.2,
+          "prereqs": [
+            "线性规划模型的建立"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "软件设计模式与体系结构",
+      "points": [
+        {
+          "chapter": "第1章 设计原则与模式基础",
+          "title": "单一职责与开闭原则",
+          "summary": "能按职责变化的原因判断类是否承担过多功能，说明对扩展开放、对修改关闭在代码上的落实方式。",
+          "importance": 3,
+          "difficulty": 1,
+          "minutes": 30,
+          "weight": 5.3,
+          "prereqs": []
+        },
+        {
+          "chapter": "第1章 设计原则与模式基础",
+          "title": "依赖倒置与接口隔离",
+          "summary": "能说明高层模块依赖抽象而非具体实现的好处，判断一个过大的接口应当按哪些客户端职责拆分。",
+          "importance": 2,
+          "difficulty": 1,
+          "minutes": 35,
+          "weight": 5.3,
+          "prereqs": [
+            "单一职责与开闭原则"
+          ]
+        },
+        {
+          "chapter": "第1章 设计原则与模式基础",
+          "title": "模式的三要素与分类",
+          "summary": "能说出模式由问题、解决方案与效果构成，按创建型、结构型与行为型判断某个模式的归类。",
+          "importance": 1,
+          "difficulty": 1,
+          "minutes": 30,
+          "weight": 4.8,
+          "prereqs": [
+            "单一职责与开闭原则"
+          ]
+        },
+        {
+          "chapter": "第2章 创建型模式",
+          "title": "单例模式的实现与线程安全",
+          "summary": "能写出私有构造加静态实例的实现，说明延迟加载在多线程下失效的原因与加锁或内部类的改法。",
+          "importance": 3,
+          "difficulty": 2,
+          "minutes": 50,
+          "weight": 5.7,
+          "prereqs": [
+            "模式的三要素与分类"
+          ]
+        },
+        {
+          "chapter": "第2章 创建型模式",
+          "title": "工厂方法与抽象工厂的比较",
+          "summary": "能说明工厂方法推迟到子类创建单个产品，抽象工厂创建一族产品并判断新增产品线时的改动范围。",
+          "importance": 3,
+          "difficulty": 2,
+          "minutes": 55,
+          "weight": 6.2,
+          "prereqs": [
+            "模式的三要素与分类"
+          ]
+        },
+        {
+          "chapter": "第2章 创建型模式",
+          "title": "建造者与复杂对象的构造",
+          "summary": "能把复杂对象的构造步骤与表示分离，说明链式调用组装的过程与何时比多参数构造方法更清晰。",
+          "importance": 1,
+          "difficulty": 1,
+          "minutes": 35,
+          "weight": 4.8,
+          "prereqs": [
+            "工厂方法与抽象工厂的比较"
+          ]
+        },
+        {
+          "chapter": "第2章 创建型模式",
+          "title": "原型模式与深浅拷贝",
+          "summary": "能说明以复制现有实例创建新对象的方式，判断浅拷贝后引用字段共享会带来哪些副作用。",
+          "importance": 1,
+          "difficulty": 3,
+          "minutes": 65,
+          "weight": 3.8,
+          "prereqs": [
+            "建造者与复杂对象的构造"
+          ]
+        },
+        {
+          "chapter": "第3章 结构型模式",
+          "title": "适配器与装饰器的差别",
+          "summary": "能区分改变接口的适配与增强功能的装饰，判断给定场景应包装已有类的接口还是叠加行为。",
+          "importance": 3,
+          "difficulty": 3,
+          "minutes": 75,
+          "weight": 6.2,
+          "prereqs": [
+            "工厂方法与抽象工厂的比较"
+          ]
+        },
+        {
+          "chapter": "第3章 结构型模式",
+          "title": "代理模式与静态动态代理",
+          "summary": "能说明代理在访问对象前后插入控制逻辑，比较静态代理需为每个接口写类与动态代理的生成方式。",
+          "importance": 2,
+          "difficulty": 3,
+          "minutes": 75,
+          "weight": 5.3,
+          "prereqs": [
+            "适配器与装饰器的差别"
+          ]
+        },
+        {
+          "chapter": "第3章 结构型模式",
+          "title": "外观与桥接模式的应用",
+          "summary": "能说明外观为子系统提供统一入口，桥接把抽象与实现分离并判断两个维度独立变化时的组合关系。",
+          "importance": 2,
+          "difficulty": 2,
+          "minutes": 50,
+          "weight": 4.8,
+          "prereqs": [
+            "适配器与装饰器的差别"
+          ]
+        },
+        {
+          "chapter": "第3章 结构型模式",
+          "title": "组合模式与树形结构处理",
+          "summary": "能把叶子与容器统一为同一接口，说明递归遍历整棵树的方式并判断客户端是否还需区分节点类型。",
+          "importance": 1,
+          "difficulty": 1,
+          "minutes": 35,
+          "weight": 3.8,
+          "prereqs": [
+            "外观与桥接模式的应用"
+          ]
+        },
+        {
+          "chapter": "第4章 行为型模式",
+          "title": "观察者与事件通知机制",
+          "summary": "能说明主题维护订阅者列表并在状态变化时通知，判断新增观察者是否会影响到主题与订阅代码。",
+          "importance": 3,
+          "difficulty": 2,
+          "minutes": 55,
+          "weight": 5.7,
+          "prereqs": [
+            "单一职责与开闭原则"
+          ]
+        },
+        {
+          "chapter": "第4章 行为型模式",
+          "title": "策略模式与条件分支消除",
+          "summary": "能把算法族封装为可替换的策略对象，说明上下文委托执行的过程并判断频繁新增分支的维护代价。",
+          "importance": 3,
+          "difficulty": 3,
+          "minutes": 70,
+          "weight": 5.7,
+          "prereqs": [
+            "单一职责与开闭原则"
+          ]
+        },
+        {
+          "chapter": "第4章 行为型模式",
+          "title": "模板方法与钩子函数",
+          "summary": "能在父类固定算法骨架并留出可变步骤，说明子类重写钩子方法的约束与好莱坞原则的体现。",
+          "importance": 2,
+          "difficulty": 2,
+          "minutes": 45,
+          "weight": 4.3,
+          "prereqs": [
+            "观察者与事件通知机制"
+          ]
+        },
+        {
+          "chapter": "第4章 行为型模式",
+          "title": "命令模式与责任链模式",
+          "summary": "能把请求封装为对象以支持排队与撤销，说明责任链沿处理器传递直到被处理并判断链的终止条件。",
+          "importance": 2,
+          "difficulty": 3,
+          "minutes": 70,
+          "weight": 4.8,
+          "prereqs": [
+            "模板方法与钩子函数"
+          ]
+        },
+        {
+          "chapter": "第5章 体系结构风格",
+          "title": "分层架构与 MVC 的职责",
+          "summary": "能说明表现层、业务层与数据层之间的调用约束，判断视图、控制器与模型各自应承担的职责边界。",
+          "importance": 3,
+          "difficulty": 2,
+          "minutes": 55,
+          "weight": 5.8,
+          "prereqs": [
+            "单一职责与开闭原则"
+          ]
+        },
+        {
+          "chapter": "第5章 体系结构风格",
+          "title": "管道过滤与事件驱动风格",
+          "summary": "能比较管道过滤的顺序处理与事件驱动的隐式调用，判断两种风格在可扩展性与可调试性上的差别。",
+          "importance": 2,
+          "difficulty": 2,
+          "minutes": 50,
+          "weight": 4.8,
+          "prereqs": [
+            "分层架构与 MVC 的职责"
+          ]
+        },
+        {
+          "chapter": "第6章 质量属性与架构描述",
+          "title": "质量属性与架构战术",
+          "summary": "能把可用性、性能与可修改性对应到具体战术，判断某项设计改动提升了哪个质量属性又牺牲了什么。",
+          "importance": 3,
+          "difficulty": 1,
+          "minutes": 35,
+          "weight": 4.8,
+          "prereqs": [
+            "分层架构与 MVC 的职责"
+          ]
+        },
+        {
+          "chapter": "第7章 分布式与微服务架构",
+          "title": "微服务拆分与网关的作用",
+          "summary": "能按业务能力与数据边界拆分服务，说明网关在路由、鉴权与限流上的职责并判断拆分粒度过细的代价。",
+          "importance": 2,
+          "difficulty": 2,
+          "minutes": 55,
+          "weight": 4.8,
+          "prereqs": [
+            "质量属性与架构战术"
+          ]
+        },
+        {
+          "chapter": "第8章 架构评估与文档化",
+          "title": "ATAM 架构评估的步骤",
+          "summary": "能按业务驱动、质量属性场景、架构方法、权衡点与风险点组织评估过程，说明各组输出的用途。",
+          "importance": 1,
+          "difficulty": 3,
+          "minutes": 70,
+          "weight": 3.3,
+          "prereqs": [
+            "质量属性与架构战术"
+          ]
+        }
+      ]
+    }
+  ]
+}

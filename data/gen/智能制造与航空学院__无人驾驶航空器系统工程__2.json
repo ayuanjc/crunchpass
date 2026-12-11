@@ -1,0 +1,835 @@
+{
+  "college": "智能制造与航空学院",
+  "major": "无人驾驶航空器系统工程",
+  "batch": 2,
+  "courses": [
+    {
+      "name": "工程力学",
+      "points": [
+        {
+          "chapter": "第1章 静力学基础",
+          "title": "约束类型与受力图绘制",
+          "summary": "能识别柔索、光滑面与铰链约束的反力方向，去掉约束画出受力图，并判断二力杆的受力特点。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 9,
+          "minutes": 55,
+          "prereqs": []
+        },
+        {
+          "chapter": "第1章 静力学基础",
+          "title": "力的投影与力矩计算",
+          "summary": "能计算力在坐标轴上的投影与力对点的矩，用合力矩定理化简力臂不易直接计算的力矩问题。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5,
+          "minutes": 55,
+          "prereqs": []
+        },
+        {
+          "chapter": "第2章 平面力系的平衡",
+          "title": "平面任意力系的平衡方程",
+          "summary": "能列二矩式与三矩式平衡方程，判断独立方程个数，求解支座反力并用不参与列式的方程校核结果。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 7,
+          "minutes": 60,
+          "prereqs": [
+            "约束类型与受力图绘制"
+          ]
+        },
+        {
+          "chapter": "第2章 平面力系的平衡",
+          "title": "桁架内力的节点法",
+          "summary": "能用节点法逐点列平衡方程求桁架杆件内力，先判断零杆，标明拉压性质并检查节点是否平衡。",
+          "importance": 2,
+          "difficulty": 3,
+          "weight": 5,
+          "minutes": 70,
+          "prereqs": [
+            "平面任意力系的平衡方程"
+          ]
+        },
+        {
+          "chapter": "第2章 平面力系的平衡",
+          "title": "摩擦角与自锁条件",
+          "summary": "能计算静滑动摩擦力的取值范围，用摩擦角判断斜面与螺旋的自锁条件以及临界平衡时的受力。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 3,
+          "minutes": 45,
+          "prereqs": []
+        },
+        {
+          "chapter": "第3章 空间力系与重心",
+          "title": "空间力系的平衡与重心",
+          "summary": "能把空间力系投影到三个坐标面列出六个平衡方程，用分割法或负面积法求组合体的重心。",
+          "importance": 2,
+          "difficulty": 3,
+          "weight": 5,
+          "minutes": 70,
+          "prereqs": [
+            "平面任意力系的平衡方程"
+          ]
+        },
+        {
+          "chapter": "第4章 轴向拉伸与压缩",
+          "title": "轴力图的绘制与拉压应力",
+          "summary": "能用截面法求各段轴力并绘制轴力图，计算横截面上的正应力，判断危险截面与最大应力的位置。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 7,
+          "minutes": 55,
+          "prereqs": []
+        },
+        {
+          "chapter": "第4章 轴向拉伸与压缩",
+          "title": "拉压变形与胡克定律",
+          "summary": "能计算杆件的纵向变形与横向变形，用泊松比说明两向应变的关系，处理阶梯杆的总变形。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5,
+          "minutes": 55,
+          "prereqs": [
+            "轴力图的绘制与拉压应力"
+          ]
+        },
+        {
+          "chapter": "第4章 轴向拉伸与压缩",
+          "title": "材料拉伸时的力学性能",
+          "summary": "能读懂拉伸曲线上的比例极限、屈服极限与强度极限，区分塑性材料与脆性材料的破坏形式。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 3,
+          "minutes": 30,
+          "prereqs": []
+        },
+        {
+          "chapter": "第4章 轴向拉伸与压缩",
+          "title": "拉压杆的强度计算",
+          "summary": "能按强度条件校核杆件、设计截面尺寸与确定许用载荷，处理变截面杆与应力集中的简化。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 6,
+          "minutes": 55,
+          "prereqs": [
+            "轴力图的绘制与拉压应力"
+          ]
+        },
+        {
+          "chapter": "第5章 圆轴扭转",
+          "title": "圆轴扭转的切应力分布",
+          "summary": "能画扭矩图，写出圆轴扭转的切应力公式，说明切应力沿半径线性分布与极惯性矩的作用。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 4,
+          "minutes": 55,
+          "prereqs": []
+        },
+        {
+          "chapter": "第5章 圆轴扭转",
+          "title": "扭转强度与刚度条件",
+          "summary": "能按强度条件与单位长度扭转角条件校核轴径，比较强度控制与刚度控制分别适用的场合。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 6,
+          "minutes": 55,
+          "prereqs": [
+            "圆轴扭转的切应力分布"
+          ]
+        },
+        {
+          "chapter": "第6章 梁的弯曲内力",
+          "title": "剪力方程与弯矩方程",
+          "summary": "能分段列剪力与弯矩方程，画出剪力图与弯矩图，用微分关系检查图形形状与极值所在的截面。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 7,
+          "minutes": 80,
+          "prereqs": []
+        },
+        {
+          "chapter": "第6章 梁的弯曲内力",
+          "title": "弯矩图的叠加作图法",
+          "summary": "能用叠加法画多个载荷共同作用梁的弯矩图，识别集中力与集中力偶作用处弯矩图的突变规律。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5,
+          "minutes": 60,
+          "prereqs": [
+            "剪力方程与弯矩方程"
+          ]
+        },
+        {
+          "chapter": "第7章 弯曲应力与变形",
+          "title": "弯曲正应力与截面模量",
+          "summary": "能写出弯曲正应力公式，计算矩形与圆截面的抗弯截面系数，确定最大拉应力与最大压应力的位置。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 7,
+          "minutes": 60,
+          "prereqs": [
+            "剪力方程与弯矩方程"
+          ]
+        },
+        {
+          "chapter": "第7章 弯曲应力与变形",
+          "title": "梁的弯曲变形与刚度校核",
+          "summary": "能用积分法或叠加法求梁的挠度与转角，按刚度条件校核最大挠度，并判断刚度不足的截面。",
+          "importance": 2,
+          "difficulty": 3,
+          "weight": 5,
+          "minutes": 75,
+          "prereqs": [
+            "弯曲正应力与截面模量"
+          ]
+        },
+        {
+          "chapter": "第8章 强度理论与组合变形",
+          "title": "四种强度理论的选择",
+          "summary": "能区分第一至第四强度理论的适用场合，对脆性与塑性材料分别选择相当应力表达式并说明理由。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5,
+          "minutes": 55,
+          "prereqs": []
+        },
+        {
+          "chapter": "第8章 强度理论与组合变形",
+          "title": "拉弯组合变形的应力叠加",
+          "summary": "能把偏心拉压分解为轴向拉压与弯曲，叠加求出危险点应力，并按强度条件校核截面是否安全。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 6,
+          "minutes": 75,
+          "prereqs": [
+            "弯曲正应力与截面模量",
+            "轴力图的绘制与拉压应力"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "机械制图",
+      "points": [
+        {
+          "chapter": "第1章 制图基本知识与国家标准",
+          "title": "图纸幅面与比例线型",
+          "summary": "能按国家标准选择图幅、比例与线型，说明粗实线、细实线与虚线在图样中的用途和画法区别。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 5,
+          "minutes": 30,
+          "prereqs": []
+        },
+        {
+          "chapter": "第1章 制图基本知识与国家标准",
+          "title": "尺寸标注的基本规则",
+          "summary": "能按规则标注线性尺寸、直径与半径，处理尺寸基准的选择，避免出现重复标注与封闭尺寸链。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 7,
+          "minutes": 50,
+          "prereqs": []
+        },
+        {
+          "chapter": "第2章 点、直线和平面的投影",
+          "title": "三视图的投影规律",
+          "summary": "能说明长对正、高平齐、宽相等的对应关系，由两个视图补画第三视图并判断轮廓的可见性。",
+          "importance": 3,
+          "difficulty": 1,
+          "weight": 1,
+          "minutes": 55,
+          "prereqs": []
+        },
+        {
+          "chapter": "第2章 点、直线和平面的投影",
+          "title": "点的投影与重影点",
+          "summary": "能由点的两面投影求出第三投影，判断重影点的可见性，并写出两点之间三个坐标方向的坐标差。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 5,
+          "minutes": 50,
+          "prereqs": [
+            "三视图的投影规律"
+          ]
+        },
+        {
+          "chapter": "第2章 点、直线和平面的投影",
+          "title": "直线的投影与实长",
+          "summary": "能判断直线对三个投影面的相对位置，用直角三角形法求一般位置直线的实长与对各投影面的倾角。",
+          "importance": 1,
+          "difficulty": 3,
+          "weight": 5,
+          "minutes": 70,
+          "prereqs": [
+            "点的投影与重影点"
+          ]
+        },
+        {
+          "chapter": "第2章 点、直线和平面的投影",
+          "title": "平面的投影与面上取点",
+          "summary": "能判断平面的空间位置，在平面上取点取线，利用平行与相交的几何条件完成求作与判别。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5,
+          "minutes": 60,
+          "prereqs": [
+            "直线的投影与实长"
+          ]
+        },
+        {
+          "chapter": "第3章 立体的投影与截交相贯",
+          "title": "平面立体截交线的画法",
+          "summary": "能分析截平面与棱柱、棱锥相交的截交线形状，逐点求出截交线并判断各段投影的可见性。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 7,
+          "minutes": 60,
+          "prereqs": []
+        },
+        {
+          "chapter": "第3章 立体的投影与截交相贯",
+          "title": "回转体相贯线的求法",
+          "summary": "能用辅助平面法求圆柱与圆锥的相贯线，按特殊点与一般点的顺序作图，并判断投影的可见性。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 7,
+          "minutes": 80,
+          "prereqs": [
+            "平面立体截交线的画法"
+          ]
+        },
+        {
+          "chapter": "第4章 组合体的三视图",
+          "title": "组合体的形体分析",
+          "summary": "能把组合体分解为若干基本形体，分析表面连接关系，按形体分析法绘制并读懂组合体的三视图。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 7,
+          "minutes": 55,
+          "prereqs": [
+            "三视图的投影规律"
+          ]
+        },
+        {
+          "chapter": "第4章 组合体的三视图",
+          "title": "组合体的尺寸标注",
+          "summary": "能标注定形尺寸、定位尺寸与总体尺寸，避免出现封闭尺寸链与多余尺寸并选择合理基准。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 6,
+          "minutes": 55,
+          "prereqs": [
+            "尺寸标注的基本规则",
+            "组合体的形体分析"
+          ]
+        },
+        {
+          "chapter": "第5章 轴测图",
+          "title": "正等轴测图的绘制",
+          "summary": "能按轴间角与轴向伸缩系数画正等轴测图，用四心法近似画出圆的正等测椭圆并处理截交部分。",
+          "importance": 2,
+          "difficulty": 3,
+          "weight": 5,
+          "minutes": 65,
+          "prereqs": [
+            "组合体的形体分析"
+          ]
+        },
+        {
+          "chapter": "第6章 机件的常用表达方法",
+          "title": "剖视图的种类与画法",
+          "summary": "能选择全剖、半剖与局部剖，确定剖切位置并画出剖面符号，处理肋板与孔轴等结构的剖切。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 7,
+          "minutes": 60,
+          "prereqs": [
+            "组合体的形体分析"
+          ]
+        },
+        {
+          "chapter": "第6章 机件的常用表达方法",
+          "title": "断面图与局部放大图",
+          "summary": "能区分移出断面与重合断面，按规范画出断面图，并标注局部放大图的放大倍数与放大范围。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5,
+          "minutes": 50,
+          "prereqs": [
+            "剖视图的种类与画法"
+          ]
+        },
+        {
+          "chapter": "第7章 标准件与常用件",
+          "title": "螺纹的规定画法与标记",
+          "summary": "能按国家标准画内外螺纹与螺纹连接，读懂螺纹标记中的牙型、公称直径、螺距与旋向含义。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 6,
+          "minutes": 55,
+          "prereqs": []
+        },
+        {
+          "chapter": "第7章 标准件与常用件",
+          "title": "键、销与滚动轴承的画法",
+          "summary": "能按标准画平键连接与销连接，用简化画法表示滚动轴承，并读懂轴承代号表示的类型与尺寸。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5,
+          "minutes": 55,
+          "prereqs": [
+            "螺纹的规定画法与标记"
+          ]
+        },
+        {
+          "chapter": "第8章 零件图",
+          "title": "零件图的尺寸与技术要求",
+          "summary": "能读懂零件图的尺寸基准与表面粗糙度符号，解释公差带代号与几何公差框格所表达的要求。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 7,
+          "minutes": 60,
+          "prereqs": [
+            "尺寸标注的基本规则"
+          ]
+        },
+        {
+          "chapter": "第9章 装配图",
+          "title": "装配图的表达与明细栏",
+          "summary": "能读懂装配图所表达的装配关系与工作原理，按规则编排序号并填写明细栏与标题栏的内容。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5,
+          "minutes": 60,
+          "prereqs": [
+            "零件图的尺寸与技术要求"
+          ]
+        },
+        {
+          "chapter": "第9章 装配图",
+          "title": "由装配图拆画零件图",
+          "summary": "能分离出指定零件的轮廓，补齐被遮挡的结构，确定尺寸与技术要求并完成零件图的绘制。",
+          "importance": 2,
+          "difficulty": 3,
+          "weight": 5,
+          "minutes": 75,
+          "prereqs": [
+            "装配图的表达与明细栏"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "电工电子技术",
+      "points": [
+        {
+          "chapter": "第1章 直流电路与分析方法",
+          "title": "电路模型与基尔霍夫定律",
+          "summary": "能画出电路模型，对节点列电流方程、对回路列电压方程并判断参考方向与各项符号的关系。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 5.2,
+          "minutes": 60,
+          "prereqs": []
+        },
+        {
+          "chapter": "第1章 直流电路与分析方法",
+          "title": "支路电流法与节点电压法",
+          "summary": "能选独立节点列节点电压方程，比较两种方法的方程数目并判断求解效率，并说明独立回路的确定方法。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5.2,
+          "minutes": 60,
+          "prereqs": [
+            "电路模型与基尔霍夫定律"
+          ]
+        },
+        {
+          "chapter": "第1章 直流电路与分析方法",
+          "title": "叠加定理与戴维南等效",
+          "summary": "能用叠加定理分解多电源电路，求戴维南等效参数，判断最大功率传输条件以及接负载后的计算方法。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 5.6,
+          "minutes": 75,
+          "prereqs": []
+        },
+        {
+          "chapter": "第1章 直流电路与分析方法",
+          "title": "一阶电路的暂态过程",
+          "summary": "能写出换路后的三要素表达式，画出电容电压与电感电流的暂态曲线并判断时间常数的影响。",
+          "importance": 2,
+          "difficulty": 3,
+          "weight": 5,
+          "minutes": 70,
+          "prereqs": []
+        },
+        {
+          "chapter": "第2章 正弦交流电路",
+          "title": "正弦量的相量表示",
+          "summary": "能把正弦量写成相量形式，说明有效值、相位差与频率的对应关系并画出相量图求解电路。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 6,
+          "minutes": 55,
+          "prereqs": []
+        },
+        {
+          "chapter": "第2章 正弦交流电路",
+          "title": "交流电路的功率与功率因数",
+          "summary": "能计算有功、无功与视在功率，判断功率因数偏低的原因、电容补偿的效果及其工程意义。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 6,
+          "minutes": 60,
+          "prereqs": [
+            "正弦量的相量表示"
+          ]
+        },
+        {
+          "chapter": "第3章 三相电路与变压器",
+          "title": "三相电路的连接与计算",
+          "summary": "能区分星形与三角形连接，写出线电压与相电压的关系，判断三相负载是否对称以及中线断开的后果。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 5,
+          "minutes": 55,
+          "prereqs": []
+        },
+        {
+          "chapter": "第3章 三相电路与变压器",
+          "title": "变压器的工作原理",
+          "summary": "能写出变比与电压、电流的关系，判断铁损与铜损对效率温升的影响以及额定容量与负载率的关系。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 5,
+          "minutes": 55,
+          "prereqs": [
+            "交流电路的功率与功率因数"
+          ]
+        },
+        {
+          "chapter": "第4章 半导体器件与基本放大电路",
+          "title": "二极管与整流电路",
+          "summary": "能判断二极管的导通状态，画出半波与桥式整流的输出波形，估算输出电压平均值与纹波大小。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 6,
+          "minutes": 55,
+          "prereqs": []
+        },
+        {
+          "chapter": "第4章 半导体器件与基本放大电路",
+          "title": "三极管的放大与工作点",
+          "summary": "能判断放大、饱和与截止三种状态，用图解法确定静态工作点并说明偏置电阻取值的作用。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 5.8,
+          "minutes": 75,
+          "prereqs": [
+            "二极管与整流电路"
+          ]
+        },
+        {
+          "chapter": "第4章 半导体器件与基本放大电路",
+          "title": "共射放大电路的动态分析",
+          "summary": "能画出微变等效电路，计算电压放大倍数与输入输出电阻并判断出现饱和或截止失真的原因。",
+          "importance": 2,
+          "difficulty": 3,
+          "weight": 5,
+          "minutes": 70,
+          "prereqs": [
+            "三极管的放大与工作点"
+          ]
+        },
+        {
+          "chapter": "第5章 集成运算放大器",
+          "title": "集成运放与反馈组态",
+          "summary": "能判断反馈的极性与组态，说明虚短虚断的适用条件并分析负反馈对输入电阻与带宽的改善。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 6,
+          "minutes": 60,
+          "prereqs": []
+        },
+        {
+          "chapter": "第5章 集成运算放大器",
+          "title": "运放的运算与比较电路",
+          "summary": "能设计比例、加法与积分电路，判断比较器的阈值与翻转条件，并说明限幅与输入保护电路的设置。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 6,
+          "minutes": 60,
+          "prereqs": [
+            "集成运放与反馈组态"
+          ]
+        },
+        {
+          "chapter": "第6章 数字逻辑与组合逻辑电路",
+          "title": "逻辑代数与门电路",
+          "summary": "能用公式与卡诺图化简逻辑函数，判断电平与噪声容限的匹配以及扇出系数对级联级数的限制。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 6,
+          "minutes": 55,
+          "prereqs": []
+        },
+        {
+          "chapter": "第6章 数字逻辑与组合逻辑电路",
+          "title": "组合逻辑电路的分析与设计",
+          "summary": "能由真值表写出表达式并化简，用译码器或数据选择器实现给定功能并说明竞争冒险的消除方法。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 6.2,
+          "minutes": 75,
+          "prereqs": [
+            "逻辑代数与门电路"
+          ]
+        },
+        {
+          "chapter": "第7章 时序逻辑电路",
+          "title": "触发器与寄存器原理",
+          "summary": "能写出各类触发器的状态方程，判断边沿触发方式，说明寄存器与锁存器的差别及建立保持时间的影响。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5,
+          "minutes": 55,
+          "prereqs": [
+            "组合逻辑电路的分析与设计"
+          ]
+        },
+        {
+          "chapter": "第7章 时序逻辑电路",
+          "title": "计数器与时序电路分析",
+          "summary": "能由状态图分析计数器的模值，判断能否自启动并设计给定进制的计数电路，比较同步与异步的速度差别。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 6,
+          "minutes": 70,
+          "prereqs": [
+            "触发器与寄存器原理"
+          ]
+        },
+        {
+          "chapter": "第8章 电机与电气控制",
+          "title": "异步电动机与继电控制",
+          "summary": "能说明异步电动机的转差率与转矩特性，读懂自锁与正反转电路的动作顺序并选择过载保护元件。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 5,
+          "minutes": 55,
+          "prereqs": [
+            "三相电路的连接与计算"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "空气动力学",
+      "points": [
+        {
+          "chapter": "第1章 流体属性与静力学",
+          "title": "流体的连续性与压缩性",
+          "summary": "能判断空气在低速与高速情况下可否视为不可压，说明密度变化对连续性方程的影响与分区依据。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 4,
+          "minutes": 40,
+          "prereqs": []
+        },
+        {
+          "chapter": "第1章 流体属性与静力学",
+          "title": "流体静压与压力分布",
+          "summary": "能写出静压随高度变化的规律，判断测压孔读数与来流静压的关系以及安装位置带来的偏差。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 5,
+          "minutes": 50,
+          "prereqs": []
+        },
+        {
+          "chapter": "第2章 流体运动学与伯努利方程",
+          "title": "流线与流量的连续性方程",
+          "summary": "能由截面积变化判断流速变化，用连续性方程与质量流量校核结果并估算收缩处的压力变化。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 5.6,
+          "minutes": 55,
+          "prereqs": []
+        },
+        {
+          "chapter": "第2章 流体运动学与伯努利方程",
+          "title": "伯努利方程的应用",
+          "summary": "能在流管上应用伯努利方程求速度与压力，判断总压与静压之差对应的动压，并说明成立的前提条件。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 6.2,
+          "minutes": 75,
+          "prereqs": [
+            "流线与流量的连续性方程"
+          ]
+        },
+        {
+          "chapter": "第3章 附面层与黏性阻力",
+          "title": "附面层与摩擦阻力",
+          "summary": "能区分层流与湍流附面层，判断转捩位置对摩擦阻力的影响以及表面粗糙度与湍流度的作用。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5,
+          "minutes": 55,
+          "prereqs": [
+            "伯努利方程的应用"
+          ]
+        },
+        {
+          "chapter": "第3章 附面层与黏性阻力",
+          "title": "边界层分离与失速",
+          "summary": "能说明逆压梯度导致边界层分离的机理，判断迎角增大时升力曲线的失速特征以及失速后的抖振。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 5.7,
+          "minutes": 70,
+          "prereqs": [
+            "附面层与摩擦阻力"
+          ]
+        },
+        {
+          "chapter": "第4章 翼型气动特性",
+          "title": "翼型的几何参数与弯度",
+          "summary": "能读出翼型的相对厚度、弯度与后缘角，说明中弧线形状对升力分布的影响以及厚度的作用。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 5.7,
+          "minutes": 50,
+          "prereqs": []
+        },
+        {
+          "chapter": "第4章 翼型气动特性",
+          "title": "升力环量定理与库塔条件",
+          "summary": "能说明环量产生升力的机理，判断迎角与弯度对升力系数斜率的影响并说明后缘条件确定环量的过程。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 6.4,
+          "minutes": 75,
+          "prereqs": []
+        },
+        {
+          "chapter": "第4章 翼型气动特性",
+          "title": "升力系数曲线与临界迎角",
+          "summary": "能读出升力系数曲线的线性段与失速点，判断临界迎角与最大升力系数的关系以及雷诺数变化的影响。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 6,
+          "minutes": 60,
+          "prereqs": [
+            "升力环量定理与库塔条件"
+          ]
+        },
+        {
+          "chapter": "第4章 翼型气动特性",
+          "title": "阻力分类与极曲线",
+          "summary": "能分解零升阻力与诱导阻力，读极曲线判断有利迎角与最大升阻比的位置，并说明选型中的用法。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 6,
+          "minutes": 60,
+          "prereqs": [
+            "升力系数曲线与临界迎角"
+          ]
+        },
+        {
+          "chapter": "第4章 翼型气动特性",
+          "title": "俯仰力矩与焦点位置",
+          "summary": "能说明俯仰力矩随迎角的变化，判断焦点位置与静稳定裕度的关系并说明配平所需舵偏的方向。",
+          "importance": 2,
+          "difficulty": 3,
+          "weight": 5,
+          "minutes": 70,
+          "prereqs": []
+        },
+        {
+          "chapter": "第5章 有限翼展机翼理论",
+          "title": "有限翼展与诱导阻力",
+          "summary": "能说明翼尖涡的形成过程，判断展弦比对诱导阻力系数的影响并解释椭圆环量分布为何阻力最小。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 6.4,
+          "minutes": 75,
+          "prereqs": [
+            "阻力分类与极曲线"
+          ]
+        },
+        {
+          "chapter": "第5章 有限翼展机翼理论",
+          "title": "后掠翼与翼尖失速",
+          "summary": "能说明后掠角对展向流速与有效迎角的影响，判断翼尖先失速的原因与危害以及翼刀抑制分离的作用。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5,
+          "minutes": 55,
+          "prereqs": [
+            "有限翼展与诱导阻力"
+          ]
+        },
+        {
+          "chapter": "第6章 高速与可压缩流动",
+          "title": "马赫数与当地声速",
+          "summary": "能由温度计算当地声速，判断马赫数对应的流动分区，并说明高度与温度变化对声速的影响。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 6,
+          "minutes": 55,
+          "prereqs": []
+        },
+        {
+          "chapter": "第6章 高速与可压缩流动",
+          "title": "激波与波阻的形成",
+          "summary": "能说明正激波前后参数跃变的方向，判断临界马赫数与波阻急剧增加的关系，并区分膨胀波与压缩波。",
+          "importance": 2,
+          "difficulty": 3,
+          "weight": 5,
+          "minutes": 70,
+          "prereqs": [
+            "马赫数与当地声速"
+          ]
+        },
+        {
+          "chapter": "第6章 高速与可压缩流动",
+          "title": "翼型的亚声速与超声速特性",
+          "summary": "能比较亚声速与超声速翼型的形状差别，判断后掠与尖前缘对波阻的减缓作用，并说明阻力发散的含义。",
+          "importance": 2,
+          "difficulty": 3,
+          "weight": 5,
+          "minutes": 70,
+          "prereqs": [
+            "激波与波阻的形成"
+          ]
+        },
+        {
+          "chapter": "第7章 螺旋桨与旋翼气动",
+          "title": "螺旋桨的拉力与效率",
+          "summary": "能说明桨距、前进比与拉力的关系，判断桨叶角与转速匹配对效率的影响以及最佳匹配的选取原则。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 6,
+          "minutes": 65,
+          "prereqs": []
+        },
+        {
+          "chapter": "第7章 螺旋桨与旋翼气动",
+          "title": "旋翼的悬停与前进比",
+          "summary": "能由动量理论估算悬停诱导速度与功率，判断前进比增大时后行桨叶失速的风险以及功率载荷的变化。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 6,
+          "minutes": 70,
+          "prereqs": [
+            "螺旋桨的拉力与效率"
+          ]
+        }
+      ]
+    }
+  ]
+}

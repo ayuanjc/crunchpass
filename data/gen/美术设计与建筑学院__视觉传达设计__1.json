@@ -1,0 +1,830 @@
+{
+  "college": "美术设计与建筑学院",
+  "major": "视觉传达设计",
+  "batch": 1,
+  "courses": [
+    {
+      "name": "设计概论",
+      "points": [
+        {
+          "chapter": "第1章 设计的本质与范畴",
+          "title": "设计的定义与本质属性",
+          "summary": "能按目的性、功能性与审美性三方面界定设计，并判断一项造物或规划活动是否属于设计范畴，说出理由。",
+          "importance": 3,
+          "difficulty": 1,
+          "weight": 9.0,
+          "minutes": 30,
+          "prereqs": []
+        },
+        {
+          "chapter": "第1章 设计的本质与范畴",
+          "title": "设计与艺术的区别和联系",
+          "summary": "能比较设计以解决问题为目标、艺术以自我表达为目标的分野，说明两者在形式语言上的相互借用。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 6.0,
+          "minutes": 45,
+          "prereqs": [
+            "设计的定义与本质属性"
+          ]
+        },
+        {
+          "chapter": "第1章 设计的本质与范畴",
+          "title": "设计活动的基本要素",
+          "summary": "能从人、物、环境、信息四个要素拆解一项设计任务，指出哪个要素构成该任务的主要约束。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 6.0,
+          "minutes": 40,
+          "prereqs": [
+            "设计的定义与本质属性"
+          ]
+        },
+        {
+          "chapter": "第2章 现代设计的历史脉络",
+          "title": "工艺美术运动的主张与局限",
+          "summary": "能说清该运动反对机器粗制、主张回到手工艺与中世纪趣味的立场，并指出它回避批量生产的局限。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 3.5,
+          "minutes": 25,
+          "prereqs": []
+        },
+        {
+          "chapter": "第2章 现代设计的历史脉络",
+          "title": "包豪斯的设计教育理念",
+          "summary": "能概括包豪斯把艺术与技术结合、以基础课程训练形式感的做法，说明它对现代设计教育的奠基作用。",
+          "importance": 2,
+          "difficulty": 1,
+          "weight": 5.5,
+          "minutes": 30,
+          "prereqs": []
+        },
+        {
+          "chapter": "第2章 现代设计的历史脉络",
+          "title": "现代主义设计的形式特征",
+          "summary": "能归纳现代主义重功能、重几何秩序、去除多余装饰的特点，并据此判断一件作品是否属于该风格。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 8.5,
+          "minutes": 50,
+          "prereqs": [
+            "工艺美术运动的主张与局限"
+          ]
+        },
+        {
+          "chapter": "第2章 现代设计的历史脉络",
+          "title": "后现代设计对现代主义的反叛",
+          "summary": "能说明后现代设计借用历史拼贴、隐喻与装饰手法表达多元价值，并区分它与现代主义在取向上的差别。",
+          "importance": 2,
+          "difficulty": 3,
+          "weight": 5.5,
+          "minutes": 60,
+          "prereqs": [
+            "现代主义设计的形式特征"
+          ]
+        },
+        {
+          "chapter": "第3章 设计的分类与领域",
+          "title": "视觉传达设计的范围",
+          "summary": "能列举标志、包装、广告、书籍等门类，说明它们都以图形与文字为媒介向受众传递特定信息。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 3.5,
+          "minutes": 25,
+          "prereqs": []
+        },
+        {
+          "chapter": "第3章 设计的分类与领域",
+          "title": "产品设计与工业设计的分野",
+          "summary": "能从批量生产条件、人机关系与结构可行性三方面，判断产品设计与手工艺设计在做法上的差别。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 3.5,
+          "minutes": 20,
+          "prereqs": []
+        },
+        {
+          "chapter": "第3章 设计的分类与领域",
+          "title": "环境艺术设计与空间设计",
+          "summary": "能区分室内、景观与展示三类空间设计的服务对象，说明环境设计如何通过动线组织人的行为。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 3.0,
+          "minutes": 25,
+          "prereqs": []
+        },
+        {
+          "chapter": "第4章 设计思维与设计方法",
+          "title": "设计程序的四个阶段",
+          "summary": "能按调研分析、概念生成、方案深化、评估实施四阶段描述设计流程，并说出每个阶段的主要产出。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5.5,
+          "minutes": 45,
+          "prereqs": []
+        },
+        {
+          "chapter": "第4章 设计思维与设计方法",
+          "title": "发散思维与收敛思维的配合",
+          "summary": "能在同一题目下用联想、类比、逆向等方式扩展方案，再用设定标准收敛到少数可行方案。",
+          "importance": 2,
+          "difficulty": 3,
+          "weight": 5.5,
+          "minutes": 70,
+          "prereqs": [
+            "设计程序的四个阶段"
+          ]
+        },
+        {
+          "chapter": "第4章 设计思维与设计方法",
+          "title": "设计调研的常用方法",
+          "summary": "能针对给定课题选择问卷、访谈、观察或竞品分析，说明每种方法能取得哪类信息及其局限。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 8.5,
+          "minutes": 55,
+          "prereqs": [
+            "设计程序的四个阶段"
+          ]
+        },
+        {
+          "chapter": "第4章 设计思维与设计方法",
+          "title": "设计评价标准的建立",
+          "summary": "能为方案设定功能、可用、审美与成本四项指标并分配权重，据此排序择优，说明排序结果的理由。",
+          "importance": 1,
+          "difficulty": 3,
+          "weight": 3.0,
+          "minutes": 75,
+          "prereqs": [
+            "设计调研的常用方法"
+          ]
+        },
+        {
+          "chapter": "第5章 设计文化与审美",
+          "title": "功能美与技术美的内涵",
+          "summary": "能解释功能美来自合目的性的形式秩序、技术美来自材料与工艺的真实呈现，并用二者分析具体作品。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5.5,
+          "minutes": 45,
+          "prereqs": []
+        },
+        {
+          "chapter": "第5章 设计文化与审美",
+          "title": "设计中的民族性与时代性",
+          "summary": "能说明传统造物语汇如何被提炼为当代设计语言，并判断作品中传统元素的运用是否生硬贴附。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5.0,
+          "minutes": 40,
+          "prereqs": [
+            "功能美与技术美的内涵"
+          ]
+        },
+        {
+          "chapter": "第5章 设计文化与审美",
+          "title": "形式美法则在设计中的运用",
+          "summary": "能用对称、均衡、节奏、比例等法则分析版式或造型，指出其中一处法则被强调或被破坏的位置。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 8.0,
+          "minutes": 60,
+          "prereqs": []
+        },
+        {
+          "chapter": "第6章 设计伦理与职业责任",
+          "title": "绿色设计与可持续理念",
+          "summary": "能从材料选择、可回收结构与生命周期三方面评价方案的环境代价，并提出一条可执行的改进建议。",
+          "importance": 2,
+          "difficulty": 3,
+          "weight": 5.0,
+          "minutes": 65,
+          "prereqs": [
+            "设计评价标准的建立"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "图形创意",
+      "points": [
+        {
+          "chapter": "第1章 图形与创意的认知",
+          "title": "图形与图案的区别",
+          "summary": "能说明图形以传达概念为目的、图案以装饰秩序为目的，并从功能与构成方式上区分两类视觉样式。",
+          "importance": 2,
+          "difficulty": 1,
+          "weight": 6.0,
+          "minutes": 30,
+          "prereqs": []
+        },
+        {
+          "chapter": "第1章 图形与创意的认知",
+          "title": "创意能力的可训练性",
+          "summary": "能说明创意来自观察、联想与重组而非灵感偶得，并列出三种可以反复练习的创意训练路径。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 3.5,
+          "minutes": 25,
+          "prereqs": []
+        },
+        {
+          "chapter": "第1章 图形与创意的认知",
+          "title": "图形传达的信息层级",
+          "summary": "能判断一张图形的主信息、辅助信息与干扰元素，指出视线最先落入的位置及其形成的视觉原因。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 6.0,
+          "minutes": 50,
+          "prereqs": [
+            "图形与图案的区别"
+          ]
+        },
+        {
+          "chapter": "第2章 联想与想象的展开",
+          "title": "相似联想与接近联想",
+          "summary": "能由一个给定物象写出五条相似联想与五条接近联想，并说明两类联想各自依据的连接关系。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 9.0,
+          "minutes": 55,
+          "prereqs": []
+        },
+        {
+          "chapter": "第2章 联想与想象的展开",
+          "title": "对比联想与因果联想",
+          "summary": "能运用相反属性与因果链条扩展题材，判断某条联想是否已经跳出题目给定的语义范围，并说明判断理由。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5.5,
+          "minutes": 45,
+          "prereqs": [
+            "相似联想与接近联想"
+          ]
+        },
+        {
+          "chapter": "第2章 联想与想象的展开",
+          "title": "通感与跨感官联想",
+          "summary": "能把听觉、触觉与味觉感受转译为形状、肌理与色彩，说明转译所依据的共同感受经验与转化媒介。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 3.5,
+          "minutes": 35,
+          "prereqs": []
+        },
+        {
+          "chapter": "第2章 联想与想象的展开",
+          "title": "联想向图形的转化",
+          "summary": "能把一条文字联想提炼为可画的视觉母题，删去无法图形化的抽象成分，保留可辨认的特征。",
+          "importance": 2,
+          "difficulty": 3,
+          "weight": 5.5,
+          "minutes": 65,
+          "prereqs": [
+            "相似联想与接近联想"
+          ]
+        },
+        {
+          "chapter": "第3章 同构与异构的图形语法",
+          "title": "同构图形的构成条件",
+          "summary": "能说明两个物象必须共用轮廓或结构才能构成同构，并判断一组拼合图形在语法上是否成立。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5.5,
+          "minutes": 50,
+          "prereqs": []
+        },
+        {
+          "chapter": "第3章 同构与异构的图形语法",
+          "title": "异影与异变图形手法",
+          "summary": "能在投影、倒影或渐变中替换局部形态制造意外，并控制替换幅度不破坏原物象的识别，使读者先认出再惊讶。",
+          "importance": 2,
+          "difficulty": 3,
+          "weight": 5.5,
+          "minutes": 65,
+          "prereqs": [
+            "同构图形的构成条件"
+          ]
+        },
+        {
+          "chapter": "第4章 正负形与图底关系",
+          "title": "正负形的互生关系",
+          "summary": "能设计共用边线的黑白图形，使正形与负形各自成象，且两者不互相吞没或读成同一形状。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 8.5,
+          "minutes": 70,
+          "prereqs": [
+            "同构图形的构成条件"
+          ]
+        },
+        {
+          "chapter": "第4章 正负形与图底关系",
+          "title": "图底反转的视觉条件",
+          "summary": "能说出面积、明暗对比与轮廓完整度如何影响图底归属，并调整三者让图形可以从两面读。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5.5,
+          "minutes": 55,
+          "prereqs": [
+            "正负形的互生关系"
+          ]
+        },
+        {
+          "chapter": "第4章 正负形与图底关系",
+          "title": "轮廓线的减省与闭合",
+          "summary": "能删去部分轮廓而保持物象可辨，说明视觉系统依据哪些线索自动补全缺口形成完整形状。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 3.5,
+          "minutes": 30,
+          "prereqs": [
+            "正负形的互生关系"
+          ]
+        },
+        {
+          "chapter": "第5章 夸张变形与拟人手法",
+          "title": "夸张的比例与特征取舍",
+          "summary": "能抓住物象最具辨识度的特征放大，删减次要细节，使夸张后的形象仍可被认作原对象，而不是变成另一种东西。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5.0,
+          "minutes": 45,
+          "prereqs": []
+        },
+        {
+          "chapter": "第5章 夸张变形与拟人手法",
+          "title": "拟人化与生命化处理",
+          "summary": "能对非生命对象添加表情、姿态或动作，并判断拟人之后语义是否与题目主题保持一致，而不流于可爱化。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 3.0,
+          "minutes": 30,
+          "prereqs": []
+        },
+        {
+          "chapter": "第6章 图形语言的组织与系列",
+          "title": "图形的重复与群化",
+          "summary": "能用重复、渐变、发射等方式把单元形组织成画面，说明群化产生的节奏与视觉重心来源。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5.0,
+          "minutes": 60,
+          "prereqs": []
+        },
+        {
+          "chapter": "第6章 图形语言的组织与系列",
+          "title": "图形的系列一致性控制",
+          "summary": "能让一组图形共用笔法、比例与色彩规则，同时保证每个图形单独出现时仍能独立成篇，不靠同一形反复挪用。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 8.5,
+          "minutes": 75,
+          "prereqs": [
+            "图形的重复与群化"
+          ]
+        },
+        {
+          "chapter": "第6章 图形语言的组织与系列",
+          "title": "图形与文字的组合关系",
+          "summary": "能排出图主文辅与文主图辅两种关系，说明哪种组合更适合在短时间内传达核心概念，并给出一句搭配示范。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 3.0,
+          "minutes": 25,
+          "prereqs": [
+            "图形传达的信息层级"
+          ]
+        },
+        {
+          "chapter": "第7章 主题图形创作与评析",
+          "title": "主题图形的方案推演",
+          "summary": "能围绕同一命题产出多稿草图，用识别度、切题度与制作可行性三轮筛选，说明最终稿的取舍理由。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 8.0,
+          "minutes": 85,
+          "prereqs": [
+            "联想向图形的转化",
+            "图形的系列一致性控制"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "字体设计",
+      "points": [
+        {
+          "chapter": "第1章 字体设计的基础认知",
+          "title": "字体设计的三项基本要求",
+          "summary": "能说明可读性、识别性与统一性是字体设计的底线，并判断一款变形字是否越过了可读边界。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 9.0,
+          "minutes": 50,
+          "prereqs": []
+        },
+        {
+          "chapter": "第1章 字体设计的基础认知",
+          "title": "字体与字形的区别",
+          "summary": "能区分作为书写结果的字形与成套设计的字体，说明字库字体在字重与字面上保持一致的道理。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 3.5,
+          "minutes": 25,
+          "prereqs": []
+        },
+        {
+          "chapter": "第2章 汉字的书体演变",
+          "title": "甲骨文到隶书的演变线索",
+          "summary": "能按甲骨、金文、篆书、隶书的先后顺序，说明汉字字形由象形描摹走向符号化的过程与关键转折。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 3.5,
+          "minutes": 30,
+          "prereqs": []
+        },
+        {
+          "chapter": "第2章 汉字的书体演变",
+          "title": "隶变对汉字结构的影响",
+          "summary": "能说明隶变把圆转笔画改为方折、把象形部件抽象为记号，并指出它对今天字形比例与笔顺的影响。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 6.0,
+          "minutes": 45,
+          "prereqs": [
+            "甲骨文到隶书的演变线索"
+          ]
+        },
+        {
+          "chapter": "第2章 汉字的书体演变",
+          "title": "楷书与宋体的关系",
+          "summary": "能说明宋体源自楷书的刻版书写，横细竖粗与笔画末端的顿角来自刀刻与木纹的限制，而非书写习惯。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 6.0,
+          "minutes": 50,
+          "prereqs": [
+            "隶变对汉字结构的影响"
+          ]
+        },
+        {
+          "chapter": "第3章 汉字的结构与笔画规律",
+          "title": "汉字的重心与中宫",
+          "summary": "能判断一个字的重心高低与中宫松紧，并说明收紧或放松中宫如何改变整字的紧凑程度与视觉重量。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5.5,
+          "minutes": 50,
+          "prereqs": []
+        },
+        {
+          "chapter": "第3章 汉字的结构与笔画规律",
+          "title": "汉字的外形与字面率",
+          "summary": "能按方形、梯形、菱形归纳汉字外形，说明字面率大小对排列密度与阅读节奏的影响，并给出调整方向。",
+          "importance": 2,
+          "difficulty": 1,
+          "weight": 5.5,
+          "minutes": 35,
+          "prereqs": [
+            "汉字的重心与中宫"
+          ]
+        },
+        {
+          "chapter": "第3章 汉字的结构与笔画规律",
+          "title": "偏旁部首的比例分配",
+          "summary": "能按左右、上下、包围三类结构分配部件所占面积，使整字在方格内取得视觉均衡而不显偏沉。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 8.5,
+          "minutes": 70,
+          "prereqs": [
+            "汉字的外形与字面率"
+          ]
+        },
+        {
+          "chapter": "第3章 汉字的结构与笔画规律",
+          "title": "笔画的粗细与主次",
+          "summary": "能区分主笔画与副笔画，用粗细变化与收笔处理建立字的骨架，使字形有层次而不呆板，缩小后仍能分辨主笔。",
+          "importance": 2,
+          "difficulty": 3,
+          "weight": 5.5,
+          "minutes": 65,
+          "prereqs": [
+            "偏旁部首的比例分配"
+          ]
+        },
+        {
+          "chapter": "第3章 汉字的结构与笔画规律",
+          "title": "视觉错觉与字形修正",
+          "summary": "能针对横竖等粗显粗、方框显大等错觉做加笔减笔修正，使不同字在并排时字面大小统一。",
+          "importance": 1,
+          "difficulty": 3,
+          "weight": 3.5,
+          "minutes": 60,
+          "prereqs": [
+            "汉字的外形与字面率"
+          ]
+        },
+        {
+          "chapter": "第4章 拉丁字母的构造与分类",
+          "title": "拉丁字母的四线格体系",
+          "summary": "能说出基线、x字高、上伸部与下伸部在四线格中的位置，并按格线准确落笔控制比例，避免大小写混排高低不齐。",
+          "importance": 2,
+          "difficulty": 1,
+          "weight": 5.5,
+          "minutes": 35,
+          "prereqs": []
+        },
+        {
+          "chapter": "第4章 拉丁字母的构造与分类",
+          "title": "衬线体与无衬线体的差别",
+          "summary": "能从笔画末端装饰、粗细对比与笔画收分区分两类字体，并为正文与小字选择更易读的一种。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5.5,
+          "minutes": 45,
+          "prereqs": []
+        },
+        {
+          "chapter": "第4章 拉丁字母的构造与分类",
+          "title": "中西文混排的基线对齐",
+          "summary": "能让中西文共用一条基线，调整字号使两种文字的字面高度看起来一致，不出现大小跳脱。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 3.0,
+          "minutes": 30,
+          "prereqs": []
+        },
+        {
+          "chapter": "第5章 字体的创意变化方法",
+          "title": "笔画的连接与断开",
+          "summary": "能用连笔与断笔改变文字的气质，并判断断开的位置是否造成部件误读或整字结构松散，据此决定连断尺度。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5.0,
+          "minutes": 45,
+          "prereqs": []
+        },
+        {
+          "chapter": "第5章 字体的创意变化方法",
+          "title": "字形的共用与同构",
+          "summary": "能让相邻两字共用一笔或共用一形，使组合后的文字仍各自可读，且共用部分不产生歧义。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 8.5,
+          "minutes": 70,
+          "prereqs": [
+            "笔画的连接与断开"
+          ]
+        },
+        {
+          "chapter": "第5章 字体的创意变化方法",
+          "title": "字体的几何化与手写化",
+          "summary": "能把同一段文字分别做几何构成与手写笔意两种处理，说明各自适用的语境与传达气质，并指出混用的风险。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 3.0,
+          "minutes": 30,
+          "prereqs": []
+        },
+        {
+          "chapter": "第6章 字体编排与阅读效率",
+          "title": "字号、字距与行距的配合",
+          "summary": "能按阅读距离设定字号，并调整字距与行距使正文不显拥挤或松散，保证长文阅读的稳定。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5.0,
+          "minutes": 55,
+          "prereqs": [
+            "衬线体与无衬线体的差别"
+          ]
+        },
+        {
+          "chapter": "第7章 字体标志与字体图形",
+          "title": "字体标志的图形化处理",
+          "summary": "能把品牌名或缩写处理为可独立使用的字体标志，保证缩小到小尺寸后仍然可以辨认，且不依赖色彩区分。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 8.0,
+          "minutes": 80,
+          "prereqs": [
+            "字形的共用与同构"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "书籍与版式设计",
+      "points": [
+        {
+          "chapter": "第1章 书籍的形态与结构",
+          "title": "书籍的基本结构部件",
+          "summary": "能说出封面、环衬、扉页、内文与版权页各自的功能，并按翻阅顺序排出正确的先后次序。",
+          "importance": 3,
+          "difficulty": 1,
+          "weight": 9.0,
+          "minutes": 35,
+          "prereqs": []
+        },
+        {
+          "chapter": "第1章 书籍的形态与结构",
+          "title": "开本与书籍形态的选择",
+          "summary": "能按读者对象与内容体量选择开本，说明开本如何影响翻阅手感、版面容量与印制成本，并给出一例。",
+          "importance": 2,
+          "difficulty": 1,
+          "weight": 6.0,
+          "minutes": 40,
+          "prereqs": [
+            "书籍的基本结构部件"
+          ]
+        },
+        {
+          "chapter": "第1章 书籍的形态与结构",
+          "title": "平装与精装的装订差别",
+          "summary": "能从书脊形式、封面材料与翻阅平展度区分两种装订方式，并判断某部书稿更适合哪一种。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 3.5,
+          "minutes": 25,
+          "prereqs": [
+            "书籍的基本结构部件"
+          ]
+        },
+        {
+          "chapter": "第2章 版式设计的基本元素",
+          "title": "版心的界定与留白",
+          "summary": "能划定版心范围，说明四边留白的比例差异如何影响页面的呼吸感，以及装订侧需预留的余量。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 6.0,
+          "minutes": 55,
+          "prereqs": []
+        },
+        {
+          "chapter": "第2章 版式设计的基本元素",
+          "title": "版面率与图文面积比",
+          "summary": "能估算版面率，判断图文占比过高时页面是否显得压迫，并给出缩小图幅或加大留白的方向。",
+          "importance": 1,
+          "difficulty": 2,
+          "weight": 3.5,
+          "minutes": 45,
+          "prereqs": [
+            "版心的界定与留白"
+          ]
+        },
+        {
+          "chapter": "第2章 版式设计的基本元素",
+          "title": "点的聚散与线的分割",
+          "summary": "能用点的疏密与线的方向切分版面，说明二者如何引导视线、建立页面的阅读顺序与停顿。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 3.5,
+          "minutes": 30,
+          "prereqs": [
+            "版心的界定与留白"
+          ]
+        },
+        {
+          "chapter": "第3章 网格与版面秩序",
+          "title": "网格的类型与建立",
+          "summary": "能按内容栏数建立分栏网格与基线网格，说明网格对多页版面统一与图文对齐的作用，以及栏宽与字号的换算关系。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 8.5,
+          "minutes": 55,
+          "prereqs": [
+            "版心的界定与留白"
+          ]
+        },
+        {
+          "chapter": "第3章 网格与版面秩序",
+          "title": "网格的遵守与破格",
+          "summary": "能判断一页是否守住网格，并在需要强调处做出有理由的破格，使版面有变化而不失控，且保留一条对齐线。",
+          "importance": 2,
+          "difficulty": 3,
+          "weight": 5.5,
+          "minutes": 70,
+          "prereqs": [
+            "网格的类型与建立"
+          ]
+        },
+        {
+          "chapter": "第3章 网格与版面秩序",
+          "title": "对称与不对称版面的取舍",
+          "summary": "能比较对称版面的稳定感与不对称版面的动势，按内容性质与读者情绪选择其中一种，并说明另一者为何不适合。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 3.0,
+          "minutes": 30,
+          "prereqs": [
+            "网格的类型与建立"
+          ]
+        },
+        {
+          "chapter": "第4章 文字的编排与阅读",
+          "title": "字号与阅读距离的匹配",
+          "summary": "能按读者年龄与阅读距离确定正文字号，说明字号偏小时行距与字距需要如何相应配合，避免阅读疲劳。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 8.5,
+          "minutes": 50,
+          "prereqs": []
+        },
+        {
+          "chapter": "第4章 文字的编排与阅读",
+          "title": "行距与行长度的关系",
+          "summary": "能说明行长增加时行距需相应加大，并按每行字数判断当前行距是否适合连续阅读，给出调整区间。",
+          "importance": 2,
+          "difficulty": 1,
+          "weight": 5.5,
+          "minutes": 35,
+          "prereqs": [
+            "字号与阅读距离的匹配"
+          ]
+        },
+        {
+          "chapter": "第4章 文字的编排与阅读",
+          "title": "字距调整与避头尾处理",
+          "summary": "能对标题做字距微调，处理标点避头尾与行末孤字，使文字块的边缘整齐、断行自然，不出现孤字与孤行。",
+          "importance": 2,
+          "difficulty": 3,
+          "weight": 5.5,
+          "minutes": 60,
+          "prereqs": [
+            "行距与行长度的关系"
+          ]
+        },
+        {
+          "chapter": "第4章 文字的编排与阅读",
+          "title": "中西文混排的基线统一",
+          "summary": "能让中文与西文共用一条基线，调整字号使两种文字的字面高度接近，避免行内忽大忽小。",
+          "importance": 2,
+          "difficulty": 3,
+          "weight": 5.5,
+          "minutes": 65,
+          "prereqs": [
+            "行距与行长度的关系"
+          ]
+        },
+        {
+          "chapter": "第5章 图文的层级与关系",
+          "title": "图文关系的三种基本型",
+          "summary": "能排出图主文辅、文主图辅与图文并置三种关系，说明各自适合的内容类型与阅读节奏，并指出常见误用。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5.5,
+          "minutes": 50,
+          "prereqs": []
+        },
+        {
+          "chapter": "第5章 图文的层级与关系",
+          "title": "视觉层级的信息排序",
+          "summary": "能用大小、位置与色彩强弱排出标题、导语、正文的层级，使读者按设计好的顺序读取，而不被最亮的元素带走。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 8.0,
+          "minutes": 50,
+          "prereqs": [
+            "图文关系的三种基本型"
+          ]
+        },
+        {
+          "chapter": "第6章 书籍整体设计流程",
+          "title": "书籍设计的整体流程",
+          "summary": "能按内容梳理、风格定位、版式试排、校样修订与付印五个步骤安排一本书的设计工作，并说明各阶段的交付成果。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5.0,
+          "minutes": 50,
+          "prereqs": []
+        },
+        {
+          "chapter": "第6章 书籍整体设计流程",
+          "title": "系列书的统一与差异",
+          "summary": "能让丛书共用版式规则，又通过色彩或主图区分各分册，使读者既不误认也不觉零散，并说明可变的要素范围。",
+          "importance": 1,
+          "difficulty": 3,
+          "weight": 3.0,
+          "minutes": 60,
+          "prereqs": [
+            "书籍设计的整体流程"
+          ]
+        },
+        {
+          "chapter": "第7章 印刷工艺与材料",
+          "title": "纸张与印刷工艺的选择",
+          "summary": "能按图文精度与预算选择纸张克重与印刷方式，说明工艺选择对成品观感与成本的影响，并指出最易出问题的环节。",
+          "importance": 2,
+          "difficulty": 3,
+          "weight": 5.0,
+          "minutes": 65,
+          "prereqs": [
+            "书籍设计的整体流程"
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,839 @@
+{
+  "college": "体育科学学院",
+  "major": "休闲体育",
+  "batch": 2,
+  "courses": [
+    {
+      "name": "运动解剖学",
+      "points": [
+        {
+          "chapter": "第1章 运动解剖学绪论",
+          "title": "运动解剖学的定位术语与轴面",
+          "summary": "能正确使用上、下、前、后与内、外等方位术语，说明三个基本轴与三个基本面的对应关系。",
+          "importance": 3,
+          "difficulty": 1,
+          "weight": 6.7,
+          "minutes": 30,
+          "prereqs": []
+        },
+        {
+          "chapter": "第1章 运动解剖学绪论",
+          "title": "人体解剖学姿势的定义",
+          "summary": "能陈述解剖学姿势的站立方向与掌心朝前的要求，判断某结构描述在解剖学姿势下的方位是否正确。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 4.7,
+          "minutes": 25,
+          "prereqs": [
+            "运动解剖学的定位术语与轴面"
+          ]
+        },
+        {
+          "chapter": "第2章 骨与骨连结",
+          "title": "骨的构造与生长方式",
+          "summary": "能说明骨膜、骨质与骨髓的构成及其作用，判断长骨在生长发育中增粗与增长所依赖的不同机制。",
+          "importance": 2,
+          "difficulty": 1,
+          "weight": 5.2,
+          "minutes": 30,
+          "prereqs": []
+        },
+        {
+          "chapter": "第2章 骨与骨连结",
+          "title": "关节的结构与运动形式",
+          "summary": "能说明关节面、关节囊与关节腔的构成，判断某一关节可完成的屈伸、内收外展与旋转运动。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 6.2,
+          "minutes": 50,
+          "prereqs": [
+            "骨的构造与生长方式"
+          ]
+        },
+        {
+          "chapter": "第2章 骨与骨连结",
+          "title": "肩关节的组成与运动幅度",
+          "summary": "能说明肩关节的骨性构成与韧带装置，判断其为何成为全身活动度最大而稳定性较差的关节。",
+          "importance": 2,
+          "difficulty": 3,
+          "weight": 5.7,
+          "minutes": 60,
+          "prereqs": [
+            "关节的结构与运动形式"
+          ]
+        },
+        {
+          "chapter": "第2章 骨与骨连结",
+          "title": "脊柱的连结与生理弯曲",
+          "summary": "能说明椎间盘与韧带的连结方式，判断颈曲、胸曲、腰曲与骶曲的形态及缓冲震荡的作用。",
+          "importance": 1,
+          "difficulty": 2,
+          "weight": 5.2,
+          "minutes": 45,
+          "prereqs": [
+            "骨的构造与生长方式"
+          ]
+        },
+        {
+          "chapter": "第3章 骨骼肌",
+          "title": "骨骼肌的构造与辅助结构",
+          "summary": "能说明肌腹、肌腱与腱鞘、滑膜囊的构成，判断一块肌肉收缩时力如何经肌腱传递到骨并产生运动。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 5.7,
+          "minutes": 50,
+          "prereqs": []
+        },
+        {
+          "chapter": "第3章 骨骼肌",
+          "title": "肌肉的起止点与工作条件",
+          "summary": "能区分起点与止点并说明固定条件的变化，判断同一肌肉在不同固定条件下产生的动作差异。",
+          "importance": 2,
+          "difficulty": 3,
+          "weight": 6.1,
+          "minutes": 65,
+          "prereqs": [
+            "骨骼肌的构造与辅助结构"
+          ]
+        },
+        {
+          "chapter": "第3章 骨骼肌",
+          "title": "肌肉工作性质与协同关系",
+          "summary": "能区分动力性与静力性工作，说明原动肌、拮抗肌、固定肌与中和肌在一次动作中如何相互配合。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 6.1,
+          "minutes": 55,
+          "prereqs": [
+            "肌肉的起止点与工作条件"
+          ]
+        },
+        {
+          "chapter": "第3章 骨骼肌",
+          "title": "主要肌群的位置与功能",
+          "summary": "能指出胸大肌、背阔肌、三角肌与股四头肌的位置，判断各肌收缩时能使哪些关节产生何种运动。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5.6,
+          "minutes": 50,
+          "prereqs": [
+            "骨骼肌的构造与辅助结构"
+          ]
+        },
+        {
+          "chapter": "第4章 体育动作的解剖学分析",
+          "title": "动作分析的步骤与环节划分",
+          "summary": "能按确定环节、划分阶段与分析肌肉工作的步骤完成动作分析，判断动作各阶段的受力特点。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 6.6,
+          "minutes": 70,
+          "prereqs": [
+            "肌肉工作性质与协同关系"
+          ]
+        },
+        {
+          "chapter": "第4章 体育动作的解剖学分析",
+          "title": "上肢推拉动作的解剖学分析",
+          "summary": "能分析卧推与引体向上中肩、肘关节的运动方向与主要工作肌群，判断动作各阶段原动肌的变化。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 6.6,
+          "minutes": 70,
+          "prereqs": [
+            "动作分析的步骤与环节划分"
+          ]
+        },
+        {
+          "chapter": "第4章 体育动作的解剖学分析",
+          "title": "下肢蹬伸动作的解剖学分析",
+          "summary": "能分析深蹲起立时髋、膝、踝关节的运动方向与工作肌群，判断蹬伸各阶段肌肉工作的性质变化。",
+          "importance": 2,
+          "difficulty": 3,
+          "weight": 5.6,
+          "minutes": 65,
+          "prereqs": [
+            "动作分析的步骤与环节划分"
+          ]
+        },
+        {
+          "chapter": "第5章 内脏器官",
+          "title": "呼吸系统的组成与呼吸肌",
+          "summary": "能说明呼吸道与肺的组成，判断膈肌与肋间外肌在吸气中收缩时胸廓容积与胸腔压力的变化。",
+          "importance": 1,
+          "difficulty": 2,
+          "weight": 4.6,
+          "minutes": 45,
+          "prereqs": []
+        },
+        {
+          "chapter": "第5章 内脏器官",
+          "title": "心脏结构与血液循环路径",
+          "summary": "能说明心腔、瓣膜与传导系统的构成，判断体循环与肺循环中血液流经各心腔与血管的顺序。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5.1,
+          "minutes": 50,
+          "prereqs": []
+        },
+        {
+          "chapter": "第6章 神经系统与运动控制",
+          "title": "神经系统的组成与反射弧",
+          "summary": "能说明中枢神经与周围神经的分部，判断反射弧五个环节中任一环节受损后出现的功能变化。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5.1,
+          "minutes": 45,
+          "prereqs": []
+        },
+        {
+          "chapter": "第7章 感觉器官与运动",
+          "title": "本体感受器的位置与作用",
+          "summary": "能指出肌梭与腱器官在肌肉中的位置，判断肌肉被牵拉时本体感受器传入冲动引起的调节反应。",
+          "importance": 1,
+          "difficulty": 2,
+          "weight": 4.6,
+          "minutes": 40,
+          "prereqs": [
+            "神经系统的组成与反射弧"
+          ]
+        },
+        {
+          "chapter": "第8章 不同人群的解剖学特点",
+          "title": "儿童少年骨骼肌的解剖特点",
+          "summary": "能说明儿童少年骨的可塑性与肌肉发育的不均衡特点，判断过早施加大量负荷的力量训练带来的风险。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 4.6,
+          "minutes": 25,
+          "prereqs": [
+            "骨的构造与生长方式"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "运动生理学",
+      "points": [
+        {
+          "chapter": "第1章 运动生理学基础",
+          "title": "运动生理学的研究任务",
+          "summary": "能说明运动生理学研究人体在运动中的机能变化规律，判断一项训练现象属于哪个生理系统的问题。",
+          "importance": 2,
+          "difficulty": 1,
+          "weight": 4.7,
+          "minutes": 25,
+          "prereqs": []
+        },
+        {
+          "chapter": "第1章 运动生理学基础",
+          "title": "人体生理机能的调节方式",
+          "summary": "能区分神经调节、体液调节与自身调节的特点，判断某一机能变化主要由哪种调节方式完成。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 4.7,
+          "minutes": 30,
+          "prereqs": [
+            "运动生理学的研究任务"
+          ]
+        },
+        {
+          "chapter": "第2章 骨骼肌机能",
+          "title": "肌纤维类型与收缩特征",
+          "summary": "能区分快肌与慢肌纤维在形态、代谢与收缩速度上的特点，判断不同项目运动员肌纤维类型的分布倾向。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 6.2,
+          "minutes": 50,
+          "prereqs": []
+        },
+        {
+          "chapter": "第2章 骨骼肌机能",
+          "title": "肌肉收缩的滑行学说",
+          "summary": "能说明粗肌丝与细肌丝相对滑行以及钙离子触发的横桥摆动，判断肌肉收缩与放松的分子过程。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5.7,
+          "minutes": 50,
+          "prereqs": [
+            "肌纤维类型与收缩特征"
+          ]
+        },
+        {
+          "chapter": "第2章 骨骼肌机能",
+          "title": "肌肉力量与生理横断面",
+          "summary": "能说明生理横断面与肌肉力量的关系，判断肌肉初长度与牵拉速度对收缩力量产生影响的方向。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5.2,
+          "minutes": 45,
+          "prereqs": [
+            "肌纤维类型与收缩特征"
+          ]
+        },
+        {
+          "chapter": "第3章 能量代谢",
+          "title": "三大供能系统的特点",
+          "summary": "能比较磷酸原、糖酵解与有氧氧化系统的输出功率与持续时间，判断某项目的主要供能方式。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 6.7,
+          "minutes": 55,
+          "prereqs": []
+        },
+        {
+          "chapter": "第3章 能量代谢",
+          "title": "运动时能量供应的顺序",
+          "summary": "能说明不同强度与时长运动中供能系统的接续关系，判断比赛关键时刻机体能量供应的主要来源。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 6.2,
+          "minutes": 65,
+          "prereqs": [
+            "三大供能系统的特点"
+          ]
+        },
+        {
+          "chapter": "第4章 呼吸与循环机能",
+          "title": "氧运输系统的组成",
+          "summary": "能说明呼吸、血液与循环在氧运输中的分工，判断某一环受损时最大摄氧能力的下降原因。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 4.7,
+          "minutes": 30,
+          "prereqs": []
+        },
+        {
+          "chapter": "第4章 呼吸与循环机能",
+          "title": "运动中血压与心输出量变化",
+          "summary": "能说明运动时心率、每搏输出量与血压的变化趋势，判断不同强度运动时循环机能的调节过程。",
+          "importance": 2,
+          "difficulty": 3,
+          "weight": 6.2,
+          "minutes": 60,
+          "prereqs": [
+            "氧运输系统的组成"
+          ]
+        },
+        {
+          "chapter": "第4章 呼吸与循环机能",
+          "title": "肺通气功能的评定指标",
+          "summary": "能说明肺活量、时间肺活量与每分通气量的含义与差别，判断某受试者肺通气功能的强弱。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 5.2,
+          "minutes": 35,
+          "prereqs": [
+            "氧运输系统的组成"
+          ]
+        },
+        {
+          "chapter": "第5章 运动技能形成",
+          "title": "运动技能形成的时相划分",
+          "summary": "能描述泛化、分化、巩固与自动化四个时相的动作表现，判断学习者动作技能当前所处的时相。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5.7,
+          "minutes": 50,
+          "prereqs": []
+        },
+        {
+          "chapter": "第6章 有氧与无氧工作能力",
+          "title": "最大摄氧量的影响因素",
+          "summary": "能说明心肺功能、肌肉利用氧能力与遗传对最大摄氧量的影响，判断训练提高其水平的途径。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 6.2,
+          "minutes": 55,
+          "prereqs": [
+            "氧运输系统的组成"
+          ]
+        },
+        {
+          "chapter": "第6章 有氧与无氧工作能力",
+          "title": "乳酸阈与无氧工作能力",
+          "summary": "能说明乳酸阈的测定方法与意义，判断耐力水平不同者在同一负荷下血乳酸反应出现的差异。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 6.7,
+          "minutes": 65,
+          "prereqs": [
+            "最大摄氧量的影响因素"
+          ]
+        },
+        {
+          "chapter": "第7章 运动性疲劳与恢复",
+          "title": "运动性疲劳的产生机制",
+          "summary": "能列举能量耗竭、代谢产物堆积与中枢抑制等疲劳学说，判断某次运动性疲劳的主要成因。",
+          "importance": 2,
+          "difficulty": 3,
+          "weight": 5.7,
+          "minutes": 60,
+          "prereqs": [
+            "运动时能量供应的顺序"
+          ]
+        },
+        {
+          "chapter": "第7章 运动性疲劳与恢复",
+          "title": "恢复过程与超量恢复规律",
+          "summary": "能说明恢复过程各阶段的机能变化，判断训练间隔安排与超量恢复出现时机之间的相互关系。",
+          "importance": 2,
+          "difficulty": 3,
+          "weight": 6.2,
+          "minutes": 65,
+          "prereqs": [
+            "运动性疲劳的产生机制"
+          ]
+        },
+        {
+          "chapter": "第8章 特殊人群与环境中的运动",
+          "title": "儿童少年的生理特点与训练",
+          "summary": "能说明儿童少年心肺功能与骨骼发育的特点，判断耐力与力量训练在少年阶段的负荷安排要点。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 4.7,
+          "minutes": 40,
+          "prereqs": []
+        },
+        {
+          "chapter": "第8章 特殊人群与环境中的运动",
+          "title": "高原环境对运动能力的影响",
+          "summary": "能说明高原低氧环境对氧运输与运动能力的影响，判断高原训练与比赛适应需要注意的基本要求。",
+          "importance": 1,
+          "difficulty": 2,
+          "weight": 4.7,
+          "minutes": 45,
+          "prereqs": [
+            "肺通气功能的评定指标"
+          ]
+        },
+        {
+          "chapter": "第8章 特殊人群与环境中的运动",
+          "title": "女子月经周期的运动安排",
+          "summary": "能说明月经周期各阶段的机能变化与不适反应，判断经期训练在负荷与内容上应作出的调整。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 4.6,
+          "minutes": 25,
+          "prereqs": []
+        }
+      ]
+    },
+    {
+      "name": "体育科研方法",
+      "points": [
+        {
+          "chapter": "第1章 体育科学研究概述",
+          "title": "体育科研的基本程序",
+          "summary": "能按选题、设计、实施、分析与成文排出研究程序，判断一项研究在哪个环节出现了疏漏。",
+          "importance": 2,
+          "difficulty": 1,
+          "weight": 5.2,
+          "minutes": 30,
+          "prereqs": []
+        },
+        {
+          "chapter": "第1章 体育科学研究概述",
+          "title": "科学研究的类型划分",
+          "summary": "能区分基础研究、应用研究与开发研究三类研究，判断一项体育研究属于哪种类型及其成果形式。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 4.7,
+          "minutes": 25,
+          "prereqs": [
+            "体育科研的基本程序"
+          ]
+        },
+        {
+          "chapter": "第2章 选题与文献综述",
+          "title": "选题的原则与来源",
+          "summary": "能说明选题需要具备价值性、创新性与可行性三项要求，判断一个研究题目在哪些方面存在缺陷。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 5.7,
+          "minutes": 45,
+          "prereqs": []
+        },
+        {
+          "chapter": "第2章 选题与文献综述",
+          "title": "文献综述的撰写步骤",
+          "summary": "能按检索、筛选、归类与评述四步组织文献综述，判断一篇综述是否停留在罗列文献而未作评析。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 6.2,
+          "minutes": 50,
+          "prereqs": [
+            "选题的原则与来源"
+          ]
+        },
+        {
+          "chapter": "第2章 选题与文献综述",
+          "title": "文献检索的数据库与策略",
+          "summary": "能选择合适的数据库与检索词组合并调整检索式，判断检索结果偏多或偏少时应改变的检索条件。",
+          "importance": 1,
+          "difficulty": 2,
+          "weight": 5.7,
+          "minutes": 45,
+          "prereqs": [
+            "选题的原则与来源"
+          ]
+        },
+        {
+          "chapter": "第3章 研究设计",
+          "title": "变量的类型与操作定义",
+          "summary": "能区分自变量、因变量与控制变量，判断研究设计中某一变量缺少操作定义会带来哪些测量问题。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 6.2,
+          "minutes": 50,
+          "prereqs": []
+        },
+        {
+          "chapter": "第3章 研究设计",
+          "title": "研究假设的提出与检验",
+          "summary": "能说明研究假设需要具备可检验性与明确表述，判断一个假设能否被观察或实验数据所支持或否定。",
+          "importance": 2,
+          "difficulty": 3,
+          "weight": 5.7,
+          "minutes": 60,
+          "prereqs": [
+            "变量的类型与操作定义"
+          ]
+        },
+        {
+          "chapter": "第3章 研究设计",
+          "title": "抽样方法的类型与适用",
+          "summary": "能区分简单随机、分层与整群抽样的适用条件，判断某研究样本的代表性及抽样方式选择是否恰当。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 6.1,
+          "minutes": 60,
+          "prereqs": [
+            "变量的类型与操作定义"
+          ]
+        },
+        {
+          "chapter": "第4章 观察法与调查法",
+          "title": "观察法的实施要求",
+          "summary": "能说明观察法需要明确观察指标与记录方式并控制观察误差，判断一份观察记录表在指标上的不足。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5.1,
+          "minutes": 45,
+          "prereqs": []
+        },
+        {
+          "chapter": "第4章 观察法与调查法",
+          "title": "问卷设计的基本结构",
+          "summary": "能说明问卷的指导语、题目与选项编排要求，判断题目存在诱导性或歧义时应如何修改措辞。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 6.1,
+          "minutes": 50,
+          "prereqs": []
+        },
+        {
+          "chapter": "第4章 观察法与调查法",
+          "title": "访谈法的实施技巧",
+          "summary": "能说明访谈提纲编制与追问技巧，判断访谈中出现引导性回答时应如何调整提问方式与顺序。",
+          "importance": 2,
+          "difficulty": 1,
+          "weight": 4.6,
+          "minutes": 30,
+          "prereqs": [
+            "问卷设计的基本结构"
+          ]
+        },
+        {
+          "chapter": "第5章 实验法",
+          "title": "实验设计的对照原则",
+          "summary": "能说明设立对照组的必要性与组间均衡要求，判断某实验缺少对照时研究结论的可靠性受到的影响。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 6.1,
+          "minutes": 65,
+          "prereqs": []
+        },
+        {
+          "chapter": "第5章 实验法",
+          "title": "单组与组间实验设计",
+          "summary": "能比较单组前后测与组间设计的优缺点，判断某一研究问题适合采用哪种实验设计形式及理由。",
+          "importance": 2,
+          "difficulty": 3,
+          "weight": 5.6,
+          "minutes": 60,
+          "prereqs": [
+            "实验设计的对照原则"
+          ]
+        },
+        {
+          "chapter": "第6章 数据处理与统计",
+          "title": "描述统计指标的选择",
+          "summary": "能按数据分布选择合适的集中量与离散程度指标，判断用平均数描述偏态数据带来的偏差。",
+          "importance": 1,
+          "difficulty": 2,
+          "weight": 5.6,
+          "minutes": 50,
+          "prereqs": []
+        },
+        {
+          "chapter": "第6章 数据处理与统计",
+          "title": "假设检验的基本步骤",
+          "summary": "能按建立假设、选择检验方法、确定显著性水平与推断结论排出步骤，判断结论表述的正误。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 6.6,
+          "minutes": 65,
+          "prereqs": [
+            "描述统计指标的选择"
+          ]
+        },
+        {
+          "chapter": "第7章 论文撰写与规范",
+          "title": "论文结构的组成要素",
+          "summary": "能说明摘要、前言、方法、结果与讨论的功能，判断一篇论文各部分的内容安排是否合理。",
+          "importance": 2,
+          "difficulty": 1,
+          "weight": 5.6,
+          "minutes": 30,
+          "prereqs": []
+        },
+        {
+          "chapter": "第7章 论文撰写与规范",
+          "title": "参考文献的著录格式",
+          "summary": "能按期刊、专著与电子资源的著录要素排列文献条目，判断一条参考文献中缺失的字段与标点。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 4.6,
+          "minutes": 25,
+          "prereqs": []
+        },
+        {
+          "chapter": "第8章 学术规范与成果评价",
+          "title": "学术不端的常见类型",
+          "summary": "能区分抄袭、篡改、伪造与不当署名四类行为，判断某一研究行为是否构成学术不端及其性质。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 4.6,
+          "minutes": 25,
+          "prereqs": []
+        }
+      ]
+    },
+    {
+      "name": "户外拓展训练",
+      "points": [
+        {
+          "chapter": "第1章 户外拓展训练概述",
+          "title": "户外拓展训练的起源与内涵",
+          "summary": "能说明拓展训练的起源背景与体验式特点，判断一项户外活动是否具备拓展训练的核心要素。",
+          "importance": 2,
+          "difficulty": 1,
+          "weight": 4.5,
+          "minutes": 30,
+          "prereqs": []
+        },
+        {
+          "chapter": "第1章 户外拓展训练概述",
+          "title": "拓展训练与体育课程的关系",
+          "summary": "能说明拓展训练在目标设定与组织形式上与体育课程的异同，判断二者相互结合的可行方式。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 4.5,
+          "minutes": 25,
+          "prereqs": [
+            "户外拓展训练的起源与内涵"
+          ]
+        },
+        {
+          "chapter": "第1章 户外拓展训练概述",
+          "title": "户外拓展训练的基本特征",
+          "summary": "能概括体验性、挑战性与团队性三个特征，判断某课程方案是否偏离拓展训练的基本要求。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 4.5,
+          "minutes": 30,
+          "prereqs": []
+        },
+        {
+          "chapter": "第2章 体验式学习的理论基础",
+          "title": "体验式学习循环的四环节",
+          "summary": "能按具体体验、反思观察、抽象概括与行动应用排出学习循环，判断活动环节缺失的影响。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 5.5,
+          "minutes": 50,
+          "prereqs": []
+        },
+        {
+          "chapter": "第2章 体验式学习的理论基础",
+          "title": "团队发展阶段的划分",
+          "summary": "能描述组建、震荡、规范与高效四个阶段的团队表现，判断某一小组当前所处的团队发展阶段。",
+          "importance": 2,
+          "difficulty": 1,
+          "weight": 4.5,
+          "minutes": 30,
+          "prereqs": []
+        },
+        {
+          "chapter": "第3章 户外安全与风险管理",
+          "title": "户外风险的识别与评估",
+          "summary": "能从人、装备、环境与组织四方面识别风险，判断某项活动风险等级及应采取的预防措施。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 6,
+          "minutes": 55,
+          "prereqs": []
+        },
+        {
+          "chapter": "第3章 户外安全与风险管理",
+          "title": "拓展场地的安全检查要点",
+          "summary": "能说明器械、绳索与场地的安全检查项目，判断一份场地检查记录中可能遗漏的安全隐患。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5.5,
+          "minutes": 50,
+          "prereqs": [
+            "户外风险的识别与评估"
+          ]
+        },
+        {
+          "chapter": "第3章 户外安全与风险管理",
+          "title": "意外伤害的现场处置",
+          "summary": "能按评估现场、呼救与急救的顺序处置伤害，判断骨折、中暑等情况的现场处理是否得当。",
+          "importance": 2,
+          "difficulty": 3,
+          "weight": 5.5,
+          "minutes": 65,
+          "prereqs": [
+            "户外风险的识别与评估"
+          ]
+        },
+        {
+          "chapter": "第4章 常用地面项目",
+          "title": "信任背摔的组织与保护",
+          "summary": "能说明背摔动作要领与保护人员的站位与手法，判断一次信任背摔组织过程中保护不到位的环节。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 5.5,
+          "minutes": 50,
+          "prereqs": [
+            "团队发展阶段的划分"
+          ]
+        },
+        {
+          "chapter": "第4章 常用地面项目",
+          "title": "地面项目的破冰与分组",
+          "summary": "能说明破冰游戏的选择依据与分组方式，判断一次破冰活动在打破人际隔阂上的实际效果。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 4.5,
+          "minutes": 30,
+          "prereqs": []
+        },
+        {
+          "chapter": "第5章 高空与绳索项目",
+          "title": "绳结打法与绳索系统",
+          "summary": "能打出八字结、双套结等常用绳结并说明用途，判断绳索系统连接方式的可靠性与失效风险。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 6,
+          "minutes": 50,
+          "prereqs": []
+        },
+        {
+          "chapter": "第5章 高空与绳索项目",
+          "title": "高空项目的保护装备使用",
+          "summary": "能说明安全带、主锁与头盔的检查与穿戴要求，判断高空项目装备使用中存在的错误做法。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 6,
+          "minutes": 60,
+          "prereqs": [
+            "绳结打法与绳索系统"
+          ]
+        },
+        {
+          "chapter": "第5章 高空与绳索项目",
+          "title": "保护站的设置要求",
+          "summary": "能说明保护站需要具备独立、均衡与冗余三项要求，判断某一保护站设置在技术上的具体缺陷。",
+          "importance": 2,
+          "difficulty": 3,
+          "weight": 5.5,
+          "minutes": 65,
+          "prereqs": [
+            "绳结打法与绳索系统"
+          ]
+        },
+        {
+          "chapter": "第6章 野外活动与定向",
+          "title": "定向越野的读图与判向",
+          "summary": "能说明地图符号与指北针的配合使用方法，判断在野外实地中确定站立点与行进方向的操作步骤。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 6.5,
+          "minutes": 65,
+          "prereqs": []
+        },
+        {
+          "chapter": "第6章 野外活动与定向",
+          "title": "野外徒步的行程安排",
+          "summary": "能说明路程、累计爬升与休息点的安排原则，判断一份徒步计划在时间与体力分配上的问题。",
+          "importance": 1,
+          "difficulty": 2,
+          "weight": 5,
+          "minutes": 45,
+          "prereqs": []
+        },
+        {
+          "chapter": "第7章 团队带领与引导反思",
+          "title": "团队带领的引导反思技术",
+          "summary": "能说明回顾、联系与迁移三个引导层次，判断带领者在分享环节所提问题是否具有引导效力。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 6,
+          "minutes": 55,
+          "prereqs": [
+            "体验式学习循环的四环节"
+          ]
+        },
+        {
+          "chapter": "第7章 团队带领与引导反思",
+          "title": "活动分享环节的组织",
+          "summary": "能说明分享环节的先后顺序与氛围营造要求，判断分享流于表面时带领者应作出哪些具体调整。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 4.5,
+          "minutes": 40,
+          "prereqs": [
+            "团队带领的引导反思技术"
+          ]
+        },
+        {
+          "chapter": "第8章 课程设计与效果评价",
+          "title": "拓展课程的目标设定",
+          "summary": "能按知识、能力与情感三个维度设定课程目标，判断所设定的课程目标表述是否具体可评价。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5.5,
+          "minutes": 45,
+          "prereqs": [
+            "体验式学习循环的四环节"
+          ]
+        },
+        {
+          "chapter": "第8章 课程设计与效果评价",
+          "title": "拓展训练效果的评价方法",
+          "summary": "能说明观察记录、问卷与访谈在效果评价中的配合方式，判断评价方案能否反映行为迁移。",
+          "importance": 1,
+          "difficulty": 3,
+          "weight": 4.5,
+          "minutes": 60,
+          "prereqs": [
+            "拓展课程的目标设定"
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,791 @@
+{
+  "college": "大数据学院",
+  "major": "数据计算及应用",
+  "batch": 2,
+  "courses": [
+    {
+      "name": "Python程序设计",
+      "points": [
+        {
+          "chapter": "第1章 变量与基本语法",
+          "title": "变量类型与动态类型的运行机制",
+          "summary": "判断一段赋值语句后各变量的类型，说明名称绑定与对象引用的区别，并能写出完整步骤，并说明判断依据。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 5.1,
+          "minutes": 35,
+          "prereqs": []
+        },
+        {
+          "chapter": "第1章 变量与基本语法",
+          "title": "数值与字符串的运算与格式化",
+          "summary": "完成数值运算与字符串拼接，选择格式化方式输出指定对齐与精度的结果，并能写出完整步骤。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 5.1,
+          "minutes": 35,
+          "prereqs": [
+            "变量类型与动态类型的运行机制"
+          ]
+        },
+        {
+          "chapter": "第1章 变量与基本语法",
+          "title": "运算符优先级与表达式求值",
+          "summary": "按优先级手算混合表达式的值，指出整除与浮点除在结果类型上的差异，并能写出完整步骤，并说明判断依据。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 4.5,
+          "minutes": 33,
+          "prereqs": []
+        },
+        {
+          "chapter": "第2章 流程控制",
+          "title": "分支结构的多条件组织",
+          "summary": "把业务规则改写成if-elif-else结构，保证条件顺序不产生被遮蔽的分支，并能写出完整步骤。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5.7,
+          "minutes": 48,
+          "prereqs": []
+        },
+        {
+          "chapter": "第2章 流程控制",
+          "title": "循环结构与遍历控制",
+          "summary": "用for与while完成累计与遍历，选择break与continue并说明对后续迭代的影响。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 6.2,
+          "minutes": 50,
+          "prereqs": [
+            "分支结构的多条件组织"
+          ]
+        },
+        {
+          "chapter": "第2章 流程控制",
+          "title": "循环嵌套与二维表处理",
+          "summary": "用双重循环处理二维列表，确定行列下标关系并避免越界访问，并能写出完整步骤，并说明判断依据。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 5.7,
+          "minutes": 68,
+          "prereqs": []
+        },
+        {
+          "chapter": "第3章 函数与模块",
+          "title": "函数定义与参数传递方式",
+          "summary": "定义带默认值与可变参数的函数，判断可变对象作默认参数的副作用，并能写出完整步骤，并说明判断依据。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 6.2,
+          "minutes": 50,
+          "prereqs": []
+        },
+        {
+          "chapter": "第3章 函数与模块",
+          "title": "作用域规则与变量可见性",
+          "summary": "判断局部与全局变量在函数内的取值，用global说明修改全局名称的后果，并能写出完整步骤。",
+          "importance": 2,
+          "difficulty": 3,
+          "weight": 5.7,
+          "minutes": 68,
+          "prereqs": [
+            "函数定义与参数传递方式"
+          ]
+        },
+        {
+          "chapter": "第3章 函数与模块",
+          "title": "模块导入与包的组织",
+          "summary": "按需求选择import形式，说明相对导入失败的原因并给出可行的模块布局，并能写出完整步骤。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 4.5,
+          "minutes": 33,
+          "prereqs": [
+            "作用域规则与变量可见性",
+            "循环嵌套与二维表处理"
+          ]
+        },
+        {
+          "chapter": "第4章 内置数据结构",
+          "title": "列表与切片的操作方法",
+          "summary": "完成列表增删改查与切片取值，判断浅拷贝后原列表是否被连带修改，并能写出完整步骤，并说明判断依据。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 6.3,
+          "minutes": 50,
+          "prereqs": []
+        },
+        {
+          "chapter": "第4章 内置数据结构",
+          "title": "字典与集合的查找应用",
+          "summary": "用字典完成键值统计、用集合去重，说明哈希键的可哈希性要求，并能写出完整步骤，并说明判断依据。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5.7,
+          "minutes": 48,
+          "prereqs": [
+            "列表与切片的操作方法"
+          ]
+        },
+        {
+          "chapter": "第4章 内置数据结构",
+          "title": "推导式与迭代器生成过程",
+          "summary": "把循环改写为列表与字典推导式，说明生成器惰性求值带来的内存差异，并能写出完整步骤，并说明判断依据。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 5.1,
+          "minutes": 35,
+          "prereqs": []
+        },
+        {
+          "chapter": "第5章 文件与异常处理",
+          "title": "文件读写与编码处理",
+          "summary": "用with语句读写文本文件，指出编码不一致导致的解码错误与规避方式，并能写出完整步骤。",
+          "importance": 2,
+          "difficulty": 1,
+          "weight": 5.7,
+          "minutes": 38,
+          "prereqs": []
+        },
+        {
+          "chapter": "第5章 文件与异常处理",
+          "title": "异常捕获与自定义异常",
+          "summary": "按异常类型分层捕获，写出确保资源释放的结构并抛出带信息的自定义异常，并能写出完整步骤。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5.1,
+          "minutes": 45,
+          "prereqs": [
+            "文件读写与编码处理",
+            "字典与集合的查找应用"
+          ]
+        },
+        {
+          "chapter": "第6章 面向对象编程",
+          "title": "类与对象的属性定义",
+          "summary": "定义类与实例属性，区分类属性与实例属性的共享范围并验证其表现，并能写出完整步骤，并说明判断依据。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 6.3,
+          "minutes": 50,
+          "prereqs": []
+        },
+        {
+          "chapter": "第6章 面向对象编程",
+          "title": "继承与方法重写调用",
+          "summary": "设计父子类并重写方法，说明super调用顺序与多继承下方法解析顺序，并能写出完整步骤。",
+          "importance": 2,
+          "difficulty": 3,
+          "weight": 5.7,
+          "minutes": 68,
+          "prereqs": []
+        },
+        {
+          "chapter": "第7章 数据分析库入门",
+          "title": "NumPy数组与向量化运算",
+          "summary": "把循环计算改写为数组向量化形式，说明广播规则与形状不匹配的报错原因，并能写出完整步骤。",
+          "importance": 2,
+          "difficulty": 1,
+          "weight": 5.7,
+          "minutes": 38,
+          "prereqs": [
+            "继承与方法重写调用"
+          ]
+        },
+        {
+          "chapter": "第7章 数据分析库入门",
+          "title": "Pandas数据框的选取与聚合",
+          "summary": "按条件筛选行列并分组聚合，说明链式赋值导致的警告与正确写法，并能写出完整步骤，并说明判断依据。",
+          "importance": 2,
+          "difficulty": 3,
+          "weight": 5.7,
+          "minutes": 68,
+          "prereqs": []
+        }
+      ]
+    },
+    {
+      "name": "离散数学",
+      "points": [
+        {
+          "chapter": "第1章 命题逻辑",
+          "title": "命题符号化与真值表构造",
+          "summary": "把自然语言命题符号化，列真值表判断重言式并指出矛盾式的情形，并能写出完整步骤，并说明判断依据。",
+          "importance": 2,
+          "difficulty": 1,
+          "weight": 5.6,
+          "minutes": 37,
+          "prereqs": []
+        },
+        {
+          "chapter": "第1章 命题逻辑",
+          "title": "等值演算与范式求法",
+          "summary": "用等值式化简公式，求出主析取范式与主合取范式并互相验证，并能写出完整步骤，并说明判断依据。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 6.1,
+          "minutes": 49,
+          "prereqs": [
+            "命题符号化与真值表构造"
+          ]
+        },
+        {
+          "chapter": "第1章 命题逻辑",
+          "title": "推理规则与有效论证判定",
+          "summary": "把论证形式化，用推理规则逐步推出结论，指出前提不足时的反例赋值，并能写出完整步骤，并说明判断依据。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 6.1,
+          "minutes": 69,
+          "prereqs": []
+        },
+        {
+          "chapter": "第2章 谓词逻辑",
+          "title": "谓词公式的符号化与量化",
+          "summary": "把含全称与存在量词的语句符号化，说明量词顺序改变对真值的影响，并能写出完整步骤，并说明判断依据。",
+          "importance": 2,
+          "difficulty": 1,
+          "weight": 5.6,
+          "minutes": 37,
+          "prereqs": []
+        },
+        {
+          "chapter": "第2章 谓词逻辑",
+          "title": "量词否定与辖域分析",
+          "summary": "写出量词否定式，判断自由变元与约束变元并说明改名规则的必要性，并能写出完整步骤，并说明判断依据。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 5.1,
+          "minutes": 35,
+          "prereqs": [
+            "谓词公式的符号化与量化"
+          ]
+        },
+        {
+          "chapter": "第3章 集合与关系",
+          "title": "集合运算与幂集计算",
+          "summary": "完成交并差与对称差运算，写出幂集并说明元素个数与子集数的关系，并能写出完整步骤，并说明判断依据。",
+          "importance": 2,
+          "difficulty": 1,
+          "weight": 5.6,
+          "minutes": 37,
+          "prereqs": []
+        },
+        {
+          "chapter": "第3章 集合与关系",
+          "title": "关系的性质与闭包求解",
+          "summary": "判断自反、对称、传递性，用矩阵或图求自反传递闭包，并能写出完整步骤，并说明判断依据。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 6.2,
+          "minutes": 70,
+          "prereqs": []
+        },
+        {
+          "chapter": "第3章 集合与关系",
+          "title": "等价关系与划分的对应",
+          "summary": "由等价关系写出等价类与商集，验证等价类构成原集合的一个划分，并能写出完整步骤，并说明判断依据。",
+          "importance": 2,
+          "difficulty": 1,
+          "weight": 5.6,
+          "minutes": 37,
+          "prereqs": [
+            "关系的性质与闭包求解"
+          ]
+        },
+        {
+          "chapter": "第3章 集合与关系",
+          "title": "偏序关系与哈斯图绘制",
+          "summary": "画哈斯图找出极大极小与最大最小元，判断是否为格并说明依据，并能写出完整步骤，并说明判断依据。",
+          "importance": 2,
+          "difficulty": 3,
+          "weight": 5.6,
+          "minutes": 67,
+          "prereqs": [
+            "等价关系与划分的对应",
+            "集合运算与幂集计算"
+          ]
+        },
+        {
+          "chapter": "第4章 函数与基数",
+          "title": "函数的单射满射与双射判定",
+          "summary": "判断给定映射的类型，构造逆映射并验证复合后为单位映射，并能写出完整步骤，并说明判断依据。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 5.1,
+          "minutes": 35,
+          "prereqs": []
+        },
+        {
+          "chapter": "第4章 函数与基数",
+          "title": "集合基数的比较与可数性",
+          "summary": "比较两集合的基数，用对角线法证明实数集不可数并解释其含义，并能写出完整步骤，并说明判断依据。",
+          "importance": 1,
+          "difficulty": 2,
+          "weight": 4.5,
+          "minutes": 43,
+          "prereqs": [
+            "函数的单射满射与双射判定"
+          ]
+        },
+        {
+          "chapter": "第5章 图论基础",
+          "title": "图的度序列与握手定理应用",
+          "summary": "由度序列判断图是否可图化，用握手定理求边数并解释奇度顶点必为偶数，并能写出完整步骤。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 6.2,
+          "minutes": 50,
+          "prereqs": []
+        },
+        {
+          "chapter": "第5章 图论基础",
+          "title": "图的连通性与最短路算法",
+          "summary": "判断图的连通分支，用Dijkstra求指定顶点间最短路并写出路径，并能写出完整步骤。",
+          "importance": 2,
+          "difficulty": 3,
+          "weight": 5.6,
+          "minutes": 67,
+          "prereqs": []
+        },
+        {
+          "chapter": "第5章 图论基础",
+          "title": "欧拉图与哈密顿图的判定",
+          "summary": "用充要条件判断欧拉回路存在性，指出哈密顿判定的充分条件不能反推，并能写出完整步骤，并说明判断依据。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5.1,
+          "minutes": 45,
+          "prereqs": [
+            "图的连通性与最短路算法",
+            "集合基数的比较与可数性"
+          ]
+        },
+        {
+          "chapter": "第6章 树与图的应用",
+          "title": "树的等价定义与生成树",
+          "summary": "用多个等价命题判断树，用破圈法或避圈法求出最小生成树，并能写出完整步骤，并说明判断依据。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 6.2,
+          "minutes": 50,
+          "prereqs": []
+        },
+        {
+          "chapter": "第6章 树与图的应用",
+          "title": "根树与哈夫曼编码构造",
+          "summary": "构造哈夫曼树并给出编码，说明前缀码的平均码长受频率分布影响，并能写出完整步骤，并说明判断依据。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 5.1,
+          "minutes": 35,
+          "prereqs": []
+        },
+        {
+          "chapter": "第7章 代数系统",
+          "title": "群的定义与子群判定",
+          "summary": "验证给定集合与运算构成群，用判定定理证明子群并求出元素的阶，并能写出完整步骤，并说明判断依据。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5.6,
+          "minutes": 47,
+          "prereqs": [
+            "根树与哈夫曼编码构造"
+          ]
+        },
+        {
+          "chapter": "第7章 代数系统",
+          "title": "同态与同构的基本判别",
+          "summary": "构造群之间的同态映射，求核与像并判断是否为同构，并能写出完整步骤，并说明判断依据，需能独立完成计算。",
+          "importance": 1,
+          "difficulty": 2,
+          "weight": 5.1,
+          "minutes": 45,
+          "prereqs": []
+        }
+      ]
+    },
+    {
+      "name": "常微分方程",
+      "points": [
+        {
+          "chapter": "第1章 基本概念与建模",
+          "title": "微分方程的解与通解结构",
+          "summary": "判断给定函数是否为方程的解，区分通解与特解并说明解的存在区间，并能写出完整步骤，并说明判断依据。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 5.6,
+          "minutes": 37,
+          "prereqs": []
+        },
+        {
+          "chapter": "第1章 基本概念与建模",
+          "title": "由实际问题建立微分方程",
+          "summary": "把变化率关系翻译成方程与初值条件，检查量纲与参数含义是否一致，并能写出完整步骤，并说明判断依据。",
+          "importance": 2,
+          "difficulty": 1,
+          "weight": 6.1,
+          "minutes": 39,
+          "prereqs": [
+            "微分方程的解与通解结构"
+          ]
+        },
+        {
+          "chapter": "第1章 基本概念与建模",
+          "title": "可分离变量方程的求解",
+          "summary": "分离变量后积分并处理常数，讨论除以零导致的失解情形，并能写出完整步骤，并说明判断依据。",
+          "importance": 3,
+          "difficulty": 1,
+          "weight": 6.6,
+          "minutes": 40,
+          "prereqs": []
+        },
+        {
+          "chapter": "第2章 一阶方程初等解法",
+          "title": "齐次方程与变量代换",
+          "summary": "识别齐次结构作变量代换化为可分离型，回代求出原变量下的通解，并能写出完整步骤，并说明判断依据。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 6.1,
+          "minutes": 69,
+          "prereqs": []
+        },
+        {
+          "chapter": "第2章 一阶方程初等解法",
+          "title": "一阶线性方程的常数变易法",
+          "summary": "写出积分因子并求通解，说明积分因子选取对结果形式的影响，并能写出完整步骤，并说明判断依据。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 6.6,
+          "minutes": 71,
+          "prereqs": [
+            "齐次方程与变量代换"
+          ]
+        },
+        {
+          "chapter": "第2章 一阶方程初等解法",
+          "title": "伯努利方程与恰当方程",
+          "summary": "判断方程类型并选取代换或积分因子，验证求得解满足原方程，并能写出完整步骤，并说明判断依据。",
+          "importance": 2,
+          "difficulty": 3,
+          "weight": 5.6,
+          "minutes": 67,
+          "prereqs": []
+        },
+        {
+          "chapter": "第2章 一阶方程初等解法",
+          "title": "一阶方程的初值问题与存在唯一性",
+          "summary": "检验满足存在唯一性定理的条件，判断解在给定区间上是否唯一，并能写出完整步骤，并说明判断依据。",
+          "importance": 1,
+          "difficulty": 2,
+          "weight": 5,
+          "minutes": 45,
+          "prereqs": []
+        },
+        {
+          "chapter": "第3章 高阶线性方程",
+          "title": "线性方程解的结构定理",
+          "summary": "验证解的线性组合仍是解，由基础解系写出非齐次方程的通解，并能写出完整步骤，并说明判断依据。",
+          "importance": 2,
+          "difficulty": 1,
+          "weight": 6.1,
+          "minutes": 39,
+          "prereqs": [
+            "一阶方程的初值问题与存在唯一性"
+          ]
+        },
+        {
+          "chapter": "第3章 高阶线性方程",
+          "title": "降阶法与常数变易公式",
+          "summary": "对已知一个解的方程降阶，用常数变易公式求非齐次方程的特解，并能写出完整步骤，并说明判断依据。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5.6,
+          "minutes": 47,
+          "prereqs": [
+            "线性方程解的结构定理",
+            "伯努利方程与恰当方程"
+          ]
+        },
+        {
+          "chapter": "第3章 高阶线性方程",
+          "title": "朗斯基行列式与线性无关判定",
+          "summary": "计算朗斯基行列式判断解组线性无关，说明其为零与相关性的关系，并能写出完整步骤，并说明判断依据。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5.6,
+          "minutes": 47,
+          "prereqs": []
+        },
+        {
+          "chapter": "第4章 常系数线性方程",
+          "title": "常系数齐次方程的特征根法",
+          "summary": "由特征方程根的重数与虚实性写出通解，处理重根带来的t因子，并能写出完整步骤，并说明判断依据。",
+          "importance": 3,
+          "difficulty": 1,
+          "weight": 7.1,
+          "minutes": 40,
+          "prereqs": [
+            "朗斯基行列式与线性无关判定"
+          ]
+        },
+        {
+          "chapter": "第4章 常系数线性方程",
+          "title": "非齐次方程特解的形式设定",
+          "summary": "按右端项类型设定特解形式，处理共振情形并确定待定系数，并能写出完整步骤，并说明判断依据。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 6.7,
+          "minutes": 72,
+          "prereqs": []
+        },
+        {
+          "chapter": "第4章 常系数线性方程",
+          "title": "高阶方程的边值问题",
+          "summary": "把边值条件代入通解解出常数，判断边值问题解的存在与唯一性，并能写出完整步骤，并说明判断依据。",
+          "importance": 1,
+          "difficulty": 2,
+          "weight": 5,
+          "minutes": 45,
+          "prereqs": []
+        },
+        {
+          "chapter": "第5章 线性微分方程组",
+          "title": "一阶线性方程组的矩阵解法",
+          "summary": "把方程组写成矩阵形式，求特征值与特征向量构造基解矩阵，并能写出完整步骤，并说明判断依据。",
+          "importance": 2,
+          "difficulty": 3,
+          "weight": 6.1,
+          "minutes": 69,
+          "prereqs": [
+            "高阶方程的边值问题",
+            "常系数齐次方程的特征根法"
+          ]
+        },
+        {
+          "chapter": "第5章 线性微分方程组",
+          "title": "矩阵指数与初值问题求解",
+          "summary": "计算矩阵指数并写出初值问题的解，说明其与基解矩阵的关系，并能写出完整步骤，并说明判断依据。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5.6,
+          "minutes": 47,
+          "prereqs": []
+        },
+        {
+          "chapter": "第6章 定性方法与数值解",
+          "title": "相平面与平衡点的稳定性",
+          "summary": "画出相图判断平衡点类型，用线性化方法说明稳定性的判定条件，并能写出完整步骤，并说明判断依据。",
+          "importance": 1,
+          "difficulty": 2,
+          "weight": 5.6,
+          "minutes": 47,
+          "prereqs": []
+        },
+        {
+          "chapter": "第6章 定性方法与数值解",
+          "title": "欧拉法与龙格库塔数值解",
+          "summary": "用欧拉法与四阶龙格库塔法迭代求数值解，比较步长对误差的影响，并能写出完整步骤，并说明判断依据。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 5,
+          "minutes": 35,
+          "prereqs": [
+            "相平面与平衡点的稳定性"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "数学建模",
+      "points": [
+        {
+          "chapter": "第1章 建模流程与问题分析",
+          "title": "问题重述与目标界定",
+          "summary": "从题面提炼可计算的目标与约束，指出题干中含糊表述需要补充的假设，并能写出完整步骤，并说明判断依据。",
+          "importance": 2,
+          "difficulty": 1,
+          "weight": 6.5,
+          "minutes": 40,
+          "prereqs": []
+        },
+        {
+          "chapter": "第1章 建模流程与问题分析",
+          "title": "模型假设的合理性与简化",
+          "summary": "写出关键假设并说明其简化了哪些因素，评估假设失效对结论的影响，并能写出完整步骤，并说明判断依据。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 6.5,
+          "minutes": 51,
+          "prereqs": [
+            "问题重述与目标界定"
+          ]
+        },
+        {
+          "chapter": "第1章 建模流程与问题分析",
+          "title": "量纲分析与无量纲化处理",
+          "summary": "对变量作量纲分析减少参数个数，说明无量纲化后模型的可比性提升，并能写出完整步骤，并说明判断依据。",
+          "importance": 1,
+          "difficulty": 3,
+          "weight": 5.2,
+          "minutes": 66,
+          "prereqs": []
+        },
+        {
+          "chapter": "第2章 初等模型",
+          "title": "比例与差分模型的建立",
+          "summary": "由增量关系建立差分方程，解出通项并与连续模型的结果作比较，并能写出完整步骤，并说明判断依据。",
+          "importance": 2,
+          "difficulty": 1,
+          "weight": 5.8,
+          "minutes": 38,
+          "prereqs": []
+        },
+        {
+          "chapter": "第2章 初等模型",
+          "title": "线性规划模型的标准化",
+          "summary": "把文字描述转成目标函数与约束，化为标准形并用图解法求最优解，并能写出完整步骤，并说明判断依据。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 6.4,
+          "minutes": 51,
+          "prereqs": [
+            "比例与差分模型的建立"
+          ]
+        },
+        {
+          "chapter": "第2章 初等模型",
+          "title": "几何与物理类比建模",
+          "summary": "借助相似性把问题映射到已知模型，说明类比成立需要满足的条件，并能写出完整步骤，并说明判断依据。",
+          "importance": 1,
+          "difficulty": 2,
+          "weight": 5.2,
+          "minutes": 46,
+          "prereqs": []
+        },
+        {
+          "chapter": "第3章 优化模型",
+          "title": "整数规划与0-1变量建模",
+          "summary": "用0-1变量表达选择与互斥约束，写出完整模型并说明求解思路，并能写出完整步骤，并说明判断依据。",
+          "importance": 2,
+          "difficulty": 3,
+          "weight": 5.8,
+          "minutes": 68,
+          "prereqs": []
+        },
+        {
+          "chapter": "第3章 优化模型",
+          "title": "多目标问题的权重处理",
+          "summary": "把多个目标加权或分层处理，讨论权重变化对最优方案的影响，并能写出完整步骤，并说明判断依据。",
+          "importance": 2,
+          "difficulty": 3,
+          "weight": 5.8,
+          "minutes": 68,
+          "prereqs": [
+            "整数规划与0-1变量建模"
+          ]
+        },
+        {
+          "chapter": "第3章 优化模型",
+          "title": "动态规划的状态与递推设计",
+          "summary": "定义阶段、状态与决策变量，写出递推方程并求最优策略，并能写出完整步骤，并说明判断依据。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 6.4,
+          "minutes": 71,
+          "prereqs": [
+            "多目标问题的权重处理",
+            "几何与物理类比建模"
+          ]
+        },
+        {
+          "chapter": "第4章 微分方程模型",
+          "title": "种群增长模型的建立与求解",
+          "summary": "建立指数与阻滞增长模型，求解并比较两类模型在长期行为上的差别，并能写出完整步骤，并说明判断依据。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 6.4,
+          "minutes": 51,
+          "prereqs": []
+        },
+        {
+          "chapter": "第4章 微分方程模型",
+          "title": "传染病模型的参数估计",
+          "summary": "建立分区室模型，由数据估计传染率并说明参数敏感性分析的做法，并能写出完整步骤，并说明判断依据。",
+          "importance": 2,
+          "difficulty": 3,
+          "weight": 5.8,
+          "minutes": 68,
+          "prereqs": [
+            "种群增长模型的建立与求解"
+          ]
+        },
+        {
+          "chapter": "第4章 微分方程模型",
+          "title": "差分与微分模型的离散化",
+          "summary": "把连续模型离散化求解，讨论步长选择对稳定性和精度的影响，并能写出完整步骤，并说明判断依据。",
+          "importance": 1,
+          "difficulty": 2,
+          "weight": 5.2,
+          "minutes": 46,
+          "prereqs": []
+        },
+        {
+          "chapter": "第5章 概率统计模型",
+          "title": "回归模型的建立与检验",
+          "summary": "选择自变量建立回归方程，检验显著性与残差并解释系数含义，并能写出完整步骤，并说明判断依据。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 6.4,
+          "minutes": 51,
+          "prereqs": []
+        },
+        {
+          "chapter": "第5章 概率统计模型",
+          "title": "蒙特卡洛模拟与结果解读",
+          "summary": "设计随机模拟流程估计目标量，说明样本量对估计精度的影响，并能写出完整步骤，并说明判断依据。",
+          "importance": 2,
+          "difficulty": 1,
+          "weight": 5.8,
+          "minutes": 38,
+          "prereqs": [
+            "回归模型的建立与检验",
+            "传染病模型的参数估计"
+          ]
+        },
+        {
+          "chapter": "第6章 模型评价与论文表达",
+          "title": "灵敏度分析与稳健性检验",
+          "summary": "对关键参数作扰动分析，判断结论在参数变化下是否仍然成立，并能写出完整步骤，并说明判断依据。",
+          "importance": 2,
+          "difficulty": 1,
+          "weight": 5.8,
+          "minutes": 38,
+          "prereqs": []
+        },
+        {
+          "chapter": "第6章 模型评价与论文表达",
+          "title": "模型优缺点与推广讨论",
+          "summary": "客观比较所选模型与其他方案的适用边界，指出推广需要的额外条件，并能写出完整步骤，并说明判断依据。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 5.2,
+          "minutes": 36,
+          "prereqs": []
+        },
+        {
+          "chapter": "第6章 模型评价与论文表达",
+          "title": "建模论文的结构与表达",
+          "summary": "按摘要、假设、模型、求解、检验组织全文，说明图表与公式的呈现要求，并能写出完整步骤。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 5.8,
+          "minutes": 38,
+          "prereqs": [
+            "模型优缺点与推广讨论"
+          ]
+        }
+      ]
+    }
+  ]
+}

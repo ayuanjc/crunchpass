@@ -1,0 +1,828 @@
+{
+  "college": "生命科学学院",
+  "major": "中药学",
+  "batch": 2,
+  "courses": [
+    {
+      "name": "中药化学",
+      "points": [
+        {
+          "chapter": "第1章 中药化学成分的提取分离",
+          "title": "溶剂提取法的选择依据",
+          "summary": "能按极性相似相溶的原则为不同成分选择溶剂与提取方式，判断水提醇沉与醇提水沉的适用场合。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 7.5,
+          "minutes": 50,
+          "prereqs": []
+        },
+        {
+          "chapter": "第1章 中药化学成分的提取分离",
+          "title": "色谱分离方法的选用",
+          "summary": "能按吸附、分配与凝胶过滤的分离机理选择柱色谱条件，判断洗脱顺序与被分离物极性之间的关系。",
+          "importance": 2,
+          "difficulty": 3,
+          "weight": 7,
+          "minutes": 60,
+          "prereqs": [
+            "溶剂提取法的选择依据"
+          ]
+        },
+        {
+          "chapter": "第2章 结构研究的方法",
+          "title": "波谱解析推断结构的思路",
+          "summary": "能按紫外、红外、质谱与核磁提供的信息推断官能团与骨架，判断几组谱图数据之间是否互相矛盾。",
+          "importance": 2,
+          "difficulty": 3,
+          "weight": 5.5,
+          "minutes": 65,
+          "prereqs": [
+            "溶剂提取法的选择依据"
+          ]
+        },
+        {
+          "chapter": "第3章 生物碱",
+          "title": "生物碱的碱性与存在形式",
+          "summary": "能按氮原子所处环境判断生物碱碱性强弱，说明游离态与成盐态在溶解性与提取中的差别。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 8,
+          "minutes": 55,
+          "prereqs": []
+        },
+        {
+          "chapter": "第3章 生物碱",
+          "title": "生物碱的提取与检识反应",
+          "summary": "能按酸水提取碱化萃取的流程分离生物碱，判断沉淀试剂与显色反应分别适用于哪一类检识。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 7.5,
+          "minutes": 40,
+          "prereqs": [
+            "生物碱的碱性与存在形式"
+          ]
+        },
+        {
+          "chapter": "第3章 生物碱",
+          "title": "麻黄碱与苦参碱的结构类型",
+          "summary": "能判断麻黄碱属有机胺类而苦参碱属喹诺里西啶类，说明结构类型差异带来的性质与检识区别。",
+          "importance": 1,
+          "difficulty": 2,
+          "weight": 5,
+          "minutes": 45,
+          "prereqs": [
+            "生物碱的碱性与存在形式"
+          ]
+        },
+        {
+          "chapter": "第4章 糖与苷类",
+          "title": "糖的检识与苷键的水解",
+          "summary": "能按糖的显色反应与水解前后的变化检识糖和苷，判断苷键类型对水解难易的影响，并说明为何要先杀酶。",
+          "importance": 2,
+          "difficulty": 1,
+          "weight": 4,
+          "minutes": 30,
+          "prereqs": []
+        },
+        {
+          "chapter": "第4章 糖与苷类",
+          "title": "苷类结构与酶解的关系",
+          "summary": "能说明苷类在共存酶作用下易水解的原因，判断提取时杀酶保苷与酶解增溶各自适用的条件。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 4.5,
+          "minutes": 45,
+          "prereqs": [
+            "糖的检识与苷键的水解"
+          ]
+        },
+        {
+          "chapter": "第5章 醌类与苯丙素",
+          "title": "醌类化合物的颜色与酸性",
+          "summary": "能按羟基取代位置判断蒽醌类酸性强弱与颜色变化，说明其用于分离与检识的基本道理，并说明碱液梯度萃取的依据。",
+          "importance": 2,
+          "difficulty": 3,
+          "weight": 5.5,
+          "minutes": 60,
+          "prereqs": [
+            "溶剂提取法的选择依据"
+          ]
+        },
+        {
+          "chapter": "第5章 醌类与苯丙素",
+          "title": "香豆素与木脂素的性质",
+          "summary": "能说明香豆素内酯环在碱液中开环、酸化后闭环的性质，判断其提取与检识时的操作顺序。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 4.5,
+          "minutes": 40,
+          "prereqs": [
+            "醌类化合物的颜色与酸性"
+          ]
+        },
+        {
+          "chapter": "第6章 黄酮类",
+          "title": "黄酮类的基本骨架与分类",
+          "summary": "能按三碳桥的氧化程度与是否成环判断黄酮、黄酮醇与异黄酮等类型，说明其分布上的差别。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 7,
+          "minutes": 50,
+          "prereqs": []
+        },
+        {
+          "chapter": "第6章 黄酮类",
+          "title": "黄酮的显色反应与聚酰胺分离",
+          "summary": "能说明铝盐显色与聚酰胺吸附的机理，判断酚羟基数目与位置如何影响洗脱次序，并说明展开剂极性如何调整。",
+          "importance": 2,
+          "difficulty": 3,
+          "weight": 6.5,
+          "minutes": 65,
+          "prereqs": [
+            "黄酮类的基本骨架与分类"
+          ]
+        },
+        {
+          "chapter": "第7章 萜类与挥发油",
+          "title": "萜类的分类与异戊二烯单位",
+          "summary": "能按异戊二烯单位数判断单萜、倍半萜与二萜等类型，说明萜类骨架与挥发油沸点之间的关系。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5,
+          "minutes": 45,
+          "prereqs": []
+        },
+        {
+          "chapter": "第7章 萜类与挥发油",
+          "title": "挥发油的提取与分离",
+          "summary": "能按水蒸气蒸馏与压榨法各自的适用对象选择提取方式，判断挥发油中萜与含氧成分的分离。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 5.5,
+          "minutes": 35,
+          "prereqs": [
+            "萜类的分类与异戊二烯单位"
+          ]
+        },
+        {
+          "chapter": "第8章 皂苷与强心苷",
+          "title": "皂苷的发泡与溶血性质",
+          "summary": "能说明皂苷表面活性引起发泡与溶血的原因，判断其作为注射剂原料时需要去除的具体理由。",
+          "importance": 2,
+          "difficulty": 3,
+          "weight": 6,
+          "minutes": 60,
+          "prereqs": []
+        },
+        {
+          "chapter": "第8章 皂苷与强心苷",
+          "title": "强心苷的结构与显色反应",
+          "summary": "能说明苷元甾体骨架、内酯环与糖部分三者的作用，判断两类显色反应各自检识的结构部位。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 7.5,
+          "minutes": 65,
+          "prereqs": [
+            "皂苷的发泡与溶血性质"
+          ]
+        },
+        {
+          "chapter": "第9章 其他成分与质量关系",
+          "title": "鞣质的沉淀与除鞣处理",
+          "summary": "能说明鞣质与蛋白质、重金属盐生成沉淀的性质，判断提取液中除鞣处理的常用思路与目的。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 3.5,
+          "minutes": 35,
+          "prereqs": [
+            "溶剂提取法的选择依据"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "中药药剂学",
+      "points": [
+        {
+          "chapter": "第1章 剂型选择与药剂学基础",
+          "title": "中药剂型选择的基本原则",
+          "summary": "能按药性、病位与给药途径选择适宜剂型，判断同一处方做成汤剂与丸剂后作用缓急的差别。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 7.5,
+          "minutes": 45,
+          "prereqs": []
+        },
+        {
+          "chapter": "第1章 剂型选择与药剂学基础",
+          "title": "粉碎与筛分的操作要点",
+          "summary": "能按物料性质选择粉碎方式并判断筛号与粉末粗细的关系，说明粉碎时防止过热与吸潮的要点。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 4,
+          "minutes": 30,
+          "prereqs": []
+        },
+        {
+          "chapter": "第2章 散剂与颗粒剂",
+          "title": "散剂的混合与分剂量",
+          "summary": "能按等量递加法混合比例悬殊的物料，判断含毒性药散剂在分剂量时如何保证均匀与准确。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 4.5,
+          "minutes": 30,
+          "prereqs": [
+            "中药剂型选择的基本原则",
+            "粉碎与筛分的操作要点"
+          ]
+        },
+        {
+          "chapter": "第2章 散剂与颗粒剂",
+          "title": "颗粒剂的制粒与干燥",
+          "summary": "能按软材握之成团、轻压即散判断制粒湿度，说明湿法制粒后干燥温度对颗粒质量的影响。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 5.5,
+          "minutes": 50,
+          "prereqs": [
+            "散剂的混合与分剂量"
+          ]
+        },
+        {
+          "chapter": "第3章 胶囊剂与片剂",
+          "title": "硬胶囊的充填与崩解",
+          "summary": "能按药粉的松散性选择充填方式并判断装量差异的来源，说明胶囊崩解迟缓时该查哪些环节。",
+          "importance": 1,
+          "difficulty": 2,
+          "weight": 4.5,
+          "minutes": 40,
+          "prereqs": [
+            "颗粒剂的制粒与干燥"
+          ]
+        },
+        {
+          "chapter": "第3章 胶囊剂与片剂",
+          "title": "片剂的赋形剂选择",
+          "summary": "能按稀释剂、黏合剂、崩解剂与润滑剂的分工为处方配辅料，判断压片时裂片与黏冲的原因。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 7,
+          "minutes": 50,
+          "prereqs": [
+            "中药剂型选择的基本原则"
+          ]
+        },
+        {
+          "chapter": "第3章 胶囊剂与片剂",
+          "title": "湿法制粒压片的完整流程",
+          "summary": "能从配料制粒整粒压片到包衣按序复述流程，判断松片、崩解超限与含量不均分别出在哪一步。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 8.5,
+          "minutes": 75,
+          "prereqs": [
+            "片剂的赋形剂选择",
+            "中药剂型选择的基本原则"
+          ]
+        },
+        {
+          "chapter": "第4章 丸剂与滴丸",
+          "title": "丸剂的塑制与泛制",
+          "summary": "能按药粉黏性与含水量选择塑制或泛制，判断丸剂溶散迟缓时在起模与加水量上的调整方向。",
+          "importance": 2,
+          "difficulty": 3,
+          "weight": 5,
+          "minutes": 60,
+          "prereqs": [
+            "中药剂型选择的基本原则"
+          ]
+        },
+        {
+          "chapter": "第4章 丸剂与滴丸",
+          "title": "滴丸的冷凝与成型",
+          "summary": "能说明滴丸在不相溶冷凝液中收缩成型的过程，判断丸重差异与滴制速度、冷凝温度的关系。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 3.5,
+          "minutes": 35,
+          "prereqs": [
+            "丸剂的塑制与泛制"
+          ]
+        },
+        {
+          "chapter": "第5章 注射剂与眼用制剂",
+          "title": "注射剂的质量要求与配制",
+          "summary": "能按澄明度、渗透压与无菌要求设计配制流程，判断热原污染来自原料、溶剂还是器具，并说明去除次序。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 8,
+          "minutes": 55,
+          "prereqs": [
+            "中药剂型选择的基本原则",
+            "湿法制粒压片的完整流程"
+          ]
+        },
+        {
+          "chapter": "第5章 注射剂与眼用制剂",
+          "title": "注射剂的增溶与稳定化",
+          "summary": "能说明增溶剂、抗氧剂与pH调节对难溶成分的作用，判断放置后出现沉淀或变色的原因。",
+          "importance": 2,
+          "difficulty": 3,
+          "weight": 5.5,
+          "minutes": 60,
+          "prereqs": [
+            "注射剂的质量要求与配制"
+          ]
+        },
+        {
+          "chapter": "第5章 注射剂与眼用制剂",
+          "title": "眼用制剂的渗透压与灭菌",
+          "summary": "能说明眼用溶液对渗透压、pH与无菌的特殊要求，判断滴眼剂刺激性的来源与调整方向。",
+          "importance": 1,
+          "difficulty": 2,
+          "weight": 3.5,
+          "minutes": 40,
+          "prereqs": [
+            "注射剂的质量要求与配制"
+          ]
+        },
+        {
+          "chapter": "第6章 软膏剂与栓剂",
+          "title": "软膏基质的分类与选用",
+          "summary": "能按油脂性、乳剂型与水溶性基质的特点选择基质，判断药物释放快慢与皮肤吸收的关系。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 7.5,
+          "minutes": 50,
+          "prereqs": [
+            "中药剂型选择的基本原则"
+          ]
+        },
+        {
+          "chapter": "第6章 软膏剂与栓剂",
+          "title": "栓剂的基质与置换价",
+          "summary": "能按腔道部位选择栓剂基质并说明置换价的作用，判断栓剂成型差与融变时限不合格的原因。",
+          "importance": 2,
+          "difficulty": 3,
+          "weight": 5.5,
+          "minutes": 60,
+          "prereqs": [
+            "软膏基质的分类与选用"
+          ]
+        },
+        {
+          "chapter": "第7章 液体制剂",
+          "title": "表面活性剂的药剂学应用",
+          "summary": "能按亲水亲油平衡值判断表面活性剂的用途，说明其在增溶、乳化与润湿中各自的作用方式。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 7,
+          "minutes": 50,
+          "prereqs": [
+            "中药剂型选择的基本原则"
+          ]
+        },
+        {
+          "chapter": "第7章 液体制剂",
+          "title": "乳剂的稳定性与分层",
+          "summary": "能区分分层、絮凝、转相与破裂四种不稳定现象，判断乳化剂选择不当会引起其中的哪一种。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5,
+          "minutes": 45,
+          "prereqs": [
+            "表面活性剂的药剂学应用"
+          ]
+        },
+        {
+          "chapter": "第8章 制剂的稳定性",
+          "title": "药物制剂的稳定性试验",
+          "summary": "能按影响因素试验、加速试验与长期试验的目的安排考察，判断有效期依据哪一组数据确定。",
+          "importance": 2,
+          "difficulty": 3,
+          "weight": 8,
+          "minutes": 65,
+          "prereqs": [
+            "湿法制粒压片的完整流程"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "中药鉴定学",
+      "points": [
+        {
+          "chapter": "第1章 中药鉴定的方法与程序",
+          "title": "性状鉴定的观察项目与顺序",
+          "summary": "能按形状、大小、表面、颜色、断面与气味依次观察药材并记录，判断哪些性状最不易受加工影响。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 8,
+          "minutes": 50,
+          "prereqs": []
+        },
+        {
+          "chapter": "第1章 中药鉴定的方法与程序",
+          "title": "显微鉴定的制片与特征选取",
+          "summary": "能按横切面与粉末制片的要求选择观察部位，判断组织构造与后含物中哪一项可作为鉴别依据。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 6.5,
+          "minutes": 55,
+          "prereqs": [
+            "性状鉴定的观察项目与顺序"
+          ]
+        },
+        {
+          "chapter": "第1章 中药鉴定的方法与程序",
+          "title": "理化鉴定的常用方法与限度",
+          "summary": "能按成分性质选择显色、沉淀或色谱方法鉴别药材，判断实验结果的重复性与主要影响因素。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 5,
+          "minutes": 30,
+          "prereqs": [
+            "性状鉴定的观察项目与顺序"
+          ]
+        },
+        {
+          "chapter": "第2章 根及根茎类中药",
+          "title": "大黄的性状与星点特征",
+          "summary": "能按星点、锦纹与香气识别大黄并区分其加工规格，判断断面异常时是否属掺杂或误用，并说明星点的形成原因。",
+          "importance": 3,
+          "difficulty": 1,
+          "weight": 6.5,
+          "minutes": 35,
+          "prereqs": [
+            "性状鉴定的观察项目与顺序"
+          ]
+        },
+        {
+          "chapter": "第2章 根及根茎类中药",
+          "title": "人参的品种与芦头鉴别",
+          "summary": "能按芦头、艼、纹理与须根特征鉴别人参及其加工品，判断其与常见伪品的差别与伪品来源。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 8,
+          "minutes": 55,
+          "prereqs": [
+            "大黄的性状与星点特征"
+          ]
+        },
+        {
+          "chapter": "第2章 根及根茎类中药",
+          "title": "黄连三种基原的区分",
+          "summary": "能按根茎形态、断面颜色与味觉判断味连、雅连与云连，说明基原不同带来的成分差异，并说出三者的性状共同点。",
+          "importance": 2,
+          "difficulty": 3,
+          "weight": 6,
+          "minutes": 60,
+          "prereqs": [
+            "人参的品种与芦头鉴别"
+          ]
+        },
+        {
+          "chapter": "第2章 根及根茎类中药",
+          "title": "甘草与黄芪的断面特征",
+          "summary": "能按菊花心、粉性与纤维性强弱区分甘草与黄芪，判断切片掺伪的常见形式与识破要点，说明断面反映的结构。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5,
+          "minutes": 45,
+          "prereqs": [
+            "大黄的性状与星点特征"
+          ]
+        },
+        {
+          "chapter": "第3章 茎木与皮类中药",
+          "title": "厚朴与肉桂的皮类鉴别",
+          "summary": "能按内表面颜色、油痕与折断时的粉尘判断厚朴，按内外表面与香气判断肉桂并区分桂皮。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 6,
+          "minutes": 50,
+          "prereqs": [
+            "黄连三种基原的区分"
+          ]
+        },
+        {
+          "chapter": "第3章 茎木与皮类中药",
+          "title": "黄柏与杜仲的皮类特征",
+          "summary": "能按断面纤维性与胶丝的有无区分黄柏与杜仲，判断折断时胶丝拉长现象对应的药材，并说明胶丝的成因。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 3.5,
+          "minutes": 40,
+          "prereqs": [
+            "厚朴与肉桂的皮类鉴别"
+          ]
+        },
+        {
+          "chapter": "第4章 叶与花类中药",
+          "title": "番泻叶与叶类药材鉴别",
+          "summary": "能按叶形、叶脉与等面叶构造识别番泻叶，判断叶类药材在采收与干燥中易出现的变色问题。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 4,
+          "minutes": 30,
+          "prereqs": [
+            "性状鉴定的观察项目与顺序"
+          ]
+        },
+        {
+          "chapter": "第4章 叶与花类中药",
+          "title": "金银花与红花的性状鉴别",
+          "summary": "能按花蕾形态、表面茸毛与色泽判断金银花与红花，说明花色变化对判断采收期的意义，并说出二者的共同点。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 5,
+          "minutes": 35,
+          "prereqs": [
+            "性状鉴定的观察项目与顺序"
+          ]
+        },
+        {
+          "chapter": "第5章 果实种子类中药",
+          "title": "五味子与枸杞子的果实特征",
+          "summary": "能按果皮肉质程度、种子数目与味感区分果实类药材，判断受潮后泛油与霉变的早期表现。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5,
+          "minutes": 45,
+          "prereqs": [
+            "性状鉴定的观察项目与顺序"
+          ]
+        },
+        {
+          "chapter": "第5章 果实种子类中药",
+          "title": "砂仁与豆蔻的种子团鉴别",
+          "summary": "能按种子团形状、表面纹理与香气区分砂仁与豆蔻，判断果实类药材以种子团入药的特点。",
+          "importance": 2,
+          "difficulty": 3,
+          "weight": 5.5,
+          "minutes": 60,
+          "prereqs": [
+            "五味子与枸杞子的果实特征"
+          ]
+        },
+        {
+          "chapter": "第6章 全草与动物类中药",
+          "title": "麻黄的茎枝与生物碱分布",
+          "summary": "能按茎的棱脊与节部特征识别麻黄，说明生物碱在髓部与皮层分布差异对采收部位的影响。",
+          "importance": 2,
+          "difficulty": 3,
+          "weight": 5.5,
+          "minutes": 60,
+          "prereqs": [
+            "性状鉴定的观察项目与顺序"
+          ]
+        },
+        {
+          "chapter": "第6章 全草与动物类中药",
+          "title": "全草类药材的采收与鉴别",
+          "summary": "能按根茎叶俱全的要求判断全草类药材的质量，说明采收期与干燥方式对有效成分的影响。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 3.5,
+          "minutes": 40,
+          "prereqs": [
+            "显微鉴定的制片与特征选取"
+          ]
+        },
+        {
+          "chapter": "第6章 全草与动物类中药",
+          "title": "动物类药材的性状鉴别",
+          "summary": "能按骨片、甲壳与分泌物的形态特征鉴别动物类药材，判断伪品多以何种材料仿制，并说明先看哪一部位。",
+          "importance": 1,
+          "difficulty": 2,
+          "weight": 4.5,
+          "minutes": 45,
+          "prereqs": [
+            "性状鉴定的观察项目与顺序"
+          ]
+        },
+        {
+          "chapter": "第7章 矿物类中药",
+          "title": "矿物类药材的条痕与硬度",
+          "summary": "能按颜色、条痕、光泽与硬度描述矿物类药材，判断条痕为何比表面颜色更能反映真实成分。",
+          "importance": 1,
+          "difficulty": 2,
+          "weight": 4.5,
+          "minutes": 40,
+          "prereqs": [
+            "性状鉴定的观察项目与顺序"
+          ]
+        },
+        {
+          "chapter": "第8章 质量标准与质量评价",
+          "title": "中药质量标准与含量测定",
+          "summary": "能按质量标准项目的顺序判断一批药材是否合格，说明性状、鉴别、检查与含量测定各自的作用。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 8,
+          "minutes": 75,
+          "prereqs": [
+            "性状鉴定的观察项目与顺序",
+            "显微鉴定的制片与特征选取"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "中药炮制学",
+      "points": [
+        {
+          "chapter": "第1章 炮制的目的与分类",
+          "title": "炮制目的的归类与判断",
+          "summary": "能按减毒、增效、改变药性与便于贮存归类炮制目的，判断一种炮制方法主要解决哪个问题。",
+          "importance": 3,
+          "difficulty": 1,
+          "weight": 8,
+          "minutes": 40,
+          "prereqs": []
+        },
+        {
+          "chapter": "第2章 净制与切制",
+          "title": "净制的挑选与分离方法",
+          "summary": "能按杂质性质选择挑、筛、风选与水选，判断去芦、去心、去皮等去除非药用部位的依据。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 4,
+          "minutes": 30,
+          "prereqs": [
+            "炮制目的的归类与判断"
+          ]
+        },
+        {
+          "chapter": "第2章 净制与切制",
+          "title": "饮片切制的类型与干燥",
+          "summary": "能按药材质地选择片、段、丝、块等切制类型，判断干燥温度与含水量对饮片外观的影响。",
+          "importance": 2,
+          "difficulty": 1,
+          "weight": 4.5,
+          "minutes": 35,
+          "prereqs": [
+            "净制的挑选与分离方法"
+          ]
+        },
+        {
+          "chapter": "第3章 炒法",
+          "title": "清炒的炒黄炒焦炒炭火候",
+          "summary": "能按颜色、气味与断面变化判断炒黄、炒焦与炒炭的火候，说明火力与出锅时机如何决定成品。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 8.5,
+          "minutes": 55,
+          "prereqs": [
+            "炮制目的的归类与判断"
+          ]
+        },
+        {
+          "chapter": "第3章 炒法",
+          "title": "加辅料炒的辅料作用",
+          "summary": "能说明麸炒、米炒与土炒中辅料各自起的作用，判断辅料用量与锅温对成品色泽的影响，并说明辅料预热的道理。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5,
+          "minutes": 45,
+          "prereqs": [
+            "清炒的炒黄炒焦炒炭火候"
+          ]
+        },
+        {
+          "chapter": "第4章 炙法",
+          "title": "酒炙与醋炙的引经与增效",
+          "summary": "能说明酒炙助上行、醋炙引药入肝并增强止痛的道理，判断含生物碱药材该选哪一种炙法。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 8,
+          "minutes": 50,
+          "prereqs": [
+            "炮制目的的归类与判断"
+          ]
+        },
+        {
+          "chapter": "第4章 炙法",
+          "title": "蜜炙与盐炙的润肺与下行",
+          "summary": "能说明蜜炙润肺止咳、盐炙引药下行的配伍意义，判断蜜炙时炼蜜用量与炒制程度的关系。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 6.5,
+          "minutes": 50,
+          "prereqs": [
+            "酒炙与醋炙的引经与增效"
+          ]
+        },
+        {
+          "chapter": "第4章 炙法",
+          "title": "姜炙与油炙的操作要点",
+          "summary": "能说明姜汁制降低寒性与油炙酥脆便于粉碎的作用，判断炙制后药材在色泽与气味上的预期变化。",
+          "importance": 1,
+          "difficulty": 2,
+          "weight": 3.5,
+          "minutes": 35,
+          "prereqs": [
+            "酒炙与醋炙的引经与增效"
+          ]
+        },
+        {
+          "chapter": "第5章 煅法与蒸煮燀",
+          "title": "明煅与煅淬的操作区别",
+          "summary": "能区分明煅与煅淬在加热与冷却上的差别，判断矿物类药材煅后酥脆与成分变化的原因，并说明淬液的选用。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 7.5,
+          "minutes": 45,
+          "prereqs": [
+            "炮制目的的归类与判断"
+          ]
+        },
+        {
+          "chapter": "第5章 煅法与蒸煮燀",
+          "title": "蒸煮燀的目的与程度判断",
+          "summary": "能说明蒸制改变药性、煮制减毒与燀制去皮的目的，判断蒸制时间与成品内外色泽的关系。",
+          "importance": 2,
+          "difficulty": 3,
+          "weight": 8,
+          "minutes": 60,
+          "prereqs": [
+            "明煅与煅淬的操作区别"
+          ]
+        },
+        {
+          "chapter": "第6章 复制与发酵发芽",
+          "title": "复制法的减毒流程",
+          "summary": "能按浸、泡、煮、晾的反复操作复述复制法流程，判断毒性成分在每一步中被削弱的方式。",
+          "importance": 2,
+          "difficulty": 3,
+          "weight": 6.5,
+          "minutes": 55,
+          "prereqs": [
+            "蒸煮燀的目的与程度判断"
+          ]
+        },
+        {
+          "chapter": "第6章 复制与发酵发芽",
+          "title": "发酵与发芽的条件控制",
+          "summary": "能说明温度、湿度与菌种对发酵发芽的影响，判断成品出现异味或霉变时该调整哪个条件。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 3.5,
+          "minutes": 35,
+          "prereqs": [
+            "复制法的减毒流程"
+          ]
+        },
+        {
+          "chapter": "第7章 炮制对药性的影响",
+          "title": "炮制对四气五味与归经的影响",
+          "summary": "能说明炒炭增强止血、酒制上行等改变药性趋向的机理，判断炮制前后主治范围的变化，并说明归经改变的依据。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 9,
+          "minutes": 60,
+          "prereqs": [
+            "炮制目的的归类与判断",
+            "清炒的炒黄炒焦炒炭火候"
+          ]
+        },
+        {
+          "chapter": "第7章 炮制对药性的影响",
+          "title": "炮制对毒性与疗效的影响",
+          "summary": "能说明毒性药材经炮制后毒性成分减少或转化的途径，判断炮制不到位时可能出现的中毒表现。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 8.5,
+          "minutes": 60,
+          "prereqs": [
+            "炮制对四气五味与归经的影响"
+          ]
+        },
+        {
+          "chapter": "第8章 饮片质量与贮藏",
+          "title": "饮片的质量要求与杂质限度",
+          "summary": "能按片型、色泽、气味与含水量判断饮片是否合格，说明杂质与非药用部位超标时的处理方式。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5,
+          "minutes": 45,
+          "prereqs": [
+            "炮制目的的归类与判断"
+          ]
+        },
+        {
+          "chapter": "第8章 饮片质量与贮藏",
+          "title": "饮片的包装与贮藏养护",
+          "summary": "能按药材性质选择密封、低温或对抗贮藏，判断泛油、虫蛀与霉变各自的早期征兆与预防要点。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 4,
+          "minutes": 30,
+          "prereqs": [
+            "饮片的质量要求与杂质限度"
+          ]
+        }
+      ]
+    }
+  ]
+}

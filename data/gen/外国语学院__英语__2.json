@@ -1,0 +1,805 @@
+{
+  "college": "外国语学院",
+  "major": "英语",
+  "batch": 2,
+  "courses": [
+    {
+      "name": "英汉互译笔译",
+      "points": [
+        {
+          "chapter": "第1章 翻译标准与翻译过程",
+          "title": "翻译标准与忠实通顺",
+          "summary": "能说明忠实与通顺之间的关系，判断译文在信息完整与表达流畅之间的取舍是否得当，并说明判断依据。",
+          "importance": 2,
+          "difficulty": 1,
+          "weight": 4.7,
+          "minutes": 24,
+          "prereqs": []
+        },
+        {
+          "chapter": "第1章 翻译标准与翻译过程",
+          "title": "理解与表达的翻译过程",
+          "summary": "能按理解原文、脱离原语外壳与组织译文三步操作，指出各环节容易出现的理解偏差与表达失误。",
+          "importance": 2,
+          "difficulty": 1,
+          "weight": 4.9,
+          "minutes": 28,
+          "prereqs": []
+        },
+        {
+          "chapter": "第2章 词义选择与词类转换",
+          "title": "词义的选择与引申",
+          "summary": "能根据搭配、语境与专业领域确定多义词的具体义项，必要时作合理引申，同时不改变原文信息。",
+          "importance": 3,
+          "difficulty": 1,
+          "weight": 6.5,
+          "minutes": 32,
+          "prereqs": [
+            "理解与表达的翻译过程"
+          ]
+        },
+        {
+          "chapter": "第2章 词义选择与词类转换",
+          "title": "词类转换的常见情形",
+          "summary": "能在名词与动词、形容词与副词之间转换词类，说明转换后句子是否更符合汉语的表达习惯。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 7,
+          "minutes": 57,
+          "prereqs": [
+            "词义的选择与引申"
+          ]
+        },
+        {
+          "chapter": "第2章 词义选择与词类转换",
+          "title": "增词与减词的运用",
+          "summary": "能判断哪些成分需要补充以显化逻辑，哪些冗余成分可以省略，并说明增删后信息是否仍然等值。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 7.3,
+          "minutes": 62,
+          "prereqs": [
+            "词类转换的常见情形"
+          ]
+        },
+        {
+          "chapter": "第3章 句法转换与语序调整",
+          "title": "被动语态的汉译处理",
+          "summary": "能将英语被动句译为汉语主动句、无主句或受事主语句，说明不同处理方式各自适用的语境条件。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 6.9,
+          "minutes": 42,
+          "prereqs": []
+        },
+        {
+          "chapter": "第3章 句法转换与语序调整",
+          "title": "定语从句的拆分与前置",
+          "summary": "能判断定语从句应前置为定语还是拆分为并列分句，说明依据是从句长度还是信息的重要性。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 8.1,
+          "minutes": 84,
+          "prereqs": [
+            "被动语态的汉译处理"
+          ]
+        },
+        {
+          "chapter": "第3章 句法转换与语序调整",
+          "title": "长句的分译与合译",
+          "summary": "能按意群切分长句并重组语序，或把若干短句合并为一句，保持逻辑关系与信息重心不发生偏移。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 8.3,
+          "minutes": 93,
+          "prereqs": [
+            "定语从句的拆分与前置"
+          ]
+        },
+        {
+          "chapter": "第3章 句法转换与语序调整",
+          "title": "语序调整与信息重心",
+          "summary": "能识别原文的信息重心，调整状语、定语与插入成分的位置，使译文重心与汉语的表达习惯一致。",
+          "importance": 2,
+          "difficulty": 3,
+          "weight": 6.6,
+          "minutes": 66,
+          "prereqs": [
+            "长句的分译与合译"
+          ]
+        },
+        {
+          "chapter": "第4章 语篇文体与风格再现",
+          "title": "四字格与汉语表达习惯",
+          "summary": "能在不影响准确性的前提下使用四字结构增强表现力，判断哪些场合不宜使用以免造成意义失真。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 6,
+          "minutes": 62,
+          "prereqs": []
+        },
+        {
+          "chapter": "第4章 语篇文体与风格再现",
+          "title": "文化负载词的处理策略",
+          "summary": "能在直译、意译、音译加注之间选择，说明该策略在保留文化信息与保证译文可读性之间的权衡。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 6.9,
+          "minutes": 42,
+          "prereqs": [
+            "四字格与汉语表达习惯"
+          ]
+        },
+        {
+          "chapter": "第4章 语篇文体与风格再现",
+          "title": "科技文本的术语与语体",
+          "summary": "能保持术语前后一致，使用客观简洁的语体，避免口语化与文学化表达干扰专业信息的准确传递。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5.9,
+          "minutes": 47,
+          "prereqs": [
+            "文化负载词的处理策略"
+          ]
+        },
+        {
+          "chapter": "第4章 语篇文体与风格再现",
+          "title": "文学文本的风格再现",
+          "summary": "能识别原文的修辞、节奏与语气特征，选择相应的汉语手段再现，说明哪些效果难以完全保留。",
+          "importance": 2,
+          "difficulty": 3,
+          "weight": 7.1,
+          "minutes": 66,
+          "prereqs": [
+            "文化负载词的处理策略"
+          ]
+        },
+        {
+          "chapter": "第4章 语篇文体与风格再现",
+          "title": "商务文本的程式化表达",
+          "summary": "能使用合同、函电中的固定表达与术语，判断译文是否严谨，避免歧义与责任范围模糊不清。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5.7,
+          "minutes": 57,
+          "prereqs": []
+        },
+        {
+          "chapter": "第5章 翻译工具与译后校核",
+          "title": "译文校核与术语统一",
+          "summary": "能按信息、逻辑、术语与标点四项检查译文，标出漏译、错译与前后不一致处并逐条提出改法。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 3.8,
+          "minutes": 32,
+          "prereqs": [
+            "词义的选择与引申"
+          ]
+        },
+        {
+          "chapter": "第5章 翻译工具与译后校核",
+          "title": "机辅翻译的译后编辑",
+          "summary": "能判断机器译文中的错误类型，按轻度或深度编辑的要求修改，说明哪些句式必须整句重写。",
+          "importance": 1,
+          "difficulty": 2,
+          "weight": 4.3,
+          "minutes": 42,
+          "prereqs": [
+            "译文校核与术语统一"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "英汉互译口译",
+      "points": [
+        {
+          "chapter": "第1章 口译工作过程与素养",
+          "title": "口译的即时性与现场应对",
+          "summary": "能说明口译与笔译在工作条件上的差别，判断现场信息不全时如何取舍与补救，保证交际不中断。",
+          "importance": 2,
+          "difficulty": 1,
+          "weight": 4.6,
+          "minutes": 24,
+          "prereqs": []
+        },
+        {
+          "chapter": "第1章 口译工作过程与素养",
+          "title": "口译员的角色与职业规范",
+          "summary": "能说明口译员在交际双方之间的定位，判断保密、中立与不擅自增删内容等规范的适用情形。",
+          "importance": 2,
+          "difficulty": 1,
+          "weight": 4.8,
+          "minutes": 28,
+          "prereqs": [
+            "口译的即时性与现场应对"
+          ]
+        },
+        {
+          "chapter": "第1章 口译工作过程与素养",
+          "title": "文化背景信息的现场补充",
+          "summary": "能判断哪些文化专有项需要简短补充说明，说明补充的分寸与不打断语流的具体处理方式。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 3.8,
+          "minutes": 32,
+          "prereqs": []
+        },
+        {
+          "chapter": "第2章 听辨与短时记忆",
+          "title": "听辨中的信息分层",
+          "summary": "能在听辨时区分主要信息、次要信息与冗余成分，说明判断依据是说话人的重音还是逻辑标记。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 6.8,
+          "minutes": 57,
+          "prereqs": [
+            "口译的即时性与现场应对"
+          ]
+        },
+        {
+          "chapter": "第2章 听辨与短时记忆",
+          "title": "短时记忆与信息保持",
+          "summary": "能运用组块、意象与逻辑串联延长信息保持时间，判断记忆超载时应优先保留哪些关键内容。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5.9,
+          "minutes": 62,
+          "prereqs": [
+            "听辨中的信息分层"
+          ]
+        },
+        {
+          "chapter": "第3章 口译笔记法",
+          "title": "逻辑关系词的笔记符号",
+          "summary": "能为因果、转折、并列与条件等关系设计固定符号，说明符号系统必须简洁且能被即时读取。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 6.7,
+          "minutes": 42,
+          "prereqs": []
+        },
+        {
+          "chapter": "第3章 口译笔记法",
+          "title": "笔记的竖列布局与缩进",
+          "summary": "能用竖列记录主谓宾、用缩进表示从属关系，判断笔记是否过密而影响现场读取的速度与节奏。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 7,
+          "minutes": 47,
+          "prereqs": [
+            "逻辑关系词的笔记符号"
+          ]
+        },
+        {
+          "chapter": "第3章 口译笔记法",
+          "title": "数字的口译与笔记记录",
+          "summary": "能快速记录并转换数量级、百分比与年份，说明中英文数字单位差异带来的换算风险与常见失误。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 8.3,
+          "minutes": 93,
+          "prereqs": [
+            "笔记的竖列布局与缩进"
+          ]
+        },
+        {
+          "chapter": "第3章 口译笔记法",
+          "title": "专有名词与缩略语预处理",
+          "summary": "能整理讲话涉及的机构名、术语与缩略语，判断哪些需要提前统一译名并制作随身携带的词汇表。",
+          "importance": 2,
+          "difficulty": 1,
+          "weight": 4.7,
+          "minutes": 24,
+          "prereqs": []
+        },
+        {
+          "chapter": "第4章 交替传译技巧",
+          "title": "顺句驱动与断句处理",
+          "summary": "能按源语语序切分意群并顺势译出，说明何时需要等待下文才能确定句意，避免长时间停顿。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 8,
+          "minutes": 75,
+          "prereqs": [
+            "听辨中的信息分层"
+          ]
+        },
+        {
+          "chapter": "第4章 交替传译技巧",
+          "title": "词性转换与句子重组",
+          "summary": "能在口译中把名词结构转为动词结构，重组过长的修饰语，使译语符合目标语的表达顺序。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 6.7,
+          "minutes": 42,
+          "prereqs": [
+            "顺句驱动与断句处理"
+          ]
+        },
+        {
+          "chapter": "第4章 交替传译技巧",
+          "title": "重复与补白的衔接技巧",
+          "summary": "能在译语不完整时用重述、概括或补充说明衔接，判断哪种方式不改变原意且不显得生硬。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5.7,
+          "minutes": 47,
+          "prereqs": [
+            "词性转换与句子重组"
+          ]
+        },
+        {
+          "chapter": "第4章 交替传译技巧",
+          "title": "交传中的提问与澄清",
+          "summary": "能判断何时需要向讲话人确认术语、数字或指代，用简短礼貌的问句澄清而不打断讲话节奏。",
+          "importance": 1,
+          "difficulty": 2,
+          "weight": 4.7,
+          "minutes": 52,
+          "prereqs": [
+            "顺句驱动与断句处理"
+          ]
+        },
+        {
+          "chapter": "第4章 交替传译技巧",
+          "title": "语气与情感的口译再现",
+          "summary": "能识别讲话人的情绪与正式程度，在译语中选择相应的语气词与句式，避免语气失真与误解。",
+          "importance": 1,
+          "difficulty": 2,
+          "weight": 4.3,
+          "minutes": 57,
+          "prereqs": [
+            "重复与补白的衔接技巧"
+          ]
+        },
+        {
+          "chapter": "第5章 视译与同传基础",
+          "title": "视译的视线分配与切割",
+          "summary": "能在视译时保持视线领先于口头输出，按意群切分原文，避免逐词对译造成的语序混乱与停顿。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 8,
+          "minutes": 84,
+          "prereqs": [
+            "词性转换与句子重组"
+          ]
+        },
+        {
+          "chapter": "第5章 视译与同传基础",
+          "title": "同传的注意力分配基础",
+          "summary": "能说明听辨、理解与输出同时进行时的注意力分配方式，判断跟读与影子练习的实际作用。",
+          "importance": 2,
+          "difficulty": 3,
+          "weight": 6.4,
+          "minutes": 93,
+          "prereqs": [
+            "视译的视线分配与切割"
+          ]
+        },
+        {
+          "chapter": "第5章 视译与同传基础",
+          "title": "口译质量的自评与复盘",
+          "summary": "能按准确、流畅、完整三项标准回听自己的译文，标出失误类型并制定有针对性的改进练习。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 3.6,
+          "minutes": 24,
+          "prereqs": [
+            "语气与情感的口译再现"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "语言导论",
+      "points": [
+        {
+          "chapter": "第1章 语言的性质与功能",
+          "title": "语言的任意性与创造性",
+          "summary": "能用任意性与创造性说明语言符号的特征，判断哪些语言现象支持语言并非简单模仿的观点并说明理由。",
+          "importance": 2,
+          "difficulty": 1,
+          "weight": 4.4,
+          "minutes": 24,
+          "prereqs": []
+        },
+        {
+          "chapter": "第1章 语言的性质与功能",
+          "title": "语言与言语的区别",
+          "summary": "能区分语言系统与具体言语行为，说明二者在研究对象与抽象层次上的差别，并各举一例说明。",
+          "importance": 2,
+          "difficulty": 1,
+          "weight": 4.6,
+          "minutes": 28,
+          "prereqs": [
+            "语言的任意性与创造性"
+          ]
+        },
+        {
+          "chapter": "第1章 语言的性质与功能",
+          "title": "语言的功能与交际模式",
+          "summary": "能列举语言的指称、表情与寒暄等功能，判断具体话语主要承担哪一种功能及其判断依据。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5.7,
+          "minutes": 52,
+          "prereqs": []
+        },
+        {
+          "chapter": "第2章 语音与音系",
+          "title": "音素与音位的区分",
+          "summary": "能区分具体音素与抽象音位，用最小对立对证明两个音在某一语言中是否属于不同的音位。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 6.5,
+          "minutes": 57,
+          "prereqs": [
+            "语言与言语的区别"
+          ]
+        },
+        {
+          "chapter": "第2章 语音与音系",
+          "title": "元音与辅音的分类描写",
+          "summary": "能按发音部位与发音方法描写辅音，按舌位高低前后与唇形描写元音，并据描写判断对应音标。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 6.8,
+          "minutes": 62,
+          "prereqs": [
+            "音素与音位的区分"
+          ]
+        },
+        {
+          "chapter": "第2章 语音与音系",
+          "title": "音位变体与互补分布",
+          "summary": "能判断两个音是否处于互补分布，说明自由变体与条件变体的差别及其对音位归纳的意义。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 7.3,
+          "minutes": 75,
+          "prereqs": [
+            "音素与音位的区分"
+          ]
+        },
+        {
+          "chapter": "第3章 形态与句法",
+          "title": "语素与词的结构类型",
+          "summary": "能切分词中的语素，判断自由与黏着、词根与词缀，说明复合词与派生词在结构上的区别。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 6.7,
+          "minutes": 47,
+          "prereqs": []
+        },
+        {
+          "chapter": "第3章 形态与句法",
+          "title": "派生与屈折的形态差别",
+          "summary": "能区分派生词缀与屈折词缀，说明二者在改变词义与表达语法意义方面的不同作用，并各举一例说明。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5.7,
+          "minutes": 52,
+          "prereqs": [
+            "语素与词的结构类型"
+          ]
+        },
+        {
+          "chapter": "第3章 形态与句法",
+          "title": "句法结构的层次分析",
+          "summary": "能用树形图或括号法标出句子的层次与成分，说明歧义句为何存在两种均合法的结构分析。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 7.4,
+          "minutes": 66,
+          "prereqs": [
+            "语素与词的结构类型"
+          ]
+        },
+        {
+          "chapter": "第3章 形态与句法",
+          "title": "组合关系与聚合关系",
+          "summary": "能区分符号之间的组合关系与聚合关系，说明这两种关系如何共同限定语言单位的使用范围。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5.6,
+          "minutes": 62,
+          "prereqs": [
+            "句法结构的层次分析"
+          ]
+        },
+        {
+          "chapter": "第4章 语义与语用",
+          "title": "词义的成分分析与语义场",
+          "summary": "能用义素分析法比较近义词的意义差别，说明同一语义场内各词在意义上的分工与覆盖范围。",
+          "importance": 2,
+          "difficulty": 3,
+          "weight": 6.1,
+          "minutes": 84,
+          "prereqs": []
+        },
+        {
+          "chapter": "第4章 语义与语用",
+          "title": "同义与反义的语义关系",
+          "summary": "能判断词项之间的同义、反义、上下义与部分整体关系，说明反义关系的不同类型及其不对称现象。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5.5,
+          "minutes": 47,
+          "prereqs": [
+            "词义的成分分析与语义场"
+          ]
+        },
+        {
+          "chapter": "第4章 语义与语用",
+          "title": "会话含义与礼貌原则",
+          "summary": "能依据合作原则及其准则的违反推导会话含义，说明礼貌原则如何解释间接表达方式的选用。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 7.6,
+          "minutes": 66,
+          "prereqs": [
+            "同义与反义的语义关系"
+          ]
+        },
+        {
+          "chapter": "第4章 语义与语用",
+          "title": "言语行为理论的三种行为",
+          "summary": "能区分言内行为、言外行为与言后行为，判断具体话语的言外之力是请求、承诺还是宣告。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 6.5,
+          "minutes": 57,
+          "prereqs": [
+            "会话含义与礼貌原则"
+          ]
+        },
+        {
+          "chapter": "第5章 语言变异与语言习得",
+          "title": "语言变体与社会方言",
+          "summary": "能区分地域方言、社会方言与语域，说明语言变体与社会因素的对应关系及语言态度的偏见表现。",
+          "importance": 1,
+          "difficulty": 2,
+          "weight": 4.4,
+          "minutes": 62,
+          "prereqs": []
+        },
+        {
+          "chapter": "第5章 语言变异与语言习得",
+          "title": "语言习得的输入假说讨论",
+          "summary": "能说明语言习得与语言学习的区别，评价可理解输入在习得中的作用及其受到的主要质疑。",
+          "importance": 1,
+          "difficulty": 3,
+          "weight": 4.9,
+          "minutes": 93,
+          "prereqs": [
+            "语言变体与社会方言"
+          ]
+        },
+        {
+          "chapter": "第5章 语言变异与语言习得",
+          "title": "语言与文化的关系辨析",
+          "summary": "能说明语言如何反映并塑造文化观念，判断萨丕尔-沃尔夫假说的强式与弱式版本各自主张。",
+          "importance": 1,
+          "difficulty": 2,
+          "weight": 4.3,
+          "minutes": 47,
+          "prereqs": [
+            "语言变体与社会方言"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "英语文学导读",
+      "points": [
+        {
+          "chapter": "第1章 英国文学发展脉络",
+          "title": "英国文学主要时期的排序",
+          "summary": "能按历史顺序排列古英语、文艺复兴、新古典主义、浪漫主义与维多利亚等时期并说明分期依据。",
+          "importance": 2,
+          "difficulty": 1,
+          "weight": 4.2,
+          "minutes": 24,
+          "prereqs": []
+        },
+        {
+          "chapter": "第1章 英国文学发展脉络",
+          "title": "浪漫主义与现实主义特征",
+          "summary": "能比较浪漫主义与现实主义的题材、手法与语言取向，判断给定选段更接近哪一种创作倾向。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5.2,
+          "minutes": 47,
+          "prereqs": [
+            "英国文学主要时期的排序"
+          ]
+        },
+        {
+          "chapter": "第1章 英国文学发展脉络",
+          "title": "英国小说的兴起与分期",
+          "summary": "能说明小说在英国兴起的社会条件，判断不同阶段作品在叙事方式与读者对象上的具体变化。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5.5,
+          "minutes": 52,
+          "prereqs": [
+            "浪漫主义与现实主义特征"
+          ]
+        },
+        {
+          "chapter": "第2章 美国文学发展脉络",
+          "title": "美国文学的主要流派",
+          "summary": "能说明美国文学从清教写作到现代主义的几个转折，判断具体作品所属流派及其形式特征。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5.1,
+          "minutes": 57,
+          "prereqs": []
+        },
+        {
+          "chapter": "第2章 美国文学发展脉络",
+          "title": "美国诗歌的本土化追求",
+          "summary": "能说明美国诗歌在语言与题材上摆脱欧洲影响的做法，判断具体诗作呈现的本土经验特征。",
+          "importance": 1,
+          "difficulty": 2,
+          "weight": 4.2,
+          "minutes": 62,
+          "prereqs": [
+            "美国文学的主要流派"
+          ]
+        },
+        {
+          "chapter": "第3章 小说要素分析",
+          "title": "小说情节与冲突的梳理",
+          "summary": "能概括情节的开端、发展、高潮与结局，区分人物之间的外部冲突与内心冲突及其推动作用。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 6.1,
+          "minutes": 42,
+          "prereqs": []
+        },
+        {
+          "chapter": "第3章 小说要素分析",
+          "title": "人物性格塑造的手法",
+          "summary": "能判断人物是直接介绍还是通过言行侧面呈现，用文本细节说明其性格的复杂与前后变化。",
+          "importance": 3,
+          "difficulty": 2,
+          "weight": 6.4,
+          "minutes": 47,
+          "prereqs": [
+            "小说情节与冲突的梳理"
+          ]
+        },
+        {
+          "chapter": "第3章 小说要素分析",
+          "title": "叙事视角与叙述者类型",
+          "summary": "能判断全知叙述、限知叙述与客观呈现的差别，说明叙述者是否可靠及其对读者判断的影响。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 7.6,
+          "minutes": 93,
+          "prereqs": [
+            "人物性格塑造的手法"
+          ]
+        },
+        {
+          "chapter": "第3章 小说要素分析",
+          "title": "环境描写的作用分析",
+          "summary": "能说明自然环境与社会环境如何烘托气氛、暗示命运，判断环境描写与主题之间的对应关系。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5.1,
+          "minutes": 57,
+          "prereqs": [
+            "小说情节与冲突的梳理"
+          ]
+        },
+        {
+          "chapter": "第3章 小说要素分析",
+          "title": "象征与意象的解读",
+          "summary": "能识别反复出现的意象，结合语境说明其象征意义，判断解读是否过度而缺乏足够的文本支撑。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 7.3,
+          "minutes": 75,
+          "prereqs": [
+            "环境描写的作用分析"
+          ]
+        },
+        {
+          "chapter": "第4章 诗歌要素分析",
+          "title": "诗歌的格律与音步",
+          "summary": "能划分诗行的音步并标出重读位置，判断抑扬格等常见格律，说明格律变化带来的节奏效果。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 6.9,
+          "minutes": 84,
+          "prereqs": []
+        },
+        {
+          "chapter": "第4章 诗歌要素分析",
+          "title": "诗歌的押韵与诗节形式",
+          "summary": "能标出韵脚并写出押韵式，判断两行体、四行体等诗节形式，说明韵式与意义推进的关系。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5.2,
+          "minutes": 47,
+          "prereqs": [
+            "诗歌的格律与音步"
+          ]
+        },
+        {
+          "chapter": "第4章 诗歌要素分析",
+          "title": "十四行诗的结构特点",
+          "summary": "能区分意大利式与英国式十四行诗的分段与押韵差别，说明结尾对句如何完成意义的转折。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5.5,
+          "minutes": 52,
+          "prereqs": [
+            "诗歌的押韵与诗节形式"
+          ]
+        },
+        {
+          "chapter": "第5章 戏剧与文学评论",
+          "title": "戏剧独白与对白的功能",
+          "summary": "能判断独白所揭示的内心活动与对白所推进的冲突，说明台词中的潜台词如何被读者推断出来。",
+          "importance": 2,
+          "difficulty": 2,
+          "weight": 5.1,
+          "minutes": 57,
+          "prereqs": []
+        },
+        {
+          "chapter": "第5章 戏剧与文学评论",
+          "title": "悲喜剧的结局模式比较",
+          "summary": "能比较悲剧与喜剧在冲突解决与结局安排上的差别，判断作品结局属于哪一种模式及其效果。",
+          "importance": 1,
+          "difficulty": 2,
+          "weight": 4.2,
+          "minutes": 62,
+          "prereqs": [
+            "戏剧独白与对白的功能"
+          ]
+        },
+        {
+          "chapter": "第5章 戏剧与文学评论",
+          "title": "文学主题的提炼与论证",
+          "summary": "能从人物、情节与意象入手提炼主题，用文本证据支撑判断，避免把主题写成简单的情节复述。",
+          "importance": 3,
+          "difficulty": 3,
+          "weight": 6.9,
+          "minutes": 93,
+          "prereqs": [
+            "象征与意象的解读"
+          ]
+        },
+        {
+          "chapter": "第5章 戏剧与文学评论",
+          "title": "引文分析与文本细读",
+          "summary": "能围绕一段引文分析措辞、语气与修辞，说明其在全篇中的位置与作用，不作脱离文本的过度发挥。",
+          "importance": 2,
+          "difficulty": 3,
+          "weight": 6,
+          "minutes": 66,
+          "prereqs": [
+            "文学主题的提炼与论证"
+          ]
+        },
+        {
+          "chapter": "第5章 戏剧与文学评论",
+          "title": "文学术语在评论中的运用",
+          "summary": "能正确使用叙述者、意象、反讽等术语描述文本特征，判断术语使用是否准确而非单纯堆砌。",
+          "importance": 1,
+          "difficulty": 1,
+          "weight": 3.5,
+          "minutes": 28,
+          "prereqs": [
+            "引文分析与文本细读"
+          ]
+        }
+      ]
+    }
+  ]
+}
