@@ -2,7 +2,7 @@ import { useEffect, useRef, useState } from 'react';
 import type { TabProps } from '../Course';
 import type { AnswerRecord, Course, Question } from '../../lib/types';
 import { genLesson, genQuestions } from '../../lib/ai';
-import { addWrong, applyResults, chapterStats, markPlanDone, nextToLearn } from '../../lib/engine';
+import { addWrong, appendLog, applyResults, chapterStats, markPlanDone, nextToLearn } from '../../lib/engine';
 import { setContext } from '../../lib/ui';
 import PageHint from '../../components/PageHint';
 import { getSettings, updateCourse } from '../../lib/store';
@@ -86,6 +86,7 @@ export default function LearnTab({ course, chunks, arg, go }: TabProps) {
     const passed = graded.length > 0 && score >= 0.67;
     await updateCourse(course.id, (c) => {
       let next: Course = { ...c, points: applyResults(c.points, qs, graded, 1), masteryAt: Date.now() };
+      next = appendLog(next, '学习检查', qs, records);
       next = addWrong(next, qs, graded, '学习检查');
       if (passed) next = markPlanDone(next, (t) => t.kind === 'learn' && t.pointIds[0] === pid);
       const l = next.lessons[pid];

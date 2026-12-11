@@ -2,7 +2,7 @@ import { useEffect, useState } from 'react';
 import type { TabProps } from '../Course';
 import type { AnswerRecord, Course, KnowledgePoint, QType, Question } from '../../lib/types';
 import { genQuestions } from '../../lib/ai';
-import { addWrong, applyResults, buildPlan, chapterStats, markPlanDone } from '../../lib/engine';
+import { addWrong, appendLog, applyResults, buildPlan, chapterStats, markPlanDone } from '../../lib/engine';
 import PageHint from '../../components/PageHint';
 import { getSettings, updateCourse } from '../../lib/store';
 import { errMsg, masteryLabel } from '../../lib/util';
@@ -102,6 +102,7 @@ export default function TestTab({ course, chunks, arg, go }: TabProps) {
         const ids = new Set(questions.map((q) => q.pointId));
         next = markPlanDone(next, (t) => t.kind === 'review' && t.pointIds.some((x) => ids.has(x)), true);
       }
+      next = appendLog(next, mode === 'diagnose' ? '摸底诊断' : mode === 'review' ? '间隔复习' : mode === 'bank' ? '校本真题' : '专项练习', questions, records);
       return next;
     });
     setResult({ records: graded, mode, skipped: records.length - graded.length });

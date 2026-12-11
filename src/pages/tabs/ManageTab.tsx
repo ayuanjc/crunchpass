@@ -6,6 +6,7 @@ import { ACCEPT, parseFile } from '../../lib/materials';
 import { deleteCourse, exportCourse, getSettings, setChunks as persistChunks, updateCourse } from '../../lib/store';
 import { errMsg } from '../../lib/util';
 import { pointsFromCsv, pointsToCsv } from '../../lib/pointsCsv';
+import { logToCsv } from '../../lib/logCsv';
 
 export default function ManageTab({ course, chunks, setChunks }: TabProps) {
   const [busy, setBusy] = useState('');
@@ -114,11 +115,24 @@ export default function ManageTab({ course, chunks, setChunks }: TabProps) {
         <div className="row wrap">
           <button className="btn" onClick={reOutline} disabled={!!busy}>重新梳理考点</button>
           <button className="btn" onClick={() => exportCourse(course)}>导出课程备份</button>
+          <button
+            className="btn"
+            onClick={() => {
+              const a = document.createElement('a');
+              a.href = URL.createObjectURL(new Blob([logToCsv(course)], { type: 'text/csv;charset=utf-8' }));
+              a.download = `${course.name}-学习记录.csv`;
+              a.click();
+              setTimeout(() => URL.revokeObjectURL(a.href), 2000);
+            }}
+          >
+            导出学习记录
+          </button>
           <button className="btn danger" onClick={async () => { if (confirm(`删除课程「${course.name}」及其全部数据？此操作无法撤销。`)) { await deleteCourse(course.id); navigate('/'); } }}>删除课程</button>
         </div>
         <hr />
         <b>考点表（人工校对用）</b>
         <p className="muted small">导出成 CSV，用 Excel 校对章节、占分、学习分钟和前置依赖后再导回来。导回时同名考点的掌握度会保留；复习计划需要重新生成。</p>
+        <p className="muted small">「导出学习记录」会把这门课每一次作答（时间、考点、题型、对错、得分）导出成 CSV，可用于实验统计和材料举证，不含任何身份信息。</p>
         <div className="row wrap">
           <button
             className="btn"
