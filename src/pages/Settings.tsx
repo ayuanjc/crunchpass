@@ -253,7 +253,7 @@ export default function SettingsPage() {
       <section className="card">
         <h2>关于</h2>
         <p className="muted">
-          知舍 AI（CrunchPass）考前突击复习助手 v0.2.3 · Apache-2.0 开源许可。
+          知舍 AI（CrunchPass）考前突击复习助手 v0.2.4 · Apache-2.0 开源许可。
           <br />
           产品设计参考了香港大学数据智能实验室（HKUDS）的开源项目 DeepTutor（Apache-2.0）；本项目代码为独立实现，未包含 DeepTutor 源码。
           <br />

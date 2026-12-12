@@ -1,7 +1,7 @@
 {
   "name": "crunchpass",
   "productName": "知舍 AI",
-  "version": "0.2.2",
+  "version": "0.2.4",
   "description": "知舍 AI（CrunchPass）：倒计时驱动的考前运筹取舍复习助手——掌握度诊断、带预算的复习排期与放弃清单、受控模板图解、自校验模拟卷",
   "author": "ayuanjc",
   "license": "Apache-2.0",
