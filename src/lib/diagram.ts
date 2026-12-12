@@ -46,6 +46,8 @@ export const DIAGRAM_RULES = `图解一律用 \`\`\`diagram 代码块，里面�
 // ---------- 工具 ----------
 const safeId = (s: string, i: number) => {
   const x = String(s ?? '').replace(/[^A-Za-z0-9_]/g, '');
+  // end、graph、subgraph 等是 Mermaid 关键字，当节点 id 会直接语法错（AI 很爱用 end 当终点）
+  if (/^(end|graph|subgraph|flowchart|style|class|classDef|click|linkStyle|default|direction|state|note|start)$/i.test(x)) return `n${i}_${x}`;
   return x && /^[A-Za-z]/.test(x) ? x : `n${i}_${x}`;
 };
 /** Mermaid 标签转义：去掉会破坏语法的字符，双引号改实体 */

@@ -76,8 +76,8 @@ function createWindow() {
       sandbox: true,
     },
   });
-  // 这个应用不需要摄像头/麦克风/通知/剪贴板等任何系统权限，一律拒绝
-  win.webContents.session.setPermissionRequestHandler((_wc, _permission, cb) => cb(false));
+  // 只放行「写剪贴板」（复制按钮要用），其余权限一律拒绝
+  win.webContents.session.setPermissionRequestHandler((_wc, permission, cb) => cb(permission === 'clipboard-sanitized-write'));
   // 外部链接用系统浏览器打开
   win.webContents.setWindowOpenHandler(({ url }) => {
     if (/^https?:\/\//.test(url)) shell.openExternal(url);

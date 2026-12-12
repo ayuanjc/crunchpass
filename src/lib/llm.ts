@@ -180,8 +180,90 @@ function matchBracket(t: string, start: number): number {
   return -1;
 }
 
+/**
+ * 字符串内部的修复（逐字符扫描）：
+ * - 字符串里直接出现的换行、制表等控制字符 → 转义
+ * - 字符串里没转义的双引号（如 printf("%d")、他说"对"）→ 看后面紧跟的字符判断：
+ *   后面是 , } ] : 或结尾才算字符串结束，否则当成内容里的引号转义掉
+ */
+function repairStrings(t: string): string {
+  let out = '';
+  let inStr = false;
+  for (let k = 0; k < t.length; k++) {
+    const ch = t[k];
+    if (!inStr) {
+      if (ch === '"') inStr = true;
+      out += ch;
+      continue;
+    }
+    if (ch === '\\') {
+      out += ch + (t[k + 1] ?? '');
+      k++;
+      continue;
+    }
+    if (ch === '"') {
+      let j = k + 1;
+      while (j < t.length && /\s/.test(t[j])) j++;
+      const nx = t[j];
+      // 逗号、冒号后面还得跟一个合法的 JSON 值开头，才算真的结束（排除 printf("%d", a) 这种）
+      let after = j + 1;
+      while (after < t.length && /\s/.test(t[after])) after++;
+      const valueStart = after >= t.length || /["{\[\-0-9tfn\]}]/.test(t[after]);
+      if (nx === undefined || nx === '}' || nx === ']' || ((nx === ',' || nx === ':') && valueStart)) {
+        inStr = false;
+        out += ch;
+      } else out += '\\"';
+      continue;
+    }
+    if (ch === '\n') out += '\\n';
+    else if (ch === '\r') out += '\\r';
+    else if (ch === '\t') out += '\\t';
+    else if (ch < ' ') out += ' ';
+    else out += ch;
+  }
+  return out;
+}
+
+/** 输出被截断（超长、断网）：退回到最后一个完整元素，再把没闭合的括号补上 */
+function closeTruncated(t: string): string {
+  const tryClose = (s: string) => {
+    const stack: string[] = [];
+    let inStr = false;
+    for (let k = 0; k < s.length; k++) {
+      const ch = s[k];
+      if (inStr) {
+        if (ch === '\\') k++;
+        else if (ch === '"') inStr = false;
+        continue;
+      }
+      if (ch === '"') inStr = true;
+      else if (ch === '{') stack.push('}');
+      else if (ch === '[') stack.push(']');
+      else if (ch === '}' || ch === ']') stack.pop();
+    }
+    if (inStr) return null;
+    return s.replace(/,\s*$/, '') + stack.reverse().join('');
+  };
+  let end = t.length;
+  for (let n = 0; n < 60; n++) {
+    const cut = t.lastIndexOf('}', end - 1);
+    if (cut <= 0) break;
+    const c = tryClose(t.slice(0, cut + 1));
+    if (c) {
+      try {
+        JSON.parse(c);
+        return c;
+      } catch { /* 再往前退 */ }
+    }
+    end = cut;
+  }
+  return t;
+}
+
 /** 模型常犯的 JSON 毛病，逐条修 */
 const REPAIRS: ((s: string) => string)[] = [
+  // 字符串里的裸换行、没转义的引号（最常见）
+  repairStrings,
   // 尾随逗号
   (s) => s.replace(/,\s*([}\]])/g, '$1'),
   // 中文引号当成了 JSON 引号：“key”: “value”
@@ -196,9 +278,11 @@ const REPAIRS: ((s: string) => string)[] = [
   (s) => s.replace(/\\(?!["\\/u])/g, '\\\\').replace(/\\u(?![0-9a-fA-F]{4})/g, '\\\\u'),
   // 去掉 // 注释
   (s) => s.replace(/^\s*\/\/.*$/gm, ''),
+  // 被截断的输出：保住前面完整的部分
+  closeTruncated,
 ];
 
-const LATEX_ESC = /(?<!\\)\\(frac|forall|beta|bar|binom|bmod|bigcup|bigcap|bot|boldsymbol|because|times|theta|tau|text|textbf|tan|top|therefore|triangle|tilde|rho|right|rangle|rightarrow|Rightarrow|rceil|rfloor|nabla|neq|nu|not|neg|notin|ne)(?![a-zA-Z])/g;
+const LATEX_ESC = /(?<!\\)\\(frac|forall|beta|bar|binom|bmod|bigcup|bigcap|bot|boldsymbol|because|times|theta|tau|text|textbf|tan|top|therefore|triangle|tilde|rho|right|rangle|rightarrow|Rightarrow|rceil|rfloor|nabla|neq|neg|notin)(?![a-zA-Z])/g;
 
 /** 把 \\frac 这类会被当成合法转义的 LaTeX 补成双反斜杠 */
 export const fixLatexEscapes = (t: string) => t.replace(LATEX_ESC, '\\\\$1');
@@ -223,8 +307,12 @@ function tryParse<T>(raw: string): T | undefined {
 /** 从模型输出中提取 JSON（兼容 ```json 代码块、前后多余文字、思考标签和常见格式毛病） */
 export function extractJSON<T = unknown>(text: string): T {
   let t = text.replace(/<think>[\s\S]*?<\/think>/g, '').replace(/^[\s\S]*<\/think>/, '').trim();
-  const fence = t.match(/```(?:json|JSON)?\s*([\s\S]*?)(?:```|$)/);
-  if (fence && fence[1].trim()) t = fence[1].trim();
+  // 只有在 JSON 外面包了一层代码块时才拆：题干里本身常带 ``` 代码段，不能在 JSON 内部找代码块
+  // （曾因此把题干里的一段代码当成 JSON 去解析，报 "Expected property name… position 1"）
+  if (!/^[{[]/.test(t)) {
+    const fence = t.match(/```(?:json|JSON)?\s*([{[][\s\S]*?)(?:```\s*$|$)/);
+    if (fence && fence[1].trim()) t = fence[1].trim();
+  }
   // \frac、\times 这类 LaTeX 恰好是合法转义（\f 换页、\t 制表），直接解析会把公式弄坏，先补成双反斜杠
   t = fixLatexEscapes(t);
   const whole = tryParse<T>(t);

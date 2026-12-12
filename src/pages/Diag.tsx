@@ -1,7 +1,7 @@
 // 全量测试：用当前设置里的模型，把每个用到 AI 的环节真实跑一遍，记录耗时、结果和原始输出。
 // 不改动任何课程数据：用内置考点库在内存里临时造一门课。
 import { useState } from 'react';
-import { askQuestion, genLesson, genOutline, genPaperComment, genQuestions, genVisual, gradeSubjective, verifyQuestions } from '../lib/ai';
+import { askQuestion, lastVerifyError, genLesson, genOutline, genPaperComment, genQuestions, genVisual, gradeSubjective, verifyQuestions } from '../lib/ai';
 import { gradeAll } from '../lib/grading';
 import { buildPlan, gradeObjective, DEFAULT_PAPER } from '../lib/engine';
 import { chat, llmTrace, setTracing, type LLMTrace } from '../lib/llm';
@@ -41,8 +41,9 @@ async function checkDiagrams(md: string): Promise<string[]> {
       let mm = code;
       if (kind === 'diagram') {
         const spec = parseSpec(code);
+        if (spec.type === 'compare' || spec.type === 'flow' || spec.type === 'steps') continue; // 这三种是 HTML 模板，不走 mermaid（与界面一致）
         const m = toMermaid(spec);
-        if (m === null) continue; // compare/flow/steps 是 HTML 模板，不走 mermaid
+        if (m === null) continue;
         if (!m.trim()) { issues.push(`${spec.type} 图参数不全`); continue; }
         mm = m;
       }
@@ -131,6 +132,7 @@ export default function Diag() {
       const checked = await verifyQuestions(s, diagQs);
       const f = checked.filter((q) => q.flagged);
       const issues = f.length > diagQs.length / 3 ? [`存疑比例过高：${f.length}/${diagQs.length}`] : [];
+      if (lastVerifyError) issues.push('自校验调用失败（被静默跳过）：' + lastVerifyError.slice(0, 200));
       return { detail: `标记存疑 ${f.length}/${diagQs.length} 题` + (f.length ? '：' + f.map((q) => q.stem.slice(0, 18)).join('｜') : ''), issues };
     });
 
@@ -245,7 +247,14 @@ export default function Diag() {
       await navigator.clipboard.writeText(text);
       setCopied(what);
     } catch {
-      setCopied('复制失败');
+      // 剪贴板 API 被拒时退回老办法
+      const ta = document.createElement('textarea');
+      ta.value = text;
+      document.body.appendChild(ta);
+      ta.select();
+      const ok = document.execCommand('copy');
+      ta.remove();
+      setCopied(ok ? what : '复制失败');
     }
   };
 

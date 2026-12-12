@@ -146,7 +146,7 @@ export async function genQuestions(s: Settings, specs: QSpec[], chunks: Chunk[],
   const ctxQuery = specs.map((x) => x.point.title).join(' ');
   const { text: ctx } = ctxBlock(chunks, ctxQuery, 6);
   const lines = specs
-    .map((x) => `- pointId=${x.point.id}｜${x.point.chapter}｜${x.point.title}｜${x.count}｜[${x.types.join(',')}]${x.level ? '｜难度=' + x.level : ''}｜摘要：${x.point.summary}`)
+    .map((x) => `- pointId=${x.point.id}｜${x.point.chapter}｜${x.point.title}｜出 ${x.count} 题｜题型从 [${x.types.join(',')}] 里选${x.count > 1 ? '（尽量不同）' : '一种'}${x.level ? '｜难度=' + x.level : ''}｜摘要：${x.point.summary}`)
     .join('\n');
   const user = `用途：${purpose}
 ${ctx ? '参考资料（出题须与资料一致）：\n' + ctx + '\n' : ''}${styleBlock(style)}
@@ -154,19 +154,30 @@ ${ctx ? '参考资料（出题须与资料一致）：\n' + ctx + '\n' : ''}${st
 ${lines}
 
 题型说明：single=单选(4个选项)，multi=多选(4个选项，2~3个正确)，judge=判断，fill=填空(题干中用 ____ 表示空)，short=简答/计算。
+题量必须严格等于每行写的「出 N 题」，总共 ${specs.reduce((a, x) => a + x.count, 0)} 题，不要多出。
+字符串里出现双引号要写成 \\"，换行写成 \\n。
 要求：贴近高校期末考试风格；干扰项要有迷惑性但无争议；每题给出简洁解析（指出关键步骤或易错点）。
 answer 格式：single 如 "B"，multi 如 "AC"，judge 为 "对" 或 "错"，fill/short 为参考答案。options 不要带 A. B. 前缀。
 difficulty：这道题本身的难度，1=基础 2=中等 3=较难。
-出完后逐题自查：答案唯一且正确，单选题只有一个选项成立。
+出完后逐题自查：答案唯一且正确，单选题只有一个选项成立。自查发现有问题就换一道题，不要在解析里写修正过程。
 只输出 JSON：{"questions":[{"pointId":"...","type":"single","difficulty":2,"stem":"...","options":["...","...","...","..."],"answer":"B","explanation":"..."}]}`;
   const r = await chatJSON<{ questions: RawQ[] }>(s, [{ role: 'system', content: SYS }, { role: 'user', content: user }], { task: 'questions', maxTokens: 6000, temperature: 0.6 });
   const allowedAll = Array.from(new Set(specs.flatMap((x) => x.types)));
   const valid = new Set(specs.map((x) => x.point.id));
   const out: Question[] = [];
+  const quota = new Map(specs.map((x) => [x.point.id, x.count]));
   (r.questions || []).forEach((q, i) => {
     const fb = specs[Math.min(i, specs.length - 1)].point.id;
-    const nq = normalizeQuestion({ ...q, pointId: valid.has(q.pointId || '') ? q.pointId : fb }, fb, allowedAll);
-    if (nq) out.push(nq);
+    const pid = valid.has(q.pointId || '') ? (q.pointId as string) : fb;
+    // 模型在解析里自我推翻（「选项设计有误」「无正确选项」「重新检查」）的题，答案不可信，直接丢掉
+    if (/选项设计有误|无正确选项|需调整题目|重新检查|题目有误|可能选项|改为：/.test(String(q.explanation || ''))) return;
+    // 模型多出的题按考点配额截掉（诊断要求每个考点 1 题，曾出现一个考点出 3 题、总数翻倍）
+    if ((quota.get(pid) ?? 0) <= 0) return;
+    const nq = normalizeQuestion({ ...q, pointId: pid }, fb, specs.find((x) => x.point.id === pid)?.types || allowedAll);
+    if (nq) {
+      out.push(nq);
+      quota.set(pid, (quota.get(pid) ?? 1) - 1);
+    }
   });
   if (!out.length) throw new Error('出题失败：模型返回的题目格式不正确，请重试。');
   return out;
@@ -259,7 +270,11 @@ ${json.slice(0, 3000)}
 }
 
 // ---------- 答案自校验：独立重解一遍，不一致的标记为存疑 ----------
+/** 最近一次自校验失败的原因（全量测试用；校验失败不阻断出卷，所以平时看不到） */
+export let lastVerifyError = '';
+
 export async function verifyQuestions(s: Settings, qs: Question[]): Promise<Question[]> {
+  lastVerifyError = '';
   const checkable = qs.filter((q) => q.type !== 'short');
   if (!checkable.length) return qs;
   const list = checkable
@@ -295,7 +310,8 @@ ${list}
       // 填空题表述方式多样，只在模型认为题目有歧义时标记
     });
     return qs.map((q) => (flagged.has(q.id) ? { ...q, flagged: true } : q));
-  } catch {
+  } catch (e) {
+    lastVerifyError = (e as Error).message;
     return qs; // 校验失败不阻断出卷
   }
 }
