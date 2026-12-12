@@ -8,6 +8,7 @@ import Onboarding from './components/Onboarding';
 import ErrorBoundary from './components/ErrorBoundary';
 import { hasSeen } from './lib/ui';
 import { useSettings } from './lib/store';
+import { applyTheme } from './lib/theme';
 
 export function navigate(path: string) {
   location.hash = '#' + path;
@@ -35,11 +36,12 @@ function safeDecode(seg: string): string {
 export default function App() {
   const path = useHash();
   const settings = useSettings();
+  useEffect(() => applyTheme(settings.theme), [settings.theme]);
   const [welcome, setWelcome] = useState(() => !hasSeen('welcome'));
   const parts = path.split('/').filter(Boolean).map(safeDecode);
 
   let page;
-  if (parts[0] === 'settings') page = <SettingsPage />;
+  if (parts[0] === 'settings') page = <SettingsPage section={parts[1]} />;
   else if (parts[0] === 'help') page = <Help />;
   else if (parts[0] === 'new') page = <NewCourse />;
   else if (parts[0] === 'c' && parts[1]) page = <CoursePage id={parts[1]} tab={parts[2] || ''} arg={parts[3]} />;
@@ -49,7 +51,7 @@ export default function App() {
     <div className="app">
       <header className="topbar">
         <a className="brand" href="#/">
-          <img src="./favicon.svg" alt="" />
+          <img src="./favicon.png" alt="" />
           <span>知舍 AI</span>
           <small>CrunchPass · 考前运筹取舍复习</small>
         </a>

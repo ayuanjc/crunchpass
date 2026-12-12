@@ -1,5 +1,6 @@
 // Markdown 渲染：支持 LaTeX 公式（KaTeX）与 Mermaid 图（渲染失败可一键让 AI 修复）
 import { useEffect, useMemo, useRef, useState } from 'react';
+import { useTheme } from '../lib/theme';
 import { createRoot } from 'react-dom/client';
 import { Marked } from 'marked';
 import markedKatex from 'marked-katex-extension';
@@ -15,25 +16,42 @@ const md = new Marked();
 md.use(markedKatex({ throwOnError: false, nonStandard: true }));
 
 let mermaidReady: Promise<typeof import('mermaid').default> | null = null;
+let mermaidTheme = '';
+const isDark = () => document.documentElement.dataset.theme === 'dark';
+function mermaidConfig(dark: boolean) {
+  return {
+    startOnLoad: false,
+    securityLevel: 'strict' as const,
+    theme: 'base' as const,
+    themeVariables: {
+      fontFamily: '"PingFang SC","Microsoft YaHei",sans-serif',
+      primaryColor: dark ? '#1f2d40' : '#e8eef7',
+      primaryBorderColor: dark ? '#5b7fae' : '#1f3a5f',
+      primaryTextColor: dark ? '#e4e9f0' : '#14243a',
+      lineColor: dark ? '#8d9db3' : '#5a6b82',
+      secondaryColor: dark ? '#3a3020' : '#fdf1d8',
+      tertiaryColor: dark ? '#1a222d' : '#f6f7f9',
+      fontSize: '14px',
+    },
+    flowchart: { htmlLabels: true, curve: 'basis' as const },
+  };
+}
+
 function getMermaid() {
+  // 切换深浅色后重新初始化一次，图的配色跟着变
+  const want = isDark() ? 'dark' : 'light';
+  if (mermaidReady && mermaidTheme !== want) {
+    const theme = want;
+    mermaidTheme = theme;
+    mermaidReady = mermaidReady.then((mm) => {
+      mm.initialize(mermaidConfig(theme === 'dark'));
+      return mm;
+    });
+  }
   if (!mermaidReady) {
+    mermaidTheme = want;
     mermaidReady = import('mermaid').then((m) => {
-      m.default.initialize({
-        startOnLoad: false,
-        securityLevel: 'strict',
-        theme: 'base',
-        themeVariables: {
-          fontFamily: '"PingFang SC","Microsoft YaHei",sans-serif',
-          primaryColor: '#e8eef7',
-          primaryBorderColor: '#1f3a5f',
-          primaryTextColor: '#14243a',
-          lineColor: '#5a6b82',
-          secondaryColor: '#fdf1d8',
-          tertiaryColor: '#f6f7f9',
-          fontSize: '14px',
-        },
-        flowchart: { htmlLabels: true, curve: 'basis' },
-      });
+      m.default.initialize(mermaidConfig(want === 'dark'));
       return m.default;
     }).catch((e) => {
       // import 失败（离线、包没下载完）不能把 rejection 永久缓存，否则之后每次重试都直接失败
@@ -129,6 +147,7 @@ function MermaidBlock({ code: initial, title, badge, legend }: { code: string; t
   const [err, setErr] = useState('');
   const [fixing, setFixing] = useState(false);
   const [showCode, setShowCode] = useState(false);
+  const theme = useTheme();
 
   // 父组件换了新图（AI 修复后）要跟着换：useState 只在挂载时取 initial
   useEffect(() => { setCode(initial); }, [initial]);
@@ -153,7 +172,7 @@ function MermaidBlock({ code: initial, title, badge, legend }: { code: string; t
     return () => {
       alive = false;
     };
-  }, [code]);
+  }, [code, theme]);
 
   const fix = async () => {
     setFixing(true);
@@ -166,8 +185,20 @@ function MermaidBlock({ code: initial, title, badge, legend }: { code: string; t
     }
   };
 
-  const downloadSvg = () => {
-    const blob = new Blob([svg], { type: 'image/svg+xml' });
+  // 导出的图片是白底，深色模式下要用浅色配色重画一份再导出
+  const lightSvg = async () => {
+    if (theme !== 'dark') return svg;
+    const mm = await getMermaid();
+    mm.initialize(mermaidConfig(false));
+    try {
+      return (await renderMermaid(mm, 'mmd-x' + ++seq, code)).svg;
+    } finally {
+      mm.initialize(mermaidConfig(true));
+    }
+  };
+
+  const downloadSvg = async () => {
+    const blob = new Blob([await lightSvg().catch(() => svg)], { type: 'image/svg+xml' });
     const a = document.createElement('a');
     const url = URL.createObjectURL(blob);
     a.href = url;
@@ -179,9 +210,9 @@ function MermaidBlock({ code: initial, title, badge, legend }: { code: string; t
   // 优先给 PNG：贴进笔记、Word、PPT 都不用再转格式
   const downloadPng = async () => {
     try {
-      await svgToPng(svg, '图解.png');
+      await svgToPng(await lightSvg(), '图解.png');
     } catch {
-      downloadSvg(); // 转不了 PNG 也不能让用户空手
+      void downloadSvg(); // 转不了 PNG 也不能让用户空手
     }
   };
 

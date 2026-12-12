@@ -46,7 +46,7 @@ export default function Onboarding({ onClose }: { onClose: () => void }) {
         {page === 0 && (
           <>
             <div className="ob-hero">
-              <img src="./favicon.svg" alt="" />
+              <img src="./favicon.png" alt="" />
               <h2>欢迎使用知舍 AI</h2>
               <p>离考试只剩几天？它帮你算清楚<b>先学什么、放弃什么</b>，再陪你把分拿到手。</p>
             </div>

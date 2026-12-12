@@ -3,6 +3,7 @@ import { useMemo, useRef } from 'react';
 import type { KnowledgePoint } from '../lib/types';
 import { chapterStats } from '../lib/engine';
 import { svgToPng } from '../lib/png';
+import { useTheme } from '../lib/theme';
 
 const PALETTE = ['#3b6fb6', '#d0822a', '#2f9e6e', '#8a5cc7', '#c94f6d', '#1f9bb0', '#7a8a2e', '#b5673c'];
 const ROW = 42;
@@ -14,15 +15,41 @@ const textW = (s: string, size = FONT) => {
   return w;
 };
 
-function masteryFill(m: number | null) {
-  if (m === null) return { fill: '#f3f5f8', stroke: '#cfd6e0', text: '#4a5668' };
-  if (m < 0.4) return { fill: '#fde3e1', stroke: '#e8a09b', text: '#8f2f2b' };
-  if (m < 0.75) return { fill: '#fdf0d3', stroke: '#e6c278', text: '#7d5a0e' };
-  return { fill: '#dcf3e8', stroke: '#8fd0b0', text: '#1d6b49' };
+// 浅色 / 深色两套配色；导出图片一律换回浅色，保证白底上看得清
+const LIGHT = {
+  none: { fill: '#f3f5f8', stroke: '#cfd6e0', text: '#4a5668' },
+  weak: { fill: '#fde3e1', stroke: '#e8a09b', text: '#8f2f2b' },
+  mid: { fill: '#fdf0d3', stroke: '#e6c278', text: '#7d5a0e' },
+  good: { fill: '#dcf3e8', stroke: '#8fd0b0', text: '#1d6b49' },
+  root: '#1f3a5f',
+  sub: '#6b7a8f',
+  num: '#8a97a8',
+};
+const DARK: typeof LIGHT = {
+  none: { fill: '#1b232e', stroke: '#364252', text: '#b9c3d1' },
+  weak: { fill: '#3a1f1f', stroke: '#8a4a46', text: '#f2b4ae' },
+  mid: { fill: '#3a301a', stroke: '#8a7238', text: '#f0d48e' },
+  good: { fill: '#17332a', stroke: '#3f8a68', text: '#9fe0c0' },
+  root: '#2a5487',
+  sub: '#8d99aa',
+  num: '#7d8a9c',
+};
+const flat = (p: typeof LIGHT) => [p.none, p.weak, p.mid, p.good].flatMap((x) => [x.fill, x.stroke, x.text]).concat([p.root, p.sub, p.num]);
+function toLight(svg: string) {
+  const d = flat(DARK), l = flat(LIGHT);
+  return d.reduce((acc, c, i) => acc.split(`"${c}"`).join(`"${l[i]}"`).split(`: ${c}`).join(`: ${l[i]}`), svg);
+}
+
+function masteryFill(m: number | null, P: typeof LIGHT) {
+  if (m === null) return P.none;
+  if (m < 0.4) return P.weak;
+  if (m < 0.75) return P.mid;
+  return P.good;
 }
 
 export default function MindMap({ name, points, onPick }: { name: string; points: KnowledgePoint[]; onPick?: (id: string) => void }) {
   const svgRef = useRef<SVGSVGElement>(null);
+  const P = useTheme() === 'dark' ? DARK : LIGHT;
   const layout = useMemo(() => {
     const chs = chapterStats(points);
     const rootW = Math.max(120, textW(name, 16) + 36);
@@ -56,7 +83,7 @@ export default function MindMap({ name, points, onPick }: { name: string; points
 
   const downloadSvg = () => {
     if (!svgRef.current) return;
-    const src = new XMLSerializer().serializeToString(svgRef.current);
+    const src = toLight(new XMLSerializer().serializeToString(svgRef.current));
     const a = document.createElement('a');
     const url = URL.createObjectURL(new Blob([src], { type: 'image/svg+xml' }));
     a.href = url;
@@ -67,7 +94,7 @@ export default function MindMap({ name, points, onPick }: { name: string; points
 
   const downloadPng = async () => {
     if (!svgRef.current) return;
-    const src = new XMLSerializer().serializeToString(svgRef.current);
+    const src = toLight(new XMLSerializer().serializeToString(svgRef.current));
     try {
       await svgToPng(src, `${name}-思维导图.png`);
     } catch {
@@ -79,10 +106,10 @@ export default function MindMap({ name, points, onPick }: { name: string; points
   return (
     <div className="mindmap">
       <div className="mindmap-bar">
-        <span className="lg"><i style={{ background: '#fde3e1' }} />薄弱 &lt;40%</span>
-        <span className="lg"><i style={{ background: '#fdf0d3' }} />待巩固</span>
-        <span className="lg"><i style={{ background: '#dcf3e8' }} />已稳固 ≥75%</span>
-        <span className="lg"><i style={{ background: '#f3f5f8' }} />未测</span>
+        <span className="lg"><i style={{ background: P.weak.fill }} />薄弱 &lt;40%</span>
+        <span className="lg"><i style={{ background: P.mid.fill }} />待巩固</span>
+        <span className="lg"><i style={{ background: P.good.fill }} />已稳固 ≥75%</span>
+        <span className="lg"><i style={{ background: P.none.fill }} />未测</span>
         <span className="lg">★ 必考</span>
         <span className="grow" />
         <button className="link small" onClick={downloadPng}>下载 PNG</button>
@@ -100,7 +127,7 @@ export default function MindMap({ name, points, onPick }: { name: string; points
             </g>
           ))}
           {/* 根 */}
-          <rect x={x0} y={rootY - 22} width={rootW} height={44} rx={22} fill="#1f3a5f" />
+          <rect x={x0} y={rootY - 22} width={rootW} height={44} rx={22} fill={P.root} />
           <text x={x0 + rootW / 2} y={rootY + 6} textAnchor="middle" fontSize={16} fontWeight={700} fill="#fff">{name}</text>
           {/* 章节 */}
           {chNodes.map((c) => (
@@ -108,21 +135,21 @@ export default function MindMap({ name, points, onPick }: { name: string; points
               <rect x={x1} y={c.y - 16} width={chW} height={32} rx={16} fill={c.color} />
               <text x={x1 + chW / 2} y={c.y + 5} textAnchor="middle" fontSize={FONT} fontWeight={700} fill="#fff">{c.title}</text>
               {c.avg !== null && (
-                <text x={x1 + chW / 2} y={c.y + 30} textAnchor="middle" fontSize={11} fill="#6b7a8f">平均掌握 {Math.round(c.avg * 100)}%</text>
+                <text x={x1 + chW / 2} y={c.y + 30} textAnchor="middle" fontSize={11} fill={P.sub}>平均掌握 {Math.round(c.avg * 100)}%</text>
               )}
             </g>
           ))}
           {/* 考点 */}
           {chNodes.flatMap((c) =>
             c.pts.map((x) => {
-              const f = masteryFill(x.p.mastery);
+              const f = masteryFill(x.p.mastery, P);
               return (
                 <g key={x.p.id} className="mm-node" onClick={() => onPick?.(x.p.id)} style={{ cursor: onPick ? 'pointer' : 'default' }}>
                   <title>{`${x.p.title}\n${x.p.summary}\n占分约 ${x.p.weight}% · 掌握度 ${x.p.mastery === null ? '未测' : Math.round(x.p.mastery * 100) + '%'}`}</title>
                   <rect x={x2} y={x.y - 15} width={x.w} height={30} rx={8} fill={f.fill} stroke={f.stroke} />
                   <rect x={x2} y={x.y - 15} width={5} height={30} rx={2} fill={c.color} />
                   <text x={x2 + 14} y={x.y + 5} fontSize={FONT} fill={f.text} fontWeight={x.p.importance === 3 ? 700 : 400}>{x.label}</text>
-                  <text x={x2 + x.w - 10} y={x.y + 4} fontSize={11} textAnchor="end" fill="#8a97a8">{x.p.mastery === null ? `${x.p.weight}%` : `${Math.round(x.p.mastery * 100)}%`}</text>
+                  <text x={x2 + x.w - 10} y={x.y + 4} fontSize={11} textAnchor="end" fill={P.num}>{x.p.mastery === null ? `${x.p.weight}%` : `${Math.round(x.p.mastery * 100)}%`}</text>
                 </g>
               );
             })

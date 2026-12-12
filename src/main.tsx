@@ -1,7 +1,8 @@
 import { createRoot } from 'react-dom/client';
 import App from './App';
 import ErrorBoundary from './components/ErrorBoundary';
-import { loadAll } from './lib/store';
+import { getSettings, loadAll } from './lib/store';
+import { applyTheme } from './lib/theme';
 import './styles.css';
 
 const root = createRoot(document.getElementById('root')!);
@@ -12,6 +13,7 @@ loadAll()
     console.error('读取本地数据失败：', e);
   })
   .finally(() => {
+    applyTheme(getSettings().theme); // 先定主题再渲染，避免深色模式下闪一下白屏
     root.render(
       <ErrorBoundary>
         <App />
