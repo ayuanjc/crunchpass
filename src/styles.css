@@ -794,3 +794,7 @@ input[type='range'] { accent-color: var(--brand2); }
 .m-danger .mrow { border-top: 0; padding: 0; }
 .m-danger b { color: var(--bad); }
 @media (max-width: 640px) { .mrow, .m-head { flex-direction: column; align-items: stretch; } }
+.diag-list { display: flex; flex-direction: column; gap: 8px; margin-top: 12px; }
+.diag-item { border: 1px solid var(--line); border-left: 4px solid var(--good); border-radius: 8px; padding: 10px 14px; background: var(--card); animation: rise .25s ease-out; }
+.diag-item.fail { border-left-color: var(--bad); }
+.diag-item ul { margin: 6px 0 0; padding-left: 18px; color: var(--bad); }

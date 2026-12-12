@@ -4,6 +4,7 @@ import NewCourse from './pages/NewCourse';
 import SettingsPage from './pages/Settings';
 import CoursePage from './pages/Course';
 import Help from './pages/Help';
+import Diag from './pages/Diag';
 import Onboarding from './components/Onboarding';
 import ErrorBoundary from './components/ErrorBoundary';
 import { hasSeen } from './lib/ui';
@@ -43,6 +44,7 @@ export default function App() {
   let page;
   if (parts[0] === 'settings') page = <SettingsPage section={parts[1]} />;
   else if (parts[0] === 'help') page = <Help mode={parts[1]} />;
+  else if (parts[0] === 'diag') page = <Diag />;
   else if (parts[0] === 'new') page = <NewCourse />;
   else if (parts[0] === 'c' && parts[1]) page = <CoursePage id={parts[1]} tab={parts[2] || ''} arg={parts[3]} />;
   else page = <Home />;

@@ -13,7 +13,7 @@ import Markdown from '../../components/Markdown';
 const ORDER: QType[] = ['single', 'multi', 'judge', 'fill', 'short'];
 const CN = ['一', '二', '三', '四', '五'];
 
-async function buildPaper(points: KnowledgePoint[], cfg: PaperConfig, chunks: TabProps['chunks'], courseName: string, n: number, style?: Question[]): Promise<MockPaper> {
+export async function buildPaper(points: KnowledgePoint[], cfg: PaperConfig, chunks: TabProps['chunks'], courseName: string, n: number, style?: Question[]): Promise<MockPaper> {
   const sections = await Promise.all(
     ORDER.filter((t) => cfg.counts[t] > 0).map(async (t) => {
       const picks = pickPoints(points, cfg.counts[t], cfg.focus);

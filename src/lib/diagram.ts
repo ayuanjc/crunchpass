@@ -1,3 +1,4 @@
+import { extractJSON, fixLatexEscapes } from './llm';
 // 受控图解模板：模型只输出 JSON 参数，这里负责转换成合法的 Mermaid 代码（或表格），保证能渲染。
 // 支持 8 种模板：flow 流程图 / steps 步骤 / tree 层级 / graph 图结构 / state 状态机 / sequence 时序 / timeline 时间线 / compare 对比表
 
@@ -305,11 +306,16 @@ export function parseSpec(text: string): DiagramSpec {
   let t = String(text || '').trim().replace(/^```\w*\s*/, '').replace(/```$/, '');
   const s = t.indexOf('{'), e = t.lastIndexOf('}');
   if (s >= 0 && e > s) t = t.slice(s, e + 1);
+  t = fixLatexEscapes(t);
   let j: any;
   try {
     j = JSON.parse(t);
   } catch {
-    j = JSON.parse(stripTrailingCommas(t));
+    try {
+      j = JSON.parse(stripTrailingCommas(t));
+    } catch {
+      j = extractJSON(t); // 单引号、无引号键、LaTeX 反斜杠等毛病交给通用修复
+    }
   }
   if (!j || typeof j !== 'object' || !TYPES.includes(j.type)) throw new Error('不认识的图类型：' + (j?.type ?? '空'));
   return sanitize(j) as DiagramSpec;

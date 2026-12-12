@@ -79,7 +79,31 @@ async function httpPost(url: string, headers: Record<string, string>, body: stri
 
 export class LLMError extends Error {}
 
+/** 全量测试用：记录每次模型调用的任务、耗时、输出和错误（只存内存，最多 200 条） */
+export interface LLMTrace { task: string; ms: number; json: boolean; out?: string; err?: string; at: number }
+export const llmTrace: LLMTrace[] = [];
+let tracing = false;
+export function setTracing(on: boolean) {
+  tracing = on;
+  if (on) llmTrace.length = 0;
+}
+
 export async function chat(settings: Settings, messages: ChatMessage[], opt: CallOptions): Promise<string> {
+  if (!tracing) return chatRaw(settings, messages, opt);
+  const t0 = performance.now();
+  try {
+    const out = await chatRaw(settings, messages, opt);
+    llmTrace.push({ task: opt.task, ms: Math.round(performance.now() - t0), json: !!opt.json, out, at: Date.now() });
+    return out;
+  } catch (e) {
+    llmTrace.push({ task: opt.task, ms: Math.round(performance.now() - t0), json: !!opt.json, err: (e as Error).message, at: Date.now() });
+    throw e;
+  } finally {
+    if (llmTrace.length > 200) llmTrace.splice(0, llmTrace.length - 200);
+  }
+}
+
+async function chatRaw(settings: Settings, messages: ChatMessage[], opt: CallOptions): Promise<string> {
   if (settings.provider === 'demo' || settings.baseUrl === 'demo') {
     await new Promise((r) => setTimeout(r, 500));
     return mockRespond(opt.task, messages);
@@ -176,6 +200,9 @@ const REPAIRS: ((s: string) => string)[] = [
 
 const LATEX_ESC = /(?<!\\)\\(frac|forall|beta|bar|binom|bmod|bigcup|bigcap|bot|boldsymbol|because|times|theta|tau|text|textbf|tan|top|therefore|triangle|tilde|rho|right|rangle|rightarrow|Rightarrow|rceil|rfloor|nabla|neq|nu|not|neg|notin|ne)(?![a-zA-Z])/g;
 
+/** 把 \\frac 这类会被当成合法转义的 LaTeX 补成双反斜杠 */
+export const fixLatexEscapes = (t: string) => t.replace(LATEX_ESC, '\\\\$1');
+
 function tryParse<T>(raw: string): T | undefined {
   try {
     return JSON.parse(raw) as T;
@@ -199,7 +226,7 @@ export function extractJSON<T = unknown>(text: string): T {
   const fence = t.match(/```(?:json|JSON)?\s*([\s\S]*?)(?:```|$)/);
   if (fence && fence[1].trim()) t = fence[1].trim();
   // \frac、\times 这类 LaTeX 恰好是合法转义（\f 换页、\t 制表），直接解析会把公式弄坏，先补成双反斜杠
-  t = t.replace(LATEX_ESC, '\\\\$1');
+  t = fixLatexEscapes(t);
   const whole = tryParse<T>(t);
   if (whole !== undefined) return whole;
   // 依次从每个 { / [ 开始找一段配对完整、能解析的 JSON，优先取最长的

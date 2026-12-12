@@ -11,7 +11,7 @@ import QuizSession from '../../components/QuizSession';
 type Mode = 'diagnose' | 'practice' | 'review' | 'bank';
 
 /** 摸底：10 题锚定诊断。优先选「枢纽考点」（被后续考点依赖最多）和高分值考点，尽量覆盖不同章节 */
-function pickDiagnose(points: KnowledgePoint[], limit = 10): KnowledgePoint[] {
+export function pickDiagnose(points: KnowledgePoint[], limit = 10): KnowledgePoint[] {
   const outDeg = new Map<string, number>();
   for (const p of points) for (const id of p.prereqs || []) outDeg.set(id, (outDeg.get(id) || 0) + 1);
   const score = (p: KnowledgePoint) => (outDeg.get(p.id) || 0) * 3 + (p.weight || 0) + p.importance;
@@ -26,7 +26,7 @@ function pickDiagnose(points: KnowledgePoint[], limit = 10): KnowledgePoint[] {
 /** 难度按 3:5:2（基础:中等:拔高）分配 */
 const LEVELS: ('basic' | 'exam' | 'hard')[] = ['basic', 'exam', 'exam', 'basic', 'exam', 'hard', 'exam', 'basic', 'exam', 'hard'];
 
-async function genBatched(points: KnowledgePoint[], perPoint: number, types: QType[], chunks: TabProps['chunks'], purpose: string, style?: Question[], diag = false) {
+export async function genBatched(points: KnowledgePoint[], perPoint: number, types: QType[], chunks: TabProps['chunks'], purpose: string, style?: Question[], diag = false) {
   const groups: KnowledgePoint[][] = [];
   for (let i = 0; i < points.length; i += 6) groups.push(points.slice(i, i + 6));
   const res = await Promise.all(

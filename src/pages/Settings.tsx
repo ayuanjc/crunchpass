@@ -354,6 +354,7 @@ export default function SettingsPage({ section = 'model' }: { section?: string }
               </p>
               <div className="row">
                 <a className="btn ghost" href="#/help">使用文档</a>
+                <a className="btn ghost" href="#/diag">全量测试</a>
               </div>
             </section>
           )}
