@@ -185,6 +185,43 @@ export function toMermaid(spec: DiagramSpec): string | null {
   }
 }
 
+// flow 也不走 Mermaid：横向排 5-6 个长中文节点时视图框会拉到 1200 以上，
+// 缩到容器宽度后字号只剩七成、节点内文字被 foreignObject 裁掉（实测 106 宽节点塞 84 宽文本）。
+// 流程本身是「一步接一步」的线性语义，用 HTML 竖排卡片，宽度自适应、字号恒定、可读性最好。
+export function flowHtml(spec: Extract<DiagramSpec, { type: 'flow' }>): string {
+  const esc = (s: unknown) => String(s ?? '').replace(/[&<>"]/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' })[c]!);
+  const nodes = (spec.nodes || []).map((n, i) => ({ ...n, id: String(n.id ?? n.label ?? 'n' + i) }));
+  const byId = new Map(nodes.map((n) => [n.id, n]));
+  const edges = (spec.edges || []).filter((e) => byId.has(String(e.from)) && byId.has(String(e.to)));
+  const out = new Map<string, DEdge[]>();
+  edges.forEach((e) => { const k = String(e.from); const arr = out.get(k) || []; arr.push(e); out.set(k, arr); });
+  const indeg = new Map<string, number>();
+  edges.forEach((e) => indeg.set(String(e.to), (indeg.get(String(e.to)) || 0) + 1));
+  const first = nodes.find((n) => !indeg.get(n.id)) || nodes[0];
+  const order: { n: DNode; via?: string; branch?: string[] }[] = [];
+  const seen = new Set<string>();
+  let cur: string | undefined = first ? first.id : undefined;
+  while (cur && byId.has(cur) && !seen.has(cur)) {
+    seen.add(cur);
+    const outs = out.get(cur) || [];
+    const main = outs[0];
+    const step: { n: DNode; via?: string; branch?: string[] } = { n: byId.get(cur)! };
+    if (main && main.label) step.via = String(main.label);
+    // 一条出边之外的其余分支：挂成说明行，不让它悄悄消失
+    if (outs.length > 1) step.branch = outs.slice(1).map((e) => (e.label ? String(e.label) + ' → ' : '→ ') + String(byId.get(String(e.to))?.label ?? e.to));
+    order.push(step);
+    cur = main ? String(main.to) : undefined;
+  }
+  nodes.forEach((n) => { if (!seen.has(n.id)) { seen.add(n.id); order.push({ n, via: '另一条分支' }); } });
+  const rows = order.map((it, i) => {
+    const isBr = it.n.shape === 'diamond';
+    const tag = isBr ? '<em>判断</em>' : '';
+    const via = it.via ? '<i class="via">' + esc(it.via) + '</i>' : '';
+    const br = it.branch && it.branch.length ? '<ul class="br-list">' + it.branch.map((b) => '<li>' + esc(b) + '</li>').join('') + '</ul>' : '';
+    return '<li class="dflow-row"><span class="n">' + (i + 1) + '</span><div class="bx' + (isBr ? ' br' : '') + '"><b>' + esc(it.n.label) + '</b>' + tag + via + br + '</div></li>';
+  }).join('');
+  return '<ol class="dflow">' + rows + '</ol>';
+}
 export function compareHtml(spec: Extract<DiagramSpec, { type: 'compare' }>): string {
   const esc = (s: unknown) => String(s ?? '').replace(/[&<>"]/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' })[c]!);
   const head = `<tr><th></th>${(spec.columns || []).map((c) => `<th>${esc(c)}</th>`).join('')}</tr>`;

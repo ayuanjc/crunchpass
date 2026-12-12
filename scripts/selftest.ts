@@ -2,7 +2,7 @@
 import { OUTLINE, mockRespond } from '../src/lib/mock';
 import { bktPosterior } from '../src/lib/engine';
 import { groupOfChapter, lessonFor, visualFor } from '../src/lib/mockContent';
-import { toMermaid, compareHtml, parseSpec } from '../src/lib/diagram';
+import { toMermaid, compareHtml, flowHtml, parseSpec, stepsHtml } from '../src/lib/diagram';
 
 const near = (a: number, b: number, eps = 0.02) => Math.abs(a - b) <= eps;
 const rows: string[] = [];
@@ -104,7 +104,8 @@ for (const txt of [...vs, fallback, l1, l2, l3, l4]) {
   while ((m = re.exec(txt))) {
     try {
       const spec = parseSpec(m[1]);
-      const out = spec.type === 'compare' ? compareHtml(spec) : toMermaid(spec);
+      const out =
+        spec.type === 'compare' ? compareHtml(spec) : spec.type === 'steps' ? stepsHtml(spec) : spec.type === 'flow' ? flowHtml(spec) : toMermaid(spec);
       if (!out) badRender.push(spec.type + ' 渲染为空');
     } catch (e) {
       badRender.push(String(e).slice(0, 40));
@@ -124,6 +125,32 @@ chk('图解可渲染', badRender.length === 0, badRender.length ? badRender.join
     else seen.set(key, String(row[1]));
   }
   chk('讲义图解随考点变', dup.length === 0, dup.length ? dup.slice(0, 2).join(' | ') : `${seen.size} 个考点各有各的图`);
+}
+
+// flow 图走 HTML 卡片：Mermaid 会把 6 个长中文节点缩到七成并裁字，这里断言每个节点文本都完整出现
+{
+  const samples: string[] = [];
+  for (const row of OUTLINE) samples.push(lessonFor(String(row[0]), String(row[1]), String(row[2])));
+  samples.push(l1, l2, l3, l4);
+  const esc = (s: string) => s.replace(/[&<>"]/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]!));
+  let checked = 0;
+  const bad: string[] = [];
+  for (const txt of samples) {
+    const re = /```diagram\n([\s\S]*?)\n```/g;
+    let m: RegExpExecArray | null;
+    while ((m = re.exec(txt))) {
+      const spec = parseSpec(m[1]);
+      if (spec.type !== 'flow') continue;
+      const html = flowHtml(spec);
+      checked += 1;
+      if (!html.startsWith('<ol class="dflow">')) bad.push('结构不是卡片列表');
+      for (const n of spec.nodes || []) {
+        const label = String(n.label ?? '');
+        if (label && !html.includes(esc(label))) bad.push(label.slice(0, 14) + ' 漏字');
+      }
+    }
+  }
+  chk('flow 图不漏字', bad.length === 0 && checked > 0, bad.length ? bad.slice(0, 3).join(' | ') : checked + ' 张流程图节点文字全部输出');
 }
 
 // 演示判分：按参考答案的要点重合度

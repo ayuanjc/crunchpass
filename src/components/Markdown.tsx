@@ -6,7 +6,7 @@ import markedKatex from 'marked-katex-extension';
 import DOMPurify from 'dompurify';
 import 'katex/dist/katex.min.css';
 import { fixDiagram, fixMermaid } from '../lib/ai';
-import { CHART_COLORS, TEMPLATE_NAME, compareHtml, parseSpec, stepsHtml, toMermaid } from '../lib/diagram';
+import { CHART_COLORS, TEMPLATE_NAME, compareHtml, flowHtml, parseSpec, stepsHtml, toMermaid } from '../lib/diagram';
 import { svgToPng } from '../lib/png';
 import { getSettings } from '../lib/store';
 import { errMsg } from '../lib/util';
@@ -86,6 +86,14 @@ function DiagramBlock({ json: initial }: { json: string }) {
         {badge}
         {title}
         <div dangerouslySetInnerHTML={{ __html: compareHtml(spec) }} />
+      </figure>
+    );
+  if (spec.type === 'flow')
+    return (
+      <figure className="mmd">
+        {badge}
+        {title}
+        <div dangerouslySetInnerHTML={{ __html: flowHtml(spec) }} />
       </figure>
     );
   if (spec.type === 'steps')
