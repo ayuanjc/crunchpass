@@ -445,6 +445,7 @@ table.compare tr:first-child th:first-child { background: var(--brand); }
 .adv summary { cursor: pointer; color: var(--muted); font-size: 14px; padding: 6px 0; }
 .adv[open] summary { margin-bottom: 8px; }
 .page-hint:not(.open) .grow { max-height: 3.2em; overflow: hidden; }
+.page-hint .link { white-space: nowrap; flex: none; }
 .page-hint .grow { line-height: 1.6; }
 @media (max-width: 560px) { .preset-grid { grid-template-columns: 1fr; } }
 

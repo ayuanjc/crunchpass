@@ -88,7 +88,7 @@ export default function Home() {
       {!sorted.length && (
         <div className="empty">
           <p>还没有课程。</p>
-          <p className="muted small">第一次用？先点「体验示例课程」，不用 API Key 就能把五步流程走一遍。</p>
+          <p className="muted small">第一次用？先点上面的「一键体验」，不用 API Key 就能把五步流程走一遍。</p>
         </div>
       )}
       <div className="grid">
