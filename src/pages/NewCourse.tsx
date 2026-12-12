@@ -164,7 +164,7 @@ export default function NewCourse() {
         <div className="row between">
           <div>
             <b>有课程包？</b>
-            <span className="muted small">　从课堂平台导出的课件文字 + 随堂小测，一键带进来（格式见使用说明）</span>
+            <span className="muted small">　从课堂平台导出的课件文字 + 随堂小测，一键带进来（格式见使用文档）</span>
           </div>
           <label className="btn ghost">
             导入课程包

@@ -42,7 +42,7 @@ export default function App() {
 
   let page;
   if (parts[0] === 'settings') page = <SettingsPage section={parts[1]} />;
-  else if (parts[0] === 'help') page = <Help />;
+  else if (parts[0] === 'help') page = <Help mode={parts[1]} />;
   else if (parts[0] === 'new') page = <NewCourse />;
   else if (parts[0] === 'c' && parts[1]) page = <CoursePage id={parts[1]} tab={parts[2] || ''} arg={parts[3]} />;
   else page = <Home />;
@@ -60,7 +60,7 @@ export default function App() {
           <a className="demo-pill" href="#/settings" title="当前为演示模式，内容为内置示例">演示模式<span className="hide-sm"> · 去填 API Key</span></a>
         )}
         <a className={'nav ' + (!parts[0] ? 'on' : '')} href="#/">我的课程</a>
-        <a className={'nav ' + (parts[0] === 'help' ? 'on' : '')} href="#/help">使用说明</a>
+        <a className={'nav ' + (parts[0] === 'help' ? 'on' : '')} href="#/help">使用文档</a>
         <a className={'nav ' + (parts[0] === 'settings' ? 'on' : '')} href="#/settings">设置</a>
       </header>
       <main>

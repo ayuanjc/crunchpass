@@ -343,7 +343,7 @@ export default function SettingsPage({ section = 'model' }: { section?: string }
                 AI 生成的讲解和题目可能有错误，重要结论请以教材和老师讲授为准。
               </p>
               <div className="row">
-                <a className="btn ghost" href="#/help">使用说明</a>
+                <a className="btn ghost" href="#/help">使用文档</a>
               </div>
             </section>
           )}

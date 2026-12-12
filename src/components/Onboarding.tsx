@@ -1,4 +1,4 @@
-// 首次打开时的新手引导（3 页），之后可以在「使用说明」里重新打开
+// 首次打开时的新手引导（3 页），之后可以在「使用文档」里重新打开
 import { useState } from 'react';
 import { navigate } from '../App';
 import { createDemoCourse } from '../lib/demoCourse';
