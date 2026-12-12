@@ -135,27 +135,91 @@ export async function chat(settings: Settings, messages: ChatMessage[], opt: Cal
   }
 }
 
-/** 从模型输出中提取 JSON（兼容 ```json 代码块、前后多余文字、思考标签） */
-export function extractJSON<T = unknown>(text: string): T {
-  let t = text.replace(/<think>[\s\S]*?<\/think>/g, '').trim();
-  const fence = t.match(/```(?:json)?\s*([\s\S]*?)```/);
-  if (fence) t = fence[1].trim();
-  try {
-    return JSON.parse(t) as T;
-  } catch { /* 继续尝试 */ }
-  const starts = [t.indexOf('{'), t.indexOf('[')].filter((i) => i >= 0);
-  if (!starts.length) throw new LLMError('模型没有返回 JSON');
-  const s = Math.min(...starts);
-  const open = t[s];
-  const close = open === '{' ? '}' : ']';
-  const e = t.lastIndexOf(close);
-  const slice = t.slice(s, e + 1);
-  try {
-    return JSON.parse(slice) as T;
-  } catch {
-    // 常见问题：尾随逗号
-    return JSON.parse(slice.replace(/,\s*([}\]])/g, '$1')) as T;
+/** 从 start 开始找与之配对的右括号（跳过字符串里的括号），找不到返回 -1 */
+function matchBracket(t: string, start: number): number {
+  const stack: string[] = [];
+  let q = '';
+  for (let k = start; k < t.length; k++) {
+    const ch = t[k];
+    if (q) {
+      if (ch === '\\') k++;
+      else if (ch === q) q = '';
+      continue;
+    }
+    if (ch === '"') q = ch;
+    else if (ch === '{' || ch === '[') stack.push(ch === '{' ? '}' : ']');
+    else if (ch === '}' || ch === ']') {
+      if (stack.pop() !== ch) return -1;
+      if (!stack.length) return k;
+    }
   }
+  return -1;
+}
+
+/** 模型常犯的 JSON 毛病，逐条修 */
+const REPAIRS: ((s: string) => string)[] = [
+  // 尾随逗号
+  (s) => s.replace(/,\s*([}\]])/g, '$1'),
+  // 中文引号当成了 JSON 引号：“key”: “value”
+  (s) => s.replace(/([{,\[:]\s*)“([^“”]*)”/g, '$1"$2"'),
+  // 双大括号 {{ ... }}（模板没替换干净）
+  (s) => (/^\{\s*\{/.test(s) && /\}\s*\}$/.test(s) ? s.replace(/^\{\s*/, '').replace(/\s*\}$/, '') : s),
+  // 键没加引号：{questions: [...]} / , stem: "..."
+  (s) => s.replace(/([{,]\s*)([A-Za-z_][A-Za-z0-9_]*)\s*:/g, '$1"$2":'),
+  // 单引号键和值：{'a': 'b'}
+  (s) => s.replace(/([{,\[:]\s*)'((?:[^'\\]|\\.)*)'/g, (_, a: string, b: string) => a + JSON.stringify(b.replace(/\\'/g, "'"))),
+  // LaTeX 反斜杠没转义：\frac、\times、\{ 等
+  (s) => s.replace(/\\(?!["\\/u])/g, '\\\\').replace(/\\u(?![0-9a-fA-F]{4})/g, '\\\\u'),
+  // 去掉 // 注释
+  (s) => s.replace(/^\s*\/\/.*$/gm, ''),
+];
+
+const LATEX_ESC = /(?<!\\)\\(frac|forall|beta|bar|binom|bmod|bigcup|bigcap|bot|boldsymbol|because|times|theta|tau|text|textbf|tan|top|therefore|triangle|tilde|rho|right|rangle|rightarrow|Rightarrow|rceil|rfloor|nabla|neq|nu|not|neg|notin|ne)(?![a-zA-Z])/g;
+
+function tryParse<T>(raw: string): T | undefined {
+  try {
+    return JSON.parse(raw) as T;
+  } catch { /* 下面逐步修 */ }
+  // 修复是累积的：前一步修完再修下一步，每修一步试一次
+  let s = raw;
+  for (const fix of REPAIRS) {
+    const next = fix(s);
+    if (next === s) continue;
+    s = next;
+    try {
+      return JSON.parse(s) as T;
+    } catch { /* 继续 */ }
+  }
+  return undefined;
+}
+
+/** 从模型输出中提取 JSON（兼容 ```json 代码块、前后多余文字、思考标签和常见格式毛病） */
+export function extractJSON<T = unknown>(text: string): T {
+  let t = text.replace(/<think>[\s\S]*?<\/think>/g, '').replace(/^[\s\S]*<\/think>/, '').trim();
+  const fence = t.match(/```(?:json|JSON)?\s*([\s\S]*?)(?:```|$)/);
+  if (fence && fence[1].trim()) t = fence[1].trim();
+  // \frac、\times 这类 LaTeX 恰好是合法转义（\f 换页、\t 制表），直接解析会把公式弄坏，先补成双反斜杠
+  t = t.replace(LATEX_ESC, '\\\\$1');
+  const whole = tryParse<T>(t);
+  if (whole !== undefined) return whole;
+  // 依次从每个 { / [ 开始找一段配对完整、能解析的 JSON，优先取最长的
+  const cands: string[] = [];
+  for (let k = 0; k < t.length; k++) {
+    if (t[k] !== '{' && t[k] !== '[') continue;
+    const e = matchBracket(t, k);
+    cands.push(e > 0 ? t.slice(k, e + 1) : t.slice(k, Math.max(t.lastIndexOf('}'), t.lastIndexOf(']')) + 1));
+    if (cands.length > 40) break;
+  }
+  cands.sort((a, b) => b.length - a.length);
+  for (const c of cands) {
+    const v = tryParse<T>(c);
+    if (v !== undefined && typeof v === 'object' && v !== null) return v;
+  }
+  console.warn('模型返回的内容无法解析为 JSON：', text.slice(0, 2000));
+  throw new LLMError(
+    '模型这次返回的内容格式不对，没能读出来。一般再点一次就好；如果总是这样，可以到「设置 → AI 模型」换一个模型（推荐 deepseek-chat）。' +
+      '\n（返回内容开头：' + text.trim().slice(0, 60).replace(/\s+/g, ' ') + '）'
+  );
 }
 
 /** 要求 JSON 的调用，解析失败时让模型自我修正一次 */
@@ -173,6 +237,11 @@ export async function chatJSON<T>(settings: Settings, messages: ChatMessage[], o
       ],
       { ...opt, json: true }
     );
-    return extractJSON<T>(fixed);
+    try {
+      return extractJSON<T>(fixed);
+    } catch {
+      // 有的服务商开了 JSON 模式反而输出怪格式，关掉 JSON 模式再要一次
+      return extractJSON<T>(await chat(settings, messages, { ...opt, json: false }));
+    }
   }
 }

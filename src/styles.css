@@ -240,7 +240,7 @@ input:focus, select:focus, textarea:focus { outline: 2px solid var(--bd-b9cbe6);
 .link:hover { text-decoration: underline; }
 .link.danger { color: var(--bad); }
 
-.alert { background: var(--bg-fdeceb); color: var(--fg-8a2b28); border: 1px solid var(--bd-f3c5c3); padding: 10px 14px; border-radius: 8px; margin: 10px 0; }
+.alert { background: var(--bg-fdeceb); color: var(--fg-8a2b28); border: 1px solid var(--bd-f3c5c3); padding: 10px 14px; border-radius: 8px; margin: 10px 0; white-space: pre-line; overflow-wrap: anywhere; }
 .ok { background: var(--bg-e8f6ef); color: var(--fg-1d6b49); border: 1px solid var(--bd-bfe5d2); padding: 10px 14px; border-radius: 8px; margin: 10px 0; }
 .alert.big, .ok.big { padding: 16px 18px; font-size: 16px; }
 .alert.big .row, .ok.big .row { margin-top: 10px; }
