@@ -3,6 +3,9 @@ import { PROVIDERS, chat } from '../lib/llm';
 import { saveSettings, useSettings } from '../lib/store';
 import type { Settings } from '../lib/types';
 import { errMsg } from '../lib/util';
+import { pingAgent } from '../lib/agent';
+import { pingReme } from '../lib/reme';
+import { listVideoProviders } from '../lib/video';
 
 export default function SettingsPage() {
   const cur = useSettings();
@@ -10,6 +13,8 @@ export default function SettingsPage() {
   const [msg, setMsg] = useState<{ ok: boolean; text: string } | null>(null);
   const [busy, setBusy] = useState(false);
   const [show, setShow] = useState(false);
+  const [agentMsg, setAgentMsg] = useState<{ ok: boolean; text: string } | null>(null);
+  const [remeMsg, setRemeMsg] = useState<{ ok: boolean; text: string } | null>(null);
   const preset = PROVIDERS.find((p) => p.id === s.provider);
 
   const pick = (id: string) => {
@@ -130,9 +135,125 @@ export default function SettingsPage() {
       </section>
 
       <section className="card">
+        <h2>共享资料（选填）</h2>
+        <p className="muted small">
+          打开后可以把本课程的资料发布到自己搭的共享服务，学同一门课的同学在「资料与设置」里一键引用。
+          只上传资料原文和检索片段，不上传笔记、答题记录和掌握度；服务端接口见 docs/share-service.md。
+        </p>
+        <label className="row between">
+          <span>允许共享本课程资料</span>
+          <input type="checkbox" checked={!!s.shareEnabled} onChange={(e) => setS({ ...s, shareEnabled: e.target.checked })} />
+        </label>
+        <label>共享服务地址</label>
+        <input value={s.shareUrl || ''} onChange={(e) => setS({ ...s, shareUrl: e.target.value })} onBlur={(e) => setS({ ...s, shareUrl: e.target.value.trim() })} placeholder="https://your.host/share" />
+        <label>写入口令（可选）</label>
+        <input type="password" value={s.shareToken || ''} onChange={(e) => setS({ ...s, shareToken: e.target.value })} onBlur={(e) => setS({ ...s, shareToken: e.target.value.trim() })} placeholder="与服务端 SHARE_TOKEN 一致" autoComplete="off" />
+        <label>对外显示的昵称</label>
+        <input value={s.shareName || ''} onChange={(e) => setS({ ...s, shareName: e.target.value })} onBlur={(e) => setS({ ...s, shareName: e.target.value.trim() })} placeholder="匿名同学" />
+        <div className="note small">共享是单向的：你发布别人才能引用；关掉开关不会删掉已经发布的内容，需要删除请到服务端数据目录。</div>
+        <div className="row end"><button className="btn" onClick={save} disabled={busy}>保存</button></div>
+      </section>
+
+      <section className="card">
+        <h2>个人 Agent（选填）</h2>
+        <p className="muted small">
+          接自己的 Agent（WorkBuddy、DSH 或任意 HTTP 服务）：知舍 AI 把课程、考点、正文按固定协议 POST 过去，
+          拿回文字或结构化批注。协议只有 8 个字段，接入方法见 docs/agent-bridge.md。
+        </p>
+        <label className="row between">
+          <span>启用个人 Agent</span>
+          <input type="checkbox" checked={!!s.agentEnabled} onChange={(e) => setS({ ...s, agentEnabled: e.target.checked })} />
+        </label>
+        <label>Agent 端点</label>
+        <input value={s.agentUrl || ''} onChange={(e) => setS({ ...s, agentUrl: e.target.value })} onBlur={(e) => setS({ ...s, agentUrl: e.target.value.trim() })} placeholder="http://127.0.0.1:8790/agent" />
+        <label>口令（可选，作为 Bearer 发送）</label>
+        <input type="password" value={s.agentToken || ''} onChange={(e) => setS({ ...s, agentToken: e.target.value })} onBlur={(e) => setS({ ...s, agentToken: e.target.value.trim() })} placeholder="留空则不发送" autoComplete="off" />
+        {agentMsg && <div className={agentMsg.ok ? 'ok' : 'alert'}>{agentMsg.text}</div>}
+        <div className="row end">
+          <button
+            className="btn"
+            disabled={busy}
+            onClick={async () => {
+              setAgentMsg(null);
+              setBusy(true);
+              try {
+                setAgentMsg({ ok: true, text: await pingAgent(s) });
+              } catch (e) {
+                setAgentMsg({ ok: false, text: errMsg(e) });
+              } finally {
+                setBusy(false);
+              }
+            }}
+          >
+            测试 Agent
+          </button>
+          <button className="btn primary" onClick={save} disabled={busy}>保存</button>
+        </div>
+      </section>
+
+      <section className="card">
+        <h2>ReMe 记忆（选填）</h2>
+        <p className="muted small">
+          接上 ReMe 以后，提问会先检索你在别处记过的内容，保存笔记时也能顺手写进记忆。
+          这里只认两个接口：POST /search 与 POST /remember；MCP 版 ReMe 用一个三十行适配器就能转成 HTTP，见 docs/reme.md。
+        </p>
+        <label className="row between">
+          <span>启用 ReMe 记忆</span>
+          <input type="checkbox" checked={!!s.remeEnabled} onChange={(e) => setS({ ...s, remeEnabled: e.target.checked })} />
+        </label>
+        <label>ReMe 适配器地址</label>
+        <input value={s.remeUrl || ''} onChange={(e) => setS({ ...s, remeUrl: e.target.value })} onBlur={(e) => setS({ ...s, remeUrl: e.target.value.trim() })} placeholder="http://127.0.0.1:8795" />
+        <label>口令（可选）</label>
+        <input type="password" value={s.remeToken || ''} onChange={(e) => setS({ ...s, remeToken: e.target.value })} onBlur={(e) => setS({ ...s, remeToken: e.target.value.trim() })} placeholder="留空则不发送" autoComplete="off" />
+        <label className="row between">
+          <span>保存笔记时自动写入记忆</span>
+          <input type="checkbox" checked={!!s.remeAutoRemember} onChange={(e) => setS({ ...s, remeAutoRemember: e.target.checked })} />
+        </label>
+        {remeMsg && <div className={remeMsg.ok ? 'ok' : 'alert'}>{remeMsg.text}</div>}
+        <div className="row end">
+          <button
+            className="btn"
+            disabled={busy}
+            onClick={async () => {
+              setRemeMsg(null);
+              setBusy(true);
+              try {
+                setRemeMsg({ ok: true, text: await pingReme(s) });
+              } catch (e) {
+                setRemeMsg({ ok: false, text: errMsg(e) });
+              } finally {
+                setBusy(false);
+              }
+            }}
+          >
+            测试 ReMe
+          </button>
+          <button className="btn primary" onClick={save} disabled={busy}>保存</button>
+        </div>
+      </section>
+
+      <section className="card">
+        <h2>视频与笔记（选填）</h2>
+        <label>视频源</label>
+        <select value={s.videoProvider || 'none'} onChange={(e) => setS({ ...s, videoProvider: e.target.value })}>
+          {listVideoProviders().map((v) => (
+            <option key={v.id} value={v.id}>{v.label}</option>
+          ))}
+        </select>
+        <label>视频服务地址（填了优先于上面的内置源）</label>
+        <input value={s.videoUrl || ''} onChange={(e) => setS({ ...s, videoUrl: e.target.value })} onBlur={(e) => setS({ ...s, videoUrl: e.target.value.trim() })} placeholder="https://your.host/video" />
+        <label>笔记作者名（导出 Markdown 时写进 frontmatter）</label>
+        <input value={s.noteAuthor || ''} onChange={(e) => setS({ ...s, noteAuthor: e.target.value })} onBlur={(e) => setS({ ...s, noteAuthor: e.target.value.trim() })} placeholder="留空则不写" />
+        <div className="note small">
+          笔记可以导出成 Obsidian 直接打开的 Markdown（一个考点一页，批注是 Callout，高亮写成 ==文字==），也能把带批注的 Markdown 导回来。接口约定见 docs/obsidian.md。
+        </div>
+        <div className="row end"><button className="btn primary" onClick={save} disabled={busy}>保存</button></div>
+      </section>
+
+      <section className="card">
         <h2>关于</h2>
         <p className="muted">
-          知舍 AI（CrunchPass）考前突击复习助手 v0.2.0 · Apache-2.0 开源许可。
+          知舍 AI（CrunchPass）考前突击复习助手 v0.2.3 · Apache-2.0 开源许可。
           <br />
           产品设计参考了香港大学数据智能实验室（HKUDS）的开源项目 DeepTutor（Apache-2.0）；本项目代码为独立实现，未包含 DeepTutor 源码。
           <br />

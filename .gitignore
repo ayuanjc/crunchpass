@@ -8,3 +8,4 @@ public/pdfjs
 .probe*
 .selftest
 .rostertest
+.sharetst

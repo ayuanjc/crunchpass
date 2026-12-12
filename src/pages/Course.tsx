@@ -21,6 +21,8 @@ export interface TabProps {
   course: Course;
   chunks: Chunk[];
   setChunks: (c: Chunk[]) => void;
+  /** 资料片段是否已从库里读完：没读完时禁止增删资料，否则会用空数组覆盖已存的片段 */
+  chunksReady: boolean;
   arg?: string;
   go: (tab: string, arg?: string) => void;
 }
@@ -73,13 +75,17 @@ export default function CoursePage({ id, tab: tabIn, arg: argIn }: { id: string;
   const tab = auto ? auto[0] : tabIn || 'overview';
   const arg = argIn ?? autoArg;
   const [chunks, setChunks] = useState<Chunk[]>([]);
+  const [chunksReady, setChunksReady] = useState(false);
 
   useEffect(() => {
     let alive = true;
     setChunks([]); // 切课时先清空，避免上一门课的片段串到新课程
+    setChunksReady(false);
     getChunks(id)
       .then((cs) => {
-        if (alive) setChunks(cs);
+        if (!alive) return;
+        setChunks(cs);
+        setChunksReady(true);
       })
       .catch((e) => console.warn('[chunks] 读取资料片段失败，AI 功能将退化为无资料模式', e));
     return () => {
@@ -104,7 +110,7 @@ export default function CoursePage({ id, tab: tabIn, arg: argIn }: { id: string;
 
   const go = (t: string, a?: string) => navigate(`/c/${id}/${t}${a ? '/' + encodeURIComponent(a) : ''}`);
   const st = courseStats(course);
-  const props: TabProps = { course, chunks, setChunks, arg, go };
+  const props: TabProps = { course, chunks, setChunks, chunksReady, arg, go };
   const next = nextStep(course);
   const goNext = () => {
     if (!next) return;

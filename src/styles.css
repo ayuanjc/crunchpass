@@ -448,3 +448,22 @@ table.compare tr:first-child th:first-child { background: var(--brand); }
 .page-hint .grow { line-height: 1.6; }
 @media (max-width: 560px) { .preset-grid { grid-template-columns: 1fr; } }
 
+/* 笔记、批注与视频 */
+.video-list { display: flex; flex-wrap: wrap; gap: 10px; margin: 0 0 14px; }
+.video-card { flex: 1 1 220px; display: flex; flex-direction: column; gap: 2px; padding: 10px 12px; border: 1px solid var(--line); border-radius: 10px; background: #fff; }
+.video-card:hover { border-color: var(--brand2); }
+.video-card b { font-size: 14px; }
+.video-card small { color: var(--muted); font-size: 12px; }
+.note-editor { margin: 12px 0; padding: 12px 14px; border: 1px solid var(--warn); border-radius: 10px; background: #fffdf5; }
+.note-editor .quote { margin: 8px 0; padding: 6px 10px; border-left: 3px solid var(--warn); background: #fff8e6; color: var(--ink2); font-size: 13px; }
+.note-editor textarea { width: 100%; margin: 8px 0; }
+.note-panel { margin: 14px 0; }
+.note-list { list-style: none; margin: 8px 0 0; padding: 0; display: grid; gap: 8px; }
+.note-list .note { display: block; padding: 8px 12px; border-left: 3px solid var(--warn); background: #fff; border-radius: 8px; }
+.note-list .note.green { border-left-color: var(--good); }
+.note-list .note.blue { border-left-color: var(--brand2); }
+.note-list .note.pink { border-left-color: var(--bad); }
+.note-list .note mark.hl { display: inline-block; background: #fff3b0; padding: 0 4px; border-radius: 3px; margin-bottom: 4px; }
+mark.hl { background: #fff3b0; padding: 0 2px; border-radius: 3px; }
+
+

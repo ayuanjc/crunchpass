@@ -146,6 +146,9 @@ export function migrate(c: Course): Course {
     wrong: Array.isArray(c.wrong) ? c.wrong : [],
     chat: Array.isArray(c.chat) ? c.chat : [],
     forced: Array.isArray(c.forced) ? c.forced : [],
+    // 笔记/共享来源可能是旧数据或坏数据，形状不对会让讲义页 filter 时抛错
+    notes: Array.isArray(c.notes) ? c.notes.filter((n) => n && typeof n.body === 'string') : [],
+    sharedFrom: Array.isArray(c.sharedFrom) ? c.sharedFrom.filter((x) => typeof x === 'string') : [],
     styleBank: Array.isArray(c.styleBank) ? c.styleBank : [],
     diagnosed: !!c.diagnosed,
     points,
@@ -175,17 +178,36 @@ export async function saveCourse(c: Course) {
   }
 }
 
-/** 基于最新状态修改课程，避免异步操作互相覆盖 */
-export async function updateCourse(id: string, fn: (c: Course) => Course) {
-  const cur = coursesStore.get().find((x) => x.id === id);
-  if (!cur) return;
-  await saveCourse(fn(cur));
+/**
+ * 同一门课的写入按 id 排队。读—改—写必须独占：课程对象含讲义和笔记时写盘要几十毫秒，
+ * 这期间若另一个写入（讲义自动生成、保存批注、引用共享资料）也拿到同一份旧快照，
+ * 后写者会把先写的数据整体覆盖掉——表现就是「刚写的笔记不见了」。
+ */
+const writeQueue = new Map<string, Promise<unknown>>();
+
+export function updateCourse(id: string, fn: (c: Course) => Course): Promise<Course | undefined> {
+  const prev = writeQueue.get(id) ?? Promise.resolve();
+  // 前一次写失败也要继续排队，否则一次配额错误会把这门课永久卡住
+  const run = prev.catch(() => undefined).then(async () => {
+    const cur = coursesStore.get().find((x) => x.id === id);
+    if (!cur) return undefined;
+    const updated = fn(cur);
+    await saveCourse(updated);
+    return updated;
+  });
+  const tail = run.catch(() => undefined);
+  writeQueue.set(id, tail);
+  void tail.then(() => {
+    if (writeQueue.get(id) === tail) writeQueue.delete(id);
+  });
+  return run;
 }
 
 export async function deleteCourse(id: string) {
-  coursesStore.set(coursesStore.get().filter((c) => c.id !== id));
+  // 先删盘再改内存：删盘失败时不能让人以为已经删掉了（刷新后课程又回来）
   await del('course:' + id);
   await del('chunks:' + id);
+  coursesStore.set(coursesStore.get().filter((c) => c.id !== id));
   await persistIds();
 }
 

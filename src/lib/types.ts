@@ -156,6 +156,37 @@ export interface Course {
   progressNote?: string; // 课程讲到哪了（来自课程包）
   masteryAt?: number; // 掌握度最后一次变化的时间（用来提示计划该重算了）
   log?: LogEntry[]; // 作答行为日志，最多保留最近 5000 条
+  notes?: Note[]; // 笔记与批注（挂在考点上，可带引用原文）
+  sharedFrom?: string[]; // 已引用的共享资料 id，避免重复引用
+}
+
+/** 一条笔记/批注：可以只写在考点上，也可以引用讲义里的一段原文 */
+export interface Note {
+  id: string;
+  pointId: string;
+  createdAt: number;
+  updatedAt?: number;
+  /** 被高亮的原文（选中文字时记下来），没有引用时为空 */
+  quote?: string;
+  /** 批注正文，Markdown */
+  body: string;
+  color?: 'yellow' | 'green' | 'blue' | 'pink';
+  /** 来源：自己写的 / 导入的 / Agent 生成的 */
+  source?: 'self' | 'import' | 'agent';
+  tags?: string[];
+}
+
+/** 服务器上的一条共享资料（列表用，不含正文） */
+export interface SharedItem {
+  id: string;
+  key: string;
+  name: string;
+  owner: string;
+  chars: number;
+  chunks: number;
+  createdAt: number;
+  /** 本机是否已引用过 */
+  imported?: boolean;
 }
 
 export interface Settings {
@@ -168,4 +199,37 @@ export interface Settings {
   rosterUrl?: string;
   /** 课表服务口令（选填），服务器上配置的一致即可 */
   rosterToken?: string;
+  // ---------- 共享资料 ----------
+  /** 是否把本课程资料共享给同课程的同学（默认关闭） */
+  shareEnabled?: boolean;
+  /** 共享服务地址，例如 https://my.host/share ；留空则用内置默认 */
+  shareUrl?: string;
+  /** 共享服务的写入口令（只在开启发布时需要） */
+  shareToken?: string;
+  /** 共享时对外显示的昵称，留空显示「匿名同学」 */
+  shareName?: string;
+  // ---------- 笔记 / 批注 ----------
+  /** 笔记导出时的作者名，写进 Markdown frontmatter */
+  noteAuthor?: string;
+  // ---------- 个人 Agent 桥 ----------
+  /** 是否启用个人 Agent（workbuddy / dsh / 自建服务都走同一个 HTTP 协议） */
+  agentEnabled?: boolean;
+  /** Agent 端点，例如 http://127.0.0.1:8790/agent */
+  agentUrl?: string;
+  /** Agent 口令，作为 Authorization: Bearer 发送 */
+  agentToken?: string;
+  // ---------- 视频（预留） ----------
+  /** 视频源标识，留空表示未接入 */
+  videoProvider?: string;
+  /** 视频源端点：按接口约定返回某个考点的视频列表 */
+  videoUrl?: string;
+  // ---------- ReMe 记忆 ----------
+  /** 是否接入 ReMe 长期记忆（问答前检索、笔记保存后写入） */
+  remeEnabled?: boolean;
+  /** ReMe 适配器地址，例如 http://127.0.0.1:8795 */
+  remeUrl?: string;
+  /** ReMe 口令，作为 Authorization: Bearer 发送 */
+  remeToken?: string;
+  /** 保存笔记时自动写入 ReMe */
+  remeAutoRemember?: boolean;
 }

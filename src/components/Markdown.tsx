@@ -35,6 +35,10 @@ function getMermaid() {
         flowchart: { htmlLabels: true, curve: 'basis' },
       });
       return m.default;
+    }).catch((e) => {
+      // import 失败（离线、包没下载完）不能把 rejection 永久缓存，否则之后每次重试都直接失败
+      mermaidReady = null;
+      throw e;
     });
   }
   return mermaidReady;
@@ -112,7 +116,11 @@ function DiagramBlock({ json: initial }: { json: string }) {
         ))}
       </div>
     ) : null;
-  return <MermaidBlock code={toMermaid(spec) || ''} title={spec.type === 'chart' ? undefined : spec.title} badge={badge} legend={legend} />;
+  const code = toMermaid(spec) || '';
+  // 参数缺字段时 toMermaid 可能返回空串：交给 mermaid 只会报一句看不懂的解析错
+  if (!code.trim())
+    return <div className="mmd-err">这张图的参数不全，画不出来。可以让 AI 重新生成。</div>;
+  return <MermaidBlock code={code} title={spec.type === 'chart' ? undefined : spec.title} badge={badge} legend={legend} />;
 }
 
 function MermaidBlock({ code: initial, title, badge, legend }: { code: string; title?: string; badge?: React.ReactNode; legend?: React.ReactNode }) {
@@ -121,6 +129,9 @@ function MermaidBlock({ code: initial, title, badge, legend }: { code: string; t
   const [err, setErr] = useState('');
   const [fixing, setFixing] = useState(false);
   const [showCode, setShowCode] = useState(false);
+
+  // 父组件换了新图（AI 修复后）要跟着换：useState 只在挂载时取 initial
+  useEffect(() => { setCode(initial); }, [initial]);
 
   useEffect(() => {
     let alive = true;
@@ -200,18 +211,54 @@ function MermaidBlock({ code: initial, title, badge, legend }: { code: string; t
   );
 }
 
-export default function Markdown({ text, className = '' }: { text: string; className?: string }) {
+/** 把 Markdown 里的高亮原文包成 <mark>：跳过代码块，每条只标第一处，避免整页都是荧光笔 */
+function markHighlights(text: string, quotes?: string[]): string {
+  const list = (quotes || []).map((q) => String(q || '').trim()).filter((q) => q.length >= 2).sort((a, b) => b.length - a.length).slice(0, 40);
+  if (!list.length) return text;
+  const esc = (s: string) => s.replace(/[&<>"]/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]!));
+  let fence = false;
+  return text
+    .split('\n')
+    .map((line) => {
+      if (/^\s*```/.test(line)) {
+        fence = !fence;
+        return line;
+      }
+      if (fence) return line;
+      let out = line;
+      for (const q of list) {
+        const i = out.indexOf(q);
+        if (i < 0) continue;
+        out = out.slice(0, i) + '<mark class="hl">' + esc(q) + '</mark>' + out.slice(i + q.length);
+      }
+      return out;
+    })
+    .join('\n');
+}
+
+export default function Markdown({
+  text,
+  className = '',
+  highlights,
+}: {
+  text: string;
+  className?: string;
+  highlights?: string[];
+}) {
   const ref = useRef<HTMLDivElement>(null);
+  const hlKey = (highlights || []).join('\u0001');
   const { html, diagrams } = useMemo(() => {
     const diagrams: { kind: 'mermaid' | 'diagram'; code: string }[] = [];
-    const src = text.replace(/```(mermaid|diagram)\s*\n([\s\S]*?)```/g, (_, kind: 'mermaid' | 'diagram', c: string) => {
+    const src = markHighlights(text, highlights).replace(/```(mermaid|diagram)\s*\n([\s\S]*?)```/g, (_, kind: 'mermaid' | 'diagram', c: string) => {
       diagrams.push({ kind, code: c.trim() });
       return `\n\n<div data-mmd="${diagrams.length - 1}"></div>\n\n`;
     });
     const raw = md.parse(src, { async: false }) as string;
-    const html = DOMPurify.sanitize(raw, { ADD_ATTR: ['data-mmd'], ADD_TAGS: ['semantics', 'annotation'] });
+    const html = DOMPurify.sanitize(raw, { ADD_ATTR: ['data-mmd'], ADD_TAGS: ['semantics', 'annotation', 'mark'] });
     return { html, diagrams };
-  }, [text]);
+    // hlKey 代表 highlights 的内容，数组每次渲染都是新引用，用它做依赖才不会白算
+    // eslint-disable-next-line react-hooks/exhaustive-deps
+  }, [text, hlKey]);
 
   useEffect(() => {
     const el = ref.current;

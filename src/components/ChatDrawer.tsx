@@ -3,6 +3,7 @@ import { useEffect, useRef, useState } from 'react';
 import type { Chunk, Course } from '../lib/types';
 import { askQuestion } from '../lib/ai';
 import { getSettings, updateCourse } from '../lib/store';
+import { memosToContext, remeRemember, remeSearch } from '../lib/reme';
 import { closeChat, openChat, useUI } from '../lib/ui';
 import { errMsg } from '../lib/util';
 import Markdown from './Markdown';
@@ -63,8 +64,13 @@ export default function ChatDrawer({ course, chunks }: { course: Course; chunks:
     setBusy(true);
     const history = course.chat.map((m) => ({ role: m.role, content: m.content }));
     try {
+      const st = getSettings();
       await updateCourse(course.id, (c) => ({ ...c, chat: [...c.chat, { role: 'user', content: t }] }));
-      const { answer, sources } = await askQuestion(getSettings(), course, history, t, chunks, context);
+      // 提问前先检索长期记忆（ReMe 没配就返回空，不阻断问答主流程）
+      const memo = await remeSearch(st, { query: t, limit: 4, course: course.name });
+      const { answer, sources } = await askQuestion(st, course, history, t, chunks, context, memosToContext(memo.items));
+      // 一问一答沉淀成记忆，下次问相近的问题能带上前因后果（后台写，失败不影响回答）
+      void remeRemember(st, { text: '问：' + t.slice(0, 300) + '\n答：' + answer.slice(0, 600), source: 'chat', course: course.name, tags: ['问答'] });
       await updateCourse(course.id, (c) => ({ ...c, chat: [...c.chat, { role: 'assistant', content: answer, sources }] }));
     } catch (e) {
       setErr(errMsg(e));

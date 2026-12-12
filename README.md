@@ -164,6 +164,26 @@ ROSTER_TOKEN='自己定一个随机串' PORT=8791 node server/roster-service.mjs
 然后在应用「设置 → 课表服务」里填地址与口令，新建课程页就会出现「读取我的课表」。
 接口契约、nginx 反代、从已有采集结果生成数据文件的做法见 [docs/roster-service.md](docs/roster-service.md)。
 
+## 共享资料与笔记（可选）
+
+v0.2.3 起，除了本机使用，还可以把资料共享给同学、把笔记接进自己的工具链。**全部默认关闭**，不打开不会有任何额外请求。
+
+| 能力 | 入口 | 你需要准备 |
+| --- | --- | --- |
+| 共享资料 | 设置 → 共享资料；课程 → 资料与设置 → 共享资料 | 一个自建服务：`node server/share-service.mjs`，见 [docs/share-service.md](docs/share-service.md) |
+| 笔记与批注 | 学习页选中讲义文字 → 加批注；高亮会跟着讲义显示 | 无 |
+| 导出 / 导回 Obsidian | 资料与设置 → 笔记与导出 | 无（多文件导出需 Chromium 系浏览器） |
+| 个人 Agent | 设置 → 个人 Agent（WorkBuddy、DSH 或任意 HTTP 服务） | 一个按协议回话的端点，见 [docs/agent-bridge.md](docs/agent-bridge.md) |
+| ReMe 记忆 | 设置 → ReMe 记忆 | 两个接口的适配器，见 [docs/reme.md](docs/reme.md) |
+| 视频讲解 | 设置 → 视频与笔记（接口已留，尚无内容） | 一个 `/api/videos` 端点，见 [docs/video-provider.md](docs/video-provider.md) |
+
+两份说明书：
+
+- [docs/使用说明-普通用户.md](docs/使用说明-普通用户.md)：点哪里、填什么、怎么反悔。
+- [docs/使用说明-专业用户.md](docs/使用说明-专业用户.md)：协议、字段、部署、扩展点。
+
+隐私边界：共享只上传资料原文与检索片段；笔记只在你自己点「写入 ReMe」时才离开本机；Agent 只收到你当前打开的讲义片段。
+
 ## 部署
 
 ### Windows 桌面版
