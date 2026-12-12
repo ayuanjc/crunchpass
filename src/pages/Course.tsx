@@ -64,9 +64,14 @@ const CONTEXT: Record<string, string> = {
   manage: '资料与设置',
 };
 
-export default function CoursePage({ id, tab, arg }: { id: string; tab: string; arg?: string }) {
+export default function CoursePage({ id, tab: tabIn, arg: argIn }: { id: string; tab: string; arg?: string }) {
   const courses = useCourses();
   const course = courses.find((c) => c.id === id);
+  // 没指定 tab 时自动落到「下一步」该做的事，省得用户在 9 个 tab 里自己找
+  const auto = !tabIn && course ? nextStep(course)?.tab.split(':') : null;
+  const autoArg = auto && auto.length > 1 ? auto.slice(1).join(':') : undefined;
+  const tab = auto ? auto[0] : tabIn || 'overview';
+  const arg = argIn ?? autoArg;
   const [chunks, setChunks] = useState<Chunk[]>([]);
 
   useEffect(() => {

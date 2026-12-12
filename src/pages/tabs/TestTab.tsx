@@ -1,4 +1,4 @@
-import { useEffect, useState } from 'react';
+import { useEffect, useRef, useState } from 'react';
 import type { TabProps } from '../Course';
 import type { AnswerRecord, Course, KnowledgePoint, QType, Question } from '../../lib/types';
 import { genQuestions } from '../../lib/ai';
@@ -73,6 +73,16 @@ export default function TestTab({ course, chunks, arg, go }: TabProps) {
       setBusy('');
     }
   };
+
+  // 进到诊断页、还没诊断过：直接开考，省掉一次点击
+  const autoStarted = useRef(false);
+  useEffect(() => {
+    if (autoStarted.current || arg || qs || result || busy) return;
+    if (course.diagnosed || !course.points.length) return;
+    autoStarted.current = true;
+    void start('diagnose');
+    // eslint-disable-next-line react-hooks/exhaustive-deps
+  }, [course.diagnosed, course.points.length, qs, result, busy, arg]);
 
   // 从计划「去练」进入：直接开始复习自测
   useEffect(() => {
@@ -160,11 +170,11 @@ export default function TestTab({ course, chunks, arg, go }: TabProps) {
       <section className="card">
         <h2>摸底诊断</h2>
         <p className="muted">
-          10 道题、3～5 分钟：优先考被后续知识依赖最多的「枢纽考点」和高分值考点，难度按 基础:中等:拔高 = 3:5:2 分层。{course.styleBank?.length ? '会优先使用导入的校本真题。' : ''}结果用简化 IRT 模型换算成每个考点的掌握度，再据此排复习计划。
+          10 道题、3～5 分钟：优先考被后续知识依赖最多的「枢纽考点」和高分值考点，难度按 基础:中等:拔高 = 3:5:2 分层。{course.styleBank?.length ? '会优先使用导入的校本真题。' : ''}结果用 BKT（贝叶斯知识追踪）后验换算成每个考点的掌握度，再据此排复习计划。
         </p>
         {course.diagnosed && <p className="note">你已经做过一次摸底。再做一次会在原有掌握度基础上更新。</p>}
         {err && mode === 'diagnose' && <div className="alert">{err}</div>}
-        <button className="btn primary lg" onClick={() => start('diagnose')}>开始 10 题诊断</button>
+        <button className="btn primary lg" onClick={() => start('diagnose')}>{course.diagnosed ? '再测一次（按最新掌握度更新）' : '开始 10 题诊断'}</button>
       </section>
 
       {!!course.styleBank?.length && (

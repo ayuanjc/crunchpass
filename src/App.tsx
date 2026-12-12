@@ -42,7 +42,7 @@ export default function App() {
   if (parts[0] === 'settings') page = <SettingsPage />;
   else if (parts[0] === 'help') page = <Help />;
   else if (parts[0] === 'new') page = <NewCourse />;
-  else if (parts[0] === 'c' && parts[1]) page = <CoursePage id={parts[1]} tab={parts[2] || 'overview'} arg={parts[3]} />;
+  else if (parts[0] === 'c' && parts[1]) page = <CoursePage id={parts[1]} tab={parts[2] || ''} arg={parts[3]} />;
   else page = <Home />;
 
   return (

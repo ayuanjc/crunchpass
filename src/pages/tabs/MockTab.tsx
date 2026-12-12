@@ -64,6 +64,21 @@ function Config({ onGo }: { onGo: (c: PaperConfig) => void }) {
   return (
     <section className="card">
       <h2>生成一套模拟卷</h2>
+      <div className="preset-grid">
+        <button className="preset" onClick={() => onGo({ ...DEFAULT_PAPER, durationMin: 15, counts: { single: 8, multi: 0, judge: 4, fill: 2, short: 0 } })}>
+          <b>考前速刷</b>
+          <small>15 分钟 · 14 题 · 只挑必考点，睡前 20 分钟能做完</small>
+          <em>现在开始出卷 →</em>
+        </button>
+        <button className="preset" onClick={() => onGo(DEFAULT_PAPER)}>
+          <b>完整期末卷</b>
+          <small>按考试比例覆盖全章 · 五种题型 · 与真实卷结构一致</small>
+          <em>现在开始出卷 →</em>
+        </button>
+      </div>
+      <p className="muted small">点上面任意一张卡片直接出卷，大约 1 分钟。要改题型和分值，展开下面。</p>
+      <details className="adv">
+      <summary>自定义题型与分值</summary>
       <table className="cfg">
         <thead>
           <tr><th>题型</th><th>题数</th><th>每题分值</th><th>小计</th></tr>
@@ -94,19 +109,11 @@ function Config({ onGo }: { onGo: (c: PaperConfig) => void }) {
           </select>
         </div>
       </div>
-      <div className="row wrap">
-        <button
-          className="btn sm"
-          onClick={() => setCfg({ ...cfg, durationMin: 15, counts: { single: 8, multi: 0, judge: 4, fill: 2, short: 0 } })}
-        >
-          考前速刷小卷（15 分钟）
-        </button>
-        <button className="btn sm ghost" onClick={() => setCfg(DEFAULT_PAPER)}>恢复默认期末卷</button>
-      </div>
-      <p className="muted small">题型和分值可以按你们老师往年卷子的结构调整；也可以用上面两个按钮一键切换「考前最后一晚速刷」和「完整期末卷」。生成一套卷子大约需要 1 分钟。</p>
       <div className="row end">
-        <button className="btn primary lg" onClick={() => onGo(cfg)}>生成模拟卷</button>
+        <button className="btn sm ghost" onClick={() => setCfg(DEFAULT_PAPER)}>恢复默认期末卷</button>
+        <button className="btn primary" onClick={() => onGo(cfg)}>按这个配置生成</button>
       </div>
+      </details>
     </section>
   );
 }

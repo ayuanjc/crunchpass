@@ -1,3 +1,4 @@
+import { useEffect } from 'react';
 import type { TabProps } from '../Course';
 import { buildPlan, simulateForce } from '../../lib/engine';
 import { updateCourse } from '../../lib/store';
@@ -11,6 +12,11 @@ export default function PlanTab({ course, go }: TabProps) {
   const today = todayStr();
 
   const generate = () => updateCourse(course.id, (c) => ({ ...c, plan: buildPlan(c) }));
+  // 进计划页还没排过计划：直接排好，省掉一次点击
+  useEffect(() => {
+    if (!course.plan && course.points.length) void generate();
+    // eslint-disable-next-line react-hooks/exhaustive-deps
+  }, []);
   const setGoal = (goal: 'pass' | 'high') => updateCourse(course.id, (c) => ({ ...c, goal, plan: c.plan && buildPlan({ ...c, goal }) }));
   const force = (pointId: string) => {
     const p = course.points.find((x) => x.id === pointId)!;
@@ -82,9 +88,12 @@ export default function PlanTab({ course, go }: TabProps) {
             <input type="range" min={30} max={720} step={15} value={course.weekendMinutes ?? course.dailyMinutes} onChange={(e) => setField('weekendMinutes', Number(e.target.value))} />
           </div>
         </div>
-        <p className="muted small">
-          排计划不靠 AI 拍脑袋，而是一道带预算的取舍题：每个考点的价值 = 占分 × 还能提升的掌握度，成本 = 学到位需要的分钟数；在每天只排 80% 时间的预算里，按「价值 ÷ 成本」从高到低选，前置知识先学；学过的考点在第 1、3、7 天回访；考前 2 天做整套模拟卷，最后一天只回顾不学新内容。
-        </p>
+        <details className="adv">
+          <summary>这套计划是怎么算出来的</summary>
+          <p className="muted small">
+            排计划不靠 AI 拍脑袋，而是一道带预算的取舍题：每个考点的价值 = 占分 × 还能提升的掌握度，成本 = 学到位需要的分钟数；在每天只排 80% 时间的预算里，按「价值 ÷ 成本」从高到低选，前置知识先学；学过的考点在第 1、3、7 天回访；考前 2 天做整套模拟卷，最后一天只回顾不学新内容。
+          </p>
+        </details>
         <div className="row end">
           {!course.diagnosed && <button className="btn ghost" onClick={() => go('test')}>先做摸底测试（推荐）</button>}
           <button className="btn primary" onClick={generate}>{plan ? '重算剩余计划（按最新掌握度）' : '一键运筹排期'}</button>

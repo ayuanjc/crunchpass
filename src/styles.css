@@ -433,3 +433,18 @@ table.compare tr:first-child th:first-child { background: var(--brand); }
   .demo-pill { font-size: 12px; padding: 2px 8px; }
   .brand span { font-size: 16px; }
 }
+
+/* 交互傻瓜化：模拟卷预设卡片、页面说明默认收两行、下一步条更醒目 */
+.preset-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; margin: 4px 0 8px; }
+.preset { display: flex; flex-direction: column; gap: 4px; align-items: flex-start; text-align: left; padding: 14px 16px; border: 2px solid var(--line); border-radius: var(--radius); background: var(--card); cursor: pointer; font: inherit; color: var(--ink); transition: border-color .18s, transform .18s, box-shadow .18s; }
+.preset:hover { border-color: var(--brand2); transform: translateY(-1px); box-shadow: 0 6px 18px rgba(20, 36, 58, .1); }
+.preset b { font-size: 16px; }
+.preset small { color: var(--muted); line-height: 1.5; }
+.preset em { color: var(--brand2); font-style: normal; font-size: 13px; margin-top: 2px; }
+.adv { margin-top: 10px; }
+.adv summary { cursor: pointer; color: var(--muted); font-size: 14px; padding: 6px 0; }
+.adv[open] summary { margin-bottom: 8px; }
+.page-hint:not(.open) .grow { max-height: 3.2em; overflow: hidden; }
+.page-hint .grow { line-height: 1.6; }
+@media (max-width: 560px) { .preset-grid { grid-template-columns: 1fr; } }
+

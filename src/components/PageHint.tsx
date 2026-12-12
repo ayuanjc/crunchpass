@@ -4,11 +4,13 @@ import { hasSeen, markSeen } from '../lib/ui';
 
 export default function PageHint({ id, children }: { id: string; children: ReactNode }) {
   const [hidden, setHidden] = useState(() => hasSeen('hint:' + id));
+  const [open, setOpen] = useState(false);
   if (hidden) return null;
   return (
-    <div className="page-hint">
+    <div className={'page-hint' + (open ? ' open' : '')}>
       <span className="page-hint-icon">i</span>
       <div className="grow">{children}</div>
+      <button className="link small" onClick={() => setOpen(!open)}>{open ? '收起' : '展开'}</button>
       <button
         className="link small"
         onClick={() => {

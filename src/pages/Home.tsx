@@ -50,8 +50,10 @@ export default function Home() {
             知舍 AI 不只教你怎么学，更帮你在有限时间里做取舍：摸底测出掌握度，按「占分 ÷ 耗时」排出每天的复习计划和放弃清单，再用讲义、图解和模拟卷把分数拿到手。
           </p>
           <div className="row">
-            <button className="btn primary lg" onClick={() => navigate('/new')}>＋ 新建突击课程</button>
-            <button className="btn ghost lg" onClick={startDemo} disabled={demoBusy}>{demoBusy ? '正在准备…' : '体验示例课程'}</button>
+            <button className="btn primary lg" onClick={startDemo} disabled={demoBusy}>
+              {demoBusy ? '正在准备…' : settings.provider === 'demo' ? '一键体验（不用 Key）' : '体验示例课程'}
+            </button>
+            <button className={settings.provider === 'demo' ? 'btn lg' : 'btn primary lg'} onClick={() => navigate('/new')}>＋ 新建突击课程</button>
             <button className="btn ghost lg" onClick={() => fileRef.current?.click()}>导入课程备份</button>
             <input
               ref={fileRef}
