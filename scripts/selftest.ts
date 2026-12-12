@@ -31,7 +31,7 @@ chk('考点总数', OUTLINE.length === 36, `${OUTLINE.length} 条`);
 // 3) 每个考点都能命中有题库的精标题（而不是 genericQ 的「示例题」）
 let generic = 0;
 for (const [, title] of OUTLINE) {
-  const user = `- pointId=p1｜第1章｜${title}（摘要）：2 题，题型从 [single,judge,fill]`;
+  const user = `- pointId=p1｜第1章｜${title}｜2｜[single,judge,fill]｜摘要：摘要`;
   const raw = mockRespond('questions', [{ role: 'user', content: user } as never]);
   const n = (JSON.parse(raw).questions || []).length as number;
   const hasExample = raw.includes('示例题');
@@ -46,7 +46,7 @@ let fakeQ = 0;
 let realQ = 0;
 MIX.forEach((k, i) => {
   const title = OUTLINE[(i * 3) % OUTLINE.length][1];
-  const user = '- pointId=p' + i + '｜第X章｜' + title + '（摘要）：' + k + ' 题，题型从 [single,judge,fill]';
+  const user = '- pointId=p' + i + '｜第X章｜' + title + '｜' + k + '｜[single,judge,fill]｜摘要：摘要';
   const raw = mockRespond('questions', [{ role: 'user', content: user } as never]);
   const qs = (JSON.parse(raw).questions || []) as any[];
   qs.forEach((q) => { if (String(q.stem).includes('示例题')) fakeQ++; else realQ++; });

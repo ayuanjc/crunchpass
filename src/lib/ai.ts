@@ -98,8 +98,15 @@ export function normalizeQuestion(q: RawQ, fallbackPoint: string, allowed: QType
   let options = q.options?.map((o) => String(o).replace(/^\s*[A-H][.、．:：)）]\s*/, ''));
   if (type === 'single' || type === 'multi') {
     if (!options || options.length < 2) return null;
+    const rawAns = String(answer).trim();
     answer = answer.toUpperCase().replace(/[^A-H]/g, '');
     answer = Array.from(new Set(answer.split(''))).filter((c) => LETTERS.indexOf(c) < options!.length).sort().join('');
+    // 答案被写成选项内容（"19"、"主串指针不回溯"）时按内容回查一次，否则整道题会被丢掉
+    if (!answer && rawAns) {
+      const exact = options.findIndex((o) => o.trim() === rawAns);
+      const loose = exact >= 0 ? exact : options.findIndex((o) => o.includes(rawAns) || rawAns.includes(o.trim()));
+      if (loose >= 0) answer = LETTERS[loose];
+    }
     if (!answer) return null;
     if (type === 'single') answer = answer[0];
     if (type === 'multi' && answer.length === 1) type = 'single';
@@ -139,7 +146,7 @@ export async function genQuestions(s: Settings, specs: QSpec[], chunks: Chunk[],
   const ctxQuery = specs.map((x) => x.point.title).join(' ');
   const { text: ctx } = ctxBlock(chunks, ctxQuery, 6);
   const lines = specs
-    .map((x) => `- pointId=${x.point.id}｜${x.point.chapter}｜${x.point.title}（${x.point.summary}）：${x.count} 题，题型从 [${x.types.join(',')}] 中选${x.level ? '，难度=' + x.level : ''}`)
+    .map((x) => `- pointId=${x.point.id}｜${x.point.chapter}｜${x.point.title}｜${x.count}｜[${x.types.join(',')}]${x.level ? '｜难度=' + x.level : ''}｜摘要：${x.point.summary}`)
     .join('\n');
   const user = `用途：${purpose}
 ${ctx ? '参考资料（出题须与资料一致）：\n' + ctx + '\n' : ''}${styleBlock(style)}

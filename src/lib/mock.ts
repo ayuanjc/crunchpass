@@ -118,12 +118,12 @@ const EXTRA: Record<string, Bank> = {
   循环队列: [{ type: 'judge', stem: '循环队列中队满的条件是 rear == front。', answer: '错', explanation: 'rear == front 表示队空；为区分空与满，通常牺牲一个单元，用 (rear+1)%MaxSize == front 表示队满。' }],
   二叉树的性质: [{ type: 'fill', stem: '一棵完全二叉树有 1000 个结点，则其叶子结点数为 ____。', answer: '500', explanation: '完全二叉树中 n 为偶数时度为 1 的结点恰有 1 个，由 n0=n2+1 与 n0+n1+n2=1000 解得 n0=500。' }],
   二叉树的遍历: [{ type: 'single', stem: '已知先序序列 ABDECF、中序序列 DBEAFC，其后序序列是：', options: ['DEBFCA', 'DBEFCA', 'DEBCFA', 'EDBFCA'], answer: 'DEBFCA', explanation: '先序首元素 A 为根，中序中 DBE 在左、FC 在右；逐层递归得左右子树结构，最后按左右根输出即 DEBFCA。' }],
-  哈夫曼树与哈夫曼编码: [{ type: 'single', stem: '用权值 {1,2,3,4} 构造哈夫曼树，其带权路径长度 WPL 为：', options: ['19', '18', '20', '21'], answer: '19', explanation: '依次合并 1+2=3、3+3=6、6+4=10，WPL 等于所有非叶结点权值之和 3+6+10=19；也可按深度算 1×3+2×3+3×2+4×1=19。' }],
+  哈夫曼树与哈夫曼编码: [{ type: 'single', stem: '用权值 {1,2,3,4} 构造哈夫曼树，其带权路径长度 WPL 为：', options: ['19', '18', '20', '21'], answer: 'A', explanation: '依次合并 1+2=3、3+3=6、6+4=10，WPL 等于所有非叶结点权值之和 3+6+10=19；也可按深度算 1×3+2×3+3×2+4×1=19。' }],
   图的存储结构: [{ type: 'judge', stem: '无向图的邻接矩阵一定是对称矩阵。', answer: '对', explanation: '无向边 (i,j) 与 (j,i) 是同一条边，故 a[i][j]=a[j][i]，矩阵沿主对角线对称。' }],
   '图的遍历 DFS 与 BFS': [{ type: 'single', stem: '用邻接表存储含 n 个顶点、e 条边的图时，广度优先遍历的时间复杂度是：', options: ['O(n)', 'O(e)', 'O(n+e)', 'O(n×e)'], answer: 'O(n+e)', explanation: '每个顶点入队出队各一次共 O(n)，每条边被检查一次共 O(e)（无向图每条边两次仍为 O(e)）。' }],
   最小生成树: [{ type: 'judge', stem: '最小生成树中任意两顶点之间的路径，一定是原图中这两点间的最短路径。', answer: '错', explanation: '最小生成树只保证所有边权之和最小，不保证点对间路径最短；点对最短路径要用 Dijkstra/Floyd 求。' }],
   '最短路径 Dijkstra': [{ type: 'judge', stem: 'Dijkstra 算法可以正确处理含负权边的图。', answer: '错', explanation: 'Dijkstra 依赖已确定的最短距离不会再被缩短这一贪心前提，负权边会破坏该前提，含负权应用 Bellman-Ford 或 SPFA。' }],
-  二分查找: [{ type: 'single', stem: '对长度为 n 的有序表做二分查找，最多比较次数是：', options: ['n/2', 'log2 n', '⌈log2(n+1)⌉', 'n'], answer: '⌈log2(n+1)⌉', explanation: '二分查找的判定树是一棵平衡二叉树，n 个结点的树高为 ⌈log2(n+1)⌉，最多比较次数即树高。' }],
+  二分查找: [{ type: 'single', stem: '对长度为 n 的有序表做二分查找，最多比较次数是：', options: ['n/2', 'log2 n', '⌈log2(n+1)⌉', 'n'], answer: 'C', explanation: '二分查找的判定树是一棵平衡二叉树，n 个结点的树高为 ⌈log2(n+1)⌉，最多比较次数即树高。' }],
   散列表与冲突处理: [{ type: 'fill', stem: '散列表的装填因子 α 定义为 ____。', answer: '表中记录数/散列表长度', explanation: 'α=n/m，反映表的装满程度；α 越大冲突概率越高，开放定址法的查找长度随 α 上升而变长。' }],
   快速排序: [{ type: 'judge', stem: '快速排序在待排序列基本有序时性能最好。', answer: '错', explanation: '基本有序时每次划分极不均衡，递归深度退化为 n，时间复杂度退到 O(n²)；此时插入排序反而接近 O(n)。' }],
   排序算法稳定性比较: [{ type: 'fill', stem: '常见排序中时间复杂度为 O(n log n) 且稳定的是 ____。', answer: '归并排序', explanation: '归并排序合并时遇到相等元素优先取左边，故稳定；快排、堆排、希尔都不稳定。' }],
@@ -133,7 +133,7 @@ const EXTRA: Record<string, Bank> = {
   栈与队列的基本操作: [{ type: 'fill', stem: '队列的操作特点是先进先出，通常记作 ____。', answer: 'FIFO', explanation: '队列只允许队尾插入、队头删除，先进入的元素先出队，即 First In First Out。' }],
   递归与递归调用过程: [{ type: 'single', stem: '递归调用时，系统用来保存返回地址和局部变量的是：', options: ['队列', '栈', '数组', '散列表'], answer: '栈', explanation: '每层递归的返回地址、参数、局部变量压入系统栈，返回时弹出，因此递归深度过大就会栈溢出。' }],
   '串的模式匹配 BF 算法': [{ type: 'judge', stem: 'BF 算法在某趟失配后，需要把主串指针回退到本趟起始位置的下一个字符。', answer: '对', explanation: '这正是 BF 慢的原因：每趟失配都要回退主串指针再从头比模式串，最坏比较次数达 (n-m+1)×m。' }],
-  'KMP 与 next 数组': [{ type: 'single', stem: 'KMP 算法相对于 BF 算法的关键改进是：', options: ['主串指针不回溯', '模式串指针不移动', '先把主串排序', '用散列比较字符'], answer: '主串指针不回溯', explanation: 'KMP 利用已匹配部分的最长相等前后缀信息，失配时只把模式串右滑，主串指针始终单向前进，复杂度降到 O(n+m)。' }],
+  'KMP 与 next 数组': [{ type: 'single', stem: 'KMP 算法相对于 BF 算法的关键改进是：', options: ['主串指针不回溯', '模式串指针不移动', '先把主串排序', '用散列比较字符'], answer: 'A', explanation: 'KMP 利用已匹配部分的最长相等前后缀信息，失配时只把模式串右滑，主串指针始终单向前进，复杂度降到 O(n+m)。' }],
   '树、森林与二叉树的转换': [{ type: 'single', stem: '把森林转换成二叉树后，二叉树根结点的右子树对应的是：', options: ['第一棵树的最左孩子', '第二棵树转换后的根', '空', '最后一棵树的根'], answer: '第二棵树转换后的根', explanation: '孩子兄弟表示法中根的右指针存兄弟，森林里其他树的根都是第一棵树根的兄弟，因此右子树是第二棵树的转换结果。' }],
   线索二叉树: [{ type: 'judge', stem: '中序线索二叉树中，某结点的右线索指向该结点的中序后继。', answer: '对', explanation: '中序线索化把空的右指针改为指向中序后继，从而不用递归也能按中序顺序遍历。' }],
   二叉排序树: [{ type: 'judge', stem: '当二叉排序树退化成单支树时，其查找效率降为 O(n)。', answer: '对', explanation: '单支树等价于有序单链表，查找需逐个比较，平均与最坏均为 O(n)。' }],
@@ -175,7 +175,8 @@ const EXTRA2: Record<string, Bank> = {
 };
 function questions(user: string) {
   const out: object[] = [];
-  const re = /pointId=([^｜]+)｜[^｜]*｜([^（\n]+)（[^\n]*?：(\d+) 题，题型从 \[([^\]]+)\]/g;
+  // 结构字段前置、摘要放最后：摘要里带括号或冒号也不会再打断解析
+  const re = /pointId=([^｜]+)｜[^｜]*｜([^｜]+)｜(\d+)｜\[([^\]]+)\]/g;
   let m: RegExpExecArray | null;
   while ((m = re.exec(user))) {
     const [, pointId, title, n, typesStr] = m;
