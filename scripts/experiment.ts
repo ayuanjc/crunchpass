@@ -21,7 +21,8 @@ const rnd = () => ((seed = (seed * 9301 + 49297) % 233280) / 233280);
 
 const profiles: Record<string, (p: KnowledgePoint, i: number) => number> = {
   零基础型: () => 0.15,
-  偏科型: (_p, i) => (i < 8 ? 0.7 : 0.15),
+  // 与对照组提问词一致：线性表、栈和队列（含第 1 章绪论）已掌握，树、图、查找、排序薄弱
+  偏科型: (p) => (/^第[123]章/.test(p.chapter) ? 0.7 : 0.15),
   中等型: () => 0.35 + rnd() * 0.3,
 };
 const scenarios = [
@@ -48,7 +49,7 @@ function evaluate(points: KnowledgePoint[], minutes: Map<string, number>) {
     gain += p.weight * (TARGET - m0) * frac;
     if (frac >= 0.999) cover += p.weight;
   }
-  return { gain: Math.round(gain * 10) / 10, cover: Math.round(cover) };
+  return { gain: Math.round(gain * 10) / 10, cover: Math.min(100, Math.round(cover)) }; // 权重四舍五入后合计可能略超 100
 }
 
 function inversions(points: KnowledgePoint[], order: string[]) {
@@ -117,7 +118,7 @@ for (const sc of scenarios) {
 const md = `# 实验一：排期算法仿真对比
 
 > 生成时间：${new Date().toISOString().slice(0, 16).replace('T', ' ')}（由 \`npm run experiment\` 自动生成，可复现）
-> 性质：**确定性仿真**，不是真实用户实验。考点、占分权重、学习耗时来自内置《数据结构》16 个考点的估计值；掌握度分布为设定值。结论只说明「在同样的耗时估计下，哪种排法期望提分更高」。
+> 性质：**确定性仿真**，不是真实用户实验。考点、占分权重、学习耗时来自内置《数据结构》${basePoints.length} 个考点的估计值；掌握度分布为设定值。结论只说明「在同样的耗时估计下，哪种排法期望提分更高」。
 
 ## 设置
 - 目标档位：稳过保底（每个考点学到掌握度 75%）。
@@ -140,4 +141,13 @@ ${rows.join('\n')}
 `;
 fs.mkdirSync('docs', { recursive: true });
 fs.writeFileSync('docs/实验一_排期仿真结果.md', md);
+
+// 对照组（通用大模型）用的考点表：与上面仿真完全同一份数据（占分已归一化、分钟数、前置），直接粘进提问词
+{
+  const title = (id: string) => basePoints.find((p) => p.id === id)?.title || '';
+  const esc = (v: unknown) => (/[",\n]/.test(String(v)) ? `"${String(v).replace(/"/g, '""')}"` : String(v));
+  const rows = [['考点', '占分%', '学习分钟', '前置考点'], ...basePoints.map((p) => [p.title, p.weight, p.cost ?? '', p.prereqs.map(title).join('、')])];
+  fs.writeFileSync('docs/实验一_对照组考点表.csv', '\uFEFF' + rows.map((r) => r.map(esc).join(',')).join('\r\n'));
+  console.log(`对照组考点表：docs/实验一_对照组考点表.csv（${basePoints.length} 条，占分合计 ${basePoints.reduce((a, p) => a + p.weight, 0).toFixed(1)}%）`);
+}
 console.log(md);

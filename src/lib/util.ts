@@ -66,3 +66,13 @@ export function errMsg(e: unknown): string {
 export function safeName(s: string): string {
   return (s || '未命名').replace(/[\\/:*?"<>|\u0000-\u001f]/g, '_').slice(0, 80);
 }
+
+/** 读文本文件：先按 UTF-8，失败再按 GBK（Excel「另存为 CSV」在中文 Windows 上默认是 GBK） */
+export async function readTextFile(f: Blob): Promise<string> {
+  const buf = await f.arrayBuffer();
+  try {
+    return new TextDecoder('utf-8', { fatal: true }).decode(buf).replace(/^﻿/, '');
+  } catch {
+    return new TextDecoder('gb18030').decode(buf);
+  }
+}

@@ -4,7 +4,7 @@ import { navigate } from '../../App';
 import { genOutline } from '../../lib/ai';
 import { ACCEPT, parseFile } from '../../lib/materials';
 import { deleteCourse, exportCourse, getChunks, getSettings, setChunks as persistChunks, updateCourse } from '../../lib/store';
-import { errMsg } from '../../lib/util';
+import { errMsg, readTextFile } from '../../lib/util';
 import { pointsFromCsv, pointsToCsv } from '../../lib/pointsCsv';
 import { logToCsv } from '../../lib/logCsv';
 import { asLocal, courseKey, fetchShared, listShared, publishShared } from '../../lib/share';
@@ -247,7 +247,7 @@ export default function ManageTab({ course, chunks, setChunks, chunksReady }: Ta
     };
     try {
       for (const f of files) {
-        const text = await f.text();
+        const text = await readTextFile(f);
         // 单文件导出用「## 考点」，每考点一页用「# 考点」，两种都要认
         let sections = text.split(/^## /m);
         if (sections.length <= 1) sections = text.split(/^# /m);
@@ -370,7 +370,7 @@ export default function ManageTab({ course, chunks, setChunks, chunksReady }: Ta
                   if (!f) return;
                   setErr('');
                   try {
-                    const points = pointsFromCsv(await f.text(), course.points);
+                    const points = pointsFromCsv(await readTextFile(f), course.points);
                     if (!confirm(`读到 ${points.length} 个考点，替换当前的 ${course.points.length} 个？`)) return;
                     await updateCourse(course.id, (c) => ({ ...c, points, plan: undefined }));
                   } catch (er) {
