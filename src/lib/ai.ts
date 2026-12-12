@@ -171,7 +171,7 @@ difficulty：这道题本身的难度，1=基础 2=中等 3=较难。
     const pid = valid.has(q.pointId || '') ? (q.pointId as string) : fb;
     // 模型在解析里自我推翻（「选项设计有误」「无正确选项」「重新检查」）的题，答案不可信，直接丢掉
     const ex = String(q.explanation || '');
-    if (/选项设计有误|无正确选项|需调整题目|重新检查|重新计算|再核对|再算|算错|题目有误|可能选项|改为：|实际树结构|常见答案/.test(ex) || (ex.match(/？/g) || []).length >= 2) return;
+    if (/选项设计有误|无正确选项|需调整题目|重新检查|重新计算|再核对|需复核|修正后|再算|算错|题目有误|可能选项|改为：|实际树结构|常见答案/.test(ex) || (ex.match(/？/g) || []).length >= 2) return;
     // 模型多出的题按考点配额截掉（诊断要求每个考点 1 题，曾出现一个考点出 3 题、总数翻倍）
     if ((quota.get(pid) ?? 0) <= 0) return;
     const nq = normalizeQuestion({ ...q, pointId: pid }, fb, specs.find((x) => x.point.id === pid)?.types || allowedAll);
