@@ -2,6 +2,8 @@
 // 体例说明：正文用普通字符串数组 + join，不要改成模板字符串——正文里有 Markdown 的三反引号围栏，会被第一个反引号提前截断。
 // diagram 块一律用 JSON.stringify(对象) 生成，避免手写 JSON 的引号出错。
 
+import { pointDiagram } from './pointDiagram';
+
 export type LessonGroup = 'linear' | 'tree' | 'search' | 'basic';
 
 // 章节名形如「第5章 树和二叉树」，按章号归组，比按标题硬编码稳
@@ -257,6 +259,9 @@ const GROUP_STEPS: Record<LessonGroup, string[]> = {
 };
 
 function ownDiagram(chapter: string, title: string, summary: string): string {
+  // 有手工画的专属图就用它；没有才退回「摘要 + 组内通用步骤」的通用图
+  const exact = pointDiagram(title);
+  if (exact) return exact;
   const body = summary || `掌握「${title}」的定义、做法与适用条件`;
   const steps = [body, ...GROUP_STEPS[groupOfChapter(chapter)]];
   const cut = (s: string) => (s.length > 24 ? s.slice(0, 24) + '…' : s);
