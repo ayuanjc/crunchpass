@@ -12,10 +12,25 @@ const QUICK = ['用大白话再讲一遍', '举一个具体例子', '画张图�
 
 export function AskButton() {
   const { chatOpen } = useUI();
+  // 滚到页面底部时收成小圆钮，不挡住右下角的「提交 / 完成」按钮
+  const [mini, setMini] = useState(false);
+  useEffect(() => {
+    const on = () => setMini(window.innerHeight + window.scrollY >= document.documentElement.scrollHeight - 160);
+    on();
+    window.addEventListener('scroll', on, { passive: true });
+    window.addEventListener('resize', on);
+    const ob = new ResizeObserver(on);
+    ob.observe(document.body);
+    return () => {
+      window.removeEventListener('scroll', on);
+      window.removeEventListener('resize', on);
+      ob.disconnect();
+    };
+  }, []);
   if (chatOpen) return null;
   return (
     <button
-      className="ask-fab"
+      className={'ask-fab' + (mini ? ' mini' : '')}
       title="随时问 AI（选中页面上的文字再点，会自动带上）"
       onMouseDown={(e) => {
         e.preventDefault(); // 保住页面上的选中文字
@@ -24,7 +39,7 @@ export function AskButton() {
       }}
     >
       <span className="ask-fab-icon">?</span>
-      <span>问 AI</span>
+      <span className="ask-fab-label">问 AI</span>
     </button>
   );
 }

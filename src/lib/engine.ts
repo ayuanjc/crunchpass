@@ -392,7 +392,20 @@ export function appendLog(c: Course, source: string, qs: Question[], recs: Answe
 export function chapterStats(points: KnowledgePoint[]) {
   const map = new Map<string, KnowledgePoint[]>();
   for (const p of points) map.set(p.chapter, [...(map.get(p.chapter) || []), p]);
-  return Array.from(map, ([chapter, ps]) => {
+  // 章节名都带「第 N 章」时按章号排；否则保持原顺序（Array.sort 是稳定排序）
+  const CN: Record<string, number> = { 一: 1, 二: 2, 三: 3, 四: 4, 五: 5, 六: 6, 七: 7, 八: 8, 九: 9, 十: 10 };
+  const no = (s: string) => {
+    const m = /^\s*第\s*([0-9]+|[一二三四五六七八九十]+)\s*[章篇部分单元讲]/.exec(s);
+    if (!m) return null;
+    if (/^\d+$/.test(m[1])) return Number(m[1]);
+    const t = m[1];
+    if (t.length === 1) return CN[t];
+    if (t[0] === '十') return 10 + (CN[t[1]] || 0);
+    return (CN[t[0]] || 0) * 10 + (t[1] === '十' ? CN[t[2]] || 0 : 0);
+  };
+  let entries = Array.from(map);
+  if (entries.every(([c]) => no(c) !== null)) entries = entries.sort((x, y) => (no(x[0]) as number) - (no(y[0]) as number));
+  return entries.map(([chapter, ps]) => {
     const tested = ps.filter((p) => masteryOf(p) !== null);
     const avg = tested.length ? tested.reduce((s, p) => s + (masteryOf(p) as number), 0) / tested.length : null;
     return { chapter, points: ps, avg };

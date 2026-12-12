@@ -2,7 +2,7 @@ import { useEffect, useState } from 'react';
 import { navigate } from '../App';
 import { genOutline } from '../lib/ai';
 import { ACCEPT, parseFile } from '../lib/materials';
-import { getSettings, saveCourse, setChunks } from '../lib/store';
+import { getSettings, saveCourse, setChunks, useSettings } from '../lib/store';
 import type { Chunk, Course, Material } from '../lib/types';
 import { attachToPoints, parsePack, type PackResult } from '../lib/pack';
 import { addDays, errMsg, todayStr, uid } from '../lib/util';
@@ -14,6 +14,7 @@ import { fetchRoster } from '../lib/roster';
 const EXAMPLES = ['数据结构', '高等数学（上）', '线性代数', '大学物理', '计算机组成原理', '概率论与数理统计', '马克思主义基本原理'];
 
 export default function NewCourse() {
+  const settings = useSettings();
   const [name, setName] = useState('');
   const [examDate, setExamDate] = useState(addDays(todayStr(), 7));
   const [daily, setDaily] = useState(120);
@@ -157,10 +158,24 @@ export default function NewCourse() {
     }
   };
 
+  const noAi = settings.provider === 'demo' ? 'demo' : !settings.apiKey && !/localhost|127\.0\.0\.1/.test(settings.baseUrl) ? 'nokey' : '';
+
   return (
     <div className="page narrow">
       <h1>新建突击课程</h1>
-      <section className="card pack-card">
+      {noAi && (
+        <div className="next-bar warn">
+          <span className="next-tag">注意</span>
+          <span className="grow">
+            {noAi === 'demo'
+              ? '现在是演示模式：能建课，但讲义和题目都是固定的占位示例，不能真正复习这门课。'
+              : '还没填 API Key：课程能建，但之后出题、讲解都会失败。'}
+          </span>
+          <button className="btn sm primary" onClick={() => navigate('/settings/model')}>去填 Key →</button>
+        </div>
+      )}
+      <section className="card pack-card shortcuts">
+        <div className="sc-title">选填 · 更快的建课方式，没有就直接跳到下面填课程名</div>
         <div className="row between">
           <div>
             <b>有课程包？</b>
@@ -185,17 +200,18 @@ export default function NewCourse() {
             已读取课程包「{pack.name}」：{pack.points?.length ? `${pack.points.length} 个精标考点、` : ''}{pack.materials.length} 份课件（{pack.chunks.length} 个片段）、{pack.questions.length} 道校本真题{pack.progressNote ? `，进度：${pack.progressNote}` : ''}。真题会用来锚定 AI 的出题风格。
           </div>
         )}
-      </section>
-      <section className="card">
+        <div className="sc-sep" />
         <div className="row between">
           <div>
             <b>不知道课叫什么？粘贴课表自动识别</b>
             <p className="muted small">从教务系统或课表 App 里把课程列表整段复制进来，一行一门、或者直接贴表格都行。</p>
           </div>
           <div className="row">
-            <button className="btn sm ghost" onClick={pullRoster} disabled={rosterBusy}>
-              {rosterBusy ? '读取中…' : '读取我的课表'}
-            </button>
+            {settings.rosterUrl && (
+              <button className="btn sm ghost" onClick={pullRoster} disabled={rosterBusy}>
+                {rosterBusy ? '读取中…' : '读取我的课表'}
+              </button>
+            )}
             <button className="btn sm ghost" onClick={() => setShowPaste(!showPaste)}>{showPaste ? '收起' : '粘贴课表'}</button>
           </div>
         </div>

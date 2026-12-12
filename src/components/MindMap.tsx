@@ -144,7 +144,7 @@ export default function MindMap({ name, points, onPick }: { name: string; points
             c.pts.map((x) => {
               const f = masteryFill(x.p.mastery, P);
               return (
-                <g key={x.p.id} className="mm-node" onClick={() => onPick?.(x.p.id)} style={{ cursor: onPick ? 'pointer' : 'default' }}>
+                <g key={x.p.id} className="mm-node" onClick={() => onPick?.(x.p.id)} style={{ cursor: onPick ? 'pointer' : 'default', animationDelay: Math.min(x.y / ROW, 40) * 12 + 'ms' }}>
                   <title>{`${x.p.title}\n${x.p.summary}\n占分约 ${x.p.weight}% · 掌握度 ${x.p.mastery === null ? '未测' : Math.round(x.p.mastery * 100) + '%'}`}</title>
                   <rect x={x2} y={x.y - 15} width={x.w} height={30} rx={8} fill={f.fill} stroke={f.stroke} />
                   <rect x={x2} y={x.y - 15} width={5} height={30} rx={2} fill={c.color} />

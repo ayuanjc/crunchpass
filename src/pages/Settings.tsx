@@ -1,7 +1,7 @@
 // 设置页：左侧分组导航，右侧一次只显示一组；改动后底部出现统一的「保存」条
-import { useEffect, useState, type ReactNode } from 'react';
+import { useEffect, useRef, useState, type ReactNode } from 'react';
 import { PROVIDERS, chat } from '../lib/llm';
-import { saveSettings, useSettings } from '../lib/store';
+import { getSettings, saveSettings, useSettings } from '../lib/store';
 import type { Settings } from '../lib/types';
 import { errMsg } from '../lib/util';
 import { pingAgent } from '../lib/agent';
@@ -53,6 +53,16 @@ export default function SettingsPage({ section = 'model' }: { section?: string }
   const dirty = JSON.stringify({ ...s, theme: undefined }) !== JSON.stringify({ ...cur, theme: undefined });
 
   useEffect(() => setMsg(null), [sec]);
+
+  // 新手常见：粘贴完 Key 没点保存就去别的页面了。离开设置页时自动把改动存上
+  const pending = useRef<Settings | null>(null);
+  pending.current = dirty ? s : null;
+  useEffect(
+    () => () => {
+      if (pending.current) void saveSettings({ ...pending.current, theme: getSettings().theme });
+    },
+    []
+  );
 
   const set = (patch: Partial<Settings>) => setS((x) => ({ ...x, ...patch }));
   const trim = (k: keyof Settings) => (e: { target: { value: string } }) => set({ [k]: e.target.value.trim() } as Partial<Settings>);
@@ -144,7 +154,7 @@ export default function SettingsPage({ section = 'model' }: { section?: string }
           ))}
         </nav>
 
-        <div className="settings-body">
+        <div className="settings-body" key={sec}>
           {sec === 'model' && (
             <section className="card">
               <h2>AI 模型</h2>
@@ -352,7 +362,7 @@ export default function SettingsPage({ section = 'model' }: { section?: string }
 
       {dirty && sec !== 'look' && sec !== 'about' && (
         <div className="save-bar">
-          <span className="grow">有未保存的修改</span>
+          <span className="grow">有未保存的修改（离开设置页时会自动保存）</span>
           <button className="btn ghost" onClick={() => { setS(cur); setMsg(null); }} disabled={busy}>放弃</button>
           <button className="btn primary" onClick={save} disabled={busy}>{busy ? '保存中…' : '保存'}</button>
         </div>

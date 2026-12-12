@@ -28,17 +28,31 @@ export interface TabProps {
 }
 
 // 带序号的是主流程，按顺序走；其余是工具
-const TABS: { k: string; label: string; n?: number }[] = [
-  { k: 'overview', label: '总览' },
-  { k: 'map', label: '考点', n: 1 },
-  { k: 'test', label: '诊断', n: 2 },
-  { k: 'plan', label: '计划', n: 3 },
-  { k: 'learn', label: '学习', n: 4 },
-  { k: 'mock', label: '模拟卷', n: 5 },
+const FLOW_TABS = [
+  { k: 'map', label: '考点' },
+  { k: 'test', label: '诊断' },
+  { k: 'plan', label: '计划' },
+  { k: 'learn', label: '学习' },
+  { k: 'mock', label: '模拟卷' },
+];
+const TOOL_TABS = [
   { k: 'visual', label: '图解' },
   { k: 'wrong', label: '错题本' },
   { k: 'manage', label: '资料与设置' },
 ];
+
+/** 主流程某一步是否已完成（导航上打勾用） */
+function stepDone(c: Course, k: string) {
+  if (k === 'map') return c.points.length > 0;
+  if (k === 'test') return c.diagnosed;
+  if (k === 'plan') return !!c.plan;
+  if (k === 'learn') {
+    const learn = c.plan?.days.flatMap((d) => d.tasks).filter((t) => t.kind === 'learn') || [];
+    return learn.length > 0 && learn.every((t) => t.done);
+  }
+  if (k === 'mock') return c.papers.some((p) => p.result);
+  return false;
+}
 
 /** 当前最该做的一步（给「下一步」提示条用） */
 export function nextStep(c: Course): { tab: string; text: string; cta: string } | null {
@@ -74,6 +88,14 @@ export default function CoursePage({ id, tab: tabIn, arg: argIn }: { id: string;
   const autoArg = auto && auto.length > 1 ? auto.slice(1).join(':') : undefined;
   const tab = auto ? auto[0] : tabIn || 'overview';
   const arg = argIn ?? autoArg;
+  // 没指定 tab 时把地址固定到落点，否则做完一步后课程状态一变就会自己跳页（诊断结果页一闪而过）
+  const hasCourse = !!course;
+  useEffect(() => {
+    if (tabIn || !auto) return;
+    const a = autoArg ? '/' + encodeURIComponent(autoArg) : '';
+    location.replace(`#/c/${id}/${auto[0]}${a}`);
+    // eslint-disable-next-line react-hooks/exhaustive-deps
+  }, [id, tabIn, hasCourse]);
   const [chunks, setChunks] = useState<Chunk[]>([]);
   const [chunksReady, setChunksReady] = useState(false);
 
@@ -133,14 +155,34 @@ export default function CoursePage({ id, tab: tabIn, arg: argIn }: { id: string;
         </div>
       </div>
 
-      <nav className="tabs">
-        {TABS.map((t) => (
-          <button key={t.k} className={(tab === t.k ? 'on ' : '') + (t.n ? 'flow' : 'tool')} onClick={() => go(t.k)}>
-            {t.n && <i>{t.n}</i>}
-            {t.label}
-            {t.k === 'wrong' && course.wrong.length > 0 && <span className="badge">{course.wrong.length}</span>}
-          </button>
-        ))}
+      <nav className="course-nav" aria-label="课程导航">
+        <button className={'cn-home' + (tab === 'overview' ? ' on' : '')} onClick={() => go('overview')}>
+          <svg viewBox="0 0 20 20" aria-hidden="true"><path d="M3 9.5 10 4l7 5.5V16a1 1 0 0 1-1 1h-3.5v-4.5h-5V17H4a1 1 0 0 1-1-1z" /></svg>
+          总览
+        </button>
+        <ol className="cn-steps">
+          {FLOW_TABS.map((t, i) => {
+            const done = stepDone(course, t.k);
+            const isNext = !done && next?.tab.split(':')[0] === t.k;
+            return (
+              <li key={t.k} className={(tab === t.k ? 'on ' : '') + (done ? 'done ' : '') + (isNext ? 'next' : '')}>
+                {i > 0 && <span className="cn-line" />}
+                <button onClick={() => go(t.k)} title={done ? t.label + '（已完成）' : t.label}>
+                  <i>{done ? '✓' : i + 1}</i>
+                  <span>{t.label}</span>
+                </button>
+              </li>
+            );
+          })}
+        </ol>
+        <div className="cn-tools">
+          {TOOL_TABS.map((t) => (
+            <button key={t.k} className={tab === t.k ? 'on' : ''} onClick={() => go(t.k)}>
+              {t.label}
+              {t.k === 'wrong' && course.wrong.length > 0 && <span className="badge">{course.wrong.length}</span>}
+            </button>
+          ))}
+        </div>
       </nav>
 
       {next && tab !== 'overview' && !nextIsHere && (
@@ -151,7 +193,7 @@ export default function CoursePage({ id, tab: tabIn, arg: argIn }: { id: string;
         </div>
       )}
 
-      <div className="tab-body">
+      <div className="tab-body" key={tab}>
         {tab === 'overview' && <Overview {...props} />}
         {tab === 'map' && <MapTab {...props} />}
         {tab === 'test' && <TestTab {...props} />}

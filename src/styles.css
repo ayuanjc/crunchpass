@@ -692,3 +692,83 @@ mark.hl { background: var(--bg-fff3b0); padding: 0 2px; border-radius: 3px; }
   .settings-nav small, .settings-nav em { display: none; }
   .save-bar, .save-msg { margin-left: 0; }
 }
+
+/* ===== 课程导航：总览 | 五步进度条 | 工具 ===== */
+.course { padding-bottom: 84px; }
+.course-nav { display: flex; align-items: center; gap: 10px; margin: 12px 0 14px; padding: 6px; background: var(--card); border: 1px solid var(--line); border-radius: 14px; }
+.course-nav button { font: inherit; border: 0; background: none; cursor: pointer; color: var(--ink2); border-radius: 9px; white-space: nowrap; transition: background .18s, color .18s, transform .12s; }
+.course-nav button:active { transform: scale(.96); }
+.cn-home { display: inline-flex; align-items: center; gap: 6px; padding: 8px 12px; }
+.cn-home svg { width: 16px; height: 16px; fill: currentColor; }
+.cn-home:hover, .cn-tools button:hover { background: var(--bg); color: var(--ink); }
+.cn-home.on, .cn-tools button.on { background: var(--bg); color: var(--brand-text); font-weight: 700; }
+.cn-steps { flex: 1; display: flex; align-items: center; list-style: none; margin: 0; padding: 0 8px; border-left: 1px solid var(--line); border-right: 1px solid var(--line); min-width: 0; }
+.cn-steps li { display: flex; align-items: center; flex: 1; min-width: 0; }
+.cn-steps li:first-child { flex: none; }
+.cn-line { flex: 1; height: 2px; min-width: 10px; margin: 0 4px; background: var(--line); border-radius: 2px; position: relative; overflow: hidden; }
+.cn-line::after { content: ''; position: absolute; inset: 0; background: var(--good); transform: scaleX(0); transform-origin: left; transition: transform .5s ease; }
+.cn-steps li.done .cn-line::after, .cn-steps li.next .cn-line::after { transform: scaleX(1); }
+.cn-steps button { display: inline-flex; align-items: center; gap: 7px; padding: 7px 10px; }
+.cn-steps button:hover { background: var(--bg); color: var(--ink); }
+.cn-steps i { font-style: normal; width: 22px; height: 22px; border-radius: 50%; display: grid; place-items: center; font-size: 12px; font-weight: 700; background: var(--bg); color: var(--muted); border: 1.5px solid var(--line); transition: background .25s, color .25s, border-color .25s, transform .25s; }
+.cn-steps li.done i { background: var(--good); border-color: var(--good); color: #fff; }
+.cn-steps li.next i { border-color: var(--accent); color: var(--ink); background: var(--bg); animation: pulse 2s ease-in-out infinite; }
+.cn-steps li.on button { background: var(--bg); color: var(--brand-text); font-weight: 700; }
+.cn-steps li.on i { transform: scale(1.12); }
+.cn-steps li.on:not(.done) i { background: var(--accent); border-color: var(--accent); color: #1a1a1a; }
+.cn-tools { display: flex; gap: 2px; }
+.cn-tools button { display: inline-flex; align-items: center; padding: 8px 11px; font-size: 14px; }
+@keyframes pulse { 0%, 100% { box-shadow: 0 0 0 0 rgba(244, 183, 64, .55); } 50% { box-shadow: 0 0 0 6px rgba(244, 183, 64, 0); } }
+@media (max-width: 1000px) {
+  .course-nav { flex-wrap: wrap; }
+  .cn-steps { order: 3; flex-basis: 100%; border: 0; border-top: 1px solid var(--line); padding: 6px 0 0; }
+  .cn-tools { margin-left: auto; }
+}
+@media (max-width: 600px) {
+  .cn-steps button span { display: none; }
+  .cn-steps li.on button span { display: inline; }
+}
+
+/* ===== 动画 ===== */
+@keyframes rise { from { opacity: 0; transform: translateY(8px); } to { opacity: 1; transform: none; } }
+@keyframes pop { from { opacity: 0; transform: scale(.94) translateY(8px); } to { opacity: 1; transform: none; } }
+@keyframes ringIn { from { stroke-dasharray: 0 999; } }
+@keyframes grow { from { transform: scaleX(0); } }
+.tab-body { animation: rise .28s ease-out; }
+.tab-body > .card, .tab-body > section, .page > .card, .help .card { animation: rise .35s ease-out both; }
+.tab-body > :nth-child(2) { animation-delay: .04s; }
+.tab-body > :nth-child(3) { animation-delay: .08s; }
+.tab-body > :nth-child(4) { animation-delay: .12s; }
+.tab-body > :nth-child(n+5) { animation-delay: .16s; }
+.course-card { animation: rise .35s ease-out both; }
+.course-card:nth-child(2) { animation-delay: .05s; } .course-card:nth-child(3) { animation-delay: .1s; } .course-card:nth-child(n+4) { animation-delay: .15s; }
+.course-card:hover { transform: translateY(-2px); box-shadow: 0 8px 24px rgba(20, 36, 58, .12); }
+.modal { animation: pop .25s cubic-bezier(.2, .9, .3, 1.2); }
+.next-bar, .page-hint { animation: rise .3s ease-out both; }
+.ring-arc { animation: ringIn .9s ease-out; transition: stroke-dasharray .6s ease; }
+.bar > div, .bar-mini, .progress > div { transform-origin: left; animation: grow .7s ease-out both; transition: width .5s ease; }
+.btn { transition: background .15s, box-shadow .15s, transform .1s, border-color .15s; }
+.btn:active:not(:disabled) { transform: scale(.97); }
+.opt { transition: border-color .15s, background .15s, transform .12s; }
+.opt:hover { transform: translateX(2px); }
+.mm-node { animation: rise .4s ease-out both; }
+.mm-node rect { transition: filter .15s; }
+.mm-node:hover rect { filter: brightness(1.06); }
+.ask-fab { transition: transform .18s, box-shadow .18s; }
+.ask-fab:hover { transform: translateY(-2px) scale(1.03); }
+.settings-body > * { animation: rise .25s ease-out; }
+.ext-body { animation: rise .22s ease-out; }
+.save-bar { animation: rise .25s ease-out; }
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after { animation-duration: .01ms !important; animation-iteration-count: 1 !important; transition-duration: .01ms !important; }
+}
+.ask-fab-label { max-width: 60px; overflow: hidden; white-space: nowrap; transition: max-width .25s, opacity .2s; }
+.ask-fab { transition: transform .18s, box-shadow .18s, padding .25s, gap .25s; }
+.ask-fab.mini { padding: 8px; gap: 0; }
+.ask-fab.mini .ask-fab-label { max-width: 0; opacity: 0; }
+.ask-fab.mini:hover { padding: 12px 20px 12px 12px; gap: 8px; }
+.ask-fab.mini:hover .ask-fab-label { max-width: 60px; opacity: 1; }
+.shortcuts .sc-title { font-size: 12px; color: var(--muted); margin-bottom: 10px; }
+.shortcuts .sc-sep { height: 1px; background: var(--line); margin: 12px 0; }
+.shortcuts b { font-size: 14px; }
+input[type='range'] { accent-color: var(--brand2); }

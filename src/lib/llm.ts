@@ -120,6 +120,8 @@ export async function chat(settings: Settings, messages: ChatMessage[], opt: Cal
       msg = j.error?.message || j.message || msg;
     } catch { /* 保留原文 */ }
     if (res.status === 401) msg = 'API Key 无效或已过期（401）：' + msg;
+    if (res.status === 402) msg = '账户余额不足（402），到服务商官网充值后再试：' + msg;
+    if (res.status === 404) msg = '接口地址或模型名不对（404），到「设置 → AI 模型 → 高级」检查：' + msg;
     if (res.status === 429) msg = '请求太频繁或额度不足（429）：' + msg;
     throw new LLMError(`模型接口返回错误 ${res.status}：${msg}`);
   }
