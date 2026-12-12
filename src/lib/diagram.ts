@@ -192,6 +192,16 @@ export function compareHtml(spec: Extract<DiagramSpec, { type: 'compare' }>): st
   return `<table class="compare">${head}${body}</table>`;
 }
 
+// steps 不走 Mermaid：纵向流程图在宽屏里会被压成一条细窄长条（实测 240×778），
+// 分步说明本来就是「编号 + 标题 + 说明」的列表语义，直接用 HTML 渲染，宽度自适应。
+export function stepsHtml(spec: Extract<DiagramSpec, { type: 'steps' }>): string {
+  const esc = (s: unknown) => String(s ?? '').replace(/[&<>"]/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' })[c]!);
+  const items = (spec.steps || [])
+    .map((s, i) => `<li><span class="n">${i + 1}</span><div><b>${esc(s.title)}</b>${s.detail ? `<p>${esc(s.detail)}</p>` : ''}</div></li>`)
+    .join('');
+  return `<ol class="dsteps">${items}</ol>`;
+}
+
 const TYPES = ['flow', 'steps', 'tree', 'graph', 'state', 'sequence', 'timeline', 'compare', 'chart'];
 
 /** 去掉 ,} ,] 这类尾逗号，但绝不改动字符串字面量内部 */

@@ -59,6 +59,8 @@ export interface Lesson {
   checks: Question[];
   createdAt: number;
   passed?: boolean;
+  /** 讲义结构版本：低于当前 LESSON_VER 的缓存会被重新生成（图解排版升级时 +1） */
+  ver?: number;
 }
 
 export interface Material {

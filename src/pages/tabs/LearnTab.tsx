@@ -10,10 +10,14 @@ import { errMsg, masteryLabel } from '../../lib/util';
 import Markdown from '../../components/Markdown';
 import QuizSession from '../../components/QuizSession';
 
+/** 讲义结构版本：图解排版改成横向、步骤改卡片后升到 2，旧缓存自动重生成 */
+const LESSON_VER = 2;
+
 export default function LearnTab({ course, chunks, arg, go }: TabProps) {
   const fallback = nextToLearn(course.points, course.plan) || course.points[0];
   const point = course.points.find((p) => p.id === arg) || fallback;
-  const lesson = point ? course.lessons[point.id] : undefined;
+  const cached = point ? course.lessons[point.id] : undefined;
+  const lesson = cached && (cached.ver ?? 1) >= LESSON_VER ? cached : undefined;
   const [busy, setBusy] = useState('');
   const [err, setErr] = useState('');
   const [checks, setChecks] = useState<Question[] | null>(null);
@@ -34,7 +38,7 @@ export default function LearnTab({ course, chunks, arg, go }: TabProps) {
       const content = await genLesson(getSettings(), course, snapshot, chunks);
       await updateCourse(course.id, (c) => ({
         ...c,
-        lessons: { ...c.lessons, [pid]: { pointId: pid, content, checks: [], createdAt: Date.now() } },
+        lessons: { ...c.lessons, [pid]: { pointId: pid, content, checks: [], createdAt: Date.now(), ver: LESSON_VER } },
         points: c.points.map((p) => (p.id === pid ? { ...p, lastStudied: Date.now() } : p)),
       }));
     } catch (e) {
@@ -53,7 +57,7 @@ export default function LearnTab({ course, chunks, arg, go }: TabProps) {
     setChecks(null);
     setOutcome(null);
     setErr('');
-    if (point && !course.lessons[point.id] && autoTried.current !== point.id) {
+    if (point && !lesson && autoTried.current !== point.id) {
       autoTried.current = point.id;
       void makeLesson();
     }
