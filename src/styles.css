@@ -772,3 +772,25 @@ mark.hl { background: var(--bg-fff3b0); padding: 0 2px; border-radius: 3px; }
 .shortcuts .sc-sep { height: 1px; background: var(--line); margin: 12px 0; }
 .shortcuts b { font-size: 14px; }
 input[type='range'] { accent-color: var(--brand2); }
+
+/* ===== 资料与设置：单列分组 ===== */
+.manage { max-width: 880px; margin: 0 auto; }
+.manage .card { margin-bottom: 14px; }
+.manage h2 { margin: 0 0 4px; }
+.m-grid { display: grid; grid-template-columns: 1fr; gap: 0 16px; }
+.m-head { display: flex; align-items: flex-start; gap: 16px; }
+.m-head p { margin: 4px 0 0; }
+.m-files { margin: 12px 0 4px; padding: 0; list-style: none; border: 1px solid var(--line); border-radius: 10px; }
+.m-files li { display: flex; align-items: center; gap: 12px; padding: 9px 12px; border-bottom: 1px solid var(--line); }
+.m-files li:last-child { border-bottom: 0; }
+.m-empty { margin: 12px 0 4px; padding: 16px; border: 1.5px dashed var(--line); border-radius: 10px; color: var(--muted); font-size: 13px; text-align: center; }
+.mrow { display: flex; align-items: center; gap: 16px; padding: 14px 0; border-top: 1px solid var(--line); }
+.manage h2 + .mrow { margin-top: 10px; }
+.mrow b { display: block; font-size: 14px; }
+.mrow small { display: block; font-size: 12px; color: var(--muted); margin-top: 3px; line-height: 1.55; }
+.mrow > .row, .mrow > .btn { flex: none; }
+.mrow .row { gap: 8px; }
+.m-danger { border-color: var(--bd-f3c4c0, #f3c4c0); }
+.m-danger .mrow { border-top: 0; padding: 0; }
+.m-danger b { color: var(--bad); }
+@media (max-width: 640px) { .mrow, .m-head { flex-direction: column; align-items: stretch; } }

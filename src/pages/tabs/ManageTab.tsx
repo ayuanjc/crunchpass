@@ -278,139 +278,185 @@ export default function ManageTab({ course, chunks, setChunks, chunksReady }: Ta
     }
   };
 
+  const saveFile = (text: string, filename: string, type: string) => {
+    const a = document.createElement('a');
+    a.href = URL.createObjectURL(new Blob([text], { type }));
+    a.download = filename;
+    a.click();
+    setTimeout(() => URL.revokeObjectURL(a.href), 2000);
+  };
+  const infoDirty = name.trim() !== course.name || desc !== course.description;
+
   return (
-    <div className="cols">
+    <div className="manage">
       <section className="card">
-        <h2>课程资料</h2>
-        {!course.materials.length && <p className="muted">还没有上传资料。上传课件、提纲或往年题后，讲解和出题会以资料为准，并标注出处。</p>}
-        <ul className="files">
-          {course.materials.map((m) => (
-            <li key={m.id}>
-              {m.name} <span className="muted small">{(m.chars / 1000).toFixed(1)} 千字</span>
-              <button className="link danger" onClick={() => removeMaterial(m.id)}>移除</button>
-            </li>
-          ))}
-        </ul>
-        <label className="btn">
-          ＋ 添加资料
-          <input
-            type="file"
-            multiple
-            accept={ACCEPT}
-            hidden
-            onChange={(e) => {
-              const fs = Array.from(e.target.files || []);
-              e.target.value = ''; // 不清空就选不到同一个文件第二次
-              void addFiles(fs);
-            }}
-          />
-        </label>
-        <p className="muted small">共 {chunks.length} 个检索片段。添加资料后，如果想让考点清单也按新资料调整，点下面的「重新梳理考点」。</p>
-        {busy && <div className="working"><span className="spinner" />{busy}</div>}
-        {err && <div className="alert">{err}</div>}
+        <h2>课程信息</h2>
+        <div className="m-grid">
+          <div>
+            <label>课程名称</label>
+            <input value={name} onChange={(e) => setName(e.target.value)} />
+          </div>
+          <div className="m-span">
+            <label>考试范围 / 重点说明</label>
+            <textarea rows={3} value={desc} onChange={(e) => setDesc(e.target.value)} placeholder="例如：考第 1～8 章，题型有选择、填空、算法设计" />
+          </div>
+        </div>
+        {infoDirty && (
+          <div className="row end">
+            <button className="btn ghost" onClick={() => { setName(course.name); setDesc(course.description); }}>放弃</button>
+            <button className="btn primary" onClick={() => updateCourse(course.id, (c) => ({ ...c, name: name.trim() || c.name, description: desc }))}>保存</button>
+          </div>
+        )}
       </section>
 
       <section className="card">
-        <h2>课程信息</h2>
-        <label>课程名称</label>
-        <input value={name} onChange={(e) => setName(e.target.value)} />
-        <label>考试范围 / 重点说明</label>
-        <textarea rows={4} value={desc} onChange={(e) => setDesc(e.target.value)} />
-        <div className="row end">
-          <button className="btn primary" onClick={() => updateCourse(course.id, (c) => ({ ...c, name: name.trim() || c.name, description: desc }))}>保存</button>
-        </div>
-        <hr />
-        <div className="row wrap">
-          <button className="btn" onClick={reOutline} disabled={!!busy}>重新梳理考点</button>
-          <button className="btn" onClick={() => exportCourse(course)}>导出课程备份</button>
-          <button
-            className="btn"
-            onClick={() => {
-              const a = document.createElement('a');
-              a.href = URL.createObjectURL(new Blob([logToCsv(course)], { type: 'text/csv;charset=utf-8' }));
-              a.download = `${course.name}-学习记录.csv`;
-              a.click();
-              setTimeout(() => URL.revokeObjectURL(a.href), 2000);
-            }}
-          >
-            导出学习记录
-          </button>
-          <button className="btn danger" onClick={async () => { if (confirm(`删除课程「${course.name}」及其全部数据？此操作无法撤销。`)) { await deleteCourse(course.id); navigate('/'); } }}>删除课程</button>
-        </div>
-        <hr />
-        <b>考点表（人工校对用）</b>
-        <p className="muted small">导出成 CSV，用 Excel 校对章节、占分、学习分钟和前置依赖后再导回来。导回时同名考点的掌握度会保留；复习计划需要重新生成。</p>
-        <p className="muted small">「导出学习记录」会把这门课每一次作答（时间、考点、题型、对错、得分）导出成 CSV，可用于实验统计和材料举证，不含任何身份信息。</p>
-        <div className="row wrap">
-          <button
-            className="btn"
-            onClick={() => {
-              const a = document.createElement('a');
-              a.href = URL.createObjectURL(new Blob([pointsToCsv(course.points)], { type: 'text/csv;charset=utf-8' }));
-              a.download = `${course.name}-考点表.csv`;
-              a.click();
-            }}
-          >
-            导出考点表
-          </button>
-          <label className="btn">
-            导入校对后的考点表
+        <div className="m-head">
+          <div className="grow">
+            <h2>课程资料</h2>
+            <p className="muted small">上传课件、提纲或往年题后，讲解和出题会以资料为准，并标注出处。当前共 {course.materials.length} 份、{chunks.length} 个检索片段。</p>
+          </div>
+          <label className="btn primary">
+            ＋ 添加资料
             <input
               type="file"
-              accept=".csv,.txt"
+              multiple
+              accept={ACCEPT}
               hidden
-              onChange={async (e) => {
-                const f = e.target.files?.[0];
-                if (!f) return;
-                setErr('');
-                try {
-                  const points = pointsFromCsv(await f.text(), course.points);
-                  if (!confirm(`读到 ${points.length} 个考点，替换当前的 ${course.points.length} 个？`)) return;
-                  await updateCourse(course.id, (c) => ({ ...c, points, plan: undefined }));
-                } catch (er) {
-                  setErr('考点表导入失败：' + errMsg(er));
-                }
-                e.target.value = '';
+              onChange={(e) => {
+                const fs = Array.from(e.target.files || []);
+                e.target.value = ''; // 不清空就选不到同一个文件第二次
+                void addFiles(fs);
               }}
             />
           </label>
         </div>
-        <p className="muted small">课程备份是一个 .json 文件，可以在另一台电脑或网页版里「导入课程备份」，也可以发给同学共享考点和题目。</p>
+        {course.materials.length > 0 ? (
+          <ul className="files m-files">
+            {course.materials.map((m) => (
+              <li key={m.id}>
+                <span className="grow">{m.name}</span>
+                <span className="muted small">{(m.chars / 1000).toFixed(1)} 千字</span>
+                <button className="link danger" onClick={() => removeMaterial(m.id)}>移除</button>
+              </li>
+            ))}
+          </ul>
+        ) : (
+          <div className="m-empty">还没有资料。支持 PDF、Word(.docx)、Markdown、TXT，只在本机解析。</div>
+        )}
+        {busy && <div className="working"><span className="spinner" />{busy}</div>}
+        {err && <div className="alert">{err}</div>}
+        <div className="mrow">
+          <div className="grow">
+            <b>重新梳理考点</b>
+            <small>加了新资料后，让 AI 按全部资料重新整理考点清单。</small>
+          </div>
+          <button className="btn" onClick={reOutline} disabled={!!busy}>重新梳理</button>
+        </div>
+        <div className="mrow">
+          <div className="grow">
+            <b>考点表（人工校对）</b>
+            <small>导出成 CSV，用 Excel 改章节、占分、学习分钟和前置依赖后再导回。同名考点的掌握度会保留，复习计划需要重新生成。</small>
+          </div>
+          <div className="row">
+            <button className="btn" onClick={() => saveFile(pointsToCsv(course.points), `${course.name}-考点表.csv`, 'text/csv;charset=utf-8')}>导出</button>
+            <label className="btn">
+              导入
+              <input
+                type="file"
+                accept=".csv,.txt"
+                hidden
+                onChange={async (e) => {
+                  const f = e.target.files?.[0];
+                  if (!f) return;
+                  setErr('');
+                  try {
+                    const points = pointsFromCsv(await f.text(), course.points);
+                    if (!confirm(`读到 ${points.length} 个考点，替换当前的 ${course.points.length} 个？`)) return;
+                    await updateCourse(course.id, (c) => ({ ...c, points, plan: undefined }));
+                  } catch (er) {
+                    setErr('考点表导入失败：' + errMsg(er));
+                  }
+                  e.target.value = '';
+                }}
+              />
+            </label>
+          </div>
+        </div>
       </section>
 
-      <section className="card" style={{ gridColumn: '1 / -1' }}>
-        <h2>共享资料</h2>
-        {!getSettings().shareEnabled ? (
-          <p className="muted small">
-            还没有开启共享。到「设置 → 共享资料」打开开关、填上服务地址，就能把本课程的资料发布出去，也能看到同学共享的资料。
-            共享是单向的：你发布别人才能引用。
-          </p>
-        ) : (
-          <>
+      <section className="card">
+        <h2>备份与导出</h2>
+        <div className="mrow">
+          <div className="grow">
+            <b>课程备份</b>
+            <small>一个 .json 文件，可在另一台电脑或网页版「导入课程备份」，也可以发给同学共享考点和题目。</small>
+          </div>
+          <button className="btn" onClick={() => exportCourse(course)}>导出备份</button>
+        </div>
+        <div className="mrow">
+          <div className="grow">
+            <b>学习记录</b>
+            <small>每一次作答（时间、考点、题型、对错、得分）导出成 CSV，可用于统计，不含身份信息。</small>
+          </div>
+          <button className="btn" onClick={() => saveFile(logToCsv(course), `${course.name}-学习记录.csv`, 'text/csv;charset=utf-8')}>导出 CSV</button>
+        </div>
+        <div className="mrow">
+          <div className="grow">
+            <b>笔记（{(course.notes || []).length} 条）</b>
+            <small>笔记在学习页写：选中讲义里的一段话就能批注。这里导出成 Obsidian 能直接打开的 Markdown，也能把带批注的 Markdown 导回来。</small>
+          </div>
+          <div className="row wrap">
+            <button className="btn" onClick={exportMd}>导出单文件</button>
+            <button className="btn" onClick={exportFiles}>每个考点一个</button>
+            <label className="btn">
+              导入
+              <input
+                type="file"
+                accept=".md,.markdown,.txt"
+                multiple
+                hidden
+                onChange={(e) => {
+                  const fs = Array.from(e.target.files || []);
+                  e.target.value = '';
+                  if (fs.length) void importNotes(fs);
+                }}
+              />
+            </label>
+            {getSettings().remeEnabled && <button className="btn" onClick={pushReme}>写入 ReMe</button>}
+          </div>
+        </div>
+        {noteMsg && <div className={noteMsg.ok ? 'ok' : 'alert'}>{noteMsg.text}</div>}
+      </section>
+
+      <section className="card">
+        <div className="m-head">
+          <div className="grow">
+            <h2>共享资料</h2>
             <p className="muted small">
-              发布时会带上资料原文和检索片段，课程名会算成一个指纹用来分组（同名课程的人自动归到一起），
-              不会上传笔记、答题记录和掌握度。
+              {getSettings().shareEnabled
+                ? '发布时带上资料原文和检索片段，同名课程的人自动归到一起；不会上传笔记、答题记录和掌握度。'
+                : '还没开启共享。到「设置 → 共享资料」打开开关、填上服务地址，就能发布本课程资料，也能引用同学共享的资料。'}
             </p>
-            <ul className="files">
-              {course.materials.map((m) => (
-                <li key={m.id}>
-                  {m.name}
-                  <button className="link" disabled={!!busyShare} onClick={() => publish(m)}>发布到共享服务</button>
-                </li>
-              ))}
-              {!course.materials.length && <li className="muted">还没有本地资料，先在上面的「课程资料」里添加文件。</li>}
-            </ul>
-          </>
-        )}
-        <div className="row wrap">
+          </div>
           <button className="btn" onClick={loadShared} disabled={!!busyShare}>{busyShare === 'list' ? '读取中…' : '看同学共享的资料'}</button>
         </div>
+        {getSettings().shareEnabled && (
+          <ul className="files m-files">
+            {course.materials.map((m) => (
+              <li key={m.id}>
+                <span className="grow">{m.name}</span>
+                <button className="link" disabled={!!busyShare} onClick={() => publish(m)}>发布到共享服务</button>
+              </li>
+            ))}
+            {!course.materials.length && <li className="muted">还没有本地资料，先在上面的「课程资料」里添加文件。</li>}
+          </ul>
+        )}
         {shareErr && <div className="alert">{shareErr}</div>}
         {shared.length > 0 && (
-          <ul className="files">
+          <ul className="files m-files">
             {shared.map((it) => (
               <li key={it.id}>
-                {it.name} <span className="muted small">{it.chunks} 段 · {it.owner} · {new Date(it.createdAt).toLocaleDateString()}</span>
+                <span className="grow">{it.name} <span className="muted small">{it.chunks} 段 · {it.owner} · {new Date(it.createdAt).toLocaleDateString()}</span></span>
                 {it.imported || (course.sharedFrom || []).includes(it.id) ? (
                   <span className="muted small">已引用</span>
                 ) : (
@@ -423,36 +469,14 @@ export default function ManageTab({ course, chunks, setChunks, chunksReady }: Ta
         {sharedLoaded && !shared.length && <p className="muted small">这门课还没有人共享资料，你可以做第一个。</p>}
       </section>
 
-      <section className="card" style={{ gridColumn: '1 / -1' }}>
-        <h2>笔记与导出</h2>
-        <p className="muted small">
-          笔记写在学习页：选中讲义里的一段话就能加批注，高亮会跟着讲义一起显示，右侧能看到这门课的所有笔记。
-          这里可以把笔记导出成 Obsidian 直接打开的 Markdown，也能把带批注的 Markdown 导回来。
-        </p>
-        <div className="row wrap">
-          <button className="btn" onClick={exportMd}>导出为 Markdown（单文件）</button>
-          <button className="btn" onClick={exportFiles}>每个考点一个 md</button>
-          <button className="btn" onClick={pushReme} disabled={!getSettings().remeEnabled}>把笔记写入 ReMe</button>
-          <label className="btn ghost">
-            导入 Markdown 笔记
-            <input
-              type="file"
-              accept=".md,.markdown,.txt"
-              multiple
-              hidden
-              onChange={(e) => {
-                const fs = Array.from(e.target.files || []);
-                e.target.value = '';
-                if (fs.length) void importNotes(fs);
-              }}
-            />
-          </label>
+      <section className="card m-danger">
+        <div className="mrow">
+          <div className="grow">
+            <b>删除这门课程</b>
+            <small>课程、资料、笔记和答题记录全部删除，无法撤销。需要的话先导出备份。</small>
+          </div>
+          <button className="btn danger" onClick={async () => { if (confirm(`删除课程「${course.name}」及其全部数据？此操作无法撤销。`)) { await deleteCourse(course.id); navigate('/'); } }}>删除课程</button>
         </div>
-        <p className="muted small">
-          当前共 {(course.notes || []).length} 条笔记。批注格式：Callout（{">"} [!note] 内容）或 ==高亮==，
-          用 ## 考点名 分节时会把批注挂到对应考点，否则挂到第一个考点。
-        </p>
-        {noteMsg && <div className={noteMsg.ok ? 'ok' : 'alert'}>{noteMsg.text}</div>}
       </section>
     </div>
   );
