@@ -1,7 +1,7 @@
 import { useEffect, useRef, useState } from 'react';
 import type { TabProps } from '../Course';
 import type { AnswerRecord, Course, KnowledgePoint, QType, Question } from '../../lib/types';
-import { genQuestions } from '../../lib/ai';
+import { genQuestions, verifyQuestions } from '../../lib/ai';
 import { addWrong, appendLog, applyResults, buildPlan, chapterStats, markPlanDone } from '../../lib/engine';
 import PageHint from '../../components/PageHint';
 import { getSettings, updateCourse } from '../../lib/store';
@@ -29,10 +29,26 @@ const LEVELS: ('basic' | 'exam' | 'hard')[] = ['basic', 'exam', 'exam', 'basic',
 export async function genBatched(points: KnowledgePoint[], perPoint: number, types: QType[], chunks: TabProps['chunks'], purpose: string, style?: Question[], diag = false) {
   const groups: KnowledgePoint[][] = [];
   for (let i = 0; i < points.length; i += 6) groups.push(points.slice(i, i + 6));
-  const res = await Promise.all(
-    groups.map((g, gi) => genQuestions(getSettings(), g.map((p, i) => ({ point: p, count: perPoint, types, level: diag ? LEVELS[(gi * 6 + i) % LEVELS.length] : undefined })), chunks, purpose, style))
-  );
-  return res.flat();
+  const specOf = (g: KnowledgePoint[], gi: number) => g.map((p, i) => ({ point: p, count: perPoint, types, level: diag ? LEVELS[(gi * 6 + i) % LEVELS.length] : undefined }));
+  const res = await Promise.all(groups.map((g, gi) => genQuestions(getSettings(), specOf(g, gi), chunks, purpose, style)));
+  // 答案自校验：独立重解对不上的题，按考点重出一次；重出的仍对不上就保留并标「答案存疑」
+  let qs = await verifyQuestions(getSettings(), res.flat());
+  const bad = qs.filter((q) => q.flagged);
+  if (bad.length) {
+    try {
+      const pts = bad.map((q) => points.find((p) => p.id === q.pointId)).filter((p): p is KnowledgePoint => !!p);
+      const redo = (await verifyQuestions(getSettings(), await genQuestions(getSettings(), pts.map((p) => ({ point: p, count: 1, types, level: diag ? ('exam' as const) : undefined })), chunks, purpose + '（替换题：答案必须唯一且无争议，计算题先算准再出）', style))).filter((q) => !q.flagged);
+      const used = new Set<string>();
+      qs = qs.map((q) => {
+        if (!q.flagged) return q;
+        const rep = redo.find((x) => x.pointId === q.pointId && !used.has(x.id));
+        if (!rep) return q;
+        used.add(rep.id);
+        return rep;
+      });
+    } catch { /* 重出失败就保留原题和存疑标记 */ }
+  }
+  return qs;
 }
 
 export default function TestTab({ course, chunks, arg, go }: TabProps) {

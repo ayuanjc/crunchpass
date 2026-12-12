@@ -53,11 +53,13 @@ export default function QuizSession({ questions, points, onDone, doneLabel = '�
     setFlagged((x) => (x.includes(q.id) ? x : [...x, q.id]));
   };
 
+  // 用户报错的题、自校验判为「答案存疑」的题，都不计分、不写掌握度
+  const doubtful = (id: string) => flagged.includes(id) || !!questions.find((x) => x.id === id)?.flagged;
   const finish = () => {
-    onDone(records.map((r) => (flagged.includes(r.questionId) ? { ...r, ungraded: true } : r)));
+    onDone(records.map((r) => (doubtful(r.questionId) ? { ...r, ungraded: true } : r)));
   };
 
-  const correct = records.filter((r) => r.correct && !flagged.includes(r.questionId)).length;
+  const correct = records.filter((r) => r.correct && !doubtful(r.questionId)).length;
 
   return (
     <div className="quiz">

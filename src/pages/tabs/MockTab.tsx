@@ -165,6 +165,8 @@ function PaperView({ paper, course, go }: { paper: MockPaper; course: TabProps['
       // 批改失败的题（ungraded）既不计分、也不进掌握度、也不进错题本
       const graded = records.filter((r) => !r.ungraded);
       const failed = records.length - graded.length;
+      // 「答案存疑」的题照常算卷面分，但不写掌握度、不进错题本（与题目上的提示一致）
+      const trusted = graded.filter((r) => !paper.questions.find((q) => q.id === r.questionId)?.flagged);
       if (warning || failed) setErr([warning, failed ? `有 ${failed} 道题批改失败，已跳过不计分（满分仍按整卷计算）。` : ''].filter(Boolean).join(' '));
       const full = paper.questions.reduce((s, q) => s + (q.score || 0), 0);
       const total = Math.round(graded.reduce((s, r) => s + r.gained * (paper.questions.find((q) => q.id === r.questionId)?.score || 0), 0) * 10) / 10;
@@ -181,10 +183,10 @@ function PaperView({ paper, course, go }: { paper: MockPaper; course: TabProps['
         comment = await genPaperComment(getSettings(), course, `总分 ${total}/${full}\n${summary}`);
       } catch { /* 点评失败不影响成绩 */ }
       await updateCourse(course.id, (c) => {
-        let next: Course = { ...c, points: applyResults(c.points, paper.questions, graded, 0.8), masteryAt: Date.now() };
+        let next: Course = { ...c, points: applyResults(c.points, paper.questions, trusted, 0.8), masteryAt: Date.now() };
         next = appendLog(next, `模拟卷·${paper.title}`, paper.questions, records);
         next = markPlanDone(next, (t) => t.kind === 'mock', true);
-        next = addWrong(next, paper.questions, graded, paper.title);
+        next = addWrong(next, paper.questions, trusted, paper.title);
         next.papers = next.papers.map((p) => (p.id === paper.id ? { ...p, answers, result: { total, full, records, finishedAt: Date.now(), comment } } : p));
         return next;
       });
