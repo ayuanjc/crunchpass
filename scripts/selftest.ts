@@ -3,6 +3,7 @@ import { OUTLINE, mockRespond } from '../src/lib/mock';
 import { bktPosterior } from '../src/lib/engine';
 import { groupOfChapter, lessonFor, visualFor } from '../src/lib/mockContent';
 import { toMermaid, compareHtml, flowHtml, parseSpec, stepsHtml } from '../src/lib/diagram';
+import { specLines } from '../src/lib/specLine';
 
 const near = (a: number, b: number, eps = 0.02) => Math.abs(a - b) <= eps;
 const rows: string[] = [];
@@ -31,7 +32,8 @@ chk('考点总数', OUTLINE.length === 36, `${OUTLINE.length} 条`);
 // 3) 每个考点都能命中有题库的精标题（而不是 genericQ 的「示例题」）
 let generic = 0;
 for (const [, title] of OUTLINE) {
-  const user = `- pointId=p1｜第1章｜${title}｜2｜[single,judge,fill]｜摘要：摘要`;
+  // 直接用 ai 侧的真实拼法，避免自检与实现各写一份格式（曾因此漏掉一次出题全空）
+  const user = specLines([{ point: { id: 'p1', chapter: '第1章', title, summary: '摘要' } as never, count: 2, types: ['single', 'judge', 'fill'] }]);
   const raw = mockRespond('questions', [{ role: 'user', content: user } as never]);
   const n = (JSON.parse(raw).questions || []).length as number;
   const hasExample = raw.includes('示例题');
@@ -46,7 +48,7 @@ let fakeQ = 0;
 let realQ = 0;
 MIX.forEach((k, i) => {
   const title = OUTLINE[(i * 3) % OUTLINE.length][1];
-  const user = '- pointId=p' + i + '｜第X章｜' + title + '｜' + k + '｜[single,judge,fill]｜摘要：摘要';
+  const user = specLines([{ point: { id: 'p' + i, chapter: '第X章', title, summary: '摘要' } as never, count: k, types: ['single', 'judge', 'fill'] }]);
   const raw = mockRespond('questions', [{ role: 'user', content: user } as never]);
   const qs = (JSON.parse(raw).questions || []) as any[];
   qs.forEach((q) => { if (String(q.stem).includes('示例题')) fakeQ++; else realQ++; });

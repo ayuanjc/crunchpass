@@ -173,19 +173,32 @@ const EXTRA2: Record<string, Bank> = {
   散列表与冲突处理: [{ type: 'single', stem: '用线性探测法解决冲突时，最容易出现的问题是：', options: ['二次聚集', '一次聚集（堆积）', '死循环', '散列函数失效'], answer: '一次聚集（堆积）', explanation: '线性探测遇冲突就顺序往后找空位，连续占用的单元越来越长，不同散列地址的元素争抢同一段空间，形成一次聚集；二次探测可缓解。' }],
   排序算法稳定性比较: [{ type: 'single', stem: '下列排序算法中不稳定的是：', options: ['冒泡排序', '插入排序', '归并排序', '快速排序'], answer: '快速排序', explanation: '快排划分时把元素跨区间交换，相同关键字的相对次序会被打乱；冒泡、插入、归并都是稳定的。' }],
 };
+/** 按「｜」分段解析每行考点规格：不依赖固定文案，提示词改措辞也不会把出题打空 */
+function parseSpecs(user: string): { pointId: string; title: string; n: number; types: string[] }[] {
+  const out: { pointId: string; title: string; n: number; types: string[] }[] = [];
+  for (const line of user.split('\n')) {
+    const t = line.trim().replace(/^-\s*/, '');
+    if (!t.startsWith('pointId=')) continue;
+    const seg = t.split('｜');
+    if (seg.length < 4) continue;
+    const pointId = seg[0].replace(/^pointId=/, '').trim();
+    const title = (seg[2] || '').trim();
+    const n = Number((seg[3].match(/\d+/) || ['0'])[0]);
+    const tSeg = seg.slice(4).find((x) => /\[[^\]]+\]/.test(x)) || '';
+    const types = (tSeg.match(/\[([^\]]+)\]/)?.[1] || '').split(',').map((x) => x.trim()).filter(Boolean);
+    if (!pointId || !title || !n) continue;
+    out.push({ pointId, title, n, types: types.length ? types : ['single', 'judge', 'fill'] });
+  }
+  return out;
+}
 function questions(user: string) {
   const out: object[] = [];
-  // 结构字段前置、摘要放最后：摘要里带括号或冒号也不会再打断解析
-  const re = /pointId=([^｜]+)｜[^｜]*｜([^｜]+)｜(\d+)｜\[([^\]]+)\]/g;
-  let m: RegExpExecArray | null;
-  while ((m = re.exec(user))) {
-    const [, pointId, title, n, typesStr] = m;
-    const types = typesStr.split(',');
-    const pool = [...(BANK[title.trim()] || []), ...(EXTRA[title.trim()] || []), ...(EXTRA2[title.trim()] || [])].filter((q) => types.includes(q.type));
-    for (let i = 0; i < Number(n); i++) {
+  for (const { pointId, title, n, types } of parseSpecs(user)) {
+    const pool = [...(BANK[title] || []), ...(EXTRA[title] || []), ...(EXTRA2[title] || [])].filter((q) => types.includes(q.type));
+    for (let i = 0; i < n; i++) {
       const want = types[i % types.length];
       const idx = pool.findIndex((q) => q.type === want);
-      const q = (idx >= 0 ? pool.splice(idx, 1)[0] : pool.shift()) || genericQ(title.trim(), want, i);
+      const q = (idx >= 0 ? pool.splice(idx, 1)[0] : pool.shift()) || genericQ(title, want, i);
       out.push({ pointId, ...q });
     }
   }

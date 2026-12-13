@@ -5,6 +5,7 @@ import { formatContext, search } from './retrieval';
 import { sampleForOutline } from './materials';
 import { LETTERS, uid } from './util';
 import { DIAGRAM_RULES } from './diagram';
+import { specLines } from './specLine';
 
 /** 合规拦截：不输出分数预测、保过、押题类承诺 */
 export function guardClaims(text: string): string {
@@ -145,9 +146,7 @@ function styleBlock(style?: Question[]) {
 export async function genQuestions(s: Settings, specs: QSpec[], chunks: Chunk[], purpose: string, style?: Question[]): Promise<Question[]> {
   const ctxQuery = specs.map((x) => x.point.title).join(' ');
   const { text: ctx } = ctxBlock(chunks, ctxQuery, 6);
-  const lines = specs
-    .map((x) => `- pointId=${x.point.id}｜${x.point.chapter}｜${x.point.title}｜出 ${x.count} 题｜题型从 [${x.types.join(',')}] 里选${x.count > 1 ? '（尽量不同）' : '一种'}${x.level ? '｜难度=' + x.level : ''}｜摘要：${x.point.summary}`)
-    .join('\n');
+  const lines = specLines(specs);
   const user = `用途：${purpose}
 ${ctx ? '参考资料（出题须与资料一致）：\n' + ctx + '\n' : ''}${styleBlock(style)}
 请按下列要求出题：
