@@ -46,6 +46,11 @@ export default function NewCourse() {
   const pullRoster = async () => {
     if (rosterBusy) return;
     const st = getSettings();
+    if (!st.rosterUrl) {
+      setShowPaste(true);
+      setErr('还没填课表服务地址：到「设置 → 课表服务」填上你自己的服务地址，就能一键读出本人本学期课程。没有服务也行，把课表文字粘进来一样能识别。');
+      return;
+    }
     setRosterBusy(true);
     setErr('');
     try {
@@ -207,11 +212,9 @@ export default function NewCourse() {
             <p className="muted small">从教务系统或课表 App 里把课程列表整段复制进来，一行一门、或者直接贴表格都行。</p>
           </div>
           <div className="row">
-            {settings.rosterUrl && (
-              <button className="btn sm ghost" onClick={pullRoster} disabled={rosterBusy}>
-                {rosterBusy ? '读取中…' : '读取我的课表'}
-              </button>
-            )}
+            <button className="btn sm ghost" onClick={pullRoster} disabled={rosterBusy}>
+              {rosterBusy ? '读取中…' : '读取我的课表'}
+            </button>
             <button className="btn sm ghost" onClick={() => setShowPaste(!showPaste)}>{showPaste ? '收起' : '粘贴课表'}</button>
           </div>
         </div>
