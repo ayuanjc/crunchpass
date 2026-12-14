@@ -54,6 +54,12 @@ export async function loadAll() {
     if (window.cramDesktop) {
       const k = await window.cramDesktop.secretGet('apiKey');
       if (k !== null) s = { ...s, apiKey: k };
+    } else {
+      // 网页版 Key 存在 sessionStorage（不落盘），启动时必须读回来，否则刷新一次就得重填
+      try {
+        const k = sessionStorage.getItem(SETTINGS_KEY + '.key');
+        if (k) s = { ...s, apiKey: k };
+      } catch { /* 忽略 */ }
     }
     settingsStore.set(s);
   } catch {

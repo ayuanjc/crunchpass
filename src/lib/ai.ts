@@ -293,6 +293,9 @@ ${list}
     checkable.forEach((q, i) => {
       const item = (r.answers || []).find((a) => Number(a.i) === i);
       const got = item?.answer;
+      // 解析里自己写出「正确答案是 X / 故选 X」却与 answer 不一致：自相矛盾，直接标存疑
+      const claim = String(q.explanation || '').match(/(?:正确答案|答案为|答案应?选|应选|故选)\s*[是为：:]?\s*([A-H])(?![A-Za-z])/);
+      if (claim && claim[1] !== q.answer) return flagged.add(q.id);
       if (got === undefined) return;
       // 选项真值互斥：单选必须恰有一个选项为真，且与参考答案一致
       if (item?.truths && q.options && item.truths.length === q.options.length) {
