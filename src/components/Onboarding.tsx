@@ -1,4 +1,4 @@
-// 首次打开时的新手引导（3 页），之后可以在「使用文档」里重新打开
+// 首次打开时的新手引导（4 页），之后可以在「使用文档」里重新打开
 import { useState } from 'react';
 import { navigate } from '../App';
 import { createDemoCourse } from '../lib/demoCourse';
@@ -40,7 +40,7 @@ export default function Onboarding({ onClose }: { onClose: () => void }) {
       <div className="modal onboarding">
         <button className="x" onClick={done} title="跳过">×</button>
         <div className="dots">
-          {[0, 1, 2].map((i) => <span key={i} className={i === page ? 'on' : ''} />)}
+          {[0, 1, 2, 3].map((i) => <span key={i} className={i === page ? 'on' : ''} />)}
         </div>
 
         {page === 0 && (
@@ -88,6 +88,19 @@ export default function Onboarding({ onClose }: { onClose: () => void }) {
 
         {page === 2 && (
           <>
+            <h2>如何填入 API Key（以 DeepSeek 为例）</h2>
+            <ol className="ob-flow">
+              <li><b>1</b><div><strong>打开「API 开放平台」</strong><span>DeepSeek 官网首页点「API 开放平台」，注册并登录（不是点「开始对话」）。</span></div></li>
+              <li><b>2</b><div><strong>先充值，再创建 Key</strong><span>左侧「API keys」→ 右上角「创建 API key」；没有余额先去「充值」充几块钱。</span></div></li>
+              <li><b>3</b><div><strong>复制 Key（只显示一次）</strong><span>创建成功后点弹窗里的「复制」，得到一串 sk- 开头的字符；关掉弹窗就再也看不到。</span></div></li>
+              <li><b>4</b><div><strong>回到知舍 AI 填 Key</strong><span>右上角「设置」→「AI 模型」→ 服务商选 DeepSeek → 粘贴 Key → 点「测试连接并保存」。</span></div></li>
+            </ol>
+            <p className="muted small">没有 Key 也能先用「体验示例课程」把全流程走一遍（演示模式不联网、不消耗额度）。桌面版用系统加密保存 Key；网页版只存在当前标签页的会话里。</p>
+          </>
+        )}
+
+        {page === 3 && (
+          <>
             <h2>三个小技巧</h2>
             <ul className="ob-tips">
               <li><span className="ask-fab-icon">?</span><div><b>随时问 AI</b>：课程页右下角的「问 AI」按钮。先选中页面上看不懂的文字再点，会自动带上这段话。</div></li>
@@ -101,7 +114,13 @@ export default function Onboarding({ onClose }: { onClose: () => void }) {
         {err && <div className="alert">{err}</div>}
         <div className="row between ob-actions">
           {page > 0 ? <button className="btn ghost" onClick={() => setPage(page - 1)}>上一步</button> : <span />}
-          {page < 2 ? (
+          {page === 2 ? (
+            <div className="row">
+              <button className="btn" onClick={demo} disabled={busy}>{busy ? '正在准备…' : '先体验示例课程'}</button>
+              <button className="btn" onClick={() => setPage(3)}>下一步</button>
+              <button className="btn primary" onClick={() => { done(); navigate('/settings/model'); }}>去填 API Key</button>
+            </div>
+          ) : page < 2 ? (
             <button className="btn primary" onClick={() => setPage(page + 1)}>下一步</button>
           ) : (
             <div className="row">

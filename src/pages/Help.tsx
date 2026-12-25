@@ -26,6 +26,7 @@ function Simple() {
           <li>粘贴到 API Key 一栏，点「测试连接并保存」，看到"连接成功"就好了。</li>
           <li>回首页点「新建突击课程」，选课程、填考试日期，可以导入课件。</li>
         </ol>
+        <p className="muted small">不会操作？点页面底部「重新看新手引导」，第 3 页有「如何填入 API Key」的分步说明；GitHub README 里还有带截图的图文教程。</p>
       </section>
 
       <section className="card">
