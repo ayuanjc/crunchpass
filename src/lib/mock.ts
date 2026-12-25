@@ -1,6 +1,9 @@
 // 演示模式：不调用任何接口，返回内置的「数据结构」示例内容，便于路演展示和离线体验
 import type { ChatMessage } from './llm';
+import type { KnowledgePoint, MockPaper, QType, Question } from './types';
+import type { PaperConfig } from './engine';
 import { lessonFor, visualFor } from './mockContent';
+import { uid } from './util';
 
 // 演示模式是否把最后一题标成「答案存疑」：路演用 false，想演示自校验功能时改 true
 const DEMO_FLAG_ONE = false;
@@ -149,15 +152,15 @@ const EXTRA: Record<string, Bank> = {
   排序算法的选择: [{ type: 'judge', stem: '只要求找出前 k 个最小元素时，用堆排序比把全部元素排好序更高效。', answer: '对', explanation: '建含 k 个元素的大根堆扫一遍即可得前 k 小，时间 O(n log k)，不必付出 O(n log n) 的全排序代价。' }],
 };
 function genericQ(title: string, type: string, k: number) {
-  if (type === 'judge') return { type, stem: `「${title}」是本课程的重点内容，考试中常结合具体例子考查。`, answer: '对', explanation: '演示模式下的示例题。接入真实模型后会根据资料生成具体题目。' };
-  if (type === 'fill') return { type, stem: `关于「${title}」，填写其核心结论：____。`, answer: '（见讲义「核心内容」）', explanation: '演示模式下的示例题。' };
+  if (type === 'judge') return { type, stem: `「${title}」是本课程的重点内容，考试中常结合具体例子考查。`, answer: '对', explanation: '演示模式下的通用题。接入真实模型后会根据资料生成具体题目。' };
+  if (type === 'fill') return { type, stem: `关于「${title}」，填写其核心结论：____。`, answer: '（见讲义「核心内容」）', explanation: '演示模式下的通用题。' };
   if (type === 'short') return { type, stem: `请简述「${title}」的核心思想，并举一个例子说明。`, answer: `${title}的定义、关键步骤及一个具体例子。`, explanation: '答出定义、步骤、例子三个要点即可。' };
   return {
     type: type === 'multi' ? 'multi' : 'single',
-    stem: `关于「${title}」，下列说法最准确的是（示例题 ${k + 1}）：`,
+    stem: `关于「${title}」，下列说法最准确的是：`,
     options: [`${title}只在理论中出现，考试不考`, `掌握${title}的关键是理解原理并会手工模拟`, `${title}与其他章节没有联系`, `${title}只需要死记结论`],
     answer: 'B',
-    explanation: '演示模式下的示例题。接入真实模型后会根据你的资料出题。',
+    explanation: '演示模式下的通用题。接入真实模型后会根据你的资料出题。',
   };
 }
 
@@ -172,6 +175,30 @@ const EXTRA2: Record<string, Bank> = {
   二分查找: [{ type: 'judge', stem: '二分查找要求待查表必须采用顺序存储且按关键字有序。', answer: '对', explanation: '二分要靠下标随机定位中间元素，链表无法 O(1) 取中点；同时必须有序才能用比较结果排除一半区间。' }],
   散列表与冲突处理: [{ type: 'single', stem: '用线性探测法解决冲突时，最容易出现的问题是：', options: ['二次聚集', '一次聚集（堆积）', '死循环', '散列函数失效'], answer: '一次聚集（堆积）', explanation: '线性探测遇冲突就顺序往后找空位，连续占用的单元越来越长，不同散列地址的元素争抢同一段空间，形成一次聚集；二次探测可缓解。' }],
   排序算法稳定性比较: [{ type: 'single', stem: '下列排序算法中不稳定的是：', options: ['冒泡排序', '插入排序', '归并排序', '快速排序'], answer: '快速排序', explanation: '快排划分时把元素跨区间交换，相同关键字的相对次序会被打乱；冒泡、插入、归并都是稳定的。' }],
+};
+// 演示卷专用题：多选两道、简答三道、四个无单选考点各补一道单选，保证完整期末卷五段都有真题、不出占位题
+const PAPER: Record<string, Bank> = {
+  '哈夫曼树与哈夫曼编码': [
+    { type: 'multi', stem: '关于哈夫曼树与哈夫曼编码，下列说法正确的有：', options: ['哈夫曼树的带权路径长度最小', '哈夫曼树中不存在度为 1 的结点', '字符出现频率越高，其哈夫曼编码越短', '同一组权值构造出的哈夫曼编码唯一'], answer: 'ABC', explanation: '哈夫曼树 WPL 最小且是严格二叉树（没有度为 1 的结点），频率越高路径越短。左右子树可互换、合并次序也可能不同，所以编码不唯一但 WPL 相同，D 错。' },
+    { type: 'short', stem: '给定字符频率 a:1、b:2、c:3、d:4，构造哈夫曼树，写出各字符的哈夫曼编码和带权路径长度 WPL（约定左分支为 0、右分支为 1）。', answer: '依次合并 1+2=3、3+3=6、4+6=10。按左 0 右 1，一种编码为 a=110、b=111、c=10、d=0。WPL = 1×3 + 2×3 + 3×2 + 4×1 = 19。', explanation: '每次取权值最小的两棵树合并；WPL 等于所有非叶结点权值之和 3+6+10=19，左右互换会影响编码但不影响 WPL。' },
+  ],
+  '循环队列': [
+    { type: 'multi', stem: '设循环队列的容量为 MaxSize，队头指针 front、队尾指针 rear，下列说法正确的有：', options: ['元素个数为 (rear-front+MaxSize)%MaxSize', '牺牲一个单元时，队满条件为 (rear+1)%MaxSize==front', '循环队列中 front 一定不大于 rear', '入队只移动 rear，出队只移动 front'], answer: 'ABD', explanation: '元素个数公式加了 MaxSize 再取模，能处理 rear 绕回的情况；队空 rear==front，队满 (rear+1)%MaxSize==front；rear 绕回后可以小于 front，C 错。' },
+    { type: 'single', stem: '设循环队列的容量为 MaxSize，队头指针 front、队尾指针 rear，则队列中元素个数为：', options: ['rear-front', '(rear-front+MaxSize)%MaxSize', 'rear-front+MaxSize', '(front-rear+MaxSize)%MaxSize'], answer: 'B', explanation: '加 MaxSize 再取模是为了处理 rear 绕回到 front 前面的情况。' },
+  ],
+  '栈与队列的基本操作': [
+    { type: 'single', stem: '下列关于栈和队列的说法正确的是：', options: ['栈是先进先出，队列是后进先出', '栈的插入和删除都在栈顶进行', '队列的插入和删除都在队头进行', '栈和队列都是非线性结构'], answer: 'B', explanation: '栈只在栈顶插入、删除（LIFO）；队列队尾进、队头出（FIFO），两者都是操作受限的线性表。' },
+  ],
+  '冒泡排序与插入排序': [
+    { type: 'single', stem: '对 n 个元素进行冒泡排序，最坏情况下需要比较的次数是：', options: ['n-1', 'n(n-1)/2', 'n²', 'n log₂n'], answer: 'B', explanation: '最坏时（逆序）第 i 趟需比较 n-i 次，总计 (n-1)+(n-2)+…+1 = n(n-1)/2。' },
+  ],
+  '快速排序': [
+    { type: 'short', stem: '对序列 {5, 3, 8, 4, 2} 以首元素 5 为枢轴做一趟快速排序（挖坑法），写出一趟划分后的序列，并说明划分过程。', answer: '以 5 为枢轴，从右往左找到小于 5 的 2 填入左端坑位，再从左往右找到大于 5 的 8 填入右端坑位，重复直到指针相遇后把 5 放入坑中。一趟划分结果：{2, 3, 4, 5, 8}，5 左边都不大于 5，右边都不小于 5。', explanation: '快排每趟划分把枢轴放到它的最终位置，再对左右两个子区间递归。' },
+  ],
+  '最短路径 Dijkstra': [
+    { type: 'single', stem: '用 Dijkstra 算法求单源最短路径时，下列情况中会使算法失效的是：', options: ['图中有权值为 0 的边', '图中有负权边', '图中存在环', '图是有向图'], answer: 'B', explanation: 'Dijkstra 依赖“已确定的最短距离不会再被更新”这一贪心前提，负权边会破坏它；此时应改用 Bellman-Ford。' },
+    { type: 'short', stem: '已知有向带权图：A→B=4，A→C=1，C→B=2，B→D=5，D→E=3。用 Dijkstra 算法求 A 到其余各点的最短距离。', answer: '依次确定：C=1；B=3（A→C→B，优于 A→B=4）；D=8（A→C→B→D，优于 A→C→D=9）；E=11（A→C→B→D→E）。', explanation: '每轮从未确定的顶点中选 dist 最小者，并用它松弛相邻顶点；Dijkstra 不适用于负权边。' },
+  ],
 };
 /** 按「｜」分段解析每行考点规格：不依赖固定文案，提示词改措辞也不会把出题打空 */
 function parseSpecs(user: string): { pointId: string; title: string; n: number; types: string[] }[] {
@@ -194,10 +221,12 @@ function parseSpecs(user: string): { pointId: string; title: string; n: number; 
 function questions(user: string) {
   const out: object[] = [];
   for (const { pointId, title, n, types } of parseSpecs(user)) {
-    const pool = [...(BANK[title] || []), ...(EXTRA[title] || []), ...(EXTRA2[title] || [])].filter((q) => types.includes(q.type));
+    const pool = [...(BANK[title] || []), ...(EXTRA[title] || []), ...(EXTRA2[title] || []), ...(PAPER[title] || [])].filter((q) => types.includes(q.type));
     for (let i = 0; i < n; i++) {
       const want = types[i % types.length];
-      const idx = pool.findIndex((q) => q.type === want);
+      let idx = pool.findIndex((q) => q.type === want);
+      // 多选没有真题时退到同考点的单选真题，避免出占位题
+      if (idx < 0 && want === 'multi') idx = pool.findIndex((q) => q.type === 'single');
       const q = (idx >= 0 ? pool.splice(idx, 1)[0] : pool.shift()) || genericQ(title, want, i);
       out.push({ pointId, ...q });
     }
@@ -208,6 +237,154 @@ function questions(user: string) {
     ['single', 'judge', 'fill'].forEach((t, i) => out.push({ pointId: '', ...genericQ(title, t, i) }));
   }
   return JSON.stringify({ questions: out });
+}
+
+// ---------- 演示模式专用：五段齐全的精致模拟卷（题型、分值、考点标题全部对齐示例课） ----------
+const PAPER_SET: Record<QType, string[]> = {
+  single: ['时间复杂度分析', '单链表的插入与删除', '二叉树的性质', '快速排序', '图的存储结构', '二叉排序树', '堆排序', '最小生成树', '二分查找', '散列表与冲突处理', '拓扑排序', '关键路径'],
+  multi: ['图的遍历 DFS 与 BFS', '排序算法稳定性比较', '哈夫曼树与哈夫曼编码', '循环队列'],
+  judge: ['顺序表与链表的比较', '栈与队列的基本操作', '最小生成树', '平衡二叉树 AVL', '堆排序'],
+  fill: ['循环队列', '哈夫曼树与哈夫曼编码', 'KMP 与 next 数组', '拓扑排序', '散列表与冲突处理'],
+  short: ['二叉树的遍历', '快速排序', '哈夫曼树与哈夫曼编码', '最短路径 Dijkstra'],
+};
+const PAPER_TYPES: QType[] = ['single', 'multi', 'judge', 'fill', 'short'];
+
+/** 演示模式的模拟卷：题量、分值、题型、考点标题都来自内置题库；配置超出内置范围时返回 null，由调用方回退到普通出题 */
+export function demoPaper(points: KnowledgePoint[], cfg: PaperConfig, courseName: string, n: number): MockPaper | null {
+  const byTitle = new Map(points.map((p) => [p.title, p.id]));
+  const qs: Question[] = [];
+  for (const t of PAPER_TYPES) {
+    const k = cfg.counts[t] || 0;
+    if (!k) continue;
+    const titles = PAPER_SET[t];
+    if (k > titles.length) return null;
+    for (let i = 0; i < k; i++) {
+      const title = titles[i];
+      const pid = byTitle.get(title);
+      const pool = [...(BANK[title] || []), ...(EXTRA[title] || []), ...(EXTRA2[title] || []), ...(PAPER[title] || [])].filter((q) => q.type === t);
+      const src = pool[0];
+      if (!pid || !src) return null;
+      qs.push({ id: uid('q_'), pointId: pid, type: t, stem: src.stem, options: src.options, answer: src.answer, explanation: src.explanation, difficulty: 2, score: cfg.scores[t] });
+    }
+  }
+  if (!qs.length) return null;
+  return { id: uid('paper_'), title: `${courseName} 模拟卷（${n}）`, createdAt: Date.now(), durationMin: cfg.durationMin, questions: qs };
+}
+
+// ---------- 演示模式的“问 AI”：按关键词给内置讲解，并参考页面正在看的考点 ----------
+const ASK_RULES: { re: RegExp; text: string }[] = [
+  { re: /哈夫曼|霍夫曼|Huffman|前缀编码/, text: [
+    '哈夫曼树的构造只有一条规则：每次从森林里选出**权值最小的两棵树**合并，新根权值等于两者之和，重复到只剩一棵树。',
+    '',
+    '- WPL = 所有非叶结点权值之和，也等于 Σ(叶子权值 × 路径长度)。例：权值 1、2、3、4 依次合并得 3、6、10，WPL = 19。',
+    '- 字符频率越高离根越近、编码越短；哈夫曼编码是前缀编码，同一组权值编码不唯一，但 WPL 唯一。',
+    '',
+    '```diagram',
+    JSON.stringify({ type: 'flow', title: '哈夫曼树构造流程', direction: 'LR', nodes: [{ id: 'a', label: '权值看成单结点树' }, { id: 'b', label: '选两棵最小的合并' }, { id: 'c', label: '新根权值为两者之和' }, { id: 'd', label: '只剩一棵树？', shape: 'diamond' }, { id: 'e', label: '得到哈夫曼树', shape: 'round' }], edges: [{ from: 'a', to: 'b' }, { from: 'b', to: 'c' }, { from: 'c', to: 'd' }, { from: 'd', to: 'b', label: '否' }, { from: 'd', to: 'e', label: '是' }] }),
+    '```',
+  ].join('\n') },
+  { re: /时间复杂度|大 ?O|O\(n/, text: [
+    '时间复杂度看的是 n 增大时运算次数的**增长量级**，不是精确次数：丢掉常数和低阶项。',
+    '',
+    '- 循环步长 `i *= 2` 或 `i /= 2` → 贡献 log₂n 次；`i++` 贡献 n 次。',
+    '- 并列循环相加取大，嵌套循环相乘。',
+    '- 例：`for(i=1;i<n;i*=2) for(j=0;j<n;j++)` 是 O(n log n)，不是 O(n²)。',
+    '- 常见：二分查找 O(log n)，归并/快排平均 O(n log n)，冒泡/插入/选择 O(n²)。',
+  ].join('\n') },
+  { re: /最小生成树|Prim|Kruskal/, text: [
+    '最小生成树只保证**边的权值总和最小**，不保证两两之间路径最短。两种做法：',
+    '',
+    '- Prim：从任一顶点出发，每次把“连接树内和树外的最小边”拉进来，适合稠密图，O(n²)。',
+    '- Kruskal：把所有边按权值从小到大排序，不构成环就选，直到选满 n−1 条，适合稀疏图，O(e log e)。',
+    '- 含 n 个顶点的连通图，生成树恰有 n−1 条边。',
+  ].join('\n') },
+  { re: /Dijkstra|Floyd|最短路径/, text: [
+    'Dijkstra 从源点出发，每轮选出**未确定顶点中距离最小**的一个，并用它松弛所有邻边。',
+    '',
+    '- 例：A→B=4、A→C=1、C→B=2；先定 C=1，再用 C 松弛得 B=3（比直接 4 短），这就是“松弛”。',
+    '- 它要求边权非负——负权边会破坏“已确定的最短距离不会再变短”的贪心前提；有负权要用 Bellman-Ford。',
+    '- 邻接矩阵实现 O(n²)，堆优化 O(e log n)；Floyd 求任意两点最短路，O(n³)。',
+  ].join('\n') },
+  { re: /KMP|next 数组|next数组/, text: [
+    'KMP 的关键改进是**主串指针不回溯**：失配时利用 next 数组只把模式串向右滑。',
+    '',
+    '- next[j] = 模式串前 j−1 个字符的最长相等前后缀长度 + 1（下标从 1 起，next[1]=0）。',
+    '- 例：`ababaa` 的 next = 0,1,1,2,3,4。',
+    '- 时间复杂度 O(n+m)，朴素 BF 最坏 O(n×m)。',
+  ].join('\n') },
+  { re: /AVL|平衡二叉树|旋转/, text: [
+    'AVL 树要求任一结点左右子树高度差绝对值 ≤ 1。失衡时看**新结点插入在哪一侧**：',
+    '',
+    '- LL 型（左孩子的左子树过长）→ 右单旋转；RR 型 → 左单旋转；LR、RL → 先旋孩子再旋根（双旋）。',
+    '- 判断口诀：从失衡结点往下找两个方向，LL/RR 一次转，LR/RL 两次转。',
+  ].join('\n') },
+  { re: /拓扑|关键路径|AOV|AOE/, text: [
+    '拓扑排序适用于 AOV 网：每次输出一个入度为 0 的顶点并删掉它的出边；有拓扑序列的充要条件是**有向无环图**。用邻接表实现复杂度 O(n+e)，也可用来判环。',
+    '',
+    '关键路径在 AOE 网（边表示活动）中求：长度最长的路径决定最短工期，关键活动的最早开始时间等于最迟开始时间（e = l）。',
+  ].join('\n') },
+  { re: /排序|快排|快速排序|堆|归并|冒泡|插入|希尔|基数/, text: [
+    '排序先记一张表：',
+    '',
+    '- O(n log n)：归并、堆、快排（平均）；其中**归并稳定**，快排/堆/希尔不稳定。',
+    '- O(n²)：冒泡、插入、选择；基本有序时插入排序接近 O(n)。',
+    '- 快排：每趟划分把枢轴放到最终位置；基本有序且取首元素为枢轴时会退化成 O(n²)。',
+    '- 稳定性口诀：**快、希、选、堆不稳定**。',
+  ].join('\n') },
+  { re: /二分|散列|哈希|查找|ASL/, text: [
+    '查找三件事：**范围、比较次数、ASL**。',
+    '',
+    '- 二分查找：必须顺序存储且有序；最多比较 ⌈log₂(n+1)⌉ 次。',
+    '- 散列表：装填因子 α = 记录数/表长；线性探测会产生一次聚集，二次探测或链地址法可缓解。',
+    '- 分块查找：先查索引表确定块，再在块内顺序查找。',
+  ].join('\n') },
+  { re: /栈|队列/, text: [
+    '栈：后进先出（LIFO），只在栈顶插入删除；队列：先进先出（FIFO），队尾进、队头出。',
+    '',
+    '- 循环队列（容量 MaxSize，牺牲一个单元）：元素个数 = (rear−front+MaxSize)%MaxSize；队空 rear==front；队满 (rear+1)%MaxSize==front。',
+    '- 栈的典型应用：括号匹配、表达式求值（中缀转后缀）、递归、DFS；队列用于 BFS 与缓冲。',
+    '- 后缀表达式“3 4 + 5 *”= 35：遇数入栈，遇运算符弹出两个数算完再入栈。',
+  ].join('\n') },
+  { re: /链表|指针/, text: [
+    '单链表插入/删除的关键只有一句：**先让新结点或前驱接住后继，再改前驱的 next**。',
+    '',
+    '- 在 p 后插入 s：`s->next = p->next; p->next = s;`（顺序反了会丢失后继）。',
+    '- 删除 p 的后继 q：`q = p->next; p->next = q->next; free(q);`',
+    '- 双向链表插入时还要记得改 `p->next->prior`；带头结点能统一首元结点的插入删除。',
+  ].join('\n') },
+  { re: /二叉树|遍历|先序|中序|后序|叶子|结点|完全二叉树/, text: [
+    '二叉树先记三条性质：叶子数 n₀ = n₂ + 1；第 i 层最多 2ⁱ⁻¹ 个结点；深度为 h 的二叉树最多 2ʰ−1 个结点。',
+    '',
+    '- 遍历口诀：**先序根左右、中序左根右、后序左右根**；先序第一个是根，到中序里一分为二，递归还原。',
+    '- 完全二叉树有 n 个结点时深度为 ⌊log₂n⌋+1；按层编号，结点 i 的左孩子是 2i，右孩子是 2i+1。',
+  ].join('\n') },
+  { re: /图|DFS|BFS|邻接/, text: [
+    '图的遍历两种基本功：**DFS 靠递归/栈，BFS 靠队列**；都需要 visited 数组防止重复访问。',
+    '',
+    '- 邻接矩阵：空间 O(n²)，查边 O(1)；邻接表：空间 O(n+e)，找邻居方便。',
+    '- 遍历复杂度：邻接表 O(n+e)，邻接矩阵 O(n²)。',
+    '- 同一个图的遍历序列一般不唯一，取决于邻接点的访问顺序。',
+  ].join('\n') },
+  { re: /递归/, text: [
+    '递归函数 = 递归出口 + 递归体：先写什么时候停，再把问题缩小后交给自身。',
+    '',
+    '- 系统用**栈**保存每层的返回地址、参数和局部变量，所以递归过深会栈溢出。',
+    '- 看输出题时手动画出调用栈，按“压栈—到底—逐层返回”三个步骤模拟即可。',
+  ].join('\n') },
+];
+
+function demoAsk(question: string, system: string): string {
+  const ctx = (system.match(/学生现在正在看：(.+?)。/) || [])[1] || '';
+  const q = question.trim();
+  const note = '（演示模式 · 内置讲解）';
+  const rule = ASK_RULES.find((r) => r.re.test(`${q} ${ctx}`));
+  if (rule) return note + '\n\n' + rule.text;
+  const title = (ctx.match(/考点「([^」]+)」/) || [])[1] || '';
+  if (title) {
+    const row = OUTLINE.find((x) => x[1] === title);
+    return `${note}\n\n你正在看「${title}」。演示模式没有接入大模型，先给你这个考点的一句话摘要：**${row ? row[2] : title}**。\n\n建议先看左侧讲义的「核心内容」「典型例题」，再点「换个讲法再讲一遍」或做一组题；接入真实模型后，我会直接回答你这句话，并用 [1] [2] 标出资料出处。`;
+  }
+  return `演示模式没有接入大模型，暂时答不了「${q.slice(0, 40)}」这类具体问题。\n\n可以试着问内置示例课里的关键词，比如“哈夫曼树怎么构造”“Dijkstra 为什么不能有负权边”“快速排序的时间复杂度”。`;
 }
 
 export function mockRespond(task: string, messages: ChatMessage[]): string {
@@ -282,10 +459,30 @@ export function mockRespond(task: string, messages: ChatMessage[]): string {
       return '{"type":"steps","steps":[{"title":"图已修复（演示）"}]}';
     case 'fixmermaid':
       return 'flowchart TD\n  A["图表已修复（演示）"] --> B["继续学习"]';
-    case 'comment':
-      return '- 整体掌握：**中等**，基础题掌握较好，计算模拟类题目失分较多。\n- 优先补：**二叉树的遍历**、**最短路径 Dijkstra**、**散列表**。\n- 接下来两天：每天先做错题本，再各学 1 个薄弱考点，最后用 20 分钟限时自测。';
+    case 'comment': {
+      // 按卷面分与各考点得分率生成点评，不写死“中等”
+      const m = user.match(/总分\s*([\d.]+)\s*\/\s*([\d.]+)/);
+      const total = m ? Number(m[1]) : 0;
+      const full = m && Number(m[2]) > 0 ? Number(m[2]) : 100;
+      const ratio = total / full;
+      const rows = Array.from(user.matchAll(/^(.+?)：\s*(\d+)%$/gm))
+        .map((x) => ({ name: x[1].trim(), pct: Number(x[2]) }))
+        .sort((a, b) => a.pct - b.pct);
+      const under = rows.filter((r) => r.pct < 60).slice(0, 3);
+      const weak = under.length ? under : rows.slice(0, 3);
+      const weakTxt = weak.length ? weak.map((r) => `**${r.name}**`).join('、') : '**本卷错题对应的考点**';
+      const head = ratio >= 0.85 ? '较好' : ratio >= 0.6 ? '中等' : '偏弱';
+      const plan = ratio >= 0.6
+        ? '每天先过一遍错题本，再各学 1 个薄弱考点，最后用 20 分钟限时自测。'
+        : '先别急着刷整套卷：把上面的考点各学 1 遍、把错题本做会，最后用 20 分钟限时自测 1 套小卷。';
+      return [
+        `- 整体掌握：**${head}**（本卷 ${total} / ${full} 分）。`,
+        `- 优先补：${weakTxt}。`,
+        `- 接下来两天：${plan}`,
+      ].join('\n');
+    }
     case 'ask':
-      return '这是演示模式的回答。接入真实模型后，我会根据你上传的课程资料回答，并用 [1] [2] 标出出处。\n\n比如问"哈夫曼树怎么构造"，会得到这样的图解：\n\n```diagram\n{"type":"flow","nodes":[{"id":"a","label":"权值看成单结点树"},{"id":"b","label":"选两棵最小的合并"},{"id":"c","label":"新根权值为两者之和"},{"id":"d","label":"只剩一棵树？","shape":"diamond"},{"id":"e","label":"得到哈夫曼树","shape":"round"}],"edges":[{"from":"a","to":"b"},{"from":"b","to":"c"},{"from":"c","to":"d"},{"from":"d","to":"b","label":"否"},{"from":"d","to":"e","label":"是"}]}\n```';
+      return demoAsk(user, messages.find((x) => x.role === 'system')?.content || '');
     default:
       return '{}';
   }

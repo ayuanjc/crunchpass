@@ -2,6 +2,7 @@ import { useEffect, useMemo, useRef, useState } from 'react';
 import type { TabProps } from '../Course';
 import type { Course, KnowledgePoint, MockPaper, QType, Question } from '../../lib/types';
 import { genPaperComment, genQuestions, verifyQuestions } from '../../lib/ai';
+import { demoPaper } from '../../lib/mock';
 import { DEFAULT_PAPER, addWrong, appendLog, applyResults, markPlanDone, pickPoints, type PaperConfig } from '../../lib/engine';
 import PageHint from '../../components/PageHint';
 import { gradeAll } from '../../lib/grading';
@@ -14,6 +15,11 @@ const ORDER: QType[] = ['single', 'multi', 'judge', 'fill', 'short'];
 const CN = ['一', '二', '三', '四', '五'];
 
 export async function buildPaper(points: KnowledgePoint[], cfg: PaperConfig, chunks: TabProps['chunks'], courseName: string, n: number, style?: Question[]): Promise<MockPaper> {
+  // 演示模式：用内置精编题 pool 出卷（题量/分值/考点对齐，五段齐全）；配置超出内置题量时回退到普通流程
+  if (getSettings().provider === 'demo') {
+    const fixed = demoPaper(points, cfg, courseName, n);
+    if (fixed) return fixed;
+  }
   const sections = await Promise.all(
     ORDER.filter((t) => cfg.counts[t] > 0).map(async (t) => {
       const picks = pickPoints(points, cfg.counts[t], cfg.focus);
